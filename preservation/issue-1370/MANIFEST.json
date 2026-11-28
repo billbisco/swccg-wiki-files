@@ -3,7 +3,7 @@
   "ticket": 1370,
   "parent_epic": 139,
   "unit": "U6",
-  "created_at": "2026-11-28T18:42:15Z",
+  "created_at": "2026-11-28T18:54:57Z",
   "files": [
     {
       "title": "File:2022 Endor Grand Prix team rosters.jpg",
@@ -185,6 +185,45 @@
       "mime": "image/jpeg",
       "width": 3024,
       "height": 4032,
+      "user": "Comlink Cursor"
+    },
+    {
+      "title": "File:Indianapolis local play 21 May 2022 players at the tables.jpg",
+      "path": "preservation/issue-1370/wiki-originals/Indianapolis_local_play_21_May_2022_players_at_the_tables.jpg",
+      "bytes": 991648,
+      "sha1": "0e0bad2be44d73deeb366c85e5af95f0d5fcb36d",
+      "sha256": "ce9b59328e93d46438f2a7645893c3216ba448b30e2d5d9d31aa8747688611c4",
+      "upload_timestamp": "2026-11-28T18:53:52Z",
+      "original_version_url": "https://swccg.com/wiki/images/5/5a/Indianapolis_local_play_21_May_2022_players_at_the_tables.jpg",
+      "mime": "image/jpeg",
+      "width": 3088,
+      "height": 2320,
+      "user": "Comlink Cursor"
+    },
+    {
+      "title": "File:Indianapolis local play 30 July 2022 players at the tables.jpg",
+      "path": "preservation/issue-1370/wiki-originals/Indianapolis_local_play_30_July_2022_players_at_the_tables.jpg",
+      "bytes": 1707933,
+      "sha1": "54ce8a88bbc75fafd1e2872796a627e928733923",
+      "sha256": "9f96964b8168bc3f199ec366fee7dcd0092a00146cf263a1d7b0097c17c6d038",
+      "upload_timestamp": "2026-11-28T18:53:56Z",
+      "original_version_url": "https://swccg.com/wiki/images/1/1b/Indianapolis_local_play_30_July_2022_players_at_the_tables.jpg",
+      "mime": "image/jpeg",
+      "width": 3200,
+      "height": 2400,
+      "user": "Comlink Cursor"
+    },
+    {
+      "title": "File:Endor League 24 September 2022 players at the tables.jpg",
+      "path": "preservation/issue-1370/wiki-originals/Endor_League_24_September_2022_players_at_the_tables.jpg",
+      "bytes": 2073621,
+      "sha1": "e5a2493b2cf7c8ca5323ed006cd24e5fd2ade6ac",
+      "sha256": "7188b0667257be70a73934d04edc15ef05f6d80ea69f1897fa29cf51da9aca93",
+      "upload_timestamp": "2026-11-28T18:53:59Z",
+      "original_version_url": "https://swccg.com/wiki/images/3/38/Endor_League_24_September_2022_players_at_the_tables.jpg",
+      "mime": "image/jpeg",
+      "width": 3200,
+      "height": 2400,
       "user": "Comlink Cursor"
     }
   ]
