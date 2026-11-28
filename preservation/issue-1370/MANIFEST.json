@@ -3,7 +3,7 @@
   "ticket": 1370,
   "parent_epic": 139,
   "unit": "U6",
-  "created_at": "2026-11-28T23:38:46Z",
+  "created_at": "2026-11-28T23:41:49Z",
   "files": [
     {
       "title": "File:2022 Endor Grand Prix team rosters.jpg",
@@ -4137,6 +4137,58 @@
       "mime": "image/jpeg",
       "width": 666,
       "height": 888,
+      "user": "Comlink Cursor"
+    },
+    {
+      "title": "File:FreedomCon 2001 camcorder still, woman and players at a white table.jpg",
+      "path": "preservation/issue-1370/wiki-originals/FreedomCon_2001_camcorder_still,_woman_and_players_at_a_white_table.jpg",
+      "bytes": 58034,
+      "sha1": "74ff75313e4ddd244eee4933423a41dd656ae0c4",
+      "sha256": "2d5359fd838825efe8fb195ada740056be751cfc675bad25899b1e0007e20ee7",
+      "upload_timestamp": "2026-11-28T23:40:55Z",
+      "original_version_url": "https://swccg.com/wiki/images/8/8e/FreedomCon_2001_camcorder_still%2C_woman_and_players_at_a_white_table.jpg",
+      "mime": "image/jpeg",
+      "width": 640,
+      "height": 480,
+      "user": "Comlink Cursor"
+    },
+    {
+      "title": "File:FreedomCon 2001 camcorder still, player asleep on a hotel room floor.jpg",
+      "path": "preservation/issue-1370/wiki-originals/FreedomCon_2001_camcorder_still,_player_asleep_on_a_hotel_room_floor.jpg",
+      "bytes": 58244,
+      "sha1": "f437abee3794a8fc9c95fa8311b177e06f46b895",
+      "sha256": "298e06d5f46bf0162911bafe02ada42cc4522ef19a812b9818ec3ddb586da430",
+      "upload_timestamp": "2026-11-28T23:40:58Z",
+      "original_version_url": "https://swccg.com/wiki/images/7/7a/FreedomCon_2001_camcorder_still%2C_player_asleep_on_a_hotel_room_floor.jpg",
+      "mime": "image/jpeg",
+      "width": 640,
+      "height": 480,
+      "user": "Comlink Cursor"
+    },
+    {
+      "title": "File:FreedomCon 2001 camcorder still, two men by the railing.jpg",
+      "path": "preservation/issue-1370/wiki-originals/FreedomCon_2001_camcorder_still,_two_men_by_the_railing.jpg",
+      "bytes": 53585,
+      "sha1": "846cb0b451e484dea9ee2a2a46581656d01f45e7",
+      "sha256": "8bf6308a2f12a0edf756ceb9a045b947872c613c34a8dce506de8700ee22dd40",
+      "upload_timestamp": "2026-11-28T23:41:01Z",
+      "original_version_url": "https://swccg.com/wiki/images/4/43/FreedomCon_2001_camcorder_still%2C_two_men_by_the_railing.jpg",
+      "mime": "image/jpeg",
+      "width": 640,
+      "height": 480,
+      "user": "Comlink Cursor"
+    },
+    {
+      "title": "File:FreedomCon 2001 camcorder still, two players in the emptying room.jpg",
+      "path": "preservation/issue-1370/wiki-originals/FreedomCon_2001_camcorder_still,_two_players_in_the_emptying_room.jpg",
+      "bytes": 54260,
+      "sha1": "e8163cf0e6cb6de761dfa51d2e2c52039b2a029e",
+      "sha256": "8678ccdf768738075f95c7e0cca8f14dabf7e578d391eb2c7e2110eb8e21525e",
+      "upload_timestamp": "2026-11-28T23:41:03Z",
+      "original_version_url": "https://swccg.com/wiki/images/8/87/FreedomCon_2001_camcorder_still%2C_two_players_in_the_emptying_room.jpg",
+      "mime": "image/jpeg",
+      "width": 640,
+      "height": 480,
       "user": "Comlink Cursor"
     }
   ]
