@@ -3,7 +3,7 @@
   "ticket": 1370,
   "parent_epic": 139,
   "unit": "U6",
-  "created_at": "2026-11-28T20:01:18Z",
+  "created_at": "2026-11-28T20:04:47Z",
   "files": [
     {
       "title": "File:2022 Endor Grand Prix team rosters.jpg",
@@ -1121,6 +1121,58 @@
       "mime": "image/jpeg",
       "width": 3200,
       "height": 1800,
+      "user": "Comlink Cursor"
+    },
+    {
+      "title": "File:2024 World Championship Hayes H commemorative card.jpg",
+      "path": "preservation/issue-1370/wiki-originals/2024_World_Championship_Hayes_H_commemorative_card.jpg",
+      "bytes": 913947,
+      "sha1": "b2840121caa8254403d0bc1e141d0aded92852b0",
+      "sha256": "69cf518a7ab0adb15f77c01107d0be3016879f50cdafd5efb7103b4c8cfc0d5c",
+      "upload_timestamp": "2026-11-28T20:04:00Z",
+      "original_version_url": "https://swccg.com/wiki/images/d/d4/2024_World_Championship_Hayes_H_commemorative_card.jpg",
+      "mime": "image/jpeg",
+      "width": 3024,
+      "height": 4032,
+      "user": "Comlink Cursor"
+    },
+    {
+      "title": "File:2024 World Championship commemorative cards Emil W, Joe O and Floris V.jpg",
+      "path": "preservation/issue-1370/wiki-originals/2024_World_Championship_commemorative_cards_Emil_W,_Joe_O_and_Floris_V.jpg",
+      "bytes": 1414447,
+      "sha1": "f19b97187de25fe8b0ea1603beab0ba3b3e66ca6",
+      "sha256": "491e15c4964d71fc2799ba2d0ed23a14ef30bbc6a55d5b018caece587f0a561a",
+      "upload_timestamp": "2026-11-28T20:04:03Z",
+      "original_version_url": "https://swccg.com/wiki/images/8/81/2024_World_Championship_commemorative_cards_Emil_W%2C_Joe_O_and_Floris_V.jpg",
+      "mime": "image/jpeg",
+      "width": 3024,
+      "height": 4032,
+      "user": "Comlink Cursor"
+    },
+    {
+      "title": "File:2024 World Championship Barry A commemorative card.jpg",
+      "path": "preservation/issue-1370/wiki-originals/2024_World_Championship_Barry_A_commemorative_card.jpg",
+      "bytes": 1608754,
+      "sha1": "787d15d7e87b10bd2257dd9013fedddfab338f17",
+      "sha256": "b0551a08c64fd326b4cb859de24177f5ca8d066813f01b772dfaf184b3c81225",
+      "upload_timestamp": "2026-11-28T20:04:06Z",
+      "original_version_url": "https://swccg.com/wiki/images/9/9c/2024_World_Championship_Barry_A_commemorative_card.jpg",
+      "mime": "image/jpeg",
+      "width": 3024,
+      "height": 4032,
+      "user": "Comlink Cursor"
+    },
+    {
+      "title": "File:2024 World Championship three men in the hotel lounge.jpg",
+      "path": "preservation/issue-1370/wiki-originals/2024_World_Championship_three_men_in_the_hotel_lounge.jpg",
+      "bytes": 261691,
+      "sha1": "206aeefa0ce536c082b28b97a945409a7f011e27",
+      "sha256": "78f9c3584e24f29eb8d124db04779df8ac3dd35636ce31412d74ff3d16341783",
+      "upload_timestamp": "2026-11-28T20:04:09Z",
+      "original_version_url": "https://swccg.com/wiki/images/6/6f/2024_World_Championship_three_men_in_the_hotel_lounge.jpg",
+      "mime": "image/jpeg",
+      "width": 1200,
+      "height": 1600,
       "user": "Comlink Cursor"
     }
   ]
