@@ -3,7 +3,7 @@
   "ticket": 1370,
   "parent_epic": 139,
   "unit": "U6",
-  "created_at": "2026-11-28T19:21:18Z",
+  "created_at": "2026-11-28T19:25:38Z",
   "files": [
     {
       "title": "File:2022 Endor Grand Prix team rosters.jpg",
@@ -588,6 +588,71 @@
       "mime": "image/jpeg",
       "width": 3200,
       "height": 2409,
+      "user": "Comlink Cursor"
+    },
+    {
+      "title": "File:2023 Ohio Mega Worlds players and onlookers at the long tables.jpg",
+      "path": "preservation/issue-1370/wiki-originals/2023_Ohio_Mega_Worlds_players_and_onlookers_at_the_long_tables.jpg",
+      "bytes": 1337020,
+      "sha1": "34ee2500d21f9d689024088b89b15700630aa1cc",
+      "sha256": "430609dfcc4246ea61829340c7ac31e5c0af6acae91a45f88c41bc3e1d920b92",
+      "upload_timestamp": "2026-11-28T19:24:43Z",
+      "original_version_url": "https://swccg.com/wiki/images/2/2b/2023_Ohio_Mega_Worlds_players_and_onlookers_at_the_long_tables.jpg",
+      "mime": "image/jpeg",
+      "width": 3200,
+      "height": 2409,
+      "user": "Comlink Cursor"
+    },
+    {
+      "title": "File:2023 Ohio Mega Worlds game at the Big Bar 1.jpg",
+      "path": "preservation/issue-1370/wiki-originals/2023_Ohio_Mega_Worlds_game_at_the_Big_Bar_1.jpg",
+      "bytes": 1600590,
+      "sha1": "636aa1c0f01ea8552d86dd221370958eac9ce138",
+      "sha256": "dba2fdf1bcdca98dab454921551c4b0c78d66e2145e7e1c4f7762fa1118da67e",
+      "upload_timestamp": "2026-11-28T19:24:46Z",
+      "original_version_url": "https://swccg.com/wiki/images/e/ee/2023_Ohio_Mega_Worlds_game_at_the_Big_Bar_1.jpg",
+      "mime": "image/jpeg",
+      "width": 3200,
+      "height": 2409,
+      "user": "Comlink Cursor"
+    },
+    {
+      "title": "File:2023 Ohio Mega Worlds game at the Big Bar 2.jpg",
+      "path": "preservation/issue-1370/wiki-originals/2023_Ohio_Mega_Worlds_game_at_the_Big_Bar_2.jpg",
+      "bytes": 1497093,
+      "sha1": "d9f11f295cf0600b5c6f1d749f994ffe02ca94d2",
+      "sha256": "6cbbb84026574259f1978795020944ca13e7cda4f79613f8cd4def09b17839f8",
+      "upload_timestamp": "2026-11-28T19:24:49Z",
+      "original_version_url": "https://swccg.com/wiki/images/2/2d/2023_Ohio_Mega_Worlds_game_at_the_Big_Bar_2.jpg",
+      "mime": "image/jpeg",
+      "width": 3200,
+      "height": 2409,
+      "user": "Comlink Cursor"
+    },
+    {
+      "title": "File:2023 Ohio Mega Worlds two players at a high table.jpg",
+      "path": "preservation/issue-1370/wiki-originals/2023_Ohio_Mega_Worlds_two_players_at_a_high_table.jpg",
+      "bytes": 1368932,
+      "sha1": "8f467773ac3ca6ad80edbcd0b35056760e310b9d",
+      "sha256": "da762631dd7196bc01ef4bf43ea59fc861a214ab1ffd3fada3d0791f417da388",
+      "upload_timestamp": "2026-11-28T19:24:52Z",
+      "original_version_url": "https://swccg.com/wiki/images/b/b8/2023_Ohio_Mega_Worlds_two_players_at_a_high_table.jpg",
+      "mime": "image/jpeg",
+      "width": 3200,
+      "height": 2409,
+      "user": "Comlink Cursor"
+    },
+    {
+      "title": "File:2023 Ohio Mega Worlds players in the green room 3.jpg",
+      "path": "preservation/issue-1370/wiki-originals/2023_Ohio_Mega_Worlds_players_in_the_green_room_3.jpg",
+      "bytes": 1687102,
+      "sha1": "7809ede00b85eadd789e70447728b583f67b267e",
+      "sha256": "2fd9567d7dc487329c5561d0215a33cf2e2fcf635a77e580d576b2dab8983aeb",
+      "upload_timestamp": "2026-11-28T19:24:56Z",
+      "original_version_url": "https://swccg.com/wiki/images/6/6d/2023_Ohio_Mega_Worlds_players_in_the_green_room_3.jpg",
+      "mime": "image/jpeg",
+      "width": 3200,
+      "height": 2400,
       "user": "Comlink Cursor"
     }
   ]
