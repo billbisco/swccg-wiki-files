@@ -3,7 +3,7 @@
   "ticket": 1370,
   "parent_epic": 139,
   "unit": "U6",
-  "created_at": "2026-11-28T20:49:20Z",
+  "created_at": "2026-11-28T20:55:38Z",
   "files": [
     {
       "title": "File:2022 Endor Grand Prix team rosters.jpg",
@@ -1966,6 +1966,32 @@
       "mime": "image/jpeg",
       "width": 3200,
       "height": 1440,
+      "user": "Comlink Cursor"
+    },
+    {
+      "title": "File:2025 Morristown Melee prize foil cards.jpg",
+      "path": "preservation/issue-1370/wiki-originals/2025_Morristown_Melee_prize_foil_cards.jpg",
+      "bytes": 2022865,
+      "sha1": "7d36270fe141e55244a2d2fa660e3a3a4a561456",
+      "sha256": "ee98b2bb842f135180c6e30195c850d36edaa4ec1a371b6640a242f7f66ebdbe",
+      "upload_timestamp": "2026-11-28T20:54:56Z",
+      "original_version_url": "https://swccg.com/wiki/images/9/9e/2025_Morristown_Melee_prize_foil_cards.jpg",
+      "mime": "image/jpeg",
+      "width": 3200,
+      "height": 2421,
+      "user": "Comlink Cursor"
+    },
+    {
+      "title": "File:Community card Justin M 2021 Advocate Award signed 2025.jpg",
+      "path": "preservation/issue-1370/wiki-originals/Community_card_Justin_M_2021_Advocate_Award_signed_2025.jpg",
+      "bytes": 1266622,
+      "sha1": "e389844f1e6fe0c5cd5bd117e5fe36ba5e4bd04b",
+      "sha256": "4570a7288b5468b6de41d3b0dfbc741217a58cefce204b8efc17f50250358421",
+      "upload_timestamp": "2026-11-28T20:54:59Z",
+      "original_version_url": "https://swccg.com/wiki/images/6/6e/Community_card_Justin_M_2021_Advocate_Award_signed_2025.jpg",
+      "mime": "image/jpeg",
+      "width": 3024,
+      "height": 4032,
       "user": "Comlink Cursor"
     }
   ]
