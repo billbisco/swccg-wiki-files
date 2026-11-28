@@ -1,0 +1,39 @@
+{
+ "ticket": "swccg-guild/work#1370",
+ "method": "authoring/make_snapshot.py through FlareSolverr on gemp (route C); post text compared with bs4 (div.post/div.content); session ids removed",
+ "snapshots": [
+  {
+   "topic": "t73677",
+   "primary_url": "https://forum.starwarsccg.org/viewtopic.php?t=73677",
+   "snapshot_url": "https://swccg.com/snapshots/forum/t73677.html",
+   "path": "preservation/issue-1370/snapshots-snapM/t73677.html",
+   "primary_html_sha256": "55534c607f640254d60becf226de31d171270823f422df29d4c0f5f4accac214",
+   "snapshot_html_sha256": "f410e4db31e48fa3be46bdb19618c4ba9985eebd92475b3553db6ebd012a5b50",
+   "article_text_sha256": "0b9ce3afa4cba4ac81faa1c4c7c022fae28842f7890535fb1e40dc826dd4895c",
+   "posts": 19,
+   "bytes": 2253864
+  },
+  {
+   "topic": "t74005",
+   "primary_url": "https://forum.starwarsccg.org/viewtopic.php?t=74005",
+   "snapshot_url": "https://swccg.com/snapshots/forum/t74005.html",
+   "path": "preservation/issue-1370/snapshots-snapM/t74005.html",
+   "primary_html_sha256": "6f2879247bcc54e373e6f99d5d7b900f5a38b7d31eb935ffc2a910fd387367c3",
+   "snapshot_html_sha256": "0aa6beb51ed3f34a3a27290020cd5ac8c62627eba3c857a6eeac8b2e58b1c71f",
+   "article_text_sha256": "9e0cd64988363b0c0e1775cf9cec6e542463cac8627eecd9b576851cbbd7b272",
+   "posts": 19,
+   "bytes": 2266894
+  },
+  {
+   "topic": "t74877",
+   "primary_url": "https://forum.starwarsccg.org/viewtopic.php?t=74877",
+   "snapshot_url": "https://swccg.com/snapshots/forum/t74877.html",
+   "path": "preservation/issue-1370/snapshots-snapM/t74877.html",
+   "primary_html_sha256": "dc71f78b64c853d1b81fde8d98ef2504fde4fc6b032846a95bd80d0ee9ad3793",
+   "snapshot_html_sha256": "7d8bce83faa2a9c9bf317474ec8accd831df792eb0df0880d3e33b756a0d1964",
+   "article_text_sha256": "7042e2eb1d5b6d4a7becc0129735dc8eaa56475c6e3ad6457204ebbf54fdf834",
+   "posts": 12,
+   "bytes": 2068081
+  }
+ ]
+}
