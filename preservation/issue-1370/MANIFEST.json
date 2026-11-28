@@ -3,7 +3,7 @@
   "ticket": 1370,
   "parent_epic": 139,
   "unit": "U6",
-  "created_at": "2026-11-28T18:39:36Z",
+  "created_at": "2026-11-28T18:42:15Z",
   "files": [
     {
       "title": "File:2022 Endor Grand Prix team rosters.jpg",
@@ -159,6 +159,32 @@
       "mime": "image/jpeg",
       "width": 2736,
       "height": 3648,
+      "user": "Comlink Cursor"
+    },
+    {
+      "title": "File:2022 Coruscant Regionals two players, one in a dust mask.jpg",
+      "path": "preservation/issue-1370/wiki-originals/2022_Coruscant_Regionals_two_players,_one_in_a_dust_mask.jpg",
+      "bytes": 1972381,
+      "sha1": "2a905191c4e61e372768753d4640059f6e58a248",
+      "sha256": "7218a668399e76c0c865f62690efc4a4eaa098eb59e7ec0c0dbd85379fcb0a86",
+      "upload_timestamp": "2026-11-28T18:41:37Z",
+      "original_version_url": "https://swccg.com/wiki/images/0/06/2022_Coruscant_Regionals_two_players%2C_one_in_a_dust_mask.jpg",
+      "mime": "image/jpeg",
+      "width": 3200,
+      "height": 2400,
+      "user": "Comlink Cursor"
+    },
+    {
+      "title": "File:2022 Corellia Regionals man in a green vest.jpg",
+      "path": "preservation/issue-1370/wiki-originals/2022_Corellia_Regionals_man_in_a_green_vest.jpg",
+      "bytes": 1040916,
+      "sha1": "836e838e4184c9f8d38e2be88bc6ce2040be9fa3",
+      "sha256": "a3b13267778172937fcae131cb1808cf328c295d421b89aaf4408af3054ba2b2",
+      "upload_timestamp": "2026-11-28T18:41:39Z",
+      "original_version_url": "https://swccg.com/wiki/images/0/03/2022_Corellia_Regionals_man_in_a_green_vest.jpg",
+      "mime": "image/jpeg",
+      "width": 3024,
+      "height": 4032,
       "user": "Comlink Cursor"
     }
   ]
