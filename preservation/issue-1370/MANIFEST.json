@@ -3,7 +3,7 @@
   "ticket": 1370,
   "parent_epic": 139,
   "unit": "U6",
-  "created_at": "2026-11-28T22:07:52Z",
+  "created_at": "2026-11-28T22:16:38Z",
   "files": [
     {
       "title": "File:2022 Endor Grand Prix team rosters.jpg",
@@ -2434,6 +2434,84 @@
       "mime": "image/jpeg",
       "width": 3200,
       "height": 4266,
+      "user": "Comlink Cursor"
+    },
+    {
+      "title": "File:2021 World Championship group by the Players Committee banner.jpg",
+      "path": "preservation/issue-1370/wiki-originals/2021_World_Championship_group_by_the_Players_Committee_banner.jpg",
+      "bytes": 1168955,
+      "sha1": "1ddb4fe2f86d4908edd318a446006d475cbe2a22",
+      "sha256": "f996b7fa34864716396ec506be5fba7d7316683f481fe778f1a8f472a605c8b1",
+      "upload_timestamp": "2026-11-28T22:15:31Z",
+      "original_version_url": "https://swccg.com/wiki/images/c/c9/2021_World_Championship_group_by_the_Players_Committee_banner.jpg",
+      "mime": "image/jpeg",
+      "width": 3200,
+      "height": 2400,
+      "user": "Comlink Cursor"
+    },
+    {
+      "title": "File:2021 World Championship three men by the banner.jpg",
+      "path": "preservation/issue-1370/wiki-originals/2021_World_Championship_three_men_by_the_banner.jpg",
+      "bytes": 1472145,
+      "sha1": "1aea034d8d4135a51614c117b4f4a3795cde19fc",
+      "sha256": "b48c0e4860c8ab9c8c66cac60eba68669d22d601ca11b9cb3404042da287ef34",
+      "upload_timestamp": "2026-11-28T22:15:34Z",
+      "original_version_url": "https://swccg.com/wiki/images/1/13/2021_World_Championship_three_men_by_the_banner.jpg",
+      "mime": "image/jpeg",
+      "width": 3200,
+      "height": 2400,
+      "user": "Comlink Cursor"
+    },
+    {
+      "title": "File:2022 Corellia Regionals group photograph.jpg",
+      "path": "preservation/issue-1370/wiki-originals/2022_Corellia_Regionals_group_photograph.jpg",
+      "bytes": 1266826,
+      "sha1": "1f91cc48dbc02d750d6fc2687276ad8de528b631",
+      "sha256": "71da552def25ae2dd0a7bc7da16b49179172789e749b59ca82a3577cbfe4c1bd",
+      "upload_timestamp": "2026-11-28T22:15:37Z",
+      "original_version_url": "https://swccg.com/wiki/images/1/1c/2022_Corellia_Regionals_group_photograph.jpg",
+      "mime": "image/jpeg",
+      "width": 3200,
+      "height": 2400,
+      "user": "Comlink Cursor"
+    },
+    {
+      "title": "File:2022 Corellia Regionals two players by the window.jpg",
+      "path": "preservation/issue-1370/wiki-originals/2022_Corellia_Regionals_two_players_by_the_window.jpg",
+      "bytes": 1316166,
+      "sha1": "31faf8ff1b4b7b4b083c519398b7d4ccf294ad28",
+      "sha256": "b78db64feef8cc84648a32e4eb2bc9c562e0f68a0fd0caaffe188d752f486737",
+      "upload_timestamp": "2026-11-28T22:15:40Z",
+      "original_version_url": "https://swccg.com/wiki/images/a/a9/2022_Corellia_Regionals_two_players_by_the_window.jpg",
+      "mime": "image/jpeg",
+      "width": 3200,
+      "height": 2400,
+      "user": "Comlink Cursor"
+    },
+    {
+      "title": "File:2022 Corellia Regionals players at the white tables.jpg",
+      "path": "preservation/issue-1370/wiki-originals/2022_Corellia_Regionals_players_at_the_white_tables.jpg",
+      "bytes": 1615451,
+      "sha1": "177e19acb067b27321ae7eda026cf58ef2696d1c",
+      "sha256": "790e46c7d1e11a1cebabe54972a9d2c30c995e80646782a65a9c7b822537b8b4",
+      "upload_timestamp": "2026-11-28T22:15:43Z",
+      "original_version_url": "https://swccg.com/wiki/images/d/de/2022_Corellia_Regionals_players_at_the_white_tables.jpg",
+      "mime": "image/jpeg",
+      "width": 3200,
+      "height": 2400,
+      "user": "Comlink Cursor"
+    },
+    {
+      "title": "File:2022 Corellia Regionals long table from the side.jpg",
+      "path": "preservation/issue-1370/wiki-originals/2022_Corellia_Regionals_long_table_from_the_side.jpg",
+      "bytes": 1440622,
+      "sha1": "d9dabd00f0e0384d49d2ecf57d5d72b9d4a963fd",
+      "sha256": "d9011a0d0f89f15de2455aab0790c9c3835be1f9ec4a8a662bbd91a68c0f692e",
+      "upload_timestamp": "2026-11-28T22:15:46Z",
+      "original_version_url": "https://swccg.com/wiki/images/2/2b/2022_Corellia_Regionals_long_table_from_the_side.jpg",
+      "mime": "image/jpeg",
+      "width": 3200,
+      "height": 2400,
       "user": "Comlink Cursor"
     }
   ]
