@@ -3,7 +3,7 @@
   "ticket": 1370,
   "parent_epic": 139,
   "unit": "U6",
-  "created_at": "2026-11-28T23:49:52Z",
+  "created_at": "2026-11-28T23:56:15Z",
   "files": [
     {
       "title": "File:2022 Endor Grand Prix team rosters.jpg",
@@ -4202,6 +4202,71 @@
       "mime": "image/jpeg",
       "width": 3200,
       "height": 1800,
+      "user": "Comlink Cursor"
+    },
+    {
+      "title": "File:SWCCGinPublic store play 22 April 2023 1.jpg",
+      "path": "preservation/issue-1370/wiki-originals/SWCCGinPublic_store_play_22_April_2023_1.jpg",
+      "bytes": 1403371,
+      "sha1": "ca7d40e1571b4c7d32ecf937768a926cc5fe2b99",
+      "sha256": "51d3da194f8e3ca29f302e3d1941ec9b06bbdf0dbf5e7c72b51c6186f574e458",
+      "upload_timestamp": "2026-11-28T23:54:43Z",
+      "original_version_url": "https://swccg.com/wiki/images/4/4a/SWCCGinPublic_store_play_22_April_2023_1.jpg",
+      "mime": "image/jpeg",
+      "width": 3024,
+      "height": 4032,
+      "user": "Comlink Cursor"
+    },
+    {
+      "title": "File:SWCCGinPublic store play 22 April 2023 2.jpg",
+      "path": "preservation/issue-1370/wiki-originals/SWCCGinPublic_store_play_22_April_2023_2.jpg",
+      "bytes": 1564116,
+      "sha1": "5edae76e3400ae8d89f25b73dd7efb2aad34d167",
+      "sha256": "be886bcf10ada16f7287af55e6482da979745978b35683bc250481342cfb895c",
+      "upload_timestamp": "2026-11-28T23:54:46Z",
+      "original_version_url": "https://swccg.com/wiki/images/2/23/SWCCGinPublic_store_play_22_April_2023_2.jpg",
+      "mime": "image/jpeg",
+      "width": 3024,
+      "height": 4032,
+      "user": "Comlink Cursor"
+    },
+    {
+      "title": "File:SWCCGinPublic store play 22 April 2023 3.jpg",
+      "path": "preservation/issue-1370/wiki-originals/SWCCGinPublic_store_play_22_April_2023_3.jpg",
+      "bytes": 728614,
+      "sha1": "0dbc4d60388ec5a266d38ae873c520c2f9b2fe45",
+      "sha256": "588a5344a55bdad79516e429376d121f42bde6eaf0e6267476e727a9dbf68f69",
+      "upload_timestamp": "2026-11-28T23:54:49Z",
+      "original_version_url": "https://swccg.com/wiki/images/7/75/SWCCGinPublic_store_play_22_April_2023_3.jpg",
+      "mime": "image/jpeg",
+      "width": 2252,
+      "height": 4000,
+      "user": "Comlink Cursor"
+    },
+    {
+      "title": "File:2016 World Championship Tom Haid with the trophy in an X-wing pilot costume.jpg",
+      "path": "preservation/issue-1370/wiki-originals/2016_World_Championship_Tom_Haid_with_the_trophy_in_an_X-wing_pilot_costume.jpg",
+      "bytes": 126237,
+      "sha1": "952886b196180561c622437d4c644c490294d6ee",
+      "sha256": "7db8b687c736c231e0dcb885ad04ab21ac3855e280c993e7294499acc983b774",
+      "upload_timestamp": "2026-11-28T23:54:52Z",
+      "original_version_url": "https://swccg.com/wiki/images/e/e2/2016_World_Championship_Tom_Haid_with_the_trophy_in_an_X-wing_pilot_costume.jpg",
+      "mime": "image/jpeg",
+      "width": 907,
+      "height": 907,
+      "user": "Comlink Cursor"
+    },
+    {
+      "title": "File:2017 World Championship two players with glass awards by Stone Arch 2.jpg",
+      "path": "preservation/issue-1370/wiki-originals/2017_World_Championship_two_players_with_glass_awards_by_Stone_Arch_2.jpg",
+      "bytes": 963476,
+      "sha1": "63f461a0891c5237ed1778f26e597f67a35fb1fe",
+      "sha256": "a6d460b9fa853a64b99fe9ca9bd8122e01243d45ef4d61c9ed2688ee24208783",
+      "upload_timestamp": "2026-11-28T23:54:55Z",
+      "original_version_url": "https://swccg.com/wiki/images/5/5b/2017_World_Championship_two_players_with_glass_awards_by_Stone_Arch_2.jpg",
+      "mime": "image/jpeg",
+      "width": 3200,
+      "height": 2400,
       "user": "Comlink Cursor"
     }
   ]
