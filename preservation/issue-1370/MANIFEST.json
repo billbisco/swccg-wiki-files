@@ -3,7 +3,7 @@
   "ticket": 1370,
   "parent_epic": 139,
   "unit": "U6",
-  "created_at": "2026-11-28T23:41:49Z",
+  "created_at": "2026-11-28T23:49:52Z",
   "files": [
     {
       "title": "File:2022 Endor Grand Prix team rosters.jpg",
@@ -4189,6 +4189,19 @@
       "mime": "image/jpeg",
       "width": 640,
       "height": 480,
+      "user": "Comlink Cursor"
+    },
+    {
+      "title": "File:2022 Match Play Championship poker table on Saturday evening.jpg",
+      "path": "preservation/issue-1370/wiki-originals/2022_Match_Play_Championship_poker_table_on_Saturday_evening.jpg",
+      "bytes": 1063613,
+      "sha1": "828aeac7ebf6b388d4319bd0811aa9ed48636c57",
+      "sha256": "a39322d6d2ad4c4b292dda44c9d70214fc6d5e69dc71549d17d545784701a809",
+      "upload_timestamp": "2026-11-28T23:48:02Z",
+      "original_version_url": "https://swccg.com/wiki/images/1/1f/2022_Match_Play_Championship_poker_table_on_Saturday_evening.jpg",
+      "mime": "image/jpeg",
+      "width": 3200,
+      "height": 1800,
       "user": "Comlink Cursor"
     }
   ]
