@@ -3,7 +3,7 @@
   "ticket": 1370,
   "parent_epic": 139,
   "unit": "U6",
-  "created_at": "2026-11-28T23:07:40Z",
+  "created_at": "2026-11-28T23:13:16Z",
   "files": [
     {
       "title": "File:2022 Endor Grand Prix team rosters.jpg",
@@ -3435,6 +3435,19 @@
       "mime": "image/jpeg",
       "width": 300,
       "height": 225,
+      "user": "Comlink Cursor"
+    },
+    {
+      "title": "File:Coruscant League 18 June 2022 players at the tables 6.jpg",
+      "path": "preservation/issue-1370/wiki-originals/Coruscant_League_18_June_2022_players_at_the_tables_6.jpg",
+      "bytes": 1441270,
+      "sha1": "bc97e70bf5df6d05933a8effdd5984c94fb08ec3",
+      "sha256": "276fe884f2f3f5ccc491bc9833fb2bd04a63a0ef4641600bd5748f197153c8d8",
+      "upload_timestamp": "2026-11-28T23:12:36Z",
+      "original_version_url": "https://swccg.com/wiki/images/0/04/Coruscant_League_18_June_2022_players_at_the_tables_6.jpg",
+      "mime": "image/jpeg",
+      "width": 3024,
+      "height": 4032,
       "user": "Comlink Cursor"
     }
   ]
