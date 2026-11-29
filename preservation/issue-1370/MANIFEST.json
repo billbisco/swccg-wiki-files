@@ -3,7 +3,7 @@
   "ticket": 1370,
   "parent_epic": 139,
   "unit": "U6",
-  "created_at": "2026-11-29T00:16:45Z",
+  "created_at": "2026-11-29T00:20:25Z",
   "files": [
     {
       "title": "File:2022 Endor Grand Prix team rosters.jpg",
@@ -4605,6 +4605,84 @@
       "mime": "image/jpeg",
       "width": 3024,
       "height": 4032,
+      "user": "Comlink Cursor"
+    },
+    {
+      "title": "File:Corellia League 24 February 2024 Pittsburgh cube draft 1.jpg",
+      "path": "preservation/issue-1370/wiki-originals/Corellia_League_24_February_2024_Pittsburgh_cube_draft_1.jpg",
+      "bytes": 1647551,
+      "sha1": "65e7cf53e664d0cbcb118661bfe8c136d841a34c",
+      "sha256": "5eb86ca088c8c92a2d6984eef8e823b783fdf42c67dfff456a13fae470747d96",
+      "upload_timestamp": "2026-11-29T00:19:19Z",
+      "original_version_url": "https://swccg.com/wiki/images/c/c2/Corellia_League_24_February_2024_Pittsburgh_cube_draft_1.jpg",
+      "mime": "image/jpeg",
+      "width": 3200,
+      "height": 1801,
+      "user": "Comlink Cursor"
+    },
+    {
+      "title": "File:Corellia League 24 February 2024 Pittsburgh cube draft 2.jpg",
+      "path": "preservation/issue-1370/wiki-originals/Corellia_League_24_February_2024_Pittsburgh_cube_draft_2.jpg",
+      "bytes": 855468,
+      "sha1": "a79640a35245ce118fa24d66c22c9658904d5606",
+      "sha256": "3facf4923ffcababc4015c701a4331107fea6afb64ebebaa765bbcfbbd37749c",
+      "upload_timestamp": "2026-11-29T00:19:22Z",
+      "original_version_url": "https://swccg.com/wiki/images/0/00/Corellia_League_24_February_2024_Pittsburgh_cube_draft_2.jpg",
+      "mime": "image/jpeg",
+      "width": 2252,
+      "height": 4000,
+      "user": "Comlink Cursor"
+    },
+    {
+      "title": "File:Corellia League 24 February 2024 Pittsburgh cube draft 3.jpg",
+      "path": "preservation/issue-1370/wiki-originals/Corellia_League_24_February_2024_Pittsburgh_cube_draft_3.jpg",
+      "bytes": 1272065,
+      "sha1": "8a8d6cc280cf69b610067abf50d5610896a8e25e",
+      "sha256": "a43b92059f02672c600ef3a82b5de5cf6b8dd98399f6fcc259e488d4211df818",
+      "upload_timestamp": "2026-11-29T00:19:25Z",
+      "original_version_url": "https://swccg.com/wiki/images/6/6e/Corellia_League_24_February_2024_Pittsburgh_cube_draft_3.jpg",
+      "mime": "image/jpeg",
+      "width": 3200,
+      "height": 1801,
+      "user": "Comlink Cursor"
+    },
+    {
+      "title": "File:Corellia League 24 February 2024 Pittsburgh cube draft 4.jpg",
+      "path": "preservation/issue-1370/wiki-originals/Corellia_League_24_February_2024_Pittsburgh_cube_draft_4.jpg",
+      "bytes": 1307204,
+      "sha1": "ffc9be3a98fa51b018a493f0f59e9b85addfcc0b",
+      "sha256": "d61b58393de48c6d3c4a975fa7ad0899c0d0baba4a993c4cd432d061b5346f3e",
+      "upload_timestamp": "2026-11-29T00:19:29Z",
+      "original_version_url": "https://swccg.com/wiki/images/0/05/Corellia_League_24_February_2024_Pittsburgh_cube_draft_4.jpg",
+      "mime": "image/jpeg",
+      "width": 3200,
+      "height": 1801,
+      "user": "Comlink Cursor"
+    },
+    {
+      "title": "File:Corellia League 24 February 2024 Pittsburgh cube draft 5.jpg",
+      "path": "preservation/issue-1370/wiki-originals/Corellia_League_24_February_2024_Pittsburgh_cube_draft_5.jpg",
+      "bytes": 933179,
+      "sha1": "dfca660576f57c443d8e5399c952d0ab58c1228f",
+      "sha256": "a304434dc547556ce25705802547796c56aafcad93787676d76c1469c2623793",
+      "upload_timestamp": "2026-11-29T00:19:32Z",
+      "original_version_url": "https://swccg.com/wiki/images/d/d3/Corellia_League_24_February_2024_Pittsburgh_cube_draft_5.jpg",
+      "mime": "image/jpeg",
+      "width": 3200,
+      "height": 1801,
+      "user": "Comlink Cursor"
+    },
+    {
+      "title": "File:Corellia League 24 February 2024 Pittsburgh two players.jpg",
+      "path": "preservation/issue-1370/wiki-originals/Corellia_League_24_February_2024_Pittsburgh_two_players.jpg",
+      "bytes": 324439,
+      "sha1": "a6603e210729bc025aa03dab639bd3cbdd3519e5",
+      "sha256": "f9246519e2205bd075648b88d72835617444ae825fcfe4833b6051be8ca59461",
+      "upload_timestamp": "2026-11-29T00:19:35Z",
+      "original_version_url": "https://swccg.com/wiki/images/7/7d/Corellia_League_24_February_2024_Pittsburgh_two_players.jpg",
+      "mime": "image/jpeg",
+      "width": 2592,
+      "height": 1728,
       "user": "Comlink Cursor"
     }
   ]
