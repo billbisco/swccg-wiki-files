@@ -3,7 +3,7 @@
   "ticket": 1370,
   "parent_epic": 139,
   "unit": "U6",
-  "created_at": "2026-11-29T00:00:12Z",
+  "created_at": "2026-11-29T00:05:23Z",
   "files": [
     {
       "title": "File:2022 Endor Grand Prix team rosters.jpg",
@@ -4319,6 +4319,71 @@
       "mime": "image/jpeg",
       "width": 3200,
       "height": 1800,
+      "user": "Comlink Cursor"
+    },
+    {
+      "title": "File:Corellia League 9 September 2023 Pittsburgh game store 1.jpg",
+      "path": "preservation/issue-1370/wiki-originals/Corellia_League_9_September_2023_Pittsburgh_game_store_1.jpg",
+      "bytes": 734258,
+      "sha1": "603d99d815c1a3b651d261d66ad38856e9e3159a",
+      "sha256": "c3de163fc97e8d74fdb5e8b4ea498d4a7a165452bd22696e964cd796fef60a94",
+      "upload_timestamp": "2026-11-29T00:04:23Z",
+      "original_version_url": "https://swccg.com/wiki/images/a/a0/Corellia_League_9_September_2023_Pittsburgh_game_store_1.jpg",
+      "mime": "image/jpeg",
+      "width": 2252,
+      "height": 4000,
+      "user": "Comlink Cursor"
+    },
+    {
+      "title": "File:Corellia League 9 September 2023 Pittsburgh game store 2.jpg",
+      "path": "preservation/issue-1370/wiki-originals/Corellia_League_9_September_2023_Pittsburgh_game_store_2.jpg",
+      "bytes": 769578,
+      "sha1": "86a8fa3bc226524301a0caaedbf636c9f8a2b2da",
+      "sha256": "e75f271db28a05948e77af38038ab4d0d6fe4241bd7b8e0d4b01c711104a0b02",
+      "upload_timestamp": "2026-11-29T00:04:26Z",
+      "original_version_url": "https://swccg.com/wiki/images/5/5b/Corellia_League_9_September_2023_Pittsburgh_game_store_2.jpg",
+      "mime": "image/jpeg",
+      "width": 2252,
+      "height": 4000,
+      "user": "Comlink Cursor"
+    },
+    {
+      "title": "File:Corellia League 9 September 2023 Pittsburgh game store 3.jpg",
+      "path": "preservation/issue-1370/wiki-originals/Corellia_League_9_September_2023_Pittsburgh_game_store_3.jpg",
+      "bytes": 970111,
+      "sha1": "d2efaa9b5aa4b56b41e16bdec602aaceb455a9d1",
+      "sha256": "bab7b8d29e5fe1ad5f74c7bff4142ef56ae65608c19160fdff43701a9ba75bcf",
+      "upload_timestamp": "2026-11-29T00:04:29Z",
+      "original_version_url": "https://swccg.com/wiki/images/b/b5/Corellia_League_9_September_2023_Pittsburgh_game_store_3.jpg",
+      "mime": "image/jpeg",
+      "width": 2252,
+      "height": 4000,
+      "user": "Comlink Cursor"
+    },
+    {
+      "title": "File:Corellia League 9 September 2023 Pittsburgh game store 4.jpg",
+      "path": "preservation/issue-1370/wiki-originals/Corellia_League_9_September_2023_Pittsburgh_game_store_4.jpg",
+      "bytes": 750965,
+      "sha1": "27a6960202aea3a2b4149065a8c5b4bae5396d80",
+      "sha256": "24472ed8f1ffaf27a71feefb96540c0985186e6346dc9cb2d274b06bf01eb3b7",
+      "upload_timestamp": "2026-11-29T00:04:32Z",
+      "original_version_url": "https://swccg.com/wiki/images/5/58/Corellia_League_9_September_2023_Pittsburgh_game_store_4.jpg",
+      "mime": "image/jpeg",
+      "width": 2252,
+      "height": 4000,
+      "user": "Comlink Cursor"
+    },
+    {
+      "title": "File:Corellia League 9 September 2023 Pittsburgh game store 5.jpg",
+      "path": "preservation/issue-1370/wiki-originals/Corellia_League_9_September_2023_Pittsburgh_game_store_5.jpg",
+      "bytes": 864598,
+      "sha1": "f1a7ee57444d759dcaa72ae0b25774ca8c7b524f",
+      "sha256": "1cddfd16f85338b248dfee1d4dae1dc429d81d023ee78a8b3c2b96e3e70188b9",
+      "upload_timestamp": "2026-11-29T00:04:35Z",
+      "original_version_url": "https://swccg.com/wiki/images/2/2d/Corellia_League_9_September_2023_Pittsburgh_game_store_5.jpg",
+      "mime": "image/jpeg",
+      "width": 2252,
+      "height": 4000,
       "user": "Comlink Cursor"
     }
   ]
