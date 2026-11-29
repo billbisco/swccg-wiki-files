@@ -3,7 +3,7 @@
   "ticket": 1370,
   "parent_epic": 139,
   "unit": "U6",
-  "created_at": "2026-11-29T03:24:41Z",
+  "created_at": "2026-11-29T03:37:05Z",
   "files": [
     {
       "title": "File:2022 Endor Grand Prix team rosters.jpg",
@@ -7712,6 +7712,84 @@
       "mime": "image/jpeg",
       "width": 3200,
       "height": 2400,
+      "user": "Comlink Cursor"
+    },
+    {
+      "title": "File:2002 Origins Open Star Wars final with Gemme, Twigg, Hunter and Desai.jpg",
+      "path": "preservation/issue-1370/wiki-originals/2002_Origins_Open_Star_Wars_final_with_Gemme,_Twigg,_Hunter_and_Desai.jpg",
+      "bytes": 312384,
+      "sha1": "669ccee2b9c6942ef6853edd6c5e272c0c025ab9",
+      "sha256": "21107e30b3b1ebdab0969bf1858d4c1286c95580b90db59162e90a7b7160d255",
+      "upload_timestamp": "2026-11-29T03:34:38Z",
+      "original_version_url": "https://swccg.com/wiki/images/b/b2/2002_Origins_Open_Star_Wars_final_with_Gemme%2C_Twigg%2C_Hunter_and_Desai.jpg",
+      "mime": "image/jpeg",
+      "width": 1280,
+      "height": 960,
+      "user": "Comlink Cursor"
+    },
+    {
+      "title": "File:2002 Origins Open Matt Berta, Mike Gemme and Justin Desai selfie.jpg",
+      "path": "preservation/issue-1370/wiki-originals/2002_Origins_Open_Matt_Berta,_Mike_Gemme_and_Justin_Desai_selfie.jpg",
+      "bytes": 324581,
+      "sha1": "1a74d1ad3acea881e6fa22462124fce2b3760f2b",
+      "sha256": "06be8723320312502a0c065406e721bd765b531a4ded74975696dffcd074dac4",
+      "upload_timestamp": "2026-11-29T03:34:41Z",
+      "original_version_url": "https://swccg.com/wiki/images/2/2b/2002_Origins_Open_Matt_Berta%2C_Mike_Gemme_and_Justin_Desai_selfie.jpg",
+      "mime": "image/jpeg",
+      "width": 1280,
+      "height": 960,
+      "user": "Comlink Cursor"
+    },
+    {
+      "title": "File:2002 Origins Open hall with Myriam and Dom.jpg",
+      "path": "preservation/issue-1370/wiki-originals/2002_Origins_Open_hall_with_Myriam_and_Dom.jpg",
+      "bytes": 97346,
+      "sha1": "045882178ef7563d1b39cdeb91fa428d30dac164",
+      "sha256": "fcc07d20893aa6346b43d39191b4dec701e39da990da3e89dce4910c3aa600e2",
+      "upload_timestamp": "2026-11-29T03:34:44Z",
+      "original_version_url": "https://swccg.com/wiki/images/2/22/2002_Origins_Open_hall_with_Myriam_and_Dom.jpg",
+      "mime": "image/jpeg",
+      "width": 640,
+      "height": 480,
+      "user": "Comlink Cursor"
+    },
+    {
+      "title": "File:2002 Origins Open McClure and Hayes Hunter with a borrowed phone.jpg",
+      "path": "preservation/issue-1370/wiki-originals/2002_Origins_Open_McClure_and_Hayes_Hunter_with_a_borrowed_phone.jpg",
+      "bytes": 384689,
+      "sha1": "fff05e6507c955629f599d65e7de4c218e1f561a",
+      "sha256": "077282a8e192d3ca3f676971db6d35f538790901b64392cc2b3e843ad1ffd9e2",
+      "upload_timestamp": "2026-11-29T03:34:47Z",
+      "original_version_url": "https://swccg.com/wiki/images/d/d7/2002_Origins_Open_McClure_and_Hayes_Hunter_with_a_borrowed_phone.jpg",
+      "mime": "image/jpeg",
+      "width": 960,
+      "height": 1280,
+      "user": "Comlink Cursor"
+    },
+    {
+      "title": "File:2021 Outrider Cup Euro Dark Side vs USA Light Side board.jpg",
+      "path": "preservation/issue-1370/wiki-originals/2021_Outrider_Cup_Euro_Dark_Side_vs_USA_Light_Side_board.jpg",
+      "bytes": 138212,
+      "sha1": "ce1b047e7ee8f02f62c2aebd6bce1bd2a7665d4b",
+      "sha256": "193e6238203f75c11f782d60670e5dee4d19702f12b8f17caae63a808b56c574",
+      "upload_timestamp": "2026-11-29T03:34:50Z",
+      "original_version_url": "https://swccg.com/wiki/images/6/62/2021_Outrider_Cup_Euro_Dark_Side_vs_USA_Light_Side_board.jpg",
+      "mime": "image/jpeg",
+      "width": 750,
+      "height": 500,
+      "user": "Comlink Cursor"
+    },
+    {
+      "title": "File:2021 Outrider Cup USA Dark Side vs Euro Light Side board.jpg",
+      "path": "preservation/issue-1370/wiki-originals/2021_Outrider_Cup_USA_Dark_Side_vs_Euro_Light_Side_board.jpg",
+      "bytes": 137053,
+      "sha1": "432a88c48d4abb0c2a7e3b7fa67745e81441a371",
+      "sha256": "5a793faafbf6d25640fda47ba3da9fa2073070f21e17c239d50fb3990c05b819",
+      "upload_timestamp": "2026-11-29T03:34:52Z",
+      "original_version_url": "https://swccg.com/wiki/images/9/92/2021_Outrider_Cup_USA_Dark_Side_vs_Euro_Light_Side_board.jpg",
+      "mime": "image/jpeg",
+      "width": 750,
+      "height": 500,
       "user": "Comlink Cursor"
     }
   ]
