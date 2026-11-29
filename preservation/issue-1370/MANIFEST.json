@@ -3,7 +3,7 @@
   "ticket": 1370,
   "parent_epic": 139,
   "unit": "U6",
-  "created_at": "2026-11-29T00:20:25Z",
+  "created_at": "2026-11-29T00:25:01Z",
   "files": [
     {
       "title": "File:2022 Endor Grand Prix team rosters.jpg",
@@ -4683,6 +4683,58 @@
       "mime": "image/jpeg",
       "width": 2592,
       "height": 1728,
+      "user": "Comlink Cursor"
+    },
+    {
+      "title": "File:2024 Eclipse Major group in matching hoodies 5.jpg",
+      "path": "preservation/issue-1370/wiki-originals/2024_Eclipse_Major_group_in_matching_hoodies_5.jpg",
+      "bytes": 1474130,
+      "sha1": "a853f8cb2e76fbb3b42620b91485843981f64fac",
+      "sha256": "6087968bbcad9242f09e2277aba456f744043a3f266fb05ff2016d87c83f0751",
+      "upload_timestamp": "2026-11-29T00:23:55Z",
+      "original_version_url": "https://swccg.com/wiki/images/d/d7/2024_Eclipse_Major_group_in_matching_hoodies_5.jpg",
+      "mime": "image/jpeg",
+      "width": 3200,
+      "height": 1801,
+      "user": "Comlink Cursor"
+    },
+    {
+      "title": "File:2024 Eclipse Major group in matching hoodies 6.jpg",
+      "path": "preservation/issue-1370/wiki-originals/2024_Eclipse_Major_group_in_matching_hoodies_6.jpg",
+      "bytes": 366026,
+      "sha1": "367f83423430eb6f03cb4819155892380edd8d77",
+      "sha256": "11fb856ecf200caa3c8f8f465872dbee6d99b31b2acca741932d9e842f4affcb",
+      "upload_timestamp": "2026-11-29T00:23:58Z",
+      "original_version_url": "https://swccg.com/wiki/images/4/46/2024_Eclipse_Major_group_in_matching_hoodies_6.jpg",
+      "mime": "image/jpeg",
+      "width": 1600,
+      "height": 1200,
+      "user": "Comlink Cursor"
+    },
+    {
+      "title": "File:2024 Eclipse Major group in matching hoodies 7.jpg",
+      "path": "preservation/issue-1370/wiki-originals/2024_Eclipse_Major_group_in_matching_hoodies_7.jpg",
+      "bytes": 377738,
+      "sha1": "dc78f1e55e0b1d7e28efc00099cd302888bf7b94",
+      "sha256": "557c9e1b914d4f57e6a541daf8bb6499cfbc974bfa6d76d869770a279e87baa8",
+      "upload_timestamp": "2026-11-29T00:24:02Z",
+      "original_version_url": "https://swccg.com/wiki/images/5/54/2024_Eclipse_Major_group_in_matching_hoodies_7.jpg",
+      "mime": "image/jpeg",
+      "width": 1600,
+      "height": 1200,
+      "user": "Comlink Cursor"
+    },
+    {
+      "title": "File:2024 Corellia League 20 April 2024 Pittsburgh cube selfie.jpg",
+      "path": "preservation/issue-1370/wiki-originals/2024_Corellia_League_20_April_2024_Pittsburgh_cube_selfie.jpg",
+      "bytes": 1172920,
+      "sha1": "efaba74ab9717eb55fe5e9d257698cf4028bca68",
+      "sha256": "e07faf69adba83ebbe82828a7f752b060d1f2c0a1a9ded176eeeb80290412cb5",
+      "upload_timestamp": "2026-11-29T00:24:05Z",
+      "original_version_url": "https://swccg.com/wiki/images/0/02/2024_Corellia_League_20_April_2024_Pittsburgh_cube_selfie.jpg",
+      "mime": "image/jpeg",
+      "width": 3000,
+      "height": 4000,
       "user": "Comlink Cursor"
     }
   ]
