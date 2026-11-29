@@ -3,7 +3,7 @@
   "ticket": 1370,
   "parent_epic": 139,
   "unit": "U6",
-  "created_at": "2026-11-28T23:56:15Z",
+  "created_at": "2026-11-29T00:00:12Z",
   "files": [
     {
       "title": "File:2022 Endor Grand Prix team rosters.jpg",
@@ -4267,6 +4267,58 @@
       "mime": "image/jpeg",
       "width": 3200,
       "height": 2400,
+      "user": "Comlink Cursor"
+    },
+    {
+      "title": "File:2023 World Championship group at a round table 13 August.jpg",
+      "path": "preservation/issue-1370/wiki-originals/2023_World_Championship_group_at_a_round_table_13_August.jpg",
+      "bytes": 937850,
+      "sha1": "9e73da061b0d5c9baa61599df40e12321557a448",
+      "sha256": "657b8c449f01d7f3c1e02af9e1137780f86169d5b78e5f85ab6e162dd0437f4b",
+      "upload_timestamp": "2026-11-28T23:58:57Z",
+      "original_version_url": "https://swccg.com/wiki/images/6/6f/2023_World_Championship_group_at_a_round_table_13_August.jpg",
+      "mime": "image/jpeg",
+      "width": 3200,
+      "height": 1800,
+      "user": "Comlink Cursor"
+    },
+    {
+      "title": "File:2023 World Championship players at a black table 11 August.jpg",
+      "path": "preservation/issue-1370/wiki-originals/2023_World_Championship_players_at_a_black_table_11_August.jpg",
+      "bytes": 1144196,
+      "sha1": "47111d921be8aa77e66df4032e88961924203cd9",
+      "sha256": "ee86d022666d7ae1c69f108430076877c973135776945dc661df5e8895a77879",
+      "upload_timestamp": "2026-11-28T23:59:00Z",
+      "original_version_url": "https://swccg.com/wiki/images/f/fe/2023_World_Championship_players_at_a_black_table_11_August.jpg",
+      "mime": "image/jpeg",
+      "width": 3200,
+      "height": 1800,
+      "user": "Comlink Cursor"
+    },
+    {
+      "title": "File:2023 World Championship games in the hall 11 August.jpg",
+      "path": "preservation/issue-1370/wiki-originals/2023_World_Championship_games_in_the_hall_11_August.jpg",
+      "bytes": 1177485,
+      "sha1": "3188149bca0bce5e8676caf7400bbe755c77f517",
+      "sha256": "09384b43ec98ccb8e62852716a2a7c10bcb4708f56e663ae2ef2f4e5de93d4cf",
+      "upload_timestamp": "2026-11-28T23:59:03Z",
+      "original_version_url": "https://swccg.com/wiki/images/7/75/2023_World_Championship_games_in_the_hall_11_August.jpg",
+      "mime": "image/jpeg",
+      "width": 3200,
+      "height": 1800,
+      "user": "Comlink Cursor"
+    },
+    {
+      "title": "File:2023 World Championship hall tables 11 August.jpg",
+      "path": "preservation/issue-1370/wiki-originals/2023_World_Championship_hall_tables_11_August.jpg",
+      "bytes": 987481,
+      "sha1": "406203216d4de7aedfa0cc7d4ace088ae144bb83",
+      "sha256": "4ea7afde584413c39ad128a62aa883e3cf48b88fc464a77a59c9c55409e96ce9",
+      "upload_timestamp": "2026-11-28T23:59:06Z",
+      "original_version_url": "https://swccg.com/wiki/images/5/5d/2023_World_Championship_hall_tables_11_August.jpg",
+      "mime": "image/jpeg",
+      "width": 3200,
+      "height": 1800,
       "user": "Comlink Cursor"
     }
   ]
