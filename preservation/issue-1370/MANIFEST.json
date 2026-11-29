@@ -3,7 +3,7 @@
   "ticket": 1370,
   "parent_epic": 139,
   "unit": "U6",
-  "created_at": "2026-11-29T03:37:05Z",
+  "created_at": "2026-11-29T03:42:40Z",
   "files": [
     {
       "title": "File:2022 Endor Grand Prix team rosters.jpg",
@@ -7790,6 +7790,19 @@
       "mime": "image/jpeg",
       "width": 750,
       "height": 500,
+      "user": "Comlink Cursor"
+    },
+    {
+      "title": "File:2025 U.S. National Championship Trash Compactor group photograph.jpg",
+      "path": "preservation/issue-1370/wiki-originals/2025_U.S._National_Championship_Trash_Compactor_group_photograph.jpg",
+      "bytes": 704661,
+      "sha1": "0f71c6f9292f9c75ac2188cd56b73e87c86876d3",
+      "sha256": "f80f506f76376fb5d8c19ca69af188a985aaf2d1d9693a00d5c5806259bd36c0",
+      "upload_timestamp": "2026-11-29T03:41:59Z",
+      "original_version_url": "https://swccg.com/wiki/images/8/8d/2025_U.S._National_Championship_Trash_Compactor_group_photograph.jpg",
+      "mime": "image/jpeg",
+      "width": 2381,
+      "height": 1791,
       "user": "Comlink Cursor"
     }
   ]
