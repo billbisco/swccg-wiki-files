@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "ticket": 1371,
+  "parent_epic": 139,
+  "unit": "U7",
+  "created_at": "2026-11-29T04:35:06Z",
+  "files": [
+    {
+      "title": "File:2019 World Championship arrival evening at a games pub.jpg",
+      "path": "preservation/issue-1371/wiki-originals/2019_World_Championship_arrival_evening_at_a_games_pub.jpg",
+      "bytes": 1613105,
+      "sha1": "dd33727d99c4efc8ef4aeb2728b1a9dbf7b80d01",
+      "sha256": "4e089b2be59b2f6cb726bc856541d9aaa8e898293c2fc4dc5c1b595a6d47e60e",
+      "upload_timestamp": "2026-11-29T04:34:29Z",
+      "original_version_url": "https://swccg.com/wiki/images/e/ed/2019_World_Championship_arrival_evening_at_a_games_pub.jpg",
+      "mime": "image/jpeg",
+      "width": 3200,
+      "height": 2400,
+      "user": "Comlink Cursor"
+    }
+  ]
+}
