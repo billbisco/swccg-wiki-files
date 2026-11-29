@@ -2,7 +2,7 @@
  "ticket": "swccg-guild/work#1366",
  "parent_epic": "swccg-guild/work#139",
  "unit": "U2",
- "wiki_originals_count": 33,
+ "wiki_originals_count": 34,
  "slack_unscaled_count": 10,
  "wiki_originals": [
   {
@@ -301,6 +301,15 @@
    "sha256": "78e740eb4c87f27c3c0d7084ab814f170773197f149643dfdf57886c6701feb4",
    "sha1": "6fd032b7ebb92d2903ccf59597d3e999fc207173",
    "repo_path": "preservation/issue-1366/wiki-originals/2026_World_Championship_novelty_card_I_Cant_Believe_Hes_Gone.jpg"
+  },
+  {
+   "title": "File:2020 World Championship Day 2 play station.jpg",
+   "url": "https://swccg.com/wiki/images/f/f7/2020_World_Championship_Day_2_play_station.jpg",
+   "timestamp": "2026-11-29T23:18:43Z",
+   "bytes": 665618,
+   "sha256": "df322cd4dbe3d22ac1a254aebe085141bd49bdd82f7352be91c1e7bbc172e204",
+   "sha1": "b5036ec7640e03c92e12eba5d3cb846c48e517d5",
+   "repo_path": "preservation/issue-1366/wiki-originals/2020_World_Championship_Day_2_play_station.jpg"
   }
  ],
  "slack_unscaled": [
