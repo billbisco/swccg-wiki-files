@@ -2,7 +2,7 @@
  "ticket": "swccg-guild/work#1366",
  "parent_epic": "swccg-guild/work#139",
  "unit": "U2",
- "wiki_originals_count": 34,
+ "wiki_originals_count": 35,
  "slack_unscaled_count": 10,
  "wiki_originals": [
   {
@@ -310,6 +310,15 @@
    "sha256": "df322cd4dbe3d22ac1a254aebe085141bd49bdd82f7352be91c1e7bbc172e204",
    "sha1": "b5036ec7640e03c92e12eba5d3cb846c48e517d5",
    "repo_path": "preservation/issue-1366/wiki-originals/2020_World_Championship_Day_2_play_station.jpg"
+  },
+  {
+   "title": "File:2024 World Championship venue bar table.jpg",
+   "url": "https://swccg.com/wiki/images/a/aa/2024_World_Championship_venue_bar_table.jpg",
+   "timestamp": "2026-11-29T23:33:40Z",
+   "bytes": 487089,
+   "sha256": "96e180fcdf98f517c9a5469da964372ec12d15714cad2695669495ed54932014",
+   "sha1": "715d020f52cf96bec4fccdab3ee5a938e9ac7040",
+   "repo_path": "preservation/issue-1366/wiki-originals/2024_World_Championship_venue_bar_table.jpg"
   }
  ],
  "slack_unscaled": [
