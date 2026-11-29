@@ -3,7 +3,7 @@
   "ticket": 1370,
   "parent_epic": 139,
   "unit": "U6",
-  "created_at": "2026-11-29T02:23:17Z",
+  "created_at": "2026-11-29T02:49:43Z",
   "files": [
     {
       "title": "File:2022 Endor Grand Prix team rosters.jpg",
@@ -7062,6 +7062,32 @@
       "mime": "image/jpeg",
       "width": 3200,
       "height": 1800,
+      "user": "Comlink Cursor"
+    },
+    {
+      "title": "File:2024 Supreme Southern Showdown Round 2 Scott Lingrell vs Ryan Sersen stream still.jpg",
+      "path": "preservation/issue-1370/wiki-originals/2024_Supreme_Southern_Showdown_Round_2_Scott_Lingrell_vs_Ryan_Sersen_stream_still.jpg",
+      "bytes": 99193,
+      "sha1": "0b8612f84bec6f7e851bf344ecdf0d7182b298c8",
+      "sha256": "5d1d0be4df1c0086e8233f1c39877b0c3dae3b295236b2cc9ef23862c9c117af",
+      "upload_timestamp": "2026-11-29T02:44:52Z",
+      "original_version_url": "https://swccg.com/wiki/images/f/f0/2024_Supreme_Southern_Showdown_Round_2_Scott_Lingrell_vs_Ryan_Sersen_stream_still.jpg",
+      "mime": "image/jpeg",
+      "width": 625,
+      "height": 676,
+      "user": "Comlink Cursor"
+    },
+    {
+      "title": "File:2016 World Championship signed Players Committee banner.jpg",
+      "path": "preservation/issue-1370/wiki-originals/2016_World_Championship_signed_Players_Committee_banner.jpg",
+      "bytes": 1248772,
+      "sha1": "e5d7bde213bd167ac5071270eb9f4e73f106501a",
+      "sha256": "d0fedd762bb0c51469cb3c934893199f21d3baa9069f87f8cba104aeeb106e01",
+      "upload_timestamp": "2026-11-29T02:49:24Z",
+      "original_version_url": "https://swccg.com/wiki/images/5/53/2016_World_Championship_signed_Players_Committee_banner.jpg",
+      "mime": "image/jpeg",
+      "width": 3200,
+      "height": 2159,
       "user": "Comlink Cursor"
     }
   ]
