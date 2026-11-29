@@ -3,7 +3,7 @@
   "ticket": 1370,
   "parent_epic": 139,
   "unit": "U6",
-  "created_at": "2026-11-29T01:41:34Z",
+  "created_at": "2026-11-29T01:41:50Z",
   "files": [
     {
       "title": "File:2022 Endor Grand Prix team rosters.jpg",
@@ -6542,6 +6542,71 @@
       "mime": "image/jpeg",
       "width": 3200,
       "height": 2400,
+      "user": "Comlink Cursor"
+    },
+    {
+      "title": "File:2025 U.S. National Championship hall Day 1 1.jpg",
+      "path": "preservation/issue-1370/wiki-originals/2025_U.S._National_Championship_hall_Day_1_1.jpg",
+      "bytes": 1632279,
+      "sha1": "4dc0833570bfbeca752242c5fc9778700a16960f",
+      "sha256": "bc5a8ae09c1dd34661f10cfe6b7be382c6caa6b5e3711c69ea3e5bd2b2692c1d",
+      "upload_timestamp": "2026-11-29T01:40:13Z",
+      "original_version_url": "https://swccg.com/wiki/images/f/f2/2025_U.S._National_Championship_hall_Day_1_1.jpg",
+      "mime": "image/jpeg",
+      "width": 3200,
+      "height": 2400,
+      "user": "Comlink Cursor"
+    },
+    {
+      "title": "File:2025 U.S. National Championship hall Day 1 2.jpg",
+      "path": "preservation/issue-1370/wiki-originals/2025_U.S._National_Championship_hall_Day_1_2.jpg",
+      "bytes": 1576849,
+      "sha1": "f5d4af67878e371fc4b3b51d33a4eda61ddfcf7c",
+      "sha256": "8268c421090b0ed98941174eb45e0a0b397f375d5f3552c31bc6c3d6ed2c41ca",
+      "upload_timestamp": "2026-11-29T01:40:16Z",
+      "original_version_url": "https://swccg.com/wiki/images/8/83/2025_U.S._National_Championship_hall_Day_1_2.jpg",
+      "mime": "image/jpeg",
+      "width": 3200,
+      "height": 2400,
+      "user": "Comlink Cursor"
+    },
+    {
+      "title": "File:2025 U.S. National Championship selfie of four.jpg",
+      "path": "preservation/issue-1370/wiki-originals/2025_U.S._National_Championship_selfie_of_four.jpg",
+      "bytes": 1433504,
+      "sha1": "45c4da2d0533f80e7ea9ed78b894555d471f6184",
+      "sha256": "295913872acf22fc68fccceba5c81273e640a27f379fa43f32b72aa94a179e92",
+      "upload_timestamp": "2026-11-29T01:40:19Z",
+      "original_version_url": "https://swccg.com/wiki/images/8/80/2025_U.S._National_Championship_selfie_of_four.jpg",
+      "mime": "image/jpeg",
+      "width": 3200,
+      "height": 2400,
+      "user": "Comlink Cursor"
+    },
+    {
+      "title": "File:2025 U.S. National Championship Day 2 game.jpg",
+      "path": "preservation/issue-1370/wiki-originals/2025_U.S._National_Championship_Day_2_game.jpg",
+      "bytes": 1753899,
+      "sha1": "4820252238683f0162581eb8629470feaa099e80",
+      "sha256": "d9423fd9167ab4ae883a0219f54306637d636a3c3de1c9fe60f8c3aeda262918",
+      "upload_timestamp": "2026-11-29T01:40:23Z",
+      "original_version_url": "https://swccg.com/wiki/images/8/8c/2025_U.S._National_Championship_Day_2_game.jpg",
+      "mime": "image/jpeg",
+      "width": 3200,
+      "height": 2400,
+      "user": "Comlink Cursor"
+    },
+    {
+      "title": "File:2025 U.S. National Championship player in a yellow T-shirt.jpg",
+      "path": "preservation/issue-1370/wiki-originals/2025_U.S._National_Championship_player_in_a_yellow_T-shirt.jpg",
+      "bytes": 1848138,
+      "sha1": "53c2e75784540844dd9ebe60af6598c1d531b025",
+      "sha256": "ce3161d8541b455de61703bb0c0ed5933469d980647db1754c8068a99670fde0",
+      "upload_timestamp": "2026-11-29T01:40:27Z",
+      "original_version_url": "https://swccg.com/wiki/images/d/d0/2025_U.S._National_Championship_player_in_a_yellow_T-shirt.jpg",
+      "mime": "image/jpeg",
+      "width": 3200,
+      "height": 4266,
       "user": "Comlink Cursor"
     }
   ]
