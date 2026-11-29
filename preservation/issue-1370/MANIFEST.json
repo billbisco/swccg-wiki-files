@@ -3,7 +3,7 @@
   "ticket": 1370,
   "parent_epic": 139,
   "unit": "U6",
-  "created_at": "2026-11-29T01:18:11Z",
+  "created_at": "2026-11-29T01:28:40Z",
   "files": [
     {
       "title": "File:2022 Endor Grand Prix team rosters.jpg",
@@ -6308,6 +6308,19 @@
       "mime": "image/jpeg",
       "width": 3200,
       "height": 1800,
+      "user": "Comlink Cursor"
+    },
+    {
+      "title": "File:Corellia League 18 February 2023 Pittsburgh draft group.jpg",
+      "path": "preservation/issue-1370/wiki-originals/Corellia_League_18_February_2023_Pittsburgh_draft_group.jpg",
+      "bytes": 1118444,
+      "sha1": "3798357ef4c664a3aa78a03792425ebf0d362e71",
+      "sha256": "bada15eec48cb20c0a37c91c280a650b1e86aed449a73b349421fc383b6a4133",
+      "upload_timestamp": "2026-11-29T01:27:26Z",
+      "original_version_url": "https://swccg.com/wiki/images/d/d6/Corellia_League_18_February_2023_Pittsburgh_draft_group.jpg",
+      "mime": "image/jpeg",
+      "width": 3200,
+      "height": 2400,
       "user": "Comlink Cursor"
     }
   ]
