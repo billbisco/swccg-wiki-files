@@ -3,7 +3,7 @@
   "ticket": 1370,
   "parent_epic": 139,
   "unit": "U6",
-  "created_at": "2026-11-29T00:25:01Z",
+  "created_at": "2026-11-29T00:27:56Z",
   "files": [
     {
       "title": "File:2022 Endor Grand Prix team rosters.jpg",
@@ -4735,6 +4735,19 @@
       "mime": "image/jpeg",
       "width": 3000,
       "height": 4000,
+      "user": "Comlink Cursor"
+    },
+    {
+      "title": "File:2024 North American Continental Championship hall 10 August.jpg",
+      "path": "preservation/issue-1370/wiki-originals/2024_North_American_Continental_Championship_hall_10_August.jpg",
+      "bytes": 1557451,
+      "sha1": "cf62e26533301509fe49a9aa7fc14b9cec99379b",
+      "sha256": "2160e0d85bd8d611fe89262076f43d9f5aa2f83cc550acdd57bffffc3e9962ec",
+      "upload_timestamp": "2026-11-29T00:27:21Z",
+      "original_version_url": "https://swccg.com/wiki/images/0/07/2024_North_American_Continental_Championship_hall_10_August.jpg",
+      "mime": "image/jpeg",
+      "width": 3200,
+      "height": 1803,
       "user": "Comlink Cursor"
     }
   ]
