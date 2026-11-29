@@ -3,7 +3,7 @@
   "ticket": 1371,
   "parent_epic": 139,
   "unit": "U7",
-  "created_at": "2026-11-29T04:35:06Z",
+  "created_at": "2026-11-29T06:27:23Z",
   "files": [
     {
       "title": "File:2019 World Championship arrival evening at a games pub.jpg",
@@ -16,6 +16,19 @@
       "mime": "image/jpeg",
       "width": 3200,
       "height": 2400,
+      "user": "Comlink Cursor"
+    },
+    {
+      "title": "File:2007 Pennsylvania State Championship champion binder.jpg",
+      "path": "preservation/issue-1371/wiki-originals/2007_Pennsylvania_State_Championship_champion_binder.jpg",
+      "bytes": 1225968,
+      "sha1": "aad3f023775347e351b9a6cd6bffe0630d7f0c47",
+      "sha256": "4b02c9d2f9e2a324b77a9dc8417f2eb0a8bee640eff4dba72958cf42cf7a1e01",
+      "upload_timestamp": "2026-11-29T06:26:51Z",
+      "original_version_url": "https://swccg.com/wiki/images/8/87/2007_Pennsylvania_State_Championship_champion_binder.jpg",
+      "mime": "image/jpeg",
+      "width": 3024,
+      "height": 4032,
       "user": "Comlink Cursor"
     }
   ]
