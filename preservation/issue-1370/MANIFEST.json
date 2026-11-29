@@ -3,7 +3,7 @@
   "ticket": 1370,
   "parent_epic": 139,
   "unit": "U6",
-  "created_at": "2026-11-29T01:41:50Z",
+  "created_at": "2026-11-29T01:42:03Z",
   "files": [
     {
       "title": "File:2022 Endor Grand Prix team rosters.jpg",
@@ -6607,6 +6607,32 @@
       "mime": "image/jpeg",
       "width": 3200,
       "height": 4266,
+      "user": "Comlink Cursor"
+    },
+    {
+      "title": "File:2025 Illinois State Championship Brian Fred selfie at the tables.jpg",
+      "path": "preservation/issue-1370/wiki-originals/2025_Illinois_State_Championship_Brian_Fred_selfie_at_the_tables.jpg",
+      "bytes": 1112512,
+      "sha1": "54c87785fbdb39e492f4623d008f622de3a16358",
+      "sha256": "8b0b630acdb517c0672db9546ffebfb7c03af402866c8c3e087491d5365fcade",
+      "upload_timestamp": "2026-11-29T01:31:08Z",
+      "original_version_url": "https://swccg.com/wiki/images/e/ee/2025_Illinois_State_Championship_Brian_Fred_selfie_at_the_tables.jpg",
+      "mime": "image/jpeg",
+      "width": 2316,
+      "height": 3088,
+      "user": "Comlink Cursor"
+    },
+    {
+      "title": "File:2025 Oregon State Championship basement tables.jpg",
+      "path": "preservation/issue-1370/wiki-originals/2025_Oregon_State_Championship_basement_tables.jpg",
+      "bytes": 1731852,
+      "sha1": "57dd9ecdd5aaf0f73affe023f277182abb21dc77",
+      "sha256": "ffb3402c3735396d1131b5f5a9b0a25416017a9d36a3c3806fe42d8e104cf17e",
+      "upload_timestamp": "2026-11-29T01:31:12Z",
+      "original_version_url": "https://swccg.com/wiki/images/f/ff/2025_Oregon_State_Championship_basement_tables.jpg",
+      "mime": "image/jpeg",
+      "width": 3200,
+      "height": 2400,
       "user": "Comlink Cursor"
     }
   ]
