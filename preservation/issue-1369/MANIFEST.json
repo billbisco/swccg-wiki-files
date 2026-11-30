@@ -2,7 +2,7 @@
   "ticket": "swccg-guild/work#1369",
   "parent_epic": "swccg-guild/work#139",
   "unit": "U5",
-  "wiki_originals_count": 239,
+  "wiki_originals_count": 248,
   "wiki_originals": [
     {
       "title": "File:2023 Endor Grand Prix Friday Palpatine sealed boxes.jpg",
@@ -2156,7 +2156,97 @@
       "sha1": "8d44f7ffb0ef32f5592879fa952dcf44fab55db8",
       "repo_path": "preservation/issue-1369/wiki-originals/2025_Naboo_Regionals_evening_gathering.jpg",
       "note": "Public version, 29 Nov 2026 (America/Puerto_Rico): Slack original (F092AKPCN22, 4284x5712, 2134188 bytes) resized to 3000x4000 to fit the 2 MB upload limit."
+    },
+    {
+      "title": "File:2025 Beezer Bowl attendees seated 11 July.jpg",
+      "url": "https://swccg.com/wiki/images/e/eb/2025_Beezer_Bowl_attendees_seated_11_July.jpg",
+      "timestamp": "2026-11-30T02:13:58Z",
+      "bytes": 531041,
+      "sha256": "73a104aed2e269c08c213ccb73f695ec0d590ef9887a9d83df846291d2f8280c",
+      "sha1": "8cc5db39ffa3fe1e016e35e1a07f3c74ebbbad19",
+      "repo_path": "preservation/issue-1369/wiki-originals/2025_Beezer_Bowl_attendees_seated_11_July.jpg",
+      "note": "Public version, 29 Nov 2026 (America/Puerto_Rico): dested unique 2025 Beezer Bowl still from Slack #beezer-bowl-2025."
+    },
+    {
+      "title": "File:2025 Beezer Bowl two players afternoon 11 July.jpg",
+      "url": "https://swccg.com/wiki/images/6/6b/2025_Beezer_Bowl_two_players_afternoon_11_July.jpg",
+      "timestamp": "2026-11-30T02:14:00Z",
+      "bytes": 667571,
+      "sha256": "456e5f4b5f135a4d973aab05839b1e3e6863706db8aaff419656151785fa8a53",
+      "sha1": "0837324037ae2ed8f5a8459e67a35dd4307b403f",
+      "repo_path": "preservation/issue-1369/wiki-originals/2025_Beezer_Bowl_two_players_afternoon_11_July.jpg",
+      "note": "Public version, 29 Nov 2026 (America/Puerto_Rico): dested unique 2025 Beezer Bowl still from Slack #beezer-bowl-2025."
+    },
+    {
+      "title": "File:2025 Beezer Bowl hall play 11 July.jpg",
+      "url": "https://swccg.com/wiki/images/5/59/2025_Beezer_Bowl_hall_play_11_July.jpg",
+      "timestamp": "2026-11-30T02:14:03Z",
+      "bytes": 827480,
+      "sha256": "2dd4deb1ebd55ebfc7ededc0fe20e8d99d8406dcf70cb4c80b775a0cda27ec97",
+      "sha1": "9166b62292238ebcc30dd8424bc7445d0613a4f7",
+      "repo_path": "preservation/issue-1369/wiki-originals/2025_Beezer_Bowl_hall_play_11_July.jpg",
+      "note": "Public version, 29 Nov 2026 (America/Puerto_Rico): dested unique 2025 Beezer Bowl still from Slack #beezer-bowl-2025."
+    },
+    {
+      "title": "File:2025 Beezer Bowl side table 11 July.jpg",
+      "url": "https://swccg.com/wiki/images/6/6d/2025_Beezer_Bowl_side_table_11_July.jpg",
+      "timestamp": "2026-11-30T02:14:06Z",
+      "bytes": 592672,
+      "sha256": "0b79079beae5198e0e0efae855aaf5edab0c86deee154d05277c967d0c6cbe83",
+      "sha1": "db5425de08334504c9b87ac44d78ddd2ccae6ebc",
+      "repo_path": "preservation/issue-1369/wiki-originals/2025_Beezer_Bowl_side_table_11_July.jpg",
+      "note": "Public version, 29 Nov 2026 (America/Puerto_Rico): dested unique 2025 Beezer Bowl still from Slack #beezer-bowl-2025."
+    },
+    {
+      "title": "File:2025 Beezer Bowl gathering early 12 July.jpg",
+      "url": "https://swccg.com/wiki/images/0/0b/2025_Beezer_Bowl_gathering_early_12_July.jpg",
+      "timestamp": "2026-11-30T02:14:08Z",
+      "bytes": 1166355,
+      "sha256": "4ae008ec980c5f8ae214adb5cee457265e5cb72a0547e8a53a748dbff2d176d4",
+      "sha1": "8a03da5b62f288e55b6031ad1b04a05d0bfbba99",
+      "repo_path": "preservation/issue-1369/wiki-originals/2025_Beezer_Bowl_gathering_early_12_July.jpg",
+      "note": "Public version, 29 Nov 2026 (America/Puerto_Rico): dested unique 2025 Beezer Bowl still from Slack #beezer-bowl-2025."
+    },
+    {
+      "title": "File:2025 Beezer Bowl live music and keyboard 12 July.jpg",
+      "url": "https://swccg.com/wiki/images/3/3a/2025_Beezer_Bowl_live_music_and_keyboard_12_July.jpg",
+      "timestamp": "2026-11-30T02:14:11Z",
+      "bytes": 564566,
+      "sha256": "769c3b46e5fd2affb2383ddc8076be6c56b362ef8fe655f4b09f75a808713619",
+      "sha1": "169a169cef2ee63b6ac8f90adc6b67e3b40aba38",
+      "repo_path": "preservation/issue-1369/wiki-originals/2025_Beezer_Bowl_live_music_and_keyboard_12_July.jpg",
+      "note": "Public version, 29 Nov 2026 (America/Puerto_Rico): dested unique 2025 Beezer Bowl still from Slack #beezer-bowl-2025."
+    },
+    {
+      "title": "File:2025 Beezer Bowl three attendees 12 July.jpg",
+      "url": "https://swccg.com/wiki/images/e/e6/2025_Beezer_Bowl_three_attendees_12_July.jpg",
+      "timestamp": "2026-11-30T02:14:13Z",
+      "bytes": 968881,
+      "sha256": "1d366b86fcd5578381e6238765ea4f17310516ba4efebd7c8340ac378f074554",
+      "sha1": "4936d6d6850fe3dddceb8476e216da42a6e8e470",
+      "repo_path": "preservation/issue-1369/wiki-originals/2025_Beezer_Bowl_three_attendees_12_July.jpg",
+      "note": "Public version, 29 Nov 2026 (America/Puerto_Rico): dested unique 2025 Beezer Bowl still from Slack #beezer-bowl-2025."
+    },
+    {
+      "title": "File:2025 Beezer Bowl attendees with art 13 July.jpg",
+      "url": "https://swccg.com/wiki/images/f/fb/2025_Beezer_Bowl_attendees_with_art_13_July.jpg",
+      "timestamp": "2026-11-30T02:14:16Z",
+      "bytes": 901850,
+      "sha256": "222bfaf5ba5f506e15cda6282826f525d437c236c0e25c2de6fb5bc63508797c",
+      "sha1": "3d5168c643306d472fbd88449832ac31cce1ca36",
+      "repo_path": "preservation/issue-1369/wiki-originals/2025_Beezer_Bowl_attendees_with_art_13_July.jpg",
+      "note": "Public version, 29 Nov 2026 (America/Puerto_Rico): dested unique 2025 Beezer Bowl still from Slack #beezer-bowl-2025."
+    },
+    {
+      "title": "File:2025 Beezer Bowl two players 13 July.jpg",
+      "url": "https://swccg.com/wiki/images/b/b8/2025_Beezer_Bowl_two_players_13_July.jpg",
+      "timestamp": "2026-11-30T02:14:19Z",
+      "bytes": 818492,
+      "sha256": "e06f548b389f044627b5742b83c8002324fbde75aebb60600b5a5c2ba9e51da9",
+      "sha1": "db8a63038814e71ec28bc17d19693ba4824efae6",
+      "repo_path": "preservation/issue-1369/wiki-originals/2025_Beezer_Bowl_two_players_13_July.jpg",
+      "note": "Public version, 29 Nov 2026 (America/Puerto_Rico): dested unique 2025 Beezer Bowl still from Slack #beezer-bowl-2025."
     }
   ],
-  "note": "Added 13 dested originals on 29 Nov 2026 (America/Puerto_Rico): six unique 2023 Endor Grand Prix stills and seven unique 2023 Nevada State Championship stills. Added 4 dested originals on 29 Nov 2026 (America/Puerto_Rico): File:2024 Supreme Southern Showdown evening gathering 11 January.jpg and three unique 2024 Naboo Regionals stills. Added 7 dested originals on 29 Nov 2026 (America/Puerto_Rico): one 2025 Las Vegas Grand Prix champion trophy still of Joe Olson and six unique 2025 Las Vegas Grand Prix hall stills. Added 29 Nov 2026 (America/Puerto_Rico): current public version of File:Joe Olson and Sam Tashima 2025 Las Vegas Grand Prix.jpg (higher-res Slack original, resized to 3000x4000). Added 5 dested originals on 29 Nov 2026 (America/Puerto_Rico): five unique 2024 Ithor Regionals stills (hall play, hall evening, street gathering 15 March, street gathering 17 March, bar gathering 17 March). Added 1 dested original on 29 Nov 2026 (America/Puerto_Rico): File:2025 Naboo Regionals evening gathering.jpg (resized 3000x4000)."
+  "note": "Added 13 dested originals on 29 Nov 2026 (America/Puerto_Rico): six unique 2023 Endor Grand Prix stills and seven unique 2023 Nevada State Championship stills. Added 4 dested originals on 29 Nov 2026 (America/Puerto_Rico): File:2024 Supreme Southern Showdown evening gathering 11 January.jpg and three unique 2024 Naboo Regionals stills. Added 7 dested originals on 29 Nov 2026 (America/Puerto_Rico): one 2025 Las Vegas Grand Prix champion trophy still of Joe Olson and six unique 2025 Las Vegas Grand Prix hall stills. Added 29 Nov 2026 (America/Puerto_Rico): current public version of File:Joe Olson and Sam Tashima 2025 Las Vegas Grand Prix.jpg (higher-res Slack original, resized to 3000x4000). Added 5 dested originals on 29 Nov 2026 (America/Puerto_Rico): five unique 2024 Ithor Regionals stills (hall play, hall evening, street gathering 15 March, street gathering 17 March, bar gathering 17 March). Added 1 dested original on 29 Nov 2026 (America/Puerto_Rico): File:2025 Naboo Regionals evening gathering.jpg (resized 3000x4000). Added 9 dested originals on 29 Nov 2026 (America/Puerto_Rico): nine unique 2025 Beezer Bowl stills (attendees seated 11 July, two players afternoon 11 July, hall play 11 July, side table 11 July, gathering early 12 July, live music and keyboard 12 July, three attendees 12 July, attendees with art 13 July, two players 13 July)."
 }
