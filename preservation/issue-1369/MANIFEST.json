@@ -2,7 +2,7 @@
   "ticket": "swccg-guild/work#1369",
   "parent_epic": "swccg-guild/work#139",
   "unit": "U5",
-  "wiki_originals_count": 208,
+  "wiki_originals_count": 221,
   "wiki_originals": [
     {
       "title": "File:2023 Endor Grand Prix Friday Palpatine sealed boxes.jpg",
@@ -1875,6 +1875,124 @@
       "sha256": "ba1b8f0282284ebb82794bffa4e5985c088641dac75fa1b418d93a96a4a608c2",
       "sha1": "4428a890d499c9fed10a4df759b59a318cc4c67e",
       "repo_path": "preservation/issue-1369/wiki-originals/2026_Naboo_Regionals_Friday_quiz.jpg"
+    },
+    {
+      "title": "File:2023 Endor Grand Prix hall 27 October.jpg",
+      "url": "https://swccg.com/wiki/images/6/65/2023_Endor_Grand_Prix_hall_27_October.jpg",
+      "timestamp": "2026-11-30T00:40:03Z",
+      "bytes": 1681876,
+      "sha256": "9100154151fdb69b1105d7c777724aa8f772251a4bebf22490bc27d9962bd88f",
+      "sha1": "754c8271c66bdfa81c63249a5078b5997550587e",
+      "repo_path": "preservation/issue-1369/wiki-originals/2023_Endor_Grand_Prix_hall_27_October.jpg"
+    },
+    {
+      "title": "File:2023 Endor Grand Prix player at a table 27 October.jpg",
+      "url": "https://swccg.com/wiki/images/1/1f/2023_Endor_Grand_Prix_player_at_a_table_27_October.jpg",
+      "timestamp": "2026-11-30T00:40:06Z",
+      "bytes": 393430,
+      "sha256": "1a29c46aeb673e409bb5ed84f417b71fb1acbf061f441912e466531115929c8b",
+      "sha1": "f89ac546b90c39b398cf9ba471c2a2b07c688929",
+      "repo_path": "preservation/issue-1369/wiki-originals/2023_Endor_Grand_Prix_player_at_a_table_27_October.jpg"
+    },
+    {
+      "title": "File:2023 Endor Grand Prix four-player table 28 October.jpg",
+      "url": "https://swccg.com/wiki/images/9/90/2023_Endor_Grand_Prix_four-player_table_28_October.jpg",
+      "timestamp": "2026-11-30T00:40:08Z",
+      "bytes": 1643512,
+      "sha256": "5f28330d1d8be5146bb22caeefeff81631cc8bacda76eb670987b957aea54eb9",
+      "sha1": "651bb2f4929281f48562647461c3d55a35ce8448",
+      "repo_path": "preservation/issue-1369/wiki-originals/2023_Endor_Grand_Prix_four-player_table_28_October.jpg"
+    },
+    {
+      "title": "File:2023 Endor Grand Prix stream table 29 October.jpg",
+      "url": "https://swccg.com/wiki/images/4/49/2023_Endor_Grand_Prix_stream_table_29_October.jpg",
+      "timestamp": "2026-11-30T00:40:11Z",
+      "bytes": 903440,
+      "sha256": "6d3a21ea6e84b652a100d71bf7a2913d5d99a50ec455c303f00820c2c6ffc61d",
+      "sha1": "14ec110fe9da3d56e49082480ab5d456964d63c5",
+      "repo_path": "preservation/issue-1369/wiki-originals/2023_Endor_Grand_Prix_stream_table_29_October.jpg"
+    },
+    {
+      "title": "File:2023 Endor Grand Prix hall gathering 30 October.jpg",
+      "url": "https://swccg.com/wiki/images/2/2d/2023_Endor_Grand_Prix_hall_gathering_30_October.jpg",
+      "timestamp": "2026-11-30T00:40:14Z",
+      "bytes": 1400496,
+      "sha256": "3730cf5b5aaa4d68c965b96eba40f1e90d768ef6f2bed8b2c7335b95ac956a9d",
+      "sha1": "c6b0b1e284c65ab990ff405bcdb4c9e531b4e82a",
+      "repo_path": "preservation/issue-1369/wiki-originals/2023_Endor_Grand_Prix_hall_gathering_30_October.jpg"
+    },
+    {
+      "title": "File:2023 Endor Grand Prix late-night Avalon game 30 October.jpg",
+      "url": "https://swccg.com/wiki/images/0/09/2023_Endor_Grand_Prix_late-night_Avalon_game_30_October.jpg",
+      "timestamp": "2026-11-30T00:40:16Z",
+      "bytes": 1095136,
+      "sha256": "c79cba4309b22579a58a6189269e46f5f212ae883e2fb77940597bd8c6168df8",
+      "sha1": "e373f33ab6b188f57e9db6fa9227a2b39fd8bd1d",
+      "repo_path": "preservation/issue-1369/wiki-originals/2023_Endor_Grand_Prix_late-night_Avalon_game_30_October.jpg"
+    },
+    {
+      "title": "File:2023 Nevada State Championship group photograph.jpg",
+      "url": "https://swccg.com/wiki/images/0/0b/2023_Nevada_State_Championship_group_photograph.jpg",
+      "timestamp": "2026-11-30T00:46:45Z",
+      "bytes": 1452529,
+      "sha256": "4e86995ab5fb77a336d7fd29b25880afbcfc96d9718cfe61ed7ab12c3e6e0df1",
+      "sha1": "8eead89edf3d603cc88279e000cb0e6cffeab601",
+      "repo_path": "preservation/issue-1369/wiki-originals/2023_Nevada_State_Championship_group_photograph.jpg"
+    },
+    {
+      "title": "File:2023 Nevada State Championship hall.jpg",
+      "url": "https://swccg.com/wiki/images/7/76/2023_Nevada_State_Championship_hall.jpg",
+      "timestamp": "2026-11-30T00:46:47Z",
+      "bytes": 1545732,
+      "sha256": "9ed63194fb478fba1a046f79f6c6d6b3c128143d750e9b1fa72743b3987cfddf",
+      "sha1": "8ee7243454c75d1b4785ab3c3bc5711e64ad4469",
+      "repo_path": "preservation/issue-1369/wiki-originals/2023_Nevada_State_Championship_hall.jpg"
+    },
+    {
+      "title": "File:2023 Nevada State Championship play table.jpg",
+      "url": "https://swccg.com/wiki/images/a/a0/2023_Nevada_State_Championship_play_table.jpg",
+      "timestamp": "2026-11-30T00:46:50Z",
+      "bytes": 1208696,
+      "sha256": "00334e79943079f44e15d49baa472538e97d16cbf684384127c07c3e4d3427bd",
+      "sha1": "0ecec3de5f13b307499d21825f99b9099eea9e0b",
+      "repo_path": "preservation/issue-1369/wiki-originals/2023_Nevada_State_Championship_play_table.jpg"
+    },
+    {
+      "title": "File:2023 Nevada State Championship hall play.jpg",
+      "url": "https://swccg.com/wiki/images/4/45/2023_Nevada_State_Championship_hall_play.jpg",
+      "timestamp": "2026-11-30T00:46:53Z",
+      "bytes": 1539528,
+      "sha256": "54a6f3a8c656e540452ee9175cc831753a03761efd3f12dfce1a9edbe62dc73a",
+      "sha1": "0285eaec2977436144d467767a8e309f2cfc4f08",
+      "repo_path": "preservation/issue-1369/wiki-originals/2023_Nevada_State_Championship_hall_play.jpg"
+    },
+    {
+      "title": "File:2023 Nevada State Championship venue.jpg",
+      "url": "https://swccg.com/wiki/images/6/69/2023_Nevada_State_Championship_venue.jpg",
+      "timestamp": "2026-11-30T00:46:55Z",
+      "bytes": 1523555,
+      "sha256": "a054f2eb0427ea7ab8aeab045d30f334d7490ddf254aa02bd9e694bde7eb3c35",
+      "sha1": "ae0764f5e509de1ba6d4b8e7274af7c2bdd74645",
+      "repo_path": "preservation/issue-1369/wiki-originals/2023_Nevada_State_Championship_venue.jpg"
+    },
+    {
+      "title": "File:2023 Nevada State Championship dinner.jpg",
+      "url": "https://swccg.com/wiki/images/2/2f/2023_Nevada_State_Championship_dinner.jpg",
+      "timestamp": "2026-11-30T00:46:58Z",
+      "bytes": 1695422,
+      "sha256": "e0dc60efdac591d62cae82d2b86c54fbf72ed4db20424e3c3fdd80d4bc2c4a35",
+      "sha1": "f2cbd5ee477eb12858c9af51dfb397e15ead4be3",
+      "repo_path": "preservation/issue-1369/wiki-originals/2023_Nevada_State_Championship_dinner.jpg"
+    },
+    {
+      "title": "File:2023 Nevada State Championship after-event gathering.jpg",
+      "url": "https://swccg.com/wiki/images/9/9c/2023_Nevada_State_Championship_after-event_gathering.jpg",
+      "timestamp": "2026-11-30T00:47:01Z",
+      "bytes": 912028,
+      "sha256": "fe80eade9712365076105ba4619b85ddf1784033db3896805b36bff0be6c95d7",
+      "sha1": "91923f1f8132bb751855837d6208809640850ae7",
+      "repo_path": "preservation/issue-1369/wiki-originals/2023_Nevada_State_Championship_after-event_gathering.jpg"
     }
-  ]
+  ],
+  "note": "Added 13 dested originals on 29 Nov 2026 (America/Puerto_Rico): six unique 2023 Endor Grand Prix stills and seven unique 2023 Nevada State Championship stills."
 }
