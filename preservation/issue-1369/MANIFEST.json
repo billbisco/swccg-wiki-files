@@ -2,7 +2,7 @@
   "ticket": "swccg-guild/work#1369",
   "parent_epic": "swccg-guild/work#139",
   "unit": "U5",
-  "wiki_originals_count": 232,
+  "wiki_originals_count": 233,
   "wiki_originals": [
     {
       "title": "File:2023 Endor Grand Prix Friday Palpatine sealed boxes.jpg",
@@ -2091,7 +2091,17 @@
       "sha256": "f9b62dd6a640d6fb67e47f59c507aa5f55bea4c2002022a6838743cfeea61a57",
       "sha1": "15a4e016c3f7d6341d8f1d55b1740e30eb331960",
       "repo_path": "preservation/issue-1369/wiki-originals/2025_Las_Vegas_Grand_Prix_playing_room_11_January_3.jpg"
+    },
+    {
+      "title": "File:Joe Olson and Sam Tashima 2025 Las Vegas Grand Prix.jpg",
+      "url": "https://swccg.com/wiki/images/f/f6/Joe_Olson_and_Sam_Tashima_2025_Las_Vegas_Grand_Prix.jpg",
+      "timestamp": "2026-11-30T01:33:21Z",
+      "bytes": 1921184,
+      "sha256": "83ef4b5540802bc51d4b3f61e58781378017826bac787ec9b15c5da842803ff5",
+      "sha1": "7c6faf64d4f99d538e25d0654e8a299c90115b14",
+      "repo_path": "preservation/issue-1369/wiki-originals/Joe_Olson_and_Sam_Tashima_2025_Las_Vegas_Grand_Prix.jpg",
+      "note": "Current public version, 29 Nov 2026 (America/Puerto_Rico): higher-res Slack original (F0880ED43P1) resized 4284x5712 to 3000x4000 to fit the 2 MB upload limit. Supersedes the 1200x1600 wrap-up version (SHA-1 905814370427505728c6d33278b8e8c42667153a)."
     }
   ],
-  "note": "Added 13 dested originals on 29 Nov 2026 (America/Puerto_Rico): six unique 2023 Endor Grand Prix stills and seven unique 2023 Nevada State Championship stills. Added 4 dested originals on 29 Nov 2026 (America/Puerto_Rico): File:2024 Supreme Southern Showdown evening gathering 11 January.jpg and three unique 2024 Naboo Regionals stills. Added 7 dested originals on 29 Nov 2026 (America/Puerto_Rico): one 2025 Las Vegas Grand Prix champion trophy still of Joe Olson and six unique 2025 Las Vegas Grand Prix hall stills."
+  "note": "Added 13 dested originals on 29 Nov 2026 (America/Puerto_Rico): six unique 2023 Endor Grand Prix stills and seven unique 2023 Nevada State Championship stills. Added 4 dested originals on 29 Nov 2026 (America/Puerto_Rico): File:2024 Supreme Southern Showdown evening gathering 11 January.jpg and three unique 2024 Naboo Regionals stills. Added 7 dested originals on 29 Nov 2026 (America/Puerto_Rico): one 2025 Las Vegas Grand Prix champion trophy still of Joe Olson and six unique 2025 Las Vegas Grand Prix hall stills. Added 29 Nov 2026 (America/Puerto_Rico): current public version of File:Joe Olson and Sam Tashima 2025 Las Vegas Grand Prix.jpg (higher-res Slack original, resized to 3000x4000)."
 }
