@@ -2,7 +2,7 @@
   "ticket": "swccg-guild/work#1369",
   "parent_epic": "swccg-guild/work#139",
   "unit": "U5",
-  "wiki_originals_count": 289,
+  "wiki_originals_count": 328,
   "wiki_originals": [
     {
       "title": "File:2023 Endor Grand Prix Friday Palpatine sealed boxes.jpg",
@@ -2656,6 +2656,396 @@
       "sha1": "fd0df2a7df7c9cd620b63e2beb8a36db51c01a8b",
       "repo_path": "preservation/issue-1369/wiki-originals/2026_Boston_Winter_Classic_two_attendees_in_the_lobby_11_January.jpg",
       "note": "Public version, 29 Nov 2026 (America/Puerto_Rico): dested unique 2026 Boston Winter Classic still from Slack #2026-boston-winter-classic (g09 second pass)."
+    },
+    {
+      "title": "File:2026 Boston Winter Classic two tables 9 January.jpg",
+      "url": "https://swccg.com/wiki/images/0/07/2026_Boston_Winter_Classic_two_tables_9_January.jpg",
+      "timestamp": "2026-11-30T03:47:30Z",
+      "bytes": 1177309,
+      "sha256": "aed060cb2213a2d99088dd5686203d7237be698507263fe6510af1d4ec2ddeba",
+      "sha1": "2cac00a27c0652475c678b19ecc1df2b75ae7290",
+      "repo_path": "preservation/issue-1369/wiki-originals/2026_Boston_Winter_Classic_two_tables_9_January.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique 2026 Boston Winter Classic still from Slack #2026-boston-winter-classic (g10)."
+    },
+    {
+      "title": "File:2026 Boston Winter Classic player at a table 9 January.jpg",
+      "url": "https://swccg.com/wiki/images/5/54/2026_Boston_Winter_Classic_player_at_a_table_9_January.jpg",
+      "timestamp": "2026-11-30T03:47:33Z",
+      "bytes": 1281804,
+      "sha256": "098080784b7b19986c08bbbce6e5b0ef2733ddecd67b4781413707185b630c2a",
+      "sha1": "68fbe3d714b0a1fb31e1cd2f7441e0daeebdb79e",
+      "repo_path": "preservation/issue-1369/wiki-originals/2026_Boston_Winter_Classic_player_at_a_table_9_January.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique 2026 Boston Winter Classic still from Slack #2026-boston-winter-classic (g10)."
+    },
+    {
+      "title": "File:2026 Boston Winter Classic two attendees by a banner 9 January.jpg",
+      "url": "https://swccg.com/wiki/images/9/92/2026_Boston_Winter_Classic_two_attendees_by_a_banner_9_January.jpg",
+      "timestamp": "2026-11-30T03:47:35Z",
+      "bytes": 448826,
+      "sha256": "bbc0444d6abb0eb1d31e75a876ee9d2293482b08d3c494c3916db8ebaffe3a65",
+      "sha1": "c94e7e8729af74378990531273bd3a51d81721a0",
+      "repo_path": "preservation/issue-1369/wiki-originals/2026_Boston_Winter_Classic_two_attendees_by_a_banner_9_January.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique 2026 Boston Winter Classic still from Slack #2026-boston-winter-classic (g10)."
+    },
+    {
+      "title": "File:2026 Boston Winter Classic group in the hall 10 January.jpg",
+      "url": "https://swccg.com/wiki/images/6/63/2026_Boston_Winter_Classic_group_in_the_hall_10_January.jpg",
+      "timestamp": "2026-11-30T03:47:38Z",
+      "bytes": 1598994,
+      "sha256": "387bb226c3e04171897819501c539910d05608b1c48348fc205403e16af70b86",
+      "sha1": "b3979f36debd0993fe364251eaf80f86c88ab599",
+      "repo_path": "preservation/issue-1369/wiki-originals/2026_Boston_Winter_Classic_group_in_the_hall_10_January.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique 2026 Boston Winter Classic still from Slack #2026-boston-winter-classic (g10)."
+    },
+    {
+      "title": "File:2026 Boston Winter Classic two attendees in the hall 10 January.jpg",
+      "url": "https://swccg.com/wiki/images/a/a9/2026_Boston_Winter_Classic_two_attendees_in_the_hall_10_January.jpg",
+      "timestamp": "2026-11-30T03:47:40Z",
+      "bytes": 615373,
+      "sha256": "fd34437abb6d7498d0787a90204b1a2480967d4a4d8bb4a73b7a1ada3bf9f0ab",
+      "sha1": "c140b89654ac9dd29477d9bd17c9b4ea2cb697ee",
+      "repo_path": "preservation/issue-1369/wiki-originals/2026_Boston_Winter_Classic_two_attendees_in_the_hall_10_January.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique 2026 Boston Winter Classic still from Slack #2026-boston-winter-classic (g10)."
+    },
+    {
+      "title": "File:2026 Boston Winter Classic late-night hall early 11 January.jpg",
+      "url": "https://swccg.com/wiki/images/5/52/2026_Boston_Winter_Classic_late-night_hall_early_11_January.jpg",
+      "timestamp": "2026-11-30T03:47:43Z",
+      "bytes": 663813,
+      "sha256": "9745a574428e57874eea990f8cbbb667540bf1f1f9126230aef38bbf3e265486",
+      "sha1": "e7e10e242d6acd70cdb99f08c120fefbb04292ba",
+      "repo_path": "preservation/issue-1369/wiki-originals/2026_Boston_Winter_Classic_late-night_hall_early_11_January.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique 2026 Boston Winter Classic still from Slack #2026-boston-winter-classic (g10)."
+    },
+    {
+      "title": "File:2026 Boston Winter Classic players at a long table 11 January.jpg",
+      "url": "https://swccg.com/wiki/images/e/ed/2026_Boston_Winter_Classic_players_at_a_long_table_11_January.jpg",
+      "timestamp": "2026-11-30T03:47:46Z",
+      "bytes": 695275,
+      "sha256": "55a4f722fac65126ef75b94624dfc6b44ef1ea3408aadbd36118f21ed0ed56fb",
+      "sha1": "d11187a00e93afcb340e5675e82391663399c5be",
+      "repo_path": "preservation/issue-1369/wiki-originals/2026_Boston_Winter_Classic_players_at_a_long_table_11_January.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique 2026 Boston Winter Classic still from Slack #2026-boston-winter-classic (g10)."
+    },
+    {
+      "title": "File:2026 Boston Winter Classic three players at a table 11 January.jpg",
+      "url": "https://swccg.com/wiki/images/6/67/2026_Boston_Winter_Classic_three_players_at_a_table_11_January.jpg",
+      "timestamp": "2026-11-30T03:47:49Z",
+      "bytes": 523538,
+      "sha256": "1b5995464eaf7a7effee896dc532d766f5e7bd1c33340239797766bfbde3ec07",
+      "sha1": "aa6f17ed06f5314fd90955a1d9a4c051d6d3960a",
+      "repo_path": "preservation/issue-1369/wiki-originals/2026_Boston_Winter_Classic_three_players_at_a_table_11_January.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique 2026 Boston Winter Classic still from Slack #2026-boston-winter-classic (g10)."
+    },
+    {
+      "title": "File:2026 Boston Winter Classic two players mid-room 11 January.jpg",
+      "url": "https://swccg.com/wiki/images/a/ad/2026_Boston_Winter_Classic_two_players_mid-room_11_January.jpg",
+      "timestamp": "2026-11-30T03:47:51Z",
+      "bytes": 445759,
+      "sha256": "ae6b5877587a1556c0cb0f74056c98d47344da2f871d9a568193b8595a804e58",
+      "sha1": "bec9fb6cf95ea81dc46ea61514fc184638fed796",
+      "repo_path": "preservation/issue-1369/wiki-originals/2026_Boston_Winter_Classic_two_players_mid-room_11_January.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique 2026 Boston Winter Classic still from Slack #2026-boston-winter-classic (g10)."
+    },
+    {
+      "title": "File:2026 Boston Winter Classic game with a camera 11 January.jpg",
+      "url": "https://swccg.com/wiki/images/b/bb/2026_Boston_Winter_Classic_game_with_a_camera_11_January.jpg",
+      "timestamp": "2026-11-30T03:47:53Z",
+      "bytes": 382686,
+      "sha256": "c33758bd132e11619d5c6b57ee494c21a109071636ea4dcfd95d4b8ac6428c5b",
+      "sha1": "cbdd3e0d1c8ed3987576a4fbd4a61433a49293b3",
+      "repo_path": "preservation/issue-1369/wiki-originals/2026_Boston_Winter_Classic_game_with_a_camera_11_January.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique 2026 Boston Winter Classic still from Slack #2026-boston-winter-classic (g10)."
+    },
+    {
+      "title": "File:2026 Boston Winter Classic two players across a table 11 January.jpg",
+      "url": "https://swccg.com/wiki/images/3/3d/2026_Boston_Winter_Classic_two_players_across_a_table_11_January.jpg",
+      "timestamp": "2026-11-30T03:47:56Z",
+      "bytes": 496093,
+      "sha256": "dc73db6e5573d67f67751a61f72f0054e88cf89cdb937047e3f58d3d35d2205e",
+      "sha1": "8edd6bbff79bbfdcd26dc106016bd8655070d6e5",
+      "repo_path": "preservation/issue-1369/wiki-originals/2026_Boston_Winter_Classic_two_players_across_a_table_11_January.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique 2026 Boston Winter Classic still from Slack #2026-boston-winter-classic (g10)."
+    },
+    {
+      "title": "File:2026 Boston Winter Classic three players by a window 11 January.jpg",
+      "url": "https://swccg.com/wiki/images/5/5d/2026_Boston_Winter_Classic_three_players_by_a_window_11_January.jpg",
+      "timestamp": "2026-11-30T03:47:59Z",
+      "bytes": 1254283,
+      "sha256": "efe3f26a025cc83886e0cc2ab0ced774718888955fbb2164460e2fb745459fa4",
+      "sha1": "7e88a476dae277db8d58b3abfc6386f2f48ea522",
+      "repo_path": "preservation/issue-1369/wiki-originals/2026_Boston_Winter_Classic_three_players_by_a_window_11_January.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique 2026 Boston Winter Classic still from Slack #2026-boston-winter-classic (g10)."
+    },
+    {
+      "title": "File:2026 Boston Winter Classic two attendees by a poster 11 January.jpg",
+      "url": "https://swccg.com/wiki/images/f/f1/2026_Boston_Winter_Classic_two_attendees_by_a_poster_11_January.jpg",
+      "timestamp": "2026-11-30T03:48:01Z",
+      "bytes": 798579,
+      "sha256": "b2470967cbd107553c955383d904b84d49179bcf06f4a6d3c6a8817c846dbd49",
+      "sha1": "2343c4dc4e8048b4483979cdb00b01204910be52",
+      "repo_path": "preservation/issue-1369/wiki-originals/2026_Boston_Winter_Classic_two_attendees_by_a_poster_11_January.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique 2026 Boston Winter Classic still from Slack #2026-boston-winter-classic (g10)."
+    },
+    {
+      "title": "File:2026 San Diego Super Open attendee holding a card.jpg",
+      "url": "https://swccg.com/wiki/images/3/3e/2026_San_Diego_Super_Open_attendee_holding_a_card.jpg",
+      "timestamp": "2026-11-30T03:57:51Z",
+      "bytes": 523578,
+      "sha256": "e53dea67bca1c6b1a4f98d9ac944a3756777c813fe47719438c725f83ccd15fd",
+      "sha1": "79541a11f2966e6a6907afe0bf12e21f73e28a8b",
+      "repo_path": "preservation/issue-1369/wiki-originals/2026_San_Diego_Super_Open_attendee_holding_a_card.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique 2026 San Diego Super Open still from Slack #2026-san-diego-super-open (g10 first sample)."
+    },
+    {
+      "title": "File:2026 San Diego Super Open two players at a Hawaiian-shirt table.jpg",
+      "url": "https://swccg.com/wiki/images/a/a9/2026_San_Diego_Super_Open_two_players_at_a_Hawaiian-shirt_table.jpg",
+      "timestamp": "2026-11-30T03:57:54Z",
+      "bytes": 744114,
+      "sha256": "877de7d20712b9e840650be09a7f5b899e84b4b0b2bbeaf9d8a02a16a123a516",
+      "sha1": "1dc9c19247c4906cf58f051d6f492a955f9febcc",
+      "repo_path": "preservation/issue-1369/wiki-originals/2026_San_Diego_Super_Open_two_players_at_a_Hawaiian-shirt_table.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique 2026 San Diego Super Open still from Slack #2026-san-diego-super-open (g10 first sample)."
+    },
+    {
+      "title": "File:2026 San Diego Super Open player in a cap at a table.jpg",
+      "url": "https://swccg.com/wiki/images/d/d6/2026_San_Diego_Super_Open_player_in_a_cap_at_a_table.jpg",
+      "timestamp": "2026-11-30T03:57:56Z",
+      "bytes": 420611,
+      "sha256": "3ead826cab655dcc119681b0380a067c6bdf02ef51caa3333a170971ead414f9",
+      "sha1": "34eb41396f87fe7bc748c1fe2b7665d69f4c5150",
+      "repo_path": "preservation/issue-1369/wiki-originals/2026_San_Diego_Super_Open_player_in_a_cap_at_a_table.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique 2026 San Diego Super Open still from Slack #2026-san-diego-super-open (g10 first sample)."
+    },
+    {
+      "title": "File:2026 San Diego Super Open attendee with glasses.jpg",
+      "url": "https://swccg.com/wiki/images/8/83/2026_San_Diego_Super_Open_attendee_with_glasses.jpg",
+      "timestamp": "2026-11-30T03:57:59Z",
+      "bytes": 432033,
+      "sha256": "b6717153afda227e7699db9e3a46e4c0c111e1eb61edad14ba6b8cbe39be0bfe",
+      "sha1": "97a4a610211c67ea4eff0908800ed942bbcb7cfc",
+      "repo_path": "preservation/issue-1369/wiki-originals/2026_San_Diego_Super_Open_attendee_with_glasses.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique 2026 San Diego Super Open still from Slack #2026-san-diego-super-open (g10 first sample)."
+    },
+    {
+      "title": "File:2026 San Diego Super Open player in a blue shirt.jpg",
+      "url": "https://swccg.com/wiki/images/f/f2/2026_San_Diego_Super_Open_player_in_a_blue_shirt.jpg",
+      "timestamp": "2026-11-30T03:58:02Z",
+      "bytes": 598140,
+      "sha256": "2327d97e1cc41215f4204002f854ce3e0acd1c5e762ee1810b9e1a8ca35bc6bb",
+      "sha1": "a4bdb08d0e16b40d45d5945fe44a96f3eace3368",
+      "repo_path": "preservation/issue-1369/wiki-originals/2026_San_Diego_Super_Open_player_in_a_blue_shirt.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique 2026 San Diego Super Open still from Slack #2026-san-diego-super-open (g10 first sample)."
+    },
+    {
+      "title": "File:2026 San Diego Super Open Hawaiian shirt and cap at a stream table.jpg",
+      "url": "https://swccg.com/wiki/images/7/7a/2026_San_Diego_Super_Open_Hawaiian_shirt_and_cap_at_a_stream_table.jpg",
+      "timestamp": "2026-11-30T03:58:04Z",
+      "bytes": 708437,
+      "sha256": "a47ed9e3fd1356e970e3d71b45dcebac018ef216a22300f57a09ea8b864367dd",
+      "sha1": "f1c16b54484d5ac589f4e4d1f853059ce0dcd7ef",
+      "repo_path": "preservation/issue-1369/wiki-originals/2026_San_Diego_Super_Open_Hawaiian_shirt_and_cap_at_a_stream_table.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique 2026 San Diego Super Open still from Slack #2026-san-diego-super-open (g10 first sample)."
+    },
+    {
+      "title": "File:2026 San Diego Super Open attendee in a cap giving a thumbs-up.jpg",
+      "url": "https://swccg.com/wiki/images/d/d8/2026_San_Diego_Super_Open_attendee_in_a_cap_giving_a_thumbs-up.jpg",
+      "timestamp": "2026-11-30T03:58:07Z",
+      "bytes": 634316,
+      "sha256": "8e58a727ad3191c04b3849915777cfb6dba107f6dc72dccd1a56854d3113ff36",
+      "sha1": "0c8b3def1cf26648cb860587faef9b1e1e65942c",
+      "repo_path": "preservation/issue-1369/wiki-originals/2026_San_Diego_Super_Open_attendee_in_a_cap_giving_a_thumbs-up.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique 2026 San Diego Super Open still from Slack #2026-san-diego-super-open (g10 first sample)."
+    },
+    {
+      "title": "File:2026 San Diego Super Open player in a yellow shirt.jpg",
+      "url": "https://swccg.com/wiki/images/b/b3/2026_San_Diego_Super_Open_player_in_a_yellow_shirt.jpg",
+      "timestamp": "2026-11-30T03:58:10Z",
+      "bytes": 505645,
+      "sha256": "eb51f901bfae527315b8be2a75918bbefc0706dc1a86be8dc8613b6154799898",
+      "sha1": "a776cc637cf0ebe959052ebc1e910eea8346a21c",
+      "repo_path": "preservation/issue-1369/wiki-originals/2026_San_Diego_Super_Open_player_in_a_yellow_shirt.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique 2026 San Diego Super Open still from Slack #2026-san-diego-super-open (g10 first sample)."
+    },
+    {
+      "title": "File:2026 San Diego Super Open player with a drink at a table.jpg",
+      "url": "https://swccg.com/wiki/images/4/48/2026_San_Diego_Super_Open_player_with_a_drink_at_a_table.jpg",
+      "timestamp": "2026-11-30T03:58:13Z",
+      "bytes": 631195,
+      "sha256": "bcccd2c57a7df723d9ed5343ed387e23afa631c051256f1da085182ce94ee461",
+      "sha1": "a82fb0f1f159e0a588976af5d1542a67376f3266",
+      "repo_path": "preservation/issue-1369/wiki-originals/2026_San_Diego_Super_Open_player_with_a_drink_at_a_table.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique 2026 San Diego Super Open still from Slack #2026-san-diego-super-open (g10 first sample)."
+    },
+    {
+      "title": "File:2026 San Diego Super Open attendee behind a stream laptop.jpg",
+      "url": "https://swccg.com/wiki/images/8/88/2026_San_Diego_Super_Open_attendee_behind_a_stream_laptop.jpg",
+      "timestamp": "2026-11-30T03:58:16Z",
+      "bytes": 809111,
+      "sha256": "b4d9a4c707b493cb7886ddc4b46fda4491792037c8008eae9d7fe0e33d466f4f",
+      "sha1": "5b2bb9b34c815cb27dd7aa95eda22a9cb98c5f6b",
+      "repo_path": "preservation/issue-1369/wiki-originals/2026_San_Diego_Super_Open_attendee_behind_a_stream_laptop.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique 2026 San Diego Super Open still from Slack #2026-san-diego-super-open (g10 first sample)."
+    },
+    {
+      "title": "File:2026 San Diego Super Open prize and product table.jpg",
+      "url": "https://swccg.com/wiki/images/2/29/2026_San_Diego_Super_Open_prize_and_product_table.jpg",
+      "timestamp": "2026-11-30T03:58:19Z",
+      "bytes": 1125038,
+      "sha256": "bfaf2d99069a2ef33c8c1690114e11cade8e84619c966762c61bace52660f2ea",
+      "sha1": "91d80523fc48938b1a5b4a1e2f61bb781ab46f6d",
+      "repo_path": "preservation/issue-1369/wiki-originals/2026_San_Diego_Super_Open_prize_and_product_table.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique 2026 San Diego Super Open still from Slack #2026-san-diego-super-open (g10 first sample)."
+    },
+    {
+      "title": "File:2026 San Diego Super Open two players at a mid-hall table.jpg",
+      "url": "https://swccg.com/wiki/images/1/17/2026_San_Diego_Super_Open_two_players_at_a_mid-hall_table.jpg",
+      "timestamp": "2026-11-30T04:10:09Z",
+      "bytes": 604400,
+      "sha256": "b19917b1c1cf8c57e3a193fe3819411e25d59ec753b519677a2a8c6bac32207e",
+      "sha1": "832cf78fc2eff3f95f34b39b4c74993f0db7fb70",
+      "repo_path": "preservation/issue-1369/wiki-originals/2026_San_Diego_Super_Open_two_players_at_a_mid-hall_table.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique 2026 San Diego Super Open still from Slack #2026-san-diego-super-open (g10-g12 second sample)."
+    },
+    {
+      "title": "File:2026 San Diego Super Open player at a playmat.jpg",
+      "url": "https://swccg.com/wiki/images/e/e8/2026_San_Diego_Super_Open_player_at_a_playmat.jpg",
+      "timestamp": "2026-11-30T04:10:12Z",
+      "bytes": 551409,
+      "sha256": "20a9b6e9f651c6ac2bc62ad215f3709546f917ad78c9ab3722a6db952f4c7768",
+      "sha1": "43dbb249cc45b6923a7603992e2b038a220a7306",
+      "repo_path": "preservation/issue-1369/wiki-originals/2026_San_Diego_Super_Open_player_at_a_playmat.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique 2026 San Diego Super Open still from Slack #2026-san-diego-super-open (g10-g12 second sample)."
+    },
+    {
+      "title": "File:2026 San Diego Super Open Joe Olson at a window table.jpg",
+      "url": "https://swccg.com/wiki/images/7/70/2026_San_Diego_Super_Open_Joe_Olson_at_a_window_table.jpg",
+      "timestamp": "2026-11-30T04:10:14Z",
+      "bytes": 739473,
+      "sha256": "e84025d2d7c1deaef019268dce9a6edef7978382d28841607c18d898133d3b6c",
+      "sha1": "9583baa0476da96b51c48199328a408de70929a0",
+      "repo_path": "preservation/issue-1369/wiki-originals/2026_San_Diego_Super_Open_Joe_Olson_at_a_window_table.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique 2026 San Diego Super Open still from Slack #2026-san-diego-super-open (g10-g12 second sample)."
+    },
+    {
+      "title": "File:2026 San Diego Super Open player at a table with green cards.jpg",
+      "url": "https://swccg.com/wiki/images/9/97/2026_San_Diego_Super_Open_player_at_a_table_with_green_cards.jpg",
+      "timestamp": "2026-11-30T04:10:17Z",
+      "bytes": 726001,
+      "sha256": "b7aac00a098773d61b249b94ce363296dc05a371d6243cfd6157ad889990b75c",
+      "sha1": "081cf0750d0338cc5747396d7a0d3220e2f4910d",
+      "repo_path": "preservation/issue-1369/wiki-originals/2026_San_Diego_Super_Open_player_at_a_table_with_green_cards.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique 2026 San Diego Super Open still from Slack #2026-san-diego-super-open (g10-g12 second sample)."
+    },
+    {
+      "title": "File:2026 San Diego Super Open player with a graphic shirt.jpg",
+      "url": "https://swccg.com/wiki/images/9/90/2026_San_Diego_Super_Open_player_with_a_graphic_shirt.jpg",
+      "timestamp": "2026-11-30T04:10:19Z",
+      "bytes": 585295,
+      "sha256": "5c0ca2725f82b2c8acea26efa0d995ad2d585efa756d2bed728edbe4371a9524",
+      "sha1": "7c86eda0921aa5da4b870b1afc8a914d6417adc1",
+      "repo_path": "preservation/issue-1369/wiki-originals/2026_San_Diego_Super_Open_player_with_a_graphic_shirt.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique 2026 San Diego Super Open still from Slack #2026-san-diego-super-open (g10-g12 second sample)."
+    },
+    {
+      "title": "File:2026 San Diego Super Open Brian Fred and a player in a cap.jpg",
+      "url": "https://swccg.com/wiki/images/e/e2/2026_San_Diego_Super_Open_Brian_Fred_and_a_player_in_a_cap.jpg",
+      "timestamp": "2026-11-30T04:10:22Z",
+      "bytes": 531854,
+      "sha256": "26e8054317bd12182dcccbdbe18b409c8acc894fe380eda82265f10e6f9ac4fe",
+      "sha1": "b7a78ce602f1bbf31806f7268be7d9ff3081f025",
+      "repo_path": "preservation/issue-1369/wiki-originals/2026_San_Diego_Super_Open_Brian_Fred_and_a_player_in_a_cap.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique 2026 San Diego Super Open still from Slack #2026-san-diego-super-open (g10-g12 second sample)."
+    },
+    {
+      "title": "File:2026 San Diego Super Open two players at a long table.jpg",
+      "url": "https://swccg.com/wiki/images/d/d6/2026_San_Diego_Super_Open_two_players_at_a_long_table.jpg",
+      "timestamp": "2026-11-30T04:10:24Z",
+      "bytes": 924933,
+      "sha256": "f7f406185603ddb37f158168cd1a1bab4b9e6f3c3a45a0d9d52438da2fffc96f",
+      "sha1": "a786ef896b99cf05fde238d9148e2c516528810f",
+      "repo_path": "preservation/issue-1369/wiki-originals/2026_San_Diego_Super_Open_two_players_at_a_long_table.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique 2026 San Diego Super Open still from Slack #2026-san-diego-super-open (g10-g12 second sample)."
+    },
+    {
+      "title": "File:2026 San Diego Super Open streamed table from the aisle.jpg",
+      "url": "https://swccg.com/wiki/images/6/68/2026_San_Diego_Super_Open_streamed_table_from_the_aisle.jpg",
+      "timestamp": "2026-11-30T04:10:27Z",
+      "bytes": 1277350,
+      "sha256": "8b0ebb1ffbede5b61d606a4852fa1aff20c61c7e48125e7f2cfb6040ee9bce0c",
+      "sha1": "e9c6b0dbd86ae310b6251776eed432ed6c787d6e",
+      "repo_path": "preservation/issue-1369/wiki-originals/2026_San_Diego_Super_Open_streamed_table_from_the_aisle.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique 2026 San Diego Super Open still from Slack #2026-san-diego-super-open (g10-g12 second sample)."
+    },
+    {
+      "title": "File:2026 San Diego Super Open Joe Olson playing.jpg",
+      "url": "https://swccg.com/wiki/images/b/b8/2026_San_Diego_Super_Open_Joe_Olson_playing.jpg",
+      "timestamp": "2026-11-30T04:10:30Z",
+      "bytes": 754488,
+      "sha256": "0f57927ded4a42c69b0ed412e541dd89f7b7d649ff6f0f34fc82dad5d051197f",
+      "sha1": "597e9b955a556c6c0623d00299fd899f83a12749",
+      "repo_path": "preservation/issue-1369/wiki-originals/2026_San_Diego_Super_Open_Joe_Olson_playing.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique 2026 San Diego Super Open still from Slack #2026-san-diego-super-open (g10-g12 second sample)."
+    },
+    {
+      "title": "File:2026 San Diego Super Open attendee in a red shirt and cap.jpg",
+      "url": "https://swccg.com/wiki/images/1/13/2026_San_Diego_Super_Open_attendee_in_a_red_shirt_and_cap.jpg",
+      "timestamp": "2026-11-30T04:10:33Z",
+      "bytes": 681122,
+      "sha256": "96a8a72af711fa38c2995f2900e1f062f008e3e5387c78d7895d0881bf0e6406",
+      "sha1": "fc2742787a569be562e61b50eac08f6bfbee40a9",
+      "repo_path": "preservation/issue-1369/wiki-originals/2026_San_Diego_Super_Open_attendee_in_a_red_shirt_and_cap.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique 2026 San Diego Super Open still from Slack #2026-san-diego-super-open (g10-g12 second sample)."
+    },
+    {
+      "title": "File:2026 San Diego Super Open three players near a door.jpg",
+      "url": "https://swccg.com/wiki/images/8/8d/2026_San_Diego_Super_Open_three_players_near_a_door.jpg",
+      "timestamp": "2026-11-30T04:10:35Z",
+      "bytes": 664185,
+      "sha256": "d7a1c75132a1fbe4d3a11a313bc057d8333d400190bc8ce4bc7dd1672d9882da",
+      "sha1": "d3b3a7924e00665ac803e4d369fcc4ac792a5539",
+      "repo_path": "preservation/issue-1369/wiki-originals/2026_San_Diego_Super_Open_three_players_near_a_door.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique 2026 San Diego Super Open still from Slack #2026-san-diego-super-open (g10-g12 second sample)."
+    },
+    {
+      "title": "File:2026 San Diego Super Open attendees by the exit.jpg",
+      "url": "https://swccg.com/wiki/images/9/9d/2026_San_Diego_Super_Open_attendees_by_the_exit.jpg",
+      "timestamp": "2026-11-30T04:10:38Z",
+      "bytes": 756035,
+      "sha256": "4edd52148519f98486ad9d964aecb1fd3d2e478196c2193873cb578f2d8554e4",
+      "sha1": "fb9611cc5d7c0e4e7fe56ad2c0c62138881daeee",
+      "repo_path": "preservation/issue-1369/wiki-originals/2026_San_Diego_Super_Open_attendees_by_the_exit.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique 2026 San Diego Super Open still from Slack #2026-san-diego-super-open (g10-g12 second sample)."
+    },
+    {
+      "title": "File:2026 San Diego Super Open player with long hair at a table.jpg",
+      "url": "https://swccg.com/wiki/images/a/a0/2026_San_Diego_Super_Open_player_with_long_hair_at_a_table.jpg",
+      "timestamp": "2026-11-30T04:10:41Z",
+      "bytes": 1193810,
+      "sha256": "8893432e6c3647d016a8e5125ec7dd4ef95063d9e5b7317459b8a6874eba5354",
+      "sha1": "f7b4d27d46096b2062754061ed9ddcb141d3081e",
+      "repo_path": "preservation/issue-1369/wiki-originals/2026_San_Diego_Super_Open_player_with_long_hair_at_a_table.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique 2026 San Diego Super Open still from Slack #2026-san-diego-super-open (g10-g12 second sample)."
+    },
+    {
+      "title": "File:2026 San Diego Super Open two attendees talking.jpg",
+      "url": "https://swccg.com/wiki/images/8/8e/2026_San_Diego_Super_Open_two_attendees_talking.jpg",
+      "timestamp": "2026-11-30T04:10:43Z",
+      "bytes": 1023968,
+      "sha256": "f699c898dedcf7f52fd815bc0b5d5442f1b9ff3eada2f657037e2f674d25c6ab",
+      "sha1": "d26283a5f22617092bc8cff246591786824d415a",
+      "repo_path": "preservation/issue-1369/wiki-originals/2026_San_Diego_Super_Open_two_attendees_talking.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique 2026 San Diego Super Open still from Slack #2026-san-diego-super-open (g10-g12 second sample)."
+    },
+    {
+      "title": "File:2026 San Diego Super Open two players in a hotel room.jpg",
+      "url": "https://swccg.com/wiki/images/0/0a/2026_San_Diego_Super_Open_two_players_in_a_hotel_room.jpg",
+      "timestamp": "2026-11-30T04:10:46Z",
+      "bytes": 1685359,
+      "sha256": "c52d3152b677ff5d3814e0454c7a15645fa34a126a663c9761c044c6850a429f",
+      "sha1": "23d5697c3dda16735c88cc317a97b4122f29d9cd",
+      "repo_path": "preservation/issue-1369/wiki-originals/2026_San_Diego_Super_Open_two_players_in_a_hotel_room.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique 2026 San Diego Super Open still from Slack #2026-san-diego-super-open (g10-g12 second sample)."
     }
   ],
   "note": "Added 13 dested originals on 29 Nov 2026 (America/Puerto_Rico): six unique 2023 Endor Grand Prix stills and seven unique 2023 Nevada State Championship stills. Added 4 dested originals on 29 Nov 2026 (America/Puerto_Rico): File:2024 Supreme Southern Showdown evening gathering 11 January.jpg and three unique 2024 Naboo Regionals stills. Added 7 dested originals on 29 Nov 2026 (America/Puerto_Rico): one 2025 Las Vegas Grand Prix champion trophy still of Joe Olson and six unique 2025 Las Vegas Grand Prix hall stills. Added 29 Nov 2026 (America/Puerto_Rico): current public version of File:Joe Olson and Sam Tashima 2025 Las Vegas Grand Prix.jpg (higher-res Slack original, resized to 3000x4000). Added 5 dested originals on 29 Nov 2026 (America/Puerto_Rico): five unique 2024 Ithor Regionals stills (hall play, hall evening, street gathering 15 March, street gathering 17 March, bar gathering 17 March). Added 1 dested original on 29 Nov 2026 (America/Puerto_Rico): File:2025 Naboo Regionals evening gathering.jpg (resized 3000x4000). Added 9 dested originals on 29 Nov 2026 (America/Puerto_Rico): nine unique 2025 Beezer Bowl stills (attendees seated 11 July, two players afternoon 11 July, hall play 11 July, side table 11 July, gathering early 12 July, live music and keyboard 12 July, three attendees 12 July, attendees with art 13 July, two players 13 July). Added 10 dested originals on 29 Nov 2026 (America/Puerto_Rico): ten unique 2025 Beezer Bowl stills from the g07 hold pass (oak table 11 July, main table evening 11 July, prize table 11 July, attendees in the teal room 12 July, attendee in the main room 12 July, two attendees 12 July, teal table 12 July, teal room 13 July, attendees 13 July, five attendees 13 July). Added 3 dested originals on 29 Nov 2026 (America/Puerto_Rico): three unique g08 2025 Beezer Bowl stills (attendee in the teal room 11 July, two players at the long table 11 July, two players at the couch 11 July). Added 4 dested originals on 29 Nov 2026 (America/Puerto_Rico): four more unique g08 2025 Beezer Bowl stills (main room afternoon 11 July, two players in the teal room 13 July, two attendees with prize art 13 July, two attendees with prize prints 13 July). Added 6 dested originals on 29 Nov 2026 (America/Puerto_Rico): six unique g09 2026 Boston Winter Classic stills (elevator attendees 9 January, group in the lobby 10 January, Tatooine Cup II hoodies 10 January, attendees at a prize table 10 January, table with a Players Committee banner 11 January, three attendees 11 January). Added 18 dested originals on 29 Nov 2026 (America/Puerto_Rico): eighteen unique g09 2026 Boston Winter Classic stills (second pass)."
