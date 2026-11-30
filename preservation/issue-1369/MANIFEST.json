@@ -2,7 +2,7 @@
   "ticket": "swccg-guild/work#1369",
   "parent_epic": "swccg-guild/work#139",
   "unit": "U5",
-  "wiki_originals_count": 225,
+  "wiki_originals_count": 232,
   "wiki_originals": [
     {
       "title": "File:2023 Endor Grand Prix Friday Palpatine sealed boxes.jpg",
@@ -2028,7 +2028,70 @@
       "sha256": "5a0383f0f60c56b6a058caf4c00a2a0d75c7c87499e367171aa306794cc5f1e9",
       "sha1": "d58d5b12b2e4c93684f89ef54ee71365404b8388",
       "repo_path": "preservation/issue-1369/wiki-originals/2024_Naboo_Regionals_players_seated.jpg"
+    },
+    {
+      "title": "File:Joe Olson 2025 Las Vegas Grand Prix trophy.jpg",
+      "url": "https://swccg.com/wiki/images/8/82/Joe_Olson_2025_Las_Vegas_Grand_Prix_trophy.jpg",
+      "timestamp": "2026-11-30T01:21:56Z",
+      "bytes": 1985190,
+      "sha256": "dc90121fa7707c9c3201edf84a204c6f4a9f2051fc3eff6b940f4551f5f936dd",
+      "sha1": "07e474237be905a40ecb86acb11e8db878edaa34",
+      "repo_path": "preservation/issue-1369/wiki-originals/Joe_Olson_2025_Las_Vegas_Grand_Prix_trophy.jpg"
+    },
+    {
+      "title": "File:2025 Las Vegas Grand Prix Table 9 12 January.jpg",
+      "url": "https://swccg.com/wiki/images/d/d3/2025_Las_Vegas_Grand_Prix_Table_9_12_January.jpg",
+      "timestamp": "2026-11-30T01:21:59Z",
+      "bytes": 378840,
+      "sha256": "098d2fcfb365d76f4dc08abd6bf99e15946588cefc540e6ca24e8539ea01db7d",
+      "sha1": "c8fcb9b3195e249bbb7aefc767526d204efcd70d",
+      "repo_path": "preservation/issue-1369/wiki-originals/2025_Las_Vegas_Grand_Prix_Table_9_12_January.jpg"
+    },
+    {
+      "title": "File:2025 Las Vegas Grand Prix streamed table 12 January 2.jpg",
+      "url": "https://swccg.com/wiki/images/f/f5/2025_Las_Vegas_Grand_Prix_streamed_table_12_January_2.jpg",
+      "timestamp": "2026-11-30T01:22:02Z",
+      "bytes": 677705,
+      "sha256": "6de0018f8cdebd4c09aebec3d9d30d3913a76ff87053c05de35a22b710e0d207",
+      "sha1": "f3793d2e956315644dfa27b642f9964c587c682a",
+      "repo_path": "preservation/issue-1369/wiki-originals/2025_Las_Vegas_Grand_Prix_streamed_table_12_January_2.jpg"
+    },
+    {
+      "title": "File:2025 Las Vegas Grand Prix Table 4 12 January.jpg",
+      "url": "https://swccg.com/wiki/images/a/ae/2025_Las_Vegas_Grand_Prix_Table_4_12_January.jpg",
+      "timestamp": "2026-11-30T01:22:04Z",
+      "bytes": 707923,
+      "sha256": "88bdf0da37b490acb58ea8491698bd9891399a56c9ba62dc620990f387a4bfaa",
+      "sha1": "4f50f406a2289a43dd47e69065a0a2564cbb1fd9",
+      "repo_path": "preservation/issue-1369/wiki-originals/2025_Las_Vegas_Grand_Prix_Table_4_12_January.jpg"
+    },
+    {
+      "title": "File:2025 Las Vegas Grand Prix Brad Reinhold and Joe Olson.jpg",
+      "url": "https://swccg.com/wiki/images/8/85/2025_Las_Vegas_Grand_Prix_Brad_Reinhold_and_Joe_Olson.jpg",
+      "timestamp": "2026-11-30T01:22:07Z",
+      "bytes": 529305,
+      "sha256": "2155ef22aa28149a1317c19596119dcba0c3e8d6339c7df905bf7774c09053fc",
+      "sha1": "db3cd749edffe984f211fd9b7b5a0e3df2493a1c",
+      "repo_path": "preservation/issue-1369/wiki-originals/2025_Las_Vegas_Grand_Prix_Brad_Reinhold_and_Joe_Olson.jpg"
+    },
+    {
+      "title": "File:2025 Las Vegas Grand Prix playing room 11 January 2.jpg",
+      "url": "https://swccg.com/wiki/images/4/4e/2025_Las_Vegas_Grand_Prix_playing_room_11_January_2.jpg",
+      "timestamp": "2026-11-30T01:22:10Z",
+      "bytes": 425281,
+      "sha256": "5a3318de835e3ecd85722972c3c09bc6598a1a4dbbc81ec0163fc91096f2c295",
+      "sha1": "cd8d9ece7ce5d75f33afb2099ae9798fdc9309f3",
+      "repo_path": "preservation/issue-1369/wiki-originals/2025_Las_Vegas_Grand_Prix_playing_room_11_January_2.jpg"
+    },
+    {
+      "title": "File:2025 Las Vegas Grand Prix playing room 11 January 3.jpg",
+      "url": "https://swccg.com/wiki/images/e/e6/2025_Las_Vegas_Grand_Prix_playing_room_11_January_3.jpg",
+      "timestamp": "2026-11-30T01:22:12Z",
+      "bytes": 444334,
+      "sha256": "f9b62dd6a640d6fb67e47f59c507aa5f55bea4c2002022a6838743cfeea61a57",
+      "sha1": "15a4e016c3f7d6341d8f1d55b1740e30eb331960",
+      "repo_path": "preservation/issue-1369/wiki-originals/2025_Las_Vegas_Grand_Prix_playing_room_11_January_3.jpg"
     }
   ],
-  "note": "Added 13 dested originals on 29 Nov 2026 (America/Puerto_Rico): six unique 2023 Endor Grand Prix stills and seven unique 2023 Nevada State Championship stills. Added 4 dested originals on 29 Nov 2026 (America/Puerto_Rico): File:2024 Supreme Southern Showdown evening gathering 11 January.jpg and three unique 2024 Naboo Regionals stills."
+  "note": "Added 13 dested originals on 29 Nov 2026 (America/Puerto_Rico): six unique 2023 Endor Grand Prix stills and seven unique 2023 Nevada State Championship stills. Added 4 dested originals on 29 Nov 2026 (America/Puerto_Rico): File:2024 Supreme Southern Showdown evening gathering 11 January.jpg and three unique 2024 Naboo Regionals stills. Added 7 dested originals on 29 Nov 2026 (America/Puerto_Rico): one 2025 Las Vegas Grand Prix champion trophy still of Joe Olson and six unique 2025 Las Vegas Grand Prix hall stills."
 }
