@@ -2,7 +2,7 @@
   "ticket": "swccg-guild/work#1369",
   "parent_epic": "swccg-guild/work#139",
   "unit": "U5",
-  "wiki_originals_count": 385,
+  "wiki_originals_count": 408,
   "wiki_originals": [
     {
       "title": "File:2023 Endor Grand Prix Friday Palpatine sealed boxes.jpg",
@@ -3616,6 +3616,236 @@
       "sha1": "f2480171c103d3ff0e0121b93f45039a8202b217",
       "repo_path": "preservation/issue-1369/wiki-originals/2024_Scarif_Regionals_Daniel_Amor_with_a_trophy.jpg",
       "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique #scarif still from Slack u8g11 onto existing Scarif League or 2024 Regional Championships."
+    },
+    {
+      "title": "File:Bespin local play 24 June 2023 two players at a table.jpg",
+      "url": "https://swccg.com/wiki/images/6/66/Bespin_local_play_24_June_2023_two_players_at_a_table.jpg",
+      "timestamp": "2026-11-30T06:58:30Z",
+      "bytes": 1033445,
+      "sha256": "2e44fb01b5ed0745945c63f788e0c240b5cd9d4e73f99aecf72dc6733dc1c48d",
+      "sha1": "20915a55d7b4b42f3878865e9e917c71ca08b4d9",
+      "repo_path": "preservation/issue-1369/wiki-originals/Bespin_local_play_24_June_2023_two_players_at_a_table.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique still from Slack u8g12 (#bespin) or u8g13 (#corellia-region-discussion) onto existing Bespin local play or 2022 Regional Championships."
+    },
+    {
+      "title": "File:Bespin local play 24 June 2023 two players at a table 2.jpg",
+      "url": "https://swccg.com/wiki/images/3/30/Bespin_local_play_24_June_2023_two_players_at_a_table_2.jpg",
+      "timestamp": "2026-11-30T06:58:33Z",
+      "bytes": 1122905,
+      "sha256": "dc044237eac0771d0d547631244e328b80c5a8e2b61c68380ca92157b550af22",
+      "sha1": "a0f119c0842680c86f6bd365b4cbb8d88a1fa7b9",
+      "repo_path": "preservation/issue-1369/wiki-originals/Bespin_local_play_24_June_2023_two_players_at_a_table_2.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique still from Slack u8g12 (#bespin) or u8g13 (#corellia-region-discussion) onto existing Bespin local play or 2022 Regional Championships."
+    },
+    {
+      "title": "File:Bespin local play 24 June 2023 Thomas Santosuosso and two players.jpg",
+      "url": "https://swccg.com/wiki/images/2/21/Bespin_local_play_24_June_2023_Thomas_Santosuosso_and_two_players.jpg",
+      "timestamp": "2026-11-30T06:58:35Z",
+      "bytes": 290292,
+      "sha256": "63f56b18a3718d5a878d98fa56873784f88a14fad8769273ea77b22f3d0bf3d0",
+      "sha1": "56367b797ccd7486a807077b0306a17aa2310673",
+      "repo_path": "preservation/issue-1369/wiki-originals/Bespin_local_play_24_June_2023_Thomas_Santosuosso_and_two_players.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique still from Slack u8g12 (#bespin) or u8g13 (#corellia-region-discussion) onto existing Bespin local play or 2022 Regional Championships."
+    },
+    {
+      "title": "File:Bespin local play 24 June 2023 two players at a table 3.jpg",
+      "url": "https://swccg.com/wiki/images/b/b5/Bespin_local_play_24_June_2023_two_players_at_a_table_3.jpg",
+      "timestamp": "2026-11-30T06:58:38Z",
+      "bytes": 448691,
+      "sha256": "90f3e56d92400a5d70cc622d36e958bea8b77d1e7f0ad1f864210b21fc69233c",
+      "sha1": "2ae14ccd3e92d1aa160ed4ce20a2d4b59bf82d49",
+      "repo_path": "preservation/issue-1369/wiki-originals/Bespin_local_play_24_June_2023_two_players_at_a_table_3.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique still from Slack u8g12 (#bespin) or u8g13 (#corellia-region-discussion) onto existing Bespin local play or 2022 Regional Championships."
+    },
+    {
+      "title": "File:Bespin local play 24 June 2023 Thomas Santosuosso and players.jpg",
+      "url": "https://swccg.com/wiki/images/b/b8/Bespin_local_play_24_June_2023_Thomas_Santosuosso_and_players.jpg",
+      "timestamp": "2026-11-30T06:58:40Z",
+      "bytes": 259426,
+      "sha256": "d6a31088fd3a99360652ccd2dcd43f88d2dd97db1c18dea9f5ed2e11d4e7a083",
+      "sha1": "ce2256cbdcc24308eda0c5fac23ef7ac4496bb29",
+      "repo_path": "preservation/issue-1369/wiki-originals/Bespin_local_play_24_June_2023_Thomas_Santosuosso_and_players.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique still from Slack u8g12 (#bespin) or u8g13 (#corellia-region-discussion) onto existing Bespin local play or 2022 Regional Championships."
+    },
+    {
+      "title": "File:Bespin local play 24 June 2023 prizes on a table.jpg",
+      "url": "https://swccg.com/wiki/images/3/3f/Bespin_local_play_24_June_2023_prizes_on_a_table.jpg",
+      "timestamp": "2026-11-30T06:58:43Z",
+      "bytes": 1259735,
+      "sha256": "5d9a81af3dec8844d62e482e42789089e50f740e61648ce84d5d1dd4052c0347",
+      "sha1": "df2a94a3dc73a702a266b4ca4223919aae8f1fa2",
+      "repo_path": "preservation/issue-1369/wiki-originals/Bespin_local_play_24_June_2023_prizes_on_a_table.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique still from Slack u8g12 (#bespin) or u8g13 (#corellia-region-discussion) onto existing Bespin local play or 2022 Regional Championships."
+    },
+    {
+      "title": "File:2022 Corellia Regionals polaroid man in a Pittsburgh shirt.jpg",
+      "url": "https://swccg.com/wiki/images/f/fa/2022_Corellia_Regionals_polaroid_man_in_a_Pittsburgh_shirt.jpg",
+      "timestamp": "2026-11-30T06:58:46Z",
+      "bytes": 699808,
+      "sha256": "8868e6dd341260af3e76fa3a02e0f29296a2d81bafb3468dc077f138422ccfac",
+      "sha1": "94c66cb84909e188f5c4be90ec1f062fb06f59ef",
+      "repo_path": "preservation/issue-1369/wiki-originals/2022_Corellia_Regionals_polaroid_man_in_a_Pittsburgh_shirt.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique still from Slack u8g12 (#bespin) or u8g13 (#corellia-region-discussion) onto existing Bespin local play or 2022 Regional Championships."
+    },
+    {
+      "title": "File:2022 Corellia Regionals polaroid player in a cap at a table.jpg",
+      "url": "https://swccg.com/wiki/images/2/22/2022_Corellia_Regionals_polaroid_player_in_a_cap_at_a_table.jpg",
+      "timestamp": "2026-11-30T06:58:49Z",
+      "bytes": 1001548,
+      "sha256": "d2dbce69078608edcf142164abe47cfd02ea23566f21832ff7fdd4e368fd7223",
+      "sha1": "dfe6f1b51ecc4b7e73ad9d3e07be1cb2da3a0052",
+      "repo_path": "preservation/issue-1369/wiki-originals/2022_Corellia_Regionals_polaroid_player_in_a_cap_at_a_table.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique still from Slack u8g12 (#bespin) or u8g13 (#corellia-region-discussion) onto existing Bespin local play or 2022 Regional Championships."
+    },
+    {
+      "title": "File:2022 Corellia Regionals polaroid two players at a table.jpg",
+      "url": "https://swccg.com/wiki/images/6/69/2022_Corellia_Regionals_polaroid_two_players_at_a_table.jpg",
+      "timestamp": "2026-11-30T06:58:52Z",
+      "bytes": 1208359,
+      "sha256": "5253fc37e4180bf2d26b4ed62e31fff39295ba99a636a93840358ea429b1dfca",
+      "sha1": "358a267e054e5142b71dc6177620393c76964698",
+      "repo_path": "preservation/issue-1369/wiki-originals/2022_Corellia_Regionals_polaroid_two_players_at_a_table.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique still from Slack u8g12 (#bespin) or u8g13 (#corellia-region-discussion) onto existing Bespin local play or 2022 Regional Championships."
+    },
+    {
+      "title": "File:2022 Corellia Regionals polaroid photographs.jpg",
+      "url": "https://swccg.com/wiki/images/4/4d/2022_Corellia_Regionals_polaroid_photographs.jpg",
+      "timestamp": "2026-11-30T06:58:54Z",
+      "bytes": 615875,
+      "sha256": "2b5fcc6a40265437f1c7c888569d94dbfb39daad7e7ff016ba9c53ba2eac0ab4",
+      "sha1": "a18744ba73c54c83ff73e6a4a294633e75751388",
+      "repo_path": "preservation/issue-1369/wiki-originals/2022_Corellia_Regionals_polaroid_photographs.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique still from Slack u8g12 (#bespin) or u8g13 (#corellia-region-discussion) onto existing Bespin local play or 2022 Regional Championships."
+    },
+    {
+      "title": "File:2022 Corellia Regionals polaroid two players standing.jpg",
+      "url": "https://swccg.com/wiki/images/1/17/2022_Corellia_Regionals_polaroid_two_players_standing.jpg",
+      "timestamp": "2026-11-30T06:58:57Z",
+      "bytes": 1169295,
+      "sha256": "563602ad38e75d92261938a80502d24812300e47b329d6a2dfaf06d7cc19f715",
+      "sha1": "6f23ce5e6f9924297927d7f171ef957483b57829",
+      "repo_path": "preservation/issue-1369/wiki-originals/2022_Corellia_Regionals_polaroid_two_players_standing.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique still from Slack u8g12 (#bespin) or u8g13 (#corellia-region-discussion) onto existing Bespin local play or 2022 Regional Championships."
+    },
+    {
+      "title": "File:2022 Corellia Regionals three people at dinner.jpg",
+      "url": "https://swccg.com/wiki/images/0/0a/2022_Corellia_Regionals_three_people_at_dinner.jpg",
+      "timestamp": "2026-11-30T06:59:00Z",
+      "bytes": 1222146,
+      "sha256": "4ac187207ee5580716c29e5cc03fdcff52f57a3b214fc0a99bf5c88d1d01f13d",
+      "sha1": "b0fa4f05298dfa7c9de1ba94c51542814cd068cb",
+      "repo_path": "preservation/issue-1369/wiki-originals/2022_Corellia_Regionals_three_people_at_dinner.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique still from Slack u8g12 (#bespin) or u8g13 (#corellia-region-discussion) onto existing Bespin local play or 2022 Regional Championships."
+    },
+    {
+      "title": "File:2022 Corellia Regionals dinner table.jpg",
+      "url": "https://swccg.com/wiki/images/1/10/2022_Corellia_Regionals_dinner_table.jpg",
+      "timestamp": "2026-11-30T06:59:03Z",
+      "bytes": 1348671,
+      "sha256": "e7c0203683521725ba09b50599902da746f072b8f36d4e59bb25969fbd37b3c0",
+      "sha1": "929fa9506e715e5814ff5e91c2efd8ca93210ec8",
+      "repo_path": "preservation/issue-1369/wiki-originals/2022_Corellia_Regionals_dinner_table.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique still from Slack u8g12 (#bespin) or u8g13 (#corellia-region-discussion) onto existing Bespin local play or 2022 Regional Championships."
+    },
+    {
+      "title": "File:2022 Corellia Regionals polaroid two players at a table 2.jpg",
+      "url": "https://swccg.com/wiki/images/4/4d/2022_Corellia_Regionals_polaroid_two_players_at_a_table_2.jpg",
+      "timestamp": "2026-11-30T06:59:05Z",
+      "bytes": 930311,
+      "sha256": "5a477da470cd165a27e1dcf4e84f2986b4451ad3a45dccd3004f28bd1a9d102a",
+      "sha1": "bbcf61fde9c914fd1669cee8b3946f40f6896cf7",
+      "repo_path": "preservation/issue-1369/wiki-originals/2022_Corellia_Regionals_polaroid_two_players_at_a_table_2.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique still from Slack u8g12 (#bespin) or u8g13 (#corellia-region-discussion) onto existing Bespin local play or 2022 Regional Championships."
+    },
+    {
+      "title": "File:2022 Corellia Regionals polaroid players at a table.jpg",
+      "url": "https://swccg.com/wiki/images/1/19/2022_Corellia_Regionals_polaroid_players_at_a_table.jpg",
+      "timestamp": "2026-11-30T06:59:08Z",
+      "bytes": 1199333,
+      "sha256": "4235a0ac4facfe8a7c649e40cd3e6eaef02020c627707d8138207e7a862a51a2",
+      "sha1": "0a08a55b9990a92a5a483a6bc706bc7821b43587",
+      "repo_path": "preservation/issue-1369/wiki-originals/2022_Corellia_Regionals_polaroid_players_at_a_table.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique still from Slack u8g12 (#bespin) or u8g13 (#corellia-region-discussion) onto existing Bespin local play or 2022 Regional Championships."
+    },
+    {
+      "title": "File:2022 Corellia Regionals polaroid player in a plaid shirt.jpg",
+      "url": "https://swccg.com/wiki/images/7/79/2022_Corellia_Regionals_polaroid_player_in_a_plaid_shirt.jpg",
+      "timestamp": "2026-11-30T06:59:10Z",
+      "bytes": 1227317,
+      "sha256": "8a17e58aa2e42ba81f42339960ccc612198c3732bfb639f0eabd9288182ef2d3",
+      "sha1": "259da3677ea7dad7a7c8aef7fd75114964cb7d37",
+      "repo_path": "preservation/issue-1369/wiki-originals/2022_Corellia_Regionals_polaroid_player_in_a_plaid_shirt.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique still from Slack u8g12 (#bespin) or u8g13 (#corellia-region-discussion) onto existing Bespin local play or 2022 Regional Championships."
+    },
+    {
+      "title": "File:2022 Corellia Regionals polaroid two players standing 2.jpg",
+      "url": "https://swccg.com/wiki/images/3/34/2022_Corellia_Regionals_polaroid_two_players_standing_2.jpg",
+      "timestamp": "2026-11-30T06:59:13Z",
+      "bytes": 1060368,
+      "sha256": "28aad40dae93aff997d8f09963ecac232eda42d164865e853ef7bf074a519907",
+      "sha1": "3c3fdc96e7f97044ee1da26ea5ec4e14699a88b7",
+      "repo_path": "preservation/issue-1369/wiki-originals/2022_Corellia_Regionals_polaroid_two_players_standing_2.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique still from Slack u8g12 (#bespin) or u8g13 (#corellia-region-discussion) onto existing Bespin local play or 2022 Regional Championships."
+    },
+    {
+      "title": "File:2022 Corellia Regionals polaroid players at a long table.jpg",
+      "url": "https://swccg.com/wiki/images/3/3d/2022_Corellia_Regionals_polaroid_players_at_a_long_table.jpg",
+      "timestamp": "2026-11-30T06:59:15Z",
+      "bytes": 766487,
+      "sha256": "caf0b0dc6292e377a91e78ec5276070c59a4c061c00d402d6647e708f3802a76",
+      "sha1": "ca7347ad31e05db5bed4bc2ae862ed227f0ba2d3",
+      "repo_path": "preservation/issue-1369/wiki-originals/2022_Corellia_Regionals_polaroid_players_at_a_long_table.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique still from Slack u8g12 (#bespin) or u8g13 (#corellia-region-discussion) onto existing Bespin local play or 2022 Regional Championships."
+    },
+    {
+      "title": "File:2022 Corellia Regionals polaroid two players at a table 3.jpg",
+      "url": "https://swccg.com/wiki/images/7/74/2022_Corellia_Regionals_polaroid_two_players_at_a_table_3.jpg",
+      "timestamp": "2026-11-30T06:59:18Z",
+      "bytes": 956938,
+      "sha256": "f44a1cef59e051222585df475b7a8f40f693e9b2f65cf545abd26820c56a67cd",
+      "sha1": "74680633f3a84aa51e16c7c24a8fe820a2e06940",
+      "repo_path": "preservation/issue-1369/wiki-originals/2022_Corellia_Regionals_polaroid_two_players_at_a_table_3.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique still from Slack u8g12 (#bespin) or u8g13 (#corellia-region-discussion) onto existing Bespin local play or 2022 Regional Championships."
+    },
+    {
+      "title": "File:2022 Corellia Regionals polaroid players at a table 2.jpg",
+      "url": "https://swccg.com/wiki/images/9/98/2022_Corellia_Regionals_polaroid_players_at_a_table_2.jpg",
+      "timestamp": "2026-11-30T06:59:21Z",
+      "bytes": 1125704,
+      "sha256": "db1ab268ae85c28491fbbd27da3434ceb39a78eb7dd37d9774e1c33e69061de7",
+      "sha1": "4193cbb63988504cd09f47fbd19df3d583f4820a",
+      "repo_path": "preservation/issue-1369/wiki-originals/2022_Corellia_Regionals_polaroid_players_at_a_table_2.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique still from Slack u8g12 (#bespin) or u8g13 (#corellia-region-discussion) onto existing Bespin local play or 2022 Regional Championships."
+    },
+    {
+      "title": "File:2022 Corellia Regionals dinner table from the side.jpg",
+      "url": "https://swccg.com/wiki/images/6/69/2022_Corellia_Regionals_dinner_table_from_the_side.jpg",
+      "timestamp": "2026-11-30T06:59:23Z",
+      "bytes": 1275570,
+      "sha256": "89ac112adf9805ee795deba3fc577f09cb5c4d699ba898207457386238e4d39d",
+      "sha1": "eb5adae76be16a321a3beb407851f8222df6e10d",
+      "repo_path": "preservation/issue-1369/wiki-originals/2022_Corellia_Regionals_dinner_table_from_the_side.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique still from Slack u8g12 (#bespin) or u8g13 (#corellia-region-discussion) onto existing Bespin local play or 2022 Regional Championships."
+    },
+    {
+      "title": "File:2022 Corellia Regionals dinner table corner.jpg",
+      "url": "https://swccg.com/wiki/images/9/96/2022_Corellia_Regionals_dinner_table_corner.jpg",
+      "timestamp": "2026-11-30T06:59:26Z",
+      "bytes": 1211013,
+      "sha256": "f78f2b9e22d4fa8f31a1e3c736dd11fb961b70f5c7e961f8cae4f82582068dc2",
+      "sha1": "af690e781ed51be9ec5065be5157a12e0c6fa988",
+      "repo_path": "preservation/issue-1369/wiki-originals/2022_Corellia_Regionals_dinner_table_corner.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique still from Slack u8g12 (#bespin) or u8g13 (#corellia-region-discussion) onto existing Bespin local play or 2022 Regional Championships."
+    },
+    {
+      "title": "File:2022 Corellia Regionals two players after the event.jpg",
+      "url": "https://swccg.com/wiki/images/2/27/2022_Corellia_Regionals_two_players_after_the_event.jpg",
+      "timestamp": "2026-11-30T06:59:28Z",
+      "bytes": 1165493,
+      "sha256": "6bc3a39b72836f0f6692c7b9b0e7807e8ec2c43b6aa4658ee41325e6e767ddf2",
+      "sha1": "ab2d73b7d83982f8492f2f511853221139479034",
+      "repo_path": "preservation/issue-1369/wiki-originals/2022_Corellia_Regionals_two_players_after_the_event.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique still from Slack u8g12 (#bespin) or u8g13 (#corellia-region-discussion) onto existing Bespin local play or 2022 Regional Championships."
     }
   ],
   "note": "Added 13 dested originals on 29 Nov 2026 (America/Puerto_Rico): six unique 2023 Endor Grand Prix stills and seven unique 2023 Nevada State Championship stills. Added 4 dested originals on 29 Nov 2026 (America/Puerto_Rico): File:2024 Supreme Southern Showdown evening gathering 11 January.jpg and three unique 2024 Naboo Regionals stills. Added 7 dested originals on 29 Nov 2026 (America/Puerto_Rico): one 2025 Las Vegas Grand Prix champion trophy still of Joe Olson and six unique 2025 Las Vegas Grand Prix hall stills. Added 29 Nov 2026 (America/Puerto_Rico): current public version of File:Joe Olson and Sam Tashima 2025 Las Vegas Grand Prix.jpg (higher-res Slack original, resized to 3000x4000). Added 5 dested originals on 29 Nov 2026 (America/Puerto_Rico): five unique 2024 Ithor Regionals stills (hall play, hall evening, street gathering 15 March, street gathering 17 March, bar gathering 17 March). Added 1 dested original on 29 Nov 2026 (America/Puerto_Rico): File:2025 Naboo Regionals evening gathering.jpg (resized 3000x4000). Added 9 dested originals on 29 Nov 2026 (America/Puerto_Rico): nine unique 2025 Beezer Bowl stills (attendees seated 11 July, two players afternoon 11 July, hall play 11 July, side table 11 July, gathering early 12 July, live music and keyboard 12 July, three attendees 12 July, attendees with art 13 July, two players 13 July). Added 10 dested originals on 29 Nov 2026 (America/Puerto_Rico): ten unique 2025 Beezer Bowl stills from the g07 hold pass (oak table 11 July, main table evening 11 July, prize table 11 July, attendees in the teal room 12 July, attendee in the main room 12 July, two attendees 12 July, teal table 12 July, teal room 13 July, attendees 13 July, five attendees 13 July). Added 3 dested originals on 29 Nov 2026 (America/Puerto_Rico): three unique g08 2025 Beezer Bowl stills (attendee in the teal room 11 July, two players at the long table 11 July, two players at the couch 11 July). Added 4 dested originals on 29 Nov 2026 (America/Puerto_Rico): four more unique g08 2025 Beezer Bowl stills (main room afternoon 11 July, two players in the teal room 13 July, two attendees with prize art 13 July, two attendees with prize prints 13 July). Added 6 dested originals on 29 Nov 2026 (America/Puerto_Rico): six unique g09 2026 Boston Winter Classic stills (elevator attendees 9 January, group in the lobby 10 January, Tatooine Cup II hoodies 10 January, attendees at a prize table 10 January, table with a Players Committee banner 11 January, three attendees 11 January). Added 18 dested originals on 29 Nov 2026 (America/Puerto_Rico): eighteen unique g09 2026 Boston Winter Classic stills (second pass). Added 1 dested original on 30 Nov 2026 (America/Caracas): File:2025 Las Vegas Grand Prix two players at a beige table 2.jpg (g04 F088ZMADRLY). Added 13 dested originals on 30 Nov 2026 (America/Caracas): nine unique 2023 Scarif League stills and four unique 17 November 2024 Scarif Regionals stills (u8g11)."
