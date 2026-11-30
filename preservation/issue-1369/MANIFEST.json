@@ -2,7 +2,7 @@
   "ticket": "swccg-guild/work#1369",
   "parent_epic": "swccg-guild/work#139",
   "unit": "U5",
-  "wiki_originals_count": 221,
+  "wiki_originals_count": 225,
   "wiki_originals": [
     {
       "title": "File:2023 Endor Grand Prix Friday Palpatine sealed boxes.jpg",
@@ -1992,7 +1992,43 @@
       "sha256": "fe80eade9712365076105ba4619b85ddf1784033db3896805b36bff0be6c95d7",
       "sha1": "91923f1f8132bb751855837d6208809640850ae7",
       "repo_path": "preservation/issue-1369/wiki-originals/2023_Nevada_State_Championship_after-event_gathering.jpg"
+    },
+    {
+      "title": "File:2024 Supreme Southern Showdown evening gathering 11 January.jpg",
+      "url": "https://swccg.com/wiki/images/f/f6/2024_Supreme_Southern_Showdown_evening_gathering_11_January.jpg",
+      "timestamp": "2026-11-30T00:59:13Z",
+      "bytes": 588226,
+      "sha256": "60c0d509b0140e5379530afd010b0d8b08b3352b490388d5890afb151b02cc89",
+      "sha1": "ba1c92ad64c389919a85d5a7bbb31cf0bf5810eb",
+      "repo_path": "preservation/issue-1369/wiki-originals/2024_Supreme_Southern_Showdown_evening_gathering_11_January.jpg"
+    },
+    {
+      "title": "File:2024 Naboo Regionals pub gathering.jpg",
+      "url": "https://swccg.com/wiki/images/5/5f/2024_Naboo_Regionals_pub_gathering.jpg",
+      "timestamp": "2026-11-30T01:05:55Z",
+      "bytes": 1256208,
+      "sha256": "d320ff26192f42ef4d1ce0d5b3f31449aabd0edf0d63345fdd1fb43a90c0fe96",
+      "sha1": "98a2bd693de0df3de2aef1041c4d80df6b2cc46e",
+      "repo_path": "preservation/issue-1369/wiki-originals/2024_Naboo_Regionals_pub_gathering.jpg"
+    },
+    {
+      "title": "File:2024 Naboo Regionals hall.jpg",
+      "url": "https://swccg.com/wiki/images/6/61/2024_Naboo_Regionals_hall.jpg",
+      "timestamp": "2026-11-30T01:05:58Z",
+      "bytes": 1103727,
+      "sha256": "dd59b6117ef278369aeeae5951f9fa6700849fbfead8bbeb7bf3153edd929b69",
+      "sha1": "85d9d9aaedbd2cb6f74f59cb14305ee672550799",
+      "repo_path": "preservation/issue-1369/wiki-originals/2024_Naboo_Regionals_hall.jpg"
+    },
+    {
+      "title": "File:2024 Naboo Regionals players seated.jpg",
+      "url": "https://swccg.com/wiki/images/c/c0/2024_Naboo_Regionals_players_seated.jpg",
+      "timestamp": "2026-11-30T01:06:00Z",
+      "bytes": 1537940,
+      "sha256": "5a0383f0f60c56b6a058caf4c00a2a0d75c7c87499e367171aa306794cc5f1e9",
+      "sha1": "d58d5b12b2e4c93684f89ef54ee71365404b8388",
+      "repo_path": "preservation/issue-1369/wiki-originals/2024_Naboo_Regionals_players_seated.jpg"
     }
   ],
-  "note": "Added 13 dested originals on 29 Nov 2026 (America/Puerto_Rico): six unique 2023 Endor Grand Prix stills and seven unique 2023 Nevada State Championship stills."
+  "note": "Added 13 dested originals on 29 Nov 2026 (America/Puerto_Rico): six unique 2023 Endor Grand Prix stills and seven unique 2023 Nevada State Championship stills. Added 4 dested originals on 29 Nov 2026 (America/Puerto_Rico): File:2024 Supreme Southern Showdown evening gathering 11 January.jpg and three unique 2024 Naboo Regionals stills."
 }
