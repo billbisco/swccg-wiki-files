@@ -2,7 +2,7 @@
   "ticket": "swccg-guild/work#1369",
   "parent_epic": "swccg-guild/work#139",
   "unit": "U5",
-  "wiki_originals_count": 408,
+  "wiki_originals_count": 426,
   "wiki_originals": [
     {
       "title": "File:2023 Endor Grand Prix Friday Palpatine sealed boxes.jpg",
@@ -3846,7 +3846,187 @@
       "sha1": "ab2d73b7d83982f8492f2f511853221139479034",
       "repo_path": "preservation/issue-1369/wiki-originals/2022_Corellia_Regionals_two_players_after_the_event.jpg",
       "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique still from Slack u8g12 (#bespin) or u8g13 (#corellia-region-discussion) onto existing Bespin local play or 2022 Regional Championships."
+    },
+    {
+      "title": "File:Coruscant League 29 March 2022 group photograph.jpg",
+      "url": "https://swccg.com/wiki/images/4/4a/Coruscant_League_29_March_2022_group_photograph.jpg",
+      "timestamp": "2026-11-30T07:41:51Z",
+      "bytes": 72631,
+      "sha256": "6b8cbe351e60e0b5af71d28795b59ae85bebdfe3c82b1113d02eaabe32bec2cc",
+      "sha1": "fde32bb8283e0a795f6ac4d43bb2143d0a128bcb",
+      "repo_path": "preservation/issue-1369/wiki-originals/Coruscant_League_29_March_2022_group_photograph.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique still from Slack u8g14\u2013u8g18 (#coruscant-league or #endor) onto existing Coruscant League, Endor League, 2020 Endor Grand Prix, or 2024/2025/2026 State Championships (Oregon State Championship)."
+    },
+    {
+      "title": "File:Coruscant League 18 June 2022 four players.jpg",
+      "url": "https://swccg.com/wiki/images/c/cc/Coruscant_League_18_June_2022_four_players.jpg",
+      "timestamp": "2026-11-30T07:41:54Z",
+      "bytes": 1068152,
+      "sha256": "e9c3b89c5a8c71dc5d5675b5f515c3fb6b761f7d7650ff4a180f48b1855300b1",
+      "sha1": "957c01728f121d84135c56bedeb50df31d7b63ac",
+      "repo_path": "preservation/issue-1369/wiki-originals/Coruscant_League_18_June_2022_four_players.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique still from Slack u8g14\u2013u8g18 (#coruscant-league or #endor) onto existing Coruscant League, Endor League, 2020 Endor Grand Prix, or 2024/2025/2026 State Championships (Oregon State Championship)."
+    },
+    {
+      "title": "File:Coruscant League 18 December 2022 players at the shop.jpg",
+      "url": "https://swccg.com/wiki/images/1/16/Coruscant_League_18_December_2022_players_at_the_shop.jpg",
+      "timestamp": "2026-11-30T07:41:56Z",
+      "bytes": 1172167,
+      "sha256": "094dae225b7370a6e036cfbf56fbfde4b995e97a705f2859f6d6e99a593fe052",
+      "sha1": "5f5f277e10b778f6f293a2a2d2da27907a16a90d",
+      "repo_path": "preservation/issue-1369/wiki-originals/Coruscant_League_18_December_2022_players_at_the_shop.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique still from Slack u8g14\u2013u8g18 (#coruscant-league or #endor) onto existing Coruscant League, Endor League, 2020 Endor Grand Prix, or 2024/2025/2026 State Championships (Oregon State Championship)."
+    },
+    {
+      "title": "File:Coruscant League 30 April 2023 prize packs.jpg",
+      "url": "https://swccg.com/wiki/images/0/0a/Coruscant_League_30_April_2023_prize_packs.jpg",
+      "timestamp": "2026-11-30T07:41:59Z",
+      "bytes": 960560,
+      "sha256": "398a501ef88bd33fd2291811d3d8bec553d8d33a79fe9b478d9f54016e419266",
+      "sha1": "cdb93d367bc1d4285de755443628ffa267bac3bd",
+      "repo_path": "preservation/issue-1369/wiki-originals/Coruscant_League_30_April_2023_prize_packs.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique still from Slack u8g14\u2013u8g18 (#coruscant-league or #endor) onto existing Coruscant League, Endor League, 2020 Endor Grand Prix, or 2024/2025/2026 State Championships (Oregon State Championship)."
+    },
+    {
+      "title": "File:Coruscant League 21 April 2024 players at a table.jpg",
+      "url": "https://swccg.com/wiki/images/e/e8/Coruscant_League_21_April_2024_players_at_a_table.jpg",
+      "timestamp": "2026-11-30T07:42:02Z",
+      "bytes": 1910541,
+      "sha256": "1c5f1ee345c8317abf02bf1a49bf959b959bc5b1cdec91a5dafd2c9d7f2caf0e",
+      "sha1": "08e7627819b33898ba27a5ab3ec2731d976257ac",
+      "repo_path": "preservation/issue-1369/wiki-originals/Coruscant_League_21_April_2024_players_at_a_table.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique still from Slack u8g14\u2013u8g18 (#coruscant-league or #endor) onto existing Coruscant League, Endor League, 2020 Endor Grand Prix, or 2024/2025/2026 State Championships (Oregon State Championship)."
+    },
+    {
+      "title": "File:Coruscant League 15 December 2024 holiday dinner.jpg",
+      "url": "https://swccg.com/wiki/images/f/f2/Coruscant_League_15_December_2024_holiday_dinner.jpg",
+      "timestamp": "2026-11-30T07:42:04Z",
+      "bytes": 496616,
+      "sha256": "c0c1ce1bcaaec3f27690b6a446f37811b55d401ff29903b4397151fd3d75926b",
+      "sha1": "e68a2e87ab0de77a1ea0ff9ef69f731564303a97",
+      "repo_path": "preservation/issue-1369/wiki-originals/Coruscant_League_15_December_2024_holiday_dinner.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique still from Slack u8g14\u2013u8g18 (#coruscant-league or #endor) onto existing Coruscant League, Endor League, 2020 Endor Grand Prix, or 2024/2025/2026 State Championships (Oregon State Championship)."
+    },
+    {
+      "title": "File:Endor League 12 March 2023 players at the tables.jpg",
+      "url": "https://swccg.com/wiki/images/5/59/Endor_League_12_March_2023_players_at_the_tables.jpg",
+      "timestamp": "2026-11-30T07:42:07Z",
+      "bytes": 1542324,
+      "sha256": "1a6c0ac97f27d4984b502565087d43eebd1b85b447dd0530b02f53edecd8a961",
+      "sha1": "68720d6659b53d30409c4e159663a43baf1d30f8",
+      "repo_path": "preservation/issue-1369/wiki-originals/Endor_League_12_March_2023_players_at_the_tables.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique still from Slack u8g14\u2013u8g18 (#coruscant-league or #endor) onto existing Coruscant League, Endor League, 2020 Endor Grand Prix, or 2024/2025/2026 State Championships (Oregon State Championship)."
+    },
+    {
+      "title": "File:Endor League 12 March 2023 players at a table.jpg",
+      "url": "https://swccg.com/wiki/images/3/3e/Endor_League_12_March_2023_players_at_a_table.jpg",
+      "timestamp": "2026-11-30T07:42:11Z",
+      "bytes": 1701451,
+      "sha256": "db64239ac0ef8962a9abf6ab1388ae48cbba21fa16f11ee6616ce6ebc0f05153",
+      "sha1": "ab16066af9d151b42d2cb619d0ac6fbc54f41169",
+      "repo_path": "preservation/issue-1369/wiki-originals/Endor_League_12_March_2023_players_at_a_table.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique still from Slack u8g14\u2013u8g18 (#coruscant-league or #endor) onto existing Coruscant League, Endor League, 2020 Endor Grand Prix, or 2024/2025/2026 State Championships (Oregon State Championship)."
+    },
+    {
+      "title": "File:2024 Oregon State Championship two players at a table.jpg",
+      "url": "https://swccg.com/wiki/images/f/fa/2024_Oregon_State_Championship_two_players_at_a_table.jpg",
+      "timestamp": "2026-11-30T07:54:48Z",
+      "bytes": 1193463,
+      "sha256": "5bc3fc8ee37554092447dea83cd700c5a2968bd2a6325a532c28a157b0fbabe0",
+      "sha1": "82211eeb092377ae66c35bc4d26e64b2e0a43fd8",
+      "repo_path": "preservation/issue-1369/wiki-originals/2024_Oregon_State_Championship_two_players_at_a_table.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique still from Slack u8g14\u2013u8g18 (#coruscant-league or #endor) onto existing Coruscant League, Endor League, 2020 Endor Grand Prix, or 2024/2025/2026 State Championships (Oregon State Championship)."
+    },
+    {
+      "title": "File:2024 Oregon State Championship players in a side room.jpg",
+      "url": "https://swccg.com/wiki/images/5/53/2024_Oregon_State_Championship_players_in_a_side_room.jpg",
+      "timestamp": "2026-11-30T07:54:50Z",
+      "bytes": 743567,
+      "sha256": "94e04658041b53fb9201fe08b8cb5ccc6bf2bfa9a1ccfb29d3742c63c5b598ba",
+      "sha1": "ac557262076acf4508be53c035e8966cbd3f5cb4",
+      "repo_path": "preservation/issue-1369/wiki-originals/2024_Oregon_State_Championship_players_in_a_side_room.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique still from Slack u8g14\u2013u8g18 (#coruscant-league or #endor) onto existing Coruscant League, Endor League, 2020 Endor Grand Prix, or 2024/2025/2026 State Championships (Oregon State Championship)."
+    },
+    {
+      "title": "File:2024 Oregon State Championship players at a table.jpg",
+      "url": "https://swccg.com/wiki/images/3/34/2024_Oregon_State_Championship_players_at_a_table.jpg",
+      "timestamp": "2026-11-30T07:54:53Z",
+      "bytes": 963862,
+      "sha256": "3c8c012b141b4f054a945a3e45e4d7546d3b56a01d4dd6c17110b468b46ade1d",
+      "sha1": "98b08e6cf8a2e9bebec226b1f79b56d658e1e7ad",
+      "repo_path": "preservation/issue-1369/wiki-originals/2024_Oregon_State_Championship_players_at_a_table.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique still from Slack u8g14\u2013u8g18 (#coruscant-league or #endor) onto existing Coruscant League, Endor League, 2020 Endor Grand Prix, or 2024/2025/2026 State Championships (Oregon State Championship)."
+    },
+    {
+      "title": "File:2024 Oregon State Championship two players at a table 2.jpg",
+      "url": "https://swccg.com/wiki/images/4/40/2024_Oregon_State_Championship_two_players_at_a_table_2.jpg",
+      "timestamp": "2026-11-30T07:54:56Z",
+      "bytes": 823416,
+      "sha256": "30abb580acca1c502807e50c42b8d51e32369965e00f7370b6b6999d8d5d1a6d",
+      "sha1": "6e8284f06f5b00bef306436e1e24b88136bfcbf0",
+      "repo_path": "preservation/issue-1369/wiki-originals/2024_Oregon_State_Championship_two_players_at_a_table_2.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique still from Slack u8g14\u2013u8g18 (#coruscant-league or #endor) onto existing Coruscant League, Endor League, 2020 Endor Grand Prix, or 2024/2025/2026 State Championships (Oregon State Championship)."
+    },
+    {
+      "title": "File:2025 Oregon State Championship players at the tables.jpg",
+      "url": "https://swccg.com/wiki/images/3/3c/2025_Oregon_State_Championship_players_at_the_tables.jpg",
+      "timestamp": "2026-11-30T07:54:58Z",
+      "bytes": 654404,
+      "sha256": "15fb459dd3ea67be3e8f6afe801150aec209a7a8e13af00978f8ba62ab050ef0",
+      "sha1": "ab3ce63d7b320bc9df2ff2f758b446b640daeef2",
+      "repo_path": "preservation/issue-1369/wiki-originals/2025_Oregon_State_Championship_players_at_the_tables.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique still from Slack u8g14\u2013u8g18 (#coruscant-league or #endor) onto existing Coruscant League, Endor League, 2020 Endor Grand Prix, or 2024/2025/2026 State Championships (Oregon State Championship)."
+    },
+    {
+      "title": "File:2025 Oregon State Championship players at a table.jpg",
+      "url": "https://swccg.com/wiki/images/d/da/2025_Oregon_State_Championship_players_at_a_table.jpg",
+      "timestamp": "2026-11-30T07:55:01Z",
+      "bytes": 637976,
+      "sha256": "0017224bc683831b56187da1fa57e0c41f3a474f342bc8c0a649f9b043692270",
+      "sha1": "4cb0a1f828bac694fd3bbdf0c8b3fa033b403a3d",
+      "repo_path": "preservation/issue-1369/wiki-originals/2025_Oregon_State_Championship_players_at_a_table.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique still from Slack u8g14\u2013u8g18 (#coruscant-league or #endor) onto existing Coruscant League, Endor League, 2020 Endor Grand Prix, or 2024/2025/2026 State Championships (Oregon State Championship)."
+    },
+    {
+      "title": "File:2026 Oregon State Championship players at the tables.jpg",
+      "url": "https://swccg.com/wiki/images/f/f0/2026_Oregon_State_Championship_players_at_the_tables.jpg",
+      "timestamp": "2026-11-30T07:55:04Z",
+      "bytes": 1386263,
+      "sha256": "fa10abd364f5e6261c498c9a06d18b767aa658660db01be0a2ee97efc71e05b2",
+      "sha1": "0cc967d277d1a730d608de850584e4e91e77ede7",
+      "repo_path": "preservation/issue-1369/wiki-originals/2026_Oregon_State_Championship_players_at_the_tables.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique still from Slack u8g14\u2013u8g18 (#coruscant-league or #endor) onto existing Coruscant League, Endor League, 2020 Endor Grand Prix, or 2024/2025/2026 State Championships (Oregon State Championship)."
+    },
+    {
+      "title": "File:2026 Oregon State Championship two players at a table.jpg",
+      "url": "https://swccg.com/wiki/images/e/ed/2026_Oregon_State_Championship_two_players_at_a_table.jpg",
+      "timestamp": "2026-11-30T07:55:07Z",
+      "bytes": 1186543,
+      "sha256": "849e52a60388ef45e81dde4687c0f7371411350223d957cc94c272c455ceb8f8",
+      "sha1": "6d59e19879cdf54d20d70a7e8c03613d7dc0fc12",
+      "repo_path": "preservation/issue-1369/wiki-originals/2026_Oregon_State_Championship_two_players_at_a_table.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique still from Slack u8g14\u2013u8g18 (#coruscant-league or #endor) onto existing Coruscant League, Endor League, 2020 Endor Grand Prix, or 2024/2025/2026 State Championships (Oregon State Championship)."
+    },
+    {
+      "title": "File:2020 Endor Grand Prix tournament hall.jpg",
+      "url": "https://swccg.com/wiki/images/c/ca/2020_Endor_Grand_Prix_tournament_hall.jpg",
+      "timestamp": "2026-11-30T07:55:09Z",
+      "bytes": 637942,
+      "sha256": "5e76fead8b744eed2174f3a43b734f4983ebfba7419405fdbadc84d67eafc20f",
+      "sha1": "de101e4e964358d9f6d8c60f640867118742c9cb",
+      "repo_path": "preservation/issue-1369/wiki-originals/2020_Endor_Grand_Prix_tournament_hall.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique still from Slack u8g14\u2013u8g18 (#coruscant-league or #endor) onto existing Coruscant League, Endor League, 2020 Endor Grand Prix, or 2024/2025/2026 State Championships (Oregon State Championship)."
+    },
+    {
+      "title": "File:2020 Endor Grand Prix table by the letters.jpg",
+      "url": "https://swccg.com/wiki/images/6/6a/2020_Endor_Grand_Prix_table_by_the_letters.jpg",
+      "timestamp": "2026-11-30T07:55:12Z",
+      "bytes": 1318831,
+      "sha256": "7e2aec002b3c1abef9b15edad5479fcbd02a5ef09b009fd80fefce652342cbc3",
+      "sha1": "904fc137ab2d436d57cff32f64bc76bbd92aa0a1",
+      "repo_path": "preservation/issue-1369/wiki-originals/2020_Endor_Grand_Prix_table_by_the_letters.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique still from Slack u8g14\u2013u8g18 (#coruscant-league or #endor) onto existing Coruscant League, Endor League, 2020 Endor Grand Prix, or 2024/2025/2026 State Championships (Oregon State Championship)."
     }
   ],
-  "note": "Added 13 dested originals on 29 Nov 2026 (America/Puerto_Rico): six unique 2023 Endor Grand Prix stills and seven unique 2023 Nevada State Championship stills. Added 4 dested originals on 29 Nov 2026 (America/Puerto_Rico): File:2024 Supreme Southern Showdown evening gathering 11 January.jpg and three unique 2024 Naboo Regionals stills. Added 7 dested originals on 29 Nov 2026 (America/Puerto_Rico): one 2025 Las Vegas Grand Prix champion trophy still of Joe Olson and six unique 2025 Las Vegas Grand Prix hall stills. Added 29 Nov 2026 (America/Puerto_Rico): current public version of File:Joe Olson and Sam Tashima 2025 Las Vegas Grand Prix.jpg (higher-res Slack original, resized to 3000x4000). Added 5 dested originals on 29 Nov 2026 (America/Puerto_Rico): five unique 2024 Ithor Regionals stills (hall play, hall evening, street gathering 15 March, street gathering 17 March, bar gathering 17 March). Added 1 dested original on 29 Nov 2026 (America/Puerto_Rico): File:2025 Naboo Regionals evening gathering.jpg (resized 3000x4000). Added 9 dested originals on 29 Nov 2026 (America/Puerto_Rico): nine unique 2025 Beezer Bowl stills (attendees seated 11 July, two players afternoon 11 July, hall play 11 July, side table 11 July, gathering early 12 July, live music and keyboard 12 July, three attendees 12 July, attendees with art 13 July, two players 13 July). Added 10 dested originals on 29 Nov 2026 (America/Puerto_Rico): ten unique 2025 Beezer Bowl stills from the g07 hold pass (oak table 11 July, main table evening 11 July, prize table 11 July, attendees in the teal room 12 July, attendee in the main room 12 July, two attendees 12 July, teal table 12 July, teal room 13 July, attendees 13 July, five attendees 13 July). Added 3 dested originals on 29 Nov 2026 (America/Puerto_Rico): three unique g08 2025 Beezer Bowl stills (attendee in the teal room 11 July, two players at the long table 11 July, two players at the couch 11 July). Added 4 dested originals on 29 Nov 2026 (America/Puerto_Rico): four more unique g08 2025 Beezer Bowl stills (main room afternoon 11 July, two players in the teal room 13 July, two attendees with prize art 13 July, two attendees with prize prints 13 July). Added 6 dested originals on 29 Nov 2026 (America/Puerto_Rico): six unique g09 2026 Boston Winter Classic stills (elevator attendees 9 January, group in the lobby 10 January, Tatooine Cup II hoodies 10 January, attendees at a prize table 10 January, table with a Players Committee banner 11 January, three attendees 11 January). Added 18 dested originals on 29 Nov 2026 (America/Puerto_Rico): eighteen unique g09 2026 Boston Winter Classic stills (second pass). Added 1 dested original on 30 Nov 2026 (America/Caracas): File:2025 Las Vegas Grand Prix two players at a beige table 2.jpg (g04 F088ZMADRLY). Added 13 dested originals on 30 Nov 2026 (America/Caracas): nine unique 2023 Scarif League stills and four unique 17 November 2024 Scarif Regionals stills (u8g11)."
+  "note": "Added 13 dested originals on 29 Nov 2026 (America/Puerto_Rico): six unique 2023 Endor Grand Prix stills and seven unique 2023 Nevada State Championship stills. Added 4 dested originals on 29 Nov 2026 (America/Puerto_Rico): File:2024 Supreme Southern Showdown evening gathering 11 January.jpg and three unique 2024 Naboo Regionals stills. Added 7 dested originals on 29 Nov 2026 (America/Puerto_Rico): one 2025 Las Vegas Grand Prix champion trophy still of Joe Olson and six unique 2025 Las Vegas Grand Prix hall stills. Added 29 Nov 2026 (America/Puerto_Rico): current public version of File:Joe Olson and Sam Tashima 2025 Las Vegas Grand Prix.jpg (higher-res Slack original, resized to 3000x4000). Added 5 dested originals on 29 Nov 2026 (America/Puerto_Rico): five unique 2024 Ithor Regionals stills (hall play, hall evening, street gathering 15 March, street gathering 17 March, bar gathering 17 March). Added 1 dested original on 29 Nov 2026 (America/Puerto_Rico): File:2025 Naboo Regionals evening gathering.jpg (resized 3000x4000). Added 9 dested originals on 29 Nov 2026 (America/Puerto_Rico): nine unique 2025 Beezer Bowl stills (attendees seated 11 July, two players afternoon 11 July, hall play 11 July, side table 11 July, gathering early 12 July, live music and keyboard 12 July, three attendees 12 July, attendees with art 13 July, two players 13 July). Added 10 dested originals on 29 Nov 2026 (America/Puerto_Rico): ten unique 2025 Beezer Bowl stills from the g07 hold pass (oak table 11 July, main table evening 11 July, prize table 11 July, attendees in the teal room 12 July, attendee in the main room 12 July, two attendees 12 July, teal table 12 July, teal room 13 July, attendees 13 July, five attendees 13 July). Added 3 dested originals on 29 Nov 2026 (America/Puerto_Rico): three unique g08 2025 Beezer Bowl stills (attendee in the teal room 11 July, two players at the long table 11 July, two players at the couch 11 July). Added 4 dested originals on 29 Nov 2026 (America/Puerto_Rico): four more unique g08 2025 Beezer Bowl stills (main room afternoon 11 July, two players in the teal room 13 July, two attendees with prize art 13 July, two attendees with prize prints 13 July). Added 6 dested originals on 29 Nov 2026 (America/Puerto_Rico): six unique g09 2026 Boston Winter Classic stills (elevator attendees 9 January, group in the lobby 10 January, Tatooine Cup II hoodies 10 January, attendees at a prize table 10 January, table with a Players Committee banner 11 January, three attendees 11 January). Added 18 dested originals on 29 Nov 2026 (America/Puerto_Rico): eighteen unique g09 2026 Boston Winter Classic stills (second pass). Added 1 dested original on 30 Nov 2026 (America/Caracas): File:2025 Las Vegas Grand Prix two players at a beige table 2.jpg (g04 F088ZMADRLY). Added 13 dested originals on 30 Nov 2026 (America/Caracas): nine unique 2023 Scarif League stills and four unique 17 November 2024 Scarif Regionals stills (u8g11). Added 18 dested originals on 30 Nov 2026 (America/Caracas): six unique Coruscant League stills, two unique 12 March 2023 Endor League stills, two unique 2020 Endor Grand Prix stills, and eight unique Oregon State Championship stills (four 8 June 2024, two 21 June 2025, two 13 June 2026) dested onto existing year State Championships pages (u8g14\u2013u8g18)."
 }
