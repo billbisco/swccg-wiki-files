@@ -2,7 +2,7 @@
   "ticket": "swccg-guild/work#1369",
   "parent_epic": "swccg-guild/work#139",
   "unit": "U5",
-  "wiki_originals_count": 265,
+  "wiki_originals_count": 271,
   "wiki_originals": [
     {
       "title": "File:2023 Endor Grand Prix Friday Palpatine sealed boxes.jpg",
@@ -2416,7 +2416,67 @@
       "sha1": "d3be315676c0116b6782f52d3ba610a1069c3dea",
       "repo_path": "preservation/issue-1369/wiki-originals/2025_Beezer_Bowl_two_attendees_with_prize_prints_13_July.jpg",
       "note": "Public version, 29 Nov 2026 (America/Puerto_Rico): dested unique 2025 Beezer Bowl still from Slack #beezer-bowl-2025 (g08 second pass)."
+    },
+    {
+      "title": "File:2026 Boston Winter Classic elevator attendees 9 January.jpg",
+      "url": "https://swccg.com/wiki/images/d/d5/2026_Boston_Winter_Classic_elevator_attendees_9_January.jpg",
+      "timestamp": "2026-11-30T02:51:13Z",
+      "bytes": 537032,
+      "sha256": "31cc14852c30034c4ef284c197f9956c49f909d43d76e02309ebd1b58963dd7d",
+      "sha1": "133a256a852cbe85a43ca84ffc1ccce5f04d6cf9",
+      "repo_path": "preservation/issue-1369/wiki-originals/2026_Boston_Winter_Classic_elevator_attendees_9_January.jpg",
+      "note": "Public version, 29 Nov 2026 (America/Puerto_Rico): dested unique 2026 Boston Winter Classic still from Slack #2026-boston-winter-classic (g09 first pass)."
+    },
+    {
+      "title": "File:2026 Boston Winter Classic group in the lobby 10 January.jpg",
+      "url": "https://swccg.com/wiki/images/1/1d/2026_Boston_Winter_Classic_group_in_the_lobby_10_January.jpg",
+      "timestamp": "2026-11-30T02:51:16Z",
+      "bytes": 1576116,
+      "sha256": "51db8df3dc8764a975fd46c8c0a8f6cfffe3f8a8c4cbe2c21aa5e8e6ce1f54e3",
+      "sha1": "deea41683e184d59394ab04719e3535ecda767cb",
+      "repo_path": "preservation/issue-1369/wiki-originals/2026_Boston_Winter_Classic_group_in_the_lobby_10_January.jpg",
+      "note": "Public version, 29 Nov 2026 (America/Puerto_Rico): dested unique 2026 Boston Winter Classic still from Slack #2026-boston-winter-classic (g09 first pass)."
+    },
+    {
+      "title": "File:2026 Boston Winter Classic Tatooine Cup II hoodies 10 January.jpg",
+      "url": "https://swccg.com/wiki/images/1/15/2026_Boston_Winter_Classic_Tatooine_Cup_II_hoodies_10_January.jpg",
+      "timestamp": "2026-11-30T02:51:18Z",
+      "bytes": 650052,
+      "sha256": "31fd09945f41b0e0968d8726a4e3c777eb5946a6f8298f69c9795b4d851ce2a9",
+      "sha1": "2fc9e4832187b03291a3a1506395f779a15363f7",
+      "repo_path": "preservation/issue-1369/wiki-originals/2026_Boston_Winter_Classic_Tatooine_Cup_II_hoodies_10_January.jpg",
+      "note": "Public version, 29 Nov 2026 (America/Puerto_Rico): dested unique 2026 Boston Winter Classic still from Slack #2026-boston-winter-classic (g09 first pass)."
+    },
+    {
+      "title": "File:2026 Boston Winter Classic attendees at a prize table 10 January.jpg",
+      "url": "https://swccg.com/wiki/images/2/21/2026_Boston_Winter_Classic_attendees_at_a_prize_table_10_January.jpg",
+      "timestamp": "2026-11-30T02:51:21Z",
+      "bytes": 320802,
+      "sha256": "8fa698dd4d0a127d0b8023b1317a979127a0b4adac4455d986c2a1a47bc68557",
+      "sha1": "c38a2787a918142e5e2ccc43d2201b82441be291",
+      "repo_path": "preservation/issue-1369/wiki-originals/2026_Boston_Winter_Classic_attendees_at_a_prize_table_10_January.jpg",
+      "note": "Public version, 29 Nov 2026 (America/Puerto_Rico): dested unique 2026 Boston Winter Classic still from Slack #2026-boston-winter-classic (g09 first pass)."
+    },
+    {
+      "title": "File:2026 Boston Winter Classic table with a Players Committee banner 11 January.jpg",
+      "url": "https://swccg.com/wiki/images/d/d7/2026_Boston_Winter_Classic_table_with_a_Players_Committee_banner_11_January.jpg",
+      "timestamp": "2026-11-30T02:51:23Z",
+      "bytes": 517828,
+      "sha256": "f704013230ddafb057d2df0063bd4ec77cdafec3e45014b57592ce9095ad03cb",
+      "sha1": "f41eb25cc7386d737e4c02fcda162052399c7395",
+      "repo_path": "preservation/issue-1369/wiki-originals/2026_Boston_Winter_Classic_table_with_a_Players_Committee_banner_11_January.jpg",
+      "note": "Public version, 29 Nov 2026 (America/Puerto_Rico): dested unique 2026 Boston Winter Classic still from Slack #2026-boston-winter-classic (g09 first pass)."
+    },
+    {
+      "title": "File:2026 Boston Winter Classic three attendees 11 January.jpg",
+      "url": "https://swccg.com/wiki/images/f/f6/2026_Boston_Winter_Classic_three_attendees_11_January.jpg",
+      "timestamp": "2026-11-30T02:51:26Z",
+      "bytes": 411744,
+      "sha256": "08d05a4be30069505577c2211bdb1b64c9f86ecf0d8ea725a97d9648442a5d7d",
+      "sha1": "c3a8d2b9e31b3af65426104f3e3f2f0198963f0e",
+      "repo_path": "preservation/issue-1369/wiki-originals/2026_Boston_Winter_Classic_three_attendees_11_January.jpg",
+      "note": "Public version, 29 Nov 2026 (America/Puerto_Rico): dested unique 2026 Boston Winter Classic still from Slack #2026-boston-winter-classic (g09 first pass)."
     }
   ],
-  "note": "Added 13 dested originals on 29 Nov 2026 (America/Puerto_Rico): six unique 2023 Endor Grand Prix stills and seven unique 2023 Nevada State Championship stills. Added 4 dested originals on 29 Nov 2026 (America/Puerto_Rico): File:2024 Supreme Southern Showdown evening gathering 11 January.jpg and three unique 2024 Naboo Regionals stills. Added 7 dested originals on 29 Nov 2026 (America/Puerto_Rico): one 2025 Las Vegas Grand Prix champion trophy still of Joe Olson and six unique 2025 Las Vegas Grand Prix hall stills. Added 29 Nov 2026 (America/Puerto_Rico): current public version of File:Joe Olson and Sam Tashima 2025 Las Vegas Grand Prix.jpg (higher-res Slack original, resized to 3000x4000). Added 5 dested originals on 29 Nov 2026 (America/Puerto_Rico): five unique 2024 Ithor Regionals stills (hall play, hall evening, street gathering 15 March, street gathering 17 March, bar gathering 17 March). Added 1 dested original on 29 Nov 2026 (America/Puerto_Rico): File:2025 Naboo Regionals evening gathering.jpg (resized 3000x4000). Added 9 dested originals on 29 Nov 2026 (America/Puerto_Rico): nine unique 2025 Beezer Bowl stills (attendees seated 11 July, two players afternoon 11 July, hall play 11 July, side table 11 July, gathering early 12 July, live music and keyboard 12 July, three attendees 12 July, attendees with art 13 July, two players 13 July). Added 10 dested originals on 29 Nov 2026 (America/Puerto_Rico): ten unique 2025 Beezer Bowl stills from the g07 hold pass (oak table 11 July, main table evening 11 July, prize table 11 July, attendees in the teal room 12 July, attendee in the main room 12 July, two attendees 12 July, teal table 12 July, teal room 13 July, attendees 13 July, five attendees 13 July). Added 3 dested originals on 29 Nov 2026 (America/Puerto_Rico): three unique g08 2025 Beezer Bowl stills (attendee in the teal room 11 July, two players at the long table 11 July, two players at the couch 11 July). Added 4 dested originals on 29 Nov 2026 (America/Puerto_Rico): four more unique g08 2025 Beezer Bowl stills (main room afternoon 11 July, two players in the teal room 13 July, two attendees with prize art 13 July, two attendees with prize prints 13 July)."
+  "note": "Added 13 dested originals on 29 Nov 2026 (America/Puerto_Rico): six unique 2023 Endor Grand Prix stills and seven unique 2023 Nevada State Championship stills. Added 4 dested originals on 29 Nov 2026 (America/Puerto_Rico): File:2024 Supreme Southern Showdown evening gathering 11 January.jpg and three unique 2024 Naboo Regionals stills. Added 7 dested originals on 29 Nov 2026 (America/Puerto_Rico): one 2025 Las Vegas Grand Prix champion trophy still of Joe Olson and six unique 2025 Las Vegas Grand Prix hall stills. Added 29 Nov 2026 (America/Puerto_Rico): current public version of File:Joe Olson and Sam Tashima 2025 Las Vegas Grand Prix.jpg (higher-res Slack original, resized to 3000x4000). Added 5 dested originals on 29 Nov 2026 (America/Puerto_Rico): five unique 2024 Ithor Regionals stills (hall play, hall evening, street gathering 15 March, street gathering 17 March, bar gathering 17 March). Added 1 dested original on 29 Nov 2026 (America/Puerto_Rico): File:2025 Naboo Regionals evening gathering.jpg (resized 3000x4000). Added 9 dested originals on 29 Nov 2026 (America/Puerto_Rico): nine unique 2025 Beezer Bowl stills (attendees seated 11 July, two players afternoon 11 July, hall play 11 July, side table 11 July, gathering early 12 July, live music and keyboard 12 July, three attendees 12 July, attendees with art 13 July, two players 13 July). Added 10 dested originals on 29 Nov 2026 (America/Puerto_Rico): ten unique 2025 Beezer Bowl stills from the g07 hold pass (oak table 11 July, main table evening 11 July, prize table 11 July, attendees in the teal room 12 July, attendee in the main room 12 July, two attendees 12 July, teal table 12 July, teal room 13 July, attendees 13 July, five attendees 13 July). Added 3 dested originals on 29 Nov 2026 (America/Puerto_Rico): three unique g08 2025 Beezer Bowl stills (attendee in the teal room 11 July, two players at the long table 11 July, two players at the couch 11 July). Added 4 dested originals on 29 Nov 2026 (America/Puerto_Rico): four more unique g08 2025 Beezer Bowl stills (main room afternoon 11 July, two players in the teal room 13 July, two attendees with prize art 13 July, two attendees with prize prints 13 July). Added 6 dested originals on 29 Nov 2026 (America/Puerto_Rico): six unique g09 2026 Boston Winter Classic stills (elevator attendees 9 January, group in the lobby 10 January, Tatooine Cup II hoodies 10 January, attendees at a prize table 10 January, table with a Players Committee banner 11 January, three attendees 11 January)."
 }
