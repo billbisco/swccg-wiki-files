@@ -2,7 +2,7 @@
   "ticket": "swccg-guild/work#1366",
   "parent_epic": "swccg-guild/work#139",
   "unit": "U2",
-  "wiki_originals_count": 35,
+  "wiki_originals_count": 39,
   "slack_unscaled_count": 11,
   "wiki_originals": [
     {
@@ -319,6 +319,42 @@
       "sha256": "96e180fcdf98f517c9a5469da964372ec12d15714cad2695669495ed54932014",
       "sha1": "715d020f52cf96bec4fccdab3ee5a938e9ac7040",
       "repo_path": "preservation/issue-1366/wiki-originals/2024_World_Championship_venue_bar_table.jpg"
+    },
+    {
+      "title": "File:2025 World Championship hall play 5 October 1014.jpg",
+      "url": "https://swccg.com/wiki/images/5/53/2025_World_Championship_hall_play_5_October_1014.jpg",
+      "timestamp": "2026-11-30T00:23:37Z",
+      "bytes": 477100,
+      "sha256": "ae82935f27413264de82a757b097601b8aa9ec1d6e0f6204ed9606a968ecaa53",
+      "sha1": "239f90bc5c4d1092483ad4e6c7614a38caf9a7cf",
+      "repo_path": "preservation/issue-1366/wiki-originals/2025_World_Championship_hall_play_5_October_1014.jpg"
+    },
+    {
+      "title": "File:2025 World Championship late evening selfie 4 October.jpg",
+      "url": "https://swccg.com/wiki/images/c/c9/2025_World_Championship_late_evening_selfie_4_October.jpg",
+      "timestamp": "2026-11-30T00:23:39Z",
+      "bytes": 369158,
+      "sha256": "78f871af277c4ee1f84fd698cc0c0ca98322dcac0691dbfe646eb85078c2d3d5",
+      "sha1": "b456fda915108938a3087c28f255cc16a2f8b15e",
+      "repo_path": "preservation/issue-1366/wiki-originals/2025_World_Championship_late_evening_selfie_4_October.jpg"
+    },
+    {
+      "title": "File:2025 World Championship late night board game 5 October.jpg",
+      "url": "https://swccg.com/wiki/images/5/5d/2025_World_Championship_late_night_board_game_5_October.jpg",
+      "timestamp": "2026-11-30T00:23:42Z",
+      "bytes": 626619,
+      "sha256": "b1607ebd1d8b6c2d611037b538265b4437de5b4294324b3cf1574e4370d16871",
+      "sha1": "659a7edcbb858d98280454760a6fd5931764be89",
+      "repo_path": "preservation/issue-1366/wiki-originals/2025_World_Championship_late_night_board_game_5_October.jpg"
+    },
+    {
+      "title": "File:2026 World Championship hotel room gathering 22 October.jpg",
+      "url": "https://swccg.com/wiki/images/2/27/2026_World_Championship_hotel_room_gathering_22_October.jpg",
+      "timestamp": "2026-11-30T00:23:45Z",
+      "bytes": 633231,
+      "sha256": "b76e5badc661f9f93bd352feda96fbfcaee5707291c9919ae4e00e5b48dc3d73",
+      "sha1": "d0d22d649c3c714773f9c02e6f45f5eb0fda5902",
+      "repo_path": "preservation/issue-1366/wiki-originals/2026_World_Championship_hotel_room_gathering_22_October.jpg"
     }
   ],
   "slack_unscaled": [
