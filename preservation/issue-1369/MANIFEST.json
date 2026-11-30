@@ -2,7 +2,7 @@
   "ticket": "swccg-guild/work#1369",
   "parent_epic": "swccg-guild/work#139",
   "unit": "U5",
-  "wiki_originals_count": 372,
+  "wiki_originals_count": 385,
   "wiki_originals": [
     {
       "title": "File:2023 Endor Grand Prix Friday Palpatine sealed boxes.jpg",
@@ -3486,7 +3486,137 @@
       "sha1": "1e23652bb8414279a7d970d95b279775ec0ae316",
       "repo_path": "preservation/issue-1369/wiki-originals/Corellia_League_25_May_2024_Pittsburgh_players_at_the_tables_3.jpg",
       "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique 25 May 2024 Corellia League Pittsburgh still from Slack #pgh-league (u8g03 F075TKUKG01) onto Corellia League."
+    },
+    {
+      "title": "File:Scarif League 25 February 2023 Anthony Howard and players at the tables.jpg",
+      "url": "https://swccg.com/wiki/images/f/f9/Scarif_League_25_February_2023_Anthony_Howard_and_players_at_the_tables.jpg",
+      "timestamp": "2026-11-30T06:31:30Z",
+      "bytes": 1323316,
+      "sha256": "9c1efe3cb5fdfac0701cd264949535cfba3c4b69b7c4334b7b364e058d70041b",
+      "sha1": "d844cd3bbb456ac6cee48ce6f31efbc33d1eff0d",
+      "repo_path": "preservation/issue-1369/wiki-originals/Scarif_League_25_February_2023_Anthony_Howard_and_players_at_the_tables.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique #scarif still from Slack u8g11 onto existing Scarif League or 2024 Regional Championships."
+    },
+    {
+      "title": "File:Scarif League 25 February 2023 players at a long table.jpg",
+      "url": "https://swccg.com/wiki/images/8/84/Scarif_League_25_February_2023_players_at_a_long_table.jpg",
+      "timestamp": "2026-11-30T06:31:33Z",
+      "bytes": 1387431,
+      "sha256": "182a908e49b2c690c738a3fd6643c36ad4465449e1ce423b6d4f9cf4bdabed4a",
+      "sha1": "aaeaddd2bb342f519e0ee7299a1bb04502e61c9b",
+      "repo_path": "preservation/issue-1369/wiki-originals/Scarif_League_25_February_2023_players_at_a_long_table.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique #scarif still from Slack u8g11 onto existing Scarif League or 2024 Regional Championships."
+    },
+    {
+      "title": "File:Scarif League 25 February 2023 four players at a table.jpg",
+      "url": "https://swccg.com/wiki/images/b/b7/Scarif_League_25_February_2023_four_players_at_a_table.jpg",
+      "timestamp": "2026-11-30T06:31:36Z",
+      "bytes": 1491489,
+      "sha256": "7b7675b84f14729c64a4b6e21ed0da2b2d501e666796442e780e8f8ffa5f959e",
+      "sha1": "3664344cc8c2756c4c3501dc9be67774d71479ae",
+      "repo_path": "preservation/issue-1369/wiki-originals/Scarif_League_25_February_2023_four_players_at_a_table.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique #scarif still from Slack u8g11 onto existing Scarif League or 2024 Regional Championships."
+    },
+    {
+      "title": "File:Scarif League 26 April 2023 man holding cards at a table.jpg",
+      "url": "https://swccg.com/wiki/images/4/41/Scarif_League_26_April_2023_man_holding_cards_at_a_table.jpg",
+      "timestamp": "2026-11-30T06:31:39Z",
+      "bytes": 1446604,
+      "sha256": "9372e9d05679c980bf4cd37bed008dab52b8a4d5bdcffcca838125b6a6683636",
+      "sha1": "d51c4e80d389867e0f700f6ed04fbe6738d4dc8b",
+      "repo_path": "preservation/issue-1369/wiki-originals/Scarif_League_26_April_2023_man_holding_cards_at_a_table.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique #scarif still from Slack u8g11 onto existing Scarif League or 2024 Regional Championships."
+    },
+    {
+      "title": "File:Scarif League 26 April 2023 player at a table.jpg",
+      "url": "https://swccg.com/wiki/images/d/d4/Scarif_League_26_April_2023_player_at_a_table.jpg",
+      "timestamp": "2026-11-30T06:31:41Z",
+      "bytes": 1291892,
+      "sha256": "263775234f1cb7ac9a78020ab8c310c4f5e6673579cdc6860c4bcb0a296e0969",
+      "sha1": "bc9c3b542a4c38cc3e6b25efb079381fc5f550b1",
+      "repo_path": "preservation/issue-1369/wiki-originals/Scarif_League_26_April_2023_player_at_a_table.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique #scarif still from Slack u8g11 onto existing Scarif League or 2024 Regional Championships."
+    },
+    {
+      "title": "File:Scarif League 26 April 2023 two players at a long table.jpg",
+      "url": "https://swccg.com/wiki/images/a/a3/Scarif_League_26_April_2023_two_players_at_a_long_table.jpg",
+      "timestamp": "2026-11-30T06:31:44Z",
+      "bytes": 1503013,
+      "sha256": "ea45f1b3e4f1d9ac5ea466875f9feef07535e65d1f446f0ea7b735dd986980ba",
+      "sha1": "60c4cf3e12d78c127104a8bda8d5f7d784eac27a",
+      "repo_path": "preservation/issue-1369/wiki-originals/Scarif_League_26_April_2023_two_players_at_a_long_table.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique #scarif still from Slack u8g11 onto existing Scarif League or 2024 Regional Championships."
+    },
+    {
+      "title": "File:Scarif League 26 April 2023 two players at a table.jpg",
+      "url": "https://swccg.com/wiki/images/1/13/Scarif_League_26_April_2023_two_players_at_a_table.jpg",
+      "timestamp": "2026-11-30T06:31:47Z",
+      "bytes": 2006233,
+      "sha256": "88a51c04e1efba5c88e5fe3b3cdd21e4aa5b46133b1868f9891caae40f2cad3c",
+      "sha1": "756ab86a6dc3e23eebab62f55a661e76e51921e1",
+      "repo_path": "preservation/issue-1369/wiki-originals/Scarif_League_26_April_2023_two_players_at_a_table.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique #scarif still from Slack u8g11 onto existing Scarif League or 2024 Regional Championships."
+    },
+    {
+      "title": "File:Scarif League 26 April 2023 Anthony Howard at the tables.jpg",
+      "url": "https://swccg.com/wiki/images/d/d3/Scarif_League_26_April_2023_Anthony_Howard_at_the_tables.jpg",
+      "timestamp": "2026-11-30T06:31:50Z",
+      "bytes": 1476890,
+      "sha256": "a4b3f4dd02d99e9ec70cd97a3dd910c0e525359538d37013d1c5158b6ffaf9e9",
+      "sha1": "78d0208051851153ebf48bbb97841d7d74698b83",
+      "repo_path": "preservation/issue-1369/wiki-originals/Scarif_League_26_April_2023_Anthony_Howard_at_the_tables.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique #scarif still from Slack u8g11 onto existing Scarif League or 2024 Regional Championships."
+    },
+    {
+      "title": "File:Scarif League 26 April 2023 man in a purple Star Wars T-shirt.jpg",
+      "url": "https://swccg.com/wiki/images/1/10/Scarif_League_26_April_2023_man_in_a_purple_Star_Wars_T-shirt.jpg",
+      "timestamp": "2026-11-30T06:31:53Z",
+      "bytes": 1605339,
+      "sha256": "c9a2ebe37f8bdeb0a382cb314571c7f318a5d930e942c603ac1dbba8cd7a29a0",
+      "sha1": "8d85feffcfbb0e50a7d5996c8e4f6c19082a2872",
+      "repo_path": "preservation/issue-1369/wiki-originals/Scarif_League_26_April_2023_man_in_a_purple_Star_Wars_T-shirt.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique #scarif still from Slack u8g11 onto existing Scarif League or 2024 Regional Championships."
+    },
+    {
+      "title": "File:2024 Scarif Regionals two players at a table.jpg",
+      "url": "https://swccg.com/wiki/images/e/e6/2024_Scarif_Regionals_two_players_at_a_table.jpg",
+      "timestamp": "2026-11-30T06:31:55Z",
+      "bytes": 1827591,
+      "sha256": "a480e91f0b25fa00a4068b21c067d191cefbc535544c14bfa103013f65a8e3b3",
+      "sha1": "0540141602751f28f478bfec59cbbb17cfcd7e49",
+      "repo_path": "preservation/issue-1369/wiki-originals/2024_Scarif_Regionals_two_players_at_a_table.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique #scarif still from Slack u8g11 onto existing Scarif League or 2024 Regional Championships."
+    },
+    {
+      "title": "File:2024 Scarif Regionals Daniel Amor at a table.jpg",
+      "url": "https://swccg.com/wiki/images/9/92/2024_Scarif_Regionals_Daniel_Amor_at_a_table.jpg",
+      "timestamp": "2026-11-30T06:31:59Z",
+      "bytes": 1698738,
+      "sha256": "3d74b7c91802a63132b945cd31efefd1c1036fe5244e376e0b8dcaf4be03f3ec",
+      "sha1": "beb603a5083fe3b6bbff025eb9e986801d25d967",
+      "repo_path": "preservation/issue-1369/wiki-originals/2024_Scarif_Regionals_Daniel_Amor_at_a_table.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique #scarif still from Slack u8g11 onto existing Scarif League or 2024 Regional Championships."
+    },
+    {
+      "title": "File:2024 Scarif Regionals Daniel Amor Anthony Howard and a player.jpg",
+      "url": "https://swccg.com/wiki/images/3/3c/2024_Scarif_Regionals_Daniel_Amor_Anthony_Howard_and_a_player.jpg",
+      "timestamp": "2026-11-30T06:32:01Z",
+      "bytes": 1760309,
+      "sha256": "83a6dcc2affe1eb4b894677db6cbf499726ea76f64e4955d2ef167b29e732efe",
+      "sha1": "9df204693f9e42fa4e98fcfdcc14162fc4e532bd",
+      "repo_path": "preservation/issue-1369/wiki-originals/2024_Scarif_Regionals_Daniel_Amor_Anthony_Howard_and_a_player.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique #scarif still from Slack u8g11 onto existing Scarif League or 2024 Regional Championships."
+    },
+    {
+      "title": "File:2024 Scarif Regionals Daniel Amor with a trophy.jpg",
+      "url": "https://swccg.com/wiki/images/c/c4/2024_Scarif_Regionals_Daniel_Amor_with_a_trophy.jpg",
+      "timestamp": "2026-11-30T06:32:05Z",
+      "bytes": 1863003,
+      "sha256": "50a92449a5b83f66209957cf786c3710b05482f264255dd593d9fefc5b4ae174",
+      "sha1": "f2480171c103d3ff0e0121b93f45039a8202b217",
+      "repo_path": "preservation/issue-1369/wiki-originals/2024_Scarif_Regionals_Daniel_Amor_with_a_trophy.jpg",
+      "note": "Public version, 30 Nov 2026 (America/Caracas): dested unique #scarif still from Slack u8g11 onto existing Scarif League or 2024 Regional Championships."
     }
   ],
-  "note": "Added 13 dested originals on 29 Nov 2026 (America/Puerto_Rico): six unique 2023 Endor Grand Prix stills and seven unique 2023 Nevada State Championship stills. Added 4 dested originals on 29 Nov 2026 (America/Puerto_Rico): File:2024 Supreme Southern Showdown evening gathering 11 January.jpg and three unique 2024 Naboo Regionals stills. Added 7 dested originals on 29 Nov 2026 (America/Puerto_Rico): one 2025 Las Vegas Grand Prix champion trophy still of Joe Olson and six unique 2025 Las Vegas Grand Prix hall stills. Added 29 Nov 2026 (America/Puerto_Rico): current public version of File:Joe Olson and Sam Tashima 2025 Las Vegas Grand Prix.jpg (higher-res Slack original, resized to 3000x4000). Added 5 dested originals on 29 Nov 2026 (America/Puerto_Rico): five unique 2024 Ithor Regionals stills (hall play, hall evening, street gathering 15 March, street gathering 17 March, bar gathering 17 March). Added 1 dested original on 29 Nov 2026 (America/Puerto_Rico): File:2025 Naboo Regionals evening gathering.jpg (resized 3000x4000). Added 9 dested originals on 29 Nov 2026 (America/Puerto_Rico): nine unique 2025 Beezer Bowl stills (attendees seated 11 July, two players afternoon 11 July, hall play 11 July, side table 11 July, gathering early 12 July, live music and keyboard 12 July, three attendees 12 July, attendees with art 13 July, two players 13 July). Added 10 dested originals on 29 Nov 2026 (America/Puerto_Rico): ten unique 2025 Beezer Bowl stills from the g07 hold pass (oak table 11 July, main table evening 11 July, prize table 11 July, attendees in the teal room 12 July, attendee in the main room 12 July, two attendees 12 July, teal table 12 July, teal room 13 July, attendees 13 July, five attendees 13 July). Added 3 dested originals on 29 Nov 2026 (America/Puerto_Rico): three unique g08 2025 Beezer Bowl stills (attendee in the teal room 11 July, two players at the long table 11 July, two players at the couch 11 July). Added 4 dested originals on 29 Nov 2026 (America/Puerto_Rico): four more unique g08 2025 Beezer Bowl stills (main room afternoon 11 July, two players in the teal room 13 July, two attendees with prize art 13 July, two attendees with prize prints 13 July). Added 6 dested originals on 29 Nov 2026 (America/Puerto_Rico): six unique g09 2026 Boston Winter Classic stills (elevator attendees 9 January, group in the lobby 10 January, Tatooine Cup II hoodies 10 January, attendees at a prize table 10 January, table with a Players Committee banner 11 January, three attendees 11 January). Added 18 dested originals on 29 Nov 2026 (America/Puerto_Rico): eighteen unique g09 2026 Boston Winter Classic stills (second pass). Added 1 dested original on 30 Nov 2026 (America/Caracas): File:2025 Las Vegas Grand Prix two players at a beige table 2.jpg (g04 F088ZMADRLY)."
+  "note": "Added 13 dested originals on 29 Nov 2026 (America/Puerto_Rico): six unique 2023 Endor Grand Prix stills and seven unique 2023 Nevada State Championship stills. Added 4 dested originals on 29 Nov 2026 (America/Puerto_Rico): File:2024 Supreme Southern Showdown evening gathering 11 January.jpg and three unique 2024 Naboo Regionals stills. Added 7 dested originals on 29 Nov 2026 (America/Puerto_Rico): one 2025 Las Vegas Grand Prix champion trophy still of Joe Olson and six unique 2025 Las Vegas Grand Prix hall stills. Added 29 Nov 2026 (America/Puerto_Rico): current public version of File:Joe Olson and Sam Tashima 2025 Las Vegas Grand Prix.jpg (higher-res Slack original, resized to 3000x4000). Added 5 dested originals on 29 Nov 2026 (America/Puerto_Rico): five unique 2024 Ithor Regionals stills (hall play, hall evening, street gathering 15 March, street gathering 17 March, bar gathering 17 March). Added 1 dested original on 29 Nov 2026 (America/Puerto_Rico): File:2025 Naboo Regionals evening gathering.jpg (resized 3000x4000). Added 9 dested originals on 29 Nov 2026 (America/Puerto_Rico): nine unique 2025 Beezer Bowl stills (attendees seated 11 July, two players afternoon 11 July, hall play 11 July, side table 11 July, gathering early 12 July, live music and keyboard 12 July, three attendees 12 July, attendees with art 13 July, two players 13 July). Added 10 dested originals on 29 Nov 2026 (America/Puerto_Rico): ten unique 2025 Beezer Bowl stills from the g07 hold pass (oak table 11 July, main table evening 11 July, prize table 11 July, attendees in the teal room 12 July, attendee in the main room 12 July, two attendees 12 July, teal table 12 July, teal room 13 July, attendees 13 July, five attendees 13 July). Added 3 dested originals on 29 Nov 2026 (America/Puerto_Rico): three unique g08 2025 Beezer Bowl stills (attendee in the teal room 11 July, two players at the long table 11 July, two players at the couch 11 July). Added 4 dested originals on 29 Nov 2026 (America/Puerto_Rico): four more unique g08 2025 Beezer Bowl stills (main room afternoon 11 July, two players in the teal room 13 July, two attendees with prize art 13 July, two attendees with prize prints 13 July). Added 6 dested originals on 29 Nov 2026 (America/Puerto_Rico): six unique g09 2026 Boston Winter Classic stills (elevator attendees 9 January, group in the lobby 10 January, Tatooine Cup II hoodies 10 January, attendees at a prize table 10 January, table with a Players Committee banner 11 January, three attendees 11 January). Added 18 dested originals on 29 Nov 2026 (America/Puerto_Rico): eighteen unique g09 2026 Boston Winter Classic stills (second pass). Added 1 dested original on 30 Nov 2026 (America/Caracas): File:2025 Las Vegas Grand Prix two players at a beige table 2.jpg (g04 F088ZMADRLY). Added 13 dested originals on 30 Nov 2026 (America/Caracas): nine unique 2023 Scarif League stills and four unique 17 November 2024 Scarif Regionals stills (u8g11)."
 }
