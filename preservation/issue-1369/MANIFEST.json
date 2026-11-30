@@ -2,7 +2,7 @@
   "ticket": "swccg-guild/work#1369",
   "parent_epic": "swccg-guild/work#139",
   "unit": "U5",
-  "wiki_originals_count": 238,
+  "wiki_originals_count": 239,
   "wiki_originals": [
     {
       "title": "File:2023 Endor Grand Prix Friday Palpatine sealed boxes.jpg",
@@ -2146,7 +2146,17 @@
       "sha256": "17d66ceb1db39bb8aa5837504cb34464a09bc4df89079d5bfaa7a6890d1c5ef5",
       "sha1": "54eac727bd2a88736952ba8a5b6b507d5de6acb2",
       "repo_path": "preservation/issue-1369/wiki-originals/2024_Ithor_Regionals_street_gathering_15_March.jpg"
+    },
+    {
+      "title": "File:2025 Naboo Regionals evening gathering.jpg",
+      "url": "https://swccg.com/wiki/images/6/6c/2025_Naboo_Regionals_evening_gathering.jpg",
+      "timestamp": "2026-11-30T02:02:19Z",
+      "bytes": 1801210,
+      "sha256": "34e31d99b9668e85abd0ccfb2592a454a6562452b5403fe4e860d6b01efe6684",
+      "sha1": "8d44f7ffb0ef32f5592879fa952dcf44fab55db8",
+      "repo_path": "preservation/issue-1369/wiki-originals/2025_Naboo_Regionals_evening_gathering.jpg",
+      "note": "Public version, 29 Nov 2026 (America/Puerto_Rico): Slack original (F092AKPCN22, 4284x5712, 2134188 bytes) resized to 3000x4000 to fit the 2 MB upload limit."
     }
   ],
-  "note": "Added 13 dested originals on 29 Nov 2026 (America/Puerto_Rico): six unique 2023 Endor Grand Prix stills and seven unique 2023 Nevada State Championship stills. Added 4 dested originals on 29 Nov 2026 (America/Puerto_Rico): File:2024 Supreme Southern Showdown evening gathering 11 January.jpg and three unique 2024 Naboo Regionals stills. Added 7 dested originals on 29 Nov 2026 (America/Puerto_Rico): one 2025 Las Vegas Grand Prix champion trophy still of Joe Olson and six unique 2025 Las Vegas Grand Prix hall stills. Added 29 Nov 2026 (America/Puerto_Rico): current public version of File:Joe Olson and Sam Tashima 2025 Las Vegas Grand Prix.jpg (higher-res Slack original, resized to 3000x4000). Added 5 dested originals on 29 Nov 2026 (America/Puerto_Rico): five unique 2024 Ithor Regionals stills (hall play, hall evening, street gathering 15 March, street gathering 17 March, bar gathering 17 March)."
+  "note": "Added 13 dested originals on 29 Nov 2026 (America/Puerto_Rico): six unique 2023 Endor Grand Prix stills and seven unique 2023 Nevada State Championship stills. Added 4 dested originals on 29 Nov 2026 (America/Puerto_Rico): File:2024 Supreme Southern Showdown evening gathering 11 January.jpg and three unique 2024 Naboo Regionals stills. Added 7 dested originals on 29 Nov 2026 (America/Puerto_Rico): one 2025 Las Vegas Grand Prix champion trophy still of Joe Olson and six unique 2025 Las Vegas Grand Prix hall stills. Added 29 Nov 2026 (America/Puerto_Rico): current public version of File:Joe Olson and Sam Tashima 2025 Las Vegas Grand Prix.jpg (higher-res Slack original, resized to 3000x4000). Added 5 dested originals on 29 Nov 2026 (America/Puerto_Rico): five unique 2024 Ithor Regionals stills (hall play, hall evening, street gathering 15 March, street gathering 17 March, bar gathering 17 March). Added 1 dested original on 29 Nov 2026 (America/Puerto_Rico): File:2025 Naboo Regionals evening gathering.jpg (resized 3000x4000)."
 }
