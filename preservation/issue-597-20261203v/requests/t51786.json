@@ -1,0 +1,91 @@
+{
+ "schema_version": 1,
+ "generation": 0,
+ "subject": {
+  "kind": "source_snapshot",
+  "title": "https://swccg.com/snapshots/forum/t51786.html",
+  "original_version_url": "https://swccg.com/snapshots/forum/t51786.html",
+  "content_sha256": "edc2cef0afa63e212d9ccf7d006f928adaa39c52b3c541207941aaae4343d060",
+  "bytes": 2106538
+ },
+ "source": {
+  "url": "https://swccg.com/snapshots/forum/t51786.html",
+  "primary_url": "https://forum.starwarsccg.org/viewtopic.php?t=51786",
+  "sha256": "edc2cef0afa63e212d9ccf7d006f928adaa39c52b3c541207941aaae4343d060",
+  "bytes": 2106538,
+  "checked_evidence": {
+   "path": "https://github.com/billbisco/swccg-wiki-files/blob/d2312f249948ea37968c9ba4ae0e639073d04406/preservation/issue-597-20261203v/checked-source-mappings.json",
+   "sha256": "194a4129aad25da633562de41785bb35cda64dbf516eea8a2fe37614d1bffcb6"
+  },
+  "representation": "checked_self_contained_snapshot",
+  "provenance_equivalence": {
+   "primary_url": "https://forum.starwarsccg.org/viewtopic.php?t=51786",
+   "snapshot_url": "https://swccg.com/snapshots/forum/t51786.html",
+   "primary_html_sha256": "1f238257032be9b2ac8343aa83289f4f83583db7e3c283099c3e99c5738a5331",
+   "snapshot_html_sha256": "edc2cef0afa63e212d9ccf7d006f928adaa39c52b3c541207941aaae4343d060",
+   "primary_article_text_sha256": "6de25f70fca9d8bf5c74ac11448e2844248068d1cffc91d39920ccdde99dae0f",
+   "snapshot_article_text_sha256": "6de25f70fca9d8bf5c74ac11448e2844248068d1cffc91d39920ccdde99dae0f",
+   "evidence_path": "checked-source-mappings.json",
+   "evidence_sha256": "194a4129aad25da633562de41785bb35cda64dbf516eea8a2fe37614d1bffcb6"
+  }
+ },
+ "readiness": {
+  "ready": false,
+  "reason": "Checked compiled representation independently restored from public Git (billbisco/swccg-wiki-files d2312f249948ea37968c9ba4ae0e639073d04406); central owner stages and captures after exact-object approval.",
+  "stage_bytes": 2106538
+ },
+ "owner": "Claude for swccg-guild/work#597",
+ "continuation": "swccg-guild/work#597: preserve this exact checked snapshot through the existing serialized central owner workflow (Archive Droid, #1359); verify replay bytes/text, then add the Preserved copy to the citing wiki pages.",
+ "approval_scope": {
+  "ticket": 597,
+  "scope": "Checked self-contained swccg.com snapshot for #597 (Virtual Blocks / 9.1 / flip-card dates): forum topic t=51786 (9.1 Preview Cards, Jul 2013), cited on Talk:Virtual Block 9"
+ },
+ "backup_receipt": {
+  "schema_version": 1,
+  "subject": {
+   "kind": "source_snapshot",
+   "title": "https://swccg.com/snapshots/forum/t51786.html",
+   "original_version_url": "https://swccg.com/snapshots/forum/t51786.html",
+   "content_sha256": "edc2cef0afa63e212d9ccf7d006f928adaa39c52b3c541207941aaae4343d060",
+   "bytes": 2106538
+  },
+  "storage": {
+   "kind": "git",
+   "repository": "https://github.com/billbisco/swccg-wiki-files",
+   "commit": "d2312f249948ea37968c9ba4ae0e639073d04406",
+   "path": "preservation/issue-597-20261203v/snapshots/forum/t51786.html"
+  },
+  "verification": {
+   "status": "verified",
+   "independent": true,
+   "restored_sha256": "edc2cef0afa63e212d9ccf7d006f928adaa39c52b3c541207941aaae4343d060",
+   "restored_bytes": 2106538,
+   "verified_at": "2026-12-03T17:30:49+00:00",
+   "method": "raw.githubusercontent.com readback at commit d2312f249948ea37968c9ba4ae0e639073d04406 (Claude cloud session, separate host from the PC VM that pushed) and exact file hash"
+  }
+ },
+ "source_backup_receipt": {
+  "schema_version": 1,
+  "subject": {
+   "kind": "source_snapshot",
+   "title": "https://swccg.com/snapshots/forum/t51786.html",
+   "original_version_url": "https://swccg.com/snapshots/forum/t51786.html",
+   "content_sha256": "edc2cef0afa63e212d9ccf7d006f928adaa39c52b3c541207941aaae4343d060",
+   "bytes": 2106538
+  },
+  "storage": {
+   "kind": "git",
+   "repository": "https://github.com/billbisco/swccg-wiki-files",
+   "commit": "d2312f249948ea37968c9ba4ae0e639073d04406",
+   "path": "preservation/issue-597-20261203v/snapshots/forum/t51786.html"
+  },
+  "verification": {
+   "status": "verified",
+   "independent": true,
+   "restored_sha256": "edc2cef0afa63e212d9ccf7d006f928adaa39c52b3c541207941aaae4343d060",
+   "restored_bytes": 2106538,
+   "verified_at": "2026-12-03T17:30:49+00:00",
+   "method": "raw.githubusercontent.com readback at commit d2312f249948ea37968c9ba4ae0e639073d04406 (Claude cloud session, separate host from the PC VM that pushed) and exact file hash"
+  }
+ }
+}
