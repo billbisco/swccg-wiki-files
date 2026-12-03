@@ -1,0 +1,28 @@
+{
+ "schema": "checked-source-mappings/1",
+ "ticket": "https://github.com/swccg-guild/work/issues/386",
+ "mappings": [
+  {
+   "primary_url": "https://forum.starwarsccg.org/viewtopic.php?t=87076",
+   "snapshot_url": "https://swccg.com/snapshots/forum/t87076.html",
+   "fetched_at": "2026-12-03T01:45:02Z",
+   "fetch_route": "FlareSolverr 3.5.2 on gemp (127.0.0.1:8191), request.get, no named session",
+   "pages": "Page 1 of 1 (single post)",
+   "sid_removed_from_urls": true,
+   "builder": "authoring/make_snapshot.py (billbisco/swccg-wiki @ /opt/swccg-ops/repos/swccg-wiki 9ffe41f01d) --flaresolverr; 43 decorative assets MISSING (topic icons, avatar, spoiler/download icons); all 10 stylesheets OK",
+   "primary_html_sha256": "bffedc723ba1578e853bb27b6fe2bc2d8a8d391c9d36b8119f00ebe4d886ea7b",
+   "primary_html_bytes": 102485,
+   "snapshot_html_sha256": "e922cbf825173431ab35328616269af71fecb7aca54160e730894d78c1c3a4cf",
+   "snapshot_html_bytes": 1722216,
+   "article_text_method": "topic title (h2.topic-title) + each post's p.author and div.content + dl.file attachment boxes; tags stripped, HTML entities unescaped, whitespace collapsed; SHA-256 of UTF-8",
+   "primary_article_text_sha256": "dc181ca8f03cfc96309ad62385b29e9f982ca688c49e4a7eaaae960139685f7f",
+   "snapshot_article_text_sha256": "dc181ca8f03cfc96309ad62385b29e9f982ca688c49e4a7eaaae960139685f7f",
+   "article_text": "Retro Decklists Post by Solidsnack3 » November 2nd, 2026, 9:51 am For those interested in the Retro Decklists for the event, they are posted below and on our website. Grats to Will Tarbox on the win and for running the event: https://www.starwarsccg.org/tournaments/#decklists Prem-DS2 Worlds 26 Retro.zip (8.45 KiB) Downloaded 2 times Prem-DS2 Worlds 26 Retro.zip (8.45 KiB) Downloaded 2 times",
+   "cites": [
+    "2026 Retro World Championship (Run by: Will Tarbox; GEMP import files)",
+    "Will Tarbox (Service row)",
+    "8 x 2026 Retro Worlds deck pages (Sources)"
+   ]
+  }
+ ]
+}
