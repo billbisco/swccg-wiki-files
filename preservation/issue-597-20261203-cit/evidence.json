@@ -1,0 +1,536 @@
+{
+ "schema": "swccg-preservation-check-evidence/1",
+ "ticket": "https://github.com/swccg-guild/work/issues/597",
+ "prepared_by": "Claude for #597, 3 Dec 2026",
+ "purpose": "Registration of the 48 GitHub blob URLs newly cited by the #597 citation-fix drafts (r597cit: hires PNG replacements for 404 blob links and pinned blobs replacing commits/master and tree views). 32 were already registered under #597 (backup commit 6ed2d10e); the other 16 are registered from this folder.",
+ "method": {
+  "fetch": "Exact github.com blob page fetched from Bill's PC VM (Python urllib, HTTP 200, no redirect away from the cited URL) on 3 Dec 2026.",
+  "github": "github.com blob pages: the page must name exactly one full 40-hex commit extending the cited ref (\"currentOid\"); the raw file at the full commit answered 200 and its SHA-256/size are recorded (#1377 rule).",
+  "existing_capture": "Wayback CDX (exact URL, statuscode 200) checked 3 Dec 2026 05:48 UTC: no capture for any of the 48.",
+  "backup": "Page payloads packed as a tar.xz in this folder, member native/<sha256>; receipts come from an independent readback of the pushed commit."
+ },
+ "parts": [
+  {
+   "name": "597-cit-sources-20261203-part01.tar.xz",
+   "sha256": "8f9dc421f8b0a38293ad31639c3f538c54bd08c8d241cf7d55d461a16f82d67b",
+   "bytes": 41992,
+   "uncompressed_bytes": 2980254
+  }
+ ],
+ "registered_items": [
+  {
+   "url": "https://github.com/swccgpc/holotable/blob/022435b7929e4de26dafbcb1de2ec1d6d04d2153/Images-HT/starwars/EnhancedJabbasPalace-Dark/large/dengarwithblastercarbine.gif",
+   "class": "gh-blob",
+   "citing_pages": [
+    "Dengar With Blaster Carbine (PC Errata 2018 E card)"
+   ],
+   "fetched_at": "2026-12-03T06:13:25Z",
+   "status": 200,
+   "content_type": "text/html; charset=utf-8",
+   "sha256": "396e49b8e85d663902ac08d016377a6e9091ff6b3b070659d32a64c83485e7e8",
+   "bytes": 178262,
+   "sha1_base32": "JT3TPGN4OBI5U7WKCRHKRKUHI74TINNV",
+   "github_object": {
+    "owner": "swccgpc",
+    "repo": "holotable",
+    "kind": "blob",
+    "ref": "022435b7929e4de26dafbcb1de2ec1d6d04d2153",
+    "path": "Images-HT/starwars/EnhancedJabbasPalace-Dark/large/dengarwithblastercarbine.gif",
+    "commit": "022435b7929e4de26dafbcb1de2ec1d6d04d2153",
+    "file_sha256": "46f6fac1fb2b30c99a08fc440789314b49a96b28624749167409e7d1f24d290b",
+    "file_bytes": 98551
+   },
+   "cdx": []
+  },
+  {
+   "url": "https://github.com/swccgpc/holotable/blob/04fafe9a4fc2c8a87e045ba98e3a4c685106d50c/Images-HT/starwars/Virtual21-Light/hires/ajedisfury.png",
+   "class": "gh-blob",
+   "citing_pages": [
+    "A Jedi's Fury (Errata)"
+   ],
+   "fetched_at": "2026-12-03T06:13:27Z",
+   "status": 200,
+   "content_type": "text/html; charset=utf-8",
+   "sha256": "2bfb6fb99479aae5e52f223b97d09976c07a5a18257940a48edd2ed19d460628",
+   "bytes": 188911,
+   "sha1_base32": "6KFS5E6KPN4OR4WH27IYZTBLDPZOJLGY",
+   "github_object": {
+    "owner": "swccgpc",
+    "repo": "holotable",
+    "kind": "blob",
+    "ref": "04fafe9a4fc2c8a87e045ba98e3a4c685106d50c",
+    "path": "Images-HT/starwars/Virtual21-Light/hires/ajedisfury.png",
+    "commit": "04fafe9a4fc2c8a87e045ba98e3a4c685106d50c",
+    "file_sha256": "433bfa8f18c97885e3f2f42d372d2c6b4764f8692bd7ca0365aa6e1afaa6d009",
+    "file_bytes": 367284
+   },
+   "cdx": []
+  },
+  {
+   "url": "https://github.com/swccgpc/holotable/blob/2494181434fdfa411310a5b0e0d0aa18ef8b64de/Images-HT/starwars/Virtual22-Dark/hires/aplek.png",
+   "class": "gh-blob",
+   "citing_pages": [
+    "Ap'lek"
+   ],
+   "fetched_at": "2026-12-03T06:13:38Z",
+   "status": 200,
+   "content_type": "text/html; charset=utf-8",
+   "sha256": "d2a0776a82b58a5e50b3d955db1d670868c11c1258969c19f3ce60fd54c21b76",
+   "bytes": 186034,
+   "sha1_base32": "X536M5L47NNFTMZ7PNFCPN6BMYUS2Y3Y",
+   "github_object": {
+    "owner": "swccgpc",
+    "repo": "holotable",
+    "kind": "blob",
+    "ref": "2494181434fdfa411310a5b0e0d0aa18ef8b64de",
+    "path": "Images-HT/starwars/Virtual22-Dark/hires/aplek.png",
+    "commit": "2494181434fdfa411310a5b0e0d0aa18ef8b64de",
+    "file_sha256": "ad164e45d692b68900eb5a61e47b4689cb80d304873f63718338389b438cb261",
+    "file_bytes": 328303
+   },
+   "cdx": []
+  },
+  {
+   "url": "https://github.com/swccgpc/holotable/blob/2494181434fdfa411310a5b0e0d0aa18ef8b64de/Images-HT/starwars/Virtual22-Dark/hires/kylomasteroftheknightsofren.png",
+   "class": "gh-blob",
+   "citing_pages": [
+    "Kylo, Master Of The Knights Of Ren|Kylo, Master Of The Knights Of Ren (Errata)"
+   ],
+   "fetched_at": "2026-12-03T06:13:41Z",
+   "status": 200,
+   "content_type": "text/html; charset=utf-8",
+   "sha256": "7f9208a3b13076dfb1fc1d900bf7aca0fd42a3c0656d32849cd631480a627f1f",
+   "bytes": 187001,
+   "sha1_base32": "BKBLYDUNYGNWZ46GWEBTD6HRZKDSLTYR",
+   "github_object": {
+    "owner": "swccgpc",
+    "repo": "holotable",
+    "kind": "blob",
+    "ref": "2494181434fdfa411310a5b0e0d0aa18ef8b64de",
+    "path": "Images-HT/starwars/Virtual22-Dark/hires/kylomasteroftheknightsofren.png",
+    "commit": "2494181434fdfa411310a5b0e0d0aa18ef8b64de",
+    "file_sha256": "04b82df0f17653ebdce7ddf8fe23cdd6fe9dd1a7bd8cdfd47a9b824ae1d48556",
+    "file_bytes": 344647
+   },
+   "cdx": []
+  },
+  {
+   "url": "https://github.com/swccgpc/holotable/blob/2494181434fdfa411310a5b0e0d0aa18ef8b64de/Images-HT/starwars/Virtual22-Dark/hires/yourpowersareweakoldman.png",
+   "class": "gh-blob",
+   "citing_pages": [
+    "Your Powers Are Weak, Old Man (V)|Your Powers Are Weak, Old Man (V) (Errata)"
+   ],
+   "fetched_at": "2026-12-03T06:13:43Z",
+   "status": 200,
+   "content_type": "text/html; charset=utf-8",
+   "sha256": "d3f281f3e419e936f346eae8937db19f48d2dace63e99633a2681656e3e93607",
+   "bytes": 186162,
+   "sha1_base32": "TVLFDV7I4GCNYV5KMXJTSCA3DN55LIWP",
+   "github_object": {
+    "owner": "swccgpc",
+    "repo": "holotable",
+    "kind": "blob",
+    "ref": "2494181434fdfa411310a5b0e0d0aa18ef8b64de",
+    "path": "Images-HT/starwars/Virtual22-Dark/hires/yourpowersareweakoldman.png",
+    "commit": "2494181434fdfa411310a5b0e0d0aa18ef8b64de",
+    "file_sha256": "62ed344fba50ad282cde4934f2b1cc3ff6020691b544d537b8aa1c941e6df789",
+    "file_bytes": 284039
+   },
+   "cdx": []
+  },
+  {
+   "url": "https://github.com/swccgpc/holotable/blob/2494181434fdfa411310a5b0e0d0aa18ef8b64de/Images-HT/starwars/Virtual22-Light/hires/theempireknowswerehere.png",
+   "class": "gh-blob",
+   "citing_pages": [
+    "The Empire Knows We're Here / Prepare For Ground Assault"
+   ],
+   "fetched_at": "2026-12-03T06:13:45Z",
+   "status": 200,
+   "content_type": "text/html; charset=utf-8",
+   "sha256": "5f093e2f5e6ff430018e0873804313948b0a1c6a68e944a5c53cd2ef792ccf58",
+   "bytes": 186784,
+   "sha1_base32": "K4ASK2JQE7QY6BD6AFL7SK7J74RDMEGV",
+   "github_object": {
+    "owner": "swccgpc",
+    "repo": "holotable",
+    "kind": "blob",
+    "ref": "2494181434fdfa411310a5b0e0d0aa18ef8b64de",
+    "path": "Images-HT/starwars/Virtual22-Light/hires/theempireknowswerehere.png",
+    "commit": "2494181434fdfa411310a5b0e0d0aa18ef8b64de",
+    "file_sha256": "26eda24cc4711b0bb639054eb2d898750e08d1618c795e93a9db2fb5211f9bb0",
+    "file_bytes": 430512
+   },
+   "cdx": []
+  },
+  {
+   "url": "https://github.com/swccgpc/holotable/blob/335d47f6b929debedbac9376b863af4442469f36/Images-HT/starwars/Virtual23-Dark/hires/bespin.png",
+   "class": "gh-blob",
+   "citing_pages": [
+    "Bespin (V) (Errata)"
+   ],
+   "fetched_at": "2026-12-03T06:14:21Z",
+   "status": 200,
+   "content_type": "text/html; charset=utf-8",
+   "sha256": "3a57838840aefcbd634fec7d32a0aa6c9a9c1374edb219365880de0607ea3be2",
+   "bytes": 185278,
+   "sha1_base32": "HQ6TMZAIM7ZOUFEJWUS6U5TJGBLGBSFH",
+   "github_object": {
+    "owner": "swccgpc",
+    "repo": "holotable",
+    "kind": "blob",
+    "ref": "335d47f6b929debedbac9376b863af4442469f36",
+    "path": "Images-HT/starwars/Virtual23-Dark/hires/bespin.png",
+    "commit": "335d47f6b929debedbac9376b863af4442469f36",
+    "file_sha256": "de66c43a94a633679c0d96edde7c5e7bfcff0bd2d5a3d6741b8f10747ac7b624",
+    "file_bytes": 336094
+   },
+   "cdx": []
+  },
+  {
+   "url": "https://github.com/swccgpc/holotable/blob/335d47f6b929debedbac9376b863af4442469f36/Images-HT/starwars/Virtual23-Dark/hires/js1975.png",
+   "class": "gh-blob",
+   "citing_pages": [
+    "JS-1975|JS-1975 (Errata)"
+   ],
+   "fetched_at": "2026-12-03T06:14:24Z",
+   "status": 200,
+   "content_type": "text/html; charset=utf-8",
+   "sha256": "700d1cd5cfa954e5c2f71f095cef90578ec6382fd6bf82edc6e5a870281769c9",
+   "bytes": 187145,
+   "sha1_base32": "W5QVE4G3HZRI74EKHOTPXJJ5KFXLBS2Y",
+   "github_object": {
+    "owner": "swccgpc",
+    "repo": "holotable",
+    "kind": "blob",
+    "ref": "335d47f6b929debedbac9376b863af4442469f36",
+    "path": "Images-HT/starwars/Virtual23-Dark/hires/js1975.png",
+    "commit": "335d47f6b929debedbac9376b863af4442469f36",
+    "file_sha256": "6ab939ebe256a14a119cefb67e843ab5fa798b0c1886d2b1f5833b6a37fbc9cb",
+    "file_bytes": 323182
+   },
+   "cdx": []
+  },
+  {
+   "url": "https://github.com/swccgpc/holotable/blob/335d47f6b929debedbac9376b863af4442469f36/Images-HT/starwars/Virtual23-Dark/hires/physicalchoke.png",
+   "class": "gh-blob",
+   "citing_pages": [
+    "Physical Choke (V)|Physical Choke (V) (Errata)"
+   ],
+   "fetched_at": "2026-12-03T06:14:26Z",
+   "status": 200,
+   "content_type": "text/html; charset=utf-8",
+   "sha256": "345ba4c46b993faa77ead803795e9f21a5bd4e24aaa424efde883583223b272c",
+   "bytes": 186746,
+   "sha1_base32": "PY5RBYNY5JPVJ3QOQWJP7SYOQSIQZ2YP",
+   "github_object": {
+    "owner": "swccgpc",
+    "repo": "holotable",
+    "kind": "blob",
+    "ref": "335d47f6b929debedbac9376b863af4442469f36",
+    "path": "Images-HT/starwars/Virtual23-Dark/hires/physicalchoke.png",
+    "commit": "335d47f6b929debedbac9376b863af4442469f36",
+    "file_sha256": "bd25c97211297147a46ab973ef335c05d46bbd0ece2034d9ea73fcf92c3360bd",
+    "file_bytes": 290490
+   },
+   "cdx": []
+  },
+  {
+   "url": "https://github.com/swccgpc/holotable/blob/335d47f6b929debedbac9376b863af4442469f36/Images-HT/starwars/Virtual23-Dark/hires/theempiresback.png",
+   "class": "gh-blob",
+   "citing_pages": [
+    "The Empire's Back (V)|The Empire's Back (V) (Errata)"
+   ],
+   "fetched_at": "2026-12-03T06:14:29Z",
+   "status": 200,
+   "content_type": "text/html; charset=utf-8",
+   "sha256": "be8cb849ba4bfb3a6afa3e141a6794c7fa718a73056db3ffda279e2e0f10bad9",
+   "bytes": 187088,
+   "sha1_base32": "4VBZTW3MGCNKOJIZPZZAUEKJR63B6M2A",
+   "github_object": {
+    "owner": "swccgpc",
+    "repo": "holotable",
+    "kind": "blob",
+    "ref": "335d47f6b929debedbac9376b863af4442469f36",
+    "path": "Images-HT/starwars/Virtual23-Dark/hires/theempiresback.png",
+    "commit": "335d47f6b929debedbac9376b863af4442469f36",
+    "file_sha256": "ba97b5bd0688c8125ceeca9728cb06b6cad6050c564e034fb4bdffe88238ce07",
+    "file_bytes": 293789
+   },
+   "cdx": []
+  },
+  {
+   "url": "https://github.com/swccgpc/holotable/blob/335d47f6b929debedbac9376b863af4442469f36/Images-HT/starwars/Virtual23-Light/hires/lifeday.png",
+   "class": "gh-blob",
+   "citing_pages": [
+    "Life Day|Life Day (Errata)"
+   ],
+   "fetched_at": "2026-12-03T06:14:31Z",
+   "status": 200,
+   "content_type": "text/html; charset=utf-8",
+   "sha256": "ec3f7fb4266a5a1aeba1c4e83b3685c49c2dadf94b8b54ef3473fc42152f3b89",
+   "bytes": 187681,
+   "sha1_base32": "5ZEICRGWVZZSEAMWO3GL3VEX7536OJB2",
+   "github_object": {
+    "owner": "swccgpc",
+    "repo": "holotable",
+    "kind": "blob",
+    "ref": "335d47f6b929debedbac9376b863af4442469f36",
+    "path": "Images-HT/starwars/Virtual23-Light/hires/lifeday.png",
+    "commit": "335d47f6b929debedbac9376b863af4442469f36",
+    "file_sha256": "d6ee14d4330ce52df1013f9302b1585b482a24bb596067668b63a909d6140c29",
+    "file_bytes": 415378
+   },
+   "cdx": []
+  },
+  {
+   "url": "https://github.com/swccgpc/holotable/blob/335d47f6b929debedbac9376b863af4442469f36/Images-HT/starwars/Virtual23-Light/hires/passagetothealderaansystem.png",
+   "class": "gh-blob",
+   "citing_pages": [
+    "Passage To The Alderaan System|Passage To The Alderaan System (Errata)"
+   ],
+   "fetched_at": "2026-12-03T06:14:34Z",
+   "status": 200,
+   "content_type": "text/html; charset=utf-8",
+   "sha256": "438f3017c10244a735c4c1f3e2ba9db450f9766bd4322b2fc28cb75aa2af2a4c",
+   "bytes": 188329,
+   "sha1_base32": "QFNAT22YGTLPGEKKYXZJGUAW743RGIF4",
+   "github_object": {
+    "owner": "swccgpc",
+    "repo": "holotable",
+    "kind": "blob",
+    "ref": "335d47f6b929debedbac9376b863af4442469f36",
+    "path": "Images-HT/starwars/Virtual23-Light/hires/passagetothealderaansystem.png",
+    "commit": "335d47f6b929debedbac9376b863af4442469f36",
+    "file_sha256": "3b603229acbeed138945f4275f5b18fd871c5b129a4b8b862b0d1caf94109ff0",
+    "file_bytes": 391801
+   },
+   "cdx": []
+  },
+  {
+   "url": "https://github.com/swccgpc/holotable/blob/73ae2bd94d3bb50c349b1a37df01b994962a4a80/Images-HT/starwars/Virtual23-Dark/hires/wuher.png",
+   "class": "gh-blob",
+   "citing_pages": [
+    "Wuher (V)|Wuher (V) (Playtest)"
+   ],
+   "fetched_at": "2026-12-03T06:14:49Z",
+   "status": 200,
+   "content_type": "text/html; charset=utf-8",
+   "sha256": "5c8f6c2e62a70a5598e9038b8f317588debb410f8c8e6e38bd3fc6ced605ac3e",
+   "bytes": 184254,
+   "sha1_base32": "NNERKPXHP7O7V6PFFAQTTYL7COHUI2FD",
+   "github_object": {
+    "owner": "swccgpc",
+    "repo": "holotable",
+    "kind": "blob",
+    "ref": "73ae2bd94d3bb50c349b1a37df01b994962a4a80",
+    "path": "Images-HT/starwars/Virtual23-Dark/hires/wuher.png",
+    "commit": "73ae2bd94d3bb50c349b1a37df01b994962a4a80",
+    "file_sha256": "aa7462b88d8f4b216d390970d00dce332b81454d89a627c1ae0ca35553224611",
+    "file_bytes": 356968
+   },
+   "cdx": []
+  },
+  {
+   "url": "https://github.com/swccgpc/holotable/blob/73ae2bd94d3bb50c349b1a37df01b994962a4a80/Images-HT/starwars/Virtual23-Dark/hires/zuckusswithsnarerifle.png",
+   "class": "gh-blob",
+   "citing_pages": [
+    "Zuckuss With Snare Rifle"
+   ],
+   "fetched_at": "2026-12-03T06:14:52Z",
+   "status": 200,
+   "content_type": "text/html; charset=utf-8",
+   "sha256": "7f5ecca94766f6cb933671bd456d8e24fe8863909a24e2269c7377c9931820d0",
+   "bytes": 184603,
+   "sha1_base32": "4B63XPDGMITQ7HIEKHOTZR2SDXQFZOUL",
+   "github_object": {
+    "owner": "swccgpc",
+    "repo": "holotable",
+    "kind": "blob",
+    "ref": "73ae2bd94d3bb50c349b1a37df01b994962a4a80",
+    "path": "Images-HT/starwars/Virtual23-Dark/hires/zuckusswithsnarerifle.png",
+    "commit": "73ae2bd94d3bb50c349b1a37df01b994962a4a80",
+    "file_sha256": "eb8534afa819c705ec28503207e80594564fe8f76272c7cd22f3df1cd9135c1b",
+    "file_bytes": 352150
+   },
+   "cdx": []
+  },
+  {
+   "url": "https://github.com/swccgpc/holotable/blob/73ae2bd94d3bb50c349b1a37df01b994962a4a80/Images-HT/starwars/Virtual23-Light/hires/jynersoheroicrebel.png",
+   "class": "gh-blob",
+   "citing_pages": [
+    "Jyn Erso, Heroic Rebel|Jyn Erso, Heroic Rebel (Playtest)"
+   ],
+   "fetched_at": "2026-12-03T06:15:16Z",
+   "status": 200,
+   "content_type": "text/html; charset=utf-8",
+   "sha256": "e695a94c77860b226813e696b664d54618a0c584a1ccc281ab9fa5c5d87b6f7e",
+   "bytes": 184977,
+   "sha1_base32": "QHWJYZMPYM3LAEOUE43BJF2TL7S3HIPM",
+   "github_object": {
+    "owner": "swccgpc",
+    "repo": "holotable",
+    "kind": "blob",
+    "ref": "73ae2bd94d3bb50c349b1a37df01b994962a4a80",
+    "path": "Images-HT/starwars/Virtual23-Light/hires/jynersoheroicrebel.png",
+    "commit": "73ae2bd94d3bb50c349b1a37df01b994962a4a80",
+    "file_sha256": "fd700db743b3a647e7efc1f27c42b0907f1d196f0bdee0d8422ab4725e47db9b",
+    "file_bytes": 391270
+   },
+   "cdx": []
+  },
+  {
+   "url": "https://github.com/swccgpc/holotable/blob/9d2c01ed1603f793dc8a0569c99d4b544378da9b/Images-HT/starwars/Virtual19-Light/large/liberationoflothal.gif",
+   "class": "gh-blob",
+   "citing_pages": [
+    "Zero Hour / Liberation Of Lothal (Errata 2)"
+   ],
+   "fetched_at": "2026-12-03T06:15:39Z",
+   "status": 200,
+   "content_type": "text/html; charset=utf-8",
+   "sha256": "0ec0cabbc980fef9946e1aaf2260e77fce39abe2fba22ae1a2a8b96ccaa1fecd",
+   "bytes": 190999,
+   "sha1_base32": "7TRA7ZTRDFUKV3LSBFDACQMCIIEHZPIR",
+   "github_object": {
+    "owner": "swccgpc",
+    "repo": "holotable",
+    "kind": "blob",
+    "ref": "9d2c01ed1603f793dc8a0569c99d4b544378da9b",
+    "path": "Images-HT/starwars/Virtual19-Light/large/liberationoflothal.gif",
+    "commit": "9d2c01ed1603f793dc8a0569c99d4b544378da9b",
+    "file_sha256": "2a2fa832c95749afa4158482fb3e9685a183600ca5e73bc39bc467d827454852",
+    "file_bytes": 443068
+   },
+   "cdx": []
+  }
+ ],
+ "already_registered": [
+  {
+   "url": "https://github.com/swccgpc/holotable/blob/12d0bca60d8b85645ae7a6604003ce24123ce97c/Images-HT/starwars/Virtual17-Light/large/endoranakinsfuneralpyre.gif",
+   "object_id": "cdc22de9196b33f81ff11f73ed547d1f5ed53d38c4f2fbb1dc7eaeb48d7253fa"
+  },
+  {
+   "url": "https://github.com/swccgpc/holotable/blob/12d0bca60d8b85645ae7a6604003ce24123ce97c/Images-HT/starwars/Virtual19-Dark/large/lothal.gif",
+   "object_id": "083592f73b9d5df7a584dbefb0c31ab5cb66fbed99191c222d6f0e815d9a2094"
+  },
+  {
+   "url": "https://github.com/swccgpc/holotable/blob/12d0bca60d8b85645ae7a6604003ce24123ce97c/Images-HT/starwars/Virtual19-Light/large/lothal.gif",
+   "object_id": "10222a778280a7ff3f4a72f58e353719cc4ddbd11e6218ce126746006bce1c04"
+  },
+  {
+   "url": "https://github.com/swccgpc/holotable/blob/25528d7b73b5e6206de765d700504be693fc39da/Images-HT/starwars/Virtual19-Dark/large/agreattacticiancreatesplans.gif",
+   "object_id": "ebf01cd2c67fc4b359c1831374aa0f916c15e8ea3edb881bf3b7bfce412a5ffe"
+  },
+  {
+   "url": "https://github.com/swccgpc/holotable/blob/25528d7b73b5e6206de765d700504be693fc39da/Images-HT/starwars/Virtual19-Dark/large/fennecshand.gif",
+   "object_id": "b6a641dab0d0d5e7fa4a4d6ccd78b33f336124efa9556277bef28dfef554b9b2"
+  },
+  {
+   "url": "https://github.com/swccgpc/holotable/blob/25528d7b73b5e6206de765d700504be693fc39da/Images-HT/starwars/Virtual19-Dark/large/lothal.gif",
+   "object_id": "8588360b025c935f5316a28e2446d664f8c3bfebe672bfaf35812aa335c12dfd"
+  },
+  {
+   "url": "https://github.com/swccgpc/holotable/blob/25528d7b73b5e6206de765d700504be693fc39da/Images-HT/starwars/Virtual19-Dark/large/lothaladvancedprojectslaboratory.gif",
+   "object_id": "4a4fc19eea3db483616e3e947890d691879ffd76a79fd518cadbf9f9f0161270"
+  },
+  {
+   "url": "https://github.com/swccgpc/holotable/blob/25528d7b73b5e6206de765d700504be693fc39da/Images-HT/starwars/Virtual19-Dark/large/lothalimperialcomplex.gif",
+   "object_id": "7ef53b922e5c032a7435ca650bb1fd114074d6375ce9f5622f87794bd9f396a2"
+  },
+  {
+   "url": "https://github.com/swccgpc/holotable/blob/25528d7b73b5e6206de765d700504be693fc39da/Images-HT/starwars/Virtual19-Dark/large/theresultisoftenresentment.gif",
+   "object_id": "61c3c0e7df054dd74669f2a9866045a384258f7d27e3c38a08e93a892d2c0cc5"
+  },
+  {
+   "url": "https://github.com/swccgpc/holotable/blob/25528d7b73b5e6206de765d700504be693fc39da/Images-HT/starwars/Virtual19-Dark/large/understandartunderstandaspecies.gif",
+   "object_id": "2fb6917a42f8dc7ffdd5c7efbc8cff98a4e7064445e763d94e0302dfeedbad3f"
+  },
+  {
+   "url": "https://github.com/swccgpc/holotable/blob/25528d7b73b5e6206de765d700504be693fc39da/Images-HT/starwars/Virtual19-Light/large/fennrau.gif",
+   "object_id": "3154649fb82812d55e287156e80e43c0fb5ec926f6ee968785a99034807e9cf1"
+  },
+  {
+   "url": "https://github.com/swccgpc/holotable/blob/25528d7b73b5e6206de765d700504be693fc39da/Images-HT/starwars/Virtual19-Light/large/liberationoflothal.gif",
+   "object_id": "735f4792b5f15f8bae3bab78898ec8d1b76c129b433249a95dd92ff3e6f2c10d"
+  },
+  {
+   "url": "https://github.com/swccgpc/holotable/blob/25528d7b73b5e6206de765d700504be693fc39da/Images-HT/starwars/Virtual19-Light/large/lothal.gif",
+   "object_id": "4ab45788dab0242800ef2e22360bcda72ec6ee682792dffcf53b6b15d86a72e7"
+  },
+  {
+   "url": "https://github.com/swccgpc/holotable/blob/25528d7b73b5e6206de765d700504be693fc39da/Images-HT/starwars/Virtual19-Light/large/lothaljeditemple.gif",
+   "object_id": "617af6f6cf0fb8c2010580f2764599d521d95cae834c0b3034b184fbce769c73"
+  },
+  {
+   "url": "https://github.com/swccgpc/holotable/blob/25528d7b73b5e6206de765d700504be693fc39da/Images-HT/starwars/Virtual19-Light/large/phoenixsquadronoperations.gif",
+   "object_id": "4daa9afbc20714946fdf932019fd792f2c718b0e03bba1821affd00cfeff827f"
+  },
+  {
+   "url": "https://github.com/swccgpc/holotable/blob/25528d7b73b5e6206de765d700504be693fc39da/Images-HT/starwars/Virtual19-Light/large/zerohour.gif",
+   "object_id": "d83f088d10bfa9b396b3276c09d53d0d7ce47d2c4bda29c2fb1b06362a7393c2"
+  },
+  {
+   "url": "https://github.com/swccgpc/holotable/blob/3f7288d580f892a638c6e3b78ca43474ade7756a/Images-HT/starwars/Virtual18-Light/large/deathstariiturboliftwalkway.gif",
+   "object_id": "73f31d56a8d2ea0d0bb0343803773448314d9e39b01fc1a03f66daa24b333c71"
+  },
+  {
+   "url": "https://github.com/swccgpc/holotable/blob/3f7288d580f892a638c6e3b78ca43474ade7756a/Images-HT/starwars/Virtual18-Light/large/deathstarlevel6coreshaftcorridor.gif",
+   "object_id": "1f415bb489e55a712486247da62ebef3d66af563728bb02a924ba9bc19f7aba5"
+  },
+  {
+   "url": "https://github.com/swccgpc/holotable/blob/3f7288d580f892a638c6e3b78ca43474ade7756a/Images-HT/starwars/Virtual18-Light/large/kefbiroceanicruins.gif",
+   "object_id": "d0625f6a656075cf8174e8484aab59425b605e6d4f76e561086a3c228bcda317"
+  },
+  {
+   "url": "https://github.com/swccgpc/holotable/blob/3f7288d580f892a638c6e3b78ca43474ade7756a/Images-HT/starwars/Virtual18-Light/large/tatooinemoseisley.gif",
+   "object_id": "75956203ce8136a8032e2b9012cdd191b5d33791ed4d3baf7d1b1c8b22169b26"
+  },
+  {
+   "url": "https://github.com/swccgpc/holotable/blob/6f23e077ed3f1bb8f34b62099641028868d7a2ae/Images-HT/starwars/Virtual19-Dark/large/understandartunderstandaspecies.gif",
+   "object_id": "deee205ca8f83e1c5cbf60b51f03de234af1ff37867c38672b375e7b545e19ea"
+  },
+  {
+   "url": "https://github.com/swccgpc/holotable/blob/8190af827ca5ef713205ed8648e28428656b00b1/Images-HT/starwars/Virtual17-Dark/large/hothnorthridge.gif",
+   "object_id": "e0434a16ac9c2edb2d4721f463f99f645063375bdd178fda4ad830ce9d21f1c2"
+  },
+  {
+   "url": "https://github.com/swccgpc/holotable/blob/8190af827ca5ef713205ed8648e28428656b00b1/Images-HT/starwars/Virtual17-Dark/large/malachorsithtemplegateway.gif",
+   "object_id": "cf0112824ff18b675c6c1924bd3152a5186fb3f3742858c6d23c66699d41e361"
+  },
+  {
+   "url": "https://github.com/swccgpc/holotable/blob/8190af827ca5ef713205ed8648e28428656b00b1/Images-HT/starwars/Virtual17-Light/large/ajanklosstrainingcourse.gif",
+   "object_id": "fe105c2ddea4f767c64b810ee6aa94e2730fbe5aa0ca96882e9b1a0627508802"
+  },
+  {
+   "url": "https://github.com/swccgpc/holotable/blob/8190af827ca5ef713205ed8648e28428656b00b1/Images-HT/starwars/Virtual17-Light/large/endoranakinsfuneralpyre.gif",
+   "object_id": "93b8f01fc5e6b2d5cc8a37d4680d6c0088bbb342d66a55847fc48aa9a5580218"
+  },
+  {
+   "url": "https://github.com/swccgpc/holotable/blob/8190af827ca5ef713205ed8648e28428656b00b1/Images-HT/starwars/Virtual17-Light/large/kefbiroceanicwreckage.gif",
+   "object_id": "6fa3443f1f1fc2ea5344991e7ba24f71b41ab1666604a5afad7040a16f2ee2ed"
+  },
+  {
+   "url": "https://github.com/swccgpc/holotable/blob/8190af827ca5ef713205ed8648e28428656b00b1/Images-HT/starwars/Virtual17-Light/large/profunditydockingbay.gif",
+   "object_id": "348e74dbc24f3d1fcdb63aaf0ecc10e58b08e6abfbabee15dd10d4a764f804a4"
+  },
+  {
+   "url": "https://github.com/swccgpc/holotable/blob/8190af827ca5ef713205ed8648e28428656b00b1/Images-HT/starwars/Virtual17-Light/large/tatooineskywalkerhut.gif",
+   "object_id": "c10769c097005b3025f0f3a3f896ddc1aa8ae49681099b4f2b83d175aadfa19e"
+  },
+  {
+   "url": "https://github.com/swccgpc/holotable/blob/9d2c01ed1603f793dc8a0569c99d4b544378da9b/Images-HT/starwars/Virtual19-Dark/large/lothal.gif",
+   "object_id": "a87ca3e2bfe2d7d41fd835c9433b917026146c1b75d1ff09d5b458217720fa73"
+  },
+  {
+   "url": "https://github.com/swccgpc/holotable/blob/9d2c01ed1603f793dc8a0569c99d4b544378da9b/Images-HT/starwars/Virtual19-Light/large/lothal.gif",
+   "object_id": "571455e127f01d2516412f091804118933a9465f7a4d1c4891f84a8401dd6ca2"
+  },
+  {
+   "url": "https://github.com/swccgpc/holotable/blob/9d2c01ed1603f793dc8a0569c99d4b544378da9b/Images-HT/starwars/Virtual19-Light/large/zerohour.gif",
+   "object_id": "bccd1386368a8924261897bf97523753024b88b72fc89d8b9ffa4fc7930405fc"
+  },
+  {
+   "url": "https://github.com/swccgpc/holotable/blob/ee51d903e4112d49271f710a330ca82d9168b7c5/Images-HT/starwars/Virtual19-Dark/large/lothal.gif",
+   "object_id": "e527687698da66f7ac2d302ab5c319d68a10befeaa805e224b8d4348abeb9c84"
+  }
+ ]
+}
