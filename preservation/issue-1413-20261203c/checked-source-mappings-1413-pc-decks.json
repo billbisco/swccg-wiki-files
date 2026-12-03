@@ -1,0 +1,743 @@
+{
+ "schema": "checked-source-mappings/1",
+ "ticket": "https://github.com/swccg-guild/work/issues/1413",
+ "registration_ticket": "https://github.com/swccg-guild/work/issues/1425",
+ "mappings": [
+  {
+   "primary_url": "https://www.starwarsccg.org/2019-nac-day-1-chris-wirfs-ds-ropsv-mains/",
+   "snapshot_url": "https://swccg.com/snapshots/pc/2019-nac-day-1-chris-wirfs-ds-ropsv-mains.html",
+   "fetched_at": "2026-12-03T13:47:25Z",
+   "fetch_route": "FlareSolverr 3.5.2 on gemp (127.0.0.1:8191), request.get, no named session",
+   "builder": "authoring/make_snapshot.py (billbisco/swccg-wiki @ /opt/swccg-ops/repos/swccg-wiki 07da196db7) --flaresolverr; MISSING: https://www.starwarsccg.org/wp-content/plugins/bb-plugin/img/pixel.png",
+   "missing_assets": [
+    "https://www.starwarsccg.org/wp-content/plugins/bb-plugin/img/pixel.png"
+   ],
+   "primary_html_sha256": "c82ed9e79bee20e63d2ea0e6cda809d53763461edb5d3c70571d781e84bfc02b",
+   "primary_html_bytes": 89639,
+   "snapshot_html_sha256": "b0f46d2c0a6b9f7419d68056f699857270f670379ecaeedd7a6084ac4c205498",
+   "snapshot_html_bytes": 7121816,
+   "article_text_method": "from <h1 class=\"fl-heading\"> to the 'Posted in' footer; script/style removed, tags stripped, entities unescaped, whitespace collapsed; SHA-256 of UTF-8",
+   "primary_article_text_sha256": "7b640777debfd589fd3f849cdcc9f252d4a06f7a9ff7b7ca3707aa550c2b9592",
+   "snapshot_article_text_sha256": "7b640777debfd589fd3f849cdcc9f252d4a06f7a9ff7b7ca3707aa550c2b9592",
+   "article_text": "2019 NAC Day 1 Chris Wirfs DS ROPS(V) Mains September 10, 2019 STARTING Knowledge And Defense (V) Ralltiir Operations (V)/In The Hands Of The Empire Ralltiir Prepared Defenses I Am Your Father (V) Kuat Drive Yards (V) (+1 effect) CHARACTERS Arica Dr. Evazan & Ponda Baba Darth Sidious (AI) 3x Emperor Palpatine Admiral Ozzel Colonel Davod Jon Darth Vader, Emperor’s Enforcer Grand Admiral Thrawn (V) Grand Moff Tarkin (V) Janus Greejatus Kir Kanos (V) Lord Vader Myn Kyneugh (V) Sim Aloo Stormtrooper Garrison The Grand Inquisitor Ysanne Isard Darth Maul 2x Darth Maul With Lightsaber EFFECTS Crush The Rebellion First Strike Imperial Decree (V) Imperial Justice (V) The Phantom Menace (AI) INTERRUPTS A Dark Time For The Rebellion (V) Alter (V) Close Call (V) Dark Jedi Presence Force Field (V) Force Push (V) Ghhhk & Those Rebels Won’t Escape Us I Have You Now Imbalance & Kintan Strider Imperial Barrier Imperial Command Lana Dobreed & Sacrifice Point Man (V) Sniper & Dark Strike Voyeur You Are Beaten LOCATIONS Mustafar Mustafar: Vader’s Castle Spaceport Docking Bay Spaceport Prefect’s Office Spaceport Street STARSHIPS Emperor’s Personal Shuttle 2x Maul’s Sith Infiltrator Zuckuss In Mist Hunter VEHICLES Blizzard 4 WEAPONS Vader’s Lightsaber",
+   "checked_1413_fetch": {
+    "path": "/mnt/HC_Volume_107153504/work/claude-1413-20261203/posts/www.starwarsccg.org_2019-nac-day-1-chris-wirfs-ds-ropsv-mains.html",
+    "html_sha256": "6dd781277be3a70f85b3b9c214d5c4d4731b103bddd9ec73f9e47f974d55fd19",
+    "article_text_sha256": "7b640777debfd589fd3f849cdcc9f252d4a06f7a9ff7b7ca3707aa550c2b9592"
+   }
+  },
+  {
+   "primary_url": "https://www.starwarsccg.org/2019-nac-day-1-greg-shaw-ds-ropsv/",
+   "snapshot_url": "https://swccg.com/snapshots/pc/2019-nac-day-1-greg-shaw-ds-ropsv.html",
+   "fetched_at": "2026-12-03T14:20:23Z",
+   "fetch_route": "FlareSolverr 3.5.2 on gemp (127.0.0.1:8191), request.get, no named session",
+   "builder": "authoring/make_snapshot.py (billbisco/swccg-wiki @ /opt/swccg-ops/repos/swccg-wiki 07da196db7) --flaresolverr; MISSING: https://www.starwarsccg.org/wp-content/plugins/bb-plugin/img/pixel.png",
+   "missing_assets": [
+    "https://www.starwarsccg.org/wp-content/plugins/bb-plugin/img/pixel.png"
+   ],
+   "primary_html_sha256": "69892b61cad1652fb37b4385489dabb70ed29d0ab4dca0d09447e4171abda2ee",
+   "primary_html_bytes": 89428,
+   "snapshot_html_sha256": "44b37702612538508d1c641610cb842a11eedddd5ea31a6db9048199ce297cbf",
+   "snapshot_html_bytes": 7121657,
+   "article_text_method": "from <h1 class=\"fl-heading\"> to the 'Posted in' footer; script/style removed, tags stripped, entities unescaped, whitespace collapsed; SHA-256 of UTF-8",
+   "primary_article_text_sha256": "b6387a8b283f17cfbcadd337d6b8c6f310c04d7a24f535ac1255aa90d61bb66b",
+   "snapshot_article_text_sha256": "b6387a8b283f17cfbcadd337d6b8c6f310c04d7a24f535ac1255aa90d61bb66b",
+   "article_text": "2019 NAC Day 1 Greg Shaw DS ROPS(V) September 10, 2019 STARTING Knowledge and Defense (V) Ralltiir Operations (V)/In The Hands Of The Empire Ralltiir Prepared Defenses Endor Shield (V) Establish Control (V) Imperial Arrest Order CHARACTERS 2x Emperor Palpatine Admiral Motti Admiral Piett Agent Kallus Commander Desanne Darth Vader, Emperor’s Enforcer 2x Death Trooper Director Orson Krennic General Tagge Grand Admiral Thrawn (V) 3x Grand Moff Tarkin (V) Kir Kanos (V) Lieutenant Commander Ardan Myn Kyneugh (V) Stormtrooper Garrison The Grand Inquisitor Vanee Ysanne Isard EFFECTS Do They Have A Code Clearance? Imperial Decree (V) 2x Imperial Domination (V) Tarkin’s Bounty (V) INTERRUPTS A Dark Time For The Rebellion (V) Blow Parried Cold Feet (V) 3x Dark Collaboration Force Push (V) 2x Ghhhk & Those Rebels Won’t Escape Us Imbalance & Kintan Strider Imperial Barrier 2x Imperial Command Lana Dobreed & Sacrifice Surface Defense (V) LOCATIONS Executor: Docking Bay Fondor Spaceport City Spaceport Docking Bay Spaceport Prefect’s Office Spaceport Street STARSHIPS Emperor’s Personal Shuttle 2x Mara Jade In VT-49 Decimator Vader’s Personal Shuttle VEHICLES Blizzard 4",
+   "checked_1413_fetch": {
+    "path": "/mnt/HC_Volume_107153504/work/claude-1413-20261203/posts/www.starwarsccg.org_2019-nac-day-1-greg-shaw-ds-ropsv.html",
+    "html_sha256": "1122f0af2caca0ba516648d3521190307a20e601d44f1aa03f9b06c3071a71f0",
+    "article_text_sha256": "b6387a8b283f17cfbcadd337d6b8c6f310c04d7a24f535ac1255aa90d61bb66b"
+   }
+  },
+  {
+   "primary_url": "https://www.starwarsccg.org/2019-nac-day-1-sam-tashima-ds-ropsv/",
+   "snapshot_url": "https://swccg.com/snapshots/pc/2019-nac-day-1-sam-tashima-ds-ropsv.html",
+   "fetched_at": "2026-12-03T13:51:41Z",
+   "fetch_route": "FlareSolverr 3.5.2 on gemp (127.0.0.1:8191), request.get, no named session",
+   "builder": "authoring/make_snapshot.py (billbisco/swccg-wiki @ /opt/swccg-ops/repos/swccg-wiki 07da196db7) --flaresolverr; MISSING: https://www.starwarsccg.org/wp-content/plugins/bb-plugin/img/pixel.png",
+   "missing_assets": [
+    "https://www.starwarsccg.org/wp-content/plugins/bb-plugin/img/pixel.png"
+   ],
+   "primary_html_sha256": "a4638f6a366f1e5230ecd06f499d92cf5e289837c590e874c84b7894d859cc6e",
+   "primary_html_bytes": 89595,
+   "snapshot_html_sha256": "7cf149ba2fb4fb9bdf8f92ac3954aba1a07097e544371db7909f6e6bd7ebd9e4",
+   "snapshot_html_bytes": 7121818,
+   "article_text_method": "from <h1 class=\"fl-heading\"> to the 'Posted in' footer; script/style removed, tags stripped, entities unescaped, whitespace collapsed; SHA-256 of UTF-8",
+   "primary_article_text_sha256": "78998199397ee84c1201841cf5230427b5ab2ec843253a15ba75fe4081e49b6f",
+   "snapshot_article_text_sha256": "78998199397ee84c1201841cf5230427b5ab2ec843253a15ba75fe4081e49b6f",
+   "article_text": "2019 NAC Day 1 Sam Tashima DS ROPS(V) September 10, 2019 STARTING Knowledge And Defense (V) Ralltiir Operations (V)/In The Hands Of The Empire Ralltiir Prepared Defenses Endor Shield (V) Establish Control (V) Imperial Arrest Order & Secret Plans CHARACTERS Mitth’raw’nuruodo Emperor Palpatine Admiral Motti Admiral Ozzel Admiral Piett Colonel Davod Jon Commander Desanne Darth Vader (V) Director Orson Krennic General Veers (V) Grand Moff Tarkin (V) Kir Kanos (V) Lieutenant Commander Ardan Maarek Stele, The Emperor’s Reach Myn Kyneugh (V) Sim Aloo (V) Stormtrooper Garrison The Grand Inquisitor Vanee Ysanne Isard EFFECTS Do They Have A Code Clearance? Imperial Decree (V) 2x Imperial Domination (V) Imperial Justice (V) Tarkin’s Bounty (V) INTERRUPTS 2x A Dark Time For The Rebellion (V) Alter (V) Close Call (V) Force Push (V) Ghhhk Imperial Barrier Imperial Command Lana Dobreed & Sacrifice Masterful Move & Endor Occupation Surface Defense (V) Trample LOCATIONS Executor: Docking Bay Fondor Spaceport City Spaceport Docking Bay Spaceport Prefect’s Office Spaceport Street STARSHIPS Binder Emperor’s Personal Shuttle Mara Jade In VT-49 Decimator Vader’s Personal Shuttle (V) VEHICLES Blizzard 2 (V) Blizzard 4 Blizzard Scout 1 (V) Tempest 1 Tempest Scout 6",
+   "checked_1413_fetch": {
+    "path": "/mnt/HC_Volume_107153504/work/claude-1413-20261203/posts/www.starwarsccg.org_2019-nac-day-1-sam-tashima-ds-ropsv.html",
+    "html_sha256": "368f623fa9ad7ea044e0a861fdebb298ee86adf454a27b6bd40217971bb81e48",
+    "article_text_sha256": "78998199397ee84c1201841cf5230427b5ab2ec843253a15ba75fe4081e49b6f"
+   }
+  },
+  {
+   "primary_url": "https://www.starwarsccg.org/2019-nac-day-2-chris-wirfs-ds-ropsv-mains/",
+   "snapshot_url": "https://swccg.com/snapshots/pc/2019-nac-day-2-chris-wirfs-ds-ropsv-mains.html",
+   "fetched_at": "2026-12-03T13:53:14Z",
+   "fetch_route": "FlareSolverr 3.5.2 on gemp (127.0.0.1:8191), request.get, no named session",
+   "builder": "authoring/make_snapshot.py (billbisco/swccg-wiki @ /opt/swccg-ops/repos/swccg-wiki 07da196db7) --flaresolverr; MISSING: https://www.starwarsccg.org/wp-content/plugins/bb-plugin/img/pixel.png",
+   "missing_assets": [
+    "https://www.starwarsccg.org/wp-content/plugins/bb-plugin/img/pixel.png"
+   ],
+   "primary_html_sha256": "f6fd968c2b1b578bc07d1c4744e2fe78673e84be7fa094697268b2df46e04edc",
+   "primary_html_bytes": 89635,
+   "snapshot_html_sha256": "dc33dcf9b36149b5b3752e3bd8fdf96a958979b528107408546ade2cacb2bb21",
+   "snapshot_html_bytes": 7083028,
+   "article_text_method": "from <h1 class=\"fl-heading\"> to the 'Posted in' footer; script/style removed, tags stripped, entities unescaped, whitespace collapsed; SHA-256 of UTF-8",
+   "primary_article_text_sha256": "12c85ca75a58e5120266b83728b7577742dc679ecd56a130dd6408a415209751",
+   "snapshot_article_text_sha256": "12c85ca75a58e5120266b83728b7577742dc679ecd56a130dd6408a415209751",
+   "article_text": "2019 NAC Day 2 Chris Wirfs DS ROPS(V) Mains September 10, 2019 STARTING Knowledge And Defense (V) Ralltiir Operations (V)/In The Hands Of The Empire Ralltiir Prepared Defenses I Am Your Father (V) Kuat Drive Yards (V) (+1 effect) CHARACTERS Arica Dr. Evazan & Ponda Baba Darth Sidious (AI) 3x Emperor Palpatine Admiral Ozzel Colonel Davod Jon Darth Vader, Emperor’s Enforcer Grand Admiral Thrawn (V) Grand Moff Tarkin (V) Janus Greejatus Kir Kanos (V) Lord Vader Myn Kyneugh (V) Sim Aloo Stormtrooper Garrison The Grand Inquisitor Ysanne Isard Darth Maul 2x Darth Maul With Lightsaber EFFECTS First Strike Imperial Decree (V) Imperial Justice (V) Crush The Rebellion The Phantom Menace (AI) INTERRUPTS A Dark Time For The Rebellion (V) Alter (V) Close Call (V) Dark Jedi Presence Force Field (V) Force Push (V) Ghhhk & Those Rebels Won’t Escape Us I Have You Now Imbalance & Kintan Strider Imperial Barrier Imperial Command Lana Dobreed & Sacrifice Point Man (V) Sniper & Dark Strike Voyeur You Are Beaten LOCATIONS Mustafar Mustafar: Vader’s Castle Spaceport Docking Bay Spaceport Prefect’s Office Spaceport Street STARSHIPS Emperor’s Personal Shuttle 2x Maul’s Sith Infiltrator Zuckuss In Mist Hunter VEHICLES Blizzard 4 WEAPONS Vader’s Lightsaber",
+   "checked_1413_fetch": {
+    "path": "/mnt/HC_Volume_107153504/work/claude-1413-20261203/posts/www.starwarsccg.org_2019-nac-day-2-chris-wirfs-ds-ropsv-mains.html",
+    "html_sha256": "eb6ba8e771ed6fff753469138f14d13e0df7a215c7d1cbf9b5efefef20d00ff0",
+    "article_text_sha256": "12c85ca75a58e5120266b83728b7577742dc679ecd56a130dd6408a415209751"
+   }
+  },
+  {
+   "primary_url": "https://www.starwarsccg.org/2019-nac-day-2-matt-scott-ds-ropsv/",
+   "snapshot_url": "https://swccg.com/snapshots/pc/2019-nac-day-2-matt-scott-ds-ropsv.html",
+   "fetched_at": "2026-12-03T13:55:58Z",
+   "fetch_route": "FlareSolverr 3.5.2 on gemp (127.0.0.1:8191), request.get, no named session",
+   "builder": "authoring/make_snapshot.py (billbisco/swccg-wiki @ /opt/swccg-ops/repos/swccg-wiki 07da196db7) --flaresolverr; MISSING: https://www.starwarsccg.org/wp-content/plugins/bb-plugin/img/pixel.png",
+   "missing_assets": [
+    "https://www.starwarsccg.org/wp-content/plugins/bb-plugin/img/pixel.png"
+   ],
+   "primary_html_sha256": "cfeea7510089f5116fbb67540075633426dc6b5b7b7bcca73f83268618b78145",
+   "primary_html_bytes": 89591,
+   "snapshot_html_sha256": "bf61b0392dc14ee9206360498e0f114465f080012d0c118545096e40fe3eafd4",
+   "snapshot_html_bytes": 7083034,
+   "article_text_method": "from <h1 class=\"fl-heading\"> to the 'Posted in' footer; script/style removed, tags stripped, entities unescaped, whitespace collapsed; SHA-256 of UTF-8",
+   "primary_article_text_sha256": "18c24477b70c299722893df30aa2d4d2b9d497b4d8013a2e4842ba57579a9d8b",
+   "snapshot_article_text_sha256": "18c24477b70c299722893df30aa2d4d2b9d497b4d8013a2e4842ba57579a9d8b",
+   "article_text": "2019 NAC Day 2 Matt Scott DS ROPS(V) September 10, 2019 STARTING Knowledge And Defense (V) Ralltiir Operations (V)/In The Hands Of The Empire Prepared Defenses Endor Shield (V) Establish Control (V) Imperial Arrest Order & Secret Plans CHARACTERS Mitth’raw’nuruodo 2x Emperor Palpatine Admiral Motti Admiral Ozzel Admiral Piett Colonel Davod Jon Commander Desanne Darth Vader (V) 2x Death Trooper Director Orson Krennic Grand Moff Tarkin (V) Janus Greejatus Kir Kanos (V) Lieutenant Commander Ardan Maarek Stele, The Emperor’s Reach Myn Kyneugh (V) Sim Aloo (V) Stormtrooper Garrison Vanee Ysanne Isard EFFECTS Do They Have A Code Clearance? Imperial Decree (V) 2x Imperial Domination (V) Something Special Planned For Them (V) Tarkin’s Bounty (V) INTERRUPTS 2x A Dark Time For The Rebellion (V) Alter (V) Close Call (V) Force Push (V) Ghhhk Ghhhk & Those Rebels Won’t Escape Us Imbalance & Kintan Strider Imperial Barrier Imperial Command Lana Dobreed & Sacrifice Masterful Move & Endor Occupation 2x Surface Defense (V) LOCATIONS Executor: Docking Bay Fondor Ralltiir Spaceport City Spaceport Docking Bay Spaceport Prefect’s Office Spaceport Street STARSHIPS Binder Emperor’s Personal Shuttle Mara Jade In VT-49 Decimator Vader’s Personal Shuttle (V) VEHICLES Tempest Scout 6",
+   "checked_1413_fetch": {
+    "path": "/mnt/HC_Volume_107153504/work/claude-1413-20261203/posts/www.starwarsccg.org_2019-nac-day-2-matt-scott-ds-ropsv.html",
+    "html_sha256": "4f2e0afe83bcec803379333b6325f5dccaf6e464dfca1b0f1a550375dd65feea",
+    "article_text_sha256": "18c24477b70c299722893df30aa2d4d2b9d497b4d8013a2e4842ba57579a9d8b"
+   }
+  },
+  {
+   "primary_url": "https://www.starwarsccg.org/2019-north-american-continentals-day-2-reid-smith-ds-rops/",
+   "snapshot_url": "https://swccg.com/snapshots/pc/2019-north-american-continentals-day-2-reid-smith-ds-rops.html",
+   "fetched_at": "2026-12-03T13:59:27Z",
+   "fetch_route": "FlareSolverr 3.5.2 on gemp (127.0.0.1:8191), request.get, no named session",
+   "builder": "authoring/make_snapshot.py (billbisco/swccg-wiki @ /opt/swccg-ops/repos/swccg-wiki 07da196db7) --flaresolverr; MISSING: https://www.starwarsccg.org/wp-content/plugins/bb-plugin/img/pixel.png",
+   "missing_assets": [
+    "https://www.starwarsccg.org/wp-content/plugins/bb-plugin/img/pixel.png"
+   ],
+   "primary_html_sha256": "e388a7f629e782a076ad14f8119a67b90a0a9f06806accb00caf007b489954d1",
+   "primary_html_bytes": 89436,
+   "snapshot_html_sha256": "19a7d74312509c04c04d37bd64f22c2fc9bee185451e807b416c08d224777f14",
+   "snapshot_html_bytes": 7082966,
+   "article_text_method": "from <h1 class=\"fl-heading\"> to the 'Posted in' footer; script/style removed, tags stripped, entities unescaped, whitespace collapsed; SHA-256 of UTF-8",
+   "primary_article_text_sha256": "69d490953b8993ac205b9fb4bc73ac325d2130f8553fe9662d502a119f0f5b6e",
+   "snapshot_article_text_sha256": "69d490953b8993ac205b9fb4bc73ac325d2130f8553fe9662d502a119f0f5b6e",
+   "article_text": "2019 NAC Day 2 Reid Smith DS ROPS September 10, 2019 STARTING Ralltiir Operations (V) Ralltiir Prepared Defenses Do They Have A Code Clearance? Endor Shield (V) Imperial Arrest Order Knowledge And Defense (V) CHARACTERS Arica 2x Emperor Palpatine Admiral Motti (V) Admiral Ozzel Admiral Piett Agent Kallus Captain Gilad Pellaeon Commander Merrejk DS-61-5 Darth Vader, Dark Lord Of The Sith Director Orson Krennic General Veers (V) Grand Admiral Thrawn Grand Moff Tarkin (V) Janus Greejatus Kir Kanos (V) Maarek Stele, The Emperor’s Reach Myn Kyneugh (V) Ysanne Isard EFFECTS Imperial Decree (V) 2x Imperial Domination (V) Imperial Justice (V) Something Special Planned For Them (V) Tarkin’s Bounty (V) INTERRUPTS 2x A Dark Time For The Rebellion (V) Alter (V) Apology Accepted (V) Death Squadron Assignment Force Push (V) Ghhhk 2x Imperial Command Masterful Move & Endor Occupation Surface Defense (V) Trample Voyeur LOCATIONS Executor: Docking Bay Kashyyyk Naboo Spaceport City Spaceport Docking Bay Spaceport Prefect’s Office Spaceport Street STARSHIPS Binder Conquest (V) Stalker (V) Vengeance (V) VEHICLES Blizzard 1 Blizzard 2 (V) Tempest 1",
+   "checked_1413_fetch": {
+    "path": "/mnt/HC_Volume_107153504/work/claude-1413-20261203/posts/www.starwarsccg.org_2019-north-american-continentals-day-2-reid-smith-ds-rops.html",
+    "html_sha256": "9f6206d9737085d55d43bafe4030c97172a86541eba645fc33ac36ae5bb8e803",
+    "article_text_sha256": "69d490953b8993ac205b9fb4bc73ac325d2130f8553fe9662d502a119f0f5b6e"
+   }
+  },
+  {
+   "primary_url": "https://www.starwarsccg.org/2019-worlds-day-2-jacy-smith-ds-ropsv-mains/",
+   "snapshot_url": "https://swccg.com/snapshots/pc/2019-worlds-day-2-jacy-smith-ds-ropsv-mains.html",
+   "fetched_at": "2026-12-03T14:02:51Z",
+   "fetch_route": "FlareSolverr 3.5.2 on gemp (127.0.0.1:8191), request.get, no named session",
+   "builder": "authoring/make_snapshot.py (billbisco/swccg-wiki @ /opt/swccg-ops/repos/swccg-wiki 07da196db7) --flaresolverr; MISSING: https://www.starwarsccg.org/wp-content/plugins/bb-plugin/img/pixel.png",
+   "missing_assets": [
+    "https://www.starwarsccg.org/wp-content/plugins/bb-plugin/img/pixel.png"
+   ],
+   "primary_html_sha256": "a736ec3095377ebf20b38437d5446166aa71411c566f6925773f4a463ef4b5cc",
+   "primary_html_bytes": 89666,
+   "snapshot_html_sha256": "c34ba9f9d1c98282bd9ea16c2f33f45fed2ca02401ded536b904408fcb8ffb6b",
+   "snapshot_html_bytes": 7083044,
+   "article_text_method": "from <h1 class=\"fl-heading\"> to the 'Posted in' footer; script/style removed, tags stripped, entities unescaped, whitespace collapsed; SHA-256 of UTF-8",
+   "primary_article_text_sha256": "e7e6d135e0edad6483598426bc8b01be080b754d244042cf7928948f8f0d3e48",
+   "snapshot_article_text_sha256": "e7e6d135e0edad6483598426bc8b01be080b754d244042cf7928948f8f0d3e48",
+   "article_text": "2019 Worlds Day 2 Jacy Smith DS ROPS(V) Mains October 18, 2019 STARTING Knowledge And Defense (V) Ralltiir Operations (V) Ralltiir Prepared Defenses Crush The Rebellion I Am Your Father (V) Kuat Drive Yards (V) CHARACTERS Admiral Ozzel Arica Colonel Davod Jon Count Dooku 2x Darth Maul With Lightsaber Darth Sidious Darth Vader, Emperor’s Enforcer Dr. Evazan & Ponda Baba 3x Emperor Palpatine Grand Admiral Thrawn (V) Grand Moff Tarkin (V) Janus Greejatus Kir Kanos (V) Lord Vader Myn Kyneugh (V) Stormtrooper Garrison The Grand Inquisitor Ysanne Isard EFFECTS First Strike Imperial Decree (V) The Phantom Menace (AI) INTERRUPTS A Dark Time For The Rebellion (V) Alter (V) Close Call (V) Dark Jedi Presence Evader & Monnok Force Field (V) Force Lightning Force Push (V) Ghhhk & Those Rebels Won’t Escape Us I Have You Now Imbalance & Kintan Strider Imperial Barrier Imperial Command Lana Dobreed & Sacrifice Limited Resources Point Man (V) Sniper & Dark Strike You Are Beaten LOCATIONS Mustafar Mustafar: Vader’s Castle Spaceport Docking Bay Spaceport Prefect’s Office Spaceport Street STARSHIPS Emperor’s Personal Shuttle 2x Maul’s Sith Infiltrator Zuckuss In Mist Hunter VEHICLES Blizzard 4 WEAPONS Vader’s Lightsaber",
+   "checked_1413_fetch": {
+    "path": "/mnt/HC_Volume_107153504/work/claude-1413-20261203/posts/www.starwarsccg.org_2019-worlds-day-2-jacy-smith-ds-ropsv-mains.html",
+    "html_sha256": "6a44c99197724d01ae579eb28a68b2b2d860f077a596761f3848259d03ffd526",
+    "article_text_sha256": "e7e6d135e0edad6483598426bc8b01be080b754d244042cf7928948f8f0d3e48"
+   }
+  },
+  {
+   "primary_url": "https://www.starwarsccg.org/2019-worlds-day-2-john-moorley-ds-ropsv/",
+   "snapshot_url": "https://swccg.com/snapshots/pc/2019-worlds-day-2-john-moorley-ds-ropsv.html",
+   "fetched_at": "2026-12-03T14:05:27Z",
+   "fetch_route": "FlareSolverr 3.5.2 on gemp (127.0.0.1:8191), request.get, no named session",
+   "builder": "authoring/make_snapshot.py (billbisco/swccg-wiki @ /opt/swccg-ops/repos/swccg-wiki 07da196db7) --flaresolverr; MISSING: https://www.starwarsccg.org/wp-content/plugins/bb-plugin/img/pixel.png",
+   "missing_assets": [
+    "https://www.starwarsccg.org/wp-content/plugins/bb-plugin/img/pixel.png"
+   ],
+   "primary_html_sha256": "d1ec0b9248ad2ad19553564cbb4b9c9e2bd3565443d32a85ae21e2d791718ae3",
+   "primary_html_bytes": 89523,
+   "snapshot_html_sha256": "45851bb4a606f2e04365310c279661a3d1ddd4152299f0c2c3b802a954a7dd48",
+   "snapshot_html_bytes": 7082926,
+   "article_text_method": "from <h1 class=\"fl-heading\"> to the 'Posted in' footer; script/style removed, tags stripped, entities unescaped, whitespace collapsed; SHA-256 of UTF-8",
+   "primary_article_text_sha256": "d370fdb21a206a525b7eb6ed22910b71beee8a52715e59412c458f5caa3c0d8f",
+   "snapshot_article_text_sha256": "d370fdb21a206a525b7eb6ed22910b71beee8a52715e59412c458f5caa3c0d8f",
+   "article_text": "2019 Worlds Day 2 John Moorley DS ROPS(V) October 18, 2019 STARTING Knowledge And Defense (V) Ralltiir Operations (V) Ralltiir Prepared Defenses Endor Shield (V) Establish Control (V) Imperial Arrest Order CHARACTERS 2x Emperor Palpatine Admiral Motti Admiral Piett Agent Kallus Commander Desanne Darth Vader, Emperor’s Enforcer 2x Death Trooper Director Orson Krennic General Tagge Grand Admiral Thrawn (V) 3x Grand Moff Tarkin (V) Kir Kanos (V) Lieutenant Commander Ardan Myn Kyneugh (V) Stormtrooper Garrison The Grand Inquisitor Vanee Ysanne Isard EFFECTS Do They Have A Code Clearance? Imperial Decree (V) 2x Imperial Domination (V) Tarkin’s Bounty (V) INTERRUPTS A Dark Time For The Rebellion (V) Blow Parried Cold Feet (V) 3x Dark Collaboration Force Push (V) 2x Ghhhk & Those Rebels Won’t Escape Us Imbalance & Kintan Strider Imperial Barrier 2x Imperial Command Lana Dobreed & Sacrifice Surface Defense (V) LOCATIONS Executor: Docking Bay Fondor Spaceport City Spaceport Docking Bay Spaceport Prefect’s Office Spaceport Street STARSHIPS Emperor’s Personal Shuttle 2x Mara Jade In VT-49 Decimator Vader’s Personal Shuttle (V) VEHICLES Blizzard 4",
+   "checked_1413_fetch": {
+    "path": "/mnt/HC_Volume_107153504/work/claude-1413-20261203/posts/www.starwarsccg.org_2019-worlds-day-2-john-moorley-ds-ropsv.html",
+    "html_sha256": "d7a01ae8046a4a50cef75ffa019e930d609c8bd6a24e2f4b2b31095f64de71c4",
+    "article_text_sha256": "d370fdb21a206a525b7eb6ed22910b71beee8a52715e59412c458f5caa3c0d8f"
+   }
+  },
+  {
+   "primary_url": "https://www.starwarsccg.org/2019-worlds-day-2-nelson-cazon-ds-ropsv-mains/",
+   "snapshot_url": "https://swccg.com/snapshots/pc/2019-worlds-day-2-nelson-cazon-ds-ropsv-mains.html",
+   "fetched_at": "2026-12-03T14:08:54Z",
+   "fetch_route": "FlareSolverr 3.5.2 on gemp (127.0.0.1:8191), request.get, no named session",
+   "builder": "authoring/make_snapshot.py (billbisco/swccg-wiki @ /opt/swccg-ops/repos/swccg-wiki 07da196db7) --flaresolverr; MISSING: https://www.starwarsccg.org/wp-content/plugins/bb-plugin/img/pixel.png",
+   "missing_assets": [
+    "https://www.starwarsccg.org/wp-content/plugins/bb-plugin/img/pixel.png"
+   ],
+   "primary_html_sha256": "8a0381c62bc9b87e68bd81643919a4413e069ec41ed84d40df37b3dc4dd9ea9b",
+   "primary_html_bytes": 89735,
+   "snapshot_html_sha256": "33742c1ee9d6e14f06dc993864446120d0c28916ec6d5401186b124ef5749265",
+   "snapshot_html_bytes": 7121884,
+   "article_text_method": "from <h1 class=\"fl-heading\"> to the 'Posted in' footer; script/style removed, tags stripped, entities unescaped, whitespace collapsed; SHA-256 of UTF-8",
+   "primary_article_text_sha256": "b07ddcc88dd2be5f10395c813d0d89f168e38eb89abd9c5dcf30feed62fab9f6",
+   "snapshot_article_text_sha256": "b07ddcc88dd2be5f10395c813d0d89f168e38eb89abd9c5dcf30feed62fab9f6",
+   "article_text": "2019 Worlds Day 2 Nelson Cazon DS ROPS(V) Mains October 18, 2019 STARTING Knowledge And Defense (V) Ralltiir Operations (V)/In The Hands Of The Empire Ralltiir Prepared Defenses I Am Your Father (V) Kuat Drive Yards (V) (+1 Effect) CHARACTERS Arica Dr. Evazan & Ponda Baba 3x Emperor Palpatine Admiral Ozzel Darth Vader, Emperor’s Enforcer General Veers (V) Grand Admiral Thrawn (V) Grand Moff Tarkin (V) Janus Greejatus Kir Kanos (V) Lord Vader Myn Kyneugh (V) Sim Aloo Stormtrooper Garrison The Grand Inquisitor Ysanne Isard Darth Maul 2x Darth Maul With Lightsaber EFFECTS First Strike Crush The Rebellion Imperial Decree (V) Imperial Justice (V) The Phantom Menace INTERRUPTS A Dark Time For The Rebellion (V) Alter (V) Close Call (V) Dark Jedi Presence Force Field (V) Force Push (V) Ghhhk & Those Rebels Won’t Escape Us I Have You Now Imbalance & Kintan Strider Imperial Barrier Imperial Command Lana Dobreed & Sacrifice Point Man (V) Sniper & Dark Strike Trample You Are Beaten LOCATIONS Mustafar Mustafar: Vader’s Castle Spaceport Docking Bay Spaceport Prefect’s Office Spaceport Street STARSHIPS Emperor’s Personal Shuttle 2x Maul’s Sith Infiltrator Zuckuss In Mist Hunter VEHICLES Blizzard 2 (V) Blizzard 4 WEAPONS Vader’s Lightsaber",
+   "checked_1413_fetch": {
+    "path": "/mnt/HC_Volume_107153504/work/claude-1413-20261203/posts/www.starwarsccg.org_2019-worlds-day-2-nelson-cazon-ds-ropsv-mains.html",
+    "html_sha256": "4eced8b5290e0ed23458e3309e2b67207540dd692215268af66d7dcc6037fbc2",
+    "article_text_sha256": "b07ddcc88dd2be5f10395c813d0d89f168e38eb89abd9c5dcf30feed62fab9f6"
+   }
+  },
+  {
+   "primary_url": "https://www.starwarsccg.org/2019-worlds-day-2-rikard-eriksen-ds-ropsv/",
+   "snapshot_url": "https://swccg.com/snapshots/pc/2019-worlds-day-2-rikard-eriksen-ds-ropsv.html",
+   "fetched_at": "2026-12-03T14:10:39Z",
+   "fetch_route": "FlareSolverr 3.5.2 on gemp (127.0.0.1:8191), request.get, no named session",
+   "builder": "authoring/make_snapshot.py (billbisco/swccg-wiki @ /opt/swccg-ops/repos/swccg-wiki 07da196db7) --flaresolverr; MISSING: https://www.starwarsccg.org/wp-content/plugins/bb-plugin/img/pixel.png",
+   "missing_assets": [
+    "https://www.starwarsccg.org/wp-content/plugins/bb-plugin/img/pixel.png"
+   ],
+   "primary_html_sha256": "42f34209d7c9159bd7b4a315e1abf9b4e5e6e5a8556666b461bbb587f68dd342",
+   "primary_html_bytes": 89590,
+   "snapshot_html_sha256": "50e71ff7c80b8c4785ef75878308473ffaa5794db59a4392f83026f01e1527f1",
+   "snapshot_html_bytes": 7082981,
+   "article_text_method": "from <h1 class=\"fl-heading\"> to the 'Posted in' footer; script/style removed, tags stripped, entities unescaped, whitespace collapsed; SHA-256 of UTF-8",
+   "primary_article_text_sha256": "78b05b179a324097bcfde800ed26ffa4a0c893ce794aaf3305d2c7c39640a6f6",
+   "snapshot_article_text_sha256": "78b05b179a324097bcfde800ed26ffa4a0c893ce794aaf3305d2c7c39640a6f6",
+   "article_text": "2019 Worlds Day 2 Rikard Eriksen DS ROPS(V) October 14, 2019 STARTING Knowledge And Defense (V) Ralltiir Operations (V) Ralltiir Prepared Defenses Endor Shield (V) Establish Control (V) Imperial Arrest Order CHARACTERS Mitth’raw’nuruodo 2x Emperor Palpatine Admiral Motti Admiral Ozzel Admiral Piett Colonel Davod Jon Commander Desanne Darth Vader, Emperor’s Enforcer 2x Death Trooper Director Orson Krennic General Veers (V) Grand Moff Tarkin (V) Kir Kanos (V) Lieutenant Commander Ardan Myn Kyneugh (V) Stormtrooper Garrison The Grand Inquisitor Vanee Ysanne Isard EFFECTS Do They Have A Code Clearance? Imperial Decree (V) 2x Imperial Domination (V) Tarkin’s Bounty (V) INTERRUPTS 2x A Dark Time For The Rebellion (V) Alter (V) Blow Parried Cold Feet (V) Force Push (V) 2x Ghhhk & Those Rebels Won’t Escape Us Imbalance & Kintan Strider Imperial Barrier 2x Imperial Command Lana Dobreed & Sacrifice 2x Surface Defense (V) LOCATIONS Executor: Docking Bay Fondor Spaceport City Spaceport Docking Bay Spaceport Prefect’s Office Spaceport Street STARSHIPS Emperor’s Personal Shuttle 2x Mara Jade In VT-49 Decimator Vader’s Personal Shuttle VEHICLES Blizzard 2 (V) Blizzard 4",
+   "checked_1413_fetch": {
+    "path": "/mnt/HC_Volume_107153504/work/claude-1413-20261203/posts/www.starwarsccg.org_2019-worlds-day-2-rikard-eriksen-ds-ropsv.html",
+    "html_sha256": "2f7736ef5727fdb70300ba78e2c61e838f2a44405f32847f7df2b826532831cc",
+    "article_text_sha256": "78b05b179a324097bcfde800ed26ffa4a0c893ce794aaf3305d2c7c39640a6f6"
+   }
+  },
+  {
+   "primary_url": "https://www.starwarsccg.org/2021-outrider-cup-eur-ziemowit-skwara-ds-rops/",
+   "snapshot_url": "https://swccg.com/snapshots/pc/2021-outrider-cup-eur-ziemowit-skwara-ds-rops.html",
+   "fetched_at": "2026-12-03T14:37:52Z",
+   "fetch_route": "FlareSolverr 3.5.2 on gemp (127.0.0.1:8191), request.get, no named session",
+   "builder": "authoring/make_snapshot.py (billbisco/swccg-wiki @ /opt/swccg-ops/repos/swccg-wiki 07da196db7) --flaresolverr; MISSING: https://www.starwarsccg.org/wp-content/plugins/bb-plugin/img/pixel.png",
+   "missing_assets": [
+    "https://www.starwarsccg.org/wp-content/plugins/bb-plugin/img/pixel.png"
+   ],
+   "primary_html_sha256": "0956dee7f4727f78b0fac4f006891cf556b15f1a6141530e868ecdacd97324ea",
+   "primary_html_bytes": 89721,
+   "snapshot_html_sha256": "348c6aacc4b40a6f70454e1df4b79c59293649977f3b75b0a514b8d26a9453a0",
+   "snapshot_html_bytes": 7083102,
+   "article_text_method": "from <h1 class=\"fl-heading\"> to the 'Posted in' footer; script/style removed, tags stripped, entities unescaped, whitespace collapsed; SHA-256 of UTF-8",
+   "primary_article_text_sha256": "bea5a98f87fd1ae2c6bf5d2da48083321089f6831a86e8aff6b528fc1cb7155e",
+   "snapshot_article_text_sha256": "bea5a98f87fd1ae2c6bf5d2da48083321089f6831a86e8aff6b528fc1cb7155e",
+   "article_text": "2021 OUTRIDER CUP EUR Ziemowit Skwara DS ROps January 19, 2022 CHARACTER 1x Admiral Ozzel 1x Admiral Piett 1x Colonel Davod Jon 1x Commander Desanne 1x Darth Vader, Emperor’s Enforcer 2x Death Trooper 1x Director Orson Krennic 3x Emperor Palpatine 1x Fifth Brother 1x Grand Admiral Thrawn (V) 1x Grand Moff Tarkin (V) 1x Kir Kanos (V) 1x Moff Gideon 1x Myn Kyneugh (V) 1x Ninth Sister 1x Seventh Sister 1x The Grand Inquisitor 1x Vanee 1x Ysanne Isard EFFECT 1x Coarse And Rough And Irritating 1x Endor Shield (V) 2x Expand The Empire 1x Imperial Arrest Order 1x Imperial Decree (V) 1x Imperial Enforcement 1x Insignificant Rebellion (V) 1x Knowledge And Defense (V) 1x Tarkin’s Bounty (V) INTERRUPT 1x Alter & Collateral Damage (V) 2x Cease Fire! 1x Close Call (V) 1x Cold Feet (V) 1x Force Push (V) 1x Ghhhk & Those Rebels Won’t Escape Us 1x Imperial Barrier 2x Imperial Command 1x Lone Warrior 1x Masterful Move & Endor Occupation 1x Moment Of Triumph (V) LOCATION 1x Eriadu (V) 1x Executor: Docking Bay 1x Ralltiir 1x Spaceport City 1x Spaceport Docking Bay 1x Spaceport Prefect’s Office 1x Spaceport Street OBJECTIVE 1x Ralltiir Operations (V) STARSHIP 1x Binder 2x Emperor’s Personal Shuttle 1x Mara Jade In VT-49 Decimator 1x Vader’s Personal Shuttle VEHICLE 1x Blizzard 4 1x Blizzard Scout 1 (V)",
+   "checked_1413_fetch": {
+    "path": "/mnt/HC_Volume_107153504/work/claude-1413-20261203/posts2/www.starwarsccg.org_2021-outrider-cup-eur-ziemowit-skwara-ds-rops.html",
+    "html_sha256": "855e4b8100908c87c1806a93a35573e985d495d1bd4e8667342ff8af3e172fba",
+    "article_text_sha256": "bea5a98f87fd1ae2c6bf5d2da48083321089f6831a86e8aff6b528fc1cb7155e"
+   }
+  },
+  {
+   "primary_url": "https://www.starwarsccg.org/2021-outrider-cup-usa-joe-olson-ds-rops/",
+   "snapshot_url": "https://swccg.com/snapshots/pc/2021-outrider-cup-usa-joe-olson-ds-rops.html",
+   "fetched_at": "2026-12-03T14:14:27Z",
+   "fetch_route": "FlareSolverr 3.5.2 on gemp (127.0.0.1:8191), request.get, no named session",
+   "builder": "authoring/make_snapshot.py (billbisco/swccg-wiki @ /opt/swccg-ops/repos/swccg-wiki 07da196db7) --flaresolverr; MISSING: https://www.starwarsccg.org/wp-content/plugins/bb-plugin/img/pixel.png",
+   "missing_assets": [
+    "https://www.starwarsccg.org/wp-content/plugins/bb-plugin/img/pixel.png"
+   ],
+   "primary_html_sha256": "ad3cf8ed65a27bd557f0f8238e7ef70c9a421386ecf05fa2997c3ec7a55d34c5",
+   "primary_html_bytes": 89514,
+   "snapshot_html_sha256": "c1325b7dd26d6fd4fb9ed16fe43ba2f2473987efbc914cdbd915677a37aa5aba",
+   "snapshot_html_bytes": 7082980,
+   "article_text_method": "from <h1 class=\"fl-heading\"> to the 'Posted in' footer; script/style removed, tags stripped, entities unescaped, whitespace collapsed; SHA-256 of UTF-8",
+   "primary_article_text_sha256": "1c00cc4976fc380133791c7084912d05c40eee87512533e03689e1f237d8b45b",
+   "snapshot_article_text_sha256": "1c00cc4976fc380133791c7084912d05c40eee87512533e03689e1f237d8b45b",
+   "article_text": "2021 OUTRIDER CUP USA JOE OLSON DS ROPS January 19, 2022 CHARACTER 1x Admiral Ozzel 1x Admiral Piett 1x Colonel Davod Jon 1x Commander Desanne 1x Darth Vader, Emperor’s Enforcer 1x Death Trooper 1x Director Orson Krennic 3x Emperor Palpatine 1x General Veers (V) 1x Grand Admiral Thrawn (V) 2x Grand Moff Tarkin (V) 1x Janus Greejatus 1x Kir Kanos (V) 1x Moff Gideon 1x Myn Kyneugh (V) 1x Ninth Sister 1x Sim Aloo (V) 1x Stormtrooper Garrison 1x The Grand Inquisitor 1x Vanee 1x Ysanne Isard EFFECT 1x Endor Shield (V) 2x Expand The Empire 1x Imperial Arrest Order & Secret Plans 2x Imperial Enforcement 1x Insignificant Rebellion (V) 1x Knowledge And Defense (V) 2x Tarkin’s Bounty (V) INTERRUPT 1x Close Call (V) 1x Force Push (V) 1x Ghhhk 1x Imbalance & Kintan Strider 1x Imperial Barrier 2x Imperial Command 1x Masterful Move & Endor Occupation 1x Moment Of Triumph (V) 1x Trample LOCATION 1x Eriadu (V) 1x Executor: Docking Bay 1x Mustafar: Private Platform (Docking Bay) 1x Ralltiir 1x Spaceport City 1x Spaceport Docking Bay 1x Spaceport Prefect’s Office 1x Spaceport Street OBJECTIVE 1x Ralltiir Operations (V) STARSHIP 1x Binder 1x Emperor’s Personal Shuttle 1x Mara Jade In VT-49 Decimator 1x Vader’s Personal Shuttle VEHICLE 1x Blizzard 2 (V) 1x Blizzard 4 1x Blizzard Scout 1 (V)",
+   "checked_1413_fetch": {
+    "path": "/mnt/HC_Volume_107153504/work/claude-1413-20261203/posts2/www.starwarsccg.org_2021-outrider-cup-usa-joe-olson-ds-rops.html",
+    "html_sha256": "8b4a347529e34490e79731d90642799359f5b7ce97a1a49cad2b53008091f618",
+    "article_text_sha256": "1c00cc4976fc380133791c7084912d05c40eee87512533e03689e1f237d8b45b"
+   }
+  },
+  {
+   "primary_url": "https://www.starwarsccg.org/2021-coruscant-regionals-greg-shaw-ds-ropsv/",
+   "snapshot_url": "https://swccg.com/snapshots/pc/2021-coruscant-regionals-greg-shaw-ds-ropsv.html",
+   "fetched_at": "2026-12-03T14:16:48Z",
+   "fetch_route": "FlareSolverr 3.5.2 on gemp (127.0.0.1:8191), request.get, no named session",
+   "builder": "authoring/make_snapshot.py (billbisco/swccg-wiki @ /opt/swccg-ops/repos/swccg-wiki 07da196db7) --flaresolverr; MISSING: https://www.starwarsccg.org/wp-content/plugins/bb-plugin/img/pixel.png",
+   "missing_assets": [
+    "https://www.starwarsccg.org/wp-content/plugins/bb-plugin/img/pixel.png"
+   ],
+   "primary_html_sha256": "d9ba27f9d9d156ad1421300b440772ebe7499a2210539b2b6011317a724bbc6c",
+   "primary_html_bytes": 89686,
+   "snapshot_html_sha256": "dbf0acb88642555da78f79c6a3e227b5e2b94e98f5db3b2fbd3d5647c7c8ac3b",
+   "snapshot_html_bytes": 7121833,
+   "article_text_method": "from <h1 class=\"fl-heading\"> to the 'Posted in' footer; script/style removed, tags stripped, entities unescaped, whitespace collapsed; SHA-256 of UTF-8",
+   "primary_article_text_sha256": "46b285e36e674f72fc6d449a456dfb21199c734b1fc1b7c7b2cecde1e51acda1",
+   "snapshot_article_text_sha256": "46b285e36e674f72fc6d449a456dfb21199c734b1fc1b7c7b2cecde1e51acda1",
+   "article_text": "2021 Coruscant Regionals Greg Shaw DS ROPSv September 20, 2021 CHARACTER 1x Admiral Ozzel 1x Arica (V) 2x Boba Fett (V) 1x Colonel Davod Jon 1x Darth Vader (V) 1x Death Trooper 1x Emperor Palpatine 1x Fifth Brother 1x General Veers (V) 1x Grand Admiral Thrawn (V) 1x Grand Moff Tarkin (V) 1x Janus Greejatus 1x Kir Kanos (V) 1x Moff Gideon 1x Myn Kyneugh (V) 1x Ninth Sister 1x Seventh Sister 1x Sim Aloo (V) 2x The Client 1x The Grand Inquisitor 3x Vanee 1x Ysanne Isard EFFECT 1x Coarse And Rough And Irritating 1x Imperial Arrest Order 1x Imperial Decree (V) 1x Insignificant Rebellion (V) 1x Knowledge And Defense (V) 1x Kuat Drive Yards (V) 1x Tarkin’s Bounty (V) INTERRUPT 2x Death Squadron Assignment 1x Double Back (V) 1x Force Push (V) 1x Ghhhk 1x Imbalance & Kintan Strider 2x Imperial Barrier 2x Imperial Command 1x Masterful Move & Endor Occupation 1x Prepared Defenses 1x Sacrifice LOCATION 1x Mustafar 1x Mustafar: Private Platform (Docking Bay) 1x Ralltiir 1x Spaceport City 1x Spaceport Docking Bay 1x Spaceport Prefect’s Office 1x Spaceport Street OBJECTIVE 1x Ralltiir Operations (V) STARSHIP 1x Vader’s Personal Shuttle (V) 1x Vengeance (V) VEHICLE 1x Blizzard 4 1x Blizzard 8 1x Blizzard Scout 1 (V) 1x Marquand In Blizzard 6",
+   "checked_1413_fetch": {
+    "path": "/mnt/HC_Volume_107153504/work/claude-1413-20261203/posts2/www.starwarsccg.org_2021-coruscant-regionals-greg-shaw-ds-ropsv.html",
+    "html_sha256": "8ec939f7c6e110af42f268951be30c24f3bab58f589a97f70af991585bbe6dea",
+    "article_text_sha256": "46b285e36e674f72fc6d449a456dfb21199c734b1fc1b7c7b2cecde1e51acda1"
+   }
+  },
+  {
+   "primary_url": "https://www.starwarsccg.org/2021-yavin-4-regionals-sean-luhks-ds-ropsv/",
+   "snapshot_url": "https://swccg.com/snapshots/pc/2021-yavin-4-regionals-sean-luhks-ds-ropsv.html",
+   "fetched_at": "2026-12-03T14:18:20Z",
+   "fetch_route": "FlareSolverr 3.5.2 on gemp (127.0.0.1:8191), request.get, no named session",
+   "builder": "authoring/make_snapshot.py (billbisco/swccg-wiki @ /opt/swccg-ops/repos/swccg-wiki 07da196db7) --flaresolverr; MISSING: https://www.starwarsccg.org/wp-content/plugins/bb-plugin/img/pixel.png",
+   "missing_assets": [
+    "https://www.starwarsccg.org/wp-content/plugins/bb-plugin/img/pixel.png"
+   ],
+   "primary_html_sha256": "2148925398b44cf4f411a12c0c84407f08216284da0d0fefee3456086335a933",
+   "primary_html_bytes": 89976,
+   "snapshot_html_sha256": "33c35835a0a31aeb12d4fdda07dcd23df57a44a1f2b09b5206caa919cf2704c0",
+   "snapshot_html_bytes": 7083346,
+   "article_text_method": "from <h1 class=\"fl-heading\"> to the 'Posted in' footer; script/style removed, tags stripped, entities unescaped, whitespace collapsed; SHA-256 of UTF-8",
+   "primary_article_text_sha256": "184753a34d220f95a6fd737e94fa8a3bc2aa30b95335e59518297e2c9b8d49e6",
+   "snapshot_article_text_sha256": "184753a34d220f95a6fd737e94fa8a3bc2aa30b95335e59518297e2c9b8d49e6",
+   "article_text": "2021 Yavin 4 Regionals Sean Luhks DS ROps (V) September 10, 2021 CHARACTER 1x Admiral Ozzel 1x Admiral Piett 1x Captain Khurgee (V) 1x Colonel Davod Jon 1x Commander Desanne 1x Darth Vader, Emperor’s Enforcer 1x Death Trooper 1x Director Orson Krennic 2x Emperor Palpatine 1x Fifth Brother 1x Grand Admiral Thrawn (V) 1x Grand Moff Tarkin (V) 1x Kir Kanos (V) 1x Maarek Stele, The Emperor’s Reach 1x Moff Gideon 1x Myn Kyneugh (V) 1x Ninth Sister 1x Officer Evax 1x Stormtrooper Garrison 1x The Grand Inquisitor 1x Vanee 1x Ysanne Isard EFFECT 1x Coarse And Rough And Irritating 1x Endor Shield (V) 1x Expand The Empire 1x Image Of The Dark Lord (V) 1x Imperial Arrest Order 1x Imperial Decree (V) 1x Imperial Enforcement 1x Insignificant Rebellion (V) 1x Knowledge And Defense (V) 1x Tarkin’s Bounty (V) 1x You Cannot Hide Forever & Mobilization Points INTERRUPT 1x Alter & Collateral Damage (V) 1x Close Call (V) 1x Cold Feet (V) 1x Force Push (V) 1x Ghhhk & Those Rebels Won’t Escape Us 1x Imbalance & Kintan Strider 1x Imperial Barrier 1x Imperial Command 1x Lana Dobreed & Sacrifice 1x Prepared Defenses 1x Sneak Attack (V) 1x Surface Defense (V) LOCATION 1x Carida 1x Coruscant: Docking Bay 1x Executor: Docking Bay 1x Ralltiir 1x Spaceport City 1x Spaceport Docking Bay 1x Spaceport Prefect’s Office 1x Spaceport Street OBJECTIVE 1x Ralltiir Operations (V) STARSHIP 1x Binder 1x Emperor’s Personal Shuttle 1x Mara Jade In VT-49 Decimator 1x Vengeance (V) VEHICLE 1x Blizzard 4",
+   "checked_1413_fetch": {
+    "path": "/mnt/HC_Volume_107153504/work/claude-1413-20261203/posts2/www.starwarsccg.org_2021-yavin-4-regionals-sean-luhks-ds-ropsv.html",
+    "html_sha256": "4ef0ff16b157c3c108a1bbe758befb15d39e4c534e3fbfac9e5675b361c4a883",
+    "article_text_sha256": "184753a34d220f95a6fd737e94fa8a3bc2aa30b95335e59518297e2c9b8d49e6"
+   }
+  },
+  {
+   "primary_url": "https://www.starwarsccg.org/2021-retro-event-pds2-hayes-hunter-ds-rops/",
+   "snapshot_url": "https://swccg.com/snapshots/pc/2021-retro-event-pds2-hayes-hunter-ds-rops.html",
+   "fetched_at": "2026-12-03T14:21:48Z",
+   "fetch_route": "FlareSolverr 3.5.2 on gemp (127.0.0.1:8191), request.get, no named session",
+   "builder": "authoring/make_snapshot.py (billbisco/swccg-wiki @ /opt/swccg-ops/repos/swccg-wiki 07da196db7) --flaresolverr; MISSING: https://www.starwarsccg.org/wp-content/plugins/bb-plugin/img/pixel.png",
+   "missing_assets": [
+    "https://www.starwarsccg.org/wp-content/plugins/bb-plugin/img/pixel.png"
+   ],
+   "primary_html_sha256": "b7b8c4bdc91ded215759b84002cd1a18761ecc4711c9071ac46e18012e3fcfa9",
+   "primary_html_bytes": 89583,
+   "snapshot_html_sha256": "3c3c3d385a40d71bd5ec8018670c811061c59fbe9fc26db599923d822d127e54",
+   "snapshot_html_bytes": 7121735,
+   "article_text_method": "from <h1 class=\"fl-heading\"> to the 'Posted in' footer; script/style removed, tags stripped, entities unescaped, whitespace collapsed; SHA-256 of UTF-8",
+   "primary_article_text_sha256": "dd41440e49bac1f3a7014c27b249828226682e36e1835b92e25d7923080fd3ed",
+   "snapshot_article_text_sha256": "dd41440e49bac1f3a7014c27b249828226682e36e1835b92e25d7923080fd3ed",
+   "article_text": "2021 Retro Event PDS2 Hayes Hunter DS ROPS August 10, 2021 CHARACTER 1x Admiral Ozzel 1x Captain Sarkli 1x Colonel Davod Jon 1x Corporal Drelosyn 1x Darth Vader With Lightsaber 1x Emperor Palpatine 1x Janus Greejatus 1x Lieutenant Arnet 1x Navy Trooper Fenson 1x Officer Evax 1x Sergeant Barich 1x Sergeant Elsek 1x Sergeant Irol 1x Sergeant Major Bursk 1x Sergeant Major Enfield 1x Sergeant Torent 1x Sergeant Wallen 2x Stormtrooper Cadet 1x Trooper Davin Felth EFFECT 1x First Strike 1x I’ve Lost Artoo! 1x Imperial Arrest Order 1x Imperial Decree 1x Mobilization Points 1x Resistance 1x Search And Destroy 1x There Is No Try INTERRUPT 1x Full Scale Alert 1x Ghhhk 3x Imperial Barrier 1x Monnok 2x Point Man 1x Prepared Defenses 5x Tactical Support 1x Trample 2x Trooper Assault LOCATION 1x Carida 1x Death Star II: Docking Bay 1x Forest 1x Ralltiir 1x Spaceport Docking Bay 1x Spaceport Prefect’s Office 1x Spaceport Street OBJECTIVE 1x Ralltiir Operations STARSHIP 1x Boba Fett In Slave I 1x Bossk In Hound’s Tooth 1x Emperor’s Personal Shuttle 1x Vader’s Personal Shuttle 1x Zuckuss In Mist Hunter VEHICLE 1x Tempest Scout 1 1x Tempest Scout 6",
+   "checked_1413_fetch": {
+    "path": "/mnt/HC_Volume_107153504/work/claude-1413-20261203/posts2/www.starwarsccg.org_2021-retro-event-pds2-hayes-hunter-ds-rops.html",
+    "html_sha256": "2e0b8baa96992a0033c28b3a4a76420b5bee0d5fa92b3ad9b7452745c2d551d8",
+    "article_text_sha256": "dd41440e49bac1f3a7014c27b249828226682e36e1835b92e25d7923080fd3ed"
+   }
+  },
+  {
+   "primary_url": "https://www.starwarsccg.org/2021-retro-event-pds2-koen-meijssen-ds-rops/",
+   "snapshot_url": "https://swccg.com/snapshots/pc/2021-retro-event-pds2-koen-meijssen-ds-rops.html",
+   "fetched_at": "2026-12-03T14:22:24Z",
+   "fetch_route": "FlareSolverr 3.5.2 on gemp (127.0.0.1:8191), request.get, no named session",
+   "builder": "authoring/make_snapshot.py (billbisco/swccg-wiki @ /opt/swccg-ops/repos/swccg-wiki 07da196db7) --flaresolverr; MISSING: https://www.starwarsccg.org/wp-content/plugins/bb-plugin/img/pixel.png",
+   "missing_assets": [
+    "https://www.starwarsccg.org/wp-content/plugins/bb-plugin/img/pixel.png"
+   ],
+   "primary_html_sha256": "488a2962fde32bc55fe1ea72b4516340f14a325dd49c4d2bd980f95c34a29a1e",
+   "primary_html_bytes": 89549,
+   "snapshot_html_sha256": "4f3774623e198828927b43c2a3d9e222d3b55cb8d276d0575a98853113025d40",
+   "snapshot_html_bytes": 7121740,
+   "article_text_method": "from <h1 class=\"fl-heading\"> to the 'Posted in' footer; script/style removed, tags stripped, entities unescaped, whitespace collapsed; SHA-256 of UTF-8",
+   "primary_article_text_sha256": "b14312bdcd15a4174b1b2e06ce18dfac8bf86a1eef8a1ab09d23c8966754d755",
+   "snapshot_article_text_sha256": "b14312bdcd15a4174b1b2e06ce18dfac8bf86a1eef8a1ab09d23c8966754d755",
+   "article_text": "2021 Retro Event PDS2 Koen Meijssen DS ROPS August 10, 2021 CHARACTER 3x AT-ST Pilot 1x Admiral Ozzel 1x Colonel Davod Jon 1x DS-181-3 1x DS-61-2 1x Darth Vader, Dark Lord Of The Sith 1x Emperor Palpatine 1x IG-88 With Riot Gun 1x Janus Greejatus 1x Lieutenant Arnet 1x Lieutenant Cabbel 1x Mara Jade, The Emperor’s Hand 1x Navy Trooper Fenson 1x Sim Aloo EFFECT 1x Bad Feeling Have I 1x Battle Order 1x First Strike 1x I’ve Lost Artoo! 1x Imperial Arrest Order 1x Imperial Decree 1x Mobilization Points 1x Oppressive Enforcement 1x Search And Destroy 2x There’ll Be Hell To Pay INTERRUPT 3x Alter 1x Imperial Barrier 1x Masterful Move 1x Monnok 1x Prepared Defenses 2x Trample LOCATION 1x Carida 1x Coruscant 1x Death Star II: Docking Bay 1x Executor: Docking Bay 1x Hoth: Ice Plains (5th Marker) 1x Hoth: Wampa Cave (7th Marker) 1x Jungle 1x Ralltiir 1x Spaceport Docking Bay 1x Spaceport Prefect’s Office 1x Spaceport Street OBJECTIVE 1x Ralltiir Operations STARSHIP 1x Boba Fett In Slave I 1x Bossk In Hound’s Tooth 1x Dengar In Punishing One 1x Dreadnaught-Class Heavy Cruiser 1x Vader’s Personal Shuttle 1x Zuckuss In Mist Hunter VEHICLE 1x Blizzard Scout 1 1x Tempest Scout 1 1x Tempest Scout 2 1x Tempest Scout 3 1x Tempest Scout 5 1x Tempest Scout 6",
+   "checked_1413_fetch": {
+    "path": "/mnt/HC_Volume_107153504/work/claude-1413-20261203/posts2/www.starwarsccg.org_2021-retro-event-pds2-koen-meijssen-ds-rops.html",
+    "html_sha256": "14f6bdcadb049f92791a794b4e46b4ea5f04b73b312a8af694d52ddf1cc78eaa",
+    "article_text_sha256": "b14312bdcd15a4174b1b2e06ce18dfac8bf86a1eef8a1ab09d23c8966754d755"
+   }
+  },
+  {
+   "primary_url": "https://www.starwarsccg.org/2021-us-nationals-chris-wirfs-ds-ropsv/",
+   "snapshot_url": "https://swccg.com/snapshots/pc/2021-us-nationals-chris-wirfs-ds-ropsv.html",
+   "fetched_at": "2026-12-03T14:41:45Z",
+   "fetch_route": "FlareSolverr 3.5.2 on gemp (127.0.0.1:8191), request.get, no named session",
+   "builder": "authoring/make_snapshot.py (billbisco/swccg-wiki @ /opt/swccg-ops/repos/swccg-wiki 07da196db7) --flaresolverr; MISSING: https://www.starwarsccg.org/wp-content/plugins/bb-plugin/img/pixel.png",
+   "missing_assets": [
+    "https://www.starwarsccg.org/wp-content/plugins/bb-plugin/img/pixel.png"
+   ],
+   "primary_html_sha256": "27477046b03b25b7af352130afb2c527be4dee50070880de25f60a60b5d967a4",
+   "primary_html_bytes": 89624,
+   "snapshot_html_sha256": "08ee663214c861bde717cf1ba5a5822979edc8829e6723864f46eb3c3622fa4e",
+   "snapshot_html_bytes": 7083023,
+   "article_text_method": "from <h1 class=\"fl-heading\"> to the 'Posted in' footer; script/style removed, tags stripped, entities unescaped, whitespace collapsed; SHA-256 of UTF-8",
+   "primary_article_text_sha256": "5bf57941d58ea607250706e7a1e1bcbd1ba535436f41b5adc726530388566036",
+   "snapshot_article_text_sha256": "5bf57941d58ea607250706e7a1e1bcbd1ba535436f41b5adc726530388566036",
+   "article_text": "2021 US Nationals Chris Wirfs DS ROpsV July 20, 2021 ADMIRAL’S ORDER 1x Battle Deployment 1x We’re In Attack Position Now CHARACTER 1x Admiral Ozzel 1x Admiral Piett 1x Arica 1x Captain Khurgee (V) 1x Colonel Davod Jon 1x Colonel Wullf Yularen (V) 1x Commander Desanne 1x Commander Nemet (V) 1x DS-61-2 1x DS-61-5 1x Darth Vader (V) 1x Darth Vader, Dark Lord Of The Sith 3x Emperor Palpatine 1x General Veers (V) 1x Grand Admiral Thrawn 2x Grand Moff Tarkin (V) 1x Janus Greejatus 1x Ninth Sister 1x Officer Evax 1x Vanee 1x Ysanne Isard EFFECT 1x Establish Control (V) 1x Imperial Arrest Order 1x Imperial Decree (V) 1x Imperial Enforcement 1x Insignificant Rebellion (V) 1x Knowledge And Defense (V) 1x Tarkin’s Bounty (V) INTERRUPT 1x A Dark Time For The Rebellion (V) 1x Close Call (V) 1x Cold Feet (V) 1x Ghhhk 1x Imbalance & Kintan Strider 3x Imperial Command 1x Masterful Move & Endor Occupation 1x Prepared Defenses 1x Sneak Attack (V) 1x Trample LOCATION 1x Executor: Docking Bay 1x Fondor 1x Ralltiir 1x Spaceport City 1x Spaceport Docking Bay 1x Spaceport Prefect’s Office 1x Spaceport Street OBJECTIVE 1x Ralltiir Operations (V) STARSHIP 1x Conquest (V) 1x Emperor’s Personal Shuttle 1x Vader’s Personal Shuttle VEHICLE 1x Blizzard 2 (V) 1x Blizzard 4 1x Blizzard 8 1x Blizzard Scout 1 (V)",
+   "checked_1413_fetch": {
+    "path": "/mnt/HC_Volume_107153504/work/claude-1413-20261203/posts2/www.starwarsccg.org_2021-us-nationals-chris-wirfs-ds-ropsv.html",
+    "html_sha256": "4eae359dc458ed6e8726bf779bbd3cc43a956f36f7d931d259c399e2a53cddb3",
+    "article_text_sha256": "5bf57941d58ea607250706e7a1e1bcbd1ba535436f41b5adc726530388566036"
+   }
+  },
+  {
+   "primary_url": "https://www.starwarsccg.org/2021-us-nationals-steve-harpster-ds-ropsv/",
+   "snapshot_url": "https://swccg.com/snapshots/pc/2021-us-nationals-steve-harpster-ds-ropsv.html",
+   "fetched_at": "2026-12-03T14:27:30Z",
+   "fetch_route": "FlareSolverr 3.5.2 on gemp (127.0.0.1:8191), request.get, no named session",
+   "builder": "authoring/make_snapshot.py (billbisco/swccg-wiki @ /opt/swccg-ops/repos/swccg-wiki 07da196db7) --flaresolverr; MISSING: https://www.starwarsccg.org/wp-content/plugins/bb-plugin/img/pixel.png",
+   "missing_assets": [
+    "https://www.starwarsccg.org/wp-content/plugins/bb-plugin/img/pixel.png"
+   ],
+   "primary_html_sha256": "755cce2f19cb01d8131db2903747c35f3443ba27d1b0ad2a8ba1c221bd082557",
+   "primary_html_bytes": 89665,
+   "snapshot_html_sha256": "1ce778966e9a1e55a64ac21eab2a2dd3e61332f801aea760a07e9935e851d3d0",
+   "snapshot_html_bytes": 7121826,
+   "article_text_method": "from <h1 class=\"fl-heading\"> to the 'Posted in' footer; script/style removed, tags stripped, entities unescaped, whitespace collapsed; SHA-256 of UTF-8",
+   "primary_article_text_sha256": "8192db4226df8ff37a2ea1097b5c9176aa05468cca8ecbe8adda190638f47816",
+   "snapshot_article_text_sha256": "8192db4226df8ff37a2ea1097b5c9176aa05468cca8ecbe8adda190638f47816",
+   "article_text": "2021 US Nationals Steve Harpster DS ROpsV July 20, 2021 ADMIRAL’S ORDER 1x Battle Deployment 1x We’re In Attack Position Now CHARACTER 1x Admiral Ozzel 1x Admiral Piett 1x Arica 1x Colonel Davod Jon 1x Colonel Wullf Yularen (V) 1x Commander Desanne 1x Commander Nemet (V) 1x DS-61-2 1x DS-61-5 1x Darth Vader (V) 1x Darth Vader, Dark Lord Of The Sith 3x Emperor Palpatine 1x General Veers (V) 1x Grand Admiral Thrawn 2x Grand Moff Tarkin (V) 1x Janus Greejatus 1x Ninth Sister 1x Officer Evax 1x Vanee 1x Ysanne Isard EFFECT 1x Establish Control (V) 1x Imperial Arrest Order 1x Imperial Decree (V) 1x Imperial Enforcement 1x Insignificant Rebellion (V) 1x Knowledge And Defense (V) 1x Tarkin’s Bounty (V) INTERRUPT 1x A Dark Time For The Rebellion (V) 1x Close Call (V) 1x Cold Feet (V) 1x Ghhhk 1x Imbalance & Kintan Strider 4x Imperial Command 1x Masterful Move & Endor Occupation 1x Prepared Defenses 1x Sneak Attack (V) 1x Trample LOCATION 1x Executor: Docking Bay 1x Fondor 1x Ralltiir 1x Spaceport City 1x Spaceport Docking Bay 1x Spaceport Prefect’s Office 1x Spaceport Street OBJECTIVE 1x Ralltiir Operations (V) STARSHIP 1x Conquest (V) 1x Emperor’s Personal Shuttle 1x Vader’s Personal Shuttle VEHICLE 1x Blizzard 2 (V) 1x Blizzard 4 1x Blizzard 8 1x Blizzard Scout 1 (V)",
+   "checked_1413_fetch": {
+    "path": "/mnt/HC_Volume_107153504/work/claude-1413-20261203/posts2/www.starwarsccg.org_2021-us-nationals-steve-harpster-ds-ropsv.html",
+    "html_sha256": "a8411d1f4df680076d9c4f8588a0453a5f2c10bf4dbb7ea30e1614fdd3f5a875",
+    "article_text_sha256": "8192db4226df8ff37a2ea1097b5c9176aa05468cca8ecbe8adda190638f47816"
+   }
+  },
+  {
+   "primary_url": "https://www.starwarsccg.org/2022-endor-grand-prix-kyle-krueger-ds-ropsv/",
+   "snapshot_url": "https://swccg.com/snapshots/pc/2022-endor-grand-prix-kyle-krueger-ds-ropsv.html",
+   "fetched_at": "2026-12-03T14:54:08Z",
+   "fetch_route": "FlareSolverr 3.5.2 on gemp (127.0.0.1:8191), request.get, no named session",
+   "builder": "authoring/make_snapshot.py (billbisco/swccg-wiki @ /opt/swccg-ops/repos/swccg-wiki 07da196db7) --flaresolverr; MISSING: https://www.starwarsccg.org/wp-content/plugins/bb-plugin/img/pixel.png",
+   "missing_assets": [
+    "https://www.starwarsccg.org/wp-content/plugins/bb-plugin/img/pixel.png"
+   ],
+   "primary_html_sha256": "a80be9960443ad98bf83331a479132bfb384f998a95e710ca2111448d7f5fc2a",
+   "primary_html_bytes": 89630,
+   "snapshot_html_sha256": "ac14b54ccd694c66801b9295290eb6514d4ca05730569aa80df9948d4acf72c1",
+   "snapshot_html_bytes": 7121777,
+   "article_text_method": "from <h1 class=\"fl-heading\"> to the 'Posted in' footer; script/style removed, tags stripped, entities unescaped, whitespace collapsed; SHA-256 of UTF-8",
+   "primary_article_text_sha256": "22eae74d904ccb03385fd47e184a21b9d4d5947fcb6e560ac180122083f58816",
+   "snapshot_article_text_sha256": "22eae74d904ccb03385fd47e184a21b9d4d5947fcb6e560ac180122083f58816",
+   "article_text": "2022 Endor Grand Prix Kyle Krueger DS ROpsv April 9, 2022 CHARACTER 1x Admiral Ozzel 1x Admiral Piett 1x Commander Desanne 2x Darth Vader With Lightsaber 3x Emperor Palpatine 1x General Veers (V) 2x Grand Moff Tarkin (V) 1x Kir Kanos (V) 1x Maarek Stele, The Emperor’s Reach 2x Mara Jade With Lightsaber 1x Mitth’raw’nuruodo 1x Moff Gideon 1x Myn Kyneugh (V) 1x Ninth Sister 1x Stormtrooper Garrison 1x Vanee 1x Ysanne Isard EFFECT 1x Endor Shield (V) 1x First Strike 1x Image Of The Dark Lord (V) 1x Imperial Arrest Order & Secret Plans 1x Imperial Enforcement 1x Insignificant Rebellion (V) 1x Knowledge And Defense (V) INTERRUPT 1x A Dark Time For The Rebellion (V) 1x Close Call (V) 1x Dark Maneuvers 1x Force Push (V) 1x Ghhhk 2x Imperial Command 1x Lana Dobreed & Sacrifice 2x Masterful Move 1x Moment Of Triumph (V) 1x Sense 1x Sniper & Dark Strike 2x Surface Defense (V) 1x Trample 1x You Are Beaten LOCATION 1x Eriadu (V) 1x Executor: Docking Bay 1x Ralltiir 1x Spaceport City 1x Spaceport Docking Bay 1x Spaceport Prefect’s Office 1x Spaceport Street OBJECTIVE 1x Ralltiir Operations (V) STARSHIP 1x Emperor’s Personal Shuttle 1x Vader’s Personal Shuttle (V) VEHICLE 1x Blizzard 2 (V) 2x Blizzard 4 1x Blizzard Scout 1 (V)",
+   "checked_1413_fetch": {
+    "path": "/mnt/HC_Volume_107153504/work/claude-1413-20261203/posts2/www.starwarsccg.org_2022-endor-grand-prix-kyle-krueger-ds-ropsv.html",
+    "html_sha256": "dc60b59d4db4970269077a03219848f00da6e9e9af6d89b88e1e2ad97a608eb3",
+    "article_text_sha256": "22eae74d904ccb03385fd47e184a21b9d4d5947fcb6e560ac180122083f58816"
+   }
+  },
+  {
+   "primary_url": "https://www.starwarsccg.org/2022-endor-grand-prix-day-2-joe-olson-ds-ropsv/",
+   "snapshot_url": "https://swccg.com/snapshots/pc/2022-endor-grand-prix-day-2-joe-olson-ds-ropsv.html",
+   "fetched_at": "2026-12-03T14:30:44Z",
+   "fetch_route": "FlareSolverr 3.5.2 on gemp (127.0.0.1:8191), request.get, no named session",
+   "builder": "authoring/make_snapshot.py (billbisco/swccg-wiki @ /opt/swccg-ops/repos/swccg-wiki 07da196db7) --flaresolverr; MISSING: https://www.starwarsccg.org/wp-content/plugins/bb-plugin/img/pixel.png",
+   "missing_assets": [
+    "https://www.starwarsccg.org/wp-content/plugins/bb-plugin/img/pixel.png"
+   ],
+   "primary_html_sha256": "5c5a57d2e58b1bcb6dfe5ef3ac47b87a7e39535f4c63979d99951a69f8541984",
+   "primary_html_bytes": 89712,
+   "snapshot_html_sha256": "2a09176033dbc2f6bf885e08c6852974151ca8ad50ac440a9e9eef20239e37f9",
+   "snapshot_html_bytes": 7121837,
+   "article_text_method": "from <h1 class=\"fl-heading\"> to the 'Posted in' footer; script/style removed, tags stripped, entities unescaped, whitespace collapsed; SHA-256 of UTF-8",
+   "primary_article_text_sha256": "64e45ce1d0768a0bf86b5dfd89b2112b254983232dc8b0c38edd009175a11f86",
+   "snapshot_article_text_sha256": "64e45ce1d0768a0bf86b5dfd89b2112b254983232dc8b0c38edd009175a11f86",
+   "article_text": "2022 Endor Grand Prix Day 2 Joe Olson DS ROPSv April 10, 2022 CHARACTER 1x Admiral Ozzel 1x Admiral Piett 1x Arica (V) 1x Commander Desanne 1x Darth Vader With Lightsaber 4x Emperor Palpatine 1x Fifth Brother 1x General Veers (V) 1x Grand Admiral Thrawn (V) 2x Grand Moff Tarkin (V) 1x Mitth’raw’nuruodo 1x Ninth Sister 1x Seventh Sister 1x The Grand Inquisitor 1x Ysanne Isard EFFECT 1x Coarse And Rough And Irritating 1x Endor Shield (V) 1x Imperial Arrest Order & Secret Plans 1x Imperial Decree 1x Imperial Enforcement 1x Insignificant Rebellion (V) 1x Knowledge And Defense (V) 1x Tarkin’s Bounty (V) INTERRUPT 2x Close Call (V) 2x Death Squadron Assignment 1x Force Push (V) 1x Ghhhk 2x Imperial Barrier 3x Imperial Command 1x Masterful Move 1x Masterful Move & Endor Occupation 1x Moment Of Triumph (V) 1x Sense & Uncertain Is The Future 1x Surface Defense (V) 1x Trample LOCATION 1x Eriadu (V) 1x Executor: Docking Bay 1x Ralltiir 1x Spaceport City 1x Spaceport Docking Bay 1x Spaceport Prefect’s Office 1x Spaceport Street OBJECTIVE 1x Ralltiir Operations (V) STARSHIP 1x Emperor’s Personal Shuttle 1x Vader’s Personal Shuttle 1x Vengeance (V) VEHICLE 1x Blizzard 2 (V) 1x Blizzard 4 1x Blizzard 8 2x Blizzard Scout 1 (V)",
+   "checked_1413_fetch": {
+    "path": "/mnt/HC_Volume_107153504/work/claude-1413-20261203/posts2/www.starwarsccg.org_2022-endor-grand-prix-day-2-joe-olson-ds-ropsv.html",
+    "html_sha256": "404ecfcd3a4f8f6b309b8fb47dcd9ab93c2fde17b0aba830e8f1dd352cdbeca1",
+    "article_text_sha256": "64e45ce1d0768a0bf86b5dfd89b2112b254983232dc8b0c38edd009175a11f86"
+   }
+  },
+  {
+   "primary_url": "https://www.starwarsccg.org/2022-world-championship-jonny-chu-ds-ropsv/",
+   "snapshot_url": "https://swccg.com/snapshots/pc/2022-world-championship-jonny-chu-ds-ropsv.html",
+   "fetched_at": "2026-12-03T14:51:15Z",
+   "fetch_route": "FlareSolverr 3.5.2 on gemp (127.0.0.1:8191), request.get, no named session",
+   "builder": "authoring/make_snapshot.py (billbisco/swccg-wiki @ /opt/swccg-ops/repos/swccg-wiki 07da196db7) --flaresolverr; MISSING: https://www.starwarsccg.org/wp-content/plugins/bb-plugin/img/pixel.png",
+   "missing_assets": [
+    "https://www.starwarsccg.org/wp-content/plugins/bb-plugin/img/pixel.png"
+   ],
+   "primary_html_sha256": "5c9693fdeccf15eff190303eb4688d1ccbb95bef017a5735ec5dcf9abc3df1e5",
+   "primary_html_bytes": 89523,
+   "snapshot_html_sha256": "4fff91a2c34e2a4027f9752e82137f0e1140f9773ec9e358f5a45b3586e522a7",
+   "snapshot_html_bytes": 7082283,
+   "article_text_method": "from <h1 class=\"fl-heading\"> to the 'Posted in' footer; script/style removed, tags stripped, entities unescaped, whitespace collapsed; SHA-256 of UTF-8",
+   "primary_article_text_sha256": "b42fab4f310ffff75541cf866b8232ba82e8c39f286ed5b5eaf98821fe379a52",
+   "snapshot_article_text_sha256": "b42fab4f310ffff75541cf866b8232ba82e8c39f286ed5b5eaf98821fe379a52",
+   "article_text": "2022 World Championship Jonny Chu DS ROpsV October 17, 2022 CHARACTER 1x Admiral Ozzel 1x Admiral Piett 1x Arica (V) 1x Commander Desanne 1x Darth Vader, Emperor’s Enforcer 4x Emperor Palpatine 1x Fifth Brother 1x General Veers (V) 1x Grand Admiral Thrawn (V) 1x Grand Moff Tarkin (V) 1x Kir Kanos (V) 1x Magistrate Morgan Elsbeth 1x Ninth Sister 1x Seventh Sister 1x The Grand Inquisitor 1x Ysanne Isard EFFECT 1x Coarse And Rough And Irritating 1x Endor Shield (V) 1x Image Of The Dark Lord (V) 1x Imperial Arrest Order & Secret Plans 1x Imperial Decree 2x Imperial Enforcement 1x Insignificant Rebellion (V) 1x Knowledge And Defense (V) 1x Tarkin’s Bounty (V) INTERRUPT 1x A Dark Time For The Rebellion (V) 1x Coordinated Attack 1x Death Squadron Assignment 1x End This Destructive Conflict 1x Force Push (V) 1x Ghhhk 3x Imperial Command 1x Lana Dobreed & Sacrifice 1x Masterful Move 1x Moment Of Triumph (V) 1x Monnok 1x Surface Defense (V) 1x Trample LOCATION 1x Eriadu (V) 1x Executor: Docking Bay 1x Ralltiir 1x Spaceport City 1x Spaceport Docking Bay 1x Spaceport Prefect’s Office 1x Spaceport Street OBJECTIVE 1x Ralltiir Operations (V) STARSHIP 1x Conquest (V) 1x Emperor’s Personal Shuttle 1x Vader’s Personal Shuttle 1x Vengeance (V) VEHICLE 1x Blizzard 1 (V) 1x Blizzard 4 2x Blizzard Scout 1 (V)",
+   "checked_1413_fetch": {
+    "path": "/mnt/HC_Volume_107153504/work/claude-1413-20261203/posts2/www.starwarsccg.org_2022-world-championship-jonny-chu-ds-ropsv.html",
+    "html_sha256": "efcdc92702866d413ef0bb9e8631b6b2f04cbb0ea45b6732e161248303d4da42",
+    "article_text_sha256": "b42fab4f310ffff75541cf866b8232ba82e8c39f286ed5b5eaf98821fe379a52"
+   }
+  },
+  {
+   "primary_url": "https://www.starwarsccg.org/2022-world-championship-justin-desai-ds-ropsv/",
+   "snapshot_url": "https://swccg.com/snapshots/pc/2022-world-championship-justin-desai-ds-ropsv.html",
+   "fetched_at": "2026-12-03T14:41:45Z",
+   "fetch_route": "FlareSolverr 3.5.2 on gemp (127.0.0.1:8191), request.get, no named session",
+   "builder": "authoring/make_snapshot.py (billbisco/swccg-wiki @ /opt/swccg-ops/repos/swccg-wiki 07da196db7) --flaresolverr; MISSING: https://www.starwarsccg.org/wp-content/plugins/bb-plugin/img/pixel.png",
+   "missing_assets": [
+    "https://www.starwarsccg.org/wp-content/plugins/bb-plugin/img/pixel.png"
+   ],
+   "primary_html_sha256": "699324b400ccd3ee223d212d38d0488fa25070be2ddb5b6dd4dde205c4c2430c",
+   "primary_html_bytes": 89489,
+   "snapshot_html_sha256": "1df18c6eb7d8c528bc0e74c343182282724d89f94e05b23580b374368f0828cf",
+   "snapshot_html_bytes": 7082226,
+   "article_text_method": "from <h1 class=\"fl-heading\"> to the 'Posted in' footer; script/style removed, tags stripped, entities unescaped, whitespace collapsed; SHA-256 of UTF-8",
+   "primary_article_text_sha256": "a726d0c8570df03bbb8da27c2327692c545750a7e6cbd0f8a679b0f654dd7057",
+   "snapshot_article_text_sha256": "a726d0c8570df03bbb8da27c2327692c545750a7e6cbd0f8a679b0f654dd7057",
+   "article_text": "2022 World Championship Justin Desai DS ROpsV October 17, 2022 CHARACTER 1x Admiral Ozzel 1x Admiral Piett 1x Arica (V) 1x Commander Desanne 1x Darth Vader, Emperor’s Enforcer 4x Emperor Palpatine 1x Fifth Brother 1x General Veers (V) 1x Grand Admiral Thrawn (AI) (V) 2x Grand Moff Tarkin (V) 1x Kir Kanos (V) 1x Maarek Stele, The Emperor’s Reach 1x Magistrate Morgan Elsbeth 1x Ninth Sister 1x The Grand Inquisitor 1x Ysanne Isard EFFECT 1x Coarse And Rough And Irritating 1x Endor Shield (V) 1x Imperial Arrest Order & Secret Plans 1x Imperial Decree (V) 2x Imperial Enforcement 1x Insignificant Rebellion (V) 1x Knowledge And Defense (V) 1x Tarkin’s Bounty (V) INTERRUPT 1x Cease Fire! 1x Dark Maneuvers 1x Death Squadron Assignment 1x Force Push (V) 1x Furry Fury 1x Ghhhk 3x Imperial Command 2x Masterful Move 1x Moment Of Triumph (V) 1x Surface Defense (V) 1x Trample LOCATION 1x Eriadu (V) 1x Executor: Docking Bay 1x Ralltiir 1x Spaceport City 1x Spaceport Docking Bay 1x Spaceport Prefect’s Office 1x Spaceport Street OBJECTIVE 1x Ralltiir Operations (V) STARSHIP 1x Emperor’s Personal Shuttle 1x Tyrant 1x Vader’s Personal Shuttle 1x Vengeance (V) VEHICLE 1x Blizzard 1 (V) 1x Blizzard 4 1x Blizzard 8 2x Blizzard Scout 1 (V)",
+   "checked_1413_fetch": {
+    "path": "/mnt/HC_Volume_107153504/work/claude-1413-20261203/posts2/www.starwarsccg.org_2022-world-championship-justin-desai-ds-ropsv.html",
+    "html_sha256": "b650731b77526ebcb2730de893838f245a9d2524f7c188cfa0905ff0b765ee6b",
+    "article_text_sha256": "a726d0c8570df03bbb8da27c2327692c545750a7e6cbd0f8a679b0f654dd7057"
+   }
+  },
+  {
+   "primary_url": "https://www.starwarsccg.org/2022-world-championship-top-8-justin-desai-ds-ropsv/",
+   "snapshot_url": "https://swccg.com/snapshots/pc/2022-world-championship-top-8-justin-desai-ds-ropsv.html",
+   "fetched_at": "2026-12-03T14:14:05Z",
+   "fetch_route": "FlareSolverr 3.5.2 on gemp (127.0.0.1:8191), request.get, no named session",
+   "builder": "authoring/make_snapshot.py (billbisco/swccg-wiki @ /opt/swccg-ops/repos/swccg-wiki 07da196db7) --flaresolverr; MISSING: https://www.starwarsccg.org/wp-content/plugins/bb-plugin/img/pixel.png",
+   "missing_assets": [
+    "https://www.starwarsccg.org/wp-content/plugins/bb-plugin/img/pixel.png"
+   ],
+   "primary_html_sha256": "004a00f1bc5ccf526455c58edb11facad060bf1ab2db8e3ac472aa777e2ce1ab",
+   "primary_html_bytes": 89532,
+   "snapshot_html_sha256": "a20417cd4e88dbbe50dee84ce20e56e670432981850a2ca5907dc62fe42b3f17",
+   "snapshot_html_bytes": 7121007,
+   "article_text_method": "from <h1 class=\"fl-heading\"> to the 'Posted in' footer; script/style removed, tags stripped, entities unescaped, whitespace collapsed; SHA-256 of UTF-8",
+   "primary_article_text_sha256": "8df519200196ee2a0386755461630ade21a98df20aba9e33074c716e948147d7",
+   "snapshot_article_text_sha256": "8df519200196ee2a0386755461630ade21a98df20aba9e33074c716e948147d7",
+   "article_text": "2022 World Championship Top 8 Justin Desai DS ROpsV October 17, 2022 CHARACTER 1x Admiral Ozzel 1x Admiral Piett 1x Commander Desanne 1x Darth Vader, Dark Lord Of The Sith 5x Emperor Palpatine 1x Fifth Brother 1x General Veers (V) 1x Grand Admiral Thrawn (AI) (V) 2x Grand Moff Tarkin (V) 1x Kir Kanos (V) 1x Mara Jade With Lightsaber 1x Mitth’raw’nuruodo 1x Magistrate Morgan Elsbeth 1x Ninth Sister 1x The Grand Inquisitor 1x Ysanne Isard DEVICE 1x Restraining Bolt EFFECT 1x Endor Shield (V) 1x Image Of The Dark Lord (V) 1x Imperial Arrest Order & Secret Plans 1x Imperial Decree 2x Imperial Enforcement 1x Insignificant Rebellion (V) 1x Knowledge And Defense (V) INTERRUPT 1x Cease Fire! 1x Death Squadron Assignment 2x Force Push (V) 1x Ghhhk 1x Imbalance & Kintan Strider 4x Imperial Command 2x Masterful Move 1x Moment Of Triumph (V) 1x Surface Defense (V) 1x Trample LOCATION 1x Eriadu (V) 1x Executor: Docking Bay 1x Ralltiir 1x Spaceport City 1x Spaceport Docking Bay 1x Spaceport Prefect’s Office 1x Spaceport Street OBJECTIVE 1x Ralltiir Operations (V) STARSHIP 2x Emperor’s Personal Shuttle 1x Vader’s Personal Shuttle 1x Vengeance (V) VEHICLE 2x Blizzard 1 (V) 1x Blizzard Scout 1 (V)",
+   "checked_1413_fetch": {
+    "path": "/mnt/HC_Volume_107153504/work/claude-1413-20261203/posts2/www.starwarsccg.org_2022-world-championship-top-8-justin-desai-ds-ropsv.html",
+    "html_sha256": "6e0d788e9c760cd5c745a9c2bc3a9200e123117dda384a9d3bdd3fe19b775a37",
+    "article_text_sha256": "8df519200196ee2a0386755461630ade21a98df20aba9e33074c716e948147d7"
+   }
+  },
+  {
+   "primary_url": "https://www.starwarsccg.org/2022-world-championship-top-8-matthew-harrison-trainor-ds-ropsv/",
+   "snapshot_url": "https://swccg.com/snapshots/pc/2022-world-championship-top-8-matthew-harrison-trainor-ds-ropsv.html",
+   "fetched_at": "2026-12-03T14:15:39Z",
+   "fetch_route": "FlareSolverr 3.5.2 on gemp (127.0.0.1:8191), request.get, no named session",
+   "builder": "authoring/make_snapshot.py (billbisco/swccg-wiki @ /opt/swccg-ops/repos/swccg-wiki 07da196db7) --flaresolverr; MISSING: https://www.starwarsccg.org/wp-content/plugins/bb-plugin/img/pixel.png",
+   "missing_assets": [
+    "https://www.starwarsccg.org/wp-content/plugins/bb-plugin/img/pixel.png"
+   ],
+   "primary_html_sha256": "78386538448b8b24208dc31b7374648d8012a134cb9dcf47eaccfbffe42c24be",
+   "primary_html_bytes": 89910,
+   "snapshot_html_sha256": "d416ec93d505d1a3e2f6bb773357921ff9128e6cbb33618ac9e81addfe89e6ff",
+   "snapshot_html_bytes": 7121307,
+   "article_text_method": "from <h1 class=\"fl-heading\"> to the 'Posted in' footer; script/style removed, tags stripped, entities unescaped, whitespace collapsed; SHA-256 of UTF-8",
+   "primary_article_text_sha256": "c15f29312fec25e2e9a300e9c79124df8276ed65ae72cbfee625236cd30d7ece",
+   "snapshot_article_text_sha256": "c15f29312fec25e2e9a300e9c79124df8276ed65ae72cbfee625236cd30d7ece",
+   "article_text": "2022 World Championship Top 8 Matthew Harrison-Trainor DS ROpsV October 17, 2022 CHARACTER 1x Admiral Ozzel 1x Admiral Piett 1x Arica (V) 1x Commander Desanne 1x Darth Vader, Dark Lord Of The Sith 4x Emperor Palpatine 1x Fifth Brother 1x General Veers (V) 1x Grand Admiral Thrawn (V) 2x Grand Moff Tarkin (V) 1x Kir Kanos (V) 1x Magistrate Morgan Elsbeth 1x Ninth Sister 1x Seventh Sister 1x The Grand Inquisitor 1x Ysanne Isard EFFECT 1x Coarse And Rough And Irritating 1x Endor Shield (V) 1x Imperial Arrest Order & Secret Plans 1x Imperial Decree (V) 2x Imperial Enforcement 1x Insignificant Rebellion (V) 1x Knowledge And Defense (V) 1x Tarkin’s Bounty (V) INTERRUPT 1x Close Call (V) 1x Dark Maneuvers 1x Death Squadron Assignment 1x Force Push (V) 1x Furry Fury 1x Ghhhk 1x Imbalance & Kintan Strider 3x Imperial Command 1x Masterful Move 1x Masterful Move & Endor Occupation 1x Moment Of Triumph (V) 1x Surface Defense (V) 1x Trample LOCATION 1x Eriadu (V) 1x Executor: Docking Bay 1x Ralltiir 1x Spaceport City 1x Spaceport Docking Bay 1x Spaceport Prefect’s Office 1x Spaceport Street OBJECTIVE 1x Ralltiir Operations (V) STARSHIP 1x Emperor’s Personal Shuttle 1x Tyrant 1x Vader’s Personal Shuttle 1x Vengeance (V) VEHICLE 1x Blizzard 1 (V) 1x Blizzard 2 (V) 1x Blizzard 4 1x Blizzard Scout 1 (V)",
+   "checked_1413_fetch": {
+    "path": "/mnt/HC_Volume_107153504/work/claude-1413-20261203/posts2/www.starwarsccg.org_2022-world-championship-top-8-matthew-harrison-trainor-ds-ropsv.html",
+    "html_sha256": "f1526134774a7d08419ec8ce2c07ca9d69b24bbe3a2d0102699ceb36f29db5f2",
+    "article_text_sha256": "c15f29312fec25e2e9a300e9c79124df8276ed65ae72cbfee625236cd30d7ece"
+   }
+  },
+  {
+   "primary_url": "https://www.starwarsccg.org/2023-us-nationals-day-2-charlie-arlandson-ds-ropsv/",
+   "snapshot_url": "https://swccg.com/snapshots/pc/2023-us-nationals-day-2-charlie-arlandson-ds-ropsv.html",
+   "fetched_at": "2026-12-03T14:37:53Z",
+   "fetch_route": "FlareSolverr 3.5.2 on gemp (127.0.0.1:8191), request.get, no named session",
+   "builder": "authoring/make_snapshot.py (billbisco/swccg-wiki @ /opt/swccg-ops/repos/swccg-wiki 07da196db7) --flaresolverr; MISSING: https://www.starwarsccg.org/wp-content/plugins/bb-plugin/img/pixel.png",
+   "missing_assets": [
+    "https://www.starwarsccg.org/wp-content/plugins/bb-plugin/img/pixel.png"
+   ],
+   "primary_html_sha256": "89b08b7ceb19571babed59dd0b806e63abd60b754d53376464f6814764ee25b9",
+   "primary_html_bytes": 89826,
+   "snapshot_html_sha256": "8d8bf0e7faed1ba561bb2fe0c89ef3b5f81c47dff226bc7cb511b888b27850a6",
+   "snapshot_html_bytes": 7083139,
+   "article_text_method": "from <h1 class=\"fl-heading\"> to the 'Posted in' footer; script/style removed, tags stripped, entities unescaped, whitespace collapsed; SHA-256 of UTF-8",
+   "primary_article_text_sha256": "d2af9f8d976a9142daf24a1d39eece132ff31ea1b2ae1606e87be722ee935cf5",
+   "snapshot_article_text_sha256": "d2af9f8d976a9142daf24a1d39eece132ff31ea1b2ae1606e87be722ee935cf5",
+   "article_text": "2023 US Nationals Day 2 Charlie Arlandson DS ROPS(V) April 3, 2023 CHARACTER 1x Admiral Ozzel 1x Admiral Piett 1x Arica (V) 1x Commander Desanne 1x Darth Maul With Lightsaber 2x Darth Vader, Dark Lord Of The Sith 4x Emperor Palpatine 1x Fifth Brother 1x General Grievous 1x Grand Admiral Thrawn (AI) (V) 2x Grand Moff Tarkin (V) 2x Lord Maul With Lightsaber 1x Moff Gideon 1x Ninth Sister 1x Seventh Sister 1x Stormtrooper Garrison 1x The Grand Inquisitor 1x Ysanne Isard EFFECT 1x Coarse And Rough And Irritating 1x Endor Shield (V) 1x Imperial Arrest Order & Secret Plans 1x Insignificant Rebellion (V) 1x Knowledge And Defense (V) 1x Something Special Planned For Them (V) 1x Tarkin’s Bounty (V) 1x The Phantom Menace (AI) INTERRUPT 1x A Dark Time For The Rebellion & Tarkin’s Orders 1x Cease Fire! 1x Cold Feet (V) 1x Dark Maneuvers 1x Force Push (V) 1x Ghhhk 1x Imperial Barrier 3x Imperial Command 1x Masterful Move 1x Masterful Move & Endor Occupation 1x Moment Of Triumph (V) 1x Sense LOCATION 1x Eriadu (V) 1x Executor: Docking Bay 1x Ralltiir (V) 1x Spaceport City 1x Spaceport Docking Bay 1x Spaceport Prefect’s Office 1x Spaceport Street OBJECTIVE 1x Ralltiir Operations (V) STARSHIP 1x Emperor’s Personal Shuttle 2x Maul’s Sith Infiltrator 1x Vader’s Personal Shuttle VEHICLE 2x Blizzard 4",
+   "checked_1413_fetch": {
+    "path": "/mnt/HC_Volume_107153504/work/claude-1413-20261203/posts2/www.starwarsccg.org_2023-us-nationals-day-2-charlie-arlandson-ds-ropsv.html",
+    "html_sha256": "740a5657079213cb09c66592d7c7deeaa52568430757e0f2585f6214a1a07338",
+    "article_text_sha256": "d2af9f8d976a9142daf24a1d39eece132ff31ea1b2ae1606e87be722ee935cf5"
+   }
+  },
+  {
+   "primary_url": "https://www.starwarsccg.org/2023-us-nationals-greg-shaw-ds-rops-v-nines/",
+   "snapshot_url": "https://swccg.com/snapshots/pc/2023-us-nationals-greg-shaw-ds-rops-v-nines.html",
+   "fetched_at": "2026-12-03T14:18:58Z",
+   "fetch_route": "FlareSolverr 3.5.2 on gemp (127.0.0.1:8191), request.get, no named session",
+   "builder": "authoring/make_snapshot.py (billbisco/swccg-wiki @ /opt/swccg-ops/repos/swccg-wiki 07da196db7) --flaresolverr; MISSING: https://www.starwarsccg.org/wp-content/plugins/bb-plugin/img/pixel.png",
+   "missing_assets": [
+    "https://www.starwarsccg.org/wp-content/plugins/bb-plugin/img/pixel.png"
+   ],
+   "primary_html_sha256": "3c9991525ee32d514b86d662df1ab3b4f30fce8c1f8c5b1c04903e7ffb340ae2",
+   "primary_html_bytes": 89577,
+   "snapshot_html_sha256": "7a97a41eef315050a2c4c46011a7c7b9e38179987f36704b32140be07f123156",
+   "snapshot_html_bytes": 7082935,
+   "article_text_method": "from <h1 class=\"fl-heading\"> to the 'Posted in' footer; script/style removed, tags stripped, entities unescaped, whitespace collapsed; SHA-256 of UTF-8",
+   "primary_article_text_sha256": "900cb73fca922aeb24c895bfc9d0130da8ee86e8ac5e69738804283a3c05a657",
+   "snapshot_article_text_sha256": "900cb73fca922aeb24c895bfc9d0130da8ee86e8ac5e69738804283a3c05a657",
+   "article_text": "2023 US Nationals Greg Shaw DS ROps (V) Nines April 3, 2023 CHARACTER 2x 4-LOM With Concussion Rifle (V) 1x Arica (V) 2x Count Dooku 2x Darth Maul With Lightsaber 2x Darth Vader, Dark Lord Of The Sith 3x Emperor Palpatine, Foreseer 2x Janus Greejatus 1x Lord Maul With Lightsaber 1x Ninth Sister 1x P-59 1x Prince Xizor 2x Seventh Sister EFFECT 1x An Entire Legion Of My Best Troops 1x Blast Door Controls 1x First Strike 1x Insignificant Rebellion (V) 1x Knowledge And Defense (V) 1x Search And Destroy 1x Something Special Planned For Them (V) 1x The Phantom Menace (AI) 1x Wipe Them Out, All Of Them 1x You Cannot Hide Forever & Mobilization Points INTERRUPT 1x A Dark Time For The Rebellion & Tarkin’s Orders 1x Cold Feet (V) 1x Force Field (V) 2x Force Lightning 1x Force Push (V) 2x Ghhhk & Those Rebels Won’t Escape Us 1x Imbalance & Kintan Strider 2x Imperial Barrier 1x Moment Of Triumph (V) 2x Sneak Attack (V) LOCATION 1x Eriadu (V) 1x Ralltiir (V) 1x Rendili 1x Spaceport City 1x Spaceport Docking Bay 1x Spaceport Prefect’s Office 1x Spaceport Street OBJECTIVE 1x Ralltiir Operations (V) STARSHIP 2x Boba Fett In Slave I (V) 2x Zuckuss In Mist Hunter WEAPON 4x Aurra Sing’s Blaster Rifle",
+   "checked_1413_fetch": {
+    "path": "/mnt/HC_Volume_107153504/work/claude-1413-20261203/posts2/www.starwarsccg.org_2023-us-nationals-greg-shaw-ds-rops-v-nines.html",
+    "html_sha256": "c2c3292ee7dd0fba5aea00e2ce1d398ae2aa9791a37bfc750bfc265ff6dc5f61",
+    "article_text_sha256": "900cb73fca922aeb24c895bfc9d0130da8ee86e8ac5e69738804283a3c05a657"
+   }
+  },
+  {
+   "primary_url": "https://www.starwarsccg.org/2023-us-nationals-jeff-lavigne-ds-ropsv/",
+   "snapshot_url": "https://swccg.com/snapshots/pc/2023-us-nationals-jeff-lavigne-ds-ropsv.html",
+   "fetched_at": "2026-12-03T14:21:21Z",
+   "fetch_route": "FlareSolverr 3.5.2 on gemp (127.0.0.1:8191), request.get, no named session",
+   "builder": "authoring/make_snapshot.py (billbisco/swccg-wiki @ /opt/swccg-ops/repos/swccg-wiki 07da196db7) --flaresolverr; MISSING: https://www.starwarsccg.org/wp-content/plugins/bb-plugin/img/pixel.png",
+   "missing_assets": [
+    "https://www.starwarsccg.org/wp-content/plugins/bb-plugin/img/pixel.png"
+   ],
+   "primary_html_sha256": "51710ffeed64b6648ce1bd1d0e4212a1a31bf466e14085383947c5bbbf47ffad",
+   "primary_html_bytes": 89432,
+   "snapshot_html_sha256": "e070a2bb5a57252435573cc8e88301b1e145b92621eb6717feabe12bc8a8d3ab",
+   "snapshot_html_bytes": 7120986,
+   "article_text_method": "from <h1 class=\"fl-heading\"> to the 'Posted in' footer; script/style removed, tags stripped, entities unescaped, whitespace collapsed; SHA-256 of UTF-8",
+   "primary_article_text_sha256": "7e438f133be74c9a7cbc59dc4b297c18ddce3c6c8fe3bc84dcf336ce00c3cbc9",
+   "snapshot_article_text_sha256": "7e438f133be74c9a7cbc59dc4b297c18ddce3c6c8fe3bc84dcf336ce00c3cbc9",
+   "article_text": "2023 US Nationals Jeff Lavigne DS ROPS(V) April 3, 2023 CHARACTER 1x 4-LOM With Concussion Rifle (V) 2x Count Dooku 1x Darth Maul With Lightsaber 1x Darth Vader With Lightsaber 1x Darth Vader, Dark Lord Of The Sith 3x Emperor Palpatine 2x Janus Greejatus 1x Kylo Ren With Lightsaber 1x Lord Maul With Lightsaber 1x Mara Jade With Lightsaber 1x Ninth Sister 1x P-59 1x Prince Xizor 1x Seventh Sister EFFECT 1x An Entire Legion Of My Best Troops 1x First Strike 1x Insignificant Rebellion (V) 1x Knowledge And Defense (V) 1x No Escape 1x Search And Destroy 1x Something Special Planned For Them (V) 1x The Phantom Menace (AI) 1x You Cannot Hide Forever & Mobilization Points INTERRUPT 1x A Dark Time For The Rebellion & Tarkin’s Orders 1x Double Back (V) 3x Force Lightning 1x Force Push (V) 1x Ghhhk 1x Ghhhk & Those Rebels Won’t Escape Us 2x Imperial Barrier 1x Masterful Move 1x Moment Of Triumph (V) 1x Sneak Attack (V) 2x Trample LOCATION 1x Eriadu (V) 1x Ralltiir (V) 1x Rendili 1x Spaceport City 1x Spaceport Docking Bay 1x Spaceport Prefect’s Office 1x Spaceport Street OBJECTIVE 1x Ralltiir Operations (V) STARSHIP 1x Boba Fett In Slave I (V) 2x Zuckuss In Mist Hunter VEHICLE 2x Blizzard 4 WEAPON 5x Aurra Sing’s Blaster Rifle",
+   "checked_1413_fetch": {
+    "path": "/mnt/HC_Volume_107153504/work/claude-1413-20261203/posts2/www.starwarsccg.org_2023-us-nationals-jeff-lavigne-ds-ropsv.html",
+    "html_sha256": "fc687a46972b2cd3c2c4d5aa05ff65783b7b80010ff74a61954016b728b6fa9f",
+    "article_text_sha256": "7e438f133be74c9a7cbc59dc4b297c18ddce3c6c8fe3bc84dcf336ce00c3cbc9"
+   }
+  },
+  {
+   "primary_url": "https://www.starwarsccg.org/2023-us-nationals-joe-olson-ds-ropsv/",
+   "snapshot_url": "https://swccg.com/snapshots/pc/2023-us-nationals-joe-olson-ds-ropsv.html",
+   "fetched_at": "2026-12-03T14:22:56Z",
+   "fetch_route": "FlareSolverr 3.5.2 on gemp (127.0.0.1:8191), request.get, no named session",
+   "builder": "authoring/make_snapshot.py (billbisco/swccg-wiki @ /opt/swccg-ops/repos/swccg-wiki 07da196db7) --flaresolverr; MISSING: https://www.starwarsccg.org/wp-content/plugins/bb-plugin/img/pixel.png",
+   "missing_assets": [
+    "https://www.starwarsccg.org/wp-content/plugins/bb-plugin/img/pixel.png"
+   ],
+   "primary_html_sha256": "8461bfaaa169f76e66ad4038453cecc1c15c2bc1ab298b5c1c728cd5b5a3111d",
+   "primary_html_bytes": 89353,
+   "snapshot_html_sha256": "e3fab6547054308cb48b8903cdefe14c2aa7b9eecb051164d279b11089d91fcf",
+   "snapshot_html_bytes": 7120928,
+   "article_text_method": "from <h1 class=\"fl-heading\"> to the 'Posted in' footer; script/style removed, tags stripped, entities unescaped, whitespace collapsed; SHA-256 of UTF-8",
+   "primary_article_text_sha256": "a9b1a7b948a314502a00b2f14d48097bf1069eb2824e8b64205e5ad347cf0f0f",
+   "snapshot_article_text_sha256": "a9b1a7b948a314502a00b2f14d48097bf1069eb2824e8b64205e5ad347cf0f0f",
+   "article_text": "2023 US Nationals Joe Olson DS ROPS(V) April 3, 2023 CHARACTER 1x 4-LOM With Concussion Rifle (V) 2x Count Dooku 1x Darth Maul With Lightsaber 1x Darth Vader With Lightsaber 1x Darth Vader, Dark Lord Of The Sith 3x Emperor Palpatine 2x Janus Greejatus 1x Kylo Ren With Lightsaber 1x Lord Maul With Lightsaber 1x Mara Jade With Lightsaber 1x Ninth Sister 1x P-59 1x Prince Xizor 1x Seventh Sister EFFECT 1x An Entire Legion Of My Best Troops 1x First Strike 1x Insignificant Rebellion (V) 1x Knowledge And Defense (V) 1x No Escape 1x Search And Destroy 1x Something Special Planned For Them (V) 1x The Phantom Menace (AI) 1x You Cannot Hide Forever & Mobilization Points INTERRUPT 1x A Dark Time For The Rebellion & Tarkin’s Orders 1x Double Back (V) 3x Force Lightning 1x Force Push (V) 1x Ghhhk 1x Ghhhk & Those Rebels Won’t Escape Us 2x Imperial Barrier 1x Masterful Move 1x Moment Of Triumph (V) 1x Sneak Attack (V) 2x Trample LOCATION 1x Eriadu (V) 1x Ralltiir (V) 1x Rendili 1x Spaceport City 1x Spaceport Docking Bay 1x Spaceport Prefect’s Office 1x Spaceport Street OBJECTIVE 1x Ralltiir Operations (V) STARSHIP 1x Boba Fett In Slave I (V) 2x Zuckuss In Mist Hunter VEHICLE 2x Blizzard 4 WEAPON 5x Aurra Sing’s Blaster Rifle",
+   "checked_1413_fetch": {
+    "path": "/mnt/HC_Volume_107153504/work/claude-1413-20261203/posts2/www.starwarsccg.org_2023-us-nationals-joe-olson-ds-ropsv.html",
+    "html_sha256": "0cf1665458c78c2f00154d66b7a7bae96022e3b1152e11667e090ba826679112",
+    "article_text_sha256": "a9b1a7b948a314502a00b2f14d48097bf1069eb2824e8b64205e5ad347cf0f0f"
+   }
+  },
+  {
+   "primary_url": "https://www.starwarsccg.org/2023-us-nationals-day-2-greg-shaw-ds-ropsv/",
+   "snapshot_url": "https://swccg.com/snapshots/pc/2023-us-nationals-day-2-greg-shaw-ds-ropsv.html",
+   "fetched_at": "2026-12-03T14:23:34Z",
+   "fetch_route": "FlareSolverr 3.5.2 on gemp (127.0.0.1:8191), request.get, no named session",
+   "builder": "authoring/make_snapshot.py (billbisco/swccg-wiki @ /opt/swccg-ops/repos/swccg-wiki 07da196db7) --flaresolverr; MISSING: https://www.starwarsccg.org/wp-content/plugins/bb-plugin/img/pixel.png",
+   "missing_assets": [
+    "https://www.starwarsccg.org/wp-content/plugins/bb-plugin/img/pixel.png"
+   ],
+   "primary_html_sha256": "08ffb72d632e87c0a701ddea0315cb4dee9f2396609182bfd8dd63bc9c6242e6",
+   "primary_html_bytes": 89716,
+   "snapshot_html_sha256": "c8492a52275340ecead6d44426e763b760e54528d0129521d4d73dd97576e6bc",
+   "snapshot_html_bytes": 7083085,
+   "article_text_method": "from <h1 class=\"fl-heading\"> to the 'Posted in' footer; script/style removed, tags stripped, entities unescaped, whitespace collapsed; SHA-256 of UTF-8",
+   "primary_article_text_sha256": "c3194030305a062076a24d141065260000b385b4358de41f9bb36f17932fdf2d",
+   "snapshot_article_text_sha256": "c3194030305a062076a24d141065260000b385b4358de41f9bb36f17932fdf2d",
+   "article_text": "2023 US Nationals Day 2 Greg Shaw DS ROPS(V) April 3, 2023 CHARACTER 1x Admiral Ozzel 1x Admiral Piett 1x Arica (V) 1x Commander Desanne 1x Darth Maul With Lightsaber 2x Darth Vader, Dark Lord Of The Sith 4x Emperor Palpatine 1x Fifth Brother 1x General Grievous 1x Grand Admiral Thrawn (AI) (V) 2x Grand Moff Tarkin (V) 2x Lord Maul With Lightsaber 1x Moff Gideon 1x Ninth Sister 1x Seventh Sister 1x Stormtrooper Garrison 1x The Grand Inquisitor 1x Ysanne Isard EFFECT 1x Coarse And Rough And Irritating 1x Endor Shield (V) 1x Imperial Arrest Order & Secret Plans 1x Insignificant Rebellion (V) 1x Knowledge And Defense (V) 1x Tarkin’s Bounty (V) 1x The Phantom Menace (AI) INTERRUPT 1x A Dark Time For The Rebellion & Tarkin’s Orders 1x Cold Feet (V) 1x Dark Maneuvers 1x Force Push (V) 1x Ghhhk 1x Imbalance & Kintan Strider 1x Imperial Barrier 3x Imperial Command 1x Masterful Move 1x Masterful Move & Endor Occupation 1x Moment Of Triumph (V) 1x Sense 1x They’re Still Coming Through! LOCATION 1x Eriadu (V) 1x Executor: Docking Bay 1x Ralltiir (V) 1x Spaceport City 1x Spaceport Docking Bay 1x Spaceport Prefect’s Office 1x Spaceport Street OBJECTIVE 1x Ralltiir Operations (V) STARSHIP 1x Emperor’s Personal Shuttle 2x Maul’s Sith Infiltrator 1x Vader’s Personal Shuttle VEHICLE 2x Blizzard 4",
+   "checked_1413_fetch": {
+    "path": "/mnt/HC_Volume_107153504/work/claude-1413-20261203/posts2/www.starwarsccg.org_2023-us-nationals-day-2-greg-shaw-ds-ropsv.html",
+    "html_sha256": "5b8ba055a1867fbecc8da1209545a7f12334ac753186db85a195ef202836c62e",
+    "article_text_sha256": "c3194030305a062076a24d141065260000b385b4358de41f9bb36f17932fdf2d"
+   }
+  },
+  {
+   "primary_url": "https://www.starwarsccg.org/2023-us-nationals-day-2-hayes-hunter-ds-ropsv/",
+   "snapshot_url": "https://swccg.com/snapshots/pc/2023-us-nationals-day-2-hayes-hunter-ds-ropsv.html",
+   "fetched_at": "2026-12-03T14:26:06Z",
+   "fetch_route": "FlareSolverr 3.5.2 on gemp (127.0.0.1:8191), request.get, no named session",
+   "builder": "authoring/make_snapshot.py (billbisco/swccg-wiki @ /opt/swccg-ops/repos/swccg-wiki 07da196db7) --flaresolverr; MISSING: https://www.starwarsccg.org/wp-content/plugins/bb-plugin/img/pixel.png",
+   "missing_assets": [
+    "https://www.starwarsccg.org/wp-content/plugins/bb-plugin/img/pixel.png"
+   ],
+   "primary_html_sha256": "83979eae98330b7bf7dccde13f6531d550df0b22ceaed14580fb3c1aec4492e7",
+   "primary_html_bytes": 89679,
+   "snapshot_html_sha256": "b08710390dd7b510bd44719122366070c65d6a8634b914672142e78c28d3f31e",
+   "snapshot_html_bytes": 7121811,
+   "article_text_method": "from <h1 class=\"fl-heading\"> to the 'Posted in' footer; script/style removed, tags stripped, entities unescaped, whitespace collapsed; SHA-256 of UTF-8",
+   "primary_article_text_sha256": "b2c18ee20a91cd792ca93ab31d185339f191cd394f761a1fdb8617bda7508089",
+   "snapshot_article_text_sha256": "b2c18ee20a91cd792ca93ab31d185339f191cd394f761a1fdb8617bda7508089",
+   "article_text": "2023 US Nationals Day 2 Hayes Hunter DS ROPS(V) April 3, 2023 CHARACTER 1x Admiral Ozzel 1x Admiral Piett 1x Allegiant General Pryde 1x Commander Desanne 1x Darth Vader, Dark Lord Of The Sith 4x Emperor Palpatine 1x Fifth Brother 1x General Veers (V) 2x Grand Moff Tarkin (V) 1x Kir Kanos (V) 1x Magistrate Morgan Elsbeth 1x Mara Jade With Lightsaber 1x Mitth’raw’nuruodo 1x Myn Kyneugh (V) 1x Ninth Sister 1x Seventh Sister 1x The Grand Inquisitor 1x Ysanne Isard EFFECT 1x Coarse And Rough And Irritating 1x Endor Shield (V) 1x Imperial Arrest Order & Secret Plans 1x Imperial Decree 1x Insignificant Rebellion (V) 1x Knowledge And Defense (V) 1x Tarkin’s Bounty (V) INTERRUPT 1x Dark Maneuvers 1x Death Squadron Assignment 1x Force Push (V) 1x Ghhhk 3x Imperial Command 2x Masterful Move 1x Moment Of Triumph (V) 2x Sneak Attack (V) 3x Trample LOCATION 1x Eriadu (V) 1x Executor: Docking Bay 1x Ralltiir (V) 1x Spaceport City 1x Spaceport Docking Bay 1x Spaceport Prefect’s Office 1x Spaceport Street 1x Yavin 4: Docking Bay OBJECTIVE 1x Ralltiir Operations (V) STARSHIP 1x Emperor’s Personal Shuttle 1x Vader’s Personal Shuttle 1x Vengeance (V) VEHICLE 1x Blizzard 4 1x Blizzard 8 1x Blizzard Scout 1 (V) 1x Tempest Scout 6",
+   "checked_1413_fetch": {
+    "path": "/mnt/HC_Volume_107153504/work/claude-1413-20261203/posts2/www.starwarsccg.org_2023-us-nationals-day-2-hayes-hunter-ds-ropsv.html",
+    "html_sha256": "a1211fc0da0eec95aff66f358c94980dcf92fc6de76f62ee99361f303adf939e",
+    "article_text_sha256": "b2c18ee20a91cd792ca93ab31d185339f191cd394f761a1fdb8617bda7508089"
+   }
+  },
+  {
+   "primary_url": "https://www.starwarsccg.org/2023-us-nationals-day-2-joe-olson-ds-ropsv/",
+   "snapshot_url": "https://swccg.com/snapshots/pc/2023-us-nationals-day-2-joe-olson-ds-ropsv.html",
+   "fetched_at": "2026-12-03T14:26:45Z",
+   "fetch_route": "FlareSolverr 3.5.2 on gemp (127.0.0.1:8191), request.get, no named session",
+   "builder": "authoring/make_snapshot.py (billbisco/swccg-wiki @ /opt/swccg-ops/repos/swccg-wiki 07da196db7) --flaresolverr; MISSING: https://www.starwarsccg.org/wp-content/plugins/bb-plugin/img/pixel.png",
+   "missing_assets": [
+    "https://www.starwarsccg.org/wp-content/plugins/bb-plugin/img/pixel.png"
+   ],
+   "primary_html_sha256": "d2e108c57a3485c265cc50083d10bca334eacb22ab2f7bdefcfac07568f55dd9",
+   "primary_html_bytes": 89602,
+   "snapshot_html_sha256": "5db4988eed6603ecfda1882a6da9d451c790191c00567c84a922f55e1c080916",
+   "snapshot_html_bytes": 7121755,
+   "article_text_method": "from <h1 class=\"fl-heading\"> to the 'Posted in' footer; script/style removed, tags stripped, entities unescaped, whitespace collapsed; SHA-256 of UTF-8",
+   "primary_article_text_sha256": "11edd8884975c2a67a04dc3c2eafd2a90802df243cd49ed16889610ecffd5c1f",
+   "snapshot_article_text_sha256": "11edd8884975c2a67a04dc3c2eafd2a90802df243cd49ed16889610ecffd5c1f",
+   "article_text": "2023 US Nationals Day 2 Joe Olson DS ROPS(V) April 3, 2023 CHARACTER 1x Admiral Ozzel 1x Admiral Piett 1x Allegiant General Pryde 1x Commander Desanne 1x Darth Vader, Dark Lord Of The Sith 4x Emperor Palpatine 1x Fifth Brother 1x General Veers (V) 2x Grand Moff Tarkin (V) 1x Kir Kanos (V) 1x Magistrate Morgan Elsbeth 1x Mara Jade With Lightsaber 1x Mitth’raw’nuruodo 1x Myn Kyneugh (V) 1x Ninth Sister 1x Seventh Sister 1x The Grand Inquisitor 1x Ysanne Isard EFFECT 1x Coarse And Rough And Irritating 1x Endor Shield (V) 1x Imperial Arrest Order & Secret Plans 1x Imperial Decree 1x Insignificant Rebellion (V) 1x Knowledge And Defense (V) 1x Tarkin’s Bounty (V) INTERRUPT 1x Dark Maneuvers 1x Death Squadron Assignment 1x Force Push (V) 1x Ghhhk 3x Imperial Command 2x Masterful Move 1x Moment Of Triumph (V) 2x Sneak Attack (V) 3x Trample LOCATION 1x Eriadu (V) 1x Executor: Docking Bay 1x Ralltiir (V) 1x Spaceport City 1x Spaceport Docking Bay 1x Spaceport Prefect’s Office 1x Spaceport Street 1x Yavin 4: Docking Bay OBJECTIVE 1x Ralltiir Operations (V) STARSHIP 1x Emperor’s Personal Shuttle 1x Vader’s Personal Shuttle 1x Vengeance (V) VEHICLE 1x Blizzard 4 1x Blizzard 8 1x Blizzard Scout 1 (V) 1x Tempest Scout 6",
+   "checked_1413_fetch": {
+    "path": "/mnt/HC_Volume_107153504/work/claude-1413-20261203/posts2/www.starwarsccg.org_2023-us-nationals-day-2-joe-olson-ds-ropsv.html",
+    "html_sha256": "3a598e242c9238a84a416231d607c4fc0fb2819b03185deb8d0e2bdffadb2417",
+    "article_text_sha256": "11edd8884975c2a67a04dc3c2eafd2a90802df243cd49ed16889610ecffd5c1f"
+   }
+  },
+  {
+   "primary_url": "https://www.starwarsccg.org/2024-world-championships-emil-wallin-ds-rops/",
+   "snapshot_url": "https://swccg.com/snapshots/pc/2024-world-championships-emil-wallin-ds-rops.html",
+   "fetched_at": "2026-12-03T14:27:21Z",
+   "fetch_route": "FlareSolverr 3.5.2 on gemp (127.0.0.1:8191), request.get, no named session",
+   "builder": "authoring/make_snapshot.py (billbisco/swccg-wiki @ /opt/swccg-ops/repos/swccg-wiki 07da196db7) --flaresolverr; MISSING: https://www.starwarsccg.org/wp-content/plugins/bb-plugin/img/pixel.png",
+   "missing_assets": [
+    "https://www.starwarsccg.org/wp-content/plugins/bb-plugin/img/pixel.png"
+   ],
+   "primary_html_sha256": "faa04363e3c06ec986d9ddec04c3e0de26f40101715405c215a1d0c1d4c6ea95",
+   "primary_html_bytes": 89463,
+   "snapshot_html_sha256": "5bda045283418f5ac24703cadb46ada7ac1a5fdb887b8bdc00b72eaaa1927d1e",
+   "snapshot_html_bytes": 7082201,
+   "article_text_method": "from <h1 class=\"fl-heading\"> to the 'Posted in' footer; script/style removed, tags stripped, entities unescaped, whitespace collapsed; SHA-256 of UTF-8",
+   "primary_article_text_sha256": "6a098bd931750abb89569450967f172c17e9d45b6aafd4d8d917cf7fadebcb1d",
+   "snapshot_article_text_sha256": "6a098bd931750abb89569450967f172c17e9d45b6aafd4d8d917cf7fadebcb1d",
+   "article_text": "2024 World Championships Emil Wallin DS ROps September 23, 2024 CHARACTER 1x Darth Vader, Dark Lord Of The Sith 3x Emperor Palpatine 1x Fifth Brother 1x Grand Admiral Thrawn (AI) (V) 2x Grand Moff Tarkin (V) 1x Kir Kanos (V) 2x Kylo Ren With Lightsaber 1x Magistrate Morgan Elsbeth 1x Mara Jade With Lightsaber 1x Moff Gideon, Suited For Battle 1x Ninth Sister 2x Palpatine, Galactic Emperor 1x Prince Xizor 1x The Grand Inquisitor 5x Vanee 1x Ysanne Isard EFFECT 1x Coarse And Rough And Irritating 1x Establish Control (V) 1x Image Of The Dark Lord (V) 1x Imperial Arrest Order & Secret Plans 1x Imperial Decree (V) 1x Insignificant Rebellion (V) 1x Knowledge And Defense (V) 2x Specter Of The Supreme Leader INTERRUPT 2x A Dark Time For The Rebellion & Tarkin’s Orders 1x A Dark Time For The Rebellion (V) 2x Force Push (V) 1x Ghhhk 2x Masterful Move 1x Masterful Move & Endor Occupation 1x Moment Of Triumph (V) 1x Not Within Sight Or Reach LOCATION 1x Fondor 1x Forest 1x Kessel 1x Mustafar: Private Platform (Docking Bay) 1x Mustafar: Vader’s Castle 1x Ralltiir (V) 1x Spaceport Docking Bay 1x Spaceport Prefect’s Office 1x Spaceport Street OBJECTIVE 1x Ralltiir Operations STARSHIP 1x Eli Vanto In Dreadnaught 3x Maul In Scimitar 1x Zuckuss And 4-LOM In Mist Hunter",
+   "checked_1413_fetch": {
+    "path": "/mnt/HC_Volume_107153504/work/claude-1413-20261203/posts2/www.starwarsccg.org_2024-world-championships-emil-wallin-ds-rops.html",
+    "html_sha256": "f5852d6625fbf41f5bdb78f197663e0372a4bc90080a29f06338dc03f195bbb7",
+    "article_text_sha256": "6a098bd931750abb89569450967f172c17e9d45b6aafd4d8d917cf7fadebcb1d"
+   }
+  }
+ ]
+}
