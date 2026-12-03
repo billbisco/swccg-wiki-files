@@ -1,0 +1,350 @@
+{
+ "ticket": "https://github.com/swccg-guild/work/issues/1392",
+ "created": "2026-12-03",
+ "purpose": "Exact public source payloads cited on wiki pages edited under #1392 (DeckTech handle matches), with fetch checks and Wayback CDX results, backed up for archive.org registration.",
+ "container": {
+  "name": "1392-sources-20261203.tar.xz",
+  "sha256": "409c8662198469b27c59b27a73a09484f7a160f5a0a36e611ef7a169aaa75e6b",
+  "bytes": 70108,
+  "uncompressed_bytes": 603381,
+  "members": [
+   "f076865f38364d91b3e4a40161ad56d8bdff92b40f72069cc85d3dd0899a8b73",
+   "ad940fa685fa4394cbeed912f6c27a882fb77f04ecf044209f20584c8e510303",
+   "2237979d2abaa7371e47a645a7cb094687c8449c0d3cd665a8ea8a69c61434ab",
+   "c8ee99e7a4bf86b75971579f957af8fe139d8afedcc24e0015129dff8c4b35e7",
+   "a1f034f4449a418bcd9be075f1c86a2b47ac805e6e1cceb8c2125eef4f66de90",
+   "a538db2b46adf36d78ce028cba11c7b27b0ee2ac12f017fce2467f2b850933e1",
+   "30b30a65184d527ae6dc58cb9850f5702a406fbb4c14897465b6f42b6b259517",
+   "3bb0d98a197f9482ee26ce9a62f82775513b38c9581274a5b2fac58e47c496d3",
+   "87e8b2559ee6c3db040b8cf5a91647cba470b7dc483ee745b3ee2d6b69fd1b77",
+   "8e2e44729b84c28704656b8f6b08ff37bd0005b16213cb6515d1cf53f73c53e6",
+   "99d31939e7ef2187b7ed1f0d26414ee3b35681035c3966cedd1e579113d16e3c",
+   "025a3447f1efb66171b593cf78e700e84b5090b047da1bca9854ab05e6479e76",
+   "0a501cb415dd2ff3499098aecc6133a595052ccc3e6d9c0dca696b431c9f16db",
+   "e0156df1036e6b720d3e64e4f46b61af247d795fd17c488953d7a0007de08256",
+   "a2e35db0131a3f08bb3147f6b0811f7377bf28ab5653edcd5756f93c7e80ad47"
+  ]
+ },
+ "sources": [
+  {
+   "url": "https://www.stephenskilton.com/decktech_archives/reports/2000-05-06-milwaukee-wisconsion-5-6-2000d675/",
+   "sha256": "f076865f38364d91b3e4a40161ad56d8bdff92b40f72069cc85d3dd0899a8b73",
+   "bytes": 53198,
+   "sha1": "b1f8af3eb4480d28ecdd01d8f44026db45c9497a",
+   "http_status": 200,
+   "fetched_at": "2026-12-03T10:31:02Z",
+   "fetch_method": "Claude cloud session, two unauthenticated GETs 1.5 s apart, redirects not followed",
+   "refetch_identical": true,
+   "member": "native/f076865f38364d91b3e4a40161ad56d8bdff92b40f72069cc85d3dd0899a8b73",
+   "cdx_200_captures": null,
+   "earlier_check": {
+    "fetched_at": "2026-12-03T09:00:09Z",
+    "sha256_matches": true,
+    "author_line": "Steve \"Crazy Hermit\" Kuperman",
+    "quoted_text_found": {
+     "Buttmunch": true
+    }
+   },
+   "route": "B: register live URL (no 200 capture in CDX on 2026-12-03)"
+  },
+  {
+   "url": "https://www.stephenskilton.com/decktech_archives/reports/2000-09-02-geneva-illinois-9-2-00d1185/",
+   "sha256": "ad940fa685fa4394cbeed912f6c27a882fb77f04ecf044209f20584c8e510303",
+   "bytes": 28094,
+   "sha1": "00f4ccd3789fac76944372c867056839fb393c7b",
+   "http_status": 200,
+   "fetched_at": "2026-12-03T10:31:05Z",
+   "fetch_method": "Claude cloud session, two unauthenticated GETs 1.5 s apart, redirects not followed",
+   "refetch_identical": true,
+   "member": "native/ad940fa685fa4394cbeed912f6c27a882fb77f04ecf044209f20584c8e510303",
+   "cdx_200_captures": null,
+   "earlier_check": {
+    "fetched_at": "2026-12-03T09:00:10Z",
+    "sha256_matches": true,
+    "author_line": "Paul \"Vollerian\" Motz",
+    "quoted_text_found": {
+     "Decktechs Own Al Schaefer": false
+    }
+   },
+   "route": "B: register live URL (no 200 capture in CDX on 2026-12-03)"
+  },
+  {
+   "url": "https://www.stephenskilton.com/decktech_archives/reports/2000-09-04-geneva-illinois-9-2-00d1200/",
+   "sha256": "2237979d2abaa7371e47a645a7cb094687c8449c0d3cd665a8ea8a69c61434ab",
+   "bytes": 36349,
+   "sha1": "de83039d512f8f632ff8d819c1854c0704c6ef4a",
+   "http_status": 200,
+   "fetched_at": "2026-12-03T10:31:09Z",
+   "fetch_method": "Claude cloud session, two unauthenticated GETs 1.5 s apart, redirects not followed",
+   "refetch_identical": true,
+   "member": "native/2237979d2abaa7371e47a645a7cb094687c8449c0d3cd665a8ea8a69c61434ab",
+   "cdx_200_captures": null,
+   "earlier_check": {
+    "fetched_at": "2026-12-03T09:00:10Z",
+    "sha256_matches": true,
+    "author_line": "Butt \"ltkettch\" Munch",
+    "quoted_text_found": {
+     "WAKE UP AL": true
+    }
+   },
+   "route": "B: register live URL (no 200 capture in CDX on 2026-12-03)"
+  },
+  {
+   "url": "https://www.stephenskilton.com/decktech_archives/reports/2000-11-16-mega-tourney-day-3d1462/",
+   "sha256": "c8ee99e7a4bf86b75971579f957af8fe139d8afedcc24e0015129dff8c4b35e7",
+   "bytes": 32159,
+   "sha1": "db0c929628da4ad2e5d9c5a79e12dcc16be14d29",
+   "http_status": 200,
+   "fetched_at": "2026-12-03T10:31:12Z",
+   "fetch_method": "Claude cloud session, two unauthenticated GETs 1.5 s apart, redirects not followed",
+   "refetch_identical": true,
+   "member": "native/c8ee99e7a4bf86b75971579f957af8fe139d8afedcc24e0015129dff8c4b35e7",
+   "cdx_200_captures": null,
+   "earlier_check": {
+    "fetched_at": "2026-12-03T09:00:10Z",
+    "sha256_matches": true,
+    "author_line": "Your \"thezrhino\" Mom",
+    "quoted_text_found": {
+     "Jason Ayre again": true
+    }
+   },
+   "route": "B: register live URL (no 200 capture in CDX on 2026-12-03)"
+  },
+  {
+   "url": "https://www.stephenskilton.com/decktech_archives/reports/2001-01-09-geneva-illinois-01-06-00d1608/",
+   "sha256": "a1f034f4449a418bcd9be075f1c86a2b47ac805e6e1cceb8c2125eef4f66de90",
+   "bytes": 41906,
+   "sha1": "711f228b544fa5c57e0e39a3c78b3f26559b4c11",
+   "http_status": 200,
+   "fetched_at": "2026-12-03T10:31:16Z",
+   "fetch_method": "Claude cloud session, two unauthenticated GETs 1.5 s apart, redirects not followed",
+   "refetch_identical": true,
+   "member": "native/a1f034f4449a418bcd9be075f1c86a2b47ac805e6e1cceb8c2125eef4f66de90",
+   "cdx_200_captures": null,
+   "earlier_check": {
+    "fetched_at": "2026-12-03T09:00:10Z",
+    "sha256_matches": true,
+    "author_line": "Alex \"aljex\" Helmke",
+    "quoted_text_found": {
+     "ISBOPS": true,
+     "matt crews": true
+    }
+   },
+   "route": "B: register live URL (no 200 capture in CDX on 2026-12-03)"
+  },
+  {
+   "url": "https://www.stephenskilton.com/decktech_archives/reports/2001-03-05-vancouver-bc-3-3-01d1848/",
+   "sha256": "a538db2b46adf36d78ce028cba11c7b27b0ee2ac12f017fce2467f2b850933e1",
+   "bytes": 42743,
+   "sha1": "8747f430813fd7702950fe37ecd5608335cf6812",
+   "http_status": 200,
+   "fetched_at": "2026-12-03T10:31:20Z",
+   "fetch_method": "Claude cloud session, two unauthenticated GETs 1.5 s apart, redirects not followed",
+   "refetch_identical": true,
+   "member": "native/a538db2b46adf36d78ce028cba11c7b27b0ee2ac12f017fce2467f2b850933e1",
+   "cdx_200_captures": null,
+   "earlier_check": {
+    "fetched_at": "2026-12-03T09:00:11Z",
+    "sha256_matches": true,
+    "author_line": "J \"Zorn\" C",
+    "quoted_text_found": {
+     "Justin Cachelin": true
+    }
+   },
+   "route": "B: register live URL (no 200 capture in CDX on 2026-12-03)"
+  },
+  {
+   "url": "https://www.stephenskilton.com/decktech_archives/reports/2001-05-07-loraxs-wisconsin-state-reportd2252/",
+   "sha256": "30b30a65184d527ae6dc58cb9850f5702a406fbb4c14897465b6f42b6b259517",
+   "bytes": 47455,
+   "sha1": "bbf6679d26264ff80f868a355b6785d592706259",
+   "http_status": 200,
+   "fetched_at": "2026-12-03T10:31:25Z",
+   "fetch_method": "Claude cloud session, two unauthenticated GETs 1.5 s apart, redirects not followed",
+   "refetch_identical": true,
+   "member": "native/30b30a65184d527ae6dc58cb9850f5702a406fbb4c14897465b6f42b6b259517",
+   "cdx_200_captures": null,
+   "earlier_check": {
+    "fetched_at": "2026-12-03T09:00:12Z",
+    "sha256_matches": true,
+    "author_line": "Evan \"Lorax\" Fitzgerald",
+    "quoted_text_found": {
+     "Lorax": true
+    }
+   },
+   "route": "B: register live URL (no 200 capture in CDX on 2026-12-03)"
+  },
+  {
+   "url": "https://www.stephenskilton.com/decktech_archives/reports/2001-07-16-15-6-2001-melbourne-qualifier-thingd2643/",
+   "sha256": "3bb0d98a197f9482ee26ce9a62f82775513b38c9581274a5b2fac58e47c496d3",
+   "bytes": 37308,
+   "sha1": "9956218aadd9cb9879f34c71e1de645da4f7f1ab",
+   "http_status": 200,
+   "fetched_at": "2026-12-03T10:31:29Z",
+   "fetch_method": "Claude cloud session, two unauthenticated GETs 1.5 s apart, redirects not followed",
+   "refetch_identical": true,
+   "member": "native/3bb0d98a197f9482ee26ce9a62f82775513b38c9581274a5b2fac58e47c496d3",
+   "cdx_200_captures": null,
+   "earlier_check": {
+    "fetched_at": "2026-12-03T09:00:12Z",
+    "sha256_matches": true,
+    "author_line": "Haakon \".prototype.\" Geburtstag",
+    "quoted_text_found": {
+     "luca": true,
+     "podracing cheese": true
+    }
+   },
+   "route": "B: register live URL (no 200 capture in CDX on 2026-12-03)"
+  },
+  {
+   "url": "https://www.stephenskilton.com/decktech_archives/reports/2001-07-17-melbourne-australie-15-07-01d2652/",
+   "sha256": "87e8b2559ee6c3db040b8cf5a91647cba470b7dc483ee745b3ee2d6b69fd1b77",
+   "bytes": 46016,
+   "sha1": "c0b01755232dac43272560baf13e65c3b9299b61",
+   "http_status": 200,
+   "fetched_at": "2026-12-03T10:31:33Z",
+   "fetch_method": "Claude cloud session, two unauthenticated GETs 1.5 s apart, redirects not followed",
+   "refetch_identical": true,
+   "member": "native/87e8b2559ee6c3db040b8cf5a91647cba470b7dc483ee745b3ee2d6b69fd1b77",
+   "cdx_200_captures": null,
+   "earlier_check": {
+    "fetched_at": "2026-12-03T09:00:13Z",
+    "sha256_matches": true,
+    "author_line": "Luca \"Luca/Tzizvvt\" Costanzo",
+    "quoted_text_found": {
+     "Giles Emery": true
+    }
+   },
+   "route": "B: register live URL (no 200 capture in CDX on 2026-12-03)"
+  },
+  {
+   "url": "https://www.stephenskilton.com/decktech_archives/reports/2001-10-16-nexis-colorado-springs-10-6-hb-sucksd3060/",
+   "sha256": "8e2e44729b84c28704656b8f6b08ff37bd0005b16213cb6515d1cf53f73c53e6",
+   "bytes": 18766,
+   "sha1": "b8ddce8e9a239a26594a11b309270ab5a5684d0a",
+   "http_status": 200,
+   "fetched_at": "2026-12-03T10:31:36Z",
+   "fetch_method": "Claude cloud session, two unauthenticated GETs 1.5 s apart, redirects not followed",
+   "refetch_identical": true,
+   "member": "native/8e2e44729b84c28704656b8f6b08ff37bd0005b16213cb6515d1cf53f73c53e6",
+   "cdx_200_captures": [
+    [
+     "20261009020022",
+     "https://www.stephenskilton.com/decktech_archives/reports/2001-10-16-nexis-colorado-springs-10-6-hb-sucksd3060/",
+     "200",
+     "AHO3XTSYOA6RGFX6SJ6YMSW42OGDN7CV",
+     "5940"
+    ]
+   ],
+   "earlier_check": {
+    "fetched_at": "2026-12-03T09:00:13Z",
+    "sha256_matches": true,
+    "author_line": "Dan \"Nexis\" Hummel",
+    "quoted_text_found": {
+     "Dan Hummel": true
+    }
+   },
+   "route": "A: existing capture",
+   "capture": "https://web.archive.org/web/20261009020022/https://www.stephenskilton.com/decktech_archives/reports/2001-10-16-nexis-colorado-springs-10-6-hb-sucksd3060/",
+   "capture_check": "Raw id_ replay HTTP 200; gzip-decoded body is byte-identical to the live payload (SHA-256 8e2e44729b84c28704656b8f6b08ff37bd0005b16213cb6515d1cf53f73c53e6, 18766 bytes). CDX digest differs only because Wayback stored the gzip-encoded response."
+  },
+  {
+   "url": "https://www.stephenskilton.com/decktech_archives/reports/2001-12-12-12-9-01huge-turnout-2-colo-sprgs-cod3163/",
+   "sha256": "99d31939e7ef2187b7ed1f0d26414ee3b35681035c3966cedd1e579113d16e3c",
+   "bytes": 29464,
+   "sha1": "a6f04fd1baa30c71daa7ee22a89660ed61026b33",
+   "http_status": 200,
+   "fetched_at": "2026-12-03T10:31:39Z",
+   "fetch_method": "Claude cloud session, two unauthenticated GETs 1.5 s apart, redirects not followed",
+   "refetch_identical": true,
+   "member": "native/99d31939e7ef2187b7ed1f0d26414ee3b35681035c3966cedd1e579113d16e3c",
+   "cdx_200_captures": null,
+   "earlier_check": {
+    "fetched_at": "2026-12-03T09:00:13Z",
+    "sha256_matches": true,
+    "author_line": "Dan \"Gil-galad\" H",
+    "quoted_text_found": {
+     "Dan Hummel": true
+    }
+   },
+   "route": "B: register live URL (no 200 capture in CDX on 2026-12-03)"
+  },
+  {
+   "url": "https://www.stephenskilton.com/decktech_archives/reports/2001-12-16-twilight-games-12-15-01-chase-the-cansd3177/",
+   "sha256": "025a3447f1efb66171b593cf78e700e84b5090b047da1bca9854ab05e6479e76",
+   "bytes": 60932,
+   "sha1": "3cc8db7b72b4656a28e0e8636dcbc20cfea29874",
+   "http_status": 200,
+   "fetched_at": "2026-12-03T10:31:43Z",
+   "fetch_method": "Claude cloud session, two unauthenticated GETs 1.5 s apart, redirects not followed",
+   "refetch_identical": true,
+   "member": "native/025a3447f1efb66171b593cf78e700e84b5090b047da1bca9854ab05e6479e76",
+   "cdx_200_captures": null,
+   "earlier_check": {
+    "fetched_at": "2026-12-03T09:00:13Z",
+    "sha256_matches": true,
+    "author_line": "Rypcord \"Rypcord\" Kline",
+    "quoted_text_found": {
+     "Ben Kline": true
+    }
+   },
+   "route": "B: register live URL (no 200 capture in CDX on 2026-12-03)"
+  },
+  {
+   "url": "https://www.stephenskilton.com/decktech_archives/reports/2001-12-19-melbourne-oz-16-12-01-to-the-izzod3200/",
+   "sha256": "0a501cb415dd2ff3499098aecc6133a595052ccc3e6d9c0dca696b431c9f16db",
+   "bytes": 69819,
+   "sha1": "8b609d207a1efc1aab53aa7974d3709324b3f559",
+   "http_status": 200,
+   "fetched_at": "2026-12-03T10:31:46Z",
+   "fetch_method": "Claude cloud session, two unauthenticated GETs 1.5 s apart, redirects not followed",
+   "refetch_identical": true,
+   "member": "native/0a501cb415dd2ff3499098aecc6133a595052ccc3e6d9c0dca696b431c9f16db",
+   "cdx_200_captures": null,
+   "earlier_check": {
+    "fetched_at": "2026-12-03T09:00:13Z",
+    "sha256_matches": true,
+    "author_line": "Luca \"Luca/Tzizvvt\" Costanzo",
+    "quoted_text_found": {
+     "Haakon": true
+    }
+   },
+   "route": "B: register live URL (no 200 capture in CDX on 2026-12-03)"
+  },
+  {
+   "url": "https://www.stephenskilton.com/decktech_archives/reports/2002-01-26-lancaster-01-26-02d3298/",
+   "sha256": "e0156df1036e6b720d3e64e4f46b61af247d795fd17c488953d7a0007de08256",
+   "bytes": 36502,
+   "sha1": "c06d40cc45120c3ff2e4aa9984d8ef621b6e78e2",
+   "http_status": 200,
+   "fetched_at": "2026-12-03T10:31:49Z",
+   "fetch_method": "Claude cloud session, two unauthenticated GETs 1.5 s apart, redirects not followed",
+   "refetch_identical": true,
+   "member": "native/e0156df1036e6b720d3e64e4f46b61af247d795fd17c488953d7a0007de08256",
+   "cdx_200_captures": null,
+   "earlier_check": {
+    "fetched_at": "2026-12-03T09:00:14Z",
+    "sha256_matches": true,
+    "author_line": "Rypcord \"Rypcord\" Kline",
+    "quoted_text_found": {
+     "Kline": true
+    }
+   },
+   "route": "B: register live URL (no 200 capture in CDX on 2026-12-03)"
+  },
+  {
+   "url": "https://www.decktech.net/starwarsccg/tournament-report/2002/01/26/d3298/",
+   "sha256": "a2e35db0131a3f08bb3147f6b0811f7377bf28ab5653edcd5756f93c7e80ad47",
+   "bytes": 22670,
+   "sha1": "5b84a69efc184c0d0f28b35b1d76e6ac3514e738",
+   "http_status": 200,
+   "fetched_at": "2026-12-03T10:31:53Z",
+   "fetch_method": "Claude cloud session, two unauthenticated GETs 1.5 s apart, redirects not followed",
+   "refetch_identical": true,
+   "member": "native/a2e35db0131a3f08bb3147f6b0811f7377bf28ab5653edcd5756f93c7e80ad47",
+   "cdx_200_captures": null,
+   "content_check": "Title lancaster-01-26-02; Author: Rypcord \"Rypcord\" Kline; Date Published 2002-01-26 (same report as stephenskilton.com d3298)",
+   "route": "B: register live URL (no 200 capture in CDX on 2026-12-03)"
+  }
+ ]
+}
