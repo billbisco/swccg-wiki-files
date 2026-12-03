@@ -1,0 +1,61 @@
+{
+ "schema": "swccg-preservation-check-evidence/1",
+ "ticket": "https://github.com/swccg-guild/work/issues/597",
+ "prepared_by": "Claude for #597, 3 Dec 2026 (r597s0c)",
+ "purpose": "Registration of the two sources cited on DRK-1 (Dark Eye Probe Droid) and Madakor In Radiant VII (Released 30 December 2024) that had no Wayback capture.",
+ "method": {
+  "fetch": "Exact payload fetched from the PC VM (Python urllib, HTTP 200, no redirect). The PDF was fetched twice 1.5 s apart and both fetches are byte-identical; its SHA-256 also equals the copy fetched earlier the same day from the Claude cloud session.",
+  "github": "The commit page names exactly one full 40-hex commit (f957db4542f97cbb8407d1651f46186506c1d925); its HTML differs between fetches, so it is registered by its git object (#1377 rule).",
+  "existing_capture": "Wayback CDX (3 Dec 2026) had no 200 capture of either URL.",
+  "backup": "Payloads packed as a tar.xz in this folder, member native/<sha256>; receipts come from an independent readback of the pushed commit."
+ },
+ "parts": [
+  {
+   "name": "597-sources-20261203b-part01.tar.xz",
+   "sha256": "57294ace821695b3c8e35e9d53aff144c2637d9a0299b015c55b8f4a8723ebc6",
+   "bytes": 20165632,
+   "uncompressed_bytes": 22415906
+  }
+ ],
+ "registered_items": [
+  {
+   "url": "https://res.starwarsccg.org/virtual/Set-24-Plus-Errata.pdf",
+   "class": "original",
+   "citing_pages": [
+    "DRK-1 (Dark Eye Probe Droid)",
+    "Madakor In Radiant VII"
+   ],
+   "fetched_at": "2026-12-03T12:23:19Z",
+   "status": 200,
+   "content_type": "application/pdf",
+   "sha256": "e97342e61dcf6880e607f8cdc2f313f5e803842cdddbb5b5367c43b1cda2be2e",
+   "bytes": 22174431,
+   "sha1_base32": "5UUPHAS57JQHT3D2ALQZXHIA6EZNNLDK",
+   "refetch_identical": true,
+   "github_object": null
+  },
+  {
+   "url": "https://github.com/swccgpc/holotable/commit/f957db4542f97cbb8407d1651f46186506c1d925",
+   "class": "gh-commit",
+   "citing_pages": [
+    "DRK-1 (Dark Eye Probe Droid)",
+    "Madakor In Radiant VII"
+   ],
+   "fetched_at": "2026-12-03T12:23:26Z",
+   "status": 200,
+   "content_type": "text/html; charset=utf-8",
+   "sha256": "576ed4b0a037469d607a0c2b6c861f1513245bb681505dffb35f86c461a9df46",
+   "bytes": 241475,
+   "sha1_base32": "MATJES7Z4CCZH6YR4CQNG7KRQSVNAHJR",
+   "refetch_identical": false,
+   "github_object": {
+    "owner": "swccgpc",
+    "repo": "holotable",
+    "kind": "commit",
+    "ref": "f957db4542f97cbb8407d1651f46186506c1d925",
+    "path": null,
+    "commit": "f957db4542f97cbb8407d1651f46186506c1d925"
+   }
+  }
+ ]
+}
