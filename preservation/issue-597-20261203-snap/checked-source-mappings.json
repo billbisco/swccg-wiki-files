@@ -1,0 +1,93 @@
+{
+ "schema": "checked-source-mappings/1",
+ "ticket": "https://github.com/swccg-guild/work/issues/597",
+ "prepared_by": "Claude for #597, 3 Dec 2026",
+ "mappings": [
+  {
+   "primary_url": "https://forum.starwarsccg.org/viewtopic.php?p=1443014",
+   "snapshot_url": "https://swccg.com/snapshots/forum/p1443014.html",
+   "topic_title": "Errata, Art, and a Set 26 Spoiler!",
+   "fetched_at": "2026-12-03T06:46:45Z",
+   "fetch_route": "FlareSolverr 3.5.2 on gemp (127.0.0.1:8191), request.get, no named session; HTTP 200, final URL unchanged",
+   "pages": "Page 1 of 1 (the page holding post p1443014)",
+   "sid_removed_from_urls": true,
+   "builder": "authoring/make_snapshot.py (billbisco/swccg-wiki @ /opt/swccg-ops/repos/swccg-wiki 671699864c) --flaresolverr; all stylesheets OK; 14 decorative/attachment assets MISSING: https://forum.starwarsccg.org/styles/prosilver/theme/images/sticky_read.gif; https://forum.starwarsccg.org/styles/prosilver/theme/images/topic_read.gif; https://forum.starwarsccg.org/ext/alfredoramos/simplespoiler/styles/all/theme/images/eye-invisible.svg; https://forum.starwarsccg.org/ext/dmzx/filedownload/styles/prosilver/theme/images/download-arrow.png; https://forum.starwarsccg.org/download/file.php?avatar=1239_1768417377.png; https://forum.starwarsccg.org/download/file.php?avatar=715_1305675414.gif; https://forum.starwarsccg.org/download/file.php?avatar=783_1485233148.jpg; https://forum.starwarsccg.org/images/ranks/world_champ.gif; https://forum.starwarsccg.org/download/file.php?avatar=6022_1421012626.jpg; https://forum.starwarsccg.org/download/file.php?avatar=19403_1604101548.jpg; https://forum.starwarsccg.org/download/file.php?avatar=181_1680468065.gif; https://forum.starwarsccg.org/download/file.php?id=22450&sid=c0cba0e920acf04f5dd8cc222ec6453c; https://forum.starwarsccg.org/download/file.php?avatar=16563_1545083148.jpg; https://forum.starwarsccg.org/download/file.php?id=22454&sid=c0cba0e920acf04f5dd8cc222ec6453c",
+   "primary_html_sha256": "764cf3f0a836e880ef3d39602100e197baeeb3f4634adc8f1e5e5faabb89aa12",
+   "primary_html_bytes": 139619,
+   "snapshot_html_sha256": "600d643cfb20e94197649e2bea58be180635fd349848c25faaf4eeff7de5f245",
+   "snapshot_html_bytes": 5897215,
+   "article_text_method": "topic title (h2.topic-title) + each post's p.author and div.content + dl.file attachment boxes; tags stripped, HTML entities unescaped, whitespace collapsed; SHA-256 of UTF-8",
+   "primary_article_text_sha256": "38270b4e96400b32c7157a3010c6eadbba83576a4b0b6e5e17f2e4edde806e53",
+   "snapshot_article_text_sha256": "38270b4e96400b32c7157a3010c6eadbba83576a4b0b6e5e17f2e4edde806e53",
+   "article_text_length": 7340,
+   "edited_notice": "none in the fetched HTML (no phpBB 'Last edited' notice on the page)",
+   "image_fix": {
+    "why": "i.imgur.com answers HTTP 429 to gemp, and make_snapshot's Wayback id_ fallback returned imgur's HTML page, which it embedded as data:text/html. The six post images were fetched from Bill's PC VM (HTTP 200 image/png) and substituted for those six data URIs in make_snapshot's own data_uri format (data:image/png;base64). Nothing else in the file changed.",
+    "images": [
+     {
+      "url": "https://i.imgur.com/U7lZXDT.png",
+      "replaced_wrong_payload": "Wayback id_ fallback HTML page (7576 bytes)",
+      "png_sha256": "06d29d810b55fedb06ec8bc3e1557ad1465963567b543f4ff64b1cca4e8f998d",
+      "png_bytes": 317068
+     },
+     {
+      "url": "https://i.imgur.com/wAgf5H4.png",
+      "replaced_wrong_payload": "Wayback id_ fallback HTML page (7576 bytes)",
+      "png_sha256": "2bfcb02b95f057c52d5db2ef7dbe66ae59bbaccc0164b4805bb13b58c9c02027",
+      "png_bytes": 464415
+     },
+     {
+      "url": "https://i.imgur.com/YAlU0Nm.png",
+      "replaced_wrong_payload": "Wayback id_ fallback HTML page (7576 bytes)",
+      "png_sha256": "72d66502542abfc2e52453aa910203034724b6a894e0eec80b9449a83ce062cb",
+      "png_bytes": 317119
+     },
+     {
+      "url": "https://i.imgur.com/VdUXW9F.png",
+      "replaced_wrong_payload": "Wayback id_ fallback HTML page (7576 bytes)",
+      "png_sha256": "bb6904b95996eeb0298727db1abd2048b6455f1364d0aade9babe0069722f038",
+      "png_bytes": 338142
+     },
+     {
+      "url": "https://i.imgur.com/CsDapVw.png",
+      "replaced_wrong_payload": "Wayback id_ fallback HTML page (7576 bytes)",
+      "png_sha256": "75fae8b9bc068f44cb656bc2487de6bb43a6696e03ef2687cf3a86440afb7fb6",
+      "png_bytes": 955552
+     },
+     {
+      "url": "https://i.imgur.com/mFyXmVO.png",
+      "replaced_wrong_payload": "Wayback id_ fallback HTML page (7576 bytes)",
+      "png_sha256": "7a9892e4bcf41b27e6bcedc21daea5ab55106d5e29b17ca5d4f0271ee177ead7",
+      "png_bytes": 374381
+     }
+    ]
+   },
+   "cites": [
+    "Lieutenant Dopheld Mitaka (Errata 5) (Released 15 November 2025; post image identical in text, stats and E2 mark)",
+    "Talk:Bespin (V) (Errata) (post image prints a different Dark Side wording)"
+   ]
+  },
+  {
+   "primary_url": "https://forum.starwarsccg.org/viewtopic.php?p=1446017",
+   "snapshot_url": "https://swccg.com/snapshots/forum/p1446017.html",
+   "topic_title": "Tweak Set Spoiler List",
+   "fetched_at": "2026-12-03T06:50:08Z",
+   "fetch_route": "FlareSolverr 3.5.2 on gemp (127.0.0.1:8191), request.get, no named session; HTTP 200, final URL unchanged",
+   "pages": "Page 1 of 1 (the page holding post p1446017)",
+   "sid_removed_from_urls": true,
+   "builder": "authoring/make_snapshot.py (billbisco/swccg-wiki @ /opt/swccg-ops/repos/swccg-wiki 671699864c) --flaresolverr; all stylesheets OK; 8 decorative/attachment assets MISSING: https://forum.starwarsccg.org/styles/prosilver/theme/images/site_logo.svg; https://forum.starwarsccg.org/styles/prosilver/theme/en/icon_user_online.gif; https://forum.starwarsccg.org/styles/prosilver/theme/images/announce_read.gif; https://forum.starwarsccg.org/styles/prosilver/theme/images/sticky_read.gif; https://forum.starwarsccg.org/styles/prosilver/theme/images/topic_read.gif; https://forum.starwarsccg.org/ext/alfredoramos/simplespoiler/styles/all/theme/images/eye-invisible.svg; https://forum.starwarsccg.org/ext/dmzx/filedownload/styles/prosilver/theme/images/download-arrow.png; https://forum.starwarsccg.org/download/file.php?avatar=257_1701018715.png",
+   "primary_html_sha256": "a2f01a1fa8d212443964a50aa4478659a7e55d6e7d879c7b4af0772ae31b7c1b",
+   "primary_html_bytes": 138232,
+   "snapshot_html_sha256": "7899f02affb80ddb2fc470a6ef0994c3d5bd54e374fe38f1360f4c3bb3246eac",
+   "snapshot_html_bytes": 2013961,
+   "article_text_method": "topic title (h2.topic-title) + each post's p.author and div.content + dl.file attachment boxes; tags stripped, HTML entities unescaped, whitespace collapsed; SHA-256 of UTF-8",
+   "primary_article_text_sha256": "9174f47bb6945aa97a0641673fe96dad36f1d4ce50119069ec7bea715c0728f0",
+   "snapshot_article_text_sha256": "9174f47bb6945aa97a0641673fe96dad36f1d4ce50119069ec7bea715c0728f0",
+   "article_text_length": 25116,
+   "edited_notice": "none in the fetched HTML (no phpBB 'Last edited' notice on the page)",
+   "cites": [
+    "18 March 2026 tweak-set errata articles whose final wording the spoiler list prints exactly (Released 17 February 2026)"
+   ]
+  }
+ ]
+}
