@@ -1,0 +1,91 @@
+{
+ "schema_version": 1,
+ "generation": 0,
+ "subject": {
+  "kind": "source_snapshot",
+  "title": "https://swccg.com/snapshots/pc/flip-virtual-cards-get-supercharged-images.html",
+  "original_version_url": "https://swccg.com/snapshots/pc/flip-virtual-cards-get-supercharged-images.html",
+  "content_sha256": "11c0082e8488ae09b83cf14fe63e98100f884f693332e849b2b3379309bb9ec4",
+  "bytes": 9343361
+ },
+ "source": {
+  "url": "https://swccg.com/snapshots/pc/flip-virtual-cards-get-supercharged-images.html",
+  "primary_url": "https://www.starwarsccg.org/flip-virtual-cards-get-supercharged-images/",
+  "sha256": "11c0082e8488ae09b83cf14fe63e98100f884f693332e849b2b3379309bb9ec4",
+  "bytes": 9343361,
+  "checked_evidence": {
+   "path": "https://github.com/billbisco/swccg-wiki-files/blob/d2312f249948ea37968c9ba4ae0e639073d04406/preservation/issue-597-20261203v/checked-source-mappings.json",
+   "sha256": "194a4129aad25da633562de41785bb35cda64dbf516eea8a2fe37614d1bffcb6"
+  },
+  "representation": "checked_self_contained_snapshot",
+  "provenance_equivalence": {
+   "primary_url": "https://www.starwarsccg.org/flip-virtual-cards-get-supercharged-images/",
+   "snapshot_url": "https://swccg.com/snapshots/pc/flip-virtual-cards-get-supercharged-images.html",
+   "primary_html_sha256": "28914ef0cad9451ce24863d33139fb3d1fc4b550cda266c4a8d3bd28f714b5b9",
+   "snapshot_html_sha256": "11c0082e8488ae09b83cf14fe63e98100f884f693332e849b2b3379309bb9ec4",
+   "primary_article_text_sha256": "1bd0c592b67b44e117330597ea0e5e25a66abd6446fc6fa7afc304049b918ac8",
+   "snapshot_article_text_sha256": "1bd0c592b67b44e117330597ea0e5e25a66abd6446fc6fa7afc304049b918ac8",
+   "evidence_path": "checked-source-mappings.json",
+   "evidence_sha256": "194a4129aad25da633562de41785bb35cda64dbf516eea8a2fe37614d1bffcb6"
+  }
+ },
+ "readiness": {
+  "ready": false,
+  "reason": "Checked compiled representation independently restored from public Git (billbisco/swccg-wiki-files d2312f249948ea37968c9ba4ae0e639073d04406); central owner stages and captures after exact-object approval.",
+  "stage_bytes": 9343361
+ },
+ "owner": "Claude for swccg-guild/work#597",
+ "continuation": "swccg-guild/work#597: preserve this exact checked snapshot through the existing serialized central owner workflow (Archive Droid, #1359); verify replay bytes/text, then add the Preserved copy to the citing wiki pages.",
+ "approval_scope": {
+  "ticket": 597,
+  "scope": "Checked self-contained swccg.com snapshot for #597 (Virtual Blocks / 9.1 / flip-card dates): PC news post 'Flip Virtual Cards Get Supercharged Images' (29 Mar 2022; only Wayback capture is a 403), cited on Diplomatic Mission To Alderaan / A Weakness Can Be Found (Remastered), The Falcon, Junkyard Garbage (Remastered) and their Talk pages"
+ },
+ "backup_receipt": {
+  "schema_version": 1,
+  "subject": {
+   "kind": "source_snapshot",
+   "title": "https://swccg.com/snapshots/pc/flip-virtual-cards-get-supercharged-images.html",
+   "original_version_url": "https://swccg.com/snapshots/pc/flip-virtual-cards-get-supercharged-images.html",
+   "content_sha256": "11c0082e8488ae09b83cf14fe63e98100f884f693332e849b2b3379309bb9ec4",
+   "bytes": 9343361
+  },
+  "storage": {
+   "kind": "git",
+   "repository": "https://github.com/billbisco/swccg-wiki-files",
+   "commit": "d2312f249948ea37968c9ba4ae0e639073d04406",
+   "path": "preservation/issue-597-20261203v/snapshots/pc/flip-virtual-cards-get-supercharged-images.html"
+  },
+  "verification": {
+   "status": "verified",
+   "independent": true,
+   "restored_sha256": "11c0082e8488ae09b83cf14fe63e98100f884f693332e849b2b3379309bb9ec4",
+   "restored_bytes": 9343361,
+   "verified_at": "2026-12-03T17:30:49+00:00",
+   "method": "raw.githubusercontent.com readback at commit d2312f249948ea37968c9ba4ae0e639073d04406 (Claude cloud session, separate host from the PC VM that pushed) and exact file hash"
+  }
+ },
+ "source_backup_receipt": {
+  "schema_version": 1,
+  "subject": {
+   "kind": "source_snapshot",
+   "title": "https://swccg.com/snapshots/pc/flip-virtual-cards-get-supercharged-images.html",
+   "original_version_url": "https://swccg.com/snapshots/pc/flip-virtual-cards-get-supercharged-images.html",
+   "content_sha256": "11c0082e8488ae09b83cf14fe63e98100f884f693332e849b2b3379309bb9ec4",
+   "bytes": 9343361
+  },
+  "storage": {
+   "kind": "git",
+   "repository": "https://github.com/billbisco/swccg-wiki-files",
+   "commit": "d2312f249948ea37968c9ba4ae0e639073d04406",
+   "path": "preservation/issue-597-20261203v/snapshots/pc/flip-virtual-cards-get-supercharged-images.html"
+  },
+  "verification": {
+   "status": "verified",
+   "independent": true,
+   "restored_sha256": "11c0082e8488ae09b83cf14fe63e98100f884f693332e849b2b3379309bb9ec4",
+   "restored_bytes": 9343361,
+   "verified_at": "2026-12-03T17:30:49+00:00",
+   "method": "raw.githubusercontent.com readback at commit d2312f249948ea37968c9ba4ae0e639073d04406 (Claude cloud session, separate host from the PC VM that pushed) and exact file hash"
+  }
+ }
+}
