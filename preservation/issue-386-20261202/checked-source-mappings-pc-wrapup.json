@@ -1,0 +1,25 @@
+{
+ "schema": "checked-source-mappings/1",
+ "ticket": "https://github.com/swccg-guild/work/issues/386",
+ "mappings": [
+  {
+   "primary_url": "https://www.starwarsccg.org/world-championship-2026-wrap-up-brian-fred-takes-the-trophy/",
+   "snapshot_url": "https://swccg.com/snapshots/pc/world-championship-2026-wrap-up-brian-fred-takes-the-trophy.html",
+   "date_published": "2026-11-03T03:53:24+00:00",
+   "fetched_at": "2026-12-03T01:50:37Z",
+   "fetch_route": "FlareSolverr 3.5.2 on gemp (127.0.0.1:8191), request.get, no named session",
+   "builder": "authoring/make_snapshot.py (billbisco/swccg-wiki @ /opt/swccg-ops/repos/swccg-wiki 9ffe41f01d) --flaresolverr; 1 asset MISSING (bb-plugin pixel.png spacer)",
+   "primary_html_sha256": "86c88666f77407699b70ad558ac95eebb684729d7c3aa87b2bb8eb5981640ecf",
+   "primary_html_bytes": 93771,
+   "snapshot_html_sha256": "fe9fadbc3b1f25d63684881ffb9a1f01e8f5bd6c9d0cb80138de82432a0466df",
+   "snapshot_html_bytes": 8900119,
+   "article_text_method": "from <h1 class=\"fl-heading\"> to the 'Posted in' footer; script/style removed, tags stripped, entities unescaped, whitespace collapsed; SHA-256 of UTF-8",
+   "primary_article_text_sha256": "f15faf9eb2497bfc04ea69c00cf1ec7a5e5a8d715f79cdfff3d1d2827523b14c",
+   "snapshot_article_text_sha256": "f15faf9eb2497bfc04ea69c00cf1ec7a5e5a8d715f79cdfff3d1d2827523b14c",
+   "article_text": "World Championship 2026 Wrap-Up – Brian Fred Takes the Trophy November 3, 2026 The 31st annual Star Wars CCG World Championship took place the weekend of October 23-25 at the Hyatt Regency Hotel in Bloomington, MN , with several different sanctioned Players Committee Events spanning three days. The Main Event saw hall-of-famer and New Allies team member Brian Fred secure his long-awaited first World Championship title, cementing his well-deserved place among the other great SWCCG World Champions, defeating Justin Desai in the final confrontation. Brian has never been a stranger to the top tables at major events, so this inevitable win to solidify his place as a top player was very meaningful to Brian and his friends and team members in the community! Champion Brian Fred The Main Event (“Day 1”) included an incredible group of 58 players and had eight games of Swiss play, with a cut to the Top 8. The other top 8 players for Day 2 included: Greg Shaw, Drew Lichtenstein, Joe Olson, Joe Horbey, Bryan Mischke, and Dennis Reinhardt . On Day 2, Brian defeated Joe Horbey and Greg (who beat Bryan) in the quarterfinals and semifinals, respectively, while Justin defeated Dennis and Drew (who beat Joe Olson) en route to the final confrontation. Popular decks for the Main Event included a lot of Verge , MKOS , and Dooku RotS for Dark, and Luke Saga & WYS for Light. As usual, the Streaming Team, led by Dan Tartaglione , provided live commentary coverage of the event, with Garrett Larson assisting with commentary duties throughout the weekend. All decklists are available on the PC website and also in GEMP-importable format, and all streams have been cut and posted to the PC’s YouTube Channel . On Friday evening, the traditional Team Tournament took place, with 11 teams battling it out for the coveted Glass Mug Trophies. In the end, Team “Unholy Alliance” ( Brian Fred and Phil Aasen ) were victorious, with team “Hong Kong Danger Duo” ( John Veasey and Ming Huo ) finishing in second. Additionally on Sunday, a Consolation event was held with 27 participants, and saw Pat Johnson take first place and Carson Stockman coming in second place. The Main Event and all of its moving parts were run smoothly as ever by Tournament Advocate Chris Schoenthal . Dozens of player-volunteers made the weekend a success from every angle, and they cannot be thanked enough for their selfless contributions – contributions of the like that have been made for over 20 years now to keep our out-of-print card game going strong. Keep an eye out for tournament reports to read up on players’ experiences from the weekend, which included not only competitive and slightly-less-competitive Star Wars CCG, but of course also all the usual components of a wonderful atmosphere amongst friends amidst Seattle ventures, late night gaming and dinners out. The Star Wars CCG tournament committee is finalizing the major event schedule for 2027 as we look to keep momentum going through the winter & spring, and on into the rest of the 2027 organized play calendar! Stay tuned!",
+   "cites": [
+    "2026 World Championship (main event page, #386 main-Worlds batch)"
+   ]
+  }
+ ]
+}
