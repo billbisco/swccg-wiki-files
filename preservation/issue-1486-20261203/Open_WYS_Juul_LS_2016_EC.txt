@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <card blueprintId="12_24" horizontal="false" title="Ric Olie"/>
+    <card blueprintId="12_7" horizontal="false" title="Gungan Warrior"/>
+    <card blueprintId="12_7" horizontal="false" title="Gungan Warrior"/>
+    <card blueprintId="12_7" horizontal="false" title="Gungan Warrior"/>
+    <card blueprintId="12_7" horizontal="false" title="Gungan Warrior"/>
+    <card blueprintId="12_7" horizontal="false" title="Gungan Warrior"/>
+    <card blueprintId="12_7" horizontal="false" title="Gungan Warrior"/>
+    <card blueprintId="12_7" horizontal="false" title="Gungan Warrior"/>
+    <card blueprintId="12_7" horizontal="false" title="Gungan Warrior"/>
+    <card blueprintId="12_7" horizontal="false" title="Gungan Warrior"/>
+    <card blueprintId="12_7" horizontal="false" title="Gungan Warrior"/>
+    <card blueprintId="14_13" horizontal="false" title="Gungan Guard"/>
+    <card blueprintId="14_12" horizontal="false" title="Gungan General"/>
+    <card blueprintId="14_12" horizontal="false" title="Gungan General"/>
+    <card blueprintId="14_12" horizontal="false" title="Gungan General"/>
+    <card blueprintId="11_4" horizontal="false" title="Jar Jar Binks"/>
+    <card blueprintId="14_10" horizontal="false" title="General Jar Jar"/>
+    <card blueprintId="203_1" horizontal="false" title="Admiral Ackbar"/>
+    <card blueprintId="200_1" horizontal="false" title="Aayla Secura"/>
+    <card blueprintId="200_1" horizontal="false" title="Aayla Secura"/>
+    <card blueprintId="14_5" horizontal="false" title="Boss Nass"/>
+    <card blueprintId="14_28" horizontal="false" title="Rep Been"/>
+    <card blueprintId="14_7" horizontal="false" title="Captain Tarpals"/>
+    <card blueprintId="14_36" horizontal="false" title="Steady, Steady"/>
+    <card blueprintId="8_42" horizontal="false" title="Wokling"/>
+    <card blueprintId="6_53" horizontal="false" title="Bargaining Table"/>
+    <card blueprintId="14_32" horizontal="false" title="Gungan Energy Shield"/>
+    <card blueprintId="7_60" horizontal="false" title="Draw Their Fire"/>
+    <card blueprintId="7_60" horizontal="false" title="Draw Their Fire"/>
+    <card blueprintId="14_39" horizontal="false" title="Wesa Ready To Do Our-sa Part"/>
+    <card blueprintId="200_35" horizontal="false" title="Anger, Fear, Aggression"/>
+    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
+    <card blueprintId="14_43" horizontal="false" title="No Giben Up, General Jar Jar!"/>
+    <card blueprintId="14_43" horizontal="false" title="No Giben Up, General Jar Jar!"/>
+    <card blueprintId="1_99" horizontal="false" title="Noble Sacrifice"/>
+    <card blueprintId="203_17" horizontal="false" title="Rebel Leadership"/>
+    <card blueprintId="14_46" horizontal="false" title="Wesa Gotta Grand Army"/>
+    <card blueprintId="14_46" horizontal="false" title="Wesa Gotta Grand Army"/>
+    <card blueprintId="14_46" horizontal="false" title="Wesa Gotta Grand Army"/>
+    <card blueprintId="14_46" horizontal="false" title="Wesa Gotta Grand Army"/>
+    <card blueprintId="10_4" horizontal="false" title="Control &amp; Tunnel Vision"/>
+    <card blueprintId="10_13" horizontal="false" title="Nar Shaddaa Wind Chimes &amp; Out Of Somewhere"/>
+    <card blueprintId="12_66" horizontal="false" title="Rebel Artillery"/>
+    <card blueprintId="12_66" horizontal="false" title="Rebel Artillery"/>
+    <card blueprintId="14_49" horizontal="true" title="Naboo: Boss Nass' Chambers"/>
+    <card blueprintId="14_50" horizontal="true" title="Naboo: Otoh Gunga Entrance"/>
+    <card blueprintId="12_79" horizontal="true" title="Naboo: Battle Plains"/>
+    <card blueprintId="14_59" horizontal="false" title="Fambaa"/>
+    <card blueprintId="14_59" horizontal="false" title="Fambaa"/>
+    <card blueprintId="14_65" horizontal="false" title="Electropole"/>
+    <card blueprintId="14_65" horizontal="false" title="Electropole"/>
+    <card blueprintId="14_65" horizontal="false" title="Electropole"/>
+    <card blueprintId="14_65" horizontal="false" title="Electropole"/>
+    <card blueprintId="14_64" horizontal="false" title="Captain Tarpals' Electropole"/>
+    <card blueprintId="13_25" horizontal="false" title="Jar Jar's Electropole"/>
+    <cardOutsideDeck blueprintId="200_29" horizontal="false" title="The Republic No Longer Functions"/>
+    <cardOutsideDeck blueprintId="1200_10" horizontal="false" title="The Professor"/>
+    <cardOutsideDeck blueprintId="13_4" horizontal="false" title="Aim High"/>
+    <cardOutsideDeck blueprintId="13_50" horizontal="false" title="Your Ship?"/>
+    <cardOutsideDeck blueprintId="200_26" horizontal="false" title="Don't Do That Again"/>
+    <cardOutsideDeck blueprintId="200_32" horizontal="false" title="Your Insight Serves You Well"/>
+    <cardOutsideDeck blueprintId="13_44" horizontal="false" title="Ultimatum"/>
+    <cardOutsideDeck blueprintId="13_15" horizontal="false" title="Do, Or Do Not"/>
+    <cardOutsideDeck blueprintId="1200_13" horizontal="false" title="Weapons Display"/>
+    <cardOutsideDeck blueprintId="13_38" horizontal="false" title="Planetary Defenses"/>
+    <cardOutsideDeck blueprintId="13_6" horizontal="false" title="Another Pathetic Lifeform"/>
+    <cardOutsideDeck blueprintId="13_8" horizontal="false" title="Battle Plan"/>
+    <cardOutsideDeck blueprintId="200_28" horizontal="false" title="Simple Tricks And Nonsense"/>
+</deck>
