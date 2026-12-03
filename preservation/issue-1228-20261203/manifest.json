@@ -1,0 +1,82 @@
+{
+ "exe": {
+  "url": "http://www.holotable.com/download/downloads/holotable-large_images_postreset.exe",
+  "wayback": "https://web.archive.org/web/20190907045021/http://www.holotable.com/download/downloads/holotable-large_images_postreset.exe",
+  "bytes": 221448744,
+  "sha256": "e39b2ff0abed73a3b9088f7776e41c1c057eb6f061e72f9332db7153d0815319",
+  "sha1_base32": "ZI6L3PN4F4CYN65TOTCFTY5MGBDX7IAG",
+  "cdx_digest_2019": "ZI6L3PN4F4CYN65TOTCFTY5MGBDX7IAG",
+  "cdx_digest_2025": "ZI6L3PN4F4CYN65TOTCFTY5MGBDX7IAG",
+  "listing": "holotable.com download id 153, 'Large images (post-reset)', Filesize 211.19 MB (= 221448744/1048576), Wayback 20150215232108",
+  "release_tag": "issue-1228-holotable-win-postreset-20261203",
+  "parts": {
+   "holotable-large_images_postreset.exe.part0": {
+    "sha256": "6cb69e6f8d876db64f2f85c0431d3fff3b11d0bd2f5a384cb62b5d970134ef5c",
+    "bytes": 75000000
+   },
+   "holotable-large_images_postreset.exe.part1": {
+    "sha256": "08f4374ed21995b68309f3a0ef589d75b22b86016d43816e8bfd63d5d7b00a9b",
+    "bytes": 75000000
+   },
+   "holotable-large_images_postreset.exe.part2": {
+    "sha256": "50688d503ef8ea51fd09d19e55fcaa924396a859d6235a15ae48da47d60644d1",
+    "bytes": 71448744
+   }
+  }
+ },
+ "linux_tar_check": {
+  "url": "http://www.holotable.com/download/downloads/holotable-large_images_postreset.tar.bz2",
+  "wayback": "https://web.archive.org/web/20190907044216/http://www.holotable.com/download/downloads/holotable-large_images_postreset.tar.bz2",
+  "bytes": 223399574,
+  "sha256": "50978395bf4c7cf6ca1da278fc4a695e52d4ec24cb5e45bc3a4aeb3c92ce4366",
+  "sha1_base32": "JAQKY6B2Y7GTFKAQAL3BEJN4A5O6E2BN",
+  "matches": "swccg-guild/work evidence/1228/holotable-postreset (MemoryCoreChatGPT, 21 Nov 2026)"
+ },
+ "virtual_member_comparison": {
+  "members": 150,
+  "identical_sha256_to_linux_tar": 150,
+  "method": "sorted (sha256, path) list md5 07dd0cfddac1621bce68edfff0f4a1ca on both sides; Linux hashes from evidence/1228/holotable-postreset/whole-set-comparison.json"
+ },
+ "files": {
+  "pc-posts/set-2-final-list-20150628213851.html": {
+   "bytes": 30365,
+   "sha256": "3088da15bdc29f65300c876a9f165dbc517dc12cce418f543ef355d7ff13be5f"
+  },
+  "pc-posts/set-2-plans-20150615014415.html": {
+   "bytes": 30591,
+   "sha256": "b832ffcdf41e7281a27ec2920f07cd97d1687b759a677013ed4c125faba2903a"
+  },
+  "pc-posts/v2-is-released-and-ready-for-use-20150717004939.html": {
+   "bytes": 29590,
+   "sha256": "260dc778ec2684e5e819152e72472fb8bcfd2b9c1623389e67141f0bd07dfd15"
+  },
+  "pc-posts/set-4-officially-released-20160701235033.html": {
+   "bytes": 35161,
+   "sha256": "192794c1f147daf1c37064a70f85cd9dc02d662a1ea39565c294e06ae0d9926e"
+  },
+  "pc-posts/set-2-release-date-final-changes-20150705205348.html": {
+   "bytes": 29935,
+   "sha256": "a2e7f310d3a924c482f2699820a56a4451dc19ceede1af957db1792892ba9912"
+  },
+  "pc-posts/set-4-officially-released-20160630063345.html": {
+   "bytes": 35163,
+   "sha256": "bad10582d7371bf212110f1be8317a48a52fb02bfe58e78537a41f6cfdad3dca"
+  },
+  "holotable/dlid153-20150215.html": {
+   "bytes": 8848,
+   "sha256": "e68dfba9a772bf8f8297744778bc38cd3cd0a6553cdcbfce801ea9daee6fcf81"
+  },
+  "holotable/dlid154-20150215.html": {
+   "bytes": 8835,
+   "sha256": "79dbe98aeb5d1c613b635a4f37ab679c18e92c35ad6a35efbd43d79883aa9217"
+  },
+  "holotable/windows-postreset-7z-listing.txt": {
+   "bytes": 491000,
+   "sha256": "a73c18fe427e841a660e41799169177d9cf725e7ec0942de8bf73557fb137b81"
+  },
+  "holotable/windows-postreset-virtual-members.json": {
+   "bytes": 29486,
+   "sha256": "2a3eedc1e6cce6fc6bf6869bf21d6d1b2f968874ed9db86d67e7ad5369b45e56"
+  }
+ }
+}
