@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <card blueprintId="10_2" horizontal="false" title="Artoo &amp; Threepio"/>
+    <card blueprintId="10_2" horizontal="false" title="Artoo &amp; Threepio"/>
+    <card blueprintId="204_1" horizontal="false" title="BB-8 (Beebee-Ate)"/>
+    <card blueprintId="204_1" horizontal="false" title="BB-8 (Beebee-Ate)"/>
+    <card blueprintId="208_2" horizontal="false" title="C1-10P (Chopper)"/>
+    <card blueprintId="206_5" horizontal="false" title="K-2SO (Kay-Tuesso)"/>
+    <card blueprintId="213_38" horizontal="false" title="L3-37 (Elthree-Threeseven)"/>
+    <card blueprintId="200_20" horizontal="false" title="Luke Skywalker"/>
+    <card blueprintId="9_25" horizontal="false" title="Major Haash'n"/>
+    <card blueprintId="10_12" horizontal="false" title="Mirax Terrik"/>
+    <card blueprintId="9_31" horizontal="false" title="Wedge Antilles, Red Squadron Leader"/>
+    <card blueprintId="200_35" horizontal="false" title="Anger, Fear, Aggression"/>
+    <card blueprintId="4_17" horizontal="false" title="Asteroid Sanctuary"/>
+    <card blueprintId="4_17" horizontal="false" title="Asteroid Sanctuary"/>
+    <card blueprintId="4_17" horizontal="false" title="Asteroid Sanctuary"/>
+    <card blueprintId="4_17" horizontal="false" title="Asteroid Sanctuary"/>
+    <card blueprintId="14_31" horizontal="false" title="Get To Your Ships!"/>
+    <card blueprintId="5_24" horizontal="false" title="Haven"/>
+    <card blueprintId="226_20" horizontal="false" title="Launching The Assault"/>
+    <card blueprintId="1_55" horizontal="false" title="Mantellian Savrip"/>
+    <card blueprintId="200_47" horizontal="false" title="Wokling"/>
+    <card blueprintId="9_47" horizontal="false" title="Your Insight Serves You Well"/>
+    <card blueprintId="208_17" horizontal="false" title="Restore Freedom To The Galaxy"/>
+    <card blueprintId="12_53" horizontal="false" title="All Wings Report In &amp; Darklighter Spin"/>
+    <card blueprintId="12_53" horizontal="false" title="All Wings Report In &amp; Darklighter Spin"/>
+    <card blueprintId="12_53" horizontal="false" title="All Wings Report In &amp; Darklighter Spin"/>
+    <card blueprintId="12_53" horizontal="false" title="All Wings Report In &amp; Darklighter Spin"/>
+    <card blueprintId="12_53" horizontal="false" title="All Wings Report In &amp; Darklighter Spin"/>
+    <card blueprintId="12_53" horizontal="false" title="All Wings Report In &amp; Darklighter Spin"/>
+    <card blueprintId="2_44" horizontal="false" title="Alternatives To Fighting"/>
+    <card blueprintId="6_60" horizontal="false" title="Artoo, I Have A Bad Feeling About This"/>
+    <card blueprintId="6_60" horizontal="false" title="Artoo, I Have A Bad Feeling About This"/>
+    <card blueprintId="204_18" horizontal="false" title="Escape Pod &amp; We're Doomed"/>
+    <card blueprintId="2_49" horizontal="false" title="Grimtaash"/>
+    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
+    <card blueprintId="208_19" horizontal="false" title="I've Got A Bad Feeling About..."/>
+    <card blueprintId="12_59" horizontal="false" title="Inconsequential Barriers"/>
+    <card blueprintId="211_2" horizontal="false" title="See You Around, Kid"/>
+    <card blueprintId="211_2" horizontal="false" title="See You Around, Kid"/>
+    <card blueprintId="211_2" horizontal="false" title="See You Around, Kid"/>
+    <card blueprintId="211_2" horizontal="false" title="See You Around, Kid"/>
+    <card blueprintId="207_14" horizontal="false" title="They're Tracking Us"/>
+    <card blueprintId="1_120" horizontal="false" title="We're Doomed"/>
+    <card blueprintId="4_81" horizontal="false" title="Asteroid Field"/>
+    <card blueprintId="4_81" horizontal="false" title="Asteroid Field"/>
+    <card blueprintId="4_81" horizontal="false" title="Asteroid Field"/>
+    <card blueprintId="4_81" horizontal="false" title="Asteroid Field"/>
+    <card blueprintId="4_81" horizontal="false" title="Asteroid Field"/>
+    <card blueprintId="4_81" horizontal="false" title="Asteroid Field"/>
+    <card blueprintId="4_81" horizontal="false" title="Asteroid Field"/>
+    <card blueprintId="4_82" horizontal="false" title="Big One"/>
+    <card blueprintId="7_124" horizontal="false" title="Roche"/>
+    <card blueprintId="211_32" horizontal="false" title="Yavin 4"/>
+    <card blueprintId="208_24" horizontal="true" title="Yavin 4: Massassi War Room"/>
+    <card blueprintId="208_26" horizontal="false" title="Yavin 4 Base Operations"/>
+    <card blueprintId="9_74" horizontal="false" title="Home One"/>
+    <card blueprintId="1_143" horizontal="false" title="Millennium Falcon"/>
+    <card blueprintId="1_143" horizontal="false" title="Millennium Falcon"/>
+    <card blueprintId="10_20" horizontal="false" title="Pulsar Skate"/>
+    <card blueprintId="209_31" horizontal="false" title="Red 5"/>
+</deck>
