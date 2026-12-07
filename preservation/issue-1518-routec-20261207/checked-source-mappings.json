@@ -1,0 +1,888 @@
+{
+ "rows": [
+  {
+   "chrome_removed": 0,
+   "container": {
+    "artifact_bytes": 7788,
+    "artifact_sha256": "5c1115f1432852e8b89377802aa3768ef00c25c488c0341c70c474c9468d6e08",
+    "file": "theswca__item-90774.html.tar.xz",
+    "member": "theswca/item-90774.html",
+    "uncompressed_bytes": 30734
+   },
+   "equivalence": {
+    "article_chars": 572,
+    "method": "BeautifulSoup body text; scripts/styles/consent overlays and the snapshot banner left out on both sides (#1518 routec/fixup.py)",
+    "primary_article_text_sha256": "a2c19e18994fb7f5544af8c73502bb9b4c7c98bd5654f6229f66d2b725bc7080",
+    "primary_html_sha256": "7cc4ea6d5dbdafa6e5761fcc9295c3eb677dac9b7ff780964addedf4fd4b8f58",
+    "primary_url": "http://theswca.com/index.php?action=disp_item&item_id=90774",
+    "snapshot_article_text_sha256": "a2c19e18994fb7f5544af8c73502bb9b4c7c98bd5654f6229f66d2b725bc7080",
+    "snapshot_html_sha256": "495fa639decea33f4fccb8bbaece8cf83cc6780bb7bfab0d220062b0003e6677",
+    "snapshot_url": "https://swccg.com/snapshots/theswca/item-90774.html"
+   },
+   "fetched_at": "2026-12-07T22:09:59Z",
+   "live": "http://theswca.com/index.php?action=disp_item&item_id=90774",
+   "missing_assets": [
+    "MISSING  http://theswca.com/db-header-short.jpg"
+   ],
+   "primary_container": {
+    "artifact_sha256": "f4ac8a90b6f0e59cada56b0c8020434c16b504ecc3ff50d2b531e3329ec8983b",
+    "file": "theswca__item-90774.html.primary.tar.xz",
+    "member": "primary/theswca/item-90774.html"
+   },
+   "rel": "theswca/item-90774.html",
+   "snapshot": {
+    "bytes": 30734,
+    "sha256": "495fa639decea33f4fccb8bbaece8cf83cc6780bb7bfab0d220062b0003e6677"
+   },
+   "snapshot_url": "https://swccg.com/snapshots/theswca/item-90774.html",
+   "title": "Jabba's Palace, Tournament Deck Box, Salacious Crumb - Star Wars Collectors Archive"
+  },
+  {
+   "chrome_removed": 1,
+   "container": {
+    "artifact_bytes": 10173372,
+    "artifact_sha256": "1c2ec7cce1ae3e01626fc5065d785070294ff4c76fdfd1c1f8b96cf87e4e8586",
+    "file": "challonge__51m1q7zu-standings.html.tar.xz",
+    "member": "challonge/51m1q7zu-standings.html",
+    "uncompressed_bytes": 19102872
+   },
+   "equivalence": {
+    "article_chars": 4351,
+    "method": "BeautifulSoup body text; scripts/styles/consent overlays and the snapshot banner left out on both sides (#1518 routec/fixup.py)",
+    "primary_article_text_sha256": "b7719a48f388f8ab24c69ec7b047f661d71e69f9e2b001b98ebdf01f723cfbca",
+    "primary_html_sha256": "28123dcdcba44f45c6fa0c6bbcfd809575610b4538203488cac386e62e48cc5a",
+    "primary_url": "https://challonge.com/51m1q7zu/standings",
+    "snapshot_article_text_sha256": "b7719a48f388f8ab24c69ec7b047f661d71e69f9e2b001b98ebdf01f723cfbca",
+    "snapshot_html_sha256": "74dd25bb66bac99b550f357562bbf475fd45e92fb452d89a75949b557ef71131",
+    "snapshot_url": "https://swccg.com/snapshots/challonge/51m1q7zu-standings.html"
+   },
+   "fetched_at": "2026-12-07T22:10:48Z",
+   "live": "https://challonge.com/51m1q7zu/standings",
+   "missing_assets": [],
+   "primary_container": {
+    "artifact_sha256": "7b7f22a7695d7e97189a0de4f2dbf7b8802fa3f937120833fc401c49d1dc3277",
+    "file": "challonge__51m1q7zu-standings.html.primary.tar.xz",
+    "member": "primary/challonge/51m1q7zu-standings.html"
+   },
+   "rel": "challonge/51m1q7zu-standings.html",
+   "snapshot": {
+    "bytes": 19102872,
+    "sha256": "74dd25bb66bac99b550f357562bbf475fd45e92fb452d89a75949b557ef71131"
+   },
+   "snapshot_url": "https://swccg.com/snapshots/challonge/51m1q7zu-standings.html",
+   "title": "2025 SWCCG Retro GEMPC - Premiere - DS2 - Standings - \nChallonge"
+  },
+  {
+   "chrome_removed": 3,
+   "container": {
+    "artifact_bytes": 3273820,
+    "artifact_sha256": "c2f17426c451f8c36202d361aec363b3d87e3cff6d8daa4907571a906c7421e5",
+    "file": "melee__AdamCFC.html.tar.xz",
+    "member": "melee/AdamCFC.html",
+    "uncompressed_bytes": 9652333
+   },
+   "equivalence": {
+    "article_chars": 3820,
+    "method": "BeautifulSoup body text; scripts/styles/consent overlays and the snapshot banner left out on both sides (#1518 routec/fixup.py)",
+    "primary_article_text_sha256": "2bdefaadfa1bd08d6e9c2713f4b1525a58f9f911d04b74440191546c3e9ac0c7",
+    "primary_html_sha256": "d2427b74b48d87a4b83ed69990d8aa363e590c9b59b3c02f58451c2d5d000272",
+    "primary_url": "https://melee.gg/Profile/Index/AdamCFC",
+    "snapshot_article_text_sha256": "2bdefaadfa1bd08d6e9c2713f4b1525a58f9f911d04b74440191546c3e9ac0c7",
+    "snapshot_html_sha256": "49030d1ae7fbad60265dc2da691ab4cdf2642a263b6675b0d2fe10ccfe61c73b",
+    "snapshot_url": "https://swccg.com/snapshots/melee/AdamCFC.html"
+   },
+   "fetched_at": "2026-12-07T22:11:25Z",
+   "live": "https://melee.gg/Profile/Index/AdamCFC",
+   "missing_assets": [
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Variable.woff2",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Variable.woff",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Variable.ttf",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-VariableItalic.woff2",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-VariableItalic.woff",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-VariableItalic.ttf",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Light.woff2",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Light.woff",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Light.ttf",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-LightItalic.woff2",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-LightItalic.woff",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-LightItalic.ttf",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Regular.woff2",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Regular.woff",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Regular.ttf",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Italic.woff2",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Italic.woff",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Italic.ttf",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Medium.woff2",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Medium.woff",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Medium.ttf",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-MediumItalic.woff2",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-MediumItalic.woff",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-MediumItalic.ttf",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Bold.woff2",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Bold.woff",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Bold.ttf",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-BoldItalic.woff2",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-BoldItalic.woff",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-BoldItalic.ttf",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Black.woff2",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Black.woff",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Black.ttf",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-BlackItalic.woff2",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-BlackItalic.woff",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-BlackItalic.ttf"
+   ],
+   "primary_container": {
+    "artifact_sha256": "4e500e2ca7dafa0929c1d0b93c57b19bd5b852a400bc3a55b8c8889eb4964607",
+    "file": "melee__AdamCFC.html.primary.tar.xz",
+    "member": "primary/melee/AdamCFC.html"
+   },
+   "rel": "melee/AdamCFC.html",
+   "snapshot": {
+    "bytes": 9652333,
+    "sha256": "49030d1ae7fbad60265dc2da691ab4cdf2642a263b6675b0d2fe10ccfe61c73b"
+   },
+   "snapshot_url": "https://swccg.com/snapshots/melee/AdamCFC.html",
+   "title": "Profile AdamCFC | Melee"
+  },
+  {
+   "chrome_removed": 3,
+   "container": {
+    "artifact_bytes": 3275520,
+    "artifact_sha256": "b896e410c12f4e10b6c469e6975661ec2c5341a20ec455f1c43bd439632143d0",
+    "file": "melee__Eweuge.html.tar.xz",
+    "member": "melee/Eweuge.html",
+    "uncompressed_bytes": 9633717
+   },
+   "equivalence": {
+    "article_chars": 2376,
+    "method": "BeautifulSoup body text; scripts/styles/consent overlays and the snapshot banner left out on both sides (#1518 routec/fixup.py)",
+    "primary_article_text_sha256": "d104f398c8cd8c4b1ef0e4d3dbab48c909d075b79edb4a3ae7c61668582500a4",
+    "primary_html_sha256": "f4cb91b109451683b09b263c1041fefbd7730ecde870f3b5115c73891ec612d0",
+    "primary_url": "https://melee.gg/Profile/Index/Eweuge",
+    "snapshot_article_text_sha256": "d104f398c8cd8c4b1ef0e4d3dbab48c909d075b79edb4a3ae7c61668582500a4",
+    "snapshot_html_sha256": "d5eaf946d384f7475739add236214174172736726148b898972e70ff45e82b42",
+    "snapshot_url": "https://swccg.com/snapshots/melee/Eweuge.html"
+   },
+   "fetched_at": "2026-12-07T22:18:52Z",
+   "live": "https://melee.gg/Profile/Index/Eweuge",
+   "missing_assets": [
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Variable.woff2",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Variable.woff",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Variable.ttf",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-VariableItalic.woff2",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-VariableItalic.woff",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-VariableItalic.ttf",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Light.woff2",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Light.woff",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Light.ttf",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-LightItalic.woff2",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-LightItalic.woff",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-LightItalic.ttf",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Regular.woff2",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Regular.woff",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Regular.ttf",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Italic.woff2",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Italic.woff",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Italic.ttf",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Medium.woff2",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Medium.woff",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Medium.ttf",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-MediumItalic.woff2",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-MediumItalic.woff",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-MediumItalic.ttf",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Bold.woff2",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Bold.woff",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Bold.ttf",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-BoldItalic.woff2",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-BoldItalic.woff",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-BoldItalic.ttf",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Black.woff2",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Black.woff",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Black.ttf",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-BlackItalic.woff2",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-BlackItalic.woff",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-BlackItalic.ttf"
+   ],
+   "primary_container": {
+    "artifact_sha256": "5f66cbae18148b667e06bccca1cd945c9dfa4127dafd8d385d4887fd572f964c",
+    "file": "melee__Eweuge.html.primary.tar.xz",
+    "member": "primary/melee/Eweuge.html"
+   },
+   "rel": "melee/Eweuge.html",
+   "snapshot": {
+    "bytes": 9633717,
+    "sha256": "d5eaf946d384f7475739add236214174172736726148b898972e70ff45e82b42"
+   },
+   "snapshot_url": "https://swccg.com/snapshots/melee/Eweuge.html",
+   "title": "Profile Eweuge | Melee"
+  },
+  {
+   "chrome_removed": 3,
+   "container": {
+    "artifact_bytes": 3274112,
+    "artifact_sha256": "ecea242927678c0ab7dddf4e6857442227d5bbdca3040334b71b95d3849933f0",
+    "file": "melee__Mantron.html.tar.xz",
+    "member": "melee/Mantron.html",
+    "uncompressed_bytes": 9627338
+   },
+   "equivalence": {
+    "article_chars": 1734,
+    "method": "BeautifulSoup body text; scripts/styles/consent overlays and the snapshot banner left out on both sides (#1518 routec/fixup.py)",
+    "primary_article_text_sha256": "78d75664eed83bd6d93e5a0d8d8b5de4bdfe2f13dbf119e00e95e18087c5931c",
+    "primary_html_sha256": "ca1ebea15565367592d86a233809b6f6b273f828b814a63d1f58af863348799e",
+    "primary_url": "https://melee.gg/Profile/Index/Mantron",
+    "snapshot_article_text_sha256": "78d75664eed83bd6d93e5a0d8d8b5de4bdfe2f13dbf119e00e95e18087c5931c",
+    "snapshot_html_sha256": "bbac7bc31bdbb4aa3e318225180121c00870f2e2a874208d476e77a9815c840a",
+    "snapshot_url": "https://swccg.com/snapshots/melee/Mantron.html"
+   },
+   "fetched_at": "2026-12-07T22:27:29Z",
+   "live": "https://melee.gg/Profile/Index/Mantron",
+   "missing_assets": [
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Variable.woff2",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Variable.woff",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Variable.ttf",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-VariableItalic.woff2",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-VariableItalic.woff",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-VariableItalic.ttf",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Light.woff2",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Light.woff",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Light.ttf",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-LightItalic.woff2",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-LightItalic.woff",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-LightItalic.ttf",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Regular.woff2",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Regular.woff",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Regular.ttf",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Italic.woff2",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Italic.woff",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Italic.ttf",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Medium.woff2",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Medium.woff",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Medium.ttf",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-MediumItalic.woff2",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-MediumItalic.woff",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-MediumItalic.ttf",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Bold.woff2",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Bold.woff",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Bold.ttf",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-BoldItalic.woff2",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-BoldItalic.woff",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-BoldItalic.ttf",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Black.woff2",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Black.woff",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Black.ttf",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-BlackItalic.woff2",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-BlackItalic.woff",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-BlackItalic.ttf"
+   ],
+   "primary_container": {
+    "artifact_sha256": "bf302db768d36b4b52f09dccda0141a6426f12c5823d50e324e5048b1bb51971",
+    "file": "melee__Mantron.html.primary.tar.xz",
+    "member": "primary/melee/Mantron.html"
+   },
+   "rel": "melee/Mantron.html",
+   "snapshot": {
+    "bytes": 9627338,
+    "sha256": "bbac7bc31bdbb4aa3e318225180121c00870f2e2a874208d476e77a9815c840a"
+   },
+   "snapshot_url": "https://swccg.com/snapshots/melee/Mantron.html",
+   "title": "Profile Mantron | Melee"
+  },
+  {
+   "chrome_removed": 3,
+   "container": {
+    "artifact_bytes": 3275036,
+    "artifact_sha256": "fb49b1d30e8b32d21cd830b39890cb7074893263fb176c2e060e014a1e2e1088",
+    "file": "melee__allstarz97.html.tar.xz",
+    "member": "melee/allstarz97.html",
+    "uncompressed_bytes": 9653784
+   },
+   "equivalence": {
+    "article_chars": 4532,
+    "method": "BeautifulSoup body text; scripts/styles/consent overlays and the snapshot banner left out on both sides (#1518 routec/fixup.py)",
+    "primary_article_text_sha256": "2758d5a25f47397e56684df9066b154d0613a79ec37e2ce8949b70aa08aed757",
+    "primary_html_sha256": "3c349229a75c36e20506201682cfd29ea3f73a74d45f2c22bc57f98a29028318",
+    "primary_url": "https://melee.gg/Profile/Index/allstarz97",
+    "snapshot_article_text_sha256": "2758d5a25f47397e56684df9066b154d0613a79ec37e2ce8949b70aa08aed757",
+    "snapshot_html_sha256": "55345fa0eedd6009440e4609c06e625458d904a5dbcb96f8f12598b26a8ae377",
+    "snapshot_url": "https://swccg.com/snapshots/melee/allstarz97.html"
+   },
+   "fetched_at": "2026-12-07T22:34:51Z",
+   "live": "https://melee.gg/Profile/Index/allstarz97",
+   "missing_assets": [
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Variable.woff2",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Variable.woff",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Variable.ttf",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-VariableItalic.woff2",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-VariableItalic.woff",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-VariableItalic.ttf",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Light.woff2",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Light.woff",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Light.ttf",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-LightItalic.woff2",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-LightItalic.woff",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-LightItalic.ttf",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Regular.woff2",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Regular.woff",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Regular.ttf",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Italic.woff2",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Italic.woff",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Italic.ttf",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Medium.woff2",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Medium.woff",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Medium.ttf",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-MediumItalic.woff2",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-MediumItalic.woff",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-MediumItalic.ttf",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Bold.woff2",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Bold.woff",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Bold.ttf",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-BoldItalic.woff2",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-BoldItalic.woff",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-BoldItalic.ttf",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Black.woff2",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Black.woff",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Black.ttf",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-BlackItalic.woff2",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-BlackItalic.woff",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-BlackItalic.ttf"
+   ],
+   "primary_container": {
+    "artifact_sha256": "012b9916e406139ea0ebb80a491c1932300907ffab20da5d87076da12b054d31",
+    "file": "melee__allstarz97.html.primary.tar.xz",
+    "member": "primary/melee/allstarz97.html"
+   },
+   "rel": "melee/allstarz97.html",
+   "snapshot": {
+    "bytes": 9653784,
+    "sha256": "55345fa0eedd6009440e4609c06e625458d904a5dbcb96f8f12598b26a8ae377"
+   },
+   "snapshot_url": "https://swccg.com/snapshots/melee/allstarz97.html",
+   "title": "Profile allstarz97 | Melee"
+  },
+  {
+   "chrome_removed": 3,
+   "container": {
+    "artifact_bytes": 3272124,
+    "artifact_sha256": "627175838bb9f55de3867c608dc82d1d446be8394ee1ece71adca6366a1d1277",
+    "file": "melee__jademasters.html.tar.xz",
+    "member": "melee/jademasters.html",
+    "uncompressed_bytes": 9633838
+   },
+   "equivalence": {
+    "article_chars": 2495,
+    "method": "BeautifulSoup body text; scripts/styles/consent overlays and the snapshot banner left out on both sides (#1518 routec/fixup.py)",
+    "primary_article_text_sha256": "76568e9b2e5b92c00b21945797a91ab4ce89072421925baea7759373a6c70273",
+    "primary_html_sha256": "7cbb40741057e1721c5d97e5e1bd9822d53702aa8b1360f37ddbb048aa0d5068",
+    "primary_url": "https://melee.gg/Profile/Index/jademasters",
+    "snapshot_article_text_sha256": "76568e9b2e5b92c00b21945797a91ab4ce89072421925baea7759373a6c70273",
+    "snapshot_html_sha256": "cb20ae0688c9d5ac07edb5b9b4604d5928443982a203edcaad351a3dbaf699f4",
+    "snapshot_url": "https://swccg.com/snapshots/melee/jademasters.html"
+   },
+   "fetched_at": "2026-12-07T22:42:20Z",
+   "live": "https://melee.gg/Profile/Index/jademasters",
+   "missing_assets": [
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Variable.woff2",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Variable.woff",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Variable.ttf",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-VariableItalic.woff2",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-VariableItalic.woff",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-VariableItalic.ttf",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Light.woff2",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Light.woff",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Light.ttf",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-LightItalic.woff2",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-LightItalic.woff",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-LightItalic.ttf",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Regular.woff2",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Regular.woff",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Regular.ttf",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Italic.woff2",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Italic.woff",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Italic.ttf",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Medium.woff2",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Medium.woff",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Medium.ttf",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-MediumItalic.woff2",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-MediumItalic.woff",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-MediumItalic.ttf",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Bold.woff2",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Bold.woff",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Bold.ttf",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-BoldItalic.woff2",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-BoldItalic.woff",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-BoldItalic.ttf",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Black.woff2",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Black.woff",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Black.ttf",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-BlackItalic.woff2",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-BlackItalic.woff",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-BlackItalic.ttf"
+   ],
+   "primary_container": {
+    "artifact_sha256": "60c75b36eac255f9b2f117d3e4da44fe2c85b563b6b0fe7803f5288fdd6c246e",
+    "file": "melee__jademasters.html.primary.tar.xz",
+    "member": "primary/melee/jademasters.html"
+   },
+   "rel": "melee/jademasters.html",
+   "snapshot": {
+    "bytes": 9633838,
+    "sha256": "cb20ae0688c9d5ac07edb5b9b4604d5928443982a203edcaad351a3dbaf699f4"
+   },
+   "snapshot_url": "https://swccg.com/snapshots/melee/jademasters.html",
+   "title": "Profile Jademasters | Melee"
+  },
+  {
+   "chrome_removed": 3,
+   "container": {
+    "artifact_bytes": 3272308,
+    "artifact_sha256": "2dcc5fff443eecaa6194741c441ab6333661552726350b6ca01b52b72b7dacb7",
+    "file": "melee__redv.html.tar.xz",
+    "member": "melee/redv.html",
+    "uncompressed_bytes": 9627312
+   },
+   "equivalence": {
+    "article_chars": 1735,
+    "method": "BeautifulSoup body text; scripts/styles/consent overlays and the snapshot banner left out on both sides (#1518 routec/fixup.py)",
+    "primary_article_text_sha256": "e79163d7e885b1b9a7c8cdfe1ab350efc0b1acfca0da26d6e884966e89c1a14d",
+    "primary_html_sha256": "24164cb9559009429b487ca626ebf58e02bf9679c2618c8ef137317a3ede26d8",
+    "primary_url": "https://melee.gg/Profile/Index/redv",
+    "snapshot_article_text_sha256": "e79163d7e885b1b9a7c8cdfe1ab350efc0b1acfca0da26d6e884966e89c1a14d",
+    "snapshot_html_sha256": "98edb0f2db0724b5cf9e491f1b46034d1137b04bd82ee7dd7790eb89755115bf",
+    "snapshot_url": "https://swccg.com/snapshots/melee/redv.html"
+   },
+   "fetched_at": "2026-12-07T22:48:50Z",
+   "live": "https://melee.gg/Profile/Index/redv",
+   "missing_assets": [
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Variable.woff2",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Variable.woff",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Variable.ttf",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-VariableItalic.woff2",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-VariableItalic.woff",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-VariableItalic.ttf",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Light.woff2",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Light.woff",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Light.ttf",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-LightItalic.woff2",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-LightItalic.woff",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-LightItalic.ttf",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Regular.woff2",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Regular.woff",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Regular.ttf",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Italic.woff2",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Italic.woff",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Italic.ttf",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Medium.woff2",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Medium.woff",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Medium.ttf",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-MediumItalic.woff2",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-MediumItalic.woff",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-MediumItalic.ttf",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Bold.woff2",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Bold.woff",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Bold.ttf",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-BoldItalic.woff2",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-BoldItalic.woff",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-BoldItalic.ttf",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Black.woff2",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Black.woff",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-Black.ttf",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-BlackItalic.woff2",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-BlackItalic.woff",
+    "MISSING  https://cdn.melee.gg/webfonts/Satoshi-BlackItalic.ttf"
+   ],
+   "primary_container": {
+    "artifact_sha256": "b911f0b181048722faaf4acbea28ece44ac801b4181f587b4f537f25e5f22232",
+    "file": "melee__redv.html.primary.tar.xz",
+    "member": "primary/melee/redv.html"
+   },
+   "rel": "melee/redv.html",
+   "snapshot": {
+    "bytes": 9627312,
+    "sha256": "98edb0f2db0724b5cf9e491f1b46034d1137b04bd82ee7dd7790eb89755115bf"
+   },
+   "snapshot_url": "https://swccg.com/snapshots/melee/redv.html",
+   "title": "Profile RedV | Melee"
+  },
+  {
+   "chrome_removed": 0,
+   "container": {
+    "artifact_bytes": 135356,
+    "artifact_sha256": "8735a775e8661d2fdff76a7b703d568471e403a36b9e1ec41e2162aa443f9e23",
+    "file": "scomp__search-haven.html.tar.xz",
+    "member": "scomp/search-haven.html",
+    "uncompressed_bytes": 418845
+   },
+   "equivalence": {
+    "article_chars": 1038,
+    "method": "BeautifulSoup body text; scripts/styles/consent overlays and the snapshot banner left out on both sides (#1518 routec/fixup.py)",
+    "primary_article_text_sha256": "034314e6ec6f532f84a4d1ba5ac743bf77a4bc403e4fa5b2de0c4e9bb1661a8e",
+    "primary_html_sha256": "cf46d0ebb90e245196362fb4368a9f5d55805e42e0dd36b8191b6b3d190e1431",
+    "primary_url": "https://scomp.starwarsccg.org/?s=Haven",
+    "snapshot_article_text_sha256": "034314e6ec6f532f84a4d1ba5ac743bf77a4bc403e4fa5b2de0c4e9bb1661a8e",
+    "snapshot_html_sha256": "8d644dd55f39b58efd19cc412907e2a23fa7e8f1fe08f5cb5849f825ff406021",
+    "snapshot_url": "https://swccg.com/snapshots/scomp/search-haven.html"
+   },
+   "fetched_at": "2026-12-07T22:55:20Z",
+   "live": "https://scomp.starwarsccg.org/?s=Haven",
+   "missing_assets": [
+    "MISSING  https://scomp.starwarsccg.org/fonts/glyphicons-halflings-regular.woff2"
+   ],
+   "primary_container": {
+    "artifact_sha256": "3aa74e70dad2ecb085bbbf7bf4d82b1312a029783f6f224b22c38f2f4a0ace51",
+    "file": "scomp__search-haven.html.primary.tar.xz",
+    "member": "primary/scomp/search-haven.html"
+   },
+   "rel": "scomp/search-haven.html",
+   "snapshot": {
+    "bytes": 418845,
+    "sha256": "8d644dd55f39b58efd19cc412907e2a23fa7e8f1fe08f5cb5849f825ff406021"
+   },
+   "snapshot_url": "https://swccg.com/snapshots/scomp/search-haven.html",
+   "title": "Scomp Link Access"
+  },
+  {
+   "chrome_removed": 0,
+   "container": {
+    "artifact_bytes": 4160,
+    "artifact_sha256": "1424219ed1aed2a454557710b0628668b1650d39655b67038599646c339881bb",
+    "file": "starshipexcelsior__klausers-archive-worlds2001.html.tar.xz",
+    "member": "starshipexcelsior/klausers-archive-worlds2001.html",
+    "uncompressed_bytes": 13892
+   },
+   "equivalence": {
+    "article_chars": 5410,
+    "method": "BeautifulSoup body text; scripts/styles/consent overlays and the snapshot banner left out on both sides (#1518 routec/fixup.py)",
+    "primary_article_text_sha256": "6e6980a152d3a815a4f89f98240ed484d66faf80fce350dddc5d0d3d6da93a04",
+    "primary_html_sha256": "22cc4c25d33d73ba25968167398e3a12d05535cd88816fb93efd971dfbd26c5e",
+    "primary_url": "https://starshipexcelsior.com/othersites/stccg1e/rules_archive/decipher/Z_KLAUSERS_ARCHIVE/Worlds2001.htm",
+    "snapshot_article_text_sha256": "6e6980a152d3a815a4f89f98240ed484d66faf80fce350dddc5d0d3d6da93a04",
+    "snapshot_html_sha256": "ece8ef1ba2d2b6908fb441fee02f1694aeeb905806a3ad762637038235569080",
+    "snapshot_url": "https://swccg.com/snapshots/starshipexcelsior/klausers-archive-worlds2001.html"
+   },
+   "fetched_at": "2026-12-07T22:57:02Z",
+   "live": "https://starshipexcelsior.com/othersites/stccg1e/rules_archive/decipher/Z_KLAUSERS_ARCHIVE/Worlds2001.htm",
+   "missing_assets": [
+    "MISSING  https://starshipexcelsior.com/librarysheets/newsflashstory.css",
+    "MISSING  https://starshipexcelsior.com/libraryimages/newsflash/BLANKtabnav.gif",
+    "MISSING  https://starshipexcelsior.com/libraryimages/main/homepage/homesecondnav.gif",
+    "MISSING  https://starshipexcelsior.com/libraryimages/newsflash/emailitbutton.gif",
+    "MISSING  https://starshipexcelsior.com/libraryimages/newsflash/nfstory.gif",
+    "MISSING  https://starshipexcelsior.com/libraryimages/main/homepage/bottomouterleftcurve.gif",
+    "MISSING  https://starshipexcelsior.com/libraryimages/main/homepage/bottomouterrightcurve.gif"
+   ],
+   "primary_container": {
+    "artifact_sha256": "871024205c539c2c4d0bb3f5054f4d80536e15438ccc9c1666fc3882d337160d",
+    "file": "starshipexcelsior__klausers-archive-worlds2001.html.primary.tar.xz",
+    "member": "primary/starshipexcelsior/klausers-archive-worlds2001.html"
+   },
+   "rel": "starshipexcelsior/klausers-archive-worlds2001.html",
+   "snapshot": {
+    "bytes": 13892,
+    "sha256": "ece8ef1ba2d2b6908fb441fee02f1694aeeb905806a3ad762637038235569080"
+   },
+   "snapshot_url": "https://swccg.com/snapshots/starshipexcelsior/klausers-archive-worlds2001.html",
+   "title": "The DECIPHER.com NewsFlash"
+  },
+  {
+   "chrome_removed": 0,
+   "container": {
+    "artifact_bytes": 252376,
+    "artifact_sha256": "eade80ac2915a8aabf4cbcd4442a96d75801796c6cffdfa9ea4a3e3556618054",
+    "file": "forum__t83968.html.tar.xz",
+    "member": "forum/t83968.html",
+    "uncompressed_bytes": 1003485
+   },
+   "equivalence": {
+    "article_chars": 17408,
+    "method": "BeautifulSoup body text; scripts/styles/consent overlays and the snapshot banner left out on both sides (#1518 routec/fixup.py)",
+    "primary_article_text_sha256": "aff1fc7bcc0d3125202901acfa3848960f1df3d32a55a1687ec800aa079b179d",
+    "primary_html_sha256": "f0ac2b0eb527cd1c728fb97d0c5b169ed534e9ac37edc1691309a4f55036d18f",
+    "primary_url": "https://forum.starwarsccg.org/viewtopic.php?t=83968",
+    "snapshot_article_text_sha256": "aff1fc7bcc0d3125202901acfa3848960f1df3d32a55a1687ec800aa079b179d",
+    "snapshot_html_sha256": "e3f0356c977f70cd3251e27bf575b2dac50d136450d5240a026bf9a076a156ad",
+    "snapshot_url": "https://swccg.com/snapshots/forum/t83968.html"
+   },
+   "fetched_at": "2026-12-07T22:58:33Z",
+   "live": "https://forum.starwarsccg.org/viewtopic.php?t=83968",
+   "missing_assets": [
+    "MISSING  https://forum.starwarsccg.org/assets/fonts/fontawesome-webfont.woff2?v=4.7.0",
+    "MISSING  https://forum.starwarsccg.org/assets/fonts/fontawesome-webfont.woff?v=4.7.0",
+    "MISSING  https://forum.starwarsccg.org/assets/fonts/fontawesome-webfont.ttf?v=4.7.0",
+    "MISSING  https://forum.starwarsccg.org/assets/fonts/fontawesome-webfont.svg?v=4.7.0#fontawesomeregular",
+    "MISSING  https://forum.starwarsccg.org/styles/prosilver/theme/images/site_logo.svg",
+    "MISSING  https://forum.starwarsccg.org/styles/prosilver/theme/en/icon_user_online.gif",
+    "MISSING  https://forum.starwarsccg.org/styles/prosilver/theme/images/announce_read.gif",
+    "MISSING  https://forum.starwarsccg.org/styles/prosilver/theme/images/sticky_read.gif",
+    "MISSING  https://forum.starwarsccg.org/styles/prosilver/theme/images/topic_read.gif",
+    "MISSING  https://forum.starwarsccg.org/ext/alfredoramos/simplespoiler/styles/all/theme/images/eye-invisible.svg",
+    "MISSING  https://forum.starwarsccg.org/ext/dmzx/filedownload/styles/prosilver/theme/images/download-arrow.png",
+    "MISSING  https://forum.starwarsccg.org/download/file.php?id=20314&sid=e34b88a96190818395fadb6bea72fe78",
+    "MISSING  https://forum.starwarsccg.org/images/ranks/starter.gif",
+    "MISSING  https://forum.starwarsccg.org/images/smilies/icon_sad.gif",
+    "MISSING  https://forum.starwarsccg.org/images/ranks/booster.gif",
+    "MISSING  https://forum.starwarsccg.org/download/file.php?avatar=715_1305675414.gif",
+    "MISSING  https://forum.starwarsccg.org/app.php/cron/cron.task.core.tidy_search?sid=e34b88a96190818395fadb6bea72fe78"
+   ],
+   "primary_container": {
+    "artifact_sha256": "5517ebc2431b1fa171b8b7db7c073aac41f7b1dccda0adfbdf221848cab6cba1",
+    "file": "forum__t83968.html.primary.tar.xz",
+    "member": "primary/forum/t83968.html"
+   },
+   "rel": "forum/t83968.html",
+   "snapshot": {
+    "bytes": 1003485,
+    "sha256": "e3f0356c977f70cd3251e27bf575b2dac50d136450d5240a026bf9a076a156ad"
+   },
+   "snapshot_url": "https://swccg.com/snapshots/forum/t83968.html",
+   "title": "Beezer Bowl: Gemp Parallel Event (RETRO) 29Dec23 - Star Wars CCG Players Committee Forums"
+  },
+  {
+   "chrome_removed": 0,
+   "container": {
+    "artifact_bytes": 715440,
+    "artifact_sha256": "78dbeae92b41b18544aef5017850d5a40fa82ed5129038f15405f70ccd30ab58",
+    "file": "x__Khalman.html.tar.xz",
+    "member": "x/Khalman.html",
+    "uncompressed_bytes": 1449144
+   },
+   "equivalence": {
+    "article_chars": 2036,
+    "method": "BeautifulSoup body text; scripts/styles/consent overlays and the snapshot banner left out on both sides (#1518 routec/fixup.py)",
+    "primary_article_text_sha256": "f69be90ddbcdfd4e76eaa27be71574ae44a77a525aa1a0ba489df18ff7a4c996",
+    "primary_html_sha256": "a8d5ebdf04f8eb0d4bb68177f9861fb932b3e90b85d7e764bb873f86bbe78df5",
+    "primary_url": "https://x.com/Khalman",
+    "snapshot_article_text_sha256": "f69be90ddbcdfd4e76eaa27be71574ae44a77a525aa1a0ba489df18ff7a4c996",
+    "snapshot_html_sha256": "7be87c95842494cb3e399510e777f20056f1a5d07f4d55b6f02939d56eef880c",
+    "snapshot_url": "https://swccg.com/snapshots/x/Khalman.html"
+   },
+   "fetched_at": "2026-12-07T23:07:40Z",
+   "live": "https://x.com/Khalman",
+   "missing_assets": [],
+   "primary_container": {
+    "artifact_sha256": "ad6e8d9da67319bb2b2010154f4bd0c616e19963c6da38e63dc183442b70fb8d",
+    "file": "x__Khalman.html.primary.tar.xz",
+    "member": "primary/x/Khalman.html"
+   },
+   "rel": "x/Khalman.html",
+   "snapshot": {
+    "bytes": 1449144,
+    "sha256": "7be87c95842494cb3e399510e777f20056f1a5d07f4d55b6f02939d56eef880c"
+   },
+   "snapshot_url": "https://swccg.com/snapshots/x/Khalman.html",
+   "title": "Kendall Halman (@Khalman) / X"
+  },
+  {
+   "chrome_removed": 0,
+   "container": {
+    "artifact_bytes": 631292,
+    "artifact_sha256": "62ecb7c4ca429ba482f65538d3dd1467d742b2eb467a5e818ea9e2350a9eeb6a",
+    "file": "x__2088719772792062057.html.tar.xz",
+    "member": "x/2088719772792062057.html",
+    "uncompressed_bytes": 1301551
+   },
+   "equivalence": {
+    "article_chars": 1230,
+    "method": "BeautifulSoup body text; scripts/styles/consent overlays and the snapshot banner left out on both sides (#1518 routec/fixup.py)",
+    "primary_article_text_sha256": "9aa77e7e8cfcf9b98e771209eb64561aef74666bd7fa3d7c937f86c3ee394b42",
+    "primary_html_sha256": "c5c34d38d5a8e2ed26d548c1e864b8237b65012da38ce04ebf1c0fc3c3ffb666",
+    "primary_url": "https://x.com/StarWarsCCG/status/2088719772792062057",
+    "snapshot_article_text_sha256": "9aa77e7e8cfcf9b98e771209eb64561aef74666bd7fa3d7c937f86c3ee394b42",
+    "snapshot_html_sha256": "ab4efcb4af4b7caef2180415afa04de4f8645c819af6b782a2a9878704039191",
+    "snapshot_url": "https://swccg.com/snapshots/x/2088719772792062057.html"
+   },
+   "fetched_at": "2026-12-07T23:08:02Z",
+   "live": "https://x.com/StarWarsCCG/status/2088719772792062057",
+   "missing_assets": [],
+   "primary_container": {
+    "artifact_sha256": "09405a2a3f610700409c4d06bc06d8db6f97e21572e40a3e5f8af07b4b54f5b3",
+    "file": "x__2088719772792062057.html.primary.tar.xz",
+    "member": "primary/x/2088719772792062057.html"
+   },
+   "rel": "x/2088719772792062057.html",
+   "snapshot": {
+    "bytes": 1301551,
+    "sha256": "ab4efcb4af4b7caef2180415afa04de4f8645c819af6b782a2a9878704039191"
+   },
+   "snapshot_url": "https://swccg.com/snapshots/x/2088719772792062057.html",
+   "title": "Star Wars CCG on X: \"1996 Star Wars CCG world champs.\" / X"
+  },
+  {
+   "chrome_removed": 0,
+   "container": {
+    "artifact_bytes": 753984,
+    "artifact_sha256": "62056e99d073b8e177fbc2c0f187fc82f5d3844357745dbccfa59ef66a759299",
+    "file": "x__1352496974591889409.html.tar.xz",
+    "member": "x/1352496974591889409.html",
+    "uncompressed_bytes": 1470988
+   },
+   "equivalence": {
+    "article_chars": 1355,
+    "method": "BeautifulSoup body text; scripts/styles/consent overlays and the snapshot banner left out on both sides (#1518 routec/fixup.py)",
+    "primary_article_text_sha256": "7b2c5fef870f5bd7941c5fbea657c5b921ebbd128eddfe70f23dc13c240d63e2",
+    "primary_html_sha256": "d483ab59966112c9ff7cdbd6f4e16d6626950c32e4ffe81695a885eb44589a55",
+    "primary_url": "https://x.com/eltwigg/status/1352496974591889409",
+    "snapshot_article_text_sha256": "7b2c5fef870f5bd7941c5fbea657c5b921ebbd128eddfe70f23dc13c240d63e2",
+    "snapshot_html_sha256": "f03909f4675d460a6e630e6f7bc6f5ea040edb542e09c7018d02e185f6168bb7",
+    "snapshot_url": "https://swccg.com/snapshots/x/1352496974591889409.html"
+   },
+   "fetched_at": "2026-12-07T23:08:25Z",
+   "live": "https://x.com/eltwigg/status/1352496974591889409",
+   "missing_assets": [],
+   "primary_container": {
+    "artifact_sha256": "8dfd37d56fc2455dca59531b8cbbe3e0ec471da08f5d590d27e4a512fec60401",
+    "file": "x__1352496974591889409.html.primary.tar.xz",
+    "member": "primary/x/1352496974591889409.html"
+   },
+   "rel": "x/1352496974591889409.html",
+   "snapshot": {
+    "bytes": 1470988,
+    "sha256": "f03909f4675d460a6e630e6f7bc6f5ea040edb542e09c7018d02e185f6168bb7"
+   },
+   "snapshot_url": "https://swccg.com/snapshots/x/1352496974591889409.html",
+   "title": "Brian Terwilliger on X: \"@StarWarsCCG Sure do! Just played it in the Team Albany Gemp League. Princess is ALwAYS rescued.\" / X"
+  },
+  {
+   "chrome_removed": 0,
+   "container": {
+    "artifact_bytes": 609260,
+    "artifact_sha256": "d644aa76ae6d7dd027239a4bbd4e8e5ceb5aa3cc435abee7342227b86fe286e4",
+    "file": "x__1327598657764356098.html.tar.xz",
+    "member": "x/1327598657764356098.html",
+    "uncompressed_bytes": 1254417
+   },
+   "equivalence": {
+    "article_chars": 1621,
+    "method": "BeautifulSoup body text; scripts/styles/consent overlays and the snapshot banner left out on both sides (#1518 routec/fixup.py)",
+    "primary_article_text_sha256": "a412f34dd6147d67b719ee41ac3fe4b81ed674fa1e1612ef76c562b6a945273a",
+    "primary_html_sha256": "f307486adf0b6cc9e3ab70250dced323a6894d940581cd806130b291f1b8b128",
+    "primary_url": "https://x.com/swccg/status/1327598657764356098",
+    "snapshot_article_text_sha256": "a412f34dd6147d67b719ee41ac3fe4b81ed674fa1e1612ef76c562b6a945273a",
+    "snapshot_html_sha256": "6b098bef17c71eb84e79cc5677f12343e2655679613ad5024f40bb3358d5ccc3",
+    "snapshot_url": "https://swccg.com/snapshots/x/1327598657764356098.html"
+   },
+   "fetched_at": "2026-12-07T23:08:48Z",
+   "live": "https://x.com/swccg/status/1327598657764356098",
+   "missing_assets": [],
+   "primary_container": {
+    "artifact_sha256": "ffe398d477506fe68b2d4205c806324d8be1cde9ba00377bc569aff32c8a40ab",
+    "file": "x__1327598657764356098.html.primary.tar.xz",
+    "member": "primary/x/1327598657764356098.html"
+   },
+   "rel": "x/1327598657764356098.html",
+   "snapshot": {
+    "bytes": 1254417,
+    "sha256": "6b098bef17c71eb84e79cc5677f12343e2655679613ad5024f40bb3358d5ccc3"
+   },
+   "snapshot_url": "https://swccg.com/snapshots/x/1327598657764356098.html",
+   "title": "Star Wars CCG on X: \"#swccg25to25 2\u20e30\u20e30\u20e30\u20e3: Check out listing of Byes-to-Day 2 & Wild Card event results (link @ bottom) here: https://t.co/q42As4Cz2v. Also see the Decipher post-match interview w/ So"
+  },
+  {
+   "chrome_removed": 0,
+   "container": {
+    "artifact_bytes": 666660,
+    "artifact_sha256": "cf50918423281ec2ff28e5756ede6df697fa17912349d593657fc3d04e2944fb",
+    "file": "x__1815421562037657605.html.tar.xz",
+    "member": "x/1815421562037657605.html",
+    "uncompressed_bytes": 1332913
+   },
+   "equivalence": {
+    "article_chars": 1548,
+    "method": "BeautifulSoup body text; scripts/styles/consent overlays and the snapshot banner left out on both sides (#1518 routec/fixup.py)",
+    "primary_article_text_sha256": "109b84d3a4d7ca2a33640ba083d450115c964d91fec2cf2324cb1652bfd6e9a5",
+    "primary_html_sha256": "56a1a1f53b1ee56363092b0a7736c040a5076ac4985e838270650574878afc68",
+    "primary_url": "https://x.com/swccg/status/1815421562037657605",
+    "snapshot_article_text_sha256": "109b84d3a4d7ca2a33640ba083d450115c964d91fec2cf2324cb1652bfd6e9a5",
+    "snapshot_html_sha256": "9d5082912dfbbdf86afd071bc18e73e1c44b9b422f581d6daca1d6137a28a317",
+    "snapshot_url": "https://swccg.com/snapshots/x/1815421562037657605.html"
+   },
+   "fetched_at": "2026-12-07T23:09:11Z",
+   "live": "https://x.com/swccg/status/1815421562037657605",
+   "missing_assets": [],
+   "primary_container": {
+    "artifact_sha256": "0237a4888551f5267b09141cc8992c9e76c69e65ad32fd8ced24841b4131b1bc",
+    "file": "x__1815421562037657605.html.primary.tar.xz",
+    "member": "primary/x/1815421562037657605.html"
+   },
+   "rel": "x/1815421562037657605.html",
+   "snapshot": {
+    "bytes": 1332913,
+    "sha256": "9d5082912dfbbdf86afd071bc18e73e1c44b9b422f581d6daca1d6137a28a317"
+   },
+   "snapshot_url": "https://swccg.com/snapshots/x/1815421562037657605.html",
+   "title": "Star Wars CCG on X: \"Virtual Set 23 is live on #SWCCG GEMP.  Thank you to all our volunteers who make this possible!  Hop on GEMP today to begin building your new decks and exploring the new cards! Ch"
+  },
+  {
+   "chrome_removed": 0,
+   "container": {
+    "artifact_bytes": 963440,
+    "artifact_sha256": "b1a3677857434c2fc7cc9f00649e4bbe44a6bd3ebfc7dc4dcddd7717ef70c20c",
+    "file": "x__1828839249443262568.html.tar.xz",
+    "member": "x/1828839249443262568.html",
+    "uncompressed_bytes": 1725090
+   },
+   "equivalence": {
+    "article_chars": 1594,
+    "method": "BeautifulSoup body text; scripts/styles/consent overlays and the snapshot banner left out on both sides (#1518 routec/fixup.py)",
+    "primary_article_text_sha256": "06fdb7db0352d7f2b342762e57d766b212d35fec1f53aa9db9ebdf64d4e87a46",
+    "primary_html_sha256": "64fc9d5fa2083d016a76031866c72e47bd7860ffee83a8e7915f40652722fdfb",
+    "primary_url": "https://x.com/swccg/status/1828839249443262568",
+    "snapshot_article_text_sha256": "06fdb7db0352d7f2b342762e57d766b212d35fec1f53aa9db9ebdf64d4e87a46",
+    "snapshot_html_sha256": "578b223644c5d90e533e79b99c98a5364cd90dd63e7a233b6c0cc18ec0a7b4b5",
+    "snapshot_url": "https://swccg.com/snapshots/x/1828839249443262568.html"
+   },
+   "fetched_at": "2026-12-07T23:09:34Z",
+   "live": "https://x.com/swccg/status/1828839249443262568",
+   "missing_assets": [],
+   "primary_container": {
+    "artifact_sha256": "fd2868a297df4460bf87616ebe7f2330e77d75f6d2b22917812940bcfbf44d56",
+    "file": "x__1828839249443262568.html.primary.tar.xz",
+    "member": "primary/x/1828839249443262568.html"
+   },
+   "rel": "x/1828839249443262568.html",
+   "snapshot": {
+    "bytes": 1725090,
+    "sha256": "578b223644c5d90e533e79b99c98a5364cd90dd63e7a233b6c0cc18ec0a7b4b5"
+   },
+   "snapshot_url": "https://swccg.com/snapshots/x/1828839249443262568.html",
+   "title": "Star Wars CCG on X: \"#happybirthday to the one and only @slmcrandle, Mara Jade herself.  First featured on Mara Jade, The Emperor's Hand, Mara Jade has been a fixture of Star Wars CCG since Enhanced J"
+  },
+  {
+   "chrome_removed": 0,
+   "container": {
+    "artifact_bytes": 664632,
+    "artifact_sha256": "cf02fec299ee5a713f521244fd8289c64db4b6fb728039d10efcbebf28b3c96b",
+    "file": "x__2109039676313251861.html.tar.xz",
+    "member": "x/2109039676313251861.html",
+    "uncompressed_bytes": 1337608
+   },
+   "equivalence": {
+    "article_chars": 1593,
+    "method": "BeautifulSoup body text; scripts/styles/consent overlays and the snapshot banner left out on both sides (#1518 routec/fixup.py)",
+    "primary_article_text_sha256": "4574574bece2979b2b149abc77196c52d9b7ce01910d167e8a4969f9bf9cbee4",
+    "primary_html_sha256": "6e4abb7eff61b0a1a143f6e148bea25e8031a29b09cf4733c8230592d254f6b9",
+    "primary_url": "https://x.com/swccg/status/2109039676313251861",
+    "snapshot_article_text_sha256": "4574574bece2979b2b149abc77196c52d9b7ce01910d167e8a4969f9bf9cbee4",
+    "snapshot_html_sha256": "727110c0209f22a7933229553fb24bd99f2ded41bedec5d1d334e4731373f97a",
+    "snapshot_url": "https://swccg.com/snapshots/x/2109039676313251861.html"
+   },
+   "fetched_at": "2026-12-07T23:09:57Z",
+   "live": "https://x.com/swccg/status/2109039676313251861",
+   "missing_assets": [],
+   "primary_container": {
+    "artifact_sha256": "3d7fc055afd42c64187c36e1f0dfe50cbb7765c24a3c3d90c21735ed8fb9e8d7",
+    "file": "x__2109039676313251861.html.primary.tar.xz",
+    "member": "primary/x/2109039676313251861.html"
+   },
+   "rel": "x/2109039676313251861.html",
+   "snapshot": {
+    "bytes": 1337608,
+    "sha256": "727110c0209f22a7933229553fb24bd99f2ded41bedec5d1d334e4731373f97a"
+   },
+   "snapshot_url": "https://swccg.com/snapshots/x/2109039676313251861.html",
+   "title": "Star Wars CCG on X: \"\ud83d\ude80 STAR WARS CCG VIRTUAL SET 27 IS HERE! \ud83c\udf0c\n\nNew cards, new possibilities, and more ways to shape your game. Jump in and explore Virtual Set 27!\n\n\ud83d\udd17 Play now: https://t.co/jCi8K6DRk7"
+  }
+ ],
+ "schema": 1,
+ "ticket": 1518
+}
