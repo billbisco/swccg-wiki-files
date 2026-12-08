@@ -1,0 +1,372 @@
+{
+ "method": "Each github.com commit page fetched over HTTPS from Bill's PC VM; HTTP 200 text/html; the page names the exact 40-hex commit OID; SHA-256 and byte count recorded; payload stored unchanged.",
+ "purpose": "Players Committee Holotable commit pages cited for card-version release dates on wiki card pages",
+ "sources": [
+  {
+   "backup_path": "source-evidence/1558/external/7fc941107ded778cba0d0fd667d1a6eb46a4322c73be1d00ed98beab1357ef9a/payload.bin",
+   "bytes": 512322,
+   "content_type": "text/html; charset=utf-8",
+   "existing_wayback_captures_unchecked": [
+    "20261122141651"
+   ],
+   "fetched_at": "2026-12-08T16:23:26.277237+00:00",
+   "oid_occurrences": 161,
+   "route": "B",
+   "sha256": "7fc941107ded778cba0d0fd667d1a6eb46a4322c73be1d00ed98beab1357ef9a",
+   "url": "https://github.com/swccgpc/holotable/commit/04fafe9a4fc2c8a87e045ba98e3a4c685106d50c"
+  },
+  {
+   "backup_path": "source-evidence/1558/external/d3394ca7dfa9e1bc8b6139e828985568958dc97b56aaa94309844669656b189e/payload.bin",
+   "bytes": 326975,
+   "content_type": "text/html; charset=utf-8",
+   "fetched_at": "2026-12-08T16:23:29.078872+00:00",
+   "oid_occurrences": 31,
+   "route": "B",
+   "sha256": "d3394ca7dfa9e1bc8b6139e828985568958dc97b56aaa94309844669656b189e",
+   "url": "https://github.com/swccgpc/holotable/commit/0df3cc9e1c96430bddf6198a21e5e0b634361429"
+  },
+  {
+   "backup_path": "source-evidence/1558/external/533f6dafb6f033146b5aead90528ded657f4f5043f31a40b0d8e03558ea0bfa7/payload.bin",
+   "bytes": 359828,
+   "content_type": "text/html; charset=utf-8",
+   "fetched_at": "2026-12-08T16:23:32.169907+00:00",
+   "oid_occurrences": 36,
+   "route": "B",
+   "sha256": "533f6dafb6f033146b5aead90528ded657f4f5043f31a40b0d8e03558ea0bfa7",
+   "url": "https://github.com/swccgpc/holotable/commit/0f91c9bb73fe33b9c576143ca2fbcfdeffe4b043"
+  },
+  {
+   "backup_path": "source-evidence/1558/external/f0f7081ea9ea5d17622ea6ed25b44a4a0192ffb88b7906356d9bcdd8d5bf703a/payload.bin",
+   "bytes": 766342,
+   "content_type": "text/html; charset=utf-8",
+   "existing_wayback_captures_unchecked": [
+    "20261114024550"
+   ],
+   "fetched_at": "2026-12-08T16:26:03.434941+00:00",
+   "oid_occurrences": 200,
+   "route": "B",
+   "sha256": "f0f7081ea9ea5d17622ea6ed25b44a4a0192ffb88b7906356d9bcdd8d5bf703a",
+   "url": "https://github.com/swccgpc/holotable/commit/13a5f3a50444b0b953aad90805681777b4241fbb"
+  },
+  {
+   "backup_path": "source-evidence/1558/external/9af87b6e42b597ed7d54e5de5aa4c25276997f30812d2c2ed0bc3b68b9f9b2e5/payload.bin",
+   "bytes": 463678,
+   "content_type": "text/html; charset=utf-8",
+   "existing_wayback_captures_unchecked": [
+    "20261122140337"
+   ],
+   "fetched_at": "2026-12-08T16:23:46.110725+00:00",
+   "oid_occurrences": 139,
+   "route": "B",
+   "sha256": "9af87b6e42b597ed7d54e5de5aa4c25276997f30812d2c2ed0bc3b68b9f9b2e5",
+   "url": "https://github.com/swccgpc/holotable/commit/168657ac16eea2f516349595d99cda7cd8f849f3"
+  },
+  {
+   "backup_path": "source-evidence/1558/external/91212999eb351d2b72f9cff02f7ae146ba871ee1f930bf81c8cd70169ff75e91/payload.bin",
+   "bytes": 727758,
+   "content_type": "text/html; charset=utf-8",
+   "fetched_at": "2026-12-08T16:23:53.512052+00:00",
+   "oid_occurrences": 272,
+   "route": "B",
+   "sha256": "91212999eb351d2b72f9cff02f7ae146ba871ee1f930bf81c8cd70169ff75e91",
+   "url": "https://github.com/swccgpc/holotable/commit/1fa635b23d66bed54656874f534e547183562cd7"
+  },
+  {
+   "backup_path": "source-evidence/1558/external/45717fe38679ce15a11bac1f4e56f16b842f07a26d02e3211aec9dd47342466e/payload.bin",
+   "bytes": 553234,
+   "content_type": "text/html; charset=utf-8",
+   "existing_wayback_captures_unchecked": [
+    "20261123184934"
+   ],
+   "fetched_at": "2026-12-08T16:23:59.978406+00:00",
+   "oid_occurrences": 124,
+   "route": "B",
+   "sha256": "45717fe38679ce15a11bac1f4e56f16b842f07a26d02e3211aec9dd47342466e",
+   "url": "https://github.com/swccgpc/holotable/commit/2640d508acff17553640735ee7a15ad93fa78a65"
+  },
+  {
+   "backup_path": "source-evidence/1558/external/5d2f92feeb5a89689d84ca1ac5c6ee4899d7adca7883611ee5a8715fb9f758dc/payload.bin",
+   "bytes": 331694,
+   "content_type": "text/html; charset=utf-8",
+   "fetched_at": "2026-12-08T16:24:03.287040+00:00",
+   "oid_occurrences": 63,
+   "route": "B",
+   "sha256": "5d2f92feeb5a89689d84ca1ac5c6ee4899d7adca7883611ee5a8715fb9f758dc",
+   "url": "https://github.com/swccgpc/holotable/commit/26f4c95070e8e65cf67c23e464b3a1b476792715"
+  },
+  {
+   "backup_path": "source-evidence/1558/external/661f4a6ee985df1ce9672523974e47c6062d5776c7618100bb2deda185503ea0/payload.bin",
+   "bytes": 357730,
+   "content_type": "text/html; charset=utf-8",
+   "fetched_at": "2026-12-08T16:24:06.774205+00:00",
+   "oid_occurrences": 77,
+   "route": "B",
+   "sha256": "661f4a6ee985df1ce9672523974e47c6062d5776c7618100bb2deda185503ea0",
+   "url": "https://github.com/swccgpc/holotable/commit/3b080ba75a82dc9618ba116ba3833be12a8263f0"
+  },
+  {
+   "backup_path": "source-evidence/1558/external/283a020f42299664c711c317077af91fce6ade0002332d07eb5d38a3ca421d53/payload.bin",
+   "bytes": 369896,
+   "content_type": "text/html; charset=utf-8",
+   "fetched_at": "2026-12-08T16:24:10.206990+00:00",
+   "oid_occurrences": 71,
+   "route": "B",
+   "sha256": "283a020f42299664c711c317077af91fce6ade0002332d07eb5d38a3ca421d53",
+   "url": "https://github.com/swccgpc/holotable/commit/3ed4308531b909a81d213db4d364fab8c38685fc"
+  },
+  {
+   "backup_path": "source-evidence/1558/external/9f7dd6026ea29a1b5fd81b183d6611c55ea24d0eb4c234aa480c19762d00e054/payload.bin",
+   "bytes": 654187,
+   "content_type": "text/html; charset=utf-8",
+   "fetched_at": "2026-12-08T16:24:17.996386+00:00",
+   "oid_occurrences": 229,
+   "route": "B",
+   "sha256": "9f7dd6026ea29a1b5fd81b183d6611c55ea24d0eb4c234aa480c19762d00e054",
+   "url": "https://github.com/swccgpc/holotable/commit/44c7bc5c258703260424a3793cd55f0221d672e4"
+  },
+  {
+   "backup_path": "source-evidence/1558/external/3d315d30d40091a37cb30ac2e2a78a3e6659103a28fff82067b0686ea33b40ec/payload.bin",
+   "bytes": 189706,
+   "content_type": "text/html; charset=utf-8",
+   "fetched_at": "2026-12-08T16:24:20.212776+00:00",
+   "oid_occurrences": 22,
+   "route": "B",
+   "sha256": "3d315d30d40091a37cb30ac2e2a78a3e6659103a28fff82067b0686ea33b40ec",
+   "url": "https://github.com/swccgpc/holotable/commit/47350d8e775b9dd64eb179dde59a7da101a65b88"
+  },
+  {
+   "backup_path": "source-evidence/1558/external/6f4a36748f19f11d65b211fdd57bc751fd65bcc30c70381c7b617a9b7bd90df1/payload.bin",
+   "bytes": 604784,
+   "content_type": "text/html; charset=utf-8",
+   "fetched_at": "2026-12-08T16:24:25.859637+00:00",
+   "oid_occurrences": 45,
+   "route": "B",
+   "sha256": "6f4a36748f19f11d65b211fdd57bc751fd65bcc30c70381c7b617a9b7bd90df1",
+   "url": "https://github.com/swccgpc/holotable/commit/4ab16f9b9c15499d865b4a7165ea8ddb0f451253"
+  },
+  {
+   "backup_path": "source-evidence/1558/external/498af182299aab8aa6ea435a09775e02fc102c2efe24c09999c9efd00a497db9/payload.bin",
+   "bytes": 410463,
+   "content_type": "text/html; charset=utf-8",
+   "existing_wayback_captures_unchecked": [
+    "20261114035445"
+   ],
+   "fetched_at": "2026-12-08T16:24:31.724893+00:00",
+   "oid_occurrences": 105,
+   "route": "B",
+   "sha256": "498af182299aab8aa6ea435a09775e02fc102c2efe24c09999c9efd00a497db9",
+   "url": "https://github.com/swccgpc/holotable/commit/555c26d63a81f7c7d60525edd5e8a2f3b1b54bec"
+  },
+  {
+   "backup_path": "source-evidence/1558/external/6d0fabb78ee03b63a78e6b647837ddaff9d368b11498bca7703fc0d3ff80071c/payload.bin",
+   "bytes": 203796,
+   "content_type": "text/html; charset=utf-8",
+   "fetched_at": "2026-12-08T16:24:34.174171+00:00",
+   "oid_occurrences": 25,
+   "route": "B",
+   "sha256": "6d0fabb78ee03b63a78e6b647837ddaff9d368b11498bca7703fc0d3ff80071c",
+   "url": "https://github.com/swccgpc/holotable/commit/63e5fb08dfebc8dbed4c8b28110609f9101a9c24"
+  },
+  {
+   "backup_path": "source-evidence/1558/external/32cd11ded147194edeb0636827aa5035678c47230a637046610bcf73b67aa0c1/payload.bin",
+   "bytes": 479890,
+   "content_type": "text/html; charset=utf-8",
+   "fetched_at": "2026-12-08T16:24:40.524523+00:00",
+   "oid_occurrences": 135,
+   "route": "B",
+   "sha256": "32cd11ded147194edeb0636827aa5035678c47230a637046610bcf73b67aa0c1",
+   "url": "https://github.com/swccgpc/holotable/commit/78c6cd9598091b1f2d1056cf82fa225fceb8e873"
+  },
+  {
+   "backup_path": "source-evidence/1558/external/8c744ab733b0e1c5c6e58f9e009c38548082f3bc2eaed26ce727a6783f29cdc4/payload.bin",
+   "bytes": 293016,
+   "content_type": "text/html; charset=utf-8",
+   "fetched_at": "2026-12-08T16:24:43.673759+00:00",
+   "oid_occurrences": 24,
+   "route": "B",
+   "sha256": "8c744ab733b0e1c5c6e58f9e009c38548082f3bc2eaed26ce727a6783f29cdc4",
+   "url": "https://github.com/swccgpc/holotable/commit/7ef1ee42651a6e5fe45ebaa446a4903e81a5a1f2"
+  },
+  {
+   "backup_path": "source-evidence/1558/external/0cc84bb1e298cdfc857baa6f10bc5091f5a333399326f41bcd97bb139ecf7465/payload.bin",
+   "bytes": 260222,
+   "content_type": "text/html; charset=utf-8",
+   "fetched_at": "2026-12-08T16:24:46.239459+00:00",
+   "oid_occurrences": 36,
+   "route": "B",
+   "sha256": "0cc84bb1e298cdfc857baa6f10bc5091f5a333399326f41bcd97bb139ecf7465",
+   "url": "https://github.com/swccgpc/holotable/commit/8c98fe01d3ac031d5566804ae7b40eb914913525"
+  },
+  {
+   "backup_path": "source-evidence/1558/external/26612eaacf3c4d21d01182bb90d2675e65857ace0da77fa3aca957f5977b8501/payload.bin",
+   "bytes": 350213,
+   "content_type": "text/html; charset=utf-8",
+   "existing_wayback_captures_unchecked": [
+    "20261204100540"
+   ],
+   "fetched_at": "2026-12-08T16:24:50.391653+00:00",
+   "oid_occurrences": 73,
+   "route": "B",
+   "sha256": "26612eaacf3c4d21d01182bb90d2675e65857ace0da77fa3aca957f5977b8501",
+   "url": "https://github.com/swccgpc/holotable/commit/91ca80c51880e683322c125b7a0b6ec807df1ab8"
+  },
+  {
+   "backup_path": "source-evidence/1558/external/7cf62acd73107d36e20629eb973d787ca8a3383a3c0b866de5f75e81c94ebbab/payload.bin",
+   "bytes": 346028,
+   "content_type": "text/html; charset=utf-8",
+   "fetched_at": "2026-12-08T16:24:53.559560+00:00",
+   "oid_occurrences": 71,
+   "route": "B",
+   "sha256": "7cf62acd73107d36e20629eb973d787ca8a3383a3c0b866de5f75e81c94ebbab",
+   "url": "https://github.com/swccgpc/holotable/commit/9463f351d51cbed07db0101f916ace487ff7c2bc"
+  },
+  {
+   "backup_path": "source-evidence/1558/external/85e9fa4ed7b6a69be5b81958ed50bb3b7155c36b23911f48e3647a301d2be4ec/payload.bin",
+   "bytes": 391925,
+   "content_type": "text/html; charset=utf-8",
+   "fetched_at": "2026-12-08T16:24:56.662517+00:00",
+   "oid_occurrences": 40,
+   "route": "B",
+   "sha256": "85e9fa4ed7b6a69be5b81958ed50bb3b7155c36b23911f48e3647a301d2be4ec",
+   "url": "https://github.com/swccgpc/holotable/commit/948e81942506d1b198e0b8eeaa1ea67a66176837"
+  },
+  {
+   "backup_path": "source-evidence/1558/external/0078e5d6dd3032f71cafe51216ac8c6db686d442f15008ad123fe3e1a325e691/payload.bin",
+   "bytes": 531097,
+   "content_type": "text/html; charset=utf-8",
+   "existing_wayback_captures_unchecked": [
+    "20261114014745",
+    "20261208033043"
+   ],
+   "fetched_at": "2026-12-08T16:25:01.208524+00:00",
+   "oid_occurrences": 91,
+   "route": "B",
+   "sha256": "0078e5d6dd3032f71cafe51216ac8c6db686d442f15008ad123fe3e1a325e691",
+   "url": "https://github.com/swccgpc/holotable/commit/a5142dd7418713cff839446994555bb787c156b4"
+  },
+  {
+   "backup_path": "source-evidence/1558/external/bee14f7baa4a7c7a7752573e7eaca2355c285efa2e987682e1b667e9a0e7b507/payload.bin",
+   "bytes": 203449,
+   "content_type": "text/html; charset=utf-8",
+   "fetched_at": "2026-12-08T16:25:03.440331+00:00",
+   "oid_occurrences": 21,
+   "route": "B",
+   "sha256": "bee14f7baa4a7c7a7752573e7eaca2355c285efa2e987682e1b667e9a0e7b507",
+   "url": "https://github.com/swccgpc/holotable/commit/c2afd5e6f748a4940e689154bbd1213f12be82e3"
+  },
+  {
+   "backup_path": "source-evidence/1558/external/7a3398476fcf1af1f228db90e7d15e54a069fdd21297fcaf606a58c97b66be5d/payload.bin",
+   "bytes": 318655,
+   "content_type": "text/html; charset=utf-8",
+   "existing_wayback_captures_unchecked": [
+    "20261122155131"
+   ],
+   "fetched_at": "2026-12-08T16:25:08.336986+00:00",
+   "oid_occurrences": 53,
+   "route": "B",
+   "sha256": "7a3398476fcf1af1f228db90e7d15e54a069fdd21297fcaf606a58c97b66be5d",
+   "url": "https://github.com/swccgpc/holotable/commit/d23ce935c8a9329dd65b5a4809ad78941c55321b"
+  },
+  {
+   "backup_path": "source-evidence/1558/external/12b4120be4170bf51b8ae1f313f06b77b1ef1f7722c79e2a940b2e1b5f3828ed/payload.bin",
+   "bytes": 418778,
+   "content_type": "text/html; charset=utf-8",
+   "fetched_at": "2026-12-08T16:25:12.088812+00:00",
+   "oid_occurrences": 55,
+   "route": "B",
+   "sha256": "12b4120be4170bf51b8ae1f313f06b77b1ef1f7722c79e2a940b2e1b5f3828ed",
+   "url": "https://github.com/swccgpc/holotable/commit/d24ffc32ae83edd646b732a344ac7e822ee55271"
+  },
+  {
+   "backup_path": "source-evidence/1558/external/a86b303ec6937206d32a82e8f07763ffa1dd34d31caed6c5a37b4ca9d4e518fd/payload.bin",
+   "bytes": 375036,
+   "content_type": "text/html; charset=utf-8",
+   "fetched_at": "2026-12-08T16:25:15.775244+00:00",
+   "oid_occurrences": 87,
+   "route": "B",
+   "sha256": "a86b303ec6937206d32a82e8f07763ffa1dd34d31caed6c5a37b4ca9d4e518fd",
+   "url": "https://github.com/swccgpc/holotable/commit/d660492911547170d55af7c4f2a7d4aad605ec2a"
+  },
+  {
+   "backup_path": "source-evidence/1558/external/bf410bfb05a3196c13c7bcce542c7658f9d6a630bb89ed0f90eb452a33f342af/payload.bin",
+   "bytes": 1153243,
+   "content_type": "text/html; charset=utf-8",
+   "existing_wayback_captures_unchecked": [
+    "20261114015650",
+    "20261202153306"
+   ],
+   "fetched_at": "2026-12-08T16:26:08.214237+00:00",
+   "oid_occurrences": 226,
+   "route": "B",
+   "sha256": "bf410bfb05a3196c13c7bcce542c7658f9d6a630bb89ed0f90eb452a33f342af",
+   "url": "https://github.com/swccgpc/holotable/commit/e8445f08fa931119eec2c3f95d5cea095145da26"
+  },
+  {
+   "backup_path": "source-evidence/1558/external/c7189a78b0382d009f9e287283e16d8bbc8674e509162a6f0b95a64c5120833e/payload.bin",
+   "bytes": 742898,
+   "content_type": "text/html; charset=utf-8",
+   "existing_wayback_captures_unchecked": [
+    "20261201105721"
+   ],
+   "fetched_at": "2026-12-08T16:25:33.180664+00:00",
+   "oid_occurrences": 134,
+   "route": "B",
+   "sha256": "c7189a78b0382d009f9e287283e16d8bbc8674e509162a6f0b95a64c5120833e",
+   "url": "https://github.com/swccgpc/holotable/commit/e9980f98a20d3e39594e801ec9cc0d58d1cab545"
+  },
+  {
+   "backup_path": "source-evidence/1558/external/1eacae6163ce2eda63ee2a7a7441e45840f579adec869188f4365fbf5bd379a5/payload.bin",
+   "bytes": 391622,
+   "content_type": "text/html; charset=utf-8",
+   "fetched_at": "2026-12-08T16:25:38.483775+00:00",
+   "oid_occurrences": 95,
+   "route": "B",
+   "sha256": "1eacae6163ce2eda63ee2a7a7441e45840f579adec869188f4365fbf5bd379a5",
+   "url": "https://github.com/swccgpc/holotable/commit/ee4c4cd8bccdd1870eb7593e38093132a51fe2c4"
+  },
+  {
+   "backup_path": "source-evidence/1558/external/d5120f753608bac3986e74a79b89aa8bdf2fd722faa4745027f3dac144ced766/payload.bin",
+   "bytes": 663222,
+   "content_type": "text/html; charset=utf-8",
+   "existing_wayback_captures_unchecked": [
+    "20261114014745"
+   ],
+   "fetched_at": "2026-12-08T16:25:45.095527+00:00",
+   "oid_occurrences": 100,
+   "route": "B",
+   "sha256": "d5120f753608bac3986e74a79b89aa8bdf2fd722faa4745027f3dac144ced766",
+   "url": "https://github.com/swccgpc/holotable/commit/efc26cd8f4f02c4acb5707cb0d67361cc69322ba"
+  },
+  {
+   "backup_path": "source-evidence/1558/external/0e8ad21426b16f8bec27bbf138f9483bbc3917211ae37ec85f962df0d224936b/payload.bin",
+   "bytes": 190625,
+   "content_type": "text/html; charset=utf-8",
+   "fetched_at": "2026-12-08T16:25:47.243161+00:00",
+   "oid_occurrences": 20,
+   "route": "B",
+   "sha256": "0e8ad21426b16f8bec27bbf138f9483bbc3917211ae37ec85f962df0d224936b",
+   "url": "https://github.com/swccgpc/holotable/commit/f6e49e47c77c1c3b5e26b3f7564614e3af8938cf"
+  },
+  {
+   "backup_path": "source-evidence/1558/external/ff1bce21175d4d878884184491b6b7e87581553e1346a69fdf5be869cf07d89b/payload.bin",
+   "bytes": 506735,
+   "content_type": "text/html; charset=utf-8",
+   "fetched_at": "2026-12-08T16:25:53.450929+00:00",
+   "oid_occurrences": 144,
+   "route": "B",
+   "sha256": "ff1bce21175d4d878884184491b6b7e87581553e1346a69fdf5be869cf07d89b",
+   "url": "https://github.com/swccgpc/holotable/commit/fba281da7873c693aa3b08139e44ccee3e2042b6"
+  },
+  {
+   "backup_path": "source-evidence/1558/external/6705e86833f8dd974e7f4bfeba514a4f0091595fc297a2f10bd9b4170fc1b45b/payload.bin",
+   "bytes": 383923,
+   "content_type": "text/html; charset=utf-8",
+   "fetched_at": "2026-12-08T16:26:11.481648+00:00",
+   "oid_occurrences": 43,
+   "route": "B",
+   "sha256": "6705e86833f8dd974e7f4bfeba514a4f0091595fc297a2f10bd9b4170fc1b45b",
+   "url": "https://github.com/swccgpc/holotable/commit/ffcb1fce6685bcc5eab07991cfdfa4d9d070c9c8"
+  }
+ ],
+ "ticket": "swccg-guild/work#1558 (parent #1556, #597)"
+}
