@@ -1,0 +1,165 @@
+{
+ "ticket": 386,
+ "method": "#927 CDP browser-download canary adapted (dl386.py, md5 ac1978a9e2fa48668177abfc46aaaa2b): one owned FlareSolverr session per attachment on gemp, destroyed after use",
+ "fetched_utc": "2026-12-03T02:58Z..03:11Z",
+ "targets": {
+  "22937": {
+   "url": "https://forum.starwarsccg.org/download/file.php?id=22937",
+   "native_bytes": 206751,
+   "native_sha256": "11dd432ab4b0f4465a03a98e70c2955d6309bde9085ddbf4ebb374c36d55159c",
+   "native_sha1": "4916ccefc1152a5c98a3c8e1d2721c445469754c",
+   "cdp": null,
+   "note": "Controller hung after the download finished (killed at timeout); the completed file was copied from the owned session download folder. CDP completion record not retained; the ZIP central directory and every member CRC check pass (zipfile.testzip), so the archive is complete.",
+   "suggestedFilename": "2026 Worlds Lists.zip"
+  },
+  "22938": {
+   "url": "https://forum.starwarsccg.org/download/file.php?id=22938",
+   "native_bytes": 34529,
+   "native_sha256": "7b03935d65036e0298fe25125b901f356027376a4915261da6f19615698c3115",
+   "native_sha1": "477f6fb6d3380bbd871145d3303ff0d44b19dbdd",
+   "cdp": {
+    "HTTP_status": 200,
+    "solver_API_HTTP_status": 500,
+    "bound_completed_native_downloads": 1,
+    "owned_session_destroyed": true,
+    "own_browser_downloads": [
+     {
+      "url": "https://forum.starwarsccg.org/download/file.php?id=22938",
+      "suggestedFilename": "2026 Worlds Lists.7z",
+      "states": [
+       "inProgress",
+       "inProgress",
+       "inProgress",
+       "inProgress",
+       "inProgress",
+       "completed"
+      ],
+      "receivedBytes": 34529,
+      "totalBytes": 34529,
+      "url_matches_exact_target": true,
+      "download_guid_SHA256": "e31e5720c40df2758514f785e0405ed971992629ad31841f096338a617ec3427",
+      "native_bytes": 34529,
+      "native_SHA256": "7b03935d65036e0298fe25125b901f356027376a4915261da6f19615698c3115",
+      "completed_file_matches_received_and_total_bytes": true
+     }
+    ],
+    "observed_target_network_events": [
+     {
+      "event": "Network.requestWillBeSent",
+      "url": "https://forum.starwarsccg.org/download/file.php?id=22938",
+      "redirect_from": null,
+      "redirect_status": null,
+      "request_id_sha256": "07c2a8e85d82dd3e5b966e0a83d58359d262fd6c7d3952bb9b4a9d1e35358c91"
+     },
+     {
+      "event": "Network.requestWillBeSent",
+      "url": "https://forum.starwarsccg.org/download/file.php?id=22938",
+      "redirect_from": "https://forum.starwarsccg.org/download/file.php?id=22938",
+      "redirect_status": 307,
+      "request_id_sha256": "07c2a8e85d82dd3e5b966e0a83d58359d262fd6c7d3952bb9b4a9d1e35358c91"
+     },
+     {
+      "event": "Network.responseReceived",
+      "url": "https://forum.starwarsccg.org/download/file.php?id=22938",
+      "HTTP_status_observed": 403,
+      "mimeType": "text/html",
+      "request_id_sha256": "07c2a8e85d82dd3e5b966e0a83d58359d262fd6c7d3952bb9b4a9d1e35358c91"
+     },
+     {
+      "event": "Network.requestWillBeSent",
+      "url": "https://forum.starwarsccg.org/download/file.php?id=22938",
+      "redirect_from": null,
+      "redirect_status": null,
+      "request_id_sha256": "398a6fbb907d8fa4eb5c2d1e5e76ccb8193f321baf196f03d95527971cbdd4ea"
+     },
+     {
+      "event": "Network.responseReceived",
+      "url": "https://forum.starwarsccg.org/download/file.php?id=22938",
+      "HTTP_status_observed": 200,
+      "mimeType": "application/octet-stream",
+      "request_id_sha256": "398a6fbb907d8fa4eb5c2d1e5e76ccb8193f321baf196f03d95527971cbdd4ea"
+     }
+    ]
+   }
+  },
+  "22944": {
+   "url": "https://forum.starwarsccg.org/download/file.php?id=22944",
+   "native_bytes": 1502,
+   "native_sha256": "53a73b447b0a7159e772ab046e0151befb5ea3c168b31610e4b4ffeb4ffad8a8",
+   "native_sha1": "a9ceef0acd4ca9b9b20523a78e5aaf57a4027582",
+   "cdp": null,
+   "note": "Controller hung after the download finished (killed at timeout); the completed file was copied from the owned session download folder. CDP completion record not retained; the ZIP central directory and every member CRC check pass (zipfile.testzip), so the archive is complete.",
+   "suggestedFilename": "26Worlds Kramer DS IE.zip"
+  },
+  "22947": {
+   "url": "https://forum.starwarsccg.org/download/file.php?id=22947",
+   "native_bytes": 8655,
+   "native_sha256": "0053f06b4e20cb0d83f1498ceb8e004aa11152825d22e6392767ebfc43f46bc0",
+   "native_sha1": "55c899e0836d17f1940117929a1dc905bf7944d2",
+   "cdp": {
+    "HTTP_status": 200,
+    "solver_API_HTTP_status": 500,
+    "bound_completed_native_downloads": 1,
+    "owned_session_destroyed": true,
+    "own_browser_downloads": [
+     {
+      "url": "https://forum.starwarsccg.org/download/file.php?id=22947",
+      "suggestedFilename": "Prem-DS2 Worlds 26 Retro.zip",
+      "states": [
+       "inProgress",
+       "inProgress",
+       "inProgress",
+       "inProgress",
+       "inProgress",
+       "completed"
+      ],
+      "receivedBytes": 8655,
+      "totalBytes": 8655,
+      "url_matches_exact_target": true,
+      "download_guid_SHA256": "d3e69c30237780358972e48ab72e6e4a282daf964138b1bb7d8d75159a9fe263",
+      "native_bytes": 8655,
+      "native_SHA256": "0053f06b4e20cb0d83f1498ceb8e004aa11152825d22e6392767ebfc43f46bc0",
+      "completed_file_matches_received_and_total_bytes": true
+     }
+    ],
+    "observed_target_network_events": [
+     {
+      "event": "Network.requestWillBeSent",
+      "url": "https://forum.starwarsccg.org/download/file.php?id=22947",
+      "redirect_from": null,
+      "redirect_status": null,
+      "request_id_sha256": "585a9528c511c9ea6f97a82bda65ec14999dc952466c5228082608dc7a8bbb80"
+     },
+     {
+      "event": "Network.requestWillBeSent",
+      "url": "https://forum.starwarsccg.org/download/file.php?id=22947",
+      "redirect_from": "https://forum.starwarsccg.org/download/file.php?id=22947",
+      "redirect_status": 307,
+      "request_id_sha256": "585a9528c511c9ea6f97a82bda65ec14999dc952466c5228082608dc7a8bbb80"
+     },
+     {
+      "event": "Network.responseReceived",
+      "url": "https://forum.starwarsccg.org/download/file.php?id=22947",
+      "HTTP_status_observed": 403,
+      "mimeType": "text/html",
+      "request_id_sha256": "585a9528c511c9ea6f97a82bda65ec14999dc952466c5228082608dc7a8bbb80"
+     },
+     {
+      "event": "Network.requestWillBeSent",
+      "url": "https://forum.starwarsccg.org/download/file.php?id=22947",
+      "redirect_from": null,
+      "redirect_status": null,
+      "request_id_sha256": "256c60a0a55aaad32bdd97c9422e2c4901353cc45c99ddeacd3dd221e1a02081"
+     },
+     {
+      "event": "Network.responseReceived",
+      "url": "https://forum.starwarsccg.org/download/file.php?id=22947",
+      "HTTP_status_observed": 200,
+      "mimeType": "application/octet-stream",
+      "request_id_sha256": "256c60a0a55aaad32bdd97c9422e2c4901353cc45c99ddeacd3dd221e1a02081"
+     }
+    ]
+   }
+  }
+ }
+}
