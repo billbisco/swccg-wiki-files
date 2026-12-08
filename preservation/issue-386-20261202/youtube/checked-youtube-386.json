@@ -1,0 +1,37 @@
+{
+ "ticket": 386,
+ "fetched_utc": "2026-12-08T17:23Z",
+ "fetched_from": "Bill's PC VM (anonymous curl, no cookies)",
+ "videos": {
+  "DzQfO6qU9yI": {
+   "url": "https://www.youtube.com/watch?v=DzQfO6qU9yI",
+   "bytes": 1416745,
+   "sha256": "f68974068d84fc43a701b2998c44a00254023049f3eb60dae9fbb4dee030163f",
+   "title": "Star Wars CCG: 2026 WC Finals: 3. J. Desai (Verge/Luke Saga) v. 7. B. Fred (ISB/Diplo)",
+   "channel": "Star Wars CCG",
+   "channelId": "UCwzN9PSUyCvxzbvCRfScS6Q",
+   "uploadDate": "2026-10-27T17:32:29-07:00",
+   "lengthSeconds": "9264",
+   "claims_checked": [
+    "video title as cited",
+    "posted by the Star Wars CCG channel",
+    "upload date (uploadDate) in the watch page"
+   ]
+  },
+  "Seq4FdijEtw": {
+   "url": "https://www.youtube.com/watch?v=Seq4FdijEtw",
+   "bytes": 1398619,
+   "sha256": "73206f3181da8ab65b7bd9d613a87bef2002e0502f7671da655ec4bf7ec2ae16",
+   "title": "Star Wars CCG: 2026 WC Wild Card: C. Wirfs (SYCFA) v. B. Mischke (WYS)",
+   "channel": "Star Wars CCG",
+   "channelId": "UCwzN9PSUyCvxzbvCRfScS6Q",
+   "uploadDate": "2026-10-29T11:02:16-07:00",
+   "lengthSeconds": "3444",
+   "claims_checked": [
+    "video title as cited",
+    "posted by the Star Wars CCG channel",
+    "upload date (uploadDate) in the watch page"
+   ]
+  }
+ }
+}
