@@ -1,0 +1,57 @@
+{
+ "method": "Each github.com blob page fetched over HTTPS from Bill's PC VM; HTTP 200 text/html; the page names the 40-hex commit OID and the file name; SHA-256 and byte count recorded; payload stored unchanged.",
+ "purpose": "Players Committee Holotable blob pages of card-size GIF images cited in card-version lists on wiki card pages",
+ "sources": [
+  {
+   "backup_path": "source-evidence/1562/external/c3e0bc106d9659f2cacac3070e3e09d11b6c2e459482a3c7041dba07ae21b03e/payload.bin",
+   "bytes": 189120,
+   "content_type": "text/html; charset=utf-8",
+   "fetched_at": "2026-12-08T17:03:30.146086+00:00",
+   "oid_occurrences": 42,
+   "route": "B",
+   "sha256": "c3e0bc106d9659f2cacac3070e3e09d11b6c2e459482a3c7041dba07ae21b03e",
+   "url": "https://github.com/swccgpc/holotable/blob/2a8f9899b63a4004e9a54972f99704d4faae3bfc/Images-HT/starwars/Virtual24-Light/large/beilertvalance.gif"
+  },
+  {
+   "backup_path": "source-evidence/1562/external/47e61c39c5a41414c3b64d5a50fa28803ccf5f18abdbf29c69ddb8f90790c0f1/payload.bin",
+   "bytes": 175523,
+   "content_type": "text/html; charset=utf-8",
+   "fetched_at": "2026-12-08T17:03:26.996933+00:00",
+   "oid_occurrences": 42,
+   "route": "B",
+   "sha256": "47e61c39c5a41414c3b64d5a50fa28803ccf5f18abdbf29c69ddb8f90790c0f1",
+   "url": "https://github.com/swccgpc/holotable/blob/5637ac69a300a13ed3aa4df39631e5415498a42e/Images-HT/starwars/Virtual22-Dark/large/aplek.gif"
+  },
+  {
+   "backup_path": "source-evidence/1562/external/031aecba33b7ba31a0585471218bc845434afd4db189016644f7c03b8f3ec588/payload.bin",
+   "bytes": 188682,
+   "content_type": "text/html; charset=utf-8",
+   "fetched_at": "2026-12-08T17:03:20.072921+00:00",
+   "oid_occurrences": 42,
+   "route": "B",
+   "sha256": "031aecba33b7ba31a0585471218bc845434afd4db189016644f7c03b8f3ec588",
+   "url": "https://github.com/swccgpc/holotable/blob/6cae8c9ca0ffa879985fee5c01eca246364add0d/Images-HT/starwars/Virtual22-Dark/large/theshieldwillbedowninmoments_ai.gif"
+  },
+  {
+   "backup_path": "source-evidence/1562/external/366b3933d0f92660c479023b0626f7483b5c6a05cab59c54bf573e472c234ac9/payload.bin",
+   "bytes": 186874,
+   "content_type": "text/html; charset=utf-8",
+   "fetched_at": "2026-12-08T17:03:33.416723+00:00",
+   "oid_occurrences": 42,
+   "route": "B",
+   "sha256": "366b3933d0f92660c479023b0626f7483b5c6a05cab59c54bf573e472c234ac9",
+   "url": "https://github.com/swccgpc/holotable/blob/9510cc455d03740a4e83b7ebae4c1d7feecadf23/Images-HT/starwars/Virtual24-Light/large/acunningwarrior.gif"
+  },
+  {
+   "backup_path": "source-evidence/1562/external/e7a424c84fcab31e777500969fba73c4d577daa4d61c793fae8c301eeedf2225/payload.bin",
+   "bytes": 188773,
+   "content_type": "text/html; charset=utf-8",
+   "fetched_at": "2026-12-08T17:03:23.429323+00:00",
+   "oid_occurrences": 42,
+   "route": "B",
+   "sha256": "e7a424c84fcab31e777500969fba73c4d577daa4d61c793fae8c301eeedf2225",
+   "url": "https://github.com/swccgpc/holotable/blob/a324c4e1f244362a7211644a9d5ec6f816d78ccb/Images-HT/starwars/Virtual23-Dark/large/electrorangefinder.gif"
+  }
+ ],
+ "ticket": "swccg-guild/work#1562 (parent #1556, #597)"
+}
