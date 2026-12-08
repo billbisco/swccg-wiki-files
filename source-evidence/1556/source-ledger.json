@@ -1,0 +1,34 @@
+{
+ "method": "Each commit page fetched live (HTTP 200); SHA-256, byte count recorded; page checked to name swccgpc/holotable and the full commit hash.",
+ "purpose": "GitHub commit pages of the Players Committee Holotable repository cited for card-version Released dates on wiki card pages",
+ "sources": [
+  {
+   "backup_path": "source-evidence/1556/external/604afed5cc1f0e17a5c3edd6a335a81d47dfd4010685a4bc9e83156ff53d5795/payload.bin",
+   "bytes": 377082,
+   "check": "title and full commit hash present",
+   "content_type": "text/html; charset=utf-8",
+   "fetched_at": "2026-12-08T16:28:32.929966+00:00",
+   "sha256": "604afed5cc1f0e17a5c3edd6a335a81d47dfd4010685a4bc9e83156ff53d5795",
+   "url": "https://github.com/swccgpc/holotable/commit/7c6875bd8a1ccc851d821b70ee43fdd7a14c6c44"
+  },
+  {
+   "backup_path": "source-evidence/1556/external/731ccdbd33973932fb5faaaee678705e0249268b336cebacd0e2f4f232411b47/payload.bin",
+   "bytes": 300115,
+   "check": "title and full commit hash present",
+   "content_type": "text/html; charset=utf-8",
+   "fetched_at": "2026-12-08T16:28:36.018575+00:00",
+   "sha256": "731ccdbd33973932fb5faaaee678705e0249268b336cebacd0e2f4f232411b47",
+   "url": "https://github.com/swccgpc/holotable/commit/227b4dbb579b9e17ed975869600c788eab31c062"
+  },
+  {
+   "backup_path": "source-evidence/1556/external/0035ce4dd674d78ad00377dbaee8fd8d9117f1e2c5eac963afe3d6e74011e2ef/payload.bin",
+   "bytes": 374278,
+   "check": "title and full commit hash present",
+   "content_type": "text/html; charset=utf-8",
+   "fetched_at": "2026-12-08T16:28:49.237719+00:00",
+   "sha256": "0035ce4dd674d78ad00377dbaee8fd8d9117f1e2c5eac963afe3d6e74011e2ef",
+   "url": "https://github.com/swccgpc/holotable/commit/076a22983acae39b3fb94c0785c05a8a9445d9b7"
+  }
+ ],
+ "ticket": "swccg-guild/work#1560 (parent #1556, #597)"
+}
