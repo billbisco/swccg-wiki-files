@@ -1,0 +1,18 @@
+{
+ "captured": "2026-12-08T17:54:53Z",
+ "fetched_via": "FlareSolverr 3.5.2 on gemp (request.get, one session); snapshot built with swccg-wiki authoring/make_snapshot.py @f221653106 --flaresolverr",
+ "missing_assets": [
+  "https://www.starwarsccg.org/wp-content/plugins/bb-plugin/img/pixel.png (1x1 spacer)"
+ ],
+ "primary_article_text_sha256": "9d61675f0161e515fa3265ce856b9da61309ab6b52558eaea4719fde67e65ab8",
+ "primary_html_bytes": 92432,
+ "primary_html_sha256": "52c6a397165116c8ecf7b4c006da779c3f8041b4f1650abb2ae7f650a07a5a67",
+ "primary_url": "https://www.starwarsccg.org/2024-12-champions-league-dec-2024-feb-2025/",
+ "render_check": "headless Chromium screenshot (1280x2200) shows full styled page with Finals/Semifinals/Quarterfinals incl. #5 John Veasey; evidence/1564/routec-cl-snapshot-render.png",
+ "snapshot_article_text_sha256": "9d61675f0161e515fa3265ce856b9da61309ab6b52558eaea4719fde67e65ab8",
+ "snapshot_html_bytes": 7124547,
+ "snapshot_html_sha256": "8bb12f3d8d8d280c91303644753c116e8fb3df4a517a01072e3f20cfce2f0838",
+ "snapshot_url": "https://swccg.com/snapshots/pc/2024-12-champions-league-dec-2024-feb-2025.html",
+ "text_method": "body text with script/style/noscript removed, tags stripped, HTML-unescaped, whitespace collapsed; snapshot text equals the yellow banner followed by the exact primary text",
+ "ticket": "swccg-guild/work#1564"
+}

@@ -1,0 +1,77 @@
+{
+ "githubio_redirect_equivalence": {
+  "https://stevetotheizz0.github.io/decktech_archives/15556/": {
+   "bytes_identical": true,
+   "capture": "https://web.archive.org/web/20261027115805/https://www.stephenskilton.com/decktech_archives/15556/",
+   "capture_decoded_sha256": "238dec84b7f1b9a39d20411969655ac0e2f6f2f58a20c01133de1366478d177d",
+   "live_sha256": "238dec84b7f1b9a39d20411969655ac0e2f6f2f58a20c01133de1366478d177d",
+   "redirects_to": "https://www.stephenskilton.com/decktech_archives/15556/",
+   "text_identical": true
+  },
+  "https://stevetotheizz0.github.io/decktech_archives/reports/2000-08-27-centerville-ohio-8-26-00d1164/": {
+   "bytes_identical": true,
+   "capture": "https://web.archive.org/web/20261027210757/https://www.stephenskilton.com/decktech_archives/reports/2000-08-27-centerville-ohio-8-26-00d1164/",
+   "capture_decoded_sha256": "681d75615951cce1d969495b0f060b7ddc3244880c41777dcd45be77f952e0b4",
+   "live_sha256": "681d75615951cce1d969495b0f060b7ddc3244880c41777dcd45be77f952e0b4",
+   "redirects_to": "https://www.stephenskilton.com/decktech_archives/reports/2000-08-27-centerville-ohio-8-26-00d1164/",
+   "text_identical": true
+  },
+  "https://stevetotheizz0.github.io/decktech_archives/reports/2001-04-23-mansfield-oh-4-21-01-out-of-nowhered2145/": {
+   "bytes_identical": true,
+   "capture": "https://web.archive.org/web/20261027214517/https://www.stephenskilton.com/decktech_archives/reports/2001-04-23-mansfield-oh-4-21-01-out-of-nowhered2145/",
+   "capture_decoded_sha256": "f47cdf2e9c278ec17817abfae4570eee6acf58317883a6d1c7f23750579a02df",
+   "live_sha256": "f47cdf2e9c278ec17817abfae4570eee6acf58317883a6d1c7f23750579a02df",
+   "redirects_to": "https://www.stephenskilton.com/decktech_archives/reports/2001-04-23-mansfield-oh-4-21-01-out-of-nowhered2145/",
+   "text_identical": true
+  },
+  "https://stevetotheizz0.github.io/decktech_archives/reports/2001-07-20-origins-2001-7-6-01d2670/": {
+   "bytes": 32842,
+   "bytes_identical": true,
+   "capture": "https://web.archive.org/web/20261025143407/https://www.stephenskilton.com/decktech_archives/reports/2001-07-20-origins-2001-7-6-01d2670/",
+   "live_sha256": "61f427f98afd42c4971d80408126c2c6e6257933838ba789ab8fb5ed6d33a3ad",
+   "redirects_to": "https://www.stephenskilton.com/decktech_archives/reports/2001-07-20-origins-2001-7-6-01d2670/"
+  },
+  "https://stevetotheizz0.github.io/decktech_archives/reports/2001-08-25-cincinnati-oh-8-25-01d2891/": {
+   "bytes_identical": true,
+   "capture": "https://web.archive.org/web/20261027220216/https://www.stephenskilton.com/decktech_archives/reports/2001-08-25-cincinnati-oh-8-25-01d2891/",
+   "capture_decoded_sha256": "6ba2bb92340caa5940724d08f591a689281204b9f58a0c11467f25294258da71",
+   "live_sha256": "6ba2bb92340caa5940724d08f591a689281204b9f58a0c11467f25294258da71",
+   "redirects_to": "https://www.stephenskilton.com/decktech_archives/reports/2001-08-25-cincinnati-oh-8-25-01d2891/",
+   "text_identical": true
+  },
+  "https://stevetotheizz0.github.io/decktech_archives/reports/2001-09-15-cincinnati-oh-9-15-01-i-like-eggsd2964/": {
+   "bytes_identical": true,
+   "capture": "https://web.archive.org/web/20261027220356/https://www.stephenskilton.com/decktech_archives/reports/2001-09-15-cincinnati-oh-9-15-01-i-like-eggsd2964/",
+   "capture_decoded_sha256": "d03f79f65078570c92229604ff4b390218ebe7ed02317e3b5b50ec7e9d7eaf17",
+   "live_sha256": "d03f79f65078570c92229604ff4b390218ebe7ed02317e3b5b50ec7e9d7eaf17",
+   "redirects_to": "https://www.stephenskilton.com/decktech_archives/reports/2001-09-15-cincinnati-oh-9-15-01-i-like-eggsd2964/",
+   "text_identical": true
+  },
+  "https://stevetotheizz0.github.io/decktech_archives/reports/2001-11-27-veez-at-freedomcon-11-15-17-2001d3124/": {
+   "bytes": 50196,
+   "live_sha256": "b739087a736c815661b04abc46f259042d953b996c4bacf855323f72a5009efe",
+   "redirects_to": "https://www.stephenskilton.com/decktech_archives/reports/2001-11-27-veez-at-freedomcon-11-15-17-2001d3124/"
+  }
+ },
+ "method": "Fetched live with HTTP 200; exact response bytes stored; the stevetotheizz0.github.io URLs cited beside them answer 301 to these exact stephenskilton.com URLs",
+ "purpose": "Cited DeckTech archive reports on John Veasey with no usable Wayback capture (route B)",
+ "sources": [
+  {
+   "backup_path": "source-evidence/1564/external/c4f805744f2eeec930c4c2cd6c00d326f663025b3e2661de1d36e9098a232791/payload.bin",
+   "bytes": 28659,
+   "fetched_at": "2026-12-08T17:56:18.819354+00:00",
+   "sha256": "c4f805744f2eeec930c4c2cd6c00d326f663025b3e2661de1d36e9098a232791",
+   "title": "cincinatti-ohio-6-30-01 - SWCCG Decktech Archives",
+   "url": "https://www.stephenskilton.com/decktech_archives/reports/2001-07-01-cincinatti-ohio-6-30-01d2560/"
+  },
+  {
+   "backup_path": "source-evidence/1564/external/b739087a736c815661b04abc46f259042d953b996c4bacf855323f72a5009efe/payload.bin",
+   "bytes": 50196,
+   "fetched_at": "2026-12-08T17:57:05.760921+00:00",
+   "sha256": "b739087a736c815661b04abc46f259042d953b996c4bacf855323f72a5009efe",
+   "title": "veez-at-freedomcon-11-15-17-2001 - SWCCG Decktech Archives",
+   "url": "https://www.stephenskilton.com/decktech_archives/reports/2001-11-27-veez-at-freedomcon-11-15-17-2001d3124/"
+  }
+ ],
+ "ticket": "swccg-guild/work#1564"
+}
