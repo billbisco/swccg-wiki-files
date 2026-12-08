@@ -1,0 +1,18 @@
+{
+ "captured": "2026-12-08T19:00:12Z",
+ "cited_on": "wiki 2016 Worlds Day 2 Justin Carulli DS Imperial Entanglements (complete decklist; page 2 of the printout missing from the PDF)",
+ "fetched_via": "FlareSolverr 3.5.2 on gemp (request.get, no named session); snapshot built with swccg-wiki authoring/make_snapshot.py --flaresolverr",
+ "missing_assets": [
+  "https://www.starwarsccg.org/wp-content/plugins/bb-plugin/img/pixel.png (1x1 spacer)"
+ ],
+ "primary_article_text_sha256": "aa33b696181e8304821b597d6462819ac7197c7542400ab0bee57e7faf154fc0",
+ "primary_html_bytes": 89944,
+ "primary_html_sha256": "b83e218581760e716c1d744dcfabc943c3c5e72e56ad39b7474383c0143657dd",
+ "primary_url": "https://www.starwarsccg.org/2016-worlds-day-2-ds-justin-carulli/",
+ "snapshot_article_text_sha256": "aa33b696181e8304821b597d6462819ac7197c7542400ab0bee57e7faf154fc0",
+ "snapshot_html_bytes": 7121362,
+ "snapshot_html_sha256": "61d93a7f6c2874e815dbc12b557fa5ec30d4a471aa0bdd71b7dfab24aa93adfc",
+ "snapshot_url": "https://swccg.com/snapshots/pc/2016-worlds-day-2-ds-justin-carulli.html",
+ "text_method": "body text with script/style/noscript removed, tags stripped, HTML-unescaped, whitespace collapsed; snapshot text equals the yellow banner followed by the exact primary text",
+ "ticket": "swccg-guild/work#1491"
+}
