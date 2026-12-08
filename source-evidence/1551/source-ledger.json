@@ -1,0 +1,36 @@
+{
+ "authorization": "Bill: every cited URL gets a Wayback Preserved copy; preservation registration always approved (2026-11-24, archiving.md).",
+ "created_at": "2026-12-08T13:44:34.578006+00:00",
+ "objects": [
+  {
+   "bytes": 408358,
+   "check": "HTTP 200 text/html fetched 2026-12-08T13:44:34.578006+00:00 from Bill's PC VM; page names the exact commit OID a20089eb511703e34b5edc1dc9628fbd9a267c2b (8 occurrences) and its title; cited on wiki card-version pages for the PC image upload date (#1551).",
+   "path": "source-evidence/1551/external/196020882056ba1c2c82ee1c1195059811c8acf66ec5ad1420d8d12b4b78756e/payload.bin",
+   "sha256": "196020882056ba1c2c82ee1c1195059811c8acf66ec5ad1420d8d12b4b78756e",
+   "url": "https://github.com/swccgpc/holotable/commit/a20089eb511703e34b5edc1dc9628fbd9a267c2b"
+  },
+  {
+   "bytes": 397973,
+   "check": "HTTP 200 text/html fetched 2026-12-08T13:44:34.578006+00:00 from Bill's PC VM; page names the exact commit OID a75a24b55e5f97960ae23af599fb5f767e24e80c (8 occurrences) and its title; cited on wiki card-version pages for the PC image upload date (#1551).",
+   "path": "source-evidence/1551/external/cf2c2940a95fe91a865d8ca759114053c1df037332eed5dc8205362353e62796/payload.bin",
+   "sha256": "cf2c2940a95fe91a865d8ca759114053c1df037332eed5dc8205362353e62796",
+   "url": "https://github.com/swccgpc/holotable/commit/a75a24b55e5f97960ae23af599fb5f767e24e80c"
+  },
+  {
+   "bytes": 671902,
+   "check": "HTTP 200 text/html fetched 2026-12-08T13:44:34.578006+00:00 from Bill's PC VM; page names the exact commit OID e26d0f17caf92a539eec936d4c615319fce9f423 (8 occurrences) and its title; cited on wiki card-version pages for the PC image upload date (#1551).",
+   "path": "source-evidence/1551/external/c6958b4c7a516e467232a69d43db130c7211278d39fb3657f5598409ddd4c4b9/payload.bin",
+   "sha256": "c6958b4c7a516e467232a69d43db130c7211278d39fb3657f5598409ddd4c4b9",
+   "url": "https://github.com/swccgpc/holotable/commit/e26d0f17caf92a539eec936d4c615319fce9f423"
+  },
+  {
+   "bytes": 231137,
+   "check": "HTTP 200 text/html fetched 2026-12-08T13:44:34.578006+00:00 from Bill's PC VM; page names the exact commit OID f09fcb4d921310e5f32352311625dc886b93c74a (8 occurrences) and its title; cited on wiki card-version pages for the PC image upload date (#1551).",
+   "path": "source-evidence/1551/external/2f34b65f842aae97c2b87adea7c6d024d439faca488c4963f39fb3e3efa2cd30/payload.bin",
+   "sha256": "2f34b65f842aae97c2b87adea7c6d024d439faca488c4963f39fb3e3efa2cd30",
+   "url": "https://github.com/swccgpc/holotable/commit/f09fcb4d921310e5f32352311625dc886b93c74a"
+  }
+ ],
+ "schema_version": 1,
+ "ticket": "https://github.com/swccg-guild/work/issues/1551"
+}
