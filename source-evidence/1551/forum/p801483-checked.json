@@ -1,0 +1,17 @@
+{
+ "article_text_method": "concatenated whitespace-normalised text of every phpBB div.content post body",
+ "cited_post": "p801483 (Lukes Bionic Hand, 11 April 2013, \"Re: Current Rulings/Errata\"), page 1 of t=36574 Current Rulings Archive August 2012 - December 2015; present in snapshot",
+ "missing_assets": "15 (user avatars, one smiley, one dead imgur image, filedownload arrow); post text complete",
+ "offline_render_check": "headless Chrome (scripts off, network off) shows banner, prosilver styles and posts",
+ "posts": 20,
+ "primary_article_text_sha256": "c53365458be28e1171092df271114585b9c70edeea80a96427b8f9909ccbecfd",
+ "primary_backup_path": "source-evidence/1551/forum/p801483-primary.html",
+ "primary_html_sha256": "f718362e10b760a4fce2ce15e05040ddbacc6c5b2641a691c60917ddb3685bbf",
+ "primary_url": "https://forum.starwarsccg.org/viewtopic.php?p=801483",
+ "route": "C (archiving.md): FlareSolverr on gemp, authoring/make_snapshot.py --flaresolverr; sid= removed",
+ "snapshot_article_text_sha256": "c53365458be28e1171092df271114585b9c70edeea80a96427b8f9909ccbecfd",
+ "snapshot_backup_path": "source-evidence/1551/forum/p801483.html",
+ "snapshot_html_sha256": "5860dada9dd4df422a08f8d2a999fd14eaa72889a3db13ecd68c3eb0490401d9",
+ "snapshot_url": "https://swccg.com/snapshots/forum/p801483.html",
+ "ticket": "https://github.com/swccg-guild/work/issues/1551"
+}
