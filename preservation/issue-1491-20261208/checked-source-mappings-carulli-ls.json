@@ -1,0 +1,18 @@
+{
+ "captured": "2026-12-08T18:59:57Z",
+ "cited_on": "wiki 2016 Worlds Day 2 Justin Carulli LS Quiet Mining Colony (complete decklist; page 2 of the printout missing from the PDF)",
+ "fetched_via": "FlareSolverr 3.5.2 on gemp (request.get, no named session); snapshot built with swccg-wiki authoring/make_snapshot.py --flaresolverr",
+ "missing_assets": [
+  "https://www.starwarsccg.org/wp-content/plugins/bb-plugin/img/pixel.png (1x1 spacer)"
+ ],
+ "primary_article_text_sha256": "4dbfae8e78f7466925e6f96b2b801e1c3dc1724a26bb75f34dab794c478676fc",
+ "primary_html_bytes": 89941,
+ "primary_html_sha256": "55101d695123087674951e6d418be809d8af48d95930a7cfc2406ee5c42a80f8",
+ "primary_url": "https://www.starwarsccg.org/2016-worlds-day-2-ls-justin-carulli/",
+ "snapshot_article_text_sha256": "4dbfae8e78f7466925e6f96b2b801e1c3dc1724a26bb75f34dab794c478676fc",
+ "snapshot_html_bytes": 7121362,
+ "snapshot_html_sha256": "3d22347f11d765e8979ba9ce28ca52adeb94c484caeea84dec3b97b7692478b8",
+ "snapshot_url": "https://swccg.com/snapshots/pc/2016-worlds-day-2-ls-justin-carulli.html",
+ "text_method": "body text with script/style/noscript removed, tags stripped, HTML-unescaped, whitespace collapsed; snapshot text equals the yellow banner followed by the exact primary text",
+ "ticket": "swccg-guild/work#1491"
+}
