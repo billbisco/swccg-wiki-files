@@ -2,7 +2,7 @@
  "ticket": "swccg-guild/work#1367",
  "parent_epic": "swccg-guild/work#139",
  "unit": "U3",
- "wiki_originals_count": 3,
+ "wiki_originals_count": 19,
  "wiki_originals": [
   {
    "title": "File:2024 North American Continental Championship Top 8.jpg",
@@ -30,6 +30,150 @@
    "sha256": "e1a057b281bd056b7351d59adafe584b8ec35f558adaba365326dee2d1ff539b",
    "sha1": "159d70b9413ed0d184178baf9fa9a4d9dde3f6c5",
    "repo_path": "preservation/issue-1367/wiki-originals/Community_card_Peter_Jeeps_Jacobson_Euro_Worlds_II.png"
+  },
+  {
+   "title": "File:2023 U.S. National Championship How to win at SWCCG flyer.jpg",
+   "url": "https://swccg.com/wiki/images/6/60/2023_U.S._National_Championship_How_to_win_at_SWCCG_flyer.jpg",
+   "timestamp": "2026-12-10T01:13:26Z",
+   "bytes": 762543,
+   "sha256": "d66bd7dd9ad3a3ea2a6c6a5bdb187be5dd77e3af371a2ecc857346bbf6aa3731",
+   "sha1": "ab148e01c805198da4756880543e3e75119356b5",
+   "repo_path": "preservation/issue-1367/wiki-originals/2023_U.S._National_Championship_How_to_win_at_SWCCG_flyer.jpg"
+  },
+  {
+   "title": "File:2023 U.S. National Championship streaming room.jpg",
+   "url": "https://swccg.com/wiki/images/6/6e/2023_U.S._National_Championship_streaming_room.jpg",
+   "timestamp": "2026-12-10T01:13:31Z",
+   "bytes": 1301194,
+   "sha256": "6d5b79953abb0bec63e467a40e1f63cd161e963abc848ddeaab7f0d1e4f106e1",
+   "sha1": "014df9c6fc221d830990b9e7cf6b971fa84c8d75",
+   "repo_path": "preservation/issue-1367/wiki-originals/2023_U.S._National_Championship_streaming_room.jpg"
+  },
+  {
+   "title": "File:2023 U.S. National Championship players at a round table.jpg",
+   "url": "https://swccg.com/wiki/images/3/3e/2023_U.S._National_Championship_players_at_a_round_table.jpg",
+   "timestamp": "2026-12-10T01:13:37Z",
+   "bytes": 428147,
+   "sha256": "d88c2302dc0ae0227dee7425f48936ba2134a940afcb568d79c582a8288528be",
+   "sha1": "1f17818a910ffc374729f3d66463d845f4324146",
+   "repo_path": "preservation/issue-1367/wiki-originals/2023_U.S._National_Championship_players_at_a_round_table.jpg"
+  },
+  {
+   "title": "File:2025 U.S. National Championship prizes.jpg",
+   "url": "https://swccg.com/wiki/images/9/90/2025_U.S._National_Championship_prizes.jpg",
+   "timestamp": "2026-12-10T01:13:42Z",
+   "bytes": 1467899,
+   "sha256": "d2bdf7cdac7ef421ad8a960e4bc20bca494643c7604383d28e024c58bf299774",
+   "sha1": "51cc1746655e8316dfe7335ccbff256915c318e7",
+   "repo_path": "preservation/issue-1367/wiki-originals/2025_U.S._National_Championship_prizes.jpg"
+  },
+  {
+   "title": "File:2025 U.S. National Championship late-night game 22 August.jpg",
+   "url": "https://swccg.com/wiki/images/3/39/2025_U.S._National_Championship_late-night_game_22_August.jpg",
+   "timestamp": "2026-12-10T01:13:46Z",
+   "bytes": 639108,
+   "sha256": "d46ed58c4071ac46119805a34e222ac140113dc7687c1825f21d945be9c1d06b",
+   "sha1": "727ebbf60cb5c54edf4ffc51fe3b49dc4f21cfe3",
+   "repo_path": "preservation/issue-1367/wiki-originals/2025_U.S._National_Championship_late-night_game_22_August.jpg"
+  },
+  {
+   "title": "File:2025 U.S. National Championship sports watching and pack ripping tables.jpg",
+   "url": "https://swccg.com/wiki/images/6/68/2025_U.S._National_Championship_sports_watching_and_pack_ripping_tables.jpg",
+   "timestamp": "2026-12-10T01:13:51Z",
+   "bytes": 1030733,
+   "sha256": "71c7ac17fa3bdb911975c3082e8f0ac5d9abb013cb89891cff3d37fc9d1bed51",
+   "sha1": "b362fc61357c00e03968370e98fd3522c67ea047",
+   "repo_path": "preservation/issue-1367/wiki-originals/2025_U.S._National_Championship_sports_watching_and_pack_ripping_tables.jpg"
+  },
+  {
+   "title": "File:2025 U.S. National Championship hall 23 August 1.jpg",
+   "url": "https://swccg.com/wiki/images/7/7a/2025_U.S._National_Championship_hall_23_August_1.jpg",
+   "timestamp": "2026-12-10T01:13:55Z",
+   "bytes": 471910,
+   "sha256": "fcb6dbc8773759a9a8633cc247f19124218aaad5e12ebf3c90fd277f8edf96d0",
+   "sha1": "686b65fd788b6f27799f5efc28efda26ace80503",
+   "repo_path": "preservation/issue-1367/wiki-originals/2025_U.S._National_Championship_hall_23_August_1.jpg"
+  },
+  {
+   "title": "File:2025 U.S. National Championship hall 23 August 2.jpg",
+   "url": "https://swccg.com/wiki/images/5/5d/2025_U.S._National_Championship_hall_23_August_2.jpg",
+   "timestamp": "2026-12-10T01:14:00Z",
+   "bytes": 443801,
+   "sha256": "2f9959e3ce9a69cb555cd2d840c75166ea4728906a8ae1d9d8bd590865c0694e",
+   "sha1": "02974a27f5111866914826d367fad16220ab5cc1",
+   "repo_path": "preservation/issue-1367/wiki-originals/2025_U.S._National_Championship_hall_23_August_2.jpg"
+  },
+  {
+   "title": "File:2025 U.S. National Championship hall 23 August 3.jpg",
+   "url": "https://swccg.com/wiki/images/6/67/2025_U.S._National_Championship_hall_23_August_3.jpg",
+   "timestamp": "2026-12-10T01:14:05Z",
+   "bytes": 444866,
+   "sha256": "64b742e5333d703559afa00f8f759554bfd684f3fceae91b5e154408ee1a3551",
+   "sha1": "5f457f17df298ca4aa1c43372d6076b9eb1e76f7",
+   "repo_path": "preservation/issue-1367/wiki-originals/2025_U.S._National_Championship_hall_23_August_3.jpg"
+  },
+  {
+   "title": "File:2025 U.S. National Championship hall 23 August 4.jpg",
+   "url": "https://swccg.com/wiki/images/b/bb/2025_U.S._National_Championship_hall_23_August_4.jpg",
+   "timestamp": "2026-12-10T01:14:09Z",
+   "bytes": 474354,
+   "sha256": "5ed3a2f0008666f34d4494550508d84567be5d06b9ded2240c1d50fd7122f3ca",
+   "sha1": "ee79af92d4ae40d04ade9f56baa5484e5c5d623f",
+   "repo_path": "preservation/issue-1367/wiki-originals/2025_U.S._National_Championship_hall_23_August_4.jpg"
+  },
+  {
+   "title": "File:2025 U.S. National Championship hall 23 August 5.jpg",
+   "url": "https://swccg.com/wiki/images/1/1e/2025_U.S._National_Championship_hall_23_August_5.jpg",
+   "timestamp": "2026-12-10T01:14:14Z",
+   "bytes": 492922,
+   "sha256": "c8197b64c9d2479a187241131be14c61f3e9a631ac1c646a9fa0dcf676b26114",
+   "sha1": "9af35c1004b5de2a15b9baf0c1580d6e82e9086c",
+   "repo_path": "preservation/issue-1367/wiki-originals/2025_U.S._National_Championship_hall_23_August_5.jpg"
+  },
+  {
+   "title": "File:2025 U.S. National Championship hall 23 August 6.jpg",
+   "url": "https://swccg.com/wiki/images/4/45/2025_U.S._National_Championship_hall_23_August_6.jpg",
+   "timestamp": "2026-12-10T01:14:19Z",
+   "bytes": 572095,
+   "sha256": "427a76643881cc73fb4866c657eaa65b3eb6d60cb4a06b6490a5f3e5cb150720",
+   "sha1": "fcce1fc7ae39822432151321d317c82f11045726",
+   "repo_path": "preservation/issue-1367/wiki-originals/2025_U.S._National_Championship_hall_23_August_6.jpg"
+  },
+  {
+   "title": "File:2025 U.S. National Championship hall 23 August 7.jpg",
+   "url": "https://swccg.com/wiki/images/2/2c/2025_U.S._National_Championship_hall_23_August_7.jpg",
+   "timestamp": "2026-12-10T01:14:23Z",
+   "bytes": 517105,
+   "sha256": "75c6e7bdf000ed3994054b39d4d3ec414a8adc3b8f32cd0fe35eddcc3a5854f7",
+   "sha1": "8a9cfc48168dc5999136f1ef8ef9061230d94ff2",
+   "repo_path": "preservation/issue-1367/wiki-originals/2025_U.S._National_Championship_hall_23_August_7.jpg"
+  },
+  {
+   "title": "File:2025 U.S. National Championship hall 23 August 8.jpg",
+   "url": "https://swccg.com/wiki/images/f/ff/2025_U.S._National_Championship_hall_23_August_8.jpg",
+   "timestamp": "2026-12-10T01:14:28Z",
+   "bytes": 461502,
+   "sha256": "eeb1f6dfd2807ddcbf35c9a3d0bff4021aced2a42542d355ed2c501f866be2fa",
+   "sha1": "a18336a00acce8060a0a532d57588100c6d9e483",
+   "repo_path": "preservation/issue-1367/wiki-originals/2025_U.S._National_Championship_hall_23_August_8.jpg"
+  },
+  {
+   "title": "File:2026 U.S. National Championship three players toasting.jpg",
+   "url": "https://swccg.com/wiki/images/a/a9/2026_U.S._National_Championship_three_players_toasting.jpg",
+   "timestamp": "2026-12-10T01:14:43Z",
+   "bytes": 7968125,
+   "sha256": "d4dc831193903cbe6f32a43da5477dcac7c4ed827303aeb8f5ce7d01a67c2edf",
+   "sha1": "911ff0639dffd27c61bc623742acf533a375a56d",
+   "repo_path": "preservation/issue-1367/wiki-originals/2026_U.S._National_Championship_three_players_toasting.jpg"
+  },
+  {
+   "title": "File:2026 U.S. National Championship Friday Warm-Up.jpg",
+   "url": "https://swccg.com/wiki/images/6/65/2026_U.S._National_Championship_Friday_Warm-Up.jpg",
+   "timestamp": "2026-12-10T01:14:48Z",
+   "bytes": 839740,
+   "sha256": "b457b53f96139708fecbdf7abe14a66e93e3536c9d3175a936451ed75e81acdf",
+   "sha1": "e99599aff1cb7a4ac519ce5b1554d2b4bd68179d",
+   "repo_path": "preservation/issue-1367/wiki-originals/2026_U.S._National_Championship_Friday_Warm-Up.jpg"
   }
  ]
 }
