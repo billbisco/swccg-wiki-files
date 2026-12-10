@@ -175,5 +175,267 @@
    "sha1": "e99599aff1cb7a4ac519ce5b1554d2b4bd68179d",
    "repo_path": "preservation/issue-1367/wiki-originals/2026_U.S._National_Championship_Friday_Warm-Up.jpg"
   }
- ]
+ ],
+ "slack_unscaled": [
+  {
+   "filename": "F04265PR4L9_20220909_202958.jpg",
+   "bytes": 483294,
+   "sha256": "3401a1da22f133e12b61251d6ebdf8adef560a0ebe74bd0a9e7bbcbaff627f80",
+   "sha1": "49c87b7a30cea06f74b10dd21bd10f27c180e589",
+   "repo_path": "preservation/issue-1367/slack-unscaled/F04265PR4L9_20220909_202958.jpg"
+  },
+  {
+   "filename": "F05RGTX5MP0_20230910_114846.jpg",
+   "bytes": 435678,
+   "sha256": "ba7b5cdf6d279b5dcf4f0682d08ee4952d30b9dbd80947d4b45d024ba9899314",
+   "sha1": "7ed0ca224bde62bfdfd681191aea0e8ab9d7b91f",
+   "repo_path": "preservation/issue-1367/slack-unscaled/F05RGTX5MP0_20230910_114846.jpg"
+  },
+  {
+   "filename": "F05RP1W8RS6_img_4033.jpg",
+   "bytes": 1491155,
+   "sha256": "8daf40a5942c17a13afa76aa0d12b2a99694a93ff795db05db0d69e085724dcf",
+   "sha1": "75b4ba0fd68825cdd07d2967712f16d40fbaabf6",
+   "repo_path": "preservation/issue-1367/slack-unscaled/F05RP1W8RS6_img_4033.jpg"
+  },
+  {
+   "filename": "F07G131E887_1000006364.jpg",
+   "bytes": 440336,
+   "sha256": "ec508d5f21b3dc678506efebfbc86ceebddab7cadbeb4298aa1f9b34d4c84fc8",
+   "sha1": "56ee385108e78ffab285c4b7a92d4ee8f5ed4e40",
+   "repo_path": "preservation/issue-1367/slack-unscaled/F07G131E887_1000006364.jpg"
+  },
+  {
+   "filename": "F07G56GT8P8_img_6670.jpg",
+   "bytes": 978735,
+   "sha256": "1e9289eaf5d0b30e6d50475b795534cd6708ab461946b0aaf0ce925521d5de1e",
+   "sha1": "405971d4863106f3805557d415b2ca053912ccf0",
+   "repo_path": "preservation/issue-1367/slack-unscaled/F07G56GT8P8_img_6670.jpg"
+  },
+  {
+   "filename": "F07G5RC207R_img_4797.png",
+   "bytes": 6661131,
+   "sha256": "ec467b2ed5a08af46c1f173df30db5f4fd6994fcb659c2348661f1a0bedf5200",
+   "sha1": "7929977de0f9f891a8f11847762deeb077b2f828",
+   "repo_path": "preservation/issue-1367/slack-unscaled/F07G5RC207R_img_4797.png"
+  },
+  {
+   "filename": "F07G5RESS8P_img_4819.jpg",
+   "bytes": 1148802,
+   "sha256": "62749ce2693462c18cb850c8f53cb6bad63d22fbad4a9dbd24e3aa25d734412d",
+   "sha1": "5b4d5b0408244f1f560178705d35ce5b35872f5a",
+   "repo_path": "preservation/issue-1367/slack-unscaled/F07G5RESS8P_img_4819.jpg"
+  },
+  {
+   "filename": "F07G90K8ZRU_1000006363.jpg",
+   "bytes": 493333,
+   "sha256": "808c2478e86b06b10e54605f730ade50ecccfed806acefd7493e1be356aa39b9",
+   "sha1": "2e3faf4d783a9d62ebce454ea4068febef80e7bc",
+   "repo_path": "preservation/issue-1367/slack-unscaled/F07G90K8ZRU_1000006363.jpg"
+  },
+  {
+   "filename": "F07GDNYQC94_img_4826.jpg",
+   "bytes": 865877,
+   "sha256": "53faa9d3b48f186d81077c694ecd486ac2fe6683796b5672a372ec498ecaf31d",
+   "sha1": "05e7b1b800735b6db11fcaf9f741634520fa277e",
+   "repo_path": "preservation/issue-1367/slack-unscaled/F07GDNYQC94_img_4826.jpg"
+  },
+  {
+   "filename": "F07GE6ZSAVA_20240809_161743.jpg",
+   "bytes": 496497,
+   "sha256": "088b24328494cb239c454d9d5b4624305c09984eb5a10a7e0f8d6620a4eb4648",
+   "sha1": "bbb1037df83c03aa4060fa8f8b3d23b3ee6d0f89",
+   "repo_path": "preservation/issue-1367/slack-unscaled/F07GE6ZSAVA_20240809_161743.jpg"
+  },
+  {
+   "filename": "F07GFH4KC4T_1000006372.jpg",
+   "bytes": 689826,
+   "sha256": "fef9bab2623e6ba5c0ed54c607be70f4ce2056427cd9bd1250637dbba5f8ff7a",
+   "sha1": "8592e6a844edfaee8dd303995e74aee697f2389e",
+   "repo_path": "preservation/issue-1367/slack-unscaled/F07GFH4KC4T_1000006372.jpg"
+  },
+  {
+   "filename": "F07GFK2H4KU_1000006362.jpg",
+   "bytes": 489921,
+   "sha256": "91a36b94f9de05cfce6aeb58337e15cb6469db73fa08f12446ed02388f0fc488",
+   "sha1": "3bf5cfb86624b27a3308d6fbb0a06db1bb0b0b8b",
+   "repo_path": "preservation/issue-1367/slack-unscaled/F07GFK2H4KU_1000006362.jpg"
+  },
+  {
+   "filename": "F07GHFFL54M_img_4823.jpg",
+   "bytes": 1104070,
+   "sha256": "650e07c8e0b06caac47cc43284586810af7aa3a8bb46df04ece90893d6f398b5",
+   "sha1": "77550ecec3029dbaf9294c0f187bd86a767c48d7",
+   "repo_path": "preservation/issue-1367/slack-unscaled/F07GHFFL54M_img_4823.jpg"
+  },
+  {
+   "filename": "F07GHFH1DQD_img_4842.jpg",
+   "bytes": 1239032,
+   "sha256": "8f06d9adaf3c7fe9de906f52aa8e0d727916ef018dc97531bb6f0bc6f4db0d36",
+   "sha1": "1ad8c4d0f24337aa008b6f6ac60be9b98f5b8ad6",
+   "repo_path": "preservation/issue-1367/slack-unscaled/F07GHFH1DQD_img_4842.jpg"
+  },
+  {
+   "filename": "F07GJ59VCH2_1000006374.jpg",
+   "bytes": 474145,
+   "sha256": "d936483824b1a11a7ad4ceea4c35b09ecb76af2834e76db16c40ea164d7721d5",
+   "sha1": "46b5cfc224188da25349f3628ea45b8a992f38bf",
+   "repo_path": "preservation/issue-1367/slack-unscaled/F07GJ59VCH2_1000006374.jpg"
+  },
+  {
+   "filename": "F07GNSG9YUC_img_4807.jpg",
+   "bytes": 769874,
+   "sha256": "2595e2e4d4bc4f491f383697db828ba474f204a9eb8e85f2409ae34eb9ed1b4f",
+   "sha1": "a599d88f0869fa945ba85ae375e7a67d21c7e8d0",
+   "repo_path": "preservation/issue-1367/slack-unscaled/F07GNSG9YUC_img_4807.jpg"
+  },
+  {
+   "filename": "F07GNSGAE9J_img_4809.jpg",
+   "bytes": 889826,
+   "sha256": "d23099d01e7eaa05f511600fd65b38320caac59225007f0f174e92c4bf3a5a9a",
+   "sha1": "3498c22f92158103226d64be704d5e116ce76ea1",
+   "repo_path": "preservation/issue-1367/slack-unscaled/F07GNSGAE9J_img_4809.jpg"
+  },
+  {
+   "filename": "F07GNSLG1QC_img_4840.jpg",
+   "bytes": 1385111,
+   "sha256": "fe6ed817f410af01b1742b7bd5a23fe1bce14ce720ef69a7b33c38af615aed1a",
+   "sha1": "ecf78edd3003a7d0eb858b5f9b600bdf1e7173fb",
+   "repo_path": "preservation/issue-1367/slack-unscaled/F07GNSLG1QC_img_4840.jpg"
+  },
+  {
+   "filename": "F07GNSLG8SY_img_4841.jpg",
+   "bytes": 1453240,
+   "sha256": "78505e6ba8b1612a38b2bfd7d06c56344df3b03bfb147fb481ec9fab1e7ffb11",
+   "sha1": "9fb67e2f7db080253934e3c9317014adc5bd218c",
+   "repo_path": "preservation/issue-1367/slack-unscaled/F07GNSLG8SY_img_4841.jpg"
+  },
+  {
+   "filename": "F07GPD0QRHV_img_1193.jpg",
+   "bytes": 2150385,
+   "sha256": "12ec62821268b2586cde13d8653ee045f120e66972813405f207696b021ae408",
+   "sha1": "4da2d1bc4a9f28d1699523be50d3bbfc45341686",
+   "repo_path": "preservation/issue-1367/slack-unscaled/F07GPD0QRHV_img_1193.jpg"
+  },
+  {
+   "filename": "F07GS99P72M_img_6728.jpg",
+   "bytes": 1733439,
+   "sha256": "e2627823d4630216cf91b0233976cbace9f1c8a30003a29fa808e7bd9d70707a",
+   "sha1": "48ae81467a1aced0eb45dfa522e59a138c2cf69f",
+   "repo_path": "preservation/issue-1367/slack-unscaled/F07GS99P72M_img_6728.jpg"
+  },
+  {
+   "filename": "F07GXA2NGCE_img_1171.jpg",
+   "bytes": 2260903,
+   "sha256": "2cf5fb8c8c609b8dd2c1f3b62e4a5c5c0356bb3a64815cca29328a09bfdeaa77",
+   "sha1": "cea6ef6dbaa17bf1335aa7f9a3d6fcb7f6a5e0f6",
+   "repo_path": "preservation/issue-1367/slack-unscaled/F07GXA2NGCE_img_1171.jpg"
+  },
+  {
+   "filename": "F07GXAA7L0N_img_1197.jpg",
+   "bytes": 2593902,
+   "sha256": "5b6f51c660bc441672e04f41300465ce1c4aab74edf601002ca0628aaa1a35f4",
+   "sha1": "e15b019a04886ad5d11069f63d8e07d443bc14e5",
+   "repo_path": "preservation/issue-1367/slack-unscaled/F07GXAA7L0N_img_1197.jpg"
+  },
+  {
+   "filename": "F07GZ2AJFPB_img_4811.jpg",
+   "bytes": 854885,
+   "sha256": "c4c1cb7ae5d9bd09c8954f29838d257ab0272eaa54aece50ad048535e181db0a",
+   "sha1": "4925d858e041c4aa05ba0f0f23f4c34f36113ff1",
+   "repo_path": "preservation/issue-1367/slack-unscaled/F07GZ2AJFPB_img_4811.jpg"
+  },
+  {
+   "filename": "F07GZ2DD9Q9_img_4824.jpg",
+   "bytes": 849803,
+   "sha256": "625520bc371ffbe4de947fb1108097193f78958309370832269c615724ffe038",
+   "sha1": "99f58762f43a585622c989dac2996e8ecab41aa5",
+   "repo_path": "preservation/issue-1367/slack-unscaled/F07GZ2DD9Q9_img_4824.jpg"
+  },
+  {
+   "filename": "F07H12WED61_img_1199.jpg",
+   "bytes": 2154220,
+   "sha256": "2bd7cd87c98a7b76f171ddb5553a512b7f4c8e64f355d7723d5336015ae8342c",
+   "sha1": "26116a2a40d84e14fec506c0eb1dbebb88ab88ac",
+   "repo_path": "preservation/issue-1367/slack-unscaled/F07H12WED61_img_1199.jpg"
+  },
+  {
+   "filename": "F07H3RPRB8B_img_1172.jpg",
+   "bytes": 2269405,
+   "sha256": "699e4f96ef0494ca4a2ab6be9207b13d8d87aa4228ae932529567a40ab5aff10",
+   "sha1": "dfa97ed46676b7bad4420aa9dab0cb7f64ed28ff",
+   "repo_path": "preservation/issue-1367/slack-unscaled/F07H3RPRB8B_img_1172.jpg"
+  },
+  {
+   "filename": "F07H3RX1GJF_img_1195.jpg",
+   "bytes": 1970932,
+   "sha256": "67ee9b020fbd556ca2e7018ea9f6f5615ce6544b5df675242bb572516fe3c8fc",
+   "sha1": "420ecb97ce4b7a3920123690b54b1edb1f95fd7d",
+   "repo_path": "preservation/issue-1367/slack-unscaled/F07H3RX1GJF_img_1195.jpg"
+  },
+  {
+   "filename": "F07H3RX4RM1_img_1196.jpg",
+   "bytes": 2578494,
+   "sha256": "baec57c132272e3b955509692915652a3346d57e3850ed25d8482f7b7425750e",
+   "sha1": "e769ef6b75bcc728931e8f864700301aa5e08d20",
+   "repo_path": "preservation/issue-1367/slack-unscaled/F07H3RX4RM1_img_1196.jpg"
+  },
+  {
+   "filename": "F07HSNNEQ9E_img_1167.jpg",
+   "bytes": 2474944,
+   "sha256": "a362f04409c9d6d67f7cee979d848d911e934962a799537eac872a8cbb5fb6b3",
+   "sha1": "7d5be1848d493ce480c3bc452f2b2a66d01913b8",
+   "repo_path": "preservation/issue-1367/slack-unscaled/F07HSNNEQ9E_img_1167.jpg"
+  },
+  {
+   "filename": "F07HSNNJ4KA_img_1170.jpg",
+   "bytes": 2663523,
+   "sha256": "69e014a4a06cf3a64e86e710bac326091dfac2a4f6aec5ff96cc62e3911a4375",
+   "sha1": "7ccd1f71af3fb96e01e60a421be009d989eebed8",
+   "repo_path": "preservation/issue-1367/slack-unscaled/F07HSNNJ4KA_img_1170.jpg"
+  },
+  {
+   "filename": "F09BN7WU5PX_img_5876.jpg",
+   "bytes": 2099589,
+   "sha256": "5e7d2ae137eadd1d0b5e80506598429cdfc8b708abe5477ecb0e9f5aff1624b3",
+   "sha1": "58aa16047ad27b879382af8980a8c22923b63b48",
+   "repo_path": "preservation/issue-1367/slack-unscaled/F09BN7WU5PX_img_5876.jpg"
+  },
+  {
+   "filename": "F0BM6CTEERH_img_9304.jpg",
+   "bytes": 3032771,
+   "sha256": "54e14fded40c43e9104fcd58d024e6fad1e59e7c3e1509bb1a0ae6b50e28ed9b",
+   "sha1": "6ded4535dde349a0d7f53256901f71ef654c76f3",
+   "repo_path": "preservation/issue-1367/slack-unscaled/F0BM6CTEERH_img_9304.jpg"
+  },
+  {
+   "filename": "F0BMBSP3NLT_img_6875.jpg",
+   "bytes": 5679932,
+   "sha256": "fe5ca57b632258f821206e0efceb6072367f43809301814fe18d9fa378e1bb79",
+   "sha1": "00b2fb7f8087715a484ea0f26e8b1cdbfb9e2a40",
+   "repo_path": "preservation/issue-1367/slack-unscaled/F0BMBSP3NLT_img_6875.jpg"
+  },
+  {
+   "filename": "F0BMG52A53Q_img_6874.jpg",
+   "bytes": 5944902,
+   "sha256": "0cd0c146fd60e785fedd30f6308f6098799e54cbd560d8b267b53ee3eae1b352",
+   "sha1": "037f677bd134a96b77d14623b5d9ffd9731aea81",
+   "repo_path": "preservation/issue-1367/slack-unscaled/F0BMG52A53Q_img_6874.jpg"
+  },
+  {
+   "filename": "F07H6E65NCU_img_1185.jpg",
+   "bytes": 1090520,
+   "sha256": "0d0eae76b20c9e96e7be97c8e1df801411c83329aa7bb57615f1b783670281fd",
+   "sha1": "ab05c16488c4d66bc825cc720218934cd6f46d26",
+   "repo_path": "preservation/issue-1367/slack-unscaled/F07H6E65NCU_img_1185.jpg"
+  },
+  {
+   "filename": "F0BNP1Q9D50_img_9310.jpg",
+   "bytes": 716550,
+   "sha256": "747dcfda656362dc355c705c6894fb04eabbb863526354aad2a37556306cb80e",
+   "sha1": "1e8ade3e50bc005b2da277bd62f170c002bcc0fe",
+   "repo_path": "preservation/issue-1367/slack-unscaled/F0BNP1Q9D50_img_9310.jpg"
+  }
+ ],
+ "slack_unscaled_count": 37
 }
