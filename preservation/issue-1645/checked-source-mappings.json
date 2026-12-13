@@ -1,0 +1,17 @@
+{
+ "ticket": "swccg-guild/work#1645",
+ "method": "authoring/make_snapshot.py through FlareSolverr on gemp (route C); post text compared with bs4 (div.post/div.content); session ids removed from attachment URLs; poster avatar inlined from its 2021-11-09 Wayback capture. Not inlined (Cloudflare-blocked, as in earlier forum snapshots): site logo, small theme icons, and the 4.4 KiB image.png attachment id=22963.",
+ "snapshots": [
+  {
+   "topic": "t86941",
+   "primary_url": "https://forum.starwarsccg.org/viewtopic.php?t=86941",
+   "snapshot_url": "https://swccg.com/snapshots/forum/t86941.html",
+   "path": "preservation/issue-1645/t86941.html",
+   "primary_html_sha256": "e4cadecc7c3494b15718b589f5cbc63795e8659acc3f0089830035cb07820f3f",
+   "snapshot_html_sha256": "aae365056c19ec0bfb75f5a671a13b57b9d6e7788fbd17b1fcd0656aec214c7a",
+   "article_text_sha256": "5399a41a2cc005bb6b344a2a1884609de6d64a2388b975f02ea1707399dfe9f5",
+   "posts": 2,
+   "bytes": 2831929
+  }
+ ]
+}
