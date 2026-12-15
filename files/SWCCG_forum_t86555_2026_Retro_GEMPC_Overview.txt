@@ -10,7 +10,7 @@ Details:
 3. Match Play: Players will play 2 games against their opponent, 1 Dark Side and 1 Light Side with the highest net differential advancing forward. Tiebreaker is least number of cards in lost piles
 4. Bracket Placement: Seeded ( A group of experienced players will rank (seed) players based on their relative strength and brackets will be filled based on this method
 5. Bracket Type: Double Elimination
-4. Locked Decks: Players will have to submit their 2 decks their Dark Side and their Light Side by the registration deadline to decklists@starwarsccg.org and they must use those 2 decks throughout the entire tournament (The tournament director may on a case by case basis allow early fixing of obviously deficient decks (ex. a Set Your Course For Alderaan deck with Commence Primary Ignition but no Superlaser or a Hidden Base Deck without a Hidden Base)
+4. Locked Decks: Players will have to submit their 2 decks their Dark Side and their Light Side by the registration deadline to and they must use those 2 decks throughout the entire tournament (The tournament director may on a case by case basis allow early fixing of obviously deficient decks (ex. a Set Your Course For Alderaan deck with Commence Primary Ignition but no Superlaser or a Hidden Base Deck without a Hidden Base)
 5. Cost of Entry: $0 - We want to make it easy for people to participate and play.
 6. ROCS Seeding: The winner of the 2026 Retro GEMPC is automatically seeded as a player in the 2026 ROCS (Retro Online Championship Series)
 7. Prizes
@@ -32,12 +32,12 @@ Register using this Google Form:  https://forms.gle/tbMyTwjVdqz7DMsB6
 Registration End Date:  June 12, 2026 at 11:59 PM Pacific Standard Time / June 13, 2026 at 7:59 AM UTC
 Locked Decks Submission Date: June 12, 2026 at 11:59 PM Pacific Standard Time / June 13, 2026 at 7:59 AM UTC
 Notes on Submitting Decks
-1. Decklists must be submitted to decklists@starwarsccg.org in GEMP-importable format (.txt) and Decklist format.
+1. Decklists must be submitted to in GEMP-importable format (.txt) and Decklist format.
 2. Create your Dark and Light Side decks in GEMP's Deck Builder function (play.starwarsccg.org; Deck Builder link is in the middle left on the lobby screen).
 3. Save your two decks using the "Save deck" and "Rename deck" buttons in the top left.
 4. Once you're done making your legal decks (remember your Hidden Base systems in the "Cards outside of deck" area), click the Decklist button in the top left.   Click the "Export Deck" button in your Decklist window. This is downloaded to whatever your browser's default download folder is. We'll come back to this in a moment.
 5. Then, click the Decklist button in your Decklist window - a new tab should open with a formatted list.
-6. Now, compose an e-mail to decklists@starwarsccg.org. Include in the e-mail subject "[First Name] [Last Name] [Gemp username]'s 2026 Retro GEMPC Decks".
+6. Now, compose an e-mail to. Include in the e-mail subject "[First Name] [Last Name] [Gemp username]'s 2026 Retro GEMPC Decks".
 7. Copy and paste all the contents *for both your Light and Dark decks* from the tabs in Step 3) above into the body of the e-mail.
 8. Attach your downloaded decks (from Step 4) to the e-mail
 9. Send!
