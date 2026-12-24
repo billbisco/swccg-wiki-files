@@ -1,0 +1,12 @@
+{
+ "bytes": 423231,
+ "checked": "Fetched the public full-size original; MediaWiki SHA-1 and size match; scan of Aaron Nelson DS sheet, page 46 of File:2012 US Nationals Day 1.pdf (checked by eye in the #1545 final pass)",
+ "checked_at": "2026-12-24T18:05:59.427943+00:00",
+ "file": "File:2012 US Nationals Day 1 Aaron Nelson DS.png",
+ "mime": "image/png",
+ "original_version_url": "https://swccg.com/wiki/images/0/0e/2012_US_Nationals_Day_1_Aaron_Nelson_DS.png",
+ "sha1": "6a66829c932e1505dc7001b73c47dd3142ec18e8",
+ "sha256": "38d1d47b8c482b4a3dedc519d4d986eb29d120cc059104769e8faa2b82606e04",
+ "ticket": "https://github.com/swccg-guild/work/issues/1545",
+ "upload_timestamp": "2026-12-24T17:37:41Z"
+}
