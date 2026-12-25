@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <!-- Imperial Decree (V) (Virtual Set 0, Original) played: GEMP has no card with its text; 200_108 (Imperial Decree) stands in; 1220_38 (Imperial Decree, Legacy) has the same text -->
     <card blueprintId="109_12" horizontal="false" title="This Deal Is Getting Worse All The Time"/>
     <card blueprintId="9_92" horizontal="false" title="Battle Deployment"/>
     <card blueprintId="9_96" horizontal="false" title="We're In Attack Position Now"/>
@@ -33,18 +32,15 @@
     <card blueprintId="13_91" horizontal="false" title="They Must Never Again Leave This City"/>
     <card blueprintId="13_91" horizontal="false" title="They Must Never Again Leave This City"/>
     <card blueprintId="12_144" horizontal="false" title="You Cannot Hide Forever &amp; Mobilization Points"/>
-    <card blueprintId="12_131" horizontal="false" title="Do They Have A Code Clearance?"/>
-    <card blueprintId="601_1" horizontal="false" title="Knowledge And Defense"/>
+    <card blueprintId="200_110" horizontal="false" title="Knowledge And Defense"/>
     <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
     <card blueprintId="200_116" horizontal="false" title="Close Call"/>
     <card blueprintId="200_116" horizontal="false" title="Close Call"/>
-    <card blueprintId="601_80" horizontal="false" title="Force Push"/>
-    <card blueprintId="601_80" horizontal="false" title="Force Push"/>
+    <card blueprintId="200_120" horizontal="false" title="Force Push"/>
+    <card blueprintId="200_120" horizontal="false" title="Force Push"/>
     <card blueprintId="9_137" horizontal="false" title="Imperial Command"/>
     <card blueprintId="9_137" horizontal="false" title="Imperial Command"/>
     <card blueprintId="200_124" horizontal="false" title="Sneak Attack"/>
-    <card blueprintId="12_148" horizontal="false" title="Imperial Artillery"/>
-    <card blueprintId="12_148" horizontal="false" title="Imperial Artillery"/>
     <card blueprintId="7_270" horizontal="true" title="Cloud City: Downtown Plaza"/>
     <card blueprintId="5_164" horizontal="false" title="Bespin"/>
     <card blueprintId="5_169" horizontal="true" title="Cloud City: East Platform (Docking Bay)"/>
@@ -61,19 +57,22 @@
     <card blueprintId="14_121" horizontal="false" title="Armored Attack Tank"/>
     <card blueprintId="14_126" horizontal="false" title="AAT Laser Cannon"/>
     <card blueprintId="14_126" horizontal="false" title="AAT Laser Cannon"/>
-    <cardOutsideDeck blueprintId="702_200093" horizontal="false" title="A Useless Gesture"/>
-    <cardOutsideDeck blueprintId="13_51" horizontal="false" title="A Useless Gesture"/>
+    <card blueprintId="12_148" horizontal="false" title="Imperial Artillery"/>
+    <card blueprintId="12_148" horizontal="false" title="Imperial Artillery"/>
+    <cardOutsideDeck blueprintId="13_66" horizontal="false" title="Do They Have A Code Clearance?"/>
+    <cardOutsideDeck blueprintId="1261_20" horizontal="false" title="A Useless Gesture"/>
+    <cardOutsideDeck blueprintId="1261_20" horizontal="false" title="A Useless Gesture"/>
     <cardOutsideDeck blueprintId="13_52" horizontal="false" title="Allegations Of Corruption"/>
     <cardOutsideDeck blueprintId="13_54" horizontal="false" title="Battle Order"/>
-    <cardOutsideDeck blueprintId="13_61" horizontal="false" title="Come Here You Big Coward"/>
-    <cardOutsideDeck blueprintId="702_200094" horizontal="false" title="Death Star Sentry"/>
-    <cardOutsideDeck blueprintId="200_95o" horizontal="false" title="Fanfare"/>
-    <cardOutsideDeck blueprintId="702_200096o" horizontal="false" title="Firepower"/>
-    <cardOutsideDeck blueprintId="702_200097" horizontal="false" title="I Find Your Lack Of Faith Disturbing"/>
-    <cardOutsideDeck blueprintId="702_200098o" horizontal="false" title="Imperial Detention"/>
+    <cardOutsideDeck blueprintId="225_3" horizontal="false" title="Come Here You Big Coward"/>
+    <cardOutsideDeck blueprintId="1200_17" horizontal="false" title="Death Star Sentry"/>
+    <cardOutsideDeck blueprintId="1200_5" horizontal="false" title="Fanfare"/>
+    <cardOutsideDeck blueprintId="1200_1" horizontal="false" title="Firepower"/>
+    <cardOutsideDeck blueprintId="1200_2" horizontal="false" title="I Find Your Lack Of Faith Disturbing"/>
+    <cardOutsideDeck blueprintId="1200_3" horizontal="false" title="Imperial Detention"/>
     <cardOutsideDeck blueprintId="13_84" horizontal="false" title="Resistance"/>
     <cardOutsideDeck blueprintId="13_90" horizontal="false" title="There Is No Try"/>
-    <cardOutsideDeck blueprintId="200_99o" horizontal="false" title="Vote Of No Confidence"/>
-    <cardOutsideDeck blueprintId="13_96" horizontal="false" title="We'll Let Fate-a Decide, Huh?"/>
-    <cardOutsideDeck blueprintId="200_100o" horizontal="false" title="You Cannot Hide Forever"/>
+    <cardOutsideDeck blueprintId="200_99" horizontal="false" title="Vote Of No Confidence"/>
+    <cardOutsideDeck blueprintId="1261_30" horizontal="false" title="We'll Let Fate-a Decide, Huh?"/>
+    <cardOutsideDeck blueprintId="1261_27" horizontal="false" title="You Cannot Hide Forever"/>
 </deck>

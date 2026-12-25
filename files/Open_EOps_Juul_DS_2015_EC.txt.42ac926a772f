@@ -16,15 +16,15 @@
     <card blueprintId="7_175" horizontal="false" title="Darth Vader, Dark Lord Of The Sith"/>
     <card blueprintId="9_112" horizontal="false" title="Lieutenant Hebsly"/>
     <card blueprintId="1_173" horizontal="false" title="DS-61-2"/>
-    <card blueprintId="13_87" horizontal="false" title="Stormtrooper Garrison"/>
     <card blueprintId="9_122" horizontal="false" title="Desperate Counter"/>
+    <card blueprintId="4_125" horizontal="false" title="Knowledge And Defense"/>
     <card blueprintId="8_126" horizontal="false" title="Imperial Arrest Order"/>
     <card blueprintId="200_108" horizontal="false" title="Imperial Decree"/>
-    <card blueprintId="701_201030" horizontal="false" title="Imperial Domination"/>
+    <card blueprintId="3_106" horizontal="false" title="Imperial Domination"/>
     <card blueprintId="7_229" horizontal="false" title="First Strike"/>
     <card blueprintId="200_105" horizontal="false" title="Combat Response"/>
     <card blueprintId="4_127" horizontal="false" title="Lost In Space"/>
-    <card blueprintId="601_1" horizontal="false" title="Knowledge And Defense"/>
+    <card blueprintId="13_87" horizontal="false" title="Stormtrooper Garrison"/>
     <card blueprintId="9_135" horizontal="false" title="That Thing's Operational"/>
     <card blueprintId="9_138" horizontal="false" title="Operational As Planned"/>
     <card blueprintId="1_249" horizontal="false" title="Imperial Barrier"/>
@@ -43,8 +43,8 @@
     <card blueprintId="8_166" horizontal="true" title="Endor: Landing Platform (Docking Bay)"/>
     <card blueprintId="9_145" horizontal="true" title="Death Star II: Docking Bay"/>
     <card blueprintId="14_111" horizontal="true" title="Blockade Flagship: Docking Bay"/>
-    <card blueprintId="9_144o" horizontal="false" title="Death Star II: Coolant Shaft"/>
-    <card blueprintId="9_143o" horizontal="false" title="Death Star II: Capacitors"/>
+    <card blueprintId="9_144" horizontal="false" title="Death Star II: Coolant Shaft"/>
+    <card blueprintId="9_143" horizontal="false" title="Death Star II: Capacitors"/>
     <card blueprintId="9_146" horizontal="false" title="Death Star II: Reactor Core"/>
     <card blueprintId="200_136" horizontal="false" title="Onyx 2"/>
     <card blueprintId="200_128" horizontal="false" title="Black 5"/>
@@ -52,27 +52,27 @@
     <card blueprintId="9_170" horizontal="false" title="Scythe 3"/>
     <card blueprintId="9_169" horizontal="false" title="Scythe 1"/>
     <card blueprintId="200_127" horizontal="false" title="Black 2"/>
-    <card blueprintId="2_151o" horizontal="false" title="Black 4"/>
+    <card blueprintId="2_151" horizontal="false" title="Black 4"/>
     <card blueprintId="106_13" horizontal="false" title="Dreadnaught-Class Heavy Cruiser"/>
     <card blueprintId="13_56" horizontal="false" title="Blizzard 4"/>
     <card blueprintId="110_11" horizontal="false" title="Mara Jade's Lightsaber"/>
+    <card blueprintId="9_178" horizontal="false" title="Darth Vader's Lightsaber"/>
     <card blueprintId="9_182" horizontal="false" title="Superlaser Mark II"/>
     <card blueprintId="9_181" horizontal="false" title="SFS L-s7.2 TIE Cannon"/>
     <card blueprintId="9_181" horizontal="false" title="SFS L-s7.2 TIE Cannon"/>
-    <card blueprintId="1_324" horizontal="false" title="Vader's Lightsaber"/>
     <cardOutsideDeck blueprintId="13_81" horizontal="false" title="Oppressive Enforcement"/>
     <cardOutsideDeck blueprintId="13_52" horizontal="false" title="Allegations Of Corruption"/>
-    <cardOutsideDeck blueprintId="702_200096o" horizontal="false" title="Firepower"/>
+    <cardOutsideDeck blueprintId="1200_1" horizontal="false" title="Firepower"/>
     <cardOutsideDeck blueprintId="13_84" horizontal="false" title="Resistance"/>
     <cardOutsideDeck blueprintId="13_86" horizontal="false" title="Secret Plans"/>
-    <cardOutsideDeck blueprintId="13_66" horizontal="false" title="Do They Have A Code Clearance?"/>
+    <cardOutsideDeck blueprintId="1261_26" horizontal="false" title="Do They Have A Code Clearance?"/>
     <cardOutsideDeck blueprintId="13_54" horizontal="false" title="Battle Order"/>
-    <cardOutsideDeck blueprintId="13_61" horizontal="false" title="Come Here You Big Coward"/>
-    <cardOutsideDeck blueprintId="702_200094" horizontal="false" title="Death Star Sentry"/>
+    <cardOutsideDeck blueprintId="225_3" horizontal="false" title="Come Here You Big Coward"/>
+    <cardOutsideDeck blueprintId="1200_17" horizontal="false" title="Death Star Sentry"/>
     <cardOutsideDeck blueprintId="13_90" horizontal="false" title="There Is No Try"/>
-    <cardOutsideDeck blueprintId="200_99o" horizontal="false" title="Vote Of No Confidence"/>
-    <cardOutsideDeck blueprintId="13_68" horizontal="false" title="Fanfare"/>
-    <cardOutsideDeck blueprintId="13_51" horizontal="false" title="A Useless Gesture"/>
-    <cardOutsideDeck blueprintId="702_200098o" horizontal="false" title="Imperial Detention"/>
-    <cardOutsideDeck blueprintId="702_200097" horizontal="false" title="I Find Your Lack Of Faith Disturbing"/>
+    <cardOutsideDeck blueprintId="200_99" horizontal="false" title="Vote Of No Confidence"/>
+    <cardOutsideDeck blueprintId="1200_5" horizontal="false" title="Fanfare"/>
+    <cardOutsideDeck blueprintId="1261_20" horizontal="false" title="A Useless Gesture"/>
+    <cardOutsideDeck blueprintId="1200_3" horizontal="false" title="Imperial Detention"/>
+    <cardOutsideDeck blueprintId="1200_2" horizontal="false" title="I Find Your Lack Of Faith Disturbing"/>
 </deck>

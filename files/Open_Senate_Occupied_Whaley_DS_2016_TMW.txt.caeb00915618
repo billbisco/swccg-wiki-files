@@ -40,8 +40,8 @@
     <card blueprintId="12_137" horizontal="false" title="Motion Supported"/>
     <card blueprintId="12_142" horizontal="false" title="This Is Outrageous!"/>
     <card blueprintId="7_229" horizontal="false" title="First Strike"/>
-    <card blueprintId="702_203030o" horizontal="false" title="Drop!"/>
-    <card blueprintId="601_1" horizontal="false" title="Knowledge And Defense"/>
+    <card blueprintId="200_110" horizontal="false" title="Knowledge And Defense"/>
+    <card blueprintId="1108_32" horizontal="false" title="Drop!"/>
     <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
     <card blueprintId="1_249" horizontal="false" title="Imperial Barrier"/>
     <card blueprintId="1_249" horizontal="false" title="Imperial Barrier"/>
@@ -61,18 +61,18 @@
     <card blueprintId="110_12" horizontal="false" title="Zuckuss In Mist Hunter"/>
     <card blueprintId="4_167" horizontal="false" title="Executor"/>
     <cardOutsideDeck blueprintId="13_52" horizontal="false" title="Allegations Of Corruption"/>
-    <cardOutsideDeck blueprintId="13_66" horizontal="false" title="Do They Have A Code Clearance?"/>
+    <cardOutsideDeck blueprintId="1261_26" horizontal="false" title="Do They Have A Code Clearance?"/>
     <cardOutsideDeck blueprintId="13_54" horizontal="false" title="Battle Order"/>
-    <cardOutsideDeck blueprintId="702_200096o" horizontal="false" title="Firepower"/>
+    <cardOutsideDeck blueprintId="1200_1" horizontal="false" title="Firepower"/>
     <cardOutsideDeck blueprintId="13_86" horizontal="false" title="Secret Plans"/>
     <cardOutsideDeck blueprintId="13_90" horizontal="false" title="There Is No Try"/>
-    <cardOutsideDeck blueprintId="13_61" horizontal="false" title="Come Here You Big Coward"/>
+    <cardOutsideDeck blueprintId="225_3" horizontal="false" title="Come Here You Big Coward"/>
     <cardOutsideDeck blueprintId="13_81" horizontal="false" title="Oppressive Enforcement"/>
-    <cardOutsideDeck blueprintId="702_200093" horizontal="false" title="A Useless Gesture"/>
-    <cardOutsideDeck blueprintId="13_68" horizontal="false" title="Fanfare"/>
-    <cardOutsideDeck blueprintId="200_99o" horizontal="false" title="Vote Of No Confidence"/>
-    <cardOutsideDeck blueprintId="13_96" horizontal="false" title="We'll Let Fate-a Decide, Huh?"/>
-    <cardOutsideDeck blueprintId="13_78" horizontal="false" title="No Escape"/>
-    <cardOutsideDeck blueprintId="702_200098o" horizontal="false" title="Imperial Detention"/>
+    <cardOutsideDeck blueprintId="1261_20" horizontal="false" title="A Useless Gesture"/>
+    <cardOutsideDeck blueprintId="1200_5" horizontal="false" title="Fanfare"/>
+    <cardOutsideDeck blueprintId="200_99" horizontal="false" title="Vote Of No Confidence"/>
+    <cardOutsideDeck blueprintId="1261_30" horizontal="false" title="We'll Let Fate-a Decide, Huh?"/>
+    <cardOutsideDeck blueprintId="1261_22" horizontal="false" title="No Escape"/>
+    <cardOutsideDeck blueprintId="1200_3" horizontal="false" title="Imperial Detention"/>
     <cardOutsideDeck blueprintId="13_84" horizontal="false" title="Resistance"/>
 </deck>

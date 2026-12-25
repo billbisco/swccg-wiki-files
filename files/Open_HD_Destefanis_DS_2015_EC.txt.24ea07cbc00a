@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <!-- Presence Of The Force played: GEMP has no card with its text; 1_227 (Presence Of The Force) stands in -->
     <card blueprintId="7_297" horizontal="false" title="Hunt Down And Destroy The Jedi"/>
     <card blueprintId="12_101" horizontal="false" title="Darth Maul, Young Apprentice"/>
     <card blueprintId="12_101" horizontal="false" title="Darth Maul, Young Apprentice"/>
@@ -15,14 +14,13 @@
     <card blueprintId="10_37" horizontal="false" title="Dr. Evazan &amp; Ponda Baba"/>
     <card blueprintId="10_37" horizontal="false" title="Dr. Evazan &amp; Ponda Baba"/>
     <card blueprintId="4_135" horizontal="false" title="Visage Of The Emperor"/>
-    <card blueprintId="4_135" horizontal="false" title="Visage Of The Emperor"/>
     <card blueprintId="200_104o" horizontal="false" title="Blaster Rack"/>
     <card blueprintId="109_9" horizontal="false" title="Crush The Rebellion"/>
     <card blueprintId="7_229" horizontal="false" title="First Strike"/>
-    <card blueprintId="1_211" horizontal="false" title="Blaster Rack"/>
-    <card blueprintId="1_211" horizontal="false" title="Blaster Rack"/>
-    <card blueprintId="1_211" horizontal="false" title="Blaster Rack"/>
-    <card blueprintId="702_200102" horizontal="false" title="Ability, Ability, Ability"/>
+    <card blueprintId="1_211o" horizontal="false" title="Blaster Rack"/>
+    <card blueprintId="1_211o" horizontal="false" title="Blaster Rack"/>
+    <card blueprintId="1_211o" horizontal="false" title="Blaster Rack"/>
+    <card blueprintId="1220_24" horizontal="false" title="Ability, Ability, Ability"/>
     <card blueprintId="112_16" horizontal="false" title="No Escape"/>
     <card blueprintId="12_139" horizontal="false" title="The Phantom Menace"/>
     <card blueprintId="13_67" horizontal="false" title="Energy Walls"/>
@@ -30,8 +28,8 @@
     <card blueprintId="200_112" horizontal="false" title="Something Special Planned For Them"/>
     <card blueprintId="12_143" horizontal="false" title="Wipe Them Out, All Of Them"/>
     <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
-    <card blueprintId="1_243" horizontal="false" title="Elis Helrot"/>
-    <card blueprintId="1_243" horizontal="false" title="Elis Helrot"/>
+    <card blueprintId="1_243o" horizontal="false" title="Elis Helrot"/>
+    <card blueprintId="1_243o" horizontal="false" title="Elis Helrot"/>
     <card blueprintId="1_248" horizontal="false" title="I Have You Now"/>
     <card blueprintId="1_248" horizontal="false" title="I Have You Now"/>
     <card blueprintId="601_80" horizontal="false" title="Force Push"/>
@@ -41,24 +39,25 @@
     <card blueprintId="12_163" horizontal="false" title="We Must Accelerate Our Plans"/>
     <card blueprintId="12_163" horizontal="false" title="We Must Accelerate Our Plans"/>
     <card blueprintId="12_163" horizontal="false" title="We Must Accelerate Our Plans"/>
-    <card blueprintId="5_142" horizontal="false" title="Force Field"/>
-    <card blueprintId="5_142" horizontal="false" title="Force Field"/>
-    <card blueprintId="3_120" horizontal="false" title="Crash Landing"/>
-    <card blueprintId="2_132" horizontal="false" title="Ghhhk"/>
+    <card blueprintId="5_142o" horizontal="false" title="Force Field"/>
+    <card blueprintId="5_142o" horizontal="false" title="Force Field"/>
+    <card blueprintId="3_120o" horizontal="false" title="Crash Landing"/>
+    <card blueprintId="2_132o" horizontal="false" title="Ghhhk"/>
     <card blueprintId="5_160" horizontal="false" title="Weapon Levitation"/>
     <card blueprintId="10_47" horizontal="false" title="Sniper &amp; Dark Strike"/>
     <card blueprintId="1_249" horizontal="false" title="Imperial Barrier"/>
     <card blueprintId="1_249" horizontal="false" title="Imperial Barrier"/>
     <card blueprintId="12_152" horizontal="false" title="Masterful Move &amp; Endor Occupation"/>
-    <card blueprintId="4_161" horizontal="true" title="Executor: Holotheatre"/>
+    <card blueprintId="4_161o" horizontal="false" title="Executor: Holotheatre"/>
     <card blueprintId="4_163" horizontal="true" title="Executor: Meditation Chamber"/>
     <card blueprintId="12_164" horizontal="true" title="Blockade Flagship: Bridge"/>
     <card blueprintId="11_97" horizontal="false" title="Sebulba's Podracer"/>
+    <card blueprintId="9_176" horizontal="false" title="Visage"/>
     <card blueprintId="13_56" horizontal="false" title="Blizzard 4"/>
     <card blueprintId="13_56" horizontal="false" title="Blizzard 4"/>
     <card blueprintId="13_56" horizontal="false" title="Blizzard 4"/>
     <card blueprintId="200_142" horizontal="false" title="Dooku's Lightsaber"/>
-    <card blueprintId="1_324" horizontal="false" title="Vader's Lightsaber"/>
+    <card blueprintId="1_324o" horizontal="false" title="Vader's Lightsaber"/>
     <card blueprintId="13_75o" horizontal="false" title="Maul's Double-Bladed Lightsaber"/>
     <cardOutsideDeck blueprintId="13_66" horizontal="false" title="Do They Have A Code Clearance?"/>
     <cardOutsideDeck blueprintId="13_61" horizontal="false" title="Come Here You Big Coward"/>
@@ -69,7 +68,7 @@
     <cardOutsideDeck blueprintId="200_99o" horizontal="false" title="Vote Of No Confidence"/>
     <cardOutsideDeck blueprintId="13_51" horizontal="false" title="A Useless Gesture"/>
     <cardOutsideDeck blueprintId="13_51" horizontal="false" title="A Useless Gesture"/>
-    <cardOutsideDeck blueprintId="702_200096o" horizontal="false" title="Firepower"/>
+    <cardOutsideDeck blueprintId="601_36" horizontal="false" title="Firepower"/>
     <cardOutsideDeck blueprintId="13_54" horizontal="false" title="Battle Order"/>
     <cardOutsideDeck blueprintId="13_54" horizontal="false" title="Battle Order"/>
     <cardOutsideDeck blueprintId="13_52" horizontal="false" title="Allegations Of Corruption"/>

@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
     <card blueprintId="109_12" horizontal="false" title="This Deal Is Getting Worse All The Time"/>
+    <card blueprintId="7_269" horizontal="true" title="Cloud City: Casino"/>
+    <card blueprintId="12_135" horizontal="false" title="Imperial Arrest Order &amp; Secret Plans"/>
+    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
+    <card blueprintId="200_110" horizontal="false" title="Knowledge And Defense"/>
     <card blueprintId="9_92" horizontal="false" title="Battle Deployment"/>
     <card blueprintId="9_97" horizontal="false" title="Admiral Chiraneau"/>
     <card blueprintId="9_98" horizontal="false" title="Admiral Piett"/>
@@ -9,16 +13,16 @@
     <card blueprintId="14_77" horizontal="false" title="Darth Maul With Lightsaber"/>
     <card blueprintId="108_6" horizontal="false" title="Darth Vader With Lightsaber"/>
     <card blueprintId="108_6" horizontal="false" title="Darth Vader With Lightsaber"/>
-    <card blueprintId="200_81o" horizontal="false" title="General Veers"/>
-    <card blueprintId="200_81o" horizontal="false" title="General Veers"/>
+    <card blueprintId="200_81" horizontal="false" title="General Veers"/>
+    <card blueprintId="200_81" horizontal="false" title="General Veers"/>
     <card blueprintId="10_40" horizontal="false" title="Grand Admiral Thrawn"/>
     <card blueprintId="200_82" horizontal="false" title="Grand Moff Tarkin"/>
     <card blueprintId="5_99" horizontal="false" title="Lando Calrissian"/>
     <card blueprintId="200_85" horizontal="false" title="Maarek Stele, The Emperor's Reach"/>
-    <card blueprintId="2_107o" horizontal="false" title="U-3PO (Yoo-Threepio)"/>
+    <card blueprintId="2_107" horizontal="false" title="U-3PO (Yoo-Threepio)"/>
     <card blueprintId="12_125" horizontal="false" title="Yade M'rak"/>
     <card blueprintId="203_29" horizontal="false" title="Deflector Shield Generators"/>
-    <card blueprintId="12_135" horizontal="false" title="Imperial Arrest Order &amp; Secret Plans"/>
+    <card blueprintId="12_132" horizontal="false" title="Drop!"/>
     <card blueprintId="201_29" horizontal="false" title="Endor Shield"/>
     <card blueprintId="200_108" horizontal="false" title="Imperial Decree"/>
     <card blueprintId="9_129" horizontal="false" title="Mobilization Points"/>
@@ -29,11 +33,9 @@
     <card blueprintId="13_91" horizontal="false" title="They Must Never Again Leave This City"/>
     <card blueprintId="13_91" horizontal="false" title="They Must Never Again Leave This City"/>
     <card blueprintId="13_91" horizontal="false" title="They Must Never Again Leave This City"/>
-    <card blueprintId="601_1" horizontal="false" title="Knowledge And Defense"/>
-    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
     <card blueprintId="5_134" horizontal="false" title="Cloud City Sabacc"/>
     <card blueprintId="5_134" horizontal="false" title="Cloud City Sabacc"/>
-    <card blueprintId="601_80" horizontal="false" title="Force Push"/>
+    <card blueprintId="200_120" horizontal="false" title="Force Push"/>
     <card blueprintId="2_132" horizontal="false" title="Ghhhk"/>
     <card blueprintId="9_137" horizontal="false" title="Imperial Command"/>
     <card blueprintId="9_137" horizontal="false" title="Imperial Command"/>
@@ -47,7 +49,6 @@
     <card blueprintId="3_138" horizontal="false" title="Trample"/>
     <card blueprintId="12_163" horizontal="false" title="We Must Accelerate Our Plans"/>
     <card blueprintId="12_163" horizontal="false" title="We Must Accelerate Our Plans"/>
-    <card blueprintId="7_269" horizontal="true" title="Cloud City: Casino"/>
     <card blueprintId="5_164" horizontal="false" title="Bespin"/>
     <card blueprintId="5_165" horizontal="false" title="Bespin: Cloud City"/>
     <card blueprintId="12_164" horizontal="true" title="Blockade Flagship: Bridge"/>
@@ -59,20 +60,14 @@
     <card blueprintId="8_170" horizontal="false" title="Tempest 1"/>
     <card blueprintId="12_187" horizontal="false" title="Laser Cannon Battery"/>
     <card blueprintId="12_187" horizontal="false" title="Laser Cannon Battery"/>
-    <cardOutsideDeck blueprintId="702_203030o" horizontal="false" title="Drop!"/>
-    <cardOutsideDeck blueprintId="13_51" horizontal="false" title="A Useless Gesture"/>
-    <cardOutsideDeck blueprintId="702_200093" horizontal="false" title="A Useless Gesture"/>
-    <cardOutsideDeck blueprintId="13_52" horizontal="false" title="Allegations Of Corruption"/>
-    <cardOutsideDeck blueprintId="13_54" horizontal="false" title="Battle Order"/>
-    <cardOutsideDeck blueprintId="13_61" horizontal="false" title="Come Here You Big Coward"/>
-    <cardOutsideDeck blueprintId="13_66" horizontal="false" title="Do They Have A Code Clearance?"/>
-    <cardOutsideDeck blueprintId="200_95o" horizontal="false" title="Fanfare"/>
-    <cardOutsideDeck blueprintId="702_200096o" horizontal="false" title="Firepower"/>
-    <cardOutsideDeck blueprintId="702_200097" horizontal="false" title="I Find Your Lack Of Faith Disturbing"/>
-    <cardOutsideDeck blueprintId="702_200098o" horizontal="false" title="Imperial Detention"/>
-    <cardOutsideDeck blueprintId="13_81" horizontal="false" title="Oppressive Enforcement"/>
-    <cardOutsideDeck blueprintId="13_84" horizontal="false" title="Resistance"/>
-    <cardOutsideDeck blueprintId="200_99o" horizontal="false" title="Vote Of No Confidence"/>
-    <cardOutsideDeck blueprintId="13_96" horizontal="false" title="We'll Let Fate-a Decide, Huh?"/>
-    <cardOutsideDeck blueprintId="200_100o" horizontal="false" title="You Cannot Hide Forever"/>
+    <card blueprintId="12_128" horizontal="false" title="Allegations Of Corruption"/>
+    <card blueprintId="8_118" horizontal="false" title="Battle Order"/>
+    <card blueprintId="7_224" horizontal="false" title="Come Here You Big Coward"/>
+    <card blueprintId="12_131" horizontal="false" title="Do They Have A Code Clearance?"/>
+    <card blueprintId="11_69" horizontal="false" title="Fanfare"/>
+    <card blueprintId="7_228" horizontal="false" title="Firepower"/>
+    <card blueprintId="1_217" horizontal="false" title="I Find Your Lack Of Faith Disturbing"/>
+    <card blueprintId="7_234" horizontal="false" title="Oppressive Enforcement"/>
+    <card blueprintId="6_147" horizontal="false" title="Resistance"/>
+    <card blueprintId="9_133" horizontal="false" title="You Cannot Hide Forever"/>
 </deck>

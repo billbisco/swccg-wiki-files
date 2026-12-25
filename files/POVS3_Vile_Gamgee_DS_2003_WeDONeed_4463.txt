@@ -1,18 +1,14 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
     <!-- Arica played: GEMP has no card with its text; 10_31 (Arica) stands in -->
-    <!-- Snoova played: GEMP has no card with its text; 10_48 (Snoova) stands in -->
-    <!-- Bossk (V) (Virtual Set 5: A Dark Time) (Original) played: GEMP has no card with its text; 1105_29 (Bossk) stands in -->
-    <!-- Greedo (V) (Virtual Set 3: Revolution) (Original) played: GEMP has no card with its text; 1103_32 (Greedo) stands in -->
-    <!-- IT-0 (V) (Virtual Set 3: Revolution) (Original) played: GEMP has no card with its text; 1103_37 (IT-O (Eyetee-Oh)) stands in -->
-    <!-- Breached Defenses (V) (Virtual Set 4: Battle Of Hoth) (Original) played: GEMP has no card with its text; 1104_31 (Breached Defenses) stands in -->
+    <!-- Bossk played: GEMP has no card with its text; 4_92 (Bossk) stands in -->
+    <!-- Mosep played: GEMP has no card with its text; 2_97 (Mosep) stands in -->
     <!-- Jabba's Through With You played: GEMP has no card with its text; 7_255 (Jabba's Through With You) stands in -->
-    <!-- Defensive Fire (V) (Virtual Set 5: A Dark Time) (Original) played: GEMP has no card with its text; 1105_33 (Defensive Fire) stands in; 2220_1058 (Defensive Fire, Legacy) has the same text -->
-    <!-- IG-88's Neural Inhibitor (V) (Virtual Set 5: A Dark Time) (Original) played: GEMP has no card with its text; 1105_41 (IG-88's Neural Inhibitor) stands in -->
-    <!-- Death Star Sentry (V) (Virtual Set 2: Our Most Desperate Hour) (Original) played: GEMP has no card with its text; 1102_29 (Death Star Sentry) stands in -->
+    <!-- Hidden Weapons played: GEMP has no card with its text; 6_154 (Hidden Weapons) stands in -->
+    <!-- End This Destructive Conflict played: GEMP has no card with its text; 5_139 (End This Destructive Conflict) stands in -->
     <card blueprintId="110_6" horizontal="false" title="Court Of The Vile Gangster"/>
     <card blueprintId="10_37" horizontal="false" title="Dr. Evazan &amp; Ponda Baba"/>
-    <card blueprintId="110_7" horizontal="false" title="Dengar With Blaster Carbine"/>
+    <card blueprintId="110_7o" horizontal="false" title="Dengar With Blaster Carbine"/>
     <card blueprintId="108_5" horizontal="false" title="Boba Fett With Blaster Rifle"/>
     <card blueprintId="13_59" horizontal="false" title="Boba Fett, Bounty Hunter"/>
     <card blueprintId="10_45" horizontal="false" title="Prince Xizor"/>
@@ -22,17 +18,17 @@
     <card blueprintId="10_48" horizontal="false" title="Snoova"/>
     <card blueprintId="7_168" horizontal="false" title="Boelo"/>
     <card blueprintId="11_51" horizontal="false" title="Aurra Sing"/>
-    <card blueprintId="1105_29" horizontal="false" title="Bossk"/>
+    <card blueprintId="4_92" horizontal="false" title="Bossk"/>
     <card blueprintId="2_97" horizontal="false" title="Mosep"/>
-    <card blueprintId="6_104" horizontal="false" title="Gailid"/>
+    <card blueprintId="6_104o" horizontal="false" title="Gailid"/>
     <card blueprintId="1103_32" horizontal="false" title="Greedo"/>
-    <card blueprintId="1103_37" horizontal="false" title="IT-O (Eyetee-Oh)"/>
+    <card blueprintId="2_93o" horizontal="false" title="IT-O (Eyetee-Oh)"/>
     <card blueprintId="10_41" horizontal="false" title="Guri"/>
     <card blueprintId="109_11" horizontal="false" title="IG-88 With Riot Gun"/>
-    <card blueprintId="1105_40o" horizontal="false" title="IG-88"/>
+    <card blueprintId="4_101o" horizontal="false" title="IG-88"/>
     <card blueprintId="109_6" horizontal="false" title="4-LOM With Concussion Rifle"/>
     <card blueprintId="13_69" horizontal="false" title="Fear Is My Ally"/>
-    <card blueprintId="1105_35o" horizontal="false" title="Desilijic Tattoo"/>
+    <card blueprintId="7_225" horizontal="false" title="Desilijic Tattoo"/>
     <card blueprintId="6_141o" horizontal="false" title="All Wrapped Up"/>
     <card blueprintId="112_17" horizontal="false" title="Power Of The Hutt"/>
     <card blueprintId="2_122" horizontal="false" title="Krayt Dragon Bones"/>
@@ -40,7 +36,7 @@
     <card blueprintId="5_113o" horizontal="false" title="Bounty"/>
     <card blueprintId="5_113o" horizontal="false" title="Bounty"/>
     <card blueprintId="6_144o" horizontal="false" title="Hutt Bounty"/>
-    <card blueprintId="1104_31" horizontal="false" title="Breached Defenses"/>
+    <card blueprintId="3_98" horizontal="false" title="Breached Defenses"/>
     <card blueprintId="5_128" horizontal="false" title="We're The Bait"/>
     <card blueprintId="3_99" horizontal="false" title="Death Mark"/>
     <card blueprintId="5_116" horizontal="false" title="Despair"/>
@@ -55,8 +51,8 @@
     <card blueprintId="1_249" horizontal="false" title="Imperial Barrier"/>
     <card blueprintId="6_157" horizontal="false" title="None Shall Pass"/>
     <card blueprintId="6_157" horizontal="false" title="None Shall Pass"/>
-    <card blueprintId="1103_41o" horizontal="false" title="Oo-ta Goo-ta, Solo?"/>
-    <card blueprintId="1105_33" horizontal="false" title="Defensive Fire"/>
+    <card blueprintId="1103_41" horizontal="false" title="Oo-ta Goo-ta, Solo?"/>
+    <card blueprintId="4_140" horizontal="false" title="Defensive Fire"/>
     <card blueprintId="6_162" horizontal="true" title="Jabba's Palace: Audience Chamber"/>
     <card blueprintId="6_166" horizontal="true" title="Jabba's Palace: Rancor Pit"/>
     <card blueprintId="6_164" horizontal="true" title="Jabba's Palace: Dungeon"/>
@@ -64,17 +60,10 @@
     <card blueprintId="6_170" horizontal="true" title="Tatooine: Great Pit Of Carkoon"/>
     <card blueprintId="1_291" horizontal="true" title="Tatooine: Docking Bay 94"/>
     <card blueprintId="110_12o" horizontal="false" title="Zuckuss In Mist Hunter"/>
-    <card blueprintId="1105_39o" horizontal="false" title="Hound's Tooth"/>
+    <card blueprintId="4_168" horizontal="false" title="Hound's Tooth"/>
     <card blueprintId="10_49" horizontal="false" title="Stinger"/>
     <card blueprintId="10_54" horizontal="false" title="Virago"/>
-    <card blueprintId="1105_41" horizontal="false" title="IG-88's Neural Inhibitor"/>
+    <card blueprintId="4_177" horizontal="false" title="IG-88's Neural Inhibitor"/>
     <card blueprintId="6_180o" horizontal="false" title="Vibro-Ax"/>
     <card blueprintId="13_53" horizontal="false" title="Aurra Sing's Blaster Rifle"/>
-    <cardOutsideDeck blueprintId="1103_42o" horizontal="false" title="Reactor Terminal"/>
-    <cardOutsideDeck blueprintId="13_90" horizontal="false" title="There Is No Try"/>
-    <cardOutsideDeck blueprintId="13_51" horizontal="false" title="A Useless Gesture"/>
-    <cardOutsideDeck blueprintId="13_86" horizontal="false" title="Secret Plans"/>
-    <cardOutsideDeck blueprintId="1102_29" horizontal="false" title="Death Star Sentry"/>
-    <cardOutsideDeck blueprintId="57_214" horizontal="false" title="Sarlacc"/>
-    <cardOutsideDeck blueprintId="6_139" horizontal="false" title="Rancor"/>
 </deck>

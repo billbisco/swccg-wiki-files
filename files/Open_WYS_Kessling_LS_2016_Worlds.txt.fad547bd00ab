@@ -1,14 +1,15 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <!-- Millennium Falcon played: GEMP has no card with its text; 1_143 (Millennium Falcon) stands in -->
-    <!-- Your Insight Serves You Well (Defensive Shield) played: GEMP has no card with its text; 13_49 (Your Insight Serves You Well) stands in -->
-    <!-- Jabba's Prize (V) (Set 0, Original) played: GEMP has no card with its text; 701_16 (Jabba's Prize) stands in; 2261_67 (Jabba's Prize, Legacy) has the same text -->
     <card blueprintId="10_26" horizontal="false" title="Watch Your Step"/>
+    <card blueprintId="1_127" horizontal="false" title="Tatooine"/>
+    <card blueprintId="1_128" horizontal="true" title="Tatooine: Cantina"/>
+    <card blueprintId="1_129" horizontal="true" title="Tatooine: Docking Bay 94"/>
+    <card blueprintId="200_35" horizontal="false" title="Anger, Fear, Aggression"/>
     <card blueprintId="9_4" horizontal="false" title="I'll Take The Leader"/>
     <card blueprintId="10_6" horizontal="false" title="Dash Rendar"/>
     <card blueprintId="10_6" horizontal="false" title="Dash Rendar"/>
-    <card blueprintId="201_3o" horizontal="false" title="Melas"/>
-    <card blueprintId="201_3o" horizontal="false" title="Melas"/>
+    <card blueprintId="201_3" horizontal="false" title="Melas"/>
+    <card blueprintId="201_3" horizontal="false" title="Melas"/>
     <card blueprintId="10_12" horizontal="false" title="Mirax Terrik"/>
     <card blueprintId="203_7" horizontal="false" title="Leslomy Tacema"/>
     <card blueprintId="203_4" horizontal="false" title="Ellorrs Madak, Pilot Instructor"/>
@@ -23,18 +24,18 @@
     <card blueprintId="109_1" horizontal="false" title="Chewie With Blaster Rifle"/>
     <card blueprintId="109_1" horizontal="false" title="Chewie With Blaster Rifle"/>
     <card blueprintId="201_1" horizontal="false" title="Lando Calrissian"/>
-    <card blueprintId="601_39" horizontal="false" title="Anger, Fear, Aggression"/>
     <card blueprintId="9_39" horizontal="false" title="Squadron Assignments"/>
-    <card blueprintId="202_5o" horizontal="false" title="Like My Father Before Me"/>
-    <card blueprintId="200_47o" horizontal="false" title="Wokling"/>
+    <card blueprintId="202_5" horizontal="false" title="Like My Father Before Me"/>
+    <card blueprintId="200_47" horizontal="false" title="Wokling"/>
     <card blueprintId="112_4" horizontal="false" title="Ounee Ta"/>
-    <card blueprintId="4_57o" horizontal="false" title="Moving To Attack Position"/>
-    <card blueprintId="4_57o" horizontal="false" title="Moving To Attack Position"/>
+    <card blueprintId="4_57" horizontal="false" title="Moving To Attack Position"/>
+    <card blueprintId="4_57" horizontal="false" title="Moving To Attack Position"/>
     <card blueprintId="10_4" horizontal="false" title="Control &amp; Tunnel Vision"/>
     <card blueprintId="5_45" horizontal="false" title="Dodge"/>
     <card blueprintId="1_105" horizontal="false" title="Rebel Barrier"/>
     <card blueprintId="201_14" horizontal="false" title="Perimeter Scan"/>
     <card blueprintId="1_70" horizontal="false" title="A Few Maneuvers"/>
+    <card blueprintId="12_59" horizontal="false" title="Inconsequential Barriers"/>
     <card blueprintId="12_53" horizontal="false" title="All Wings Report In &amp; Darklighter Spin"/>
     <card blueprintId="12_53" horizontal="false" title="All Wings Report In &amp; Darklighter Spin"/>
     <card blueprintId="201_13" horizontal="false" title="Hear Me Baby, Hold Together"/>
@@ -51,10 +52,6 @@
     <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
     <card blueprintId="12_69" horizontal="false" title="Speak With The Jedi Council"/>
     <card blueprintId="12_69" horizontal="false" title="Speak With The Jedi Council"/>
-    <card blueprintId="12_59" horizontal="false" title="Inconsequential Barriers"/>
-    <card blueprintId="1_127" horizontal="false" title="Tatooine"/>
-    <card blueprintId="1_128" horizontal="true" title="Tatooine: Cantina"/>
-    <card blueprintId="1_129" horizontal="true" title="Tatooine: Docking Bay 94"/>
     <card blueprintId="14_49" horizontal="true" title="Naboo: Boss Nass' Chambers"/>
     <card blueprintId="1_126" horizontal="false" title="Kessel"/>
     <card blueprintId="12_76" horizontal="true" title="Coruscant: Jedi Council Chamber"/>
@@ -63,19 +60,12 @@
     <card blueprintId="10_17" horizontal="false" title="Outrider"/>
     <card blueprintId="9_90" horizontal="false" title="Luke's Lightsaber"/>
     <card blueprintId="9_90" horizontal="false" title="Luke's Lightsaber"/>
-    <cardOutsideDeck blueprintId="13_4" horizontal="false" title="Aim High"/>
-    <cardOutsideDeck blueprintId="13_50" horizontal="false" title="Your Ship?"/>
-    <cardOutsideDeck blueprintId="200_29o" horizontal="false" title="The Republic No Longer Functions"/>
-    <cardOutsideDeck blueprintId="200_26o" horizontal="false" title="Don't Do That Again"/>
-    <cardOutsideDeck blueprintId="203_13o" horizontal="false" title="Planetary Defenses"/>
-    <cardOutsideDeck blueprintId="702_200031" horizontal="false" title="Yavin Sentry"/>
-    <cardOutsideDeck blueprintId="13_49" horizontal="false" title="Your Insight Serves You Well"/>
-    <cardOutsideDeck blueprintId="13_3o" horizontal="false" title="A Tragedy Has Occurred"/>
-    <cardOutsideDeck blueprintId="13_44" horizontal="false" title="Ultimatum"/>
-    <cardOutsideDeck blueprintId="13_35" horizontal="false" title="Only Jedi Carry That Weapon"/>
-    <cardOutsideDeck blueprintId="702_200030" horizontal="false" title="Weapons Display"/>
-    <cardOutsideDeck blueprintId="13_8" horizontal="false" title="Battle Plan"/>
-    <cardOutsideDeck blueprintId="200_28" horizontal="false" title="Simple Tricks And Nonsense"/>
-    <cardOutsideDeck blueprintId="702_200027o" horizontal="false" title="Goldenrod"/>
-    <cardOutsideDeck blueprintId="701_16" horizontal="false" title="Jabba's Prize"/>
+    <card blueprintId="8_34" horizontal="false" title="Aim High"/>
+    <card blueprintId="11_17" horizontal="false" title="Don't Do That Again"/>
+    <card blueprintId="1_68" horizontal="false" title="Yavin Sentry"/>
+    <card blueprintId="9_47" horizontal="false" title="Your Insight Serves You Well"/>
+    <card blueprintId="12_37" horizontal="false" title="A Tragedy Has Occurred"/>
+    <card blueprintId="6_58" horizontal="false" title="Ultimatum"/>
+    <card blueprintId="7_80" horizontal="false" title="Weapons Display"/>
+    <card blueprintId="8_35" horizontal="false" title="Battle Plan"/>
 </deck>
