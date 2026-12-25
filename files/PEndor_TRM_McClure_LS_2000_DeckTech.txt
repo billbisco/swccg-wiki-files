@@ -1,12 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="1_138" horizontal="true" title="Yavin 4: Massassi Throne Room"/>
-    <card blueprintId="7_128" horizontal="true" title="Swamp"/>
-    <card blueprintId="7_120" horizontal="true" title="Farm"/>
-    <card blueprintId="4_89" horizontal="true" title="Dagobah: Yoda's Hut"/>
-    <card blueprintId="8_71" horizontal="true" title="Endor: Chief Chirpa's Hut"/>
-    <card blueprintId="7_134" horizontal="true" title="Yavin 4: Massassi Headquarters"/>
-    <card blueprintId="7_123" horizontal="false" title="Rendezvous Point"/>
+    <!-- Swamp played: GEMP has no card with its text; 7_128 (Swamp) stands in -->
+    <!-- Farm played: GEMP has no card with its text; 7_120 (Farm) stands in -->
     <card blueprintId="108_4" horizontal="false" title="Obi-Wan With Lightsaber"/>
     <card blueprintId="108_4" horizontal="false" title="Obi-Wan With Lightsaber"/>
     <card blueprintId="108_2" horizontal="false" title="Leia With Blaster Rifle"/>
@@ -18,10 +13,19 @@
     <card blueprintId="109_1" horizontal="false" title="Chewie With Blaster Rifle"/>
     <card blueprintId="7_44" horizontal="false" title="Tawss Khaa"/>
     <card blueprintId="8_23" horizontal="false" title="Orrimaarko"/>
-    <card blueprintId="109_2" horizontal="false" title="Lando In Millennium Falcon"/>
-    <card blueprintId="5_87" horizontal="false" title="Redemption"/>
-    <card blueprintId="7_149" horizontal="false" title="Spiral"/>
-    <card blueprintId="2_73" horizontal="false" title="Tantive IV"/>
+    <card blueprintId="4_5" horizontal="false" title="Nudj"/>
+    <card blueprintId="4_5" horizontal="false" title="Nudj"/>
+    <card blueprintId="4_30" horizontal="false" title="Order To Engage"/>
+    <card blueprintId="7_60" horizontal="false" title="Draw Their Fire"/>
+    <card blueprintId="5_23" horizontal="false" title="Frozen Assets"/>
+    <card blueprintId="5_23" horizontal="false" title="Frozen Assets"/>
+    <card blueprintId="5_23" horizontal="false" title="Frozen Assets"/>
+    <card blueprintId="7_74" horizontal="false" title="Scrambled Transmission"/>
+    <card blueprintId="2_41o" horizontal="false" title="What're You Tryin' To Push On Us?"/>
+    <card blueprintId="7_70" horizontal="false" title="Mechanical Failure"/>
+    <card blueprintId="8_35" horizontal="false" title="Battle Plan"/>
+    <card blueprintId="1_62" horizontal="false" title="Revolution"/>
+    <card blueprintId="3_32o" horizontal="false" title="Bacta Tank"/>
     <card blueprintId="4_67" horizontal="false" title="Tunnel Vision"/>
     <card blueprintId="4_67" horizontal="false" title="Tunnel Vision"/>
     <card blueprintId="4_67" horizontal="false" title="Tunnel Vision"/>
@@ -47,17 +51,15 @@
     <card blueprintId="1_97" horizontal="false" title="Nabrun Leids"/>
     <card blueprintId="1_97" horizontal="false" title="Nabrun Leids"/>
     <card blueprintId="5_49" horizontal="false" title="Glancing Blow"/>
-    <card blueprintId="4_30" horizontal="false" title="Order To Engage"/>
-    <card blueprintId="7_60" horizontal="false" title="Draw Their Fire"/>
-    <card blueprintId="5_23" horizontal="false" title="Frozen Assets"/>
-    <card blueprintId="5_23" horizontal="false" title="Frozen Assets"/>
-    <card blueprintId="5_23" horizontal="false" title="Frozen Assets"/>
-    <card blueprintId="7_74" horizontal="false" title="Scrambled Transmission"/>
-    <card blueprintId="2_41" horizontal="false" title="What're You Tryin' To Push On Us?"/>
-    <card blueprintId="7_70" horizontal="false" title="Mechanical Failure"/>
-    <card blueprintId="8_35" horizontal="false" title="Battle Plan"/>
-    <card blueprintId="1_62" horizontal="false" title="Revolution"/>
-    <card blueprintId="3_32" horizontal="false" title="Bacta Tank"/>
-    <card blueprintId="4_5" horizontal="false" title="Nudj"/>
-    <card blueprintId="4_5" horizontal="false" title="Nudj"/>
+    <card blueprintId="1_138" horizontal="true" title="Yavin 4: Massassi Throne Room"/>
+    <card blueprintId="7_128" horizontal="true" title="Swamp"/>
+    <card blueprintId="7_120" horizontal="true" title="Farm"/>
+    <card blueprintId="4_89" horizontal="true" title="Dagobah: Yoda's Hut"/>
+    <card blueprintId="8_71" horizontal="true" title="Endor: Chief Chirpa's Hut"/>
+    <card blueprintId="7_134" horizontal="true" title="Yavin 4: Massassi Headquarters"/>
+    <card blueprintId="7_123o" horizontal="false" title="Rendezvous Point"/>
+    <card blueprintId="109_2" horizontal="false" title="Lando In Millennium Falcon"/>
+    <card blueprintId="5_87" horizontal="false" title="Redemption"/>
+    <card blueprintId="7_149" horizontal="false" title="Spiral"/>
+    <card blueprintId="2_73" horizontal="false" title="Tantive IV"/>
 </deck>

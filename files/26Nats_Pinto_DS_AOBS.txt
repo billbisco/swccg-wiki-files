@@ -5,7 +5,7 @@
     <card blueprintId="203_23" horizontal="false" title="Baniss Keeg, Pilot Instructor"/>
     <card blueprintId="206_9" horizontal="false" title="Boba Fett"/>
     <card blueprintId="203_24" horizontal="false" title="Cad Bane"/>
-    <card blueprintId="200_79" horizontal="false" title="Dengar With Blaster Carbine"/>
+    <card blueprintId="601_6" horizontal="false" title="Dengar With Blaster Carbine"/>
     <card blueprintId="209_35" horizontal="false" title="Dr. Chelli Lona Aphra"/>
     <card blueprintId="226_5" horizontal="false" title="Guri"/>
     <card blueprintId="109_11" horizontal="false" title="IG-88 With Riot Gun"/>
@@ -25,16 +25,16 @@
     <card blueprintId="226_7" horizontal="false" title="Information Exchange"/>
     <card blueprintId="200_110" horizontal="false" title="Knowledge And Defense"/>
     <card blueprintId="112_16" horizontal="false" title="No Escape"/>
-    <card blueprintId="209_43" horizontal="false" title="Shadows Of The Empire"/>
+    <card blueprintId="209_43o" horizontal="false" title="Shadows Of The Empire"/>
     <card blueprintId="200_112" horizontal="false" title="Something Special Planned For Them"/>
     <card blueprintId="208_41" horizontal="false" title="Tarkin's Bounty"/>
     <card blueprintId="12_143" horizontal="false" title="Wipe Them Out, All Of Them"/>
     <card blueprintId="206_12" horizontal="false" title="Xizor's Bounty"/>
-    <card blueprintId="218_7" horizontal="false" title="A Dark Time For The Rebellion &amp; Tarkin's Orders"/>
+    <card blueprintId="218_7o" horizontal="false" title="A Dark Time For The Rebellion &amp; Tarkin's Orders"/>
     <card blueprintId="200_116" horizontal="false" title="Close Call"/>
     <card blueprintId="200_116" horizontal="false" title="Close Call"/>
     <card blueprintId="208_43" horizontal="false" title="Double Back"/>
-    <card blueprintId="200_120" horizontal="false" title="Force Push"/>
+    <card blueprintId="601_80" horizontal="false" title="Force Push"/>
     <card blueprintId="2_132" horizontal="false" title="Ghhhk"/>
     <card blueprintId="6_154" horizontal="false" title="Hidden Weapons"/>
     <card blueprintId="200_122" horizontal="false" title="Imbalance &amp; Kintan Strider"/>
@@ -47,14 +47,14 @@
     <card blueprintId="12_152" horizontal="false" title="Masterful Move &amp; Endor Occupation"/>
     <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
     <card blueprintId="221_31" horizontal="false" title="Shattered Hope"/>
-    <card blueprintId="200_123" horizontal="false" title="Sith Fury"/>
+    <card blueprintId="200_123o" horizontal="false" title="Sith Fury"/>
     <card blueprintId="200_124" horizontal="false" title="Sneak Attack"/>
     <card blueprintId="201_37" horizontal="false" title="Turn It Off! Turn It Off!"/>
     <card blueprintId="12_165" horizontal="false" title="Coruscant"/>
     <card blueprintId="201_38" horizontal="true" title="Coruscant: Imperial City"/>
-    <card blueprintId="7_278" horizontal="true" title="Coruscant: Imperial Square"/>
+    <card blueprintId="7_278o" horizontal="true" title="Coruscant: Imperial Square"/>
     <card blueprintId="203_32" horizontal="true" title="Coruscant: Xizor's Palace"/>
-    <card blueprintId="209_51" horizontal="true" title="Xizor's Palace: Sewer"/>
+    <card blueprintId="209_51o" horizontal="true" title="Xizor's Palace: Sewer"/>
     <card blueprintId="203_34" horizontal="true" title="Xizor's Palace: Uplink Station"/>
     <card blueprintId="10_29" horizontal="false" title="Agents Of Black Sun"/>
     <card blueprintId="200_131" horizontal="false" title="Bossk In Hound's Tooth"/>

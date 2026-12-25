@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="210_6" horizontal="false" title="BoShek, Gritty Smuggler"/>
+    <card blueprintId="210_6o" horizontal="false" title="BoShek, Gritty Smuggler"/>
     <card blueprintId="213_36" horizontal="false" title="Chewbacca"/>
     <card blueprintId="213_36" horizontal="false" title="Chewbacca"/>
     <card blueprintId="10_5" horizontal="false" title="Corran Horn"/>
@@ -12,7 +12,7 @@
     <card blueprintId="210_20" horizontal="false" title="Luke Skywalker, The Last Jedi"/>
     <card blueprintId="210_20" horizontal="false" title="Luke Skywalker, The Last Jedi"/>
     <card blueprintId="217_40" horizontal="false" title="Mara Jade"/>
-    <card blueprintId="201_3" horizontal="false" title="Melas"/>
+    <card blueprintId="201_3o" horizontal="false" title="Melas"/>
     <card blueprintId="10_12" horizontal="false" title="Mirax Terrik"/>
     <card blueprintId="222_25" horizontal="false" title="Nien Nunb, Sullustan Smuggler"/>
     <card blueprintId="213_39" horizontal="false" title="Qi'ra"/>
@@ -26,7 +26,7 @@
     <card blueprintId="218_26" horizontal="false" title="Ounee Ta"/>
     <card blueprintId="9_39" horizontal="false" title="Squadron Assignments"/>
     <card blueprintId="219_47" horizontal="false" title="Weather Vane"/>
-    <card blueprintId="200_47" horizontal="false" title="Wokling"/>
+    <card blueprintId="200_47o" horizontal="false" title="Wokling"/>
     <card blueprintId="12_52" horizontal="false" title="You've Got A Lot Of Guts Coming Here"/>
     <card blueprintId="12_53" horizontal="false" title="All Wings Report In &amp; Darklighter Spin"/>
     <card blueprintId="12_53" horizontal="false" title="All Wings Report In &amp; Darklighter Spin"/>
@@ -38,25 +38,25 @@
     <card blueprintId="6_62" horizontal="false" title="Choke"/>
     <card blueprintId="10_4" horizontal="false" title="Control &amp; Tunnel Vision"/>
     <card blueprintId="5_45" horizontal="false" title="Dodge"/>
-    <card blueprintId="216_28" horizontal="false" title="Free Ride &amp; Endor Celebration"/>
+    <card blueprintId="216_28o" horizontal="false" title="Free Ride &amp; Endor Celebration"/>
     <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
     <card blueprintId="2_50" horizontal="false" title="Houjix"/>
     <card blueprintId="225_8" horizontal="false" title="I Don't Need Their Scum, Either"/>
     <card blueprintId="106_5" horizontal="false" title="It's A Hit!"/>
-    <card blueprintId="200_54" horizontal="false" title="Jedi Levitation"/>
+    <card blueprintId="200_54o" horizontal="false" title="Jedi Levitation"/>
     <card blueprintId="218_24" horizontal="false" title="Local Defense &amp; Put That Down"/>
     <card blueprintId="4_57" horizontal="false" title="Moving To Attack Position"/>
     <card blueprintId="4_57" horizontal="false" title="Moving To Attack Position"/>
     <card blueprintId="1_100" horizontal="false" title="Old Ben"/>
     <card blueprintId="201_14" horizontal="false" title="Perimeter Scan"/>
-    <card blueprintId="207_14" horizontal="false" title="They're Tracking Us"/>
+    <card blueprintId="207_14o" horizontal="false" title="They're Tracking Us"/>
     <card blueprintId="213_55" horizontal="false" title="Corellia"/>
     <card blueprintId="12_84" horizontal="false" title="Tatooine"/>
     <card blueprintId="1_128" horizontal="true" title="Tatooine: Cantina"/>
     <card blueprintId="1_129" horizontal="true" title="Tatooine: Docking Bay 94"/>
     <card blueprintId="218_30" horizontal="true" title="Tatooine: Mos Eisley"/>
     <card blueprintId="10_26" horizontal="false" title="Watch Your Step"/>
-    <card blueprintId="220_7" horizontal="false" title="Millennium Falcon"/>
+    <card blueprintId="220_7o" horizontal="false" title="Millennium Falcon"/>
     <card blueprintId="218_27" horizontal="false" title="Outrider"/>
     <card blueprintId="10_20" horizontal="false" title="Pulsar Skate"/>
     <card blueprintId="203_21" horizontal="false" title="Wild Karrde"/>

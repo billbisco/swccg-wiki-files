@@ -28,7 +28,7 @@
     <card blueprintId="200_110" horizontal="false" title="Knowledge And Defense"/>
     <card blueprintId="218_13" horizontal="false" title="Ni Chuba Na??"/>
     <card blueprintId="12_144" horizontal="false" title="You Cannot Hide Forever &amp; Mobilization Points"/>
-    <card blueprintId="218_7" horizontal="false" title="A Dark Time For The Rebellion &amp; Tarkin's Orders"/>
+    <card blueprintId="218_7o" horizontal="false" title="A Dark Time For The Rebellion &amp; Tarkin's Orders"/>
     <card blueprintId="225_2" horizontal="false" title="Blast Points"/>
     <card blueprintId="201_35" horizontal="false" title="Cold Feet"/>
     <card blueprintId="221_13" horizontal="false" title="ComScan Detection"/>
@@ -40,7 +40,7 @@
     <card blueprintId="1_249" horizontal="false" title="Imperial Barrier"/>
     <card blueprintId="205_20" horizontal="false" title="Point Man"/>
     <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
-    <card blueprintId="200_123" horizontal="false" title="Sith Fury"/>
+    <card blueprintId="200_123o" horizontal="false" title="Sith Fury"/>
     <card blueprintId="11_90" horizontal="false" title="Watto's Chance Cube"/>
     <card blueprintId="12_163" horizontal="false" title="We Must Accelerate Our Plans"/>
     <card blueprintId="12_163" horizontal="false" title="We Must Accelerate Our Plans"/>

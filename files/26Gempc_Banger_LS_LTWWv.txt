@@ -6,7 +6,7 @@
     <card blueprintId="14_5" horizontal="false" title="Boss Nass"/>
     <card blueprintId="204_3" horizontal="false" title="Captain Hera Syndulla"/>
     <card blueprintId="200_5" horizontal="false" title="Chewie"/>
-    <card blueprintId="216_29" horizontal="false" title="Grogu"/>
+    <card blueprintId="216_29o" horizontal="false" title="Grogu"/>
     <card blueprintId="224_16" horizontal="false" title="Han Solo"/>
     <card blueprintId="11_4" horizontal="false" title="Jar Jar Binks"/>
     <card blueprintId="13_27" horizontal="false" title="Lando Calrissian, Scoundrel"/>
@@ -16,11 +16,11 @@
     <card blueprintId="218_3" horizontal="false" title="Master Qui-Gon With Lightsaber"/>
     <card blueprintId="108_4" horizontal="false" title="Obi-Wan With Lightsaber"/>
     <card blueprintId="203_10" horizontal="false" title="Padme Naberrie"/>
-    <card blueprintId="201_6" horizontal="false" title="R2-D2 (Artoo-Detoo)"/>
+    <card blueprintId="201_6o" horizontal="false" title="R2-D2 (Artoo-Detoo)"/>
     <card blueprintId="14_28" horizontal="false" title="Rep Been"/>
     <card blueprintId="209_10" horizontal="false" title="Rey With Lightsaber"/>
     <card blueprintId="11_13" horizontal="false" title="Threepio With His Parts Showing"/>
-    <card blueprintId="213_44" horizontal="false" title="Yoda, Master Of The Force"/>
+    <card blueprintId="213_44o" horizontal="false" title="Yoda, Master Of The Force"/>
     <card blueprintId="221_4" horizontal="false" title="Han's Medal"/>
     <card blueprintId="200_35" horizontal="false" title="Anger, Fear, Aggression"/>
     <card blueprintId="7_60" horizontal="false" title="Draw Their Fire"/>
@@ -30,7 +30,7 @@
     <card blueprintId="218_26" horizontal="false" title="Ounee Ta"/>
     <card blueprintId="112_7" horizontal="false" title="Seeking An Audience"/>
     <card blueprintId="9_39" horizontal="false" title="Squadron Assignments"/>
-    <card blueprintId="200_47" horizontal="false" title="Wokling"/>
+    <card blueprintId="200_47o" horizontal="false" title="Wokling"/>
     <card blueprintId="1_70" horizontal="false" title="A Few Maneuvers"/>
     <card blueprintId="12_53" horizontal="false" title="All Wings Report In &amp; Darklighter Spin"/>
     <card blueprintId="12_53" horizontal="false" title="All Wings Report In &amp; Darklighter Spin"/>
@@ -39,17 +39,17 @@
     <card blueprintId="12_53" horizontal="false" title="All Wings Report In &amp; Darklighter Spin"/>
     <card blueprintId="214_13" horizontal="false" title="Alter &amp; Friendly Fire"/>
     <card blueprintId="6_61" horizontal="false" title="Blaster Deflection"/>
-    <card blueprintId="204_18" horizontal="false" title="Escape Pod &amp; We're Doomed"/>
+    <card blueprintId="204_18o" horizontal="false" title="Escape Pod &amp; We're Doomed"/>
     <card blueprintId="201_13" horizontal="false" title="Hear Me Baby, Hold Together"/>
     <card blueprintId="2_50" horizontal="false" title="Houjix"/>
     <card blueprintId="207_13" horizontal="false" title="I Think I Can Handle Myself"/>
     <card blueprintId="12_59" horizontal="false" title="Inconsequential Barriers"/>
-    <card blueprintId="200_54" horizontal="false" title="Jedi Levitation"/>
+    <card blueprintId="200_54o" horizontal="false" title="Jedi Levitation"/>
     <card blueprintId="215_16" horizontal="false" title="Let The Wookiee Win"/>
-    <card blueprintId="210_24" horizontal="false" title="Quite A Mercenary"/>
+    <card blueprintId="210_24o" horizontal="false" title="Quite A Mercenary"/>
     <card blueprintId="1_105" horizontal="false" title="Rebel Barrier"/>
     <card blueprintId="211_2" horizontal="false" title="See You Around, Kid"/>
-    <card blueprintId="207_14" horizontal="false" title="They're Tracking Us"/>
+    <card blueprintId="207_14o" horizontal="false" title="They're Tracking Us"/>
     <card blueprintId="204_23" horizontal="false" title="You Do Have Your Moments"/>
     <card blueprintId="9_57" horizontal="true" title="Home One: Docking Bay"/>
     <card blueprintId="3_59" horizontal="true" title="Hoth: Echo Docking Bay"/>
@@ -57,7 +57,7 @@
     <card blueprintId="14_49" horizontal="true" title="Naboo: Boss Nass' Chambers"/>
     <card blueprintId="14_50" horizontal="true" title="Naboo: Otoh Gunga Entrance"/>
     <card blueprintId="202_7" horizontal="false" title="Azure Angel"/>
-    <card blueprintId="220_7" horizontal="false" title="Millennium Falcon"/>
+    <card blueprintId="220_7o" horizontal="false" title="Millennium Falcon"/>
     <card blueprintId="209_31" horizontal="false" title="Red 5"/>
     <card blueprintId="7_162" horizontal="false" title="X-wing Laser Cannon"/>
     <cardOutsideDeck blueprintId="200_16" horizontal="false" title="The Mythrol"/>

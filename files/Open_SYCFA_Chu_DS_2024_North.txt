@@ -1,16 +1,18 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Death Star played: GEMP has no card with its text; 2_143 (Death Star) stands in -->
+    <card blueprintId="111_6" horizontal="false" title="Set Your Course For Alderaan"/>
     <card blueprintId="200_71" horizontal="false" title="4-LOM With Concussion Rifle"/>
     <card blueprintId="200_73" horizontal="false" title="Admiral Motti"/>
     <card blueprintId="200_76" horizontal="false" title="Count Dooku"/>
     <card blueprintId="14_77" horizontal="false" title="Darth Maul With Lightsaber"/>
     <card blueprintId="7_175" horizontal="false" title="Darth Vader, Dark Lord Of The Sith"/>
     <card blueprintId="10_40" horizontal="false" title="Grand Admiral Thrawn"/>
-    <card blueprintId="208_34" horizontal="false" title="Lord Maul With Lightsaber"/>
+    <card blueprintId="208_34o" horizontal="false" title="Lord Maul With Lightsaber"/>
     <card blueprintId="208_35" horizontal="false" title="Lord Sidious"/>
     <card blueprintId="7_218" horizontal="false" title="A Bright Center To The Universe"/>
     <card blueprintId="11_68" horizontal="false" title="A Million Voices Crying Out"/>
-    <card blueprintId="217_1" horizontal="false" title="An Effective Demonstration"/>
+    <card blueprintId="217_1o" horizontal="false" title="An Effective Demonstration"/>
     <card blueprintId="200_107" horizontal="false" title="Image Of The Dark Lord"/>
     <card blueprintId="200_110" horizontal="false" title="Knowledge And Defense"/>
     <card blueprintId="200_111" horizontal="false" title="Kuat Drive Yards"/>
@@ -19,7 +21,7 @@
     <card blueprintId="12_140" horizontal="false" title="The Phantom Menace"/>
     <card blueprintId="12_140" horizontal="false" title="The Phantom Menace"/>
     <card blueprintId="2_130" horizontal="false" title="Commence Primary Ignition"/>
-    <card blueprintId="200_120" horizontal="false" title="Force Push"/>
+    <card blueprintId="601_80" horizontal="false" title="Force Push"/>
     <card blueprintId="2_132" horizontal="false" title="Ghhhk"/>
     <card blueprintId="12_148" horizontal="false" title="Imperial Artillery"/>
     <card blueprintId="9_137" horizontal="false" title="Imperial Command"/>
@@ -48,14 +50,13 @@
     <card blueprintId="208_50" horizontal="false" title="Jedha"/>
     <card blueprintId="6_168" horizontal="false" title="Nal Hutta"/>
     <card blueprintId="203_33" horizontal="false" title="Tatooine"/>
-    <card blueprintId="111_6" horizontal="false" title="Set Your Course For Alderaan"/>
     <card blueprintId="219_2" horizontal="false" title="Chimaera"/>
     <card blueprintId="200_133" horizontal="false" title="Conquest"/>
     <card blueprintId="216_8" horizontal="false" title="Devastator"/>
     <card blueprintId="214_5" horizontal="false" title="Intimidator &amp; Persecutor"/>
     <card blueprintId="214_5" horizontal="false" title="Intimidator &amp; Persecutor"/>
     <card blueprintId="9_158" horizontal="false" title="Judicator"/>
-    <card blueprintId="201_41" horizontal="false" title="Stalker"/>
+    <card blueprintId="201_41o" horizontal="false" title="Stalker"/>
     <card blueprintId="219_22" horizontal="false" title="Thunderflare"/>
     <card blueprintId="3_153" horizontal="false" title="Tyrant"/>
     <card blueprintId="211_24" horizontal="false" title="Vengeance"/>

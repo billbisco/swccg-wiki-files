@@ -1,22 +1,22 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="210_6" horizontal="false" title="BoShek, Gritty Smuggler"/>
-    <card blueprintId="213_35" horizontal="false" title="Captain Lando Calrissian"/>
+    <card blueprintId="210_6o" horizontal="false" title="BoShek, Gritty Smuggler"/>
+    <card blueprintId="213_35o" horizontal="false" title="Captain Lando Calrissian"/>
     <card blueprintId="213_36" horizontal="false" title="Chewbacca"/>
     <card blueprintId="10_5" horizontal="false" title="Corran Horn"/>
     <card blueprintId="10_6" horizontal="false" title="Dash Rendar"/>
     <card blueprintId="203_4" horizontal="false" title="Ellorrs Madak, Pilot Instructor"/>
     <card blueprintId="224_16" horizontal="false" title="Han Solo"/>
     <card blueprintId="203_7" horizontal="false" title="Leslomy Tacema"/>
-    <card blueprintId="200_21" horizontal="false" title="Luke Skywalker, Rebel Scout"/>
-    <card blueprintId="200_21" horizontal="false" title="Luke Skywalker, Rebel Scout"/>
-    <card blueprintId="200_21" horizontal="false" title="Luke Skywalker, Rebel Scout"/>
+    <card blueprintId="200_21o" horizontal="false" title="Luke Skywalker, Rebel Scout"/>
+    <card blueprintId="200_21o" horizontal="false" title="Luke Skywalker, Rebel Scout"/>
+    <card blueprintId="200_21o" horizontal="false" title="Luke Skywalker, Rebel Scout"/>
     <card blueprintId="217_40" horizontal="false" title="Mara Jade"/>
-    <card blueprintId="201_3" horizontal="false" title="Melas"/>
+    <card blueprintId="201_3o" horizontal="false" title="Melas"/>
     <card blueprintId="10_12" horizontal="false" title="Mirax Terrik"/>
     <card blueprintId="222_25" horizontal="false" title="Nien Nunb, Sullustan Smuggler"/>
-    <card blueprintId="201_4" horizontal="false" title="Obi-Wan Kenobi"/>
-    <card blueprintId="213_39^" horizontal="false" title="Qi'ra"/>
+    <card blueprintId="201_4o" horizontal="false" title="Obi-Wan Kenobi"/>
+    <card blueprintId="213_39" horizontal="false" title="Qi'ra"/>
     <card blueprintId="213_41" horizontal="false" title="Rio Durant"/>
     <card blueprintId="10_24" horizontal="false" title="Talon Karrde"/>
     <card blueprintId="202_3" horizontal="false" title="Wedge Antilles"/>
@@ -28,7 +28,7 @@
     <card blueprintId="9_38" horizontal="false" title="Menace Fades"/>
     <card blueprintId="218_26" horizontal="false" title="Ounee Ta"/>
     <card blueprintId="9_39" horizontal="false" title="Squadron Assignments"/>
-    <card blueprintId="200_47" horizontal="false" title="Wokling"/>
+    <card blueprintId="200_47o" horizontal="false" title="Wokling"/>
     <card blueprintId="12_53" horizontal="false" title="All Wings Report In &amp; Darklighter Spin"/>
     <card blueprintId="12_53" horizontal="false" title="All Wings Report In &amp; Darklighter Spin"/>
     <card blueprintId="12_53" horizontal="false" title="All Wings Report In &amp; Darklighter Spin"/>
@@ -50,13 +50,13 @@
     <card blueprintId="4_57" horizontal="false" title="Moving To Attack Position"/>
     <card blueprintId="4_57" horizontal="false" title="Moving To Attack Position"/>
     <card blueprintId="213_55" horizontal="false" title="Corellia"/>
-    <card blueprintId="213_57" horizontal="false" title="Kessel"/>
+    <card blueprintId="213_57o" horizontal="false" title="Kessel"/>
     <card blueprintId="12_84" horizontal="false" title="Tatooine"/>
     <card blueprintId="1_128" horizontal="true" title="Tatooine: Cantina"/>
     <card blueprintId="1_129" horizontal="true" title="Tatooine: Docking Bay 94"/>
     <card blueprintId="218_30" horizontal="true" title="Tatooine: Mos Eisley"/>
     <card blueprintId="10_26" horizontal="false" title="Watch Your Step"/>
-    <card blueprintId="220_7" horizontal="false" title="Millennium Falcon"/>
+    <card blueprintId="220_7o" horizontal="false" title="Millennium Falcon"/>
     <card blueprintId="218_27" horizontal="false" title="Outrider"/>
     <card blueprintId="10_20" horizontal="false" title="Pulsar Skate"/>
     <card blueprintId="210_3" horizontal="false" title="Anakin's Lightsaber"/>

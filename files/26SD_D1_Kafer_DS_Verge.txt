@@ -13,28 +13,28 @@
     <card blueprintId="10_40" horizontal="false" title="Grand Admiral Thrawn"/>
     <card blueprintId="200_82" horizontal="false" title="Grand Moff Tarkin"/>
     <card blueprintId="200_82" horizontal="false" title="Grand Moff Tarkin"/>
-    <card blueprintId="208_32" horizontal="false" title="Kir Kanos"/>
+    <card blueprintId="208_32o" horizontal="false" title="Kir Kanos"/>
     <card blueprintId="209_36" horizontal="false" title="Krennic, Death Star Commandant"/>
     <card blueprintId="200_85" horizontal="false" title="Maarek Stele, The Emperor's Reach"/>
     <card blueprintId="200_86" horizontal="false" title="Mara Jade With Lightsaber"/>
-    <card blueprintId="212_2" horizontal="false" title="Moff Gideon"/>
+    <card blueprintId="212_2o" horizontal="false" title="Moff Gideon"/>
     <card blueprintId="208_36" horizontal="false" title="Myn Kyneugh"/>
     <card blueprintId="106_16" horizontal="false" title="Stormtrooper Cadet"/>
     <card blueprintId="13_87" horizontal="false" title="Stormtrooper Garrison"/>
     <card blueprintId="13_87" horizontal="false" title="Stormtrooper Garrison"/>
     <card blueprintId="216_18" horizontal="false" title="Shield Gate"/>
     <card blueprintId="200_109" horizontal="false" title="Coarse And Rough And Irritating"/>
-    <card blueprintId="218_9" horizontal="false" title="Crush The Rebellion"/>
+    <card blueprintId="218_9o" horizontal="false" title="Crush The Rebellion"/>
     <card blueprintId="205_17" horizontal="false" title="I Am Your Father"/>
     <card blueprintId="12_135" horizontal="false" title="Imperial Arrest Order &amp; Secret Plans"/>
-    <card blueprintId="201_30" horizontal="false" title="Imperial Enforcement"/>
+    <card blueprintId="201_30o" horizontal="false" title="Imperial Enforcement"/>
     <card blueprintId="200_110" horizontal="false" title="Knowledge And Defense"/>
     <card blueprintId="112_16" horizontal="false" title="No Escape"/>
     <card blueprintId="7_242" horizontal="false" title="Strategic Reserves"/>
-    <card blueprintId="218_7" horizontal="false" title="A Dark Time For The Rebellion &amp; Tarkin's Orders"/>
+    <card blueprintId="218_7o" horizontal="false" title="A Dark Time For The Rebellion &amp; Tarkin's Orders"/>
     <card blueprintId="225_2" horizontal="false" title="Blast Points"/>
     <card blueprintId="221_13" horizontal="false" title="ComScan Detection"/>
-    <card blueprintId="200_120" horizontal="false" title="Force Push"/>
+    <card blueprintId="601_80" horizontal="false" title="Force Push"/>
     <card blueprintId="2_132" horizontal="false" title="Ghhhk"/>
     <card blueprintId="200_122" horizontal="false" title="Imbalance &amp; Kintan Strider"/>
     <card blueprintId="1_249" horizontal="false" title="Imperial Barrier"/>
@@ -51,10 +51,10 @@
     <card blueprintId="7_282" horizontal="true" title="Executor: Docking Bay"/>
     <card blueprintId="216_13" horizontal="false" title="Scarif"/>
     <card blueprintId="216_14" horizontal="true" title="Scarif: Beach"/>
-    <card blueprintId="216_15" horizontal="true" title="Scarif: Citadel Tower"/>
-    <card blueprintId="216_16" horizontal="true" title="Scarif: Command Center"/>
+    <card blueprintId="216_15o" horizontal="true" title="Scarif: Citadel Tower"/>
+    <card blueprintId="216_16o" horizontal="true" title="Scarif: Command Center"/>
     <card blueprintId="216_17" horizontal="true" title="Scarif: Landing Pad Five (Docking Bay)"/>
-    <card blueprintId="216_11" horizontal="false" title="On The Verge Of Greatness"/>
+    <card blueprintId="216_11o" horizontal="false" title="On The Verge Of Greatness"/>
     <card blueprintId="216_8" horizontal="false" title="Devastator"/>
     <card blueprintId="223_12" horizontal="false" title="Eli Vanto In Dreadnaught"/>
     <card blueprintId="2_155" horizontal="false" title="Victory-Class Star Destroyer"/>

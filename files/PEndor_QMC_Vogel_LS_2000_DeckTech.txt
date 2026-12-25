@@ -1,15 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
     <card blueprintId="109_4" horizontal="false" title="Quiet Mining Colony"/>
-    <card blueprintId="5_76" horizontal="false" title="Bespin"/>
-    <card blueprintId="5_80" horizontal="true" title="Cloud City: Guest Quarters"/>
-    <card blueprintId="5_85" horizontal="false" title="Clouds"/>
-    <card blueprintId="5_85" horizontal="false" title="Clouds"/>
-    <card blueprintId="5_85" horizontal="false" title="Clouds"/>
-    <card blueprintId="7_114" horizontal="true" title="Cloud City: North Corridor"/>
-    <card blueprintId="5_77" horizontal="false" title="Bespin: Cloud City"/>
-    <card blueprintId="7_113" horizontal="true" title="Cloud City: Downtown Plaza"/>
-    <card blueprintId="7_115" horizontal="true" title="Cloud City: West Gallery"/>
     <card blueprintId="1_21" horizontal="false" title="Obi-Wan Kenobi"/>
     <card blueprintId="108_4" horizontal="false" title="Obi-Wan With Lightsaber"/>
     <card blueprintId="5_7" horizontal="false" title="Princess Leia"/>
@@ -27,6 +18,34 @@
     <card blueprintId="5_8" horizontal="false" title="Tibanna Gas Miner"/>
     <card blueprintId="6_33" horizontal="false" title="Pucumir Thryss"/>
     <card blueprintId="6_33" horizontal="false" title="Pucumir Thryss"/>
+    <card blueprintId="4_11" horizontal="false" title="Landing Claw"/>
+    <card blueprintId="4_11" horizontal="false" title="Landing Claw"/>
+    <card blueprintId="7_69" horizontal="false" title="Maneuvering Flaps"/>
+    <card blueprintId="7_55" horizontal="false" title="Cloud City Celebration"/>
+    <card blueprintId="3_32o" horizontal="false" title="Bacta Tank"/>
+    <card blueprintId="1_55" horizontal="false" title="Mantellian Savrip"/>
+    <card blueprintId="7_81" horizontal="false" title="Wise Advice"/>
+    <card blueprintId="2_41o" horizontal="false" title="What're You Tryin' To Push On Us?"/>
+    <card blueprintId="5_29" horizontal="false" title="Uncontrollable Fury"/>
+    <card blueprintId="6_64" horizontal="false" title="Don't Forget The Droids"/>
+    <card blueprintId="6_64" horizontal="false" title="Don't Forget The Droids"/>
+    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
+    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
+    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
+    <card blueprintId="4_67" horizontal="false" title="Tunnel Vision"/>
+    <card blueprintId="4_67" horizontal="false" title="Tunnel Vision"/>
+    <card blueprintId="1_105" horizontal="false" title="Rebel Barrier"/>
+    <card blueprintId="4_66" horizontal="false" title="Transmission Terminated"/>
+    <card blueprintId="2_57" horizontal="false" title="Sorry About The Mess"/>
+    <card blueprintId="5_76" horizontal="false" title="Bespin"/>
+    <card blueprintId="5_80" horizontal="true" title="Cloud City: Guest Quarters"/>
+    <card blueprintId="5_85" horizontal="false" title="Clouds"/>
+    <card blueprintId="5_85" horizontal="false" title="Clouds"/>
+    <card blueprintId="5_85" horizontal="false" title="Clouds"/>
+    <card blueprintId="7_114" horizontal="true" title="Cloud City: North Corridor"/>
+    <card blueprintId="5_77" horizontal="false" title="Bespin: Cloud City"/>
+    <card blueprintId="7_113" horizontal="true" title="Cloud City: Downtown Plaza"/>
+    <card blueprintId="7_115" horizontal="true" title="Cloud City: West Gallery"/>
     <card blueprintId="109_5" horizontal="false" title="Z-95 Bespin Defense Fighter"/>
     <card blueprintId="109_5" horizontal="false" title="Z-95 Bespin Defense Fighter"/>
     <card blueprintId="109_5" horizontal="false" title="Z-95 Bespin Defense Fighter"/>
@@ -41,23 +60,4 @@
     <card blueprintId="5_88" horizontal="false" title="Cloud Car"/>
     <card blueprintId="5_88" horizontal="false" title="Cloud Car"/>
     <card blueprintId="5_88" horizontal="false" title="Cloud Car"/>
-    <card blueprintId="4_11" horizontal="false" title="Landing Claw"/>
-    <card blueprintId="4_11" horizontal="false" title="Landing Claw"/>
-    <card blueprintId="6_64" horizontal="false" title="Don't Forget The Droids"/>
-    <card blueprintId="6_64" horizontal="false" title="Don't Forget The Droids"/>
-    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
-    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
-    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
-    <card blueprintId="4_67" horizontal="false" title="Tunnel Vision"/>
-    <card blueprintId="4_67" horizontal="false" title="Tunnel Vision"/>
-    <card blueprintId="1_105" horizontal="false" title="Rebel Barrier"/>
-    <card blueprintId="4_66" horizontal="false" title="Transmission Terminated"/>
-    <card blueprintId="2_57" horizontal="false" title="Sorry About The Mess"/>
-    <card blueprintId="7_69" horizontal="false" title="Maneuvering Flaps"/>
-    <card blueprintId="7_55" horizontal="false" title="Cloud City Celebration"/>
-    <card blueprintId="3_32" horizontal="false" title="Bacta Tank"/>
-    <card blueprintId="1_55" horizontal="false" title="Mantellian Savrip"/>
-    <card blueprintId="7_81" horizontal="false" title="Wise Advice"/>
-    <card blueprintId="2_41" horizontal="false" title="What're You Tryin' To Push On Us?"/>
-    <card blueprintId="5_29" horizontal="false" title="Uncontrollable Fury"/>
 </deck>

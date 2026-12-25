@@ -1,32 +1,32 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
     <card blueprintId="200_5" horizontal="false" title="Chewie"/>
-    <card blueprintId="209_6^" horizontal="false" title="General Kenobi"/>
+    <card blueprintId="209_6" horizontal="false" title="General Kenobi"/>
     <card blueprintId="224_16" horizontal="false" title="Han Solo"/>
     <card blueprintId="206_4" horizontal="false" title="Jyn Erso"/>
     <card blueprintId="226_19" horizontal="false" title="Kelnacca"/>
-    <card blueprintId="210_19^" horizontal="false" title="Kit Fisto"/>
+    <card blueprintId="210_19" horizontal="false" title="Kit Fisto"/>
     <card blueprintId="13_27" horizontal="false" title="Lando Calrissian, Scoundrel"/>
-    <card blueprintId="200_20^" horizontal="false" title="Luke Skywalker"/>
-    <card blueprintId="201_42" horizontal="false" title="Mace Windu"/>
+    <card blueprintId="200_20" horizontal="false" title="Luke Skywalker"/>
+    <card blueprintId="201_2" horizontal="false" title="Mace Windu"/>
     <card blueprintId="201_5" horizontal="false" title="Princess Leia"/>
     <card blueprintId="213_40" horizontal="false" title="Qui-Gon Jinn, Serene Jedi"/>
     <card blueprintId="213_40" horizontal="false" title="Qui-Gon Jinn, Serene Jedi"/>
-    <card blueprintId="209_10^" horizontal="false" title="Rey With Lightsaber"/>
-    <card blueprintId="209_10^" horizontal="false" title="Rey With Lightsaber"/>
+    <card blueprintId="209_10" horizontal="false" title="Rey With Lightsaber"/>
+    <card blueprintId="209_10" horizontal="false" title="Rey With Lightsaber"/>
     <card blueprintId="11_14" horizontal="false" title="Threepio With His Parts Showing"/>
-    <card blueprintId="213_44" horizontal="false" title="Yoda, Master Of The Force"/>
-    <card blueprintId="213_44" horizontal="false" title="Yoda, Master Of The Force"/>
+    <card blueprintId="213_44o" horizontal="false" title="Yoda, Master Of The Force"/>
+    <card blueprintId="213_44o" horizontal="false" title="Yoda, Master Of The Force"/>
     <card blueprintId="200_35" horizontal="false" title="Anger, Fear, Aggression"/>
     <card blueprintId="1_48" horizontal="false" title="Disarmed"/>
     <card blueprintId="1_48" horizontal="false" title="Disarmed"/>
-    <card blueprintId="200_39^" horizontal="false" title="I Don't Like Sand"/>
-    <card blueprintId="210_17^" horizontal="false" title="Jedi Business"/>
+    <card blueprintId="200_39" horizontal="false" title="I Don't Like Sand"/>
+    <card blueprintId="210_17" horizontal="false" title="Jedi Business"/>
     <card blueprintId="213_47" horizontal="false" title="Meditation"/>
     <card blueprintId="9_38" horizontal="false" title="Menace Fades"/>
     <card blueprintId="218_26" horizontal="false" title="Ounee Ta"/>
     <card blueprintId="9_39" horizontal="false" title="Squadron Assignments"/>
-    <card blueprintId="200_47" horizontal="false" title="Wokling"/>
+    <card blueprintId="200_47o" horizontal="false" title="Wokling"/>
     <card blueprintId="216_46" horizontal="false" title="Wookiee Homestead"/>
     <card blueprintId="11_29" horizontal="false" title="A Jedi's Resilience"/>
     <card blueprintId="11_29" horizontal="false" title="A Jedi's Resilience"/>
@@ -42,9 +42,9 @@
     <card blueprintId="225_8" horizontal="false" title="I Don't Need Their Scum, Either"/>
     <card blueprintId="200_53" horizontal="false" title="Impressive, Most Impressive"/>
     <card blueprintId="1_90" horizontal="false" title="It Could Be Worse"/>
-    <card blueprintId="200_54" horizontal="false" title="Jedi Levitation"/>
+    <card blueprintId="200_54o" horizontal="false" title="Jedi Levitation"/>
     <card blueprintId="215_16" horizontal="false" title="Let The Wookiee Win"/>
-    <card blueprintId="209_21" horizontal="false" title="Odin Nesloor &amp; First Aid"/>
+    <card blueprintId="209_21o" horizontal="false" title="Odin Nesloor &amp; First Aid"/>
     <card blueprintId="1_109" horizontal="false" title="Sense"/>
     <card blueprintId="1_109" horizontal="false" title="Sense"/>
     <card blueprintId="2_57" horizontal="false" title="Sorry About The Mess"/>
@@ -53,8 +53,8 @@
     <card blueprintId="2_64" horizontal="false" title="Kashyyyk"/>
     <card blueprintId="226_17" horizontal="true" title="Kashyyyk: Chewie's Hut"/>
     <card blueprintId="215_13" horizontal="true" title="Kashyyyk: Forest Depths"/>
-    <card blueprintId="215_14" horizontal="true" title="Kashyyyk: Kachirho"/>
-    <card blueprintId="220_7" horizontal="false" title="Millennium Falcon"/>
+    <card blueprintId="215_14o" horizontal="true" title="Kashyyyk: Kachirho"/>
+    <card blueprintId="220_7o" horizontal="false" title="Millennium Falcon"/>
     <card blueprintId="209_31" horizontal="false" title="Red 5"/>
     <card blueprintId="200_67" horizontal="false" title="Wedge In Red Squadron 1"/>
     <card blueprintId="211_33" horizontal="false" title="Jedi Lightsaber"/>

@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Hyperwave Scan (V) played: GEMP has no card with its text; 221_22 (Hyperwave Scan) stands in -->
+    <card blueprintId="7_297" horizontal="false" title="Hunt Down And Destroy The Jedi"/>
     <card blueprintId="1_210" horizontal="false" title="Blast Door Controls"/>
     <card blueprintId="7_229" horizontal="false" title="First Strike"/>
     <card blueprintId="221_22" horizontal="false" title="Hyperwave Scan"/>
@@ -15,7 +17,7 @@
     <card blueprintId="1_243" horizontal="false" title="Elis Helrot"/>
     <card blueprintId="200_119" horizontal="false" title="Force Field"/>
     <card blueprintId="9_136" horizontal="false" title="Force Lightning"/>
-    <card blueprintId="200_120" horizontal="false" title="Force Push"/>
+    <card blueprintId="601_80" horizontal="false" title="Force Push"/>
     <card blueprintId="1_248" horizontal="false" title="I Have You Now"/>
     <card blueprintId="205_20" horizontal="false" title="Point Man"/>
     <card blueprintId="10_47" horizontal="false" title="Sniper &amp; Dark Strike"/>
@@ -23,7 +25,7 @@
     <card blueprintId="208_45" horizontal="false" title="Sonic Bombardment"/>
     <card blueprintId="208_45" horizontal="false" title="Sonic Bombardment"/>
     <card blueprintId="200_125" horizontal="false" title="Surface Defense"/>
-    <card blueprintId="211_16" horizontal="false" title="Vader's Anger"/>
+    <card blueprintId="211_16o" horizontal="false" title="Vader's Anger"/>
     <card blueprintId="12_163" horizontal="false" title="We Must Accelerate Our Plans"/>
     <card blueprintId="12_163" horizontal="false" title="We Must Accelerate Our Plans"/>
     <card blueprintId="12_163" horizontal="false" title="We Must Accelerate Our Plans"/>
@@ -34,7 +36,6 @@
     <card blueprintId="4_161" horizontal="true" title="Executor: Holotheatre"/>
     <card blueprintId="4_163" horizontal="true" title="Executor: Meditation Chamber"/>
     <card blueprintId="209_50" horizontal="true" title="Mustafar: Vader's Castle"/>
-    <card blueprintId="7_297" horizontal="false" title="Hunt Down And Destroy The Jedi"/>
     <card blueprintId="9_156" horizontal="false" title="Emperor's Personal Shuttle"/>
     <card blueprintId="9_156" horizontal="false" title="Emperor's Personal Shuttle"/>
     <card blueprintId="12_182" horizontal="false" title="Maul's Sith Infiltrator"/>

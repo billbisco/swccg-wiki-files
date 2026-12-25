@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <card blueprintId="8_167" horizontal="false" title="Endor Operations"/>
     <card blueprintId="3_82" horizontal="false" title="Admiral Ozzel"/>
     <card blueprintId="10_31" horizontal="false" title="Arica"/>
     <card blueprintId="9_100" horizontal="false" title="Captain Godherdt"/>
@@ -9,7 +10,7 @@
     <card blueprintId="10_40" horizontal="false" title="Grand Admiral Thrawn"/>
     <card blueprintId="200_82" horizontal="false" title="Grand Moff Tarkin"/>
     <card blueprintId="10_41" horizontal="false" title="Guri"/>
-    <card blueprintId="208_34" horizontal="false" title="Lord Maul With Lightsaber"/>
+    <card blueprintId="208_34o" horizontal="false" title="Lord Maul With Lightsaber"/>
     <card blueprintId="2_100" horizontal="false" title="R3-T6 (Arthree-Teesix)"/>
     <card blueprintId="8_111" horizontal="false" title="Sergeant Barich"/>
     <card blueprintId="8_112" horizontal="false" title="Sergeant Elsek"/>
@@ -33,11 +34,11 @@
     <card blueprintId="1_240" horizontal="false" title="Dark Jedi Presence"/>
     <card blueprintId="1_240" horizontal="false" title="Dark Jedi Presence"/>
     <card blueprintId="1_240" horizontal="false" title="Dark Jedi Presence"/>
-    <card blueprintId="200_120" horizontal="false" title="Force Push"/>
+    <card blueprintId="601_80" horizontal="false" title="Force Push"/>
     <card blueprintId="1_246" horizontal="false" title="Full Scale Alert"/>
     <card blueprintId="1_246" horizontal="false" title="Full Scale Alert"/>
     <card blueprintId="10_39" horizontal="false" title="Ghhhk &amp; Those Rebels Won't Escape Us"/>
-    <card blueprintId="209_48" horizontal="false" title="Lana Dobreed &amp; Sacrifice"/>
+    <card blueprintId="209_48o" horizontal="false" title="Lana Dobreed &amp; Sacrifice"/>
     <card blueprintId="205_20" horizontal="false" title="Point Man"/>
     <card blueprintId="205_20" horizontal="false" title="Point Man"/>
     <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
@@ -58,6 +59,5 @@
     <card blueprintId="8_166" horizontal="true" title="Endor: Landing Platform (Docking Bay)"/>
     <card blueprintId="7_282" horizontal="true" title="Executor: Docking Bay"/>
     <card blueprintId="1_297" horizontal="true" title="Yavin 4: Docking Bay"/>
-    <card blueprintId="8_167" horizontal="false" title="Endor Operations"/>
     <card blueprintId="4_167" horizontal="false" title="Executor"/>
 </deck>

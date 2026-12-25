@@ -9,18 +9,18 @@
     <card blueprintId="208_38" horizontal="false" title="Alert My Star Destroyer!"/>
     <card blueprintId="200_109" horizontal="false" title="Coarse And Rough And Irritating"/>
     <card blueprintId="7_227" horizontal="false" title="Dreaded Imperial Starfleet"/>
-    <card blueprintId="107_4" horizontal="false" title="Flagship Operations"/>
+    <card blueprintId="9_125" horizontal="false" title="Flagship Operations"/>
     <card blueprintId="12_135" horizontal="false" title="Imperial Arrest Order &amp; Secret Plans"/>
     <card blueprintId="200_108" horizontal="false" title="Imperial Decree"/>
-    <card blueprintId="200_110^" horizontal="false" title="Knowledge And Defense"/>
+    <card blueprintId="200_110" horizontal="false" title="Knowledge And Defense"/>
     <card blueprintId="1_222" horizontal="false" title="Lateral Damage"/>
-    <card blueprintId="219_16" horizontal="false" title="No Escape"/>
+    <card blueprintId="219_16o" horizontal="false" title="No Escape"/>
     <card blueprintId="7_241" horizontal="false" title="Sienar Fleet Systems"/>
     <card blueprintId="200_112" horizontal="false" title="Something Special Planned For Them"/>
     <card blueprintId="208_41" horizontal="false" title="Tarkin's Bounty"/>
-    <card blueprintId="217_23" horizontal="false" title="Tragedy Of Plagueis"/>
+    <card blueprintId="217_23o" horizontal="false" title="Tragedy Of Plagueis"/>
     <card blueprintId="12_144" horizontal="false" title="You Cannot Hide Forever &amp; Mobilization Points"/>
-    <card blueprintId="215_25" horizontal="false" title="Emperor's Orders"/>
+    <card blueprintId="215_25o" horizontal="false" title="Emperor's Orders"/>
     <card blueprintId="217_20" horizontal="false" title="Revenge Of The Sith"/>
     <card blueprintId="10_34" horizontal="false" title="Control &amp; Set For Stun"/>
     <card blueprintId="10_34" horizontal="false" title="Control &amp; Set For Stun"/>
@@ -28,9 +28,9 @@
     <card blueprintId="9_136" horizontal="false" title="Force Lightning"/>
     <card blueprintId="9_136" horizontal="false" title="Force Lightning"/>
     <card blueprintId="9_136" horizontal="false" title="Force Lightning"/>
-    <card blueprintId="200_120" horizontal="false" title="Force Push"/>
-    <card blueprintId="200_120" horizontal="false" title="Force Push"/>
-    <card blueprintId="217_21" horizontal="false" title="Rise Of The Sith"/>
+    <card blueprintId="601_80" horizontal="false" title="Force Push"/>
+    <card blueprintId="601_80" horizontal="false" title="Force Push"/>
+    <card blueprintId="217_21o" horizontal="false" title="Rise Of The Sith"/>
     <card blueprintId="12_163" horizontal="false" title="We Must Accelerate Our Plans"/>
     <card blueprintId="12_163" horizontal="false" title="We Must Accelerate Our Plans"/>
     <card blueprintId="12_163" horizontal="false" title="We Must Accelerate Our Plans"/>

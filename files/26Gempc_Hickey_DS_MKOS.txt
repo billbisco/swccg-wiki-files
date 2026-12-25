@@ -1,22 +1,22 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="216_2" horizontal="false" title="Alien Mob"/>
-    <card blueprintId="216_2" horizontal="false" title="Alien Mob"/>
-    <card blueprintId="216_2" horizontal="false" title="Alien Mob"/>
+    <card blueprintId="216_2o" horizontal="false" title="Alien Mob"/>
+    <card blueprintId="216_2o" horizontal="false" title="Alien Mob"/>
+    <card blueprintId="216_2o" horizontal="false" title="Alien Mob"/>
     <card blueprintId="212_3" horizontal="false" title="Aurra Sing With Blaster Rifle"/>
     <card blueprintId="225_1" horizontal="false" title="Bib Fortuna"/>
     <card blueprintId="13_59" horizontal="false" title="Boba Fett, Bounty Hunter"/>
     <card blueprintId="13_59" horizontal="false" title="Boba Fett, Bounty Hunter"/>
     <card blueprintId="203_24" horizontal="false" title="Cad Bane"/>
     <card blueprintId="106_11" horizontal="false" title="Chall Bekan"/>
-    <card blueprintId="203_26" horizontal="false" title="Darth Maul, Lone Hunter"/>
-    <card blueprintId="200_79" horizontal="false" title="Dengar With Blaster Carbine"/>
+    <card blueprintId="203_26o" horizontal="false" title="Darth Maul, Lone Hunter"/>
+    <card blueprintId="601_6" horizontal="false" title="Dengar With Blaster Carbine"/>
     <card blueprintId="209_35" horizontal="false" title="Dr. Chelli Lona Aphra"/>
     <card blueprintId="10_37" horizontal="false" title="Dr. Evazan &amp; Ponda Baba"/>
-    <card blueprintId="213_4" horizontal="false" title="Dryden Vos"/>
+    <card blueprintId="213_4o" horizontal="false" title="Dryden Vos"/>
     <card blueprintId="204_42" horizontal="false" title="Greedo"/>
-    <card blueprintId="205_13^" horizontal="false" title="Hondo Ohnaka"/>
-    <card blueprintId="200_84" horizontal="false" title="Jabba The Hutt"/>
+    <card blueprintId="205_13" horizontal="false" title="Hondo Ohnaka"/>
+    <card blueprintId="200_84o" horizontal="false" title="Jabba The Hutt"/>
     <card blueprintId="201_25" horizontal="false" title="Jango Fett"/>
     <card blueprintId="211_3" horizontal="false" title="Lady Proxima"/>
     <card blueprintId="200_86" horizontal="false" title="Mara Jade With Lightsaber"/>
@@ -31,9 +31,9 @@
     <card blueprintId="217_14" horizontal="false" title="Blast Door Controls"/>
     <card blueprintId="200_109" horizontal="false" title="Coarse And Rough And Irritating"/>
     <card blueprintId="7_229" horizontal="false" title="First Strike"/>
-    <card blueprintId="201_31" horizontal="false" title="Jabba's Haven"/>
+    <card blueprintId="201_31o" horizontal="false" title="Jabba's Haven"/>
     <card blueprintId="200_110" horizontal="false" title="Knowledge And Defense"/>
-    <card blueprintId="221_27" horizontal="false" title="Power Of The Hutt"/>
+    <card blueprintId="221_27o" horizontal="false" title="Power Of The Hutt"/>
     <card blueprintId="6_149" horizontal="false" title="Scum And Villainy"/>
     <card blueprintId="200_112" horizontal="false" title="Something Special Planned For Them"/>
     <card blueprintId="225_2" horizontal="false" title="Blast Points"/>

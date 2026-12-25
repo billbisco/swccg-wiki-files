@@ -12,7 +12,7 @@
     <card blueprintId="200_82" horizontal="false" title="Grand Moff Tarkin"/>
     <card blueprintId="223_15" horizontal="false" title="JS-1975"/>
     <card blueprintId="200_85" horizontal="false" title="Maarek Stele, The Emperor's Reach"/>
-    <card blueprintId="212_2" horizontal="false" title="Moff Gideon"/>
+    <card blueprintId="212_2o" horizontal="false" title="Moff Gideon"/>
     <card blueprintId="8_111" horizontal="false" title="Sergeant Barich"/>
     <card blueprintId="8_112" horizontal="false" title="Sergeant Elsek"/>
     <card blueprintId="8_113" horizontal="false" title="Sergeant Irol"/>
@@ -31,7 +31,7 @@
     <card blueprintId="201_29" horizontal="false" title="Endor Shield"/>
     <card blueprintId="8_126" horizontal="false" title="Imperial Arrest Order"/>
     <card blueprintId="200_108" horizontal="false" title="Imperial Decree"/>
-    <card blueprintId="201_30" horizontal="false" title="Imperial Enforcement"/>
+    <card blueprintId="201_30o" horizontal="false" title="Imperial Enforcement"/>
     <card blueprintId="200_110" horizontal="false" title="Knowledge And Defense"/>
     <card blueprintId="221_29" horizontal="false" title="Send A Detachment Down"/>
     <card blueprintId="200_112" horizontal="false" title="Something Special Planned For Them"/>
@@ -56,7 +56,7 @@
     <card blueprintId="225_30" horizontal="true" title="Tatooine: Desert Heart"/>
     <card blueprintId="221_35" horizontal="true" title="Tatooine: Imperial Landing Site"/>
     <card blueprintId="221_36" horizontal="true" title="Tatooine: Jawa Camp"/>
-    <card blueprintId="221_37" horizontal="true" title="Tatooine: Mos Eisley"/>
+    <card blueprintId="1_295" horizontal="true" title="Tatooine: Mos Eisley"/>
     <card blueprintId="11_93" horizontal="true" title="Tatooine: Mos Espa"/>
     <card blueprintId="201_39" horizontal="false" title="Imperial Entanglements"/>
     <card blueprintId="216_8" horizontal="false" title="Devastator"/>

@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="212_5^" horizontal="false" title="Admiral Trench"/>
-    <card blueprintId="204_36^" horizontal="false" title="B2 Battle Droid"/>
-    <card blueprintId="204_36^" horizontal="false" title="B2 Battle Droid"/>
-    <card blueprintId="204_36^" horizontal="false" title="B2 Battle Droid"/>
+    <card blueprintId="212_5" horizontal="false" title="Admiral Trench"/>
+    <card blueprintId="204_36" horizontal="false" title="B2 Battle Droid"/>
+    <card blueprintId="204_36" horizontal="false" title="B2 Battle Droid"/>
+    <card blueprintId="204_36" horizontal="false" title="B2 Battle Droid"/>
     <card blueprintId="14_76" horizontal="false" title="Captain Daultay Dofine"/>
-    <card blueprintId="203_26" horizontal="false" title="Darth Maul, Lone Hunter"/>
-    <card blueprintId="203_26" horizontal="false" title="Darth Maul, Lone Hunter"/>
-    <card blueprintId="203_26" horizontal="false" title="Darth Maul, Lone Hunter"/>
+    <card blueprintId="203_26o" horizontal="false" title="Darth Maul, Lone Hunter"/>
+    <card blueprintId="203_26o" horizontal="false" title="Darth Maul, Lone Hunter"/>
+    <card blueprintId="203_26o" horizontal="false" title="Darth Maul, Lone Hunter"/>
     <card blueprintId="203_27" horizontal="false" title="General Grievous"/>
     <card blueprintId="208_35" horizontal="false" title="Lord Sidious"/>
     <card blueprintId="210_40" horizontal="false" title="Nute Gunray"/>
@@ -22,13 +22,13 @@
     <card blueprintId="7_229" horizontal="false" title="First Strike"/>
     <card blueprintId="9_126" horizontal="false" title="Inconsequential Losses"/>
     <card blueprintId="200_110" horizontal="false" title="Knowledge And Defense"/>
-    <card blueprintId="219_16" horizontal="false" title="No Escape"/>
+    <card blueprintId="219_16o" horizontal="false" title="No Escape"/>
     <card blueprintId="12_140" horizontal="false" title="The Phantom Menace"/>
     <card blueprintId="12_140" horizontal="false" title="The Phantom Menace"/>
     <card blueprintId="209_44" horizontal="false" title="They Will Be No Match For You"/>
     <card blueprintId="200_114" horizontal="false" title="You'll Be Dead!"/>
     <card blueprintId="201_35" horizontal="false" title="Cold Feet"/>
-    <card blueprintId="200_120" horizontal="false" title="Force Push"/>
+    <card blueprintId="601_80" horizontal="false" title="Force Push"/>
     <card blueprintId="10_39" horizontal="false" title="Ghhhk &amp; Those Rebels Won't Escape Us"/>
     <card blueprintId="200_122" horizontal="false" title="Imbalance &amp; Kintan Strider"/>
     <card blueprintId="1_249" horizontal="false" title="Imperial Barrier"/>

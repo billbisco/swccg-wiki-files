@@ -8,9 +8,9 @@
     <card blueprintId="14_73" horizontal="false" title="Battle Droid Officer"/>
     <card blueprintId="14_76" horizontal="false" title="Captain Daultay Dofine"/>
     <card blueprintId="203_27" horizontal="false" title="General Grievous"/>
-    <card blueprintId="208_34" horizontal="false" title="Lord Maul With Lightsaber"/>
-    <card blueprintId="208_34" horizontal="false" title="Lord Maul With Lightsaber"/>
-    <card blueprintId="208_34" horizontal="false" title="Lord Maul With Lightsaber"/>
+    <card blueprintId="208_34o" horizontal="false" title="Lord Maul With Lightsaber"/>
+    <card blueprintId="208_34o" horizontal="false" title="Lord Maul With Lightsaber"/>
+    <card blueprintId="208_34o" horizontal="false" title="Lord Maul With Lightsaber"/>
     <card blueprintId="208_35" horizontal="false" title="Lord Sidious"/>
     <card blueprintId="208_35" horizontal="false" title="Lord Sidious"/>
     <card blueprintId="210_40" horizontal="false" title="Nute Gunray"/>
@@ -47,7 +47,7 @@
     <card blueprintId="216_10" horizontal="false" title="Naboo"/>
     <card blueprintId="12_171" horizontal="true" title="Naboo: Swamp"/>
     <card blueprintId="13_76" horizontal="true" title="Naboo: Theed Palace Generator"/>
-    <card blueprintId="13_77" horizontal="true" title="Naboo: Theed Palace Generator Core"/>
+    <card blueprintId="13_77o" horizontal="true" title="Naboo: Theed Palace Generator Core"/>
     <card blueprintId="12_174" horizontal="true" title="Naboo: Theed Palace Throne Room"/>
     <card blueprintId="14_113" horizontal="false" title="Invasion"/>
     <card blueprintId="14_114" horizontal="false" title="Blockade Flagship"/>

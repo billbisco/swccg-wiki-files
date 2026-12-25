@@ -1,14 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Trample (Decipher Errata 1998) played: GEMP has no card with its text; 3_138 (Trample) stands in -->
+    <!-- Blizzard 1 (Decipher Errata 1998) played: GEMP has no card with its text; 3_154 (Blizzard 1) stands in -->
     <card blueprintId="8_167" horizontal="false" title="Endor Operations"/>
-    <card blueprintId="8_157" horizontal="false" title="Endor"/>
-    <card blueprintId="8_166" horizontal="true" title="Endor: Landing Platform (Docking Bay)"/>
-    <card blueprintId="8_160" horizontal="true" title="Endor: Bunker"/>
-    <card blueprintId="9_145" horizontal="true" title="Death Star II: Docking Bay"/>
-    <card blueprintId="7_282" horizontal="true" title="Executor: Docking Bay"/>
-    <card blueprintId="9_150" horizontal="false" title="Sullust"/>
-    <card blueprintId="2_147" horizontal="false" title="Kiffex"/>
-    <card blueprintId="7_287" horizontal="false" title="Rendili"/>
+    <card blueprintId="9_96" horizontal="false" title="We're In Attack Position Now"/>
     <card blueprintId="9_113" horizontal="false" title="Lord Vader"/>
     <card blueprintId="9_113" horizontal="false" title="Lord Vader"/>
     <card blueprintId="9_98" horizontal="false" title="Admiral Piett"/>
@@ -22,29 +17,6 @@
     <card blueprintId="9_106" horizontal="false" title="Commander Merrejk"/>
     <card blueprintId="110_10" horizontal="false" title="Mara Jade, The Emperor's Hand"/>
     <card blueprintId="110_10" horizontal="false" title="Mara Jade, The Emperor's Hand"/>
-    <card blueprintId="9_96" horizontal="false" title="We're In Attack Position Now"/>
-    <card blueprintId="8_170" horizontal="false" title="Tempest 1"/>
-    <card blueprintId="3_154" horizontal="false" title="Blizzard 1"/>
-    <card blueprintId="3_157" horizontal="false" title="Blizzard Walker"/>
-    <card blueprintId="7_313" horizontal="false" title="Dune Walker"/>
-    <card blueprintId="4_167" horizontal="false" title="Executor"/>
-    <card blueprintId="109_8" horizontal="false" title="Boba Fett In Slave I"/>
-    <card blueprintId="110_8" horizontal="false" title="IG-88 In IG-2000"/>
-    <card blueprintId="109_10" horizontal="false" title="Dengar In Punishing One"/>
-    <card blueprintId="7_301" horizontal="false" title="Bossk In Hound's Tooth"/>
-    <card blueprintId="110_12" horizontal="false" title="Zuckuss In Mist Hunter"/>
-    <card blueprintId="7_304" horizontal="false" title="Jabba's Space Cruiser"/>
-    <card blueprintId="9_154" horizontal="false" title="Chimaera"/>
-    <card blueprintId="3_138" horizontal="false" title="Trample"/>
-    <card blueprintId="5_149" horizontal="false" title="Projective Telepathy"/>
-    <card blueprintId="9_137" horizontal="false" title="Imperial Command"/>
-    <card blueprintId="9_137" horizontal="false" title="Imperial Command"/>
-    <card blueprintId="9_137" horizontal="false" title="Imperial Command"/>
-    <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
-    <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
-    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
-    <card blueprintId="2_131" horizontal="false" title="Evader"/>
-    <card blueprintId="1_268" horizontal="false" title="Set For Stun"/>
     <card blueprintId="112_17" horizontal="false" title="Power Of The Hutt"/>
     <card blueprintId="8_127" horizontal="false" title="Ominous Rumors"/>
     <card blueprintId="1_227" horizontal="false" title="Presence Of The Force"/>
@@ -56,6 +28,36 @@
     <card blueprintId="109_9" horizontal="false" title="Crush The Rebellion"/>
     <card blueprintId="7_234" horizontal="false" title="Oppressive Enforcement"/>
     <card blueprintId="8_121" horizontal="false" title="Crossfire"/>
-    <card blueprintId="2_128" horizontal="false" title="There'll Be Hell To Pay"/>
-    <card blueprintId="2_128" horizontal="false" title="There'll Be Hell To Pay"/>
+    <card blueprintId="2_128o" horizontal="false" title="There'll Be Hell To Pay"/>
+    <card blueprintId="2_128o" horizontal="false" title="There'll Be Hell To Pay"/>
+    <card blueprintId="3_138" horizontal="false" title="Trample"/>
+    <card blueprintId="5_149o" horizontal="false" title="Projective Telepathy"/>
+    <card blueprintId="9_137" horizontal="false" title="Imperial Command"/>
+    <card blueprintId="9_137" horizontal="false" title="Imperial Command"/>
+    <card blueprintId="9_137" horizontal="false" title="Imperial Command"/>
+    <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
+    <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
+    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
+    <card blueprintId="2_131" horizontal="false" title="Evader"/>
+    <card blueprintId="1_268" horizontal="false" title="Set For Stun"/>
+    <card blueprintId="8_157" horizontal="false" title="Endor"/>
+    <card blueprintId="8_166" horizontal="true" title="Endor: Landing Platform (Docking Bay)"/>
+    <card blueprintId="8_160" horizontal="true" title="Endor: Bunker"/>
+    <card blueprintId="9_145" horizontal="true" title="Death Star II: Docking Bay"/>
+    <card blueprintId="7_282" horizontal="true" title="Executor: Docking Bay"/>
+    <card blueprintId="9_150" horizontal="false" title="Sullust"/>
+    <card blueprintId="2_147" horizontal="false" title="Kiffex"/>
+    <card blueprintId="7_287" horizontal="false" title="Rendili"/>
+    <card blueprintId="4_167" horizontal="false" title="Executor"/>
+    <card blueprintId="109_8" horizontal="false" title="Boba Fett In Slave I"/>
+    <card blueprintId="110_8" horizontal="false" title="IG-88 In IG-2000"/>
+    <card blueprintId="109_10" horizontal="false" title="Dengar In Punishing One"/>
+    <card blueprintId="7_301" horizontal="false" title="Bossk In Hound's Tooth"/>
+    <card blueprintId="110_12o" horizontal="false" title="Zuckuss In Mist Hunter"/>
+    <card blueprintId="7_304" horizontal="false" title="Jabba's Space Cruiser"/>
+    <card blueprintId="9_154" horizontal="false" title="Chimaera"/>
+    <card blueprintId="8_170" horizontal="false" title="Tempest 1"/>
+    <card blueprintId="3_154" horizontal="false" title="Blizzard 1"/>
+    <card blueprintId="3_157" horizontal="false" title="Blizzard Walker"/>
+    <card blueprintId="7_313" horizontal="false" title="Dune Walker"/>
 </deck>

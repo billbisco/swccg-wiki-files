@@ -1,11 +1,12 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <card blueprintId="109_12" horizontal="false" title="This Deal Is Getting Worse All The Time"/>
     <card blueprintId="9_97" horizontal="false" title="Admiral Chiraneau"/>
     <card blueprintId="9_98" horizontal="false" title="Admiral Piett"/>
-    <card blueprintId="212_3" horizontal="false" title="Aurra Sing With Blaster Rifle"/>
+    <card blueprintId="212_3o" horizontal="false" title="Aurra Sing With Blaster Rifle"/>
     <card blueprintId="14_77" horizontal="false" title="Darth Maul With Lightsaber"/>
     <card blueprintId="14_77" horizontal="false" title="Darth Maul With Lightsaber"/>
-    <card blueprintId="201_24" horizontal="false" title="Djas Puhr"/>
+    <card blueprintId="201_24o" horizontal="false" title="Djas Puhr"/>
     <card blueprintId="10_37" horizontal="false" title="Dr. Evazan &amp; Ponda Baba"/>
     <card blueprintId="213_5" horizontal="false" title="Eighth Brother"/>
     <card blueprintId="213_6" horizontal="false" title="Fifth Brother"/>
@@ -35,12 +36,12 @@
     <card blueprintId="13_91" horizontal="false" title="They Must Never Again Leave This City"/>
     <card blueprintId="213_18" horizontal="false" title="Far More Frightening Than Death"/>
     <card blueprintId="213_18" horizontal="false" title="Far More Frightening Than Death"/>
-    <card blueprintId="200_120" horizontal="false" title="Force Push"/>
+    <card blueprintId="601_80" horizontal="false" title="Force Push"/>
     <card blueprintId="9_137" horizontal="false" title="Imperial Command"/>
     <card blueprintId="9_137" horizontal="false" title="Imperial Command"/>
     <card blueprintId="9_137" horizontal="false" title="Imperial Command"/>
     <card blueprintId="9_137" horizontal="false" title="Imperial Command"/>
-    <card blueprintId="212_4" horizontal="false" title="Slip Sliding Away"/>
+    <card blueprintId="212_4o" horizontal="false" title="Slip Sliding Away"/>
     <card blueprintId="10_47" horizontal="false" title="Sniper &amp; Dark Strike"/>
     <card blueprintId="208_45" horizontal="false" title="Sonic Bombardment"/>
     <card blueprintId="208_45" horizontal="false" title="Sonic Bombardment"/>
@@ -52,7 +53,6 @@
     <card blueprintId="5_169" horizontal="true" title="Cloud City: East Platform (Docking Bay)"/>
     <card blueprintId="200_126" horizontal="true" title="Cloud City: Security Tower"/>
     <card blueprintId="7_274" horizontal="true" title="Cloud City: West Gallery"/>
-    <card blueprintId="109_12" horizontal="false" title="This Deal Is Getting Worse All The Time"/>
     <card blueprintId="200_130" horizontal="false" title="Boba Fett In Slave I"/>
     <card blueprintId="109_10" horizontal="false" title="Dengar In Punishing One"/>
     <card blueprintId="4_167" horizontal="false" title="Executor"/>

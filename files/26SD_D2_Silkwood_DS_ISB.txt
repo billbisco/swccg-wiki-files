@@ -10,14 +10,14 @@
     <card blueprintId="201_23" horizontal="false" title="Corporal Vandolay"/>
     <card blueprintId="7_175" horizontal="false" title="Darth Vader, Dark Lord Of The Sith"/>
     <card blueprintId="202_10" horizontal="false" title="General Nevar"/>
-    <card blueprintId="208_32" horizontal="false" title="Kir Kanos"/>
+    <card blueprintId="208_32o" horizontal="false" title="Kir Kanos"/>
     <card blueprintId="221_25" horizontal="false" title="Lieutenant Dedra Meero"/>
     <card blueprintId="221_25" horizontal="false" title="Lieutenant Dedra Meero"/>
     <card blueprintId="201_26" horizontal="false" title="Lt. Pol Treidum"/>
     <card blueprintId="201_26" horizontal="false" title="Lt. Pol Treidum"/>
     <card blueprintId="221_26" horizontal="false" title="Major Partagaz"/>
     <card blueprintId="211_1" horizontal="false" title="Mitth'raw'nuruodo"/>
-    <card blueprintId="212_2" horizontal="false" title="Moff Gideon"/>
+    <card blueprintId="212_2o" horizontal="false" title="Moff Gideon"/>
     <card blueprintId="208_36" horizontal="false" title="Myn Kyneugh"/>
     <card blueprintId="2_98" horizontal="false" title="Officer Evax"/>
     <card blueprintId="222_12" horizontal="false" title="Palpatine, Galactic Emperor"/>
@@ -30,15 +30,15 @@
     <card blueprintId="1_205" horizontal="false" title="Restraining Bolt"/>
     <card blueprintId="200_106" horizontal="false" title="Establish Control"/>
     <card blueprintId="8_126" horizontal="false" title="Imperial Arrest Order"/>
-    <card blueprintId="201_30" horizontal="false" title="Imperial Enforcement"/>
-    <card blueprintId="200_110^" horizontal="false" title="Knowledge And Defense"/>
+    <card blueprintId="201_30o" horizontal="false" title="Imperial Enforcement"/>
+    <card blueprintId="200_110" horizontal="false" title="Knowledge And Defense"/>
     <card blueprintId="208_41" horizontal="false" title="Tarkin's Bounty"/>
     <card blueprintId="14_101" horizontal="false" title="Cease Fire!"/>
     <card blueprintId="201_35" horizontal="false" title="Cold Feet"/>
     <card blueprintId="221_17" horizontal="false" title="Dark Collaboration"/>
     <card blueprintId="221_17" horizontal="false" title="Dark Collaboration"/>
     <card blueprintId="221_17" horizontal="false" title="Dark Collaboration"/>
-    <card blueprintId="200_120" horizontal="false" title="Force Push"/>
+    <card blueprintId="601_80" horizontal="false" title="Force Push"/>
     <card blueprintId="2_132" horizontal="false" title="Ghhhk"/>
     <card blueprintId="200_122" horizontal="false" title="Imbalance &amp; Kintan Strider"/>
     <card blueprintId="9_137" horizontal="false" title="Imperial Command"/>
@@ -50,10 +50,10 @@
     <card blueprintId="223_1" horizontal="false" title="Not Within Sight Or Reach"/>
     <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
     <card blueprintId="1_267" horizontal="false" title="Sense"/>
-    <card blueprintId="223_25" horizontal="false" title="The Empire's Back"/>
+    <card blueprintId="223_25o" horizontal="false" title="The Empire's Back"/>
     <card blueprintId="14_111" horizontal="true" title="Blockade Flagship: Docking Bay"/>
     <card blueprintId="7_276" horizontal="true" title="Coruscant: Docking Bay"/>
-    <card blueprintId="7_278" horizontal="true" title="Coruscant: Imperial Square"/>
+    <card blueprintId="7_278o" horizontal="true" title="Coruscant: Imperial Square"/>
     <card blueprintId="7_282" horizontal="true" title="Executor: Docking Bay"/>
     <card blueprintId="7_283" horizontal="false" title="Fondor"/>
     <card blueprintId="7_289" horizontal="true" title="Spaceport Docking Bay"/>

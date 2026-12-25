@@ -20,25 +20,25 @@
     <card blueprintId="11_9" horizontal="false" title="Padme Naberrie"/>
     <card blueprintId="204_11" horizontal="false" title="Solo"/>
     <card blueprintId="11_14" horizontal="false" title="Threepio With His Parts Showing"/>
-    <card blueprintId="213_44" horizontal="false" title="Yoda, Master Of The Force"/>
-    <card blueprintId="213_44" horizontal="false" title="Yoda, Master Of The Force"/>
+    <card blueprintId="213_44o" horizontal="false" title="Yoda, Master Of The Force"/>
+    <card blueprintId="213_44o" horizontal="false" title="Yoda, Master Of The Force"/>
     <card blueprintId="13_2" horizontal="false" title="A Remote Planet"/>
     <card blueprintId="200_35" horizontal="false" title="Anger, Fear, Aggression"/>
     <card blueprintId="221_56" horizontal="false" title="Credits Will Do Fine"/>
     <card blueprintId="210_17" horizontal="false" title="Jedi Business"/>
     <card blueprintId="1_55" horizontal="false" title="Mantellian Savrip"/>
-    <card blueprintId="204_15" horizontal="false" title="We're Leaving"/>
-    <card blueprintId="200_47" horizontal="false" title="Wokling"/>
+    <card blueprintId="204_15o" horizontal="false" title="We're Leaving"/>
+    <card blueprintId="200_47o" horizontal="false" title="Wokling"/>
     <card blueprintId="11_24" horizontal="false" title="Boonta Eve Podrace"/>
     <card blueprintId="11_25" horizontal="false" title="I Did It!"/>
     <card blueprintId="6_61" horizontal="false" title="Blaster Deflection"/>
-    <card blueprintId="221_57" horizontal="false" title="Either Way, You Win"/>
-    <card blueprintId="221_57" horizontal="false" title="Either Way, You Win"/>
+    <card blueprintId="221_57o" horizontal="false" title="Either Way, You Win"/>
+    <card blueprintId="221_57o" horizontal="false" title="Either Way, You Win"/>
     <card blueprintId="201_12" horizontal="false" title="Escape Pod"/>
-    <card blueprintId="221_59" horizontal="false" title="Eventually You'll Lose"/>
-    <card blueprintId="221_59" horizontal="false" title="Eventually You'll Lose"/>
-    <card blueprintId="221_59" horizontal="false" title="Eventually You'll Lose"/>
-    <card blueprintId="221_59" horizontal="false" title="Eventually You'll Lose"/>
+    <card blueprintId="221_59o" horizontal="false" title="Eventually You'll Lose"/>
+    <card blueprintId="221_59o" horizontal="false" title="Eventually You'll Lose"/>
+    <card blueprintId="221_59o" horizontal="false" title="Eventually You'll Lose"/>
+    <card blueprintId="221_59o" horizontal="false" title="Eventually You'll Lose"/>
     <card blueprintId="2_50" horizontal="false" title="Houjix"/>
     <card blueprintId="227_1" horizontal="false" title="Podrace Prep"/>
     <card blueprintId="203_17" horizontal="false" title="Rebel Leadership"/>

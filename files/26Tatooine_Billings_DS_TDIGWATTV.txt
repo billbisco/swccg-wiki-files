@@ -1,12 +1,15 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Hidden Weapons played: GEMP has no card with its text; 6_154 (Hidden Weapons) stands in -->
+    <!-- Rite Of Passage (V) played: GEMP has no card with its text; 223_22 (Rite Of Passage) stands in -->
+    <card blueprintId="226_12o" horizontal="false" title="This Deal Is Getting Worse All The Time"/>
     <card blueprintId="200_71" horizontal="false" title="4-LOM With Concussion Rifle"/>
     <card blueprintId="9_98" horizontal="false" title="Admiral Piett"/>
     <card blueprintId="222_5" horizontal="false" title="Boba Fett With Blaster Rifle"/>
     <card blueprintId="1_168" horizontal="false" title="Darth Vader"/>
     <card blueprintId="7_175" horizontal="false" title="Darth Vader, Dark Lord Of The Sith"/>
-    <card blueprintId="200_79" horizontal="false" title="Dengar With Blaster Carbine"/>
-    <card blueprintId="201_24" horizontal="false" title="Djas Puhr"/>
+    <card blueprintId="601_6" horizontal="false" title="Dengar With Blaster Carbine"/>
+    <card blueprintId="201_24o" horizontal="false" title="Djas Puhr"/>
     <card blueprintId="209_35" horizontal="false" title="Dr. Chelli Lona Aphra"/>
     <card blueprintId="226_4" horizontal="false" title="Garindan, Imperial Spy"/>
     <card blueprintId="11_57" horizontal="false" title="Ghana Gleemort"/>
@@ -38,7 +41,7 @@
     <card blueprintId="14_101" horizontal="false" title="Cease Fire!"/>
     <card blueprintId="221_13" horizontal="false" title="ComScan Detection"/>
     <card blueprintId="1_238" horizontal="false" title="Counter Assault"/>
-    <card blueprintId="200_120" horizontal="false" title="Force Push"/>
+    <card blueprintId="601_80" horizontal="false" title="Force Push"/>
     <card blueprintId="10_39" horizontal="false" title="Ghhhk &amp; Those Rebels Won't Escape Us"/>
     <card blueprintId="6_154" horizontal="false" title="Hidden Weapons"/>
     <card blueprintId="204_50" horizontal="false" title="Hunting Party"/>
@@ -49,15 +52,14 @@
     <card blueprintId="1_255" horizontal="false" title="Limited Resources"/>
     <card blueprintId="226_9" horizontal="false" title="Ommni Box &amp; It's Worse"/>
     <card blueprintId="223_22" horizontal="false" title="Rite Of Passage"/>
-    <card blueprintId="200_123" horizontal="false" title="Sith Fury"/>
-    <card blueprintId="212_4" horizontal="false" title="Slip Sliding Away"/>
+    <card blueprintId="200_123o" horizontal="false" title="Sith Fury"/>
+    <card blueprintId="212_4o" horizontal="false" title="Slip Sliding Away"/>
     <card blueprintId="201_37" horizontal="false" title="Turn It Off! Turn It Off!"/>
-    <card blueprintId="223_8" horizontal="false" title="Bespin"/>
+    <card blueprintId="223_8o" horizontal="false" title="Bespin"/>
     <card blueprintId="226_1" horizontal="true" title="Cloud City: Dining Room"/>
     <card blueprintId="7_272" horizontal="true" title="Cloud City: Port Town District"/>
     <card blueprintId="200_126" horizontal="true" title="Cloud City: Security Tower"/>
     <card blueprintId="7_274" horizontal="true" title="Cloud City: West Gallery"/>
     <card blueprintId="7_287" horizontal="false" title="Rendili"/>
-    <card blueprintId="226_12" horizontal="false" title="This Deal Is Getting Worse All The Time"/>
     <card blueprintId="4_167" horizontal="false" title="Executor"/>
 </deck>

@@ -4,28 +4,28 @@
     <card blueprintId="209_1" horizontal="false" title="Admiral Raddus"/>
     <card blueprintId="211_59" horizontal="false" title="Ahsoka Tano"/>
     <card blueprintId="14_3" horizontal="false" title="Artoo, Brave Little Droid"/>
-    <card blueprintId="204_1" horizontal="false" title="BB-8 (Beebee-Ate)"/>
+    <card blueprintId="204_1o" horizontal="false" title="BB-8 (Beebee-Ate)"/>
     <card blueprintId="204_3" horizontal="false" title="Captain Hera Syndulla"/>
     <card blueprintId="210_14" horizontal="false" title="Ezra Bridger"/>
-    <card blueprintId="207_5" horizontal="false" title="General Leia Organa"/>
+    <card blueprintId="207_5o" horizontal="false" title="General Leia Organa"/>
     <card blueprintId="226_18" horizontal="false" title="Kelleran Beq"/>
     <card blueprintId="226_19" horizontal="false" title="Kelnacca"/>
-    <card blueprintId="200_21" horizontal="false" title="Luke Skywalker, Rebel Scout"/>
-    <card blueprintId="200_21" horizontal="false" title="Luke Skywalker, Rebel Scout"/>
-    <card blueprintId="200_21" horizontal="false" title="Luke Skywalker, Rebel Scout"/>
+    <card blueprintId="200_21o" horizontal="false" title="Luke Skywalker, Rebel Scout"/>
+    <card blueprintId="200_21o" horizontal="false" title="Luke Skywalker, Rebel Scout"/>
+    <card blueprintId="200_21o" horizontal="false" title="Luke Skywalker, Rebel Scout"/>
     <card blueprintId="218_3" horizontal="false" title="Master Qui-Gon With Lightsaber"/>
     <card blueprintId="108_4" horizontal="false" title="Obi-Wan With Lightsaber"/>
     <card blueprintId="204_8" horizontal="false" title="Poe Dameron"/>
     <card blueprintId="209_10" horizontal="false" title="Rey With Lightsaber"/>
     <card blueprintId="223_46" horizontal="false" title="Sabine, Padawan Learner"/>
     <card blueprintId="216_42" horizontal="false" title="Tarfful"/>
-    <card blueprintId="213_44" horizontal="false" title="Yoda, Master Of The Force"/>
+    <card blueprintId="213_44o" horizontal="false" title="Yoda, Master Of The Force"/>
     <card blueprintId="221_4" horizontal="false" title="Han's Medal"/>
     <card blueprintId="200_35" horizontal="false" title="Anger, Fear, Aggression"/>
     <card blueprintId="12_39" horizontal="false" title="Another Pathetic Lifeform"/>
     <card blueprintId="12_41" horizontal="false" title="Battle Plan &amp; Draw Their Fire"/>
     <card blueprintId="218_26" horizontal="false" title="Ounee Ta"/>
-    <card blueprintId="200_47" horizontal="false" title="Wokling"/>
+    <card blueprintId="200_47o" horizontal="false" title="Wokling"/>
     <card blueprintId="216_46" horizontal="false" title="Wookiee Homestead"/>
     <card blueprintId="214_13" horizontal="false" title="Alter &amp; Friendly Fire"/>
     <card blueprintId="7_84" horizontal="false" title="Balanced Attack"/>
@@ -37,8 +37,8 @@
     <card blueprintId="225_8" horizontal="false" title="I Don't Need Their Scum, Either"/>
     <card blueprintId="215_16" horizontal="false" title="Let The Wookiee Win"/>
     <card blueprintId="208_20" horizontal="false" title="Mandalorian Mishap"/>
-    <card blueprintId="209_21" horizontal="false" title="Odin Nesloor &amp; First Aid"/>
-    <card blueprintId="210_24" horizontal="false" title="Quite A Mercenary"/>
+    <card blueprintId="209_21o" horizontal="false" title="Odin Nesloor &amp; First Aid"/>
+    <card blueprintId="210_24o" horizontal="false" title="Quite A Mercenary"/>
     <card blueprintId="203_17" horizontal="false" title="Rebel Leadership"/>
     <card blueprintId="203_17" horizontal="false" title="Rebel Leadership"/>
     <card blueprintId="203_17" horizontal="false" title="Rebel Leadership"/>
@@ -50,11 +50,11 @@
     <card blueprintId="2_64" horizontal="false" title="Kashyyyk"/>
     <card blueprintId="226_17" horizontal="true" title="Kashyyyk: Chewie's Hut"/>
     <card blueprintId="215_13" horizontal="true" title="Kashyyyk: Forest Depths"/>
-    <card blueprintId="215_14" horizontal="true" title="Kashyyyk: Kachirho"/>
+    <card blueprintId="215_14o" horizontal="true" title="Kashyyyk: Kachirho"/>
     <card blueprintId="216_32" horizontal="true" title="Kashyyyk: Sacred Falls (Forest)"/>
     <card blueprintId="203_20" horizontal="false" title="Bright Hope"/>
-    <card blueprintId="205_7" horizontal="false" title="Han, Chewie, And The Falcon"/>
-    <card blueprintId="209_30" horizontal="false" title="Lightmaker"/>
+    <card blueprintId="205_7o" horizontal="false" title="Han, Chewie, And The Falcon"/>
+    <card blueprintId="209_30o" horizontal="false" title="Lightmaker"/>
     <card blueprintId="204_33" horizontal="false" title="Masanya"/>
     <card blueprintId="207_18" horizontal="false" title="Profundity"/>
     <card blueprintId="211_33" horizontal="false" title="Jedi Lightsaber"/>

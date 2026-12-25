@@ -1,10 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="4_5" horizontal="false" title="Nudj"/>
-    <card blueprintId="4_5" horizontal="false" title="Nudj"/>
-    <card blueprintId="7_149" horizontal="false" title="Spiral"/>
-    <card blueprintId="2_73" horizontal="false" title="Tantive IV"/>
-    <card blueprintId="1_143" horizontal="false" title="Millennium Falcon"/>
+    <!-- Farm played: GEMP has no card with its text; 7_120 (Farm) stands in -->
+    <!-- Swamp played: GEMP has no card with its text; 7_128 (Swamp) stands in -->
+    <!-- Millennium Falcon played: GEMP has no card with its text; 1_143 (Millennium Falcon) stands in -->
     <card blueprintId="109_3" horizontal="false" title="Lando With Blaster Pistol"/>
     <card blueprintId="1_20" horizontal="false" title="Momaw Nadon"/>
     <card blueprintId="7_44" horizontal="false" title="Tawss Khaa"/>
@@ -21,13 +19,13 @@
     <card blueprintId="1_21" horizontal="false" title="Obi-Wan Kenobi"/>
     <card blueprintId="8_23" horizontal="false" title="Orrimaarko"/>
     <card blueprintId="2_23" horizontal="false" title="Wedge Antilles"/>
-    <card blueprintId="1_157" horizontal="false" title="Obi-Wan's Lightsaber"/>
-    <card blueprintId="1_157" horizontal="false" title="Obi-Wan's Lightsaber"/>
-    <card blueprintId="3_32" horizontal="false" title="Bacta Tank"/>
+    <card blueprintId="4_5" horizontal="false" title="Nudj"/>
+    <card blueprintId="4_5" horizontal="false" title="Nudj"/>
+    <card blueprintId="3_32o" horizontal="false" title="Bacta Tank"/>
     <card blueprintId="8_35" horizontal="false" title="Battle Plan"/>
     <card blueprintId="1_55" horizontal="false" title="Mantellian Savrip"/>
     <card blueprintId="4_30" horizontal="false" title="Order To Engage"/>
-    <card blueprintId="2_41" horizontal="false" title="What're You Tryin' To Push On Us?"/>
+    <card blueprintId="2_41o" horizontal="false" title="What're You Tryin' To Push On Us?"/>
     <card blueprintId="6_64" horizontal="false" title="Don't Forget The Droids"/>
     <card blueprintId="6_64" horizontal="false" title="Don't Forget The Droids"/>
     <card blueprintId="5_41" horizontal="false" title="Courage Of A Skywalker"/>
@@ -50,7 +48,7 @@
     <card blueprintId="1_109" horizontal="false" title="Sense"/>
     <card blueprintId="5_68" horizontal="false" title="Shocking Information"/>
     <card blueprintId="5_68" horizontal="false" title="Shocking Information"/>
-    <card blueprintId="7_123" horizontal="false" title="Rendezvous Point"/>
+    <card blueprintId="7_123o" horizontal="false" title="Rendezvous Point"/>
     <card blueprintId="5_78" horizontal="true" title="Cloud City: Carbonite Chamber"/>
     <card blueprintId="4_89" horizontal="true" title="Dagobah: Yoda's Hut"/>
     <card blueprintId="8_71" horizontal="true" title="Endor: Chief Chirpa's Hut"/>
@@ -60,4 +58,9 @@
     <card blueprintId="7_134" horizontal="true" title="Yavin 4: Massassi Headquarters"/>
     <card blueprintId="1_138" horizontal="true" title="Yavin 4: Massassi Throne Room"/>
     <card blueprintId="1_139" horizontal="true" title="Yavin 4: Massassi War Room"/>
+    <card blueprintId="7_149" horizontal="false" title="Spiral"/>
+    <card blueprintId="2_73" horizontal="false" title="Tantive IV"/>
+    <card blueprintId="1_143" horizontal="false" title="Millennium Falcon"/>
+    <card blueprintId="1_157" horizontal="false" title="Obi-Wan's Lightsaber"/>
+    <card blueprintId="1_157" horizontal="false" title="Obi-Wan's Lightsaber"/>
 </deck>

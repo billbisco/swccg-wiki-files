@@ -7,18 +7,18 @@
     <card blueprintId="212_3" horizontal="false" title="Aurra Sing With Blaster Rifle"/>
     <card blueprintId="12_98" horizontal="false" title="Baskol Yeesrim"/>
     <card blueprintId="14_77" horizontal="false" title="Darth Maul With Lightsaber"/>
-    <card blueprintId="213_3^" horizontal="false" title="Darth Tyranus"/>
+    <card blueprintId="213_3" horizontal="false" title="Darth Tyranus"/>
     <card blueprintId="200_78" horizontal="false" title="Darth Vader"/>
     <card blueprintId="10_37" horizontal="false" title="Dr. Evazan &amp; Ponda Baba"/>
     <card blueprintId="12_105" horizontal="false" title="Edcel Bar Gane"/>
     <card blueprintId="12_105" horizontal="false" title="Edcel Bar Gane"/>
     <card blueprintId="209_37" horizontal="false" title="Kylo Ren With Lightsaber"/>
-    <card blueprintId="208_34" horizontal="false" title="Lord Maul With Lightsaber"/>
-    <card blueprintId="208_35^" horizontal="false" title="Lord Sidious"/>
+    <card blueprintId="208_34o" horizontal="false" title="Lord Maul With Lightsaber"/>
+    <card blueprintId="208_35" horizontal="false" title="Lord Sidious"/>
     <card blueprintId="12_110" horizontal="false" title="Lott Dod"/>
     <card blueprintId="12_110" horizontal="false" title="Lott Dod"/>
     <card blueprintId="12_110" horizontal="false" title="Lott Dod"/>
-    <card blueprintId="200_85^" horizontal="false" title="Maarek Stele, The Emperor's Reach"/>
+    <card blueprintId="200_85" horizontal="false" title="Maarek Stele, The Emperor's Reach"/>
     <card blueprintId="200_86" horizontal="false" title="Mara Jade With Lightsaber"/>
     <card blueprintId="211_1" horizontal="false" title="Mitth'raw'nuruodo"/>
     <card blueprintId="210_40" horizontal="false" title="Nute Gunray"/>
@@ -35,12 +35,12 @@
     <card blueprintId="217_3" horizontal="false" title="Begin Landing Your Troops &amp; Fighters Straight Ahead"/>
     <card blueprintId="201_29" horizontal="false" title="Endor Shield"/>
     <card blueprintId="7_229" horizontal="false" title="First Strike"/>
-    <card blueprintId="200_110^" horizontal="false" title="Knowledge And Defense"/>
+    <card blueprintId="200_110" horizontal="false" title="Knowledge And Defense"/>
     <card blueprintId="112_16" horizontal="false" title="No Escape"/>
     <card blueprintId="14_100" horizontal="false" title="Senate Hovercam"/>
     <card blueprintId="221_39" horizontal="false" title="Tentacle"/>
     <card blueprintId="12_139" horizontal="false" title="The Phantom Menace"/>
-    <card blueprintId="225_36" horizontal="false" title="With Thunderous Applause"/>
+    <card blueprintId="225_36o" horizontal="false" title="With Thunderous Applause"/>
     <card blueprintId="225_2" horizontal="false" title="Blast Points"/>
     <card blueprintId="200_119" horizontal="false" title="Force Field"/>
     <card blueprintId="10_39" horizontal="false" title="Ghhhk &amp; Those Rebels Won't Escape Us"/>
@@ -52,7 +52,7 @@
     <card blueprintId="12_159" horizontal="false" title="Squabbling Delegates"/>
     <card blueprintId="7_276" horizontal="true" title="Coruscant: Docking Bay"/>
     <card blueprintId="12_167" horizontal="true" title="Coruscant: Galactic Senate"/>
-    <card blueprintId="216_4^" horizontal="true" title="Coruscant: The Works"/>
+    <card blueprintId="216_4o" horizontal="true" title="Coruscant: The Works"/>
     <card blueprintId="12_169" horizontal="false" title="Naboo"/>
     <card blueprintId="12_173" horizontal="true" title="Naboo: Theed Palace Docking Bay"/>
     <card blueprintId="12_179" horizontal="false" title="My Lord, Is That Legal?"/>

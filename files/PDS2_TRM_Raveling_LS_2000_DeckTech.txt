@@ -1,10 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="1_138" horizontal="true" title="Yavin 4: Massassi Throne Room"/>
-    <card blueprintId="9_40" horizontal="false" title="Staging Areas"/>
-    <card blueprintId="8_40" horizontal="false" title="Insurrection"/>
-    <card blueprintId="9_41" horizontal="false" title="Strike Planning"/>
-    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
+    <!-- Kal'Falnl C'ndros (Decipher Errata 1998) played: GEMP has no card with its text; 1_15 (Kal'Falnl C'ndros) stands in -->
+    <!-- Nar Shaddaa Wind Chimes played: GEMP has no card with its text; 6_72 (Nar Shaddaa Wind Chimes) stands in -->
     <card blueprintId="9_24" horizontal="false" title="Luke Skywalker, Jedi Knight"/>
     <card blueprintId="108_2" horizontal="false" title="Leia With Blaster Rifle"/>
     <card blueprintId="108_2" horizontal="false" title="Leia With Blaster Rifle"/>
@@ -16,12 +13,13 @@
     <card blueprintId="2_3" horizontal="false" title="Chewbacca"/>
     <card blueprintId="2_3" horizontal="false" title="Chewbacca"/>
     <card blueprintId="7_32" horizontal="false" title="Melas"/>
+    <card blueprintId="7_32" horizontal="false" title="Melas"/>
     <card blueprintId="6_29" horizontal="false" title="Oola"/>
     <card blueprintId="6_29" horizontal="false" title="Oola"/>
     <card blueprintId="6_29" horizontal="false" title="Oola"/>
     <card blueprintId="1_33" horizontal="false" title="Wioslea"/>
     <card blueprintId="1_31" horizontal="false" title="Talz"/>
-    <card blueprintId="106_6" horizontal="false" title="Rebel Trooper Recruit"/>
+    <card blueprintId="106_6o" horizontal="false" title="Rebel Trooper Recruit"/>
     <card blueprintId="8_28" horizontal="false" title="Sergeant Bruckman"/>
     <card blueprintId="1_15" horizontal="false" title="Kal'Falnl C'ndros"/>
     <card blueprintId="1_15" horizontal="false" title="Kal'Falnl C'ndros"/>
@@ -35,8 +33,23 @@
     <card blueprintId="2_23" horizontal="false" title="Wedge Antilles"/>
     <card blueprintId="9_28" horizontal="false" title="Nien Nunb"/>
     <card blueprintId="9_8" horizontal="false" title="Colonel Cracken"/>
-    <card blueprintId="7_32" horizontal="false" title="Melas"/>
-    <card blueprintId="7_123" horizontal="false" title="Rendezvous Point"/>
+    <card blueprintId="9_40" horizontal="false" title="Staging Areas"/>
+    <card blueprintId="8_40" horizontal="false" title="Insurrection"/>
+    <card blueprintId="9_41" horizontal="false" title="Strike Planning"/>
+    <card blueprintId="7_62" horizontal="false" title="Goo Nee Tay"/>
+    <card blueprintId="7_62" horizontal="false" title="Goo Nee Tay"/>
+    <card blueprintId="7_62" horizontal="false" title="Goo Nee Tay"/>
+    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
+    <card blueprintId="6_72" horizontal="false" title="Nar Shaddaa Wind Chimes"/>
+    <card blueprintId="6_72" horizontal="false" title="Nar Shaddaa Wind Chimes"/>
+    <card blueprintId="6_72" horizontal="false" title="Nar Shaddaa Wind Chimes"/>
+    <card blueprintId="4_67" horizontal="false" title="Tunnel Vision"/>
+    <card blueprintId="4_67" horizontal="false" title="Tunnel Vision"/>
+    <card blueprintId="2_49" horizontal="false" title="Grimtaash"/>
+    <card blueprintId="1_90" horizontal="false" title="It Could Be Worse"/>
+    <card blueprintId="6_66o" horizontal="false" title="Fallen Portal"/>
+    <card blueprintId="1_138" horizontal="true" title="Yavin 4: Massassi Throne Room"/>
+    <card blueprintId="7_123o" horizontal="false" title="Rendezvous Point"/>
     <card blueprintId="8_68" horizontal="false" title="Endor"/>
     <card blueprintId="1_128" horizontal="true" title="Tatooine: Cantina"/>
     <card blueprintId="8_71" horizontal="true" title="Endor: Chief Chirpa's Hut"/>
@@ -48,16 +61,5 @@
     <card blueprintId="3_59" horizontal="true" title="Hoth: Echo Docking Bay"/>
     <card blueprintId="9_57" horizontal="true" title="Home One: Docking Bay"/>
     <card blueprintId="7_126" horizontal="true" title="Spaceport Docking Bay"/>
-    <card blueprintId="7_62" horizontal="false" title="Goo Nee Tay"/>
-    <card blueprintId="7_62" horizontal="false" title="Goo Nee Tay"/>
-    <card blueprintId="7_62" horizontal="false" title="Goo Nee Tay"/>
     <card blueprintId="9_74" horizontal="false" title="Home One"/>
-    <card blueprintId="6_72" horizontal="false" title="Nar Shaddaa Wind Chimes"/>
-    <card blueprintId="6_72" horizontal="false" title="Nar Shaddaa Wind Chimes"/>
-    <card blueprintId="6_72" horizontal="false" title="Nar Shaddaa Wind Chimes"/>
-    <card blueprintId="4_67" horizontal="false" title="Tunnel Vision"/>
-    <card blueprintId="4_67" horizontal="false" title="Tunnel Vision"/>
-    <card blueprintId="2_49" horizontal="false" title="Grimtaash"/>
-    <card blueprintId="1_90" horizontal="false" title="It Could Be Worse"/>
-    <card blueprintId="6_66" horizontal="false" title="Fallen Portal"/>
 </deck>

@@ -1,15 +1,16 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <card blueprintId="14_113" horizontal="false" title="Invasion"/>
     <card blueprintId="212_5" horizontal="false" title="Admiral Trench"/>
     <card blueprintId="204_36" horizontal="false" title="B2 Battle Droid"/>
     <card blueprintId="204_36" horizontal="false" title="B2 Battle Droid"/>
     <card blueprintId="204_36" horizontal="false" title="B2 Battle Droid"/>
-    <card blueprintId="217_2" horizontal="false" title="BB-9E"/>
+    <card blueprintId="217_2o" horizontal="false" title="BB-9E"/>
     <card blueprintId="14_76" horizontal="false" title="Captain Daultay Dofine"/>
-    <card blueprintId="203_26" horizontal="false" title="Darth Maul, Lone Hunter"/>
-    <card blueprintId="203_26" horizontal="false" title="Darth Maul, Lone Hunter"/>
-    <card blueprintId="203_26" horizontal="false" title="Darth Maul, Lone Hunter"/>
-    <card blueprintId="203_26" horizontal="false" title="Darth Maul, Lone Hunter"/>
+    <card blueprintId="203_26o" horizontal="false" title="Darth Maul, Lone Hunter"/>
+    <card blueprintId="203_26o" horizontal="false" title="Darth Maul, Lone Hunter"/>
+    <card blueprintId="203_26o" horizontal="false" title="Darth Maul, Lone Hunter"/>
+    <card blueprintId="203_26o" horizontal="false" title="Darth Maul, Lone Hunter"/>
     <card blueprintId="213_3" horizontal="false" title="Darth Tyranus"/>
     <card blueprintId="203_27" horizontal="false" title="General Grievous"/>
     <card blueprintId="208_35" horizontal="false" title="Lord Sidious"/>
@@ -26,7 +27,7 @@
     <card blueprintId="209_44" horizontal="false" title="They Will Be No Match For You"/>
     <card blueprintId="201_35" horizontal="false" title="Cold Feet"/>
     <card blueprintId="200_119" horizontal="false" title="Force Field"/>
-    <card blueprintId="200_120" horizontal="false" title="Force Push"/>
+    <card blueprintId="601_80" horizontal="false" title="Force Push"/>
     <card blueprintId="2_132" horizontal="false" title="Ghhhk"/>
     <card blueprintId="9_137" horizontal="false" title="Imperial Command"/>
     <card blueprintId="9_137" horizontal="false" title="Imperial Command"/>
@@ -50,7 +51,6 @@
     <card blueprintId="216_10" horizontal="false" title="Naboo"/>
     <card blueprintId="12_171" horizontal="true" title="Naboo: Swamp"/>
     <card blueprintId="12_174" horizontal="true" title="Naboo: Theed Palace Throne Room"/>
-    <card blueprintId="14_113" horizontal="false" title="Invasion"/>
     <card blueprintId="14_114" horizontal="false" title="Blockade Flagship"/>
     <card blueprintId="12_186" horizontal="false" title="Battle Droid Blaster Rifle"/>
     <card blueprintId="12_186" horizontal="false" title="Battle Droid Blaster Rifle"/>

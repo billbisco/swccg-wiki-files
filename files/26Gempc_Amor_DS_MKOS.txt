@@ -1,21 +1,21 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="216_2" horizontal="false" title="Alien Mob"/>
-    <card blueprintId="216_2" horizontal="false" title="Alien Mob"/>
-    <card blueprintId="216_2" horizontal="false" title="Alien Mob"/>
+    <card blueprintId="216_2o" horizontal="false" title="Alien Mob"/>
+    <card blueprintId="216_2o" horizontal="false" title="Alien Mob"/>
+    <card blueprintId="216_2o" horizontal="false" title="Alien Mob"/>
     <card blueprintId="212_3" horizontal="false" title="Aurra Sing With Blaster Rifle"/>
     <card blueprintId="225_1" horizontal="false" title="Bib Fortuna"/>
     <card blueprintId="13_59" horizontal="false" title="Boba Fett, Bounty Hunter"/>
     <card blueprintId="13_59" horizontal="false" title="Boba Fett, Bounty Hunter"/>
     <card blueprintId="203_24" horizontal="false" title="Cad Bane"/>
     <card blueprintId="106_11" horizontal="false" title="Chall Bekan"/>
-    <card blueprintId="200_79" horizontal="false" title="Dengar With Blaster Carbine"/>
+    <card blueprintId="601_6" horizontal="false" title="Dengar With Blaster Carbine"/>
     <card blueprintId="10_37" horizontal="false" title="Dr. Evazan &amp; Ponda Baba"/>
     <card blueprintId="223_13" horizontal="false" title="Gor Koresh"/>
     <card blueprintId="204_42" horizontal="false" title="Greedo"/>
     <card blueprintId="217_11" horizontal="false" title="Grummgar"/>
     <card blueprintId="205_13" horizontal="false" title="Hondo Ohnaka"/>
-    <card blueprintId="200_84" horizontal="false" title="Jabba The Hutt"/>
+    <card blueprintId="200_84o" horizontal="false" title="Jabba The Hutt"/>
     <card blueprintId="201_25" horizontal="false" title="Jango Fett"/>
     <card blueprintId="211_3" horizontal="false" title="Lady Proxima"/>
     <card blueprintId="226_8" horizontal="false" title="Mara Jade, The Emperor's Hand"/>
@@ -28,9 +28,9 @@
     <card blueprintId="226_11" horizontal="false" title="Salacious Crumb"/>
     <card blueprintId="12_129" horizontal="false" title="Battle Order &amp; First Strike"/>
     <card blueprintId="109_9" horizontal="false" title="Crush The Rebellion"/>
-    <card blueprintId="201_31" horizontal="false" title="Jabba's Haven"/>
+    <card blueprintId="201_31o" horizontal="false" title="Jabba's Haven"/>
     <card blueprintId="200_110" horizontal="false" title="Knowledge And Defense"/>
-    <card blueprintId="221_27" horizontal="false" title="Power Of The Hutt"/>
+    <card blueprintId="221_27o" horizontal="false" title="Power Of The Hutt"/>
     <card blueprintId="6_149" horizontal="false" title="Scum And Villainy"/>
     <card blueprintId="221_39" horizontal="false" title="Tentacle"/>
     <card blueprintId="201_35" horizontal="false" title="Cold Feet"/>

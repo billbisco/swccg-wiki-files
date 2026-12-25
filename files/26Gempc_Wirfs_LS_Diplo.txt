@@ -15,22 +15,22 @@
     <card blueprintId="202_1" horizontal="false" title="Leia Organa"/>
     <card blueprintId="9_21" horizontal="false" title="Lieutenant Blount"/>
     <card blueprintId="210_20" horizontal="false" title="Luke Skywalker, The Last Jedi"/>
-    <card blueprintId="201_4" horizontal="false" title="Obi-Wan Kenobi"/>
+    <card blueprintId="201_4o" horizontal="false" title="Obi-Wan Kenobi"/>
     <card blueprintId="10_18" horizontal="false" title="Owen Lars &amp; Beru Lars"/>
     <card blueprintId="10_18" horizontal="false" title="Owen Lars &amp; Beru Lars"/>
-    <card blueprintId="203_11" horizontal="false" title="R2-D2 &amp; C-3PO"/>
-    <card blueprintId="204_9" horizontal="false" title="Rey"/>
+    <card blueprintId="203_11o1" horizontal="false" title="R2-D2 &amp; C-3PO"/>
+    <card blueprintId="204_9o" horizontal="false" title="Rey"/>
     <card blueprintId="223_46" horizontal="false" title="Sabine, Padawan Learner"/>
-    <card blueprintId="204_10" horizontal="false" title="Senator Mon Mothma"/>
+    <card blueprintId="204_10o" horizontal="false" title="Senator Mon Mothma"/>
     <card blueprintId="9_31" horizontal="false" title="Wedge Antilles, Red Squadron Leader"/>
     <card blueprintId="200_35" horizontal="false" title="Anger, Fear, Aggression"/>
     <card blueprintId="200_39" horizontal="false" title="I Don't Like Sand"/>
     <card blueprintId="200_41" horizontal="false" title="I Must Be Allowed To Speak"/>
     <card blueprintId="9_38" horizontal="false" title="Menace Fades"/>
-    <card blueprintId="223_42" horizontal="false" title="Passage To The Alderaan System"/>
-    <card blueprintId="203_14" horizontal="false" title="Stolen Data Tapes"/>
+    <card blueprintId="223_42o" horizontal="false" title="Passage To The Alderaan System"/>
+    <card blueprintId="203_14o" horizontal="false" title="Stolen Data Tapes"/>
     <card blueprintId="7_77" horizontal="false" title="Tatooine Celebration"/>
-    <card blueprintId="200_47" horizontal="false" title="Wokling"/>
+    <card blueprintId="200_47o" horizontal="false" title="Wokling"/>
     <card blueprintId="1_71" horizontal="false" title="Alter"/>
     <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
     <card blueprintId="10_8" horizontal="false" title="Houjix &amp; Out Of Nowhere"/>
@@ -46,7 +46,7 @@
     <card blueprintId="1_105" horizontal="false" title="Rebel Barrier"/>
     <card blueprintId="203_17" horizontal="false" title="Rebel Leadership"/>
     <card blueprintId="203_17" horizontal="false" title="Rebel Leadership"/>
-    <card blueprintId="207_14" horizontal="false" title="They're Tracking Us"/>
+    <card blueprintId="207_14o" horizontal="false" title="They're Tracking Us"/>
     <card blueprintId="1_120" horizontal="false" title="We're Doomed"/>
     <card blueprintId="1_121" horizontal="false" title="Alderaan"/>
     <card blueprintId="8_67" horizontal="false" title="Chandrila"/>
@@ -57,9 +57,9 @@
     <card blueprintId="1_133" horizontal="true" title="Tatooine: Mos Eisley"/>
     <card blueprintId="203_19" horizontal="false" title="Diplomatic Mission To Alderaan"/>
     <card blueprintId="203_20" horizontal="false" title="Bright Hope"/>
-    <card blueprintId="209_30" horizontal="false" title="Lightmaker"/>
-    <card blueprintId="220_7" horizontal="false" title="Millennium Falcon"/>
-    <card blueprintId="201_19^" horizontal="false" title="Tantive IV"/>
+    <card blueprintId="209_30o" horizontal="false" title="Lightmaker"/>
+    <card blueprintId="220_7o" horizontal="false" title="Millennium Falcon"/>
+    <card blueprintId="201_19" horizontal="false" title="Tantive IV"/>
     <cardOutsideDeck blueprintId="13_1" horizontal="false" title="A Close Race"/>
     <cardOutsideDeck blueprintId="223_30" horizontal="false" title="A Close Race"/>
     <cardOutsideDeck blueprintId="13_3" horizontal="false" title="A Tragedy Has Occurred"/>

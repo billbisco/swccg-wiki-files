@@ -1,8 +1,10 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Tatooine: Mos Espa (V) played: GEMP has no card with its text; 208_56 (Tatooine: Mos Espa) stands in -->
+    <card blueprintId="12_180" horizontal="false" title="No Money, No Parts, No Deal!"/>
     <card blueprintId="222_2" horizontal="false" title="Ap'lek"/>
-    <card blueprintId="212_3" horizontal="false" title="Aurra Sing With Blaster Rifle"/>
-    <card blueprintId="212_3" horizontal="false" title="Aurra Sing With Blaster Rifle"/>
+    <card blueprintId="212_3o" horizontal="false" title="Aurra Sing With Blaster Rifle"/>
+    <card blueprintId="212_3o" horizontal="false" title="Aurra Sing With Blaster Rifle"/>
     <card blueprintId="13_59" horizontal="false" title="Boba Fett, Bounty Hunter"/>
     <card blueprintId="203_24" horizontal="false" title="Cad Bane"/>
     <card blueprintId="14_77" horizontal="false" title="Darth Maul With Lightsaber"/>
@@ -29,12 +31,12 @@
     <card blueprintId="7_229" horizontal="false" title="First Strike"/>
     <card blueprintId="200_110" horizontal="false" title="Knowledge And Defense"/>
     <card blueprintId="218_13" horizontal="false" title="Ni Chuba Na??"/>
-    <card blueprintId="211_10" horizontal="false" title="Quietly Observing"/>
+    <card blueprintId="211_10o" horizontal="false" title="Quietly Observing"/>
     <card blueprintId="8_131" horizontal="false" title="Search And Destroy"/>
     <card blueprintId="206_12" horizontal="false" title="Xizor's Bounty"/>
     <card blueprintId="12_144" horizontal="false" title="You Cannot Hide Forever &amp; Mobilization Points"/>
     <card blueprintId="222_7" horizontal="false" title="Force Push &amp; Podracer Collision"/>
-    <card blueprintId="200_120" horizontal="false" title="Force Push"/>
+    <card blueprintId="601_80" horizontal="false" title="Force Push"/>
     <card blueprintId="2_132" horizontal="false" title="Ghhhk"/>
     <card blueprintId="1_249" horizontal="false" title="Imperial Barrier"/>
     <card blueprintId="1_249" horizontal="false" title="Imperial Barrier"/>
@@ -55,7 +57,6 @@
     <card blueprintId="7_287" horizontal="false" title="Rendili"/>
     <card blueprintId="208_56" horizontal="true" title="Tatooine: Mos Espa"/>
     <card blueprintId="12_178" horizontal="true" title="Tatooine: Watto's Junkyard"/>
-    <card blueprintId="12_180" horizontal="false" title="No Money, No Parts, No Deal!"/>
     <card blueprintId="9_156" horizontal="false" title="Emperor's Personal Shuttle"/>
     <card blueprintId="9_156" horizontal="false" title="Emperor's Personal Shuttle"/>
     <card blueprintId="208_58" horizontal="false" title="Mara Jade In VT-49 Decimator"/>

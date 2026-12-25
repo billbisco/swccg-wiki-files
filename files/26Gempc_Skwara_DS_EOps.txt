@@ -21,14 +21,14 @@
     <card blueprintId="219_19" horizontal="false" title="The Emperor, Relentless"/>
     <card blueprintId="2_106" horizontal="false" title="Trooper Davin Felth"/>
     <card blueprintId="201_29" horizontal="false" title="Endor Shield"/>
-    <card blueprintId="207_25" horizontal="false" title="Establish Secret Base"/>
+    <card blueprintId="207_25o" horizontal="false" title="Establish Secret Base"/>
     <card blueprintId="200_108" horizontal="false" title="Imperial Decree"/>
     <card blueprintId="200_110" horizontal="false" title="Knowledge And Defense"/>
-    <card blueprintId="223_19" horizontal="false" title="Ominous Rumors"/>
+    <card blueprintId="223_19o" horizontal="false" title="Ominous Rumors"/>
     <card blueprintId="208_41" horizontal="false" title="Tarkin's Bounty"/>
     <card blueprintId="208_41" horizontal="false" title="Tarkin's Bounty"/>
-    <card blueprintId="200_120" horizontal="false" title="Force Push"/>
-    <card blueprintId="200_120" horizontal="false" title="Force Push"/>
+    <card blueprintId="601_80" horizontal="false" title="Force Push"/>
+    <card blueprintId="601_80" horizontal="false" title="Force Push"/>
     <card blueprintId="10_39" horizontal="false" title="Ghhhk &amp; Those Rebels Won't Escape Us"/>
     <card blueprintId="10_39" horizontal="false" title="Ghhhk &amp; Those Rebels Won't Escape Us"/>
     <card blueprintId="1_249" horizontal="false" title="Imperial Barrier"/>

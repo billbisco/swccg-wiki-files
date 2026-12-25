@@ -1,10 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="9_147" horizontal="true" title="Death Star II: Throne Room"/>
-    <card blueprintId="9_145" horizontal="true" title="Death Star II: Docking Bay"/>
-    <card blueprintId="5_169" horizontal="true" title="Cloud City: East Platform (Docking Bay)"/>
-    <card blueprintId="1_291" horizontal="true" title="Tatooine: Docking Bay 94"/>
-    <card blueprintId="8_166" horizontal="true" title="Endor: Landing Platform (Docking Bay)"/>
+    <!-- Darth Vader (Decipher Errata 1998) played: GEMP has no card with its text; 1_168 (Darth Vader) stands in -->
+    <!-- Jabba The Hutt played: GEMP has no card with its text; 6_109 (Jabba The Hutt) stands in -->
+    <card blueprintId="9_151" horizontal="false" title="Bring Him Before Me"/>
     <card blueprintId="9_109" horizontal="false" title="Emperor Palpatine"/>
     <card blueprintId="110_10" horizontal="false" title="Mara Jade, The Emperor's Hand"/>
     <card blueprintId="110_10" horizontal="false" title="Mara Jade, The Emperor's Hand"/>
@@ -20,14 +18,17 @@
     <card blueprintId="9_98" horizontal="false" title="Admiral Piett"/>
     <card blueprintId="1_164" horizontal="false" title="Admiral Motti"/>
     <card blueprintId="9_97" horizontal="false" title="Admiral Chiraneau"/>
-    <card blueprintId="4_167" horizontal="false" title="Executor"/>
-    <card blueprintId="9_154" horizontal="false" title="Chimaera"/>
-    <card blueprintId="7_301" horizontal="false" title="Bossk In Hound's Tooth"/>
-    <card blueprintId="110_12" horizontal="false" title="Zuckuss In Mist Hunter"/>
-    <card blueprintId="109_10" horizontal="false" title="Dengar In Punishing One"/>
-    <card blueprintId="109_8" horizontal="false" title="Boba Fett In Slave I"/>
-    <card blueprintId="1_324" horizontal="false" title="Vader's Lightsaber"/>
-    <card blueprintId="110_11" horizontal="false" title="Mara Jade's Lightsaber"/>
+    <card blueprintId="9_127" horizontal="false" title="Insignificant Rebellion"/>
+    <card blueprintId="9_134" horizontal="false" title="Your Destiny"/>
+    <card blueprintId="8_126" horizontal="false" title="Imperial Arrest Order"/>
+    <card blueprintId="9_129" horizontal="false" title="Mobilization Points"/>
+    <card blueprintId="7_234" horizontal="false" title="Oppressive Enforcement"/>
+    <card blueprintId="9_128" horizontal="false" title="Leave Them To Me"/>
+    <card blueprintId="7_240" horizontal="false" title="Secret Plans"/>
+    <card blueprintId="9_123" horizontal="false" title="Emperor's Power"/>
+    <card blueprintId="4_116" horizontal="false" title="Bad Feeling Have I"/>
+    <card blueprintId="7_229" horizontal="false" title="First Strike"/>
+    <card blueprintId="2_128o" horizontal="false" title="There'll Be Hell To Pay"/>
     <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
     <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
     <card blueprintId="9_136" horizontal="false" title="Force Lightning"/>
@@ -48,16 +49,17 @@
     <card blueprintId="1_267" horizontal="false" title="Sense"/>
     <card blueprintId="4_152" horizontal="false" title="Unexpected Interruption"/>
     <card blueprintId="9_141" horizontal="false" title="Young Fool"/>
-    <card blueprintId="9_127" horizontal="false" title="Insignificant Rebellion"/>
-    <card blueprintId="9_134" horizontal="false" title="Your Destiny"/>
-    <card blueprintId="8_126" horizontal="false" title="Imperial Arrest Order"/>
-    <card blueprintId="9_129" horizontal="false" title="Mobilization Points"/>
-    <card blueprintId="7_234" horizontal="false" title="Oppressive Enforcement"/>
-    <card blueprintId="9_128" horizontal="false" title="Leave Them To Me"/>
-    <card blueprintId="7_240" horizontal="false" title="Secret Plans"/>
-    <card blueprintId="9_123" horizontal="false" title="Emperor's Power"/>
-    <card blueprintId="4_116" horizontal="false" title="Bad Feeling Have I"/>
-    <card blueprintId="7_229" horizontal="false" title="First Strike"/>
-    <card blueprintId="2_128" horizontal="false" title="There'll Be Hell To Pay"/>
-    <card blueprintId="9_151" horizontal="false" title="Bring Him Before Me"/>
+    <card blueprintId="9_147" horizontal="true" title="Death Star II: Throne Room"/>
+    <card blueprintId="9_145" horizontal="true" title="Death Star II: Docking Bay"/>
+    <card blueprintId="5_169" horizontal="true" title="Cloud City: East Platform (Docking Bay)"/>
+    <card blueprintId="1_291" horizontal="true" title="Tatooine: Docking Bay 94"/>
+    <card blueprintId="8_166" horizontal="true" title="Endor: Landing Platform (Docking Bay)"/>
+    <card blueprintId="4_167" horizontal="false" title="Executor"/>
+    <card blueprintId="9_154" horizontal="false" title="Chimaera"/>
+    <card blueprintId="7_301" horizontal="false" title="Bossk In Hound's Tooth"/>
+    <card blueprintId="110_12o" horizontal="false" title="Zuckuss In Mist Hunter"/>
+    <card blueprintId="109_10" horizontal="false" title="Dengar In Punishing One"/>
+    <card blueprintId="109_8" horizontal="false" title="Boba Fett In Slave I"/>
+    <card blueprintId="1_324" horizontal="false" title="Vader's Lightsaber"/>
+    <card blueprintId="110_11" horizontal="false" title="Mara Jade's Lightsaber"/>
 </deck>

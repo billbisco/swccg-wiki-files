@@ -7,7 +7,7 @@
     <card blueprintId="204_37" horizontal="false" title="Captain Bewil"/>
     <card blueprintId="108_6" horizontal="false" title="Darth Vader With Lightsaber"/>
     <card blueprintId="108_6" horizontal="false" title="Darth Vader With Lightsaber"/>
-    <card blueprintId="200_79" horizontal="false" title="Dengar With Blaster Carbine"/>
+    <card blueprintId="601_6" horizontal="false" title="Dengar With Blaster Carbine"/>
     <card blueprintId="10_37" horizontal="false" title="Dr. Evazan &amp; Ponda Baba"/>
     <card blueprintId="226_4" horizontal="false" title="Garindan, Imperial Spy"/>
     <card blueprintId="109_11" horizontal="false" title="IG-88 With Riot Gun"/>
@@ -49,15 +49,15 @@
     <card blueprintId="1_249" horizontal="false" title="Imperial Barrier"/>
     <card blueprintId="1_249" horizontal="false" title="Imperial Barrier"/>
     <card blueprintId="205_20" horizontal="false" title="Point Man"/>
-    <card blueprintId="200_123" horizontal="false" title="Sith Fury"/>
-    <card blueprintId="212_4" horizontal="false" title="Slip Sliding Away"/>
-    <card blueprintId="223_8" horizontal="false" title="Bespin"/>
+    <card blueprintId="200_123o" horizontal="false" title="Sith Fury"/>
+    <card blueprintId="212_4o" horizontal="false" title="Slip Sliding Away"/>
+    <card blueprintId="223_8o" horizontal="false" title="Bespin"/>
     <card blueprintId="5_166" horizontal="true" title="Cloud City: Carbonite Chamber"/>
     <card blueprintId="226_1" horizontal="true" title="Cloud City: Dining Room"/>
     <card blueprintId="7_272" horizontal="true" title="Cloud City: Port Town District"/>
     <card blueprintId="200_126" horizontal="true" title="Cloud City: Security Tower"/>
     <card blueprintId="213_24" horizontal="true" title="Executor: Control Station"/>
-    <card blueprintId="226_12" horizontal="false" title="This Deal Is Getting Worse All The Time"/>
+    <card blueprintId="226_12o" horizontal="false" title="This Deal Is Getting Worse All The Time"/>
     <card blueprintId="4_167" horizontal="true" title="Executor"/>
     <card blueprintId="221_42" horizontal="false" title="Zuckuss And 4-LOM In Mist Hunter"/>
     <cardOutsideDeck blueprintId="13_51" horizontal="false" title="A Useless Gesture"/>

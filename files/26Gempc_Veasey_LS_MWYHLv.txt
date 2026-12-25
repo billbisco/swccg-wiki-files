@@ -13,7 +13,7 @@
     <card blueprintId="225_49" horizontal="false" title="Lando With Blaster Rifle"/>
     <card blueprintId="201_5" horizontal="false" title="Princess Leia"/>
     <card blueprintId="201_5" horizontal="false" title="Princess Leia"/>
-    <card blueprintId="204_9" horizontal="false" title="Rey"/>
+    <card blueprintId="204_9o" horizontal="false" title="Rey"/>
     <card blueprintId="223_46" horizontal="false" title="Sabine, Padawan Learner"/>
     <card blueprintId="224_20" horizontal="false" title="Son Of Skywalker"/>
     <card blueprintId="207_10" horizontal="false" title="Yoda"/>
@@ -33,8 +33,8 @@
     <card blueprintId="214_13" horizontal="false" title="Alter &amp; Friendly Fire"/>
     <card blueprintId="2_45" horizontal="false" title="Blast The Door, Kid!"/>
     <card blueprintId="209_19" horizontal="false" title="Effective Repairs &amp; Starship Levitation"/>
-    <card blueprintId="216_28" horizontal="false" title="Free Ride &amp; Endor Celebration"/>
-    <card blueprintId="216_28" horizontal="false" title="Free Ride &amp; Endor Celebration"/>
+    <card blueprintId="216_28o" horizontal="false" title="Free Ride &amp; Endor Celebration"/>
+    <card blueprintId="216_28o" horizontal="false" title="Free Ride &amp; Endor Celebration"/>
     <card blueprintId="201_13" horizontal="false" title="Hear Me Baby, Hold Together"/>
     <card blueprintId="225_46" horizontal="false" title="Honoring What They Fight For"/>
     <card blueprintId="10_8" horizontal="false" title="Houjix &amp; Out Of Nowhere"/>
@@ -43,10 +43,10 @@
     <card blueprintId="218_24" horizontal="false" title="Local Defense &amp; Put That Down"/>
     <card blueprintId="208_20" horizontal="false" title="Mandalorian Mishap"/>
     <card blueprintId="12_61" horizontal="false" title="Might Of The Republic"/>
-    <card blueprintId="209_21" horizontal="false" title="Odin Nesloor &amp; First Aid"/>
-    <card blueprintId="210_24" horizontal="false" title="Quite A Mercenary"/>
-    <card blueprintId="209_22" horizontal="false" title="Rescue In The Clouds"/>
-    <card blueprintId="209_22" horizontal="false" title="Rescue In The Clouds"/>
+    <card blueprintId="209_21o" horizontal="false" title="Odin Nesloor &amp; First Aid"/>
+    <card blueprintId="210_24o" horizontal="false" title="Quite A Mercenary"/>
+    <card blueprintId="209_22o" horizontal="false" title="Rescue In The Clouds"/>
+    <card blueprintId="209_22o" horizontal="false" title="Rescue In The Clouds"/>
     <card blueprintId="10_23" horizontal="false" title="Sorry About The Mess &amp; Blaster Proficiency"/>
     <card blueprintId="8_64" horizontal="false" title="Were You Looking For Me?"/>
     <card blueprintId="225_59" horizontal="false" title="You Will Go To The Dagobah System"/>
@@ -55,10 +55,10 @@
     <card blueprintId="224_13" horizontal="true" title="Cloud City: Lower Corridor"/>
     <card blueprintId="4_85" horizontal="true" title="Dagobah: Bog Clearing"/>
     <card blueprintId="4_86" horizontal="true" title="Dagobah: Jungle"/>
-    <card blueprintId="216_26" horizontal="true" title="Dagobah: Yoda's Hut"/>
+    <card blueprintId="216_26o" horizontal="true" title="Dagobah: Yoda's Hut"/>
     <card blueprintId="225_53" horizontal="false" title="Mind What You Have Learned"/>
     <card blueprintId="203_21" horizontal="false" title="Wild Karrde"/>
-    <card blueprintId="200_70" horizontal="false" title="Han's Heavy Blaster Pistol"/>
+    <card blueprintId="200_70o" horizontal="false" title="Han's Heavy Blaster Pistol"/>
     <card blueprintId="7_161" horizontal="false" title="Leia's Blaster Rifle"/>
     <cardOutsideDeck blueprintId="201_6" horizontal="false" title="R2-D2 (Artoo-Detoo)"/>
     <cardOutsideDeck blueprintId="200_16" horizontal="false" title="The Mythrol"/>

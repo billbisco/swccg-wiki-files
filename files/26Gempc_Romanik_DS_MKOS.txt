@@ -1,30 +1,30 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="216_2" horizontal="false" title="Alien Mob"/>
-    <card blueprintId="216_2" horizontal="false" title="Alien Mob"/>
+    <card blueprintId="216_2o" horizontal="false" title="Alien Mob"/>
+    <card blueprintId="216_2o" horizontal="false" title="Alien Mob"/>
     <card blueprintId="212_3" horizontal="false" title="Aurra Sing With Blaster Rifle"/>
     <card blueprintId="220_1" horizontal="false" title="Bib Fortuna, Heir To The Palace"/>
     <card blueprintId="222_4" horizontal="false" title="Black Krrsantan"/>
     <card blueprintId="222_4" horizontal="false" title="Black Krrsantan"/>
     <card blueprintId="222_4" horizontal="false" title="Black Krrsantan"/>
     <card blueprintId="222_5" horizontal="false" title="Boba Fett With Blaster Rifle"/>
-    <card blueprintId="203_24^" horizontal="false" title="Cad Bane"/>
+    <card blueprintId="203_24" horizontal="false" title="Cad Bane"/>
     <card blueprintId="106_11" horizontal="false" title="Chall Bekan"/>
-    <card blueprintId="200_79" horizontal="false" title="Dengar With Blaster Carbine"/>
+    <card blueprintId="601_6" horizontal="false" title="Dengar With Blaster Carbine"/>
     <card blueprintId="204_42" horizontal="false" title="Greedo"/>
-    <card blueprintId="205_13^" horizontal="false" title="Hondo Ohnaka"/>
-    <card blueprintId="200_84" horizontal="false" title="Jabba The Hutt"/>
-    <card blueprintId="201_25^" horizontal="false" title="Jango Fett"/>
+    <card blueprintId="205_13" horizontal="false" title="Hondo Ohnaka"/>
+    <card blueprintId="200_84o" horizontal="false" title="Jabba The Hutt"/>
+    <card blueprintId="201_25" horizontal="false" title="Jango Fett"/>
     <card blueprintId="110_9" horizontal="false" title="Jodo Kast"/>
     <card blueprintId="211_3" horizontal="false" title="Lady Proxima"/>
     <card blueprintId="226_11" horizontal="false" title="Salacious Crumb"/>
     <card blueprintId="10_48" horizontal="false" title="Snoova"/>
-    <card blueprintId="204_46^" horizontal="false" title="Zam Wesell"/>
+    <card blueprintId="204_46" horizontal="false" title="Zam Wesell"/>
     <card blueprintId="6_141" horizontal="false" title="All Wrapped Up"/>
     <card blueprintId="5_113" horizontal="false" title="Bounty"/>
-    <card blueprintId="201_31" horizontal="false" title="Jabba's Haven"/>
+    <card blueprintId="201_31o" horizontal="false" title="Jabba's Haven"/>
     <card blueprintId="200_110" horizontal="false" title="Knowledge And Defense"/>
-    <card blueprintId="221_27" horizontal="false" title="Power Of The Hutt"/>
+    <card blueprintId="221_27o" horizontal="false" title="Power Of The Hutt"/>
     <card blueprintId="6_149" horizontal="false" title="Scum And Villainy"/>
     <card blueprintId="6_149" horizontal="false" title="Scum And Villainy"/>
     <card blueprintId="208_43" horizontal="false" title="Double Back"/>

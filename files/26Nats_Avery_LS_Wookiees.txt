@@ -16,15 +16,15 @@
     <card blueprintId="200_20" horizontal="false" title="Luke Skywalker"/>
     <card blueprintId="108_4" horizontal="false" title="Obi-Wan With Lightsaber"/>
     <card blueprintId="14_27" horizontal="false" title="Qui-Gon Jinn With Lightsaber"/>
-    <card blueprintId="204_9" horizontal="false" title="Rey"/>
+    <card blueprintId="204_9o" horizontal="false" title="Rey"/>
     <card blueprintId="216_42" horizontal="false" title="Tarfful"/>
-    <card blueprintId="213_44" horizontal="false" title="Yoda, Master Of The Force"/>
+    <card blueprintId="213_44o" horizontal="false" title="Yoda, Master Of The Force"/>
     <card blueprintId="200_35" horizontal="false" title="Anger, Fear, Aggression"/>
     <card blueprintId="7_60" horizontal="false" title="Draw Their Fire"/>
     <card blueprintId="1_54" horizontal="false" title="Lightsaber Proficiency"/>
     <card blueprintId="218_26" horizontal="false" title="Ounee Ta"/>
     <card blueprintId="9_39" horizontal="false" title="Squadron Assignments"/>
-    <card blueprintId="200_47" horizontal="false" title="Wokling"/>
+    <card blueprintId="200_47o" horizontal="false" title="Wokling"/>
     <card blueprintId="216_46" horizontal="false" title="Wookiee Homestead"/>
     <card blueprintId="1_70" horizontal="false" title="A Few Maneuvers"/>
     <card blueprintId="12_53" horizontal="false" title="All Wings Report In &amp; Darklighter Spin"/>
@@ -33,11 +33,11 @@
     <card blueprintId="10_8" horizontal="false" title="Houjix &amp; Out Of Nowhere"/>
     <card blueprintId="225_8" horizontal="false" title="I Don't Need Their Scum, Either"/>
     <card blueprintId="1_90" horizontal="false" title="It Could Be Worse"/>
-    <card blueprintId="200_54" horizontal="false" title="Jedi Levitation"/>
+    <card blueprintId="200_54o" horizontal="false" title="Jedi Levitation"/>
     <card blueprintId="215_16" horizontal="false" title="Let The Wookiee Win"/>
     <card blueprintId="223_40" horizontal="false" title="Life Day"/>
     <card blueprintId="1_97" horizontal="false" title="Nabrun Leids"/>
-    <card blueprintId="209_21" horizontal="false" title="Odin Nesloor &amp; First Aid"/>
+    <card blueprintId="209_21o" horizontal="false" title="Odin Nesloor &amp; First Aid"/>
     <card blueprintId="5_64" horizontal="false" title="Punch It!"/>
     <card blueprintId="12_66" horizontal="false" title="Rebel Artillery"/>
     <card blueprintId="12_66" horizontal="false" title="Rebel Artillery"/>
@@ -51,12 +51,12 @@
     <card blueprintId="10_27" horizontal="false" title="Yoda Stew &amp; You Do Have Your Moments"/>
     <card blueprintId="2_64" horizontal="false" title="Kashyyyk"/>
     <card blueprintId="226_17" horizontal="true" title="Kashyyyk: Chewie's Hut"/>
-    <card blueprintId="215_14" horizontal="true" title="Kashyyyk: Kachirho"/>
+    <card blueprintId="215_14o" horizontal="true" title="Kashyyyk: Kachirho"/>
     <card blueprintId="216_32" horizontal="true" title="Kashyyyk: Sacred Falls (Forest)"/>
     <card blueprintId="111_2" horizontal="false" title="Artoo-Detoo In Red 5"/>
     <card blueprintId="111_2" horizontal="false" title="Artoo-Detoo In Red 5"/>
     <card blueprintId="111_2" horizontal="false" title="Artoo-Detoo In Red 5"/>
-    <card blueprintId="220_7" horizontal="false" title="Millennium Falcon"/>
+    <card blueprintId="220_7o" horizontal="false" title="Millennium Falcon"/>
     <card blueprintId="10_17" horizontal="false" title="Outrider"/>
     <card blueprintId="209_32" horizontal="false" title="Blue 11"/>
     <card blueprintId="216_22" horizontal="false" title="Bowcaster"/>

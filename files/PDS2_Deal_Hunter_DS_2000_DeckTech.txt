@@ -1,15 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Blizzard 2 (Decipher Errata 1998) played: GEMP has no card with its text; 3_155 (Blizzard 2) stands in -->
     <card blueprintId="109_12" horizontal="false" title="This Deal Is Getting Worse All The Time"/>
-    <card blueprintId="7_273" horizontal="true" title="Cloud City: Upper Walkway"/>
-    <card blueprintId="5_168" horizontal="true" title="Cloud City: Dining Room"/>
-    <card blueprintId="5_172" horizontal="true" title="Cloud City: Security Tower"/>
-    <card blueprintId="5_169" horizontal="true" title="Cloud City: East Platform (Docking Bay)"/>
-    <card blueprintId="7_270" horizontal="true" title="Cloud City: Downtown Plaza"/>
-    <card blueprintId="7_274" horizontal="true" title="Cloud City: West Gallery"/>
-    <card blueprintId="5_164" horizontal="false" title="Bespin"/>
-    <card blueprintId="5_165" horizontal="false" title="Bespin: Cloud City"/>
-    <card blueprintId="7_282" horizontal="true" title="Executor: Docking Bay"/>
     <card blueprintId="8_94" horizontal="false" title="Commander Igar"/>
     <card blueprintId="9_109" horizontal="false" title="Emperor Palpatine"/>
     <card blueprintId="9_110" horizontal="false" title="Janus Greejatus"/>
@@ -24,27 +16,6 @@
     <card blueprintId="4_103" horizontal="false" title="Lieutenant Commander Ardan"/>
     <card blueprintId="6_95" horizontal="false" title="Bane Malar"/>
     <card blueprintId="7_169" horizontal="false" title="Brangus Glee"/>
-    <card blueprintId="4_167" horizontal="false" title="Executor"/>
-    <card blueprintId="7_301" horizontal="false" title="Bossk In Hound's Tooth"/>
-    <card blueprintId="110_12" horizontal="false" title="Zuckuss In Mist Hunter"/>
-    <card blueprintId="109_8" horizontal="false" title="Boba Fett In Slave I"/>
-    <card blueprintId="7_305" horizontal="false" title="OS-72-1 In Obsidian 1"/>
-    <card blueprintId="7_306" horizontal="false" title="OS-72-2 In Obsidian 2"/>
-    <card blueprintId="9_154" horizontal="false" title="Chimaera"/>
-    <card blueprintId="3_155" horizontal="false" title="Blizzard 2"/>
-    <card blueprintId="8_170" horizontal="false" title="Tempest 1"/>
-    <card blueprintId="1_324" horizontal="false" title="Vader's Lightsaber"/>
-    <card blueprintId="110_11" horizontal="false" title="Mara Jade's Lightsaber"/>
-    <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
-    <card blueprintId="9_137" horizontal="false" title="Imperial Command"/>
-    <card blueprintId="9_137" horizontal="false" title="Imperial Command"/>
-    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
-    <card blueprintId="1_270" horizontal="false" title="Tallon Roll"/>
-    <card blueprintId="1_249" horizontal="false" title="Imperial Barrier"/>
-    <card blueprintId="1_249" horizontal="false" title="Imperial Barrier"/>
-    <card blueprintId="5_163" horizontal="false" title="You Are Beaten"/>
-    <card blueprintId="2_132" horizontal="false" title="Ghhhk"/>
-    <card blueprintId="7_257" horizontal="false" title="Masterful Move"/>
     <card blueprintId="7_223" horizontal="false" title="Cloud City Occupation"/>
     <card blueprintId="5_115" horizontal="false" title="Dark Deal"/>
     <card blueprintId="5_115" horizontal="false" title="Dark Deal"/>
@@ -57,7 +28,37 @@
     <card blueprintId="9_133" horizontal="false" title="You Cannot Hide Forever"/>
     <card blueprintId="1_222" horizontal="false" title="Lateral Damage"/>
     <card blueprintId="7_240" horizontal="false" title="Secret Plans"/>
-    <card blueprintId="2_128" horizontal="false" title="There'll Be Hell To Pay"/>
+    <card blueprintId="2_128o" horizontal="false" title="There'll Be Hell To Pay"/>
     <card blueprintId="7_234" horizontal="false" title="Oppressive Enforcement"/>
     <card blueprintId="4_134" horizontal="false" title="There Is No Try"/>
+    <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
+    <card blueprintId="9_137" horizontal="false" title="Imperial Command"/>
+    <card blueprintId="9_137" horizontal="false" title="Imperial Command"/>
+    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
+    <card blueprintId="1_270" horizontal="false" title="Tallon Roll"/>
+    <card blueprintId="1_249" horizontal="false" title="Imperial Barrier"/>
+    <card blueprintId="1_249" horizontal="false" title="Imperial Barrier"/>
+    <card blueprintId="5_163" horizontal="false" title="You Are Beaten"/>
+    <card blueprintId="2_132o" horizontal="false" title="Ghhhk"/>
+    <card blueprintId="7_257" horizontal="false" title="Masterful Move"/>
+    <card blueprintId="7_273" horizontal="true" title="Cloud City: Upper Walkway"/>
+    <card blueprintId="5_168" horizontal="true" title="Cloud City: Dining Room"/>
+    <card blueprintId="5_172" horizontal="true" title="Cloud City: Security Tower"/>
+    <card blueprintId="5_169" horizontal="true" title="Cloud City: East Platform (Docking Bay)"/>
+    <card blueprintId="7_270" horizontal="true" title="Cloud City: Downtown Plaza"/>
+    <card blueprintId="7_274" horizontal="true" title="Cloud City: West Gallery"/>
+    <card blueprintId="5_164" horizontal="false" title="Bespin"/>
+    <card blueprintId="5_165" horizontal="false" title="Bespin: Cloud City"/>
+    <card blueprintId="7_282" horizontal="true" title="Executor: Docking Bay"/>
+    <card blueprintId="4_167" horizontal="false" title="Executor"/>
+    <card blueprintId="7_301" horizontal="false" title="Bossk In Hound's Tooth"/>
+    <card blueprintId="110_12o" horizontal="false" title="Zuckuss In Mist Hunter"/>
+    <card blueprintId="109_8" horizontal="false" title="Boba Fett In Slave I"/>
+    <card blueprintId="7_305" horizontal="false" title="OS-72-1 In Obsidian 1"/>
+    <card blueprintId="7_306" horizontal="false" title="OS-72-2 In Obsidian 2"/>
+    <card blueprintId="9_154" horizontal="false" title="Chimaera"/>
+    <card blueprintId="3_155" horizontal="false" title="Blizzard 2"/>
+    <card blueprintId="8_170" horizontal="false" title="Tempest 1"/>
+    <card blueprintId="1_324" horizontal="false" title="Vader's Lightsaber"/>
+    <card blueprintId="110_11" horizontal="false" title="Mara Jade's Lightsaber"/>
 </deck>

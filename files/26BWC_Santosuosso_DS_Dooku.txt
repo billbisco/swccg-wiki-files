@@ -17,7 +17,7 @@
     <card blueprintId="210_40" horizontal="false" title="Nute Gunray"/>
     <card blueprintId="210_40" horizontal="false" title="Nute Gunray"/>
     <card blueprintId="12_114" horizontal="false" title="P-59"/>
-    <card blueprintId="207_23" horizontal="false" title="Savage Opress"/>
+    <card blueprintId="207_23o" horizontal="false" title="Savage Opress"/>
     <card blueprintId="109_9" horizontal="false" title="Crush The Rebellion"/>
     <card blueprintId="1_214" horizontal="false" title="Disarmed"/>
     <card blueprintId="212_1" horizontal="false" title="Evil Is Everywhere"/>
@@ -33,16 +33,16 @@
     <card blueprintId="208_43" horizontal="false" title="Double Back"/>
     <card blueprintId="200_119" horizontal="false" title="Force Field"/>
     <card blueprintId="200_119" horizontal="false" title="Force Field"/>
-    <card blueprintId="200_120" horizontal="false" title="Force Push"/>
+    <card blueprintId="601_80" horizontal="false" title="Force Push"/>
     <card blueprintId="10_39" horizontal="false" title="Ghhhk &amp; Those Rebels Won't Escape Us"/>
     <card blueprintId="218_11" horizontal="false" title="I Have You Now"/>
     <card blueprintId="9_137" horizontal="false" title="Imperial Command"/>
     <card blueprintId="9_137" horizontal="false" title="Imperial Command"/>
-    <card blueprintId="209_48" horizontal="false" title="Lana Dobreed &amp; Sacrifice"/>
-    <card blueprintId="217_21" horizontal="false" title="Rise Of The Sith"/>
+    <card blueprintId="209_48o" horizontal="false" title="Lana Dobreed &amp; Sacrifice"/>
+    <card blueprintId="217_21o" horizontal="false" title="Rise Of The Sith"/>
     <card blueprintId="1_267" horizontal="false" title="Sense"/>
     <card blueprintId="10_46" horizontal="false" title="Sense &amp; Uncertain Is The Future"/>
-    <card blueprintId="200_123" horizontal="false" title="Sith Fury"/>
+    <card blueprintId="200_123o" horizontal="false" title="Sith Fury"/>
     <card blueprintId="12_163" horizontal="false" title="We Must Accelerate Our Plans"/>
     <card blueprintId="12_163" horizontal="false" title="We Must Accelerate Our Plans"/>
     <card blueprintId="12_163" horizontal="false" title="We Must Accelerate Our Plans"/>
@@ -53,7 +53,7 @@
     <card blueprintId="226_13" horizontal="false" title="Welcome Home, Lord Tyranus"/>
     <card blueprintId="12_164" horizontal="true" title="Blockade Flagship: Bridge"/>
     <card blueprintId="211_17" horizontal="true" title="Coruscant: 500 Republica"/>
-    <card blueprintId="216_4" horizontal="true" title="Coruscant: The Works"/>
+    <card blueprintId="216_4o" horizontal="true" title="Coruscant: The Works"/>
     <card blueprintId="211_20" horizontal="true" title="Invisible Hand: Bridge"/>
     <card blueprintId="211_22" horizontal="true" title="Invisible Hand: Hallway 328"/>
     <card blueprintId="211_23" horizontal="false" title="Invisible Hand"/>

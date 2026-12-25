@@ -13,11 +13,11 @@
     <card blueprintId="207_4" horizontal="false" title="Dice Ibegon"/>
     <card blueprintId="214_18" horizontal="false" title="Din Djarin"/>
     <card blueprintId="203_4" horizontal="false" title="Ellorrs Madak, Pilot Instructor"/>
-    <card blueprintId="219_35" horizontal="false" title="Fenn Rau"/>
-    <card blueprintId="219_35" horizontal="false" title="Fenn Rau"/>
-    <card blueprintId="219_35" horizontal="false" title="Fenn Rau"/>
+    <card blueprintId="219_35o" horizontal="false" title="Fenn Rau"/>
+    <card blueprintId="219_35o" horizontal="false" title="Fenn Rau"/>
+    <card blueprintId="219_35o" horizontal="false" title="Fenn Rau"/>
     <card blueprintId="216_27" horizontal="false" title="Figrin D'an &amp; The Modal Nodes"/>
-    <card blueprintId="216_29" horizontal="false" title="Grogu"/>
+    <card blueprintId="216_29o" horizontal="false" title="Grogu"/>
     <card blueprintId="216_30" horizontal="false" title="Heavy Infantry Mandalorian"/>
     <card blueprintId="216_30" horizontal="false" title="Heavy Infantry Mandalorian"/>
     <card blueprintId="216_30" horizontal="false" title="Heavy Infantry Mandalorian"/>
@@ -27,13 +27,13 @@
     <card blueprintId="210_20" horizontal="false" title="Luke Skywalker, The Last Jedi"/>
     <card blueprintId="211_57" horizontal="false" title="Maz Kanata"/>
     <card blueprintId="226_25" horizontal="false" title="Peli Motto"/>
-    <card blueprintId="204_9^" horizontal="false" title="Rey"/>
+    <card blueprintId="204_9o" horizontal="false" title="Rey"/>
     <card blueprintId="204_11" horizontal="false" title="Solo"/>
     <card blueprintId="216_42" horizontal="false" title="Tarfful"/>
     <card blueprintId="11_13" horizontal="false" title="Threepio With His Parts Showing"/>
-    <card blueprintId="209_14" horizontal="false" title="Yoxgit"/>
-    <card blueprintId="210_7" horizontal="false" title="Ancient Watering Hole"/>
-    <card blueprintId="210_7" horizontal="false" title="Ancient Watering Hole"/>
+    <card blueprintId="209_14o" horizontal="false" title="Yoxgit"/>
+    <card blueprintId="210_7o" horizontal="false" title="Ancient Watering Hole"/>
+    <card blueprintId="210_7o" horizontal="false" title="Ancient Watering Hole"/>
     <card blueprintId="200_35" horizontal="false" title="Anger, Fear, Aggression"/>
     <card blueprintId="200_41" horizontal="false" title="I Must Be Allowed To Speak"/>
     <card blueprintId="200_42" horizontal="false" title="K'lor'slug"/>

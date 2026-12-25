@@ -10,16 +10,16 @@
     <card blueprintId="223_15" horizontal="false" title="JS-1975"/>
     <card blueprintId="209_37" horizontal="false" title="Kylo Ren With Lightsaber"/>
     <card blueprintId="211_1" horizontal="false" title="Mitth'raw'nuruodo"/>
-    <card blueprintId="212_2" horizontal="false" title="Moff Gideon"/>
+    <card blueprintId="212_2o" horizontal="false" title="Moff Gideon"/>
     <card blueprintId="8_111" horizontal="false" title="Sergeant Barich"/>
     <card blueprintId="8_113" horizontal="false" title="Sergeant Irol"/>
-    <card blueprintId="206_11" horizontal="false" title="Veers"/>
+    <card blueprintId="206_11o" horizontal="false" title="Veers"/>
     <card blueprintId="223_11" horizontal="false" title="Electro-Rangefinder"/>
     <card blueprintId="200_109" horizontal="false" title="Coarse And Rough And Irritating"/>
     <card blueprintId="223_10" horizontal="false" title="Echo Base Destroyed"/>
     <card blueprintId="200_107" horizontal="false" title="Image Of The Dark Lord"/>
     <card blueprintId="8_126" horizontal="false" title="Imperial Arrest Order"/>
-    <card blueprintId="5_120" horizontal="false" title="Imperial Decree"/>
+    <card blueprintId="200_108" horizontal="false" title="Imperial Decree"/>
     <card blueprintId="200_108" horizontal="false" title="Imperial Decree"/>
     <card blueprintId="200_110" horizontal="false" title="Knowledge And Defense"/>
     <card blueprintId="112_16" horizontal="false" title="No Escape"/>
@@ -29,7 +29,7 @@
     <card blueprintId="222_13" horizontal="false" title="Target The Main Generator"/>
     <card blueprintId="201_33" horizontal="false" title="A Dark Time For The Rebellion"/>
     <card blueprintId="209_47" horizontal="false" title="Death Squadron Assignment"/>
-    <card blueprintId="200_120" horizontal="false" title="Force Push"/>
+    <card blueprintId="601_80" horizontal="false" title="Force Push"/>
     <card blueprintId="200_122" horizontal="false" title="Imbalance &amp; Kintan Strider"/>
     <card blueprintId="12_148" horizontal="false" title="Imperial Artillery"/>
     <card blueprintId="9_137" horizontal="false" title="Imperial Command"/>
@@ -44,13 +44,13 @@
     <card blueprintId="7_282" horizontal="true" title="Executor: Docking Bay"/>
     <card blueprintId="3_143" horizontal="false" title="Hoth"/>
     <card blueprintId="3_144" horizontal="true" title="Hoth: Defensive Perimeter (3rd Marker)"/>
-    <card blueprintId="208_49" horizontal="true" title="Hoth: Ice Plains (5th Marker)"/>
+    <card blueprintId="208_49o" horizontal="true" title="Hoth: Ice Plains (5th Marker)"/>
     <card blueprintId="222_9" horizontal="true" title="Hoth: Main Power Generators (1st Marker)"/>
     <card blueprintId="217_12" horizontal="true" title="Hoth: North Ridge (4th Marker)"/>
     <card blueprintId="3_150" horizontal="true" title="Hoth: Wampa Cave (7th Marker)"/>
     <card blueprintId="222_14" horizontal="false" title="The Shield Will Be Down in Moments"/>
     <card blueprintId="223_12" horizontal="false" title="Eli Vanto In Dreadnaught"/>
-    <card blueprintId="201_41" horizontal="false" title="Stalker"/>
+    <card blueprintId="201_41o" horizontal="false" title="Stalker"/>
     <card blueprintId="217_4" horizontal="false" title="Blizzard 1"/>
     <card blueprintId="200_139" horizontal="false" title="Blizzard 2"/>
     <card blueprintId="13_56" horizontal="false" title="Blizzard 4"/>

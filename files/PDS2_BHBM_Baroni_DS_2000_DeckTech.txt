@@ -1,9 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="9_145" horizontal="true" title="Death Star II: Docking Bay"/>
-    <card blueprintId="9_147" horizontal="true" title="Death Star II: Throne Room"/>
-    <card blueprintId="8_166" horizontal="true" title="Endor: Landing Platform (Docking Bay)"/>
-    <card blueprintId="7_289" horizontal="true" title="Spaceport Docking Bay"/>
+    <!-- Mournful Roar (Decipher Errata 1998) played: GEMP has no card with its text; 3_108 (Mournful Roar) stands in -->
+    <card blueprintId="9_151" horizontal="false" title="Bring Him Before Me"/>
     <card blueprintId="7_175" horizontal="false" title="Darth Vader, Dark Lord Of The Sith"/>
     <card blueprintId="7_175" horizontal="false" title="Darth Vader, Dark Lord Of The Sith"/>
     <card blueprintId="7_175" horizontal="false" title="Darth Vader, Dark Lord Of The Sith"/>
@@ -19,23 +17,7 @@
     <card blueprintId="110_10" horizontal="false" title="Mara Jade, The Emperor's Hand"/>
     <card blueprintId="110_10" horizontal="false" title="Mara Jade, The Emperor's Hand"/>
     <card blueprintId="9_120" horizontal="false" title="Sim Aloo"/>
-    <card blueprintId="7_302" horizontal="false" title="Death Squadron Star Destroyer"/>
-    <card blueprintId="7_302" horizontal="false" title="Death Squadron Star Destroyer"/>
-    <card blueprintId="9_157" horizontal="false" title="Flagship Executor"/>
-    <card blueprintId="110_12" horizontal="false" title="Zuckuss In Mist Hunter"/>
-    <card blueprintId="1_238" horizontal="false" title="Counter Assault"/>
-    <card blueprintId="1_238" horizontal="false" title="Counter Assault"/>
-    <card blueprintId="1_238" horizontal="false" title="Counter Assault"/>
-    <card blueprintId="1_238" horizontal="false" title="Counter Assault"/>
-    <card blueprintId="9_136" horizontal="false" title="Force Lightning"/>
-    <card blueprintId="9_136" horizontal="false" title="Force Lightning"/>
-    <card blueprintId="9_136" horizontal="false" title="Force Lightning"/>
-    <card blueprintId="7_252" horizontal="false" title="Hunting Party"/>
-    <card blueprintId="1_248" horizontal="false" title="I Have You Now"/>
-    <card blueprintId="1_248" horizontal="false" title="I Have You Now"/>
-    <card blueprintId="1_248" horizontal="false" title="I Have You Now"/>
-    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
-    <card blueprintId="7_224" horizontal="false" title="Come Here You Big Coward"/>
+    <card blueprintId="7_224o" horizontal="false" title="Come Here You Big Coward"/>
     <card blueprintId="109_9" horizontal="false" title="Crush The Rebellion"/>
     <card blueprintId="8_126" horizontal="false" title="Imperial Arrest Order"/>
     <card blueprintId="9_127" horizontal="false" title="Insignificant Rebellion"/>
@@ -55,9 +37,28 @@
     <card blueprintId="5_128" horizontal="false" title="We're The Bait"/>
     <card blueprintId="5_128" horizontal="false" title="We're The Bait"/>
     <card blueprintId="9_134" horizontal="false" title="Your Destiny"/>
+    <card blueprintId="1_238" horizontal="false" title="Counter Assault"/>
+    <card blueprintId="1_238" horizontal="false" title="Counter Assault"/>
+    <card blueprintId="1_238" horizontal="false" title="Counter Assault"/>
+    <card blueprintId="1_238" horizontal="false" title="Counter Assault"/>
+    <card blueprintId="9_136" horizontal="false" title="Force Lightning"/>
+    <card blueprintId="9_136" horizontal="false" title="Force Lightning"/>
+    <card blueprintId="9_136" horizontal="false" title="Force Lightning"/>
+    <card blueprintId="7_252" horizontal="false" title="Hunting Party"/>
+    <card blueprintId="1_248" horizontal="false" title="I Have You Now"/>
+    <card blueprintId="1_248" horizontal="false" title="I Have You Now"/>
+    <card blueprintId="1_248" horizontal="false" title="I Have You Now"/>
+    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
+    <card blueprintId="9_145" horizontal="true" title="Death Star II: Docking Bay"/>
+    <card blueprintId="9_147" horizontal="true" title="Death Star II: Throne Room"/>
+    <card blueprintId="8_166" horizontal="true" title="Endor: Landing Platform (Docking Bay)"/>
+    <card blueprintId="7_289" horizontal="true" title="Spaceport Docking Bay"/>
+    <card blueprintId="7_302" horizontal="false" title="Death Squadron Star Destroyer"/>
+    <card blueprintId="7_302" horizontal="false" title="Death Squadron Star Destroyer"/>
+    <card blueprintId="9_157" horizontal="false" title="Flagship Executor"/>
+    <card blueprintId="110_12o" horizontal="false" title="Zuckuss In Mist Hunter"/>
     <card blueprintId="110_11" horizontal="false" title="Mara Jade's Lightsaber"/>
     <card blueprintId="1_324" horizontal="false" title="Vader's Lightsaber"/>
     <card blueprintId="1_324" horizontal="false" title="Vader's Lightsaber"/>
     <card blueprintId="1_324" horizontal="false" title="Vader's Lightsaber"/>
-    <card blueprintId="9_151" horizontal="false" title="Bring Him Before Me"/>
 </deck>

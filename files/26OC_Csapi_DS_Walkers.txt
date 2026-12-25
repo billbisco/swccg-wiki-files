@@ -11,12 +11,12 @@
     <card blueprintId="3_89" horizontal="false" title="Lieutenant Cabbel"/>
     <card blueprintId="8_104" horizontal="false" title="Lieutenant Watts"/>
     <card blueprintId="208_36" horizontal="false" title="Myn Kyneugh"/>
-    <card blueprintId="206_11" horizontal="false" title="Veers"/>
+    <card blueprintId="206_11o" horizontal="false" title="Veers"/>
     <card blueprintId="223_11" horizontal="false" title="Electro-Rangefinder"/>
     <card blueprintId="223_10" horizontal="false" title="Echo Base Destroyed"/>
     <card blueprintId="200_107" horizontal="false" title="Image Of The Dark Lord"/>
     <card blueprintId="8_126" horizontal="false" title="Imperial Arrest Order"/>
-    <card blueprintId="5_120" horizontal="false" title="Imperial Decree"/>
+    <card blueprintId="200_108" horizontal="false" title="Imperial Decree"/>
     <card blueprintId="200_108" horizontal="false" title="Imperial Decree"/>
     <card blueprintId="200_110" horizontal="false" title="Knowledge And Defense"/>
     <card blueprintId="112_16" horizontal="false" title="No Escape"/>
@@ -28,7 +28,7 @@
     <card blueprintId="201_33" horizontal="false" title="A Dark Time For The Rebellion"/>
     <card blueprintId="201_35" horizontal="false" title="Cold Feet"/>
     <card blueprintId="209_47" horizontal="false" title="Death Squadron Assignment"/>
-    <card blueprintId="200_120" horizontal="false" title="Force Push"/>
+    <card blueprintId="601_80" horizontal="false" title="Force Push"/>
     <card blueprintId="200_122" horizontal="false" title="Imbalance &amp; Kintan Strider"/>
     <card blueprintId="12_148" horizontal="false" title="Imperial Artillery"/>
     <card blueprintId="12_148" horizontal="false" title="Imperial Artillery"/>
@@ -38,14 +38,14 @@
     <card blueprintId="12_152" horizontal="false" title="Masterful Move &amp; Endor Occupation"/>
     <card blueprintId="205_20" horizontal="false" title="Point Man"/>
     <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
-    <card blueprintId="200_123" horizontal="false" title="Sith Fury"/>
+    <card blueprintId="200_123o" horizontal="false" title="Sith Fury"/>
     <card blueprintId="3_138" horizontal="false" title="Trample"/>
     <card blueprintId="3_138" horizontal="false" title="Trample"/>
     <card blueprintId="3_138" horizontal="false" title="Trample"/>
     <card blueprintId="222_17" horizontal="false" title="Walker Garrison"/>
     <card blueprintId="7_282" horizontal="true" title="Executor: Docking Bay"/>
     <card blueprintId="3_144" horizontal="true" title="Hoth: Defensive Perimeter (3rd Marker)"/>
-    <card blueprintId="208_49" horizontal="true" title="Hoth: Ice Plains (5th Marker)"/>
+    <card blueprintId="208_49o" horizontal="true" title="Hoth: Ice Plains (5th Marker)"/>
     <card blueprintId="222_9" horizontal="true" title="Hoth: Main Power Generators (1st Marker)"/>
     <card blueprintId="217_12" horizontal="true" title="Hoth: North Ridge (4th Marker)"/>
     <card blueprintId="3_150" horizontal="true" title="Hoth: Wampa Cave (7th Marker)"/>

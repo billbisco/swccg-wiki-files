@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <card blueprintId="8_167" horizontal="false" title="Endor Operations"/>
     <card blueprintId="3_82" horizontal="false" title="Admiral Ozzel"/>
     <card blueprintId="9_99" horizontal="false" title="Baron Soontir Fel"/>
     <card blueprintId="206_9" horizontal="false" title="Boba Fett"/>
@@ -11,11 +12,11 @@
     <card blueprintId="200_82" horizontal="false" title="Grand Moff Tarkin"/>
     <card blueprintId="200_82" horizontal="false" title="Grand Moff Tarkin"/>
     <card blueprintId="209_37" horizontal="false" title="Kylo Ren With Lightsaber"/>
-    <card blueprintId="208_34" horizontal="false" title="Lord Maul With Lightsaber"/>
+    <card blueprintId="208_34o" horizontal="false" title="Lord Maul With Lightsaber"/>
     <card blueprintId="9_114" horizontal="false" title="Major Mianda"/>
     <card blueprintId="200_86" horizontal="false" title="Mara Jade With Lightsaber"/>
     <card blueprintId="9_117" horizontal="false" title="Moff Jerjerrod"/>
-    <card blueprintId="2_107" horizontal="false" title="U-3PO (Yoo-Threepio)"/>
+    <card blueprintId="2_107o" horizontal="false" title="U-3PO (Yoo-Threepio)"/>
     <card blueprintId="200_105" horizontal="false" title="Combat Response"/>
     <card blueprintId="201_29" horizontal="false" title="Endor Shield"/>
     <card blueprintId="12_133" horizontal="false" title="Enter The Bureaucrat"/>
@@ -26,7 +27,7 @@
     <card blueprintId="11_76" horizontal="false" title="We Shall Double Our Efforts!"/>
     <card blueprintId="9_135" horizontal="false" title="That Thing's Operational"/>
     <card blueprintId="10_34" horizontal="false" title="Control &amp; Set For Stun"/>
-    <card blueprintId="200_120" horizontal="false" title="Force Push"/>
+    <card blueprintId="601_80" horizontal="false" title="Force Push"/>
     <card blueprintId="2_132" horizontal="false" title="Ghhhk"/>
     <card blueprintId="1_249" horizontal="false" title="Imperial Barrier"/>
     <card blueprintId="9_137" horizontal="false" title="Imperial Command"/>
@@ -51,7 +52,6 @@
     <card blueprintId="8_160" horizontal="true" title="Endor: Bunker"/>
     <card blueprintId="8_166" horizontal="true" title="Endor: Landing Platform (Docking Bay)"/>
     <card blueprintId="12_169" horizontal="false" title="Naboo"/>
-    <card blueprintId="8_167" horizontal="false" title="Endor Operations"/>
     <card blueprintId="9_156" horizontal="false" title="Emperor's Personal Shuttle"/>
     <card blueprintId="12_182" horizontal="false" title="Maul's Sith Infiltrator"/>
     <card blueprintId="9_162" horizontal="false" title="Saber 1"/>

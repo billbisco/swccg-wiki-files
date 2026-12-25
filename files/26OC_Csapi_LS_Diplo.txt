@@ -10,27 +10,27 @@
     <card blueprintId="200_8" horizontal="false" title="Commander Narra"/>
     <card blueprintId="211_58" horizontal="false" title="Commander Vanden Willard"/>
     <card blueprintId="200_12" horizontal="false" title="General Airen Cracken"/>
-    <card blueprintId="215_11" horizontal="false" title="Han Solo, Optimistic General"/>
+    <card blueprintId="215_11o" horizontal="false" title="Han Solo, Optimistic General"/>
     <card blueprintId="206_4" horizontal="false" title="Jyn Erso"/>
     <card blueprintId="13_27" horizontal="false" title="Lando Calrissian, Scoundrel"/>
     <card blueprintId="202_1" horizontal="false" title="Leia Organa"/>
-    <card blueprintId="200_21" horizontal="false" title="Luke Skywalker, Rebel Scout"/>
-    <card blueprintId="200_21" horizontal="false" title="Luke Skywalker, Rebel Scout"/>
-    <card blueprintId="201_4" horizontal="false" title="Obi-Wan Kenobi"/>
+    <card blueprintId="200_21o" horizontal="false" title="Luke Skywalker, Rebel Scout"/>
+    <card blueprintId="200_21o" horizontal="false" title="Luke Skywalker, Rebel Scout"/>
+    <card blueprintId="201_4o" horizontal="false" title="Obi-Wan Kenobi"/>
     <card blueprintId="10_18" horizontal="false" title="Owen Lars &amp; Beru Lars"/>
-    <card blueprintId="203_11" horizontal="false" title="R2-D2 &amp; C-3PO"/>
+    <card blueprintId="203_11o1" horizontal="false" title="R2-D2 &amp; C-3PO"/>
     <card blueprintId="7_37" horizontal="false" title="R3-T2 (Arthree-Teetoo)"/>
-    <card blueprintId="204_9" horizontal="false" title="Rey"/>
-    <card blueprintId="204_10" horizontal="false" title="Senator Mon Mothma"/>
+    <card blueprintId="204_9o" horizontal="false" title="Rey"/>
+    <card blueprintId="204_10o" horizontal="false" title="Senator Mon Mothma"/>
     <card blueprintId="200_35" horizontal="false" title="Anger, Fear, Aggression"/>
     <card blueprintId="12_41" horizontal="false" title="Battle Plan &amp; Draw Their Fire"/>
     <card blueprintId="217_37" horizontal="false" title="Hero Of A Thousand Devices"/>
     <card blueprintId="200_41" horizontal="false" title="I Must Be Allowed To Speak"/>
     <card blueprintId="9_38" horizontal="false" title="Menace Fades"/>
-    <card blueprintId="203_14" horizontal="false" title="Stolen Data Tapes"/>
+    <card blueprintId="203_14o" horizontal="false" title="Stolen Data Tapes"/>
     <card blueprintId="7_77" horizontal="false" title="Tatooine Celebration"/>
     <card blueprintId="7_77" horizontal="false" title="Tatooine Celebration"/>
-    <card blueprintId="204_18" horizontal="false" title="Escape Pod &amp; We're Doomed"/>
+    <card blueprintId="204_18o" horizontal="false" title="Escape Pod &amp; We're Doomed"/>
     <card blueprintId="8_51" horizontal="false" title="Fly Casual"/>
     <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
     <card blueprintId="2_50" horizontal="false" title="Houjix"/>
@@ -45,7 +45,7 @@
     <card blueprintId="12_61" horizontal="false" title="Might Of The Republic"/>
     <card blueprintId="12_61" horizontal="false" title="Might Of The Republic"/>
     <card blueprintId="1_98" horizontal="false" title="Narrow Escape"/>
-    <card blueprintId="210_24" horizontal="false" title="Quite A Mercenary"/>
+    <card blueprintId="210_24o" horizontal="false" title="Quite A Mercenary"/>
     <card blueprintId="1_105" horizontal="false" title="Rebel Barrier"/>
     <card blueprintId="203_17" horizontal="false" title="Rebel Leadership"/>
     <card blueprintId="11_40" horizontal="false" title="Too Close For Comfort"/>

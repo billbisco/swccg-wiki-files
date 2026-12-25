@@ -22,11 +22,11 @@
     <card blueprintId="14_96" horizontal="false" title="Droid Racks"/>
     <card blueprintId="9_126" horizontal="false" title="Inconsequential Losses"/>
     <card blueprintId="200_110" horizontal="false" title="Knowledge And Defense"/>
-    <card blueprintId="219_16" horizontal="false" title="No Escape"/>
+    <card blueprintId="219_16o" horizontal="false" title="No Escape"/>
     <card blueprintId="221_39" horizontal="false" title="Tentacle"/>
     <card blueprintId="225_2" horizontal="false" title="Blast Points"/>
-    <card blueprintId="200_120" horizontal="false" title="Force Push"/>
-    <card blueprintId="200_120" horizontal="false" title="Force Push"/>
+    <card blueprintId="601_80" horizontal="false" title="Force Push"/>
+    <card blueprintId="601_80" horizontal="false" title="Force Push"/>
     <card blueprintId="10_39" horizontal="false" title="Ghhhk &amp; Those Rebels Won't Escape Us"/>
     <card blueprintId="3_130" horizontal="false" title="Oh, Switch Off"/>
     <card blueprintId="3_130" horizontal="false" title="Oh, Switch Off"/>

@@ -1,15 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="7_136" horizontal="false" title="Hidden Base"/>
-    <card blueprintId="7_123" horizontal="false" title="Rendezvous Point"/>
-    <card blueprintId="2_65" horizontal="false" title="Ralltiir"/>
-    <card blueprintId="4_84" horizontal="false" title="Dagobah"/>
-    <card blueprintId="1_126" horizontal="false" title="Kessel"/>
-    <card blueprintId="8_68" horizontal="false" title="Endor"/>
-    <card blueprintId="3_55" horizontal="false" title="Hoth"/>
-    <card blueprintId="3_55" horizontal="false" title="Hoth"/>
-    <card blueprintId="3_59" horizontal="true" title="Hoth: Echo Docking Bay"/>
-    <card blueprintId="4_89" horizontal="true" title="Dagobah: Yoda's Hut"/>
+    <card blueprintId="7_136o" horizontal="false" title="Hidden Base"/>
+    <card blueprintId="9_4" horizontal="false" title="I'll Take The Leader"/>
+    <card blueprintId="9_4" horizontal="false" title="I'll Take The Leader"/>
     <card blueprintId="6_29" horizontal="false" title="Oola"/>
     <card blueprintId="6_29" horizontal="false" title="Oola"/>
     <card blueprintId="6_29" horizontal="false" title="Oola"/>
@@ -45,7 +38,16 @@
     <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
     <card blueprintId="1_105" horizontal="false" title="Rebel Barrier"/>
     <card blueprintId="1_70" horizontal="false" title="A Few Maneuvers"/>
-    <card blueprintId="1_88" horizontal="false" title="Hyper Escape"/>
+    <card blueprintId="1_88d" horizontal="false" title="Hyper Escape"/>
+    <card blueprintId="7_123o" horizontal="false" title="Rendezvous Point"/>
+    <card blueprintId="2_65" horizontal="false" title="Ralltiir"/>
+    <card blueprintId="4_84o" horizontal="false" title="Dagobah"/>
+    <card blueprintId="1_126" horizontal="false" title="Kessel"/>
+    <card blueprintId="8_68" horizontal="false" title="Endor"/>
+    <card blueprintId="3_55" horizontal="false" title="Hoth"/>
+    <card blueprintId="3_55" horizontal="false" title="Hoth"/>
+    <card blueprintId="3_59" horizontal="true" title="Hoth: Echo Docking Bay"/>
+    <card blueprintId="4_89" horizontal="true" title="Dagobah: Yoda's Hut"/>
     <card blueprintId="9_81" horizontal="false" title="Red Squadron 1"/>
     <card blueprintId="9_84" horizontal="false" title="Tala 1"/>
     <card blueprintId="9_85" horizontal="false" title="Tala 2"/>
@@ -56,7 +58,5 @@
     <card blueprintId="9_82" horizontal="false" title="Red Squadron 4"/>
     <card blueprintId="9_74" horizontal="false" title="Home One"/>
     <card blueprintId="9_76" horizontal="false" title="Liberty"/>
-    <card blueprintId="9_4" horizontal="false" title="I'll Take The Leader"/>
-    <card blueprintId="9_4" horizontal="false" title="I'll Take The Leader"/>
     <card blueprintId="7_162" horizontal="false" title="X-wing Laser Cannon"/>
 </deck>

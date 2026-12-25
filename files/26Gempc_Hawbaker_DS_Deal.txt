@@ -16,12 +16,12 @@
     <card blueprintId="200_82" horizontal="false" title="Grand Moff Tarkin"/>
     <card blueprintId="204_42" horizontal="false" title="Greedo"/>
     <card blueprintId="201_25" horizontal="false" title="Jango Fett"/>
-    <card blueprintId="208_32" horizontal="false" title="Kir Kanos"/>
+    <card blueprintId="208_32o" horizontal="false" title="Kir Kanos"/>
     <card blueprintId="217_13" horizontal="false" title="Lando Calrissian, Vader's Broker"/>
     <card blueprintId="217_13" horizontal="false" title="Lando Calrissian, Vader's Broker"/>
     <card blueprintId="223_16" horizontal="false" title="Lobot, Lando's Broker"/>
     <card blueprintId="223_16" horizontal="false" title="Lobot, Lando's Broker"/>
-    <card blueprintId="208_34" horizontal="false" title="Lord Maul With Lightsaber"/>
+    <card blueprintId="208_34o" horizontal="false" title="Lord Maul With Lightsaber"/>
     <card blueprintId="200_86" horizontal="false" title="Mara Jade With Lightsaber"/>
     <card blueprintId="211_1" horizontal="false" title="Mitth'raw'nuruodo"/>
     <card blueprintId="223_18" horizontal="false" title="Moff Gideon, Suited For Battle"/>
@@ -51,14 +51,14 @@
     <card blueprintId="9_137" horizontal="false" title="Imperial Command"/>
     <card blueprintId="226_9" horizontal="false" title="Ommni Box &amp; It's Worse"/>
     <card blueprintId="221_31" horizontal="false" title="Shattered Hope"/>
-    <card blueprintId="200_123" horizontal="false" title="Sith Fury"/>
-    <card blueprintId="212_4" horizontal="false" title="Slip Sliding Away"/>
-    <card blueprintId="223_8" horizontal="false" title="Bespin"/>
+    <card blueprintId="200_123o" horizontal="false" title="Sith Fury"/>
+    <card blueprintId="212_4o" horizontal="false" title="Slip Sliding Away"/>
+    <card blueprintId="223_8o" horizontal="false" title="Bespin"/>
     <card blueprintId="5_166" horizontal="true" title="Cloud City: Carbonite Chamber"/>
     <card blueprintId="226_1" horizontal="true" title="Cloud City: Dining Room"/>
     <card blueprintId="7_273" horizontal="true" title="Cloud City: Upper Walkway"/>
     <card blueprintId="7_274" horizontal="true" title="Cloud City: West Gallery"/>
-    <card blueprintId="226_12" horizontal="false" title="This Deal Is Getting Worse All The Time"/>
+    <card blueprintId="226_12o" horizontal="false" title="This Deal Is Getting Worse All The Time"/>
     <card blueprintId="4_167" horizontal="true" title="Executor"/>
     <cardOutsideDeck blueprintId="13_51" horizontal="false" title="A Useless Gesture"/>
     <cardOutsideDeck blueprintId="223_7" horizontal="false" title="A Useless Gesture &amp; Death Star Sentry"/>

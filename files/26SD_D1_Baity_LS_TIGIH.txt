@@ -7,22 +7,22 @@
     <card blueprintId="13_27" horizontal="false" title="Lando Calrissian, Scoundrel"/>
     <card blueprintId="13_27" horizontal="false" title="Lando Calrissian, Scoundrel"/>
     <card blueprintId="13_29" horizontal="false" title="Leia, Rebel Princess"/>
-    <card blueprintId="200_21" horizontal="false" title="Luke Skywalker, Rebel Scout"/>
+    <card blueprintId="200_21o" horizontal="false" title="Luke Skywalker, Rebel Scout"/>
     <card blueprintId="108_4" horizontal="false" title="Obi-Wan With Lightsaber"/>
     <card blueprintId="108_4" horizontal="false" title="Obi-Wan With Lightsaber"/>
-    <card blueprintId="203_36" horizontal="false" title="Padme Naberrie"/>
+    <card blueprintId="203_10" horizontal="false" title="Padme Naberrie"/>
     <card blueprintId="14_27" horizontal="false" title="Qui-Gon Jinn With Lightsaber"/>
     <card blueprintId="14_27" horizontal="false" title="Qui-Gon Jinn With Lightsaber"/>
-    <card blueprintId="204_9" horizontal="false" title="Rey"/>
+    <card blueprintId="204_9o" horizontal="false" title="Rey"/>
     <card blueprintId="209_10" horizontal="false" title="Rey With Lightsaber"/>
-    <card blueprintId="213_44" horizontal="false" title="Yoda, Master Of The Force"/>
-    <card blueprintId="213_44" horizontal="false" title="Yoda, Master Of The Force"/>
+    <card blueprintId="213_44o" horizontal="false" title="Yoda, Master Of The Force"/>
+    <card blueprintId="213_44o" horizontal="false" title="Yoda, Master Of The Force"/>
     <card blueprintId="200_35" horizontal="false" title="Anger, Fear, Aggression"/>
     <card blueprintId="7_60" horizontal="false" title="Draw Their Fire"/>
     <card blueprintId="9_34" horizontal="false" title="I Feel The Conflict"/>
     <card blueprintId="200_41" horizontal="false" title="I Must Be Allowed To Speak"/>
     <card blueprintId="207_11" horizontal="false" title="Rebellions Are Built On Hope"/>
-    <card blueprintId="200_47" horizontal="false" title="Wokling"/>
+    <card blueprintId="200_47o" horizontal="false" title="Wokling"/>
     <card blueprintId="11_29" horizontal="false" title="A Jedi's Resilience"/>
     <card blueprintId="11_29" horizontal="false" title="A Jedi's Resilience"/>
     <card blueprintId="11_29" horizontal="false" title="A Jedi's Resilience"/>
@@ -38,7 +38,7 @@
     <card blueprintId="1_97" horizontal="false" title="Nabrun Leids"/>
     <card blueprintId="1_97" horizontal="false" title="Nabrun Leids"/>
     <card blueprintId="201_14" horizontal="false" title="Perimeter Scan"/>
-    <card blueprintId="210_24" horizontal="false" title="Quite A Mercenary"/>
+    <card blueprintId="210_24o" horizontal="false" title="Quite A Mercenary"/>
     <card blueprintId="217_46" horizontal="false" title="Return Of A Jedi"/>
     <card blueprintId="217_46" horizontal="false" title="Return Of A Jedi"/>
     <card blueprintId="217_46" horizontal="false" title="Return Of A Jedi"/>
@@ -48,16 +48,16 @@
     <card blueprintId="14_46" horizontal="false" title="Wesa Gotta Grand Army"/>
     <card blueprintId="14_46" horizontal="false" title="Wesa Gotta Grand Army"/>
     <card blueprintId="14_46" horizontal="false" title="Wesa Gotta Grand Army"/>
-    <card blueprintId="214_19" horizontal="true" title="Endor: Chief Chirpa's Hut"/>
+    <card blueprintId="214_19o" horizontal="true" title="Endor: Chief Chirpa's Hut"/>
     <card blueprintId="8_76" horizontal="true" title="Endor: Landing Platform (Docking Bay)"/>
     <card blueprintId="9_59" horizontal="false" title="Mon Calamari"/>
     <card blueprintId="14_49" horizontal="true" title="Naboo: Boss Nass' Chambers"/>
     <card blueprintId="205_6" horizontal="true" title="Tatooine: Lars' Moisture Farm"/>
-    <card blueprintId="216_43" horizontal="true" title="Tatooine: Obi-Wan's Hut"/>
+    <card blueprintId="216_43o" horizontal="true" title="Tatooine: Obi-Wan's Hut"/>
     <card blueprintId="9_61" horizontal="false" title="There Is Good In Him"/>
     <card blueprintId="203_20" horizontal="false" title="Bright Hope"/>
-    <card blueprintId="205_7" horizontal="false" title="Han, Chewie, And The Falcon"/>
-    <card blueprintId="209_30" horizontal="false" title="Lightmaker"/>
+    <card blueprintId="205_7o" horizontal="false" title="Han, Chewie, And The Falcon"/>
+    <card blueprintId="209_30o" horizontal="false" title="Lightmaker"/>
     <card blueprintId="207_18" horizontal="false" title="Profundity"/>
     <card blueprintId="9_90" horizontal="false" title="Luke's Lightsaber"/>
     <cardOutsideDeck blueprintId="200_16" horizontal="false" title="The Mythrol"/>

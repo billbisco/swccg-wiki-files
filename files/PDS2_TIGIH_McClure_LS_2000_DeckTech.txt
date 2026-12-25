@@ -1,14 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
     <card blueprintId="9_61" horizontal="false" title="There Is Good In Him"/>
-    <card blueprintId="8_71" horizontal="true" title="Endor: Chief Chirpa's Hut"/>
-    <card blueprintId="8_76" horizontal="true" title="Endor: Landing Platform (Docking Bay)"/>
-    <card blueprintId="8_72" horizontal="true" title="Endor: Dense Forest"/>
-    <card blueprintId="8_77" horizontal="true" title="Endor: Rebel Landing Site (Forest)"/>
-    <card blueprintId="8_69" horizontal="true" title="Endor: Back Door"/>
-    <card blueprintId="8_75" horizontal="true" title="Endor: Hidden Forest Trail"/>
-    <card blueprintId="9_58" horizontal="true" title="Home One: War Room"/>
-    <card blueprintId="9_57" horizontal="true" title="Home One: Docking Bay"/>
     <card blueprintId="9_24" horizontal="false" title="Luke Skywalker, Jedi Knight"/>
     <card blueprintId="9_24" horizontal="false" title="Luke Skywalker, Jedi Knight"/>
     <card blueprintId="8_15" horizontal="false" title="General Solo"/>
@@ -16,8 +8,8 @@
     <card blueprintId="8_15" horizontal="false" title="General Solo"/>
     <card blueprintId="8_2" horizontal="false" title="Chewbacca Of Kashyyyk"/>
     <card blueprintId="8_2" horizontal="false" title="Chewbacca Of Kashyyyk"/>
-    <card blueprintId="8_8" horizontal="false" title="Daughter Of Skywalker"/>
-    <card blueprintId="8_8" horizontal="false" title="Daughter Of Skywalker"/>
+    <card blueprintId="8_8o" horizontal="false" title="Daughter Of Skywalker"/>
+    <card blueprintId="8_8o" horizontal="false" title="Daughter Of Skywalker"/>
     <card blueprintId="8_14" horizontal="false" title="General Crix Madine"/>
     <card blueprintId="9_13" horizontal="false" title="General Calrissian"/>
     <card blueprintId="9_8" horizontal="false" title="Colonel Cracken"/>
@@ -37,7 +29,11 @@
     <card blueprintId="8_23" horizontal="false" title="Orrimaarko"/>
     <card blueprintId="8_33" horizontal="false" title="Wuta"/>
     <card blueprintId="9_27" horizontal="false" title="Major Panno"/>
-    <card blueprintId="9_90" horizontal="false" title="Luke's Lightsaber"/>
+    <card blueprintId="9_34" horizontal="false" title="I Feel The Conflict"/>
+    <card blueprintId="8_40" horizontal="false" title="Insurrection"/>
+    <card blueprintId="9_40" horizontal="false" title="Staging Areas"/>
+    <card blueprintId="9_41" horizontal="false" title="Strike Planning"/>
+    <card blueprintId="9_33" horizontal="false" title="Honor Of The Jedi"/>
     <card blueprintId="8_57" horizontal="false" title="Lost In The Wilderness"/>
     <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
     <card blueprintId="9_52" horizontal="false" title="Insertion Planning"/>
@@ -52,12 +48,16 @@
     <card blueprintId="8_53" horizontal="false" title="Get Alongside That One"/>
     <card blueprintId="8_61" horizontal="false" title="Take the Initiative"/>
     <card blueprintId="2_49" horizontal="false" title="Grimtaash"/>
-    <card blueprintId="9_34" horizontal="false" title="I Feel The Conflict"/>
-    <card blueprintId="8_40" horizontal="false" title="Insurrection"/>
-    <card blueprintId="9_40" horizontal="false" title="Staging Areas"/>
-    <card blueprintId="9_41" horizontal="false" title="Strike Planning"/>
-    <card blueprintId="9_33" horizontal="false" title="Honor Of The Jedi"/>
+    <card blueprintId="8_71" horizontal="true" title="Endor: Chief Chirpa's Hut"/>
+    <card blueprintId="8_76" horizontal="true" title="Endor: Landing Platform (Docking Bay)"/>
+    <card blueprintId="8_72" horizontal="true" title="Endor: Dense Forest"/>
+    <card blueprintId="8_77" horizontal="true" title="Endor: Rebel Landing Site (Forest)"/>
+    <card blueprintId="8_69" horizontal="true" title="Endor: Back Door"/>
+    <card blueprintId="8_75" horizontal="true" title="Endor: Hidden Forest Trail"/>
+    <card blueprintId="9_58" horizontal="true" title="Home One: War Room"/>
+    <card blueprintId="9_57" horizontal="true" title="Home One: Docking Bay"/>
     <card blueprintId="8_83" horizontal="false" title="Speeder Bike"/>
     <card blueprintId="8_83" horizontal="false" title="Speeder Bike"/>
     <card blueprintId="8_83" horizontal="false" title="Speeder Bike"/>
+    <card blueprintId="9_90" horizontal="false" title="Luke's Lightsaber"/>
 </deck>

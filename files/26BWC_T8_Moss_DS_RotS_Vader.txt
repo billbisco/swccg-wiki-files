@@ -27,7 +27,7 @@
     <card blueprintId="221_13" horizontal="false" title="ComScan Detection"/>
     <card blueprintId="200_119" horizontal="false" title="Force Field"/>
     <card blueprintId="200_119" horizontal="false" title="Force Field"/>
-    <card blueprintId="200_120" horizontal="false" title="Force Push"/>
+    <card blueprintId="601_80" horizontal="false" title="Force Push"/>
     <card blueprintId="2_132" horizontal="false" title="Ghhhk"/>
     <card blueprintId="213_19" horizontal="false" title="I Never Ask For Anything Twice"/>
     <card blueprintId="11_83" horizontal="false" title="Lightsaber Parry"/>
@@ -35,29 +35,29 @@
     <card blueprintId="7_257" horizontal="false" title="Masterful Move"/>
     <card blueprintId="205_20" horizontal="false" title="Point Man"/>
     <card blueprintId="205_20" horizontal="false" title="Point Man"/>
-    <card blueprintId="217_21" horizontal="false" title="Rise Of The Sith"/>
-    <card blueprintId="200_123" horizontal="false" title="Sith Fury"/>
-    <card blueprintId="200_123" horizontal="false" title="Sith Fury"/>
+    <card blueprintId="217_21o" horizontal="false" title="Rise Of The Sith"/>
+    <card blueprintId="200_123o" horizontal="false" title="Sith Fury"/>
+    <card blueprintId="200_123o" horizontal="false" title="Sith Fury"/>
     <card blueprintId="208_45" horizontal="false" title="Sonic Bombardment"/>
     <card blueprintId="208_45" horizontal="false" title="Sonic Bombardment"/>
     <card blueprintId="1_271" horizontal="false" title="The Circle Is Now Complete"/>
     <card blueprintId="223_24" horizontal="false" title="The Emperor's Hand"/>
-    <card blueprintId="211_16" horizontal="false" title="Vader's Anger"/>
-    <card blueprintId="211_16" horizontal="false" title="Vader's Anger"/>
-    <card blueprintId="211_16" horizontal="false" title="Vader's Anger"/>
-    <card blueprintId="101_6" horizontal="false" title="Vader's Obsession"/>
+    <card blueprintId="211_16o" horizontal="false" title="Vader's Anger"/>
+    <card blueprintId="211_16o" horizontal="false" title="Vader's Anger"/>
+    <card blueprintId="211_16o" horizontal="false" title="Vader's Anger"/>
+    <card blueprintId="221_41" horizontal="false" title="Vader's Obsession"/>
     <card blueprintId="221_41" horizontal="false" title="Vader's Obsession"/>
     <card blueprintId="221_41" horizontal="false" title="Vader's Obsession"/>
     <card blueprintId="221_41" horizontal="false" title="Vader's Obsession"/>
     <card blueprintId="221_11" horizontal="true" title="Cloud City: Chasm Walkway"/>
     <card blueprintId="200_126" horizontal="true" title="Cloud City: Security Tower"/>
-    <card blueprintId="216_4" horizontal="true" title="Coruscant: The Works"/>
-    <card blueprintId="210_39" horizontal="false" title="Mustafar"/>
+    <card blueprintId="216_4o" horizontal="true" title="Coruscant: The Works"/>
+    <card blueprintId="210_39o" horizontal="false" title="Mustafar"/>
     <card blueprintId="216_9" horizontal="true" title="Mustafar: Private Platform (Docking Bay)"/>
     <card blueprintId="209_50" horizontal="true" title="Mustafar: Vader's Castle"/>
     <card blueprintId="221_1" horizontal="false" title="Colonel Jendon In Vader's Personal Shuttle"/>
     <card blueprintId="221_9" horizontal="false" title="Asajj Ventress' Lightsabers"/>
-    <card blueprintId="208_59" horizontal="false" title="Darth Vader's Lightsaber"/>
+    <card blueprintId="208_59o" horizontal="false" title="Darth Vader's Lightsaber"/>
     <card blueprintId="110_11" horizontal="false" title="Mara Jade's Lightsaber"/>
     <card blueprintId="217_22" horizontal="false" title="Sidious' Lightsaber"/>
     <cardOutsideDeck blueprintId="13_51" horizontal="false" title="A Useless Gesture"/>

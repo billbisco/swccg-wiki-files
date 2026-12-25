@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="200_71^" horizontal="false" title="4-LOM With Concussion Rifle"/>
+    <card blueprintId="200_71" horizontal="false" title="4-LOM With Concussion Rifle"/>
     <card blueprintId="225_12" horizontal="false" title="Baylan Skoll"/>
     <card blueprintId="206_9" horizontal="false" title="Boba Fett"/>
     <card blueprintId="217_5" horizontal="false" title="Burg"/>
@@ -8,7 +8,7 @@
     <card blueprintId="200_90" horizontal="false" title="DRK-1 (Dark Eye Probe Droid)"/>
     <card blueprintId="200_90" horizontal="false" title="DRK-1 (Dark Eye Probe Droid)"/>
     <card blueprintId="14_77" horizontal="false" title="Darth Maul With Lightsaber"/>
-    <card blueprintId="208_30^" horizontal="false" title="Darth Vader, Emperor's Enforcer"/>
+    <card blueprintId="208_30" horizontal="false" title="Darth Vader, Emperor's Enforcer"/>
     <card blueprintId="208_30" horizontal="false" title="Darth Vader, Emperor's Enforcer"/>
     <card blueprintId="9_109" horizontal="false" title="Emperor Palpatine"/>
     <card blueprintId="9_109" horizontal="false" title="Emperor Palpatine"/>
@@ -19,21 +19,21 @@
     <card blueprintId="10_40" horizontal="false" title="Grand Admiral Thrawn"/>
     <card blueprintId="200_82" horizontal="false" title="Grand Moff Tarkin"/>
     <card blueprintId="9_113" horizontal="false" title="Lord Vader"/>
-    <card blueprintId="210_46^" horizontal="false" title="The Grand Inquisitor"/>
+    <card blueprintId="210_46" horizontal="false" title="The Grand Inquisitor"/>
     <card blueprintId="200_92" horizontal="false" title="Ysanne Isard"/>
     <card blueprintId="109_9" horizontal="false" title="Crush The Rebellion"/>
     <card blueprintId="9_123" horizontal="false" title="Emperor's Power"/>
     <card blueprintId="205_17" horizontal="false" title="I Am Your Father"/>
     <card blueprintId="8_126" horizontal="false" title="Imperial Arrest Order"/>
     <card blueprintId="9_127" horizontal="false" title="Insignificant Rebellion"/>
-    <card blueprintId="200_110*" horizontal="false" title="Knowledge And Defense"/>
+    <card blueprintId="200_110" horizontal="false" title="Knowledge And Defense"/>
     <card blueprintId="112_16" horizontal="false" title="No Escape"/>
     <card blueprintId="208_41" horizontal="false" title="Tarkin's Bounty"/>
     <card blueprintId="12_140" horizontal="false" title="The Phantom Menace"/>
     <card blueprintId="9_134" horizontal="false" title="Your Destiny"/>
     <card blueprintId="200_119" horizontal="false" title="Force Field"/>
     <card blueprintId="200_119" horizontal="false" title="Force Field"/>
-    <card blueprintId="200_120" horizontal="false" title="Force Push"/>
+    <card blueprintId="601_80" horizontal="false" title="Force Push"/>
     <card blueprintId="1_248" horizontal="false" title="I Have You Now"/>
     <card blueprintId="213_21" horizontal="false" title="Imperial Code Cylinder"/>
     <card blueprintId="9_137" horizontal="false" title="Imperial Command"/>
@@ -41,8 +41,8 @@
     <card blueprintId="9_137" horizontal="false" title="Imperial Command"/>
     <card blueprintId="223_1" horizontal="false" title="Not Within Sight Or Reach"/>
     <card blueprintId="223_1" horizontal="false" title="Not Within Sight Or Reach"/>
-    <card blueprintId="200_123" horizontal="false" title="Sith Fury"/>
-    <card blueprintId="212_4" horizontal="false" title="Slip Sliding Away"/>
+    <card blueprintId="200_123o" horizontal="false" title="Sith Fury"/>
+    <card blueprintId="212_4o" horizontal="false" title="Slip Sliding Away"/>
     <card blueprintId="7_264" horizontal="false" title="Tauntaun Skull"/>
     <card blueprintId="7_264" horizontal="false" title="Tauntaun Skull"/>
     <card blueprintId="7_264" horizontal="false" title="Tauntaun Skull"/>

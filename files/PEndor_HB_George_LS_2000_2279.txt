@@ -1,15 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="7_123" horizontal="false" title="Rendezvous Point"/>
-    <card blueprintId="8_68" horizontal="false" title="Endor"/>
-    <card blueprintId="8_68" horizontal="false" title="Endor"/>
-    <card blueprintId="6_83" horizontal="false" title="Kiffex"/>
-    <card blueprintId="6_83" horizontal="false" title="Kiffex"/>
-    <card blueprintId="106_2" horizontal="false" title="Corulag"/>
-    <card blueprintId="1_135" horizontal="false" title="Yavin 4"/>
-    <card blueprintId="7_116" horizontal="false" title="Coruscant"/>
-    <card blueprintId="1_127" horizontal="false" title="Tatooine"/>
-    <card blueprintId="1_126" horizontal="false" title="Kessel"/>
+    <!-- Kal'Falnl C'ndros (Decipher Errata 1998) played: GEMP has no card with its text; 1_15 (Kal'Falnl C'ndros) stands in -->
+    <card blueprintId="7_136o" horizontal="false" title="Hidden Base"/>
     <card blueprintId="108_1" horizontal="false" title="Han With Heavy Blaster Pistol"/>
     <card blueprintId="108_1" horizontal="false" title="Han With Heavy Blaster Pistol"/>
     <card blueprintId="108_3" horizontal="false" title="Luke With Lightsaber"/>
@@ -26,6 +18,30 @@
     <card blueprintId="1_20" horizontal="false" title="Momaw Nadon"/>
     <card blueprintId="3_11" horizontal="false" title="Jeroen Webb"/>
     <card blueprintId="3_26" horizontal="false" title="Wyron Serper"/>
+    <card blueprintId="8_35" horizontal="false" title="Battle Plan"/>
+    <card blueprintId="5_24o" horizontal="false" title="Haven"/>
+    <card blueprintId="5_20o" horizontal="false" title="Civil Disorder"/>
+    <card blueprintId="6_56" horizontal="false" title="Projection Of A Skywalker"/>
+    <card blueprintId="6_56" horizontal="false" title="Projection Of A Skywalker"/>
+    <card blueprintId="7_60" horizontal="false" title="Draw Their Fire"/>
+    <card blueprintId="2_40" horizontal="false" title="Undercover"/>
+    <card blueprintId="2_40" horizontal="false" title="Undercover"/>
+    <card blueprintId="2_40" horizontal="false" title="Undercover"/>
+    <card blueprintId="7_78" horizontal="false" title="The Planet That It's Farthest From"/>
+    <card blueprintId="1_66" horizontal="false" title="Traffic Control"/>
+    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
+    <card blueprintId="1_90" horizontal="false" title="It Could Be Worse"/>
+    <card blueprintId="1_90" horizontal="false" title="It Could Be Worse"/>
+    <card blueprintId="7_123o" horizontal="false" title="Rendezvous Point"/>
+    <card blueprintId="8_68" horizontal="false" title="Endor"/>
+    <card blueprintId="8_68" horizontal="false" title="Endor"/>
+    <card blueprintId="6_83" horizontal="false" title="Kiffex"/>
+    <card blueprintId="6_83" horizontal="false" title="Kiffex"/>
+    <card blueprintId="106_2" horizontal="false" title="Corulag"/>
+    <card blueprintId="1_135" horizontal="false" title="Yavin 4"/>
+    <card blueprintId="7_116" horizontal="false" title="Coruscant"/>
+    <card blueprintId="1_127" horizontal="false" title="Tatooine"/>
+    <card blueprintId="1_126" horizontal="false" title="Kessel"/>
     <card blueprintId="1_140" horizontal="false" title="Corellian Corvette"/>
     <card blueprintId="1_140" horizontal="false" title="Corellian Corvette"/>
     <card blueprintId="1_140" horizontal="false" title="Corellian Corvette"/>
@@ -44,19 +60,4 @@
     <card blueprintId="7_149" horizontal="false" title="Spiral"/>
     <card blueprintId="2_73" horizontal="false" title="Tantive IV"/>
     <card blueprintId="5_87" horizontal="false" title="Redemption"/>
-    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
-    <card blueprintId="1_90" horizontal="false" title="It Could Be Worse"/>
-    <card blueprintId="1_90" horizontal="false" title="It Could Be Worse"/>
-    <card blueprintId="8_35" horizontal="false" title="Battle Plan"/>
-    <card blueprintId="5_24" horizontal="false" title="Haven"/>
-    <card blueprintId="5_20" horizontal="false" title="Civil Disorder"/>
-    <card blueprintId="6_56" horizontal="false" title="Projection Of A Skywalker"/>
-    <card blueprintId="6_56" horizontal="false" title="Projection Of A Skywalker"/>
-    <card blueprintId="7_60" horizontal="false" title="Draw Their Fire"/>
-    <card blueprintId="2_40" horizontal="false" title="Undercover"/>
-    <card blueprintId="2_40" horizontal="false" title="Undercover"/>
-    <card blueprintId="2_40" horizontal="false" title="Undercover"/>
-    <card blueprintId="7_78" horizontal="false" title="The Planet That It's Farthest From"/>
-    <card blueprintId="1_66" horizontal="false" title="Traffic Control"/>
-    <card blueprintId="7_136" horizontal="false" title="Hidden Base"/>
 </deck>

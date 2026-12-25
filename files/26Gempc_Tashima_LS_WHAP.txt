@@ -15,8 +15,8 @@
     <card blueprintId="213_40" horizontal="false" title="Qui-Gon Jinn, Serene Jedi"/>
     <card blueprintId="204_11" horizontal="false" title="Solo"/>
     <card blueprintId="11_14" horizontal="false" title="Threepio With His Parts Showing"/>
-    <card blueprintId="213_44" horizontal="false" title="Yoda, Master Of The Force"/>
-    <card blueprintId="213_44" horizontal="false" title="Yoda, Master Of The Force"/>
+    <card blueprintId="213_44o" horizontal="false" title="Yoda, Master Of The Force"/>
+    <card blueprintId="213_44o" horizontal="false" title="Yoda, Master Of The Force"/>
     <card blueprintId="200_35" horizontal="false" title="Anger, Fear, Aggression"/>
     <card blueprintId="217_28" horizontal="false" title="Another Pathetic Lifeform &amp; Security Control"/>
     <card blueprintId="1_48" horizontal="false" title="Disarmed"/>
@@ -25,7 +25,7 @@
     <card blueprintId="221_64" horizontal="false" title="Grappling Hook"/>
     <card blueprintId="210_17" horizontal="false" title="Jedi Business"/>
     <card blueprintId="218_26" horizontal="false" title="Ounee Ta"/>
-    <card blueprintId="201_10" horizontal="false" title="We'll Take The Long Way"/>
+    <card blueprintId="201_10o" horizontal="false" title="We'll Take The Long Way"/>
     <card blueprintId="11_26" horizontal="false" title="A Jedi's Concentration"/>
     <card blueprintId="201_11" horizontal="false" title="Ascension Guns"/>
     <card blueprintId="6_61" horizontal="false" title="Blaster Deflection"/>
@@ -36,15 +36,15 @@
     <card blueprintId="225_8" horizontal="false" title="I Don't Need Their Scum, Either"/>
     <card blueprintId="225_8" horizontal="false" title="I Don't Need Their Scum, Either"/>
     <card blueprintId="1_90" horizontal="false" title="It Could Be Worse"/>
-    <card blueprintId="200_54" horizontal="false" title="Jedi Levitation"/>
-    <card blueprintId="209_21" horizontal="false" title="Odin Nesloor &amp; First Aid"/>
-    <card blueprintId="210_24" horizontal="false" title="Quite A Mercenary"/>
+    <card blueprintId="200_54o" horizontal="false" title="Jedi Levitation"/>
+    <card blueprintId="209_21o" horizontal="false" title="Odin Nesloor &amp; First Aid"/>
+    <card blueprintId="210_24o" horizontal="false" title="Quite A Mercenary"/>
     <card blueprintId="203_17" horizontal="false" title="Rebel Leadership"/>
     <card blueprintId="203_17" horizontal="false" title="Rebel Leadership"/>
     <card blueprintId="203_17" horizontal="false" title="Rebel Leadership"/>
     <card blueprintId="203_17" horizontal="false" title="Rebel Leadership"/>
     <card blueprintId="2_57" horizontal="false" title="Sorry About The Mess"/>
-    <card blueprintId="207_14" horizontal="false" title="They're Tracking Us"/>
+    <card blueprintId="207_14o" horizontal="false" title="They're Tracking Us"/>
     <card blueprintId="4_68" horizontal="false" title="Visored Vision"/>
     <card blueprintId="8_64" horizontal="false" title="Were You Looking For Me?"/>
     <card blueprintId="9_57" horizontal="true" title="Home One: Docking Bay"/>

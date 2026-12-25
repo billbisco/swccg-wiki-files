@@ -22,13 +22,13 @@
     <card blueprintId="1_211" horizontal="false" title="Blaster Rack"/>
     <card blueprintId="7_229" horizontal="false" title="First Strike"/>
     <card blueprintId="205_17" horizontal="false" title="I Am Your Father"/>
-    <card blueprintId="201_30" horizontal="false" title="Imperial Enforcement"/>
+    <card blueprintId="201_30o" horizontal="false" title="Imperial Enforcement"/>
     <card blueprintId="200_110" horizontal="false" title="Knowledge And Defense"/>
     <card blueprintId="112_16" horizontal="false" title="No Escape"/>
     <card blueprintId="208_41" horizontal="false" title="Tarkin's Bounty"/>
     <card blueprintId="213_15" horizontal="false" title="There Are Many Hunting You Now"/>
     <card blueprintId="213_16" horizontal="false" title="Visage Of The Emperor"/>
-    <card blueprintId="218_7" horizontal="false" title="A Dark Time For The Rebellion &amp; Tarkin's Orders"/>
+    <card blueprintId="218_7o" horizontal="false" title="A Dark Time For The Rebellion &amp; Tarkin's Orders"/>
     <card blueprintId="225_2" horizontal="false" title="Blast Points"/>
     <card blueprintId="201_35" horizontal="false" title="Cold Feet"/>
     <card blueprintId="221_13" horizontal="false" title="ComScan Detection"/>
@@ -36,7 +36,7 @@
     <card blueprintId="213_18" horizontal="false" title="Far More Frightening Than Death"/>
     <card blueprintId="200_119" horizontal="false" title="Force Field"/>
     <card blueprintId="200_119" horizontal="false" title="Force Field"/>
-    <card blueprintId="200_120" horizontal="false" title="Force Push"/>
+    <card blueprintId="601_80" horizontal="false" title="Force Push"/>
     <card blueprintId="10_39" horizontal="false" title="Ghhhk &amp; Those Rebels Won't Escape Us"/>
     <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
     <card blueprintId="1_267" horizontal="false" title="Sense"/>
@@ -54,7 +54,7 @@
     <card blueprintId="217_15" horizontal="true" title="Malachor: Sith Temple Gateway"/>
     <card blueprintId="213_28" horizontal="true" title="Malachor: Sith Temple Upper Chamber"/>
     <card blueprintId="209_50" horizontal="true" title="Mustafar: Vader's Castle"/>
-    <card blueprintId="213_31" horizontal="false" title="Hunt Down And Destroy The Jedi"/>
+    <card blueprintId="213_31o" horizontal="false" title="Hunt Down And Destroy The Jedi"/>
     <card blueprintId="9_156" horizontal="false" title="Emperor's Personal Shuttle"/>
     <card blueprintId="9_156" horizontal="false" title="Emperor's Personal Shuttle"/>
     <card blueprintId="214_5" horizontal="false" title="Intimidator &amp; Persecutor"/>

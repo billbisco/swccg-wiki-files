@@ -1,13 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="1_138" horizontal="true" title="Yavin 4: Massassi Throne Room"/>
-    <card blueprintId="8_44" horizontal="false" title="Careful Planning"/>
-    <card blueprintId="7_128" horizontal="true" title="Swamp"/>
-    <card blueprintId="7_120" horizontal="true" title="Farm"/>
-    <card blueprintId="4_89" horizontal="true" title="Dagobah: Yoda's Hut"/>
-    <card blueprintId="8_71" horizontal="true" title="Endor: Chief Chirpa's Hut"/>
-    <card blueprintId="7_123" horizontal="false" title="Rendezvous Point"/>
-    <card blueprintId="2_68" horizontal="true" title="Yavin 4: Massassi Ruins"/>
+    <!-- Kal'Falnl C'ndros (Decipher Errata 1998) played: GEMP has no card with its text; 1_15 (Kal'Falnl C'ndros) stands in -->
+    <!-- Swamp played: GEMP has no card with its text; 7_128 (Swamp) stands in -->
+    <!-- Farm played: GEMP has no card with its text; 7_120 (Farm) stands in -->
     <card blueprintId="7_8" horizontal="false" title="Bron Burs"/>
     <card blueprintId="109_1" horizontal="false" title="Chewie With Blaster Rifle"/>
     <card blueprintId="108_1" horizontal="false" title="Han With Heavy Blaster Pistol"/>
@@ -28,21 +23,11 @@
     <card blueprintId="6_47" horizontal="false" title="Yoxgit"/>
     <card blueprintId="4_5" horizontal="false" title="Nudj"/>
     <card blueprintId="4_5" horizontal="false" title="Nudj"/>
-    <card blueprintId="103_1" horizontal="false" title="Gold Leader In Gold 1"/>
-    <card blueprintId="109_2" horizontal="false" title="Lando In Millennium Falcon"/>
-    <card blueprintId="2_49" horizontal="false" title="Grimtaash"/>
-    <card blueprintId="2_49" horizontal="false" title="Grimtaash"/>
-    <card blueprintId="2_49" horizontal="false" title="Grimtaash"/>
-    <card blueprintId="2_49" horizontal="false" title="Grimtaash"/>
-    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
-    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
-    <card blueprintId="4_66" horizontal="false" title="Transmission Terminated"/>
-    <card blueprintId="4_66" horizontal="false" title="Transmission Terminated"/>
-    <card blueprintId="4_66" horizontal="false" title="Transmission Terminated"/>
-    <card blueprintId="4_67" horizontal="false" title="Tunnel Vision"/>
-    <card blueprintId="3_32" horizontal="false" title="Bacta Tank"/>
+    <card blueprintId="4_11" horizontal="false" title="Landing Claw"/>
+    <card blueprintId="4_11" horizontal="false" title="Landing Claw"/>
+    <card blueprintId="3_32o" horizontal="false" title="Bacta Tank"/>
     <card blueprintId="8_35" horizontal="false" title="Battle Plan"/>
-    <card blueprintId="5_20" horizontal="false" title="Civil Disorder"/>
+    <card blueprintId="5_20o" horizontal="false" title="Civil Disorder"/>
     <card blueprintId="7_60" horizontal="false" title="Draw Their Fire"/>
     <card blueprintId="5_23" horizontal="false" title="Frozen Assets"/>
     <card blueprintId="7_62" horizontal="false" title="Goo Nee Tay"/>
@@ -54,10 +39,28 @@
     <card blueprintId="1_62" horizontal="false" title="Revolution"/>
     <card blueprintId="1_62" horizontal="false" title="Revolution"/>
     <card blueprintId="1_66" horizontal="false" title="Traffic Control"/>
-    <card blueprintId="2_41" horizontal="false" title="What're You Tryin' To Push On Us?"/>
-    <card blueprintId="2_41" horizontal="false" title="What're You Tryin' To Push On Us?"/>
+    <card blueprintId="2_41o" horizontal="false" title="What're You Tryin' To Push On Us?"/>
+    <card blueprintId="2_41o" horizontal="false" title="What're You Tryin' To Push On Us?"/>
     <card blueprintId="7_81" horizontal="false" title="Wise Advice"/>
+    <card blueprintId="8_44" horizontal="false" title="Careful Planning"/>
+    <card blueprintId="2_49" horizontal="false" title="Grimtaash"/>
+    <card blueprintId="2_49" horizontal="false" title="Grimtaash"/>
+    <card blueprintId="2_49" horizontal="false" title="Grimtaash"/>
+    <card blueprintId="2_49" horizontal="false" title="Grimtaash"/>
+    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
+    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
+    <card blueprintId="4_66" horizontal="false" title="Transmission Terminated"/>
+    <card blueprintId="4_66" horizontal="false" title="Transmission Terminated"/>
+    <card blueprintId="4_66" horizontal="false" title="Transmission Terminated"/>
+    <card blueprintId="4_67" horizontal="false" title="Tunnel Vision"/>
+    <card blueprintId="1_138" horizontal="true" title="Yavin 4: Massassi Throne Room"/>
+    <card blueprintId="7_128" horizontal="true" title="Swamp"/>
+    <card blueprintId="7_120" horizontal="true" title="Farm"/>
+    <card blueprintId="4_89" horizontal="true" title="Dagobah: Yoda's Hut"/>
+    <card blueprintId="8_71" horizontal="true" title="Endor: Chief Chirpa's Hut"/>
+    <card blueprintId="7_123o" horizontal="false" title="Rendezvous Point"/>
+    <card blueprintId="2_68" horizontal="true" title="Yavin 4: Massassi Ruins"/>
+    <card blueprintId="103_1" horizontal="false" title="Gold Leader In Gold 1"/>
+    <card blueprintId="109_2" horizontal="false" title="Lando In Millennium Falcon"/>
     <card blueprintId="1_157" horizontal="false" title="Obi-Wan's Lightsaber"/>
-    <card blueprintId="4_11" horizontal="false" title="Landing Claw"/>
-    <card blueprintId="4_11" horizontal="false" title="Landing Claw"/>
 </deck>

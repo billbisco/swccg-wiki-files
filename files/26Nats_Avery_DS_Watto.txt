@@ -14,22 +14,22 @@
     <card blueprintId="10_40" horizontal="false" title="Grand Admiral Thrawn"/>
     <card blueprintId="200_82" horizontal="false" title="Grand Moff Tarkin"/>
     <card blueprintId="209_37" horizontal="false" title="Kylo Ren With Lightsaber"/>
-    <card blueprintId="208_34" horizontal="false" title="Lord Maul With Lightsaber"/>
+    <card blueprintId="208_34o" horizontal="false" title="Lord Maul With Lightsaber"/>
     <card blueprintId="200_86" horizontal="false" title="Mara Jade With Lightsaber"/>
     <card blueprintId="208_36" horizontal="false" title="Myn Kyneugh"/>
     <card blueprintId="222_12" horizontal="false" title="Palpatine, Galactic Emperor"/>
     <card blueprintId="222_12" horizontal="false" title="Palpatine, Galactic Emperor"/>
     <card blueprintId="222_12" horizontal="false" title="Palpatine, Galactic Emperor"/>
-    <card blueprintId="207_23" horizontal="false" title="Savage Opress"/>
-    <card blueprintId="211_61" horizontal="false" title="Sebulba"/>
-    <card blueprintId="11_66" horizontal="false" title="Watto"/>
-    <card blueprintId="11_66" horizontal="false" title="Watto"/>
+    <card blueprintId="207_23o" horizontal="false" title="Savage Opress"/>
+    <card blueprintId="211_6" horizontal="false" title="Sebulba"/>
+    <card blueprintId="11_65" horizontal="false" title="Watto"/>
+    <card blueprintId="11_65" horizontal="false" title="Watto"/>
     <card blueprintId="201_29" horizontal="false" title="Endor Shield"/>
     <card blueprintId="200_107" horizontal="false" title="Image Of The Dark Lord"/>
     <card blueprintId="200_107" horizontal="false" title="Image Of The Dark Lord"/>
     <card blueprintId="200_110" horizontal="false" title="Knowledge And Defense"/>
     <card blueprintId="218_13" horizontal="false" title="Ni Chuba Na??"/>
-    <card blueprintId="219_16" horizontal="false" title="No Escape"/>
+    <card blueprintId="219_16o" horizontal="false" title="No Escape"/>
     <card blueprintId="12_143" horizontal="false" title="Wipe Them Out, All Of Them"/>
     <card blueprintId="201_33" horizontal="false" title="A Dark Time For The Rebellion"/>
     <card blueprintId="225_2" horizontal="false" title="Blast Points"/>
@@ -47,8 +47,8 @@
     <card blueprintId="205_20" horizontal="false" title="Point Man"/>
     <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
     <card blueprintId="1_267" horizontal="false" title="Sense"/>
-    <card blueprintId="200_123" horizontal="false" title="Sith Fury"/>
-    <card blueprintId="200_123" horizontal="false" title="Sith Fury"/>
+    <card blueprintId="200_123o" horizontal="false" title="Sith Fury"/>
+    <card blueprintId="200_123o" horizontal="false" title="Sith Fury"/>
     <card blueprintId="2_139" horizontal="false" title="Sniper"/>
     <card blueprintId="5_163" horizontal="false" title="You Are Beaten"/>
     <card blueprintId="5_163" horizontal="false" title="You Are Beaten"/>

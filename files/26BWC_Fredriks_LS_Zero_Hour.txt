@@ -15,7 +15,7 @@
     <card blueprintId="13_27" horizontal="false" title="Lando Calrissian, Scoundrel"/>
     <card blueprintId="13_29" horizontal="false" title="Leia, Rebel Princess"/>
     <card blueprintId="204_8" horizontal="false" title="Poe Dameron"/>
-    <card blueprintId="204_9" horizontal="false" title="Rey"/>
+    <card blueprintId="204_9o" horizontal="false" title="Rey"/>
     <card blueprintId="223_46" horizontal="false" title="Sabine, Padawan Learner"/>
     <card blueprintId="9_31" horizontal="false" title="Wedge Antilles, Red Squadron Leader"/>
     <card blueprintId="208_13" horizontal="false" title="Zeb Orrelios"/>
@@ -26,35 +26,35 @@
     <card blueprintId="221_64" horizontal="false" title="Grappling Hook"/>
     <card blueprintId="221_64" horizontal="false" title="Grappling Hook"/>
     <card blueprintId="218_26" horizontal="false" title="Ounee Ta"/>
-    <card blueprintId="219_43" horizontal="false" title="Phoenix Squadron Operations"/>
+    <card blueprintId="219_43o" horizontal="false" title="Phoenix Squadron Operations"/>
     <card blueprintId="211_52" horizontal="false" title="Squadron Assignments"/>
-    <card blueprintId="200_47" horizontal="false" title="Wokling"/>
+    <card blueprintId="200_47o" horizontal="false" title="Wokling"/>
     <card blueprintId="201_11" horizontal="false" title="Ascension Guns"/>
     <card blueprintId="201_11" horizontal="false" title="Ascension Guns"/>
     <card blueprintId="6_61" horizontal="false" title="Blaster Deflection"/>
     <card blueprintId="5_44" horizontal="false" title="Desperate Reach"/>
     <card blueprintId="5_45" horizontal="false" title="Dodge"/>
-    <card blueprintId="204_18" horizontal="false" title="Escape Pod &amp; We're Doomed"/>
+    <card blueprintId="204_18o" horizontal="false" title="Escape Pod &amp; We're Doomed"/>
     <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
     <card blueprintId="2_50" horizontal="false" title="Houjix"/>
     <card blueprintId="208_20" horizontal="false" title="Mandalorian Mishap"/>
     <card blueprintId="201_14" horizontal="false" title="Perimeter Scan"/>
     <card blueprintId="223_45" horizontal="false" title="Rebel Assault"/>
-    <card blueprintId="207_14" horizontal="false" title="They're Tracking Us"/>
-    <card blueprintId="207_15" horizontal="false" title="This Is MY Ship!"/>
+    <card blueprintId="207_14o" horizontal="false" title="They're Tracking Us"/>
+    <card blueprintId="207_15o" horizontal="false" title="This Is MY Ship!"/>
     <card blueprintId="219_45" horizontal="false" title="This Is Our Rebellion"/>
     <card blueprintId="211_50" horizontal="false" title="Where's Han?"/>
     <card blueprintId="204_23" horizontal="false" title="You Do Have Your Moments"/>
-    <card blueprintId="219_38" horizontal="false" title="Lothal"/>
+    <card blueprintId="219_38o" horizontal="false" title="Lothal"/>
     <card blueprintId="219_39" horizontal="true" title="Lothal: Capital City"/>
     <card blueprintId="219_40" horizontal="true" title="Lothal: Comm Tower E-272 (Ezra's Roost)"/>
-    <card blueprintId="219_41" horizontal="true" title="Lothal: Jedi Temple"/>
+    <card blueprintId="219_41o" horizontal="true" title="Lothal: Jedi Temple"/>
     <card blueprintId="219_42" horizontal="true" title="Lothal: Tarkintown"/>
     <card blueprintId="219_37" horizontal="false" title="Mandalore"/>
-    <card blueprintId="219_48" horizontal="false" title="Zero Hour"/>
-    <card blueprintId="207_17" horizontal="false" title="Ghost"/>
-    <card blueprintId="205_7" horizontal="false" title="Han, Chewie, And The Falcon"/>
-    <card blueprintId="213_58" horizontal="false" title="Leia's Resistance Transport"/>
+    <card blueprintId="219_48o" horizontal="false" title="Zero Hour"/>
+    <card blueprintId="207_17o" horizontal="false" title="Ghost"/>
+    <card blueprintId="205_7o" horizontal="false" title="Han, Chewie, And The Falcon"/>
+    <card blueprintId="213_58o" horizontal="false" title="Leia's Resistance Transport"/>
     <card blueprintId="209_32" horizontal="false" title="Blue 11"/>
     <card blueprintId="3_66" horizontal="false" title="Rogue 1"/>
     <card blueprintId="3_67" horizontal="false" title="Rogue 2"/>

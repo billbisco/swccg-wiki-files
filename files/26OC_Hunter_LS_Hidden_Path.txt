@@ -16,7 +16,7 @@
     <card blueprintId="221_64" horizontal="false" title="Grappling Hook"/>
     <card blueprintId="200_39" horizontal="false" title="I Don't Like Sand"/>
     <card blueprintId="218_26" horizontal="false" title="Ounee Ta"/>
-    <card blueprintId="226_14" horizontal="false" title="Fallen Order"/>
+    <card blueprintId="226_14o" horizontal="false" title="Fallen Order"/>
     <card blueprintId="11_29" horizontal="false" title="A Jedi's Resilience"/>
     <card blueprintId="214_13" horizontal="false" title="Alter &amp; Friendly Fire"/>
     <card blueprintId="214_13" horizontal="false" title="Alter &amp; Friendly Fire"/>
@@ -33,10 +33,10 @@
     <card blueprintId="207_12" horizontal="false" title="Help Me Obi-Wan Kenobi"/>
     <card blueprintId="10_8" horizontal="false" title="Houjix &amp; Out Of Nowhere"/>
     <card blueprintId="225_8" horizontal="false" title="I Don't Need Their Scum, Either"/>
-    <card blueprintId="209_21" horizontal="false" title="Odin Nesloor &amp; First Aid"/>
-    <card blueprintId="209_21" horizontal="false" title="Odin Nesloor &amp; First Aid"/>
-    <card blueprintId="210_24" horizontal="false" title="Quite A Mercenary"/>
-    <card blueprintId="210_24" horizontal="false" title="Quite A Mercenary"/>
+    <card blueprintId="209_21o" horizontal="false" title="Odin Nesloor &amp; First Aid"/>
+    <card blueprintId="209_21o" horizontal="false" title="Odin Nesloor &amp; First Aid"/>
+    <card blueprintId="210_24o" horizontal="false" title="Quite A Mercenary"/>
+    <card blueprintId="210_24o" horizontal="false" title="Quite A Mercenary"/>
     <card blueprintId="1_105" horizontal="false" title="Rebel Barrier"/>
     <card blueprintId="1_105" horizontal="false" title="Rebel Barrier"/>
     <card blueprintId="1_109" horizontal="false" title="Sense"/>
@@ -44,7 +44,7 @@
     <card blueprintId="10_23" horizontal="false" title="Sorry About The Mess &amp; Blaster Proficiency"/>
     <card blueprintId="10_25" horizontal="false" title="The Bith Shuffle &amp; Desperate Reach"/>
     <card blueprintId="10_25" horizontal="false" title="The Bith Shuffle &amp; Desperate Reach"/>
-    <card blueprintId="207_14" horizontal="false" title="They're Tracking Us"/>
+    <card blueprintId="207_14o" horizontal="false" title="They're Tracking Us"/>
     <card blueprintId="8_64" horizontal="false" title="Were You Looking For Me?"/>
     <card blueprintId="8_64" horizontal="false" title="Were You Looking For Me?"/>
     <card blueprintId="226_15" horizontal="true" title="Jabiim: Path Operations Center"/>
@@ -52,11 +52,11 @@
     <card blueprintId="226_21" horizontal="true" title="Mapuzo: Mining Village"/>
     <card blueprintId="226_22" horizontal="true" title="Mapuzo: Safehouse"/>
     <card blueprintId="226_23" horizontal="true" title="Mapuzo: Underground Corridor"/>
-    <card blueprintId="226_28" horizontal="false" title="The Hidden Path"/>
+    <card blueprintId="226_28o" horizontal="false" title="The Hidden Path"/>
     <card blueprintId="111_2" horizontal="false" title="Artoo-Detoo In Red 5"/>
     <card blueprintId="111_2" horizontal="false" title="Artoo-Detoo In Red 5"/>
     <card blueprintId="111_2" horizontal="false" title="Artoo-Detoo In Red 5"/>
-    <card blueprintId="205_7" horizontal="false" title="Han, Chewie, And The Falcon"/>
+    <card blueprintId="205_7o" horizontal="false" title="Han, Chewie, And The Falcon"/>
     <card blueprintId="211_33" horizontal="false" title="Jedi Lightsaber"/>
     <card blueprintId="211_33" horizontal="false" title="Jedi Lightsaber"/>
     <card blueprintId="1_157" horizontal="false" title="Obi-Wan's Lightsaber"/>

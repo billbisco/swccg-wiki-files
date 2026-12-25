@@ -15,8 +15,8 @@
     <card blueprintId="200_86" horizontal="false" title="Mara Jade With Lightsaber"/>
     <card blueprintId="12_114" horizontal="false" title="P-59"/>
     <card blueprintId="13_87" horizontal="false" title="Stormtrooper Garrison"/>
-    <card blueprintId="209_40" horizontal="false" title="Vanee"/>
-    <card blueprintId="209_40" horizontal="false" title="Vanee"/>
+    <card blueprintId="209_40o" horizontal="false" title="Vanee"/>
+    <card blueprintId="209_40o" horizontal="false" title="Vanee"/>
     <card blueprintId="200_92" horizontal="false" title="Ysanne Isard"/>
     <card blueprintId="12_129" horizontal="false" title="Battle Order &amp; First Strike"/>
     <card blueprintId="1_210" horizontal="false" title="Blast Door Controls"/>
@@ -32,7 +32,7 @@
     <card blueprintId="4_135" horizontal="false" title="Visage Of The Emperor"/>
     <card blueprintId="200_119" horizontal="false" title="Force Field"/>
     <card blueprintId="200_119" horizontal="false" title="Force Field"/>
-    <card blueprintId="200_120" horizontal="false" title="Force Push"/>
+    <card blueprintId="601_80" horizontal="false" title="Force Push"/>
     <card blueprintId="2_132" horizontal="false" title="Ghhhk"/>
     <card blueprintId="1_248" horizontal="false" title="I Have You Now"/>
     <card blueprintId="1_249" horizontal="false" title="Imperial Barrier"/>
@@ -40,21 +40,21 @@
     <card blueprintId="210_41" horizontal="false" title="Oo-ta Goo-ta, Solo?"/>
     <card blueprintId="205_20" horizontal="false" title="Point Man"/>
     <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
-    <card blueprintId="200_123" horizontal="false" title="Sith Fury"/>
-    <card blueprintId="200_123" horizontal="false" title="Sith Fury"/>
+    <card blueprintId="200_123o" horizontal="false" title="Sith Fury"/>
+    <card blueprintId="200_123o" horizontal="false" title="Sith Fury"/>
     <card blueprintId="10_47" horizontal="false" title="Sniper &amp; Dark Strike"/>
     <card blueprintId="10_47" horizontal="false" title="Sniper &amp; Dark Strike"/>
     <card blueprintId="208_45" horizontal="false" title="Sonic Bombardment"/>
     <card blueprintId="208_45" horizontal="false" title="Sonic Bombardment"/>
     <card blueprintId="208_45" horizontal="false" title="Sonic Bombardment"/>
-    <card blueprintId="211_16" horizontal="false" title="Vader's Anger"/>
+    <card blueprintId="211_16o" horizontal="false" title="Vader's Anger"/>
     <card blueprintId="12_163" horizontal="false" title="We Must Accelerate Our Plans"/>
     <card blueprintId="12_163" horizontal="false" title="We Must Accelerate Our Plans"/>
     <card blueprintId="12_163" horizontal="false" title="We Must Accelerate Our Plans"/>
     <card blueprintId="12_164" horizontal="true" title="Blockade Flagship: Bridge"/>
     <card blueprintId="7_270" horizontal="true" title="Cloud City: Downtown Plaza"/>
     <card blueprintId="200_126" horizontal="true" title="Cloud City: Security Tower"/>
-    <card blueprintId="4_161" horizontal="true" title="Executor: Holotheatre"/>
+    <card blueprintId="4_161o" horizontal="true" title="Executor: Holotheatre"/>
     <card blueprintId="4_163" horizontal="true" title="Executor: Meditation Chamber"/>
     <card blueprintId="209_50" horizontal="true" title="Mustafar: Vader's Castle"/>
     <card blueprintId="7_297" horizontal="false" title="Hunt Down And Destroy The Jedi"/>

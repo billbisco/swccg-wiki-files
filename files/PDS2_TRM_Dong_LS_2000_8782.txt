@@ -1,14 +1,10 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="1_138" horizontal="true" title="Yavin 4: Massassi Throne Room"/>
-    <card blueprintId="7_120" horizontal="true" title="Farm"/>
-    <card blueprintId="7_128" horizontal="true" title="Swamp"/>
-    <card blueprintId="8_44" horizontal="false" title="Careful Planning"/>
-    <card blueprintId="9_58" horizontal="true" title="Home One: War Room"/>
-    <card blueprintId="4_89" horizontal="true" title="Dagobah: Yoda's Hut"/>
-    <card blueprintId="7_134" horizontal="true" title="Yavin 4: Massassi Headquarters"/>
-    <card blueprintId="7_123" horizontal="false" title="Rendezvous Point"/>
-    <card blueprintId="5_82" horizontal="true" title="Cloud City: Lower Corridor"/>
+    <!-- Kal'Falnl C'ndros (Decipher Errata 1998) played: GEMP has no card with its text; 1_15 (Kal'Falnl C'ndros) stands in -->
+    <!-- Farm played: GEMP has no card with its text; 7_120 (Farm) stands in -->
+    <!-- Swamp played: GEMP has no card with its text; 7_128 (Swamp) stands in -->
+    <!-- Millennium Falcon played: GEMP has no card with its text; 1_143 (Millennium Falcon) stands in -->
+    <card blueprintId="9_4" horizontal="false" title="I'll Take The Leader"/>
     <card blueprintId="9_24" horizontal="false" title="Luke Skywalker, Jedi Knight"/>
     <card blueprintId="9_24" horizontal="false" title="Luke Skywalker, Jedi Knight"/>
     <card blueprintId="9_24" horizontal="false" title="Luke Skywalker, Jedi Knight"/>
@@ -26,25 +22,18 @@
     <card blueprintId="9_31" horizontal="false" title="Wedge Antilles, Red Squadron Leader"/>
     <card blueprintId="3_18" horizontal="false" title="Romas &quot;Lock&quot; Navander"/>
     <card blueprintId="1_15" horizontal="false" title="Kal'Falnl C'ndros"/>
-    <card blueprintId="9_90" horizontal="false" title="Luke's Lightsaber"/>
-    <card blueprintId="9_90" horizontal="false" title="Luke's Lightsaber"/>
-    <card blueprintId="9_74" horizontal="false" title="Home One"/>
-    <card blueprintId="9_81" horizontal="false" title="Red Squadron 1"/>
-    <card blueprintId="9_68" horizontal="false" title="Gold Squadron 1"/>
-    <card blueprintId="1_143" horizontal="false" title="Millennium Falcon"/>
-    <card blueprintId="2_73" horizontal="false" title="Tantive IV"/>
-    <card blueprintId="7_149" horizontal="false" title="Spiral"/>
-    <card blueprintId="111_2" horizontal="false" title="Artoo-Detoo In Red 5"/>
-    <card blueprintId="9_4" horizontal="false" title="I'll Take The Leader"/>
+    <card blueprintId="4_5" horizontal="false" title="Nudj"/>
+    <card blueprintId="4_5" horizontal="false" title="Nudj"/>
     <card blueprintId="9_39" horizontal="false" title="Squadron Assignments"/>
     <card blueprintId="7_81" horizontal="false" title="Wise Advice"/>
     <card blueprintId="7_62" horizontal="false" title="Goo Nee Tay"/>
     <card blueprintId="8_35" horizontal="false" title="Battle Plan"/>
-    <card blueprintId="3_32" horizontal="false" title="Bacta Tank"/>
+    <card blueprintId="3_32o" horizontal="false" title="Bacta Tank"/>
     <card blueprintId="4_30" horizontal="false" title="Order To Engage"/>
     <card blueprintId="9_47" horizontal="false" title="Your Insight Serves You Well"/>
     <card blueprintId="9_33" horizontal="false" title="Honor Of The Jedi"/>
     <card blueprintId="5_23" horizontal="false" title="Frozen Assets"/>
+    <card blueprintId="8_44" horizontal="false" title="Careful Planning"/>
     <card blueprintId="1_109" horizontal="false" title="Sense"/>
     <card blueprintId="1_109" horizontal="false" title="Sense"/>
     <card blueprintId="1_109" horizontal="false" title="Sense"/>
@@ -58,6 +47,21 @@
     <card blueprintId="4_67" horizontal="false" title="Tunnel Vision"/>
     <card blueprintId="2_49" horizontal="false" title="Grimtaash"/>
     <card blueprintId="2_49" horizontal="false" title="Grimtaash"/>
-    <card blueprintId="4_5" horizontal="false" title="Nudj"/>
-    <card blueprintId="4_5" horizontal="false" title="Nudj"/>
+    <card blueprintId="1_138" horizontal="true" title="Yavin 4: Massassi Throne Room"/>
+    <card blueprintId="7_120" horizontal="true" title="Farm"/>
+    <card blueprintId="7_128" horizontal="true" title="Swamp"/>
+    <card blueprintId="9_58" horizontal="true" title="Home One: War Room"/>
+    <card blueprintId="4_89" horizontal="true" title="Dagobah: Yoda's Hut"/>
+    <card blueprintId="7_134" horizontal="true" title="Yavin 4: Massassi Headquarters"/>
+    <card blueprintId="7_123o" horizontal="false" title="Rendezvous Point"/>
+    <card blueprintId="5_82" horizontal="true" title="Cloud City: Lower Corridor"/>
+    <card blueprintId="9_74" horizontal="false" title="Home One"/>
+    <card blueprintId="9_81" horizontal="false" title="Red Squadron 1"/>
+    <card blueprintId="9_68" horizontal="false" title="Gold Squadron 1"/>
+    <card blueprintId="1_143" horizontal="false" title="Millennium Falcon"/>
+    <card blueprintId="2_73" horizontal="false" title="Tantive IV"/>
+    <card blueprintId="7_149" horizontal="false" title="Spiral"/>
+    <card blueprintId="111_2" horizontal="false" title="Artoo-Detoo In Red 5"/>
+    <card blueprintId="9_90" horizontal="false" title="Luke's Lightsaber"/>
+    <card blueprintId="9_90" horizontal="false" title="Luke's Lightsaber"/>
 </deck>

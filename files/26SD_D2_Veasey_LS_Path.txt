@@ -3,18 +3,18 @@
     <card blueprintId="301_1" horizontal="false" title="Ahsoka Tano With Lightsabers"/>
     <card blueprintId="215_4" horizontal="false" title="Cal Kestis"/>
     <card blueprintId="210_14" horizontal="false" title="Ezra Bridger"/>
-    <card blueprintId="207_5^" horizontal="false" title="General Leia Organa"/>
-    <card blueprintId="207_5^" horizontal="false" title="General Leia Organa"/>
-    <card blueprintId="215_11" horizontal="false" title="Han Solo, Optimistic General"/>
+    <card blueprintId="207_5o" horizontal="false" title="General Leia Organa"/>
+    <card blueprintId="207_5o" horizontal="false" title="General Leia Organa"/>
+    <card blueprintId="215_11o" horizontal="false" title="Han Solo, Optimistic General"/>
     <card blueprintId="226_18" horizontal="false" title="Kelleran Beq"/>
     <card blueprintId="13_27" horizontal="false" title="Lando Calrissian, Scoundrel"/>
-    <card blueprintId="218_25" horizontal="false" title="Master Luke"/>
-    <card blueprintId="218_25" horizontal="false" title="Master Luke"/>
+    <card blueprintId="218_25o" horizontal="false" title="Master Luke"/>
+    <card blueprintId="218_25o" horizontal="false" title="Master Luke"/>
     <card blueprintId="226_24" horizontal="false" title="Obi-Wan Kenobi, Jedi In Exile"/>
     <card blueprintId="203_10" horizontal="false" title="Padme Naberrie"/>
     <card blueprintId="226_26" horizontal="false" title="Quinlan Vos"/>
-    <card blueprintId="201_6^" horizontal="false" title="R2-D2 (Artoo-Detoo)"/>
-    <card blueprintId="204_9^" horizontal="false" title="Rey"/>
+    <card blueprintId="201_6o" horizontal="false" title="R2-D2 (Artoo-Detoo)"/>
+    <card blueprintId="204_9o" horizontal="false" title="Rey"/>
     <card blueprintId="223_46" horizontal="false" title="Sabine, Padawan Learner"/>
     <card blueprintId="11_13" horizontal="false" title="Threepio With His Parts Showing"/>
     <card blueprintId="216_31" horizontal="false" title="Jedi Holocron"/>
@@ -26,25 +26,25 @@
     <card blueprintId="200_42" horizontal="false" title="K'lor'slug"/>
     <card blueprintId="1_55" horizontal="false" title="Mantellian Savrip"/>
     <card blueprintId="218_26" horizontal="false" title="Ounee Ta"/>
-    <card blueprintId="200_45" horizontal="false" title="Sai'torr Kal Fas"/>
+    <card blueprintId="200_45o" horizontal="false" title="Sai'torr Kal Fas"/>
     <card blueprintId="9_41" horizontal="false" title="Strike Planning"/>
-    <card blueprintId="200_47" horizontal="false" title="Wokling"/>
-    <card blueprintId="226_14" horizontal="false" title="Fallen Order"/>
-    <card blueprintId="200_48" horizontal="false" title="Alter"/>
+    <card blueprintId="200_47o" horizontal="false" title="Wokling"/>
+    <card blueprintId="226_14o" horizontal="false" title="Fallen Order"/>
+    <card blueprintId="1_71" horizontal="false" title="Alter"/>
     <card blueprintId="6_61" horizontal="false" title="Blaster Deflection"/>
     <card blueprintId="5_38" horizontal="false" title="Clash Of Sabers"/>
     <card blueprintId="10_4" horizontal="false" title="Control &amp; Tunnel Vision"/>
     <card blueprintId="5_45" horizontal="false" title="Dodge"/>
-    <card blueprintId="204_18" horizontal="false" title="Escape Pod &amp; We're Doomed"/>
+    <card blueprintId="204_18o" horizontal="false" title="Escape Pod &amp; We're Doomed"/>
     <card blueprintId="201_12" horizontal="false" title="Escape Pod"/>
     <card blueprintId="8_51" horizontal="false" title="Fly Casual"/>
     <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
     <card blueprintId="207_12" horizontal="false" title="Help Me Obi-Wan Kenobi"/>
     <card blueprintId="2_50" horizontal="false" title="Houjix"/>
     <card blueprintId="204_20" horizontal="false" title="Keep Your Eyes Open"/>
-    <card blueprintId="209_21" horizontal="false" title="Odin Nesloor &amp; First Aid"/>
+    <card blueprintId="209_21o" horizontal="false" title="Odin Nesloor &amp; First Aid"/>
     <card blueprintId="1_101" horizontal="false" title="On The Edge"/>
-    <card blueprintId="210_24" horizontal="false" title="Quite A Mercenary"/>
+    <card blueprintId="210_24o" horizontal="false" title="Quite A Mercenary"/>
     <card blueprintId="211_2" horizontal="false" title="See You Around, Kid"/>
     <card blueprintId="1_109" horizontal="false" title="Sense"/>
     <card blueprintId="10_21" horizontal="false" title="Sense &amp; Recoil In Fear"/>
@@ -55,9 +55,9 @@
     <card blueprintId="226_21" horizontal="true" title="Mapuzo: Mining Village"/>
     <card blueprintId="226_22" horizontal="true" title="Mapuzo: Safehouse"/>
     <card blueprintId="226_23" horizontal="true" title="Mapuzo: Underground Corridor"/>
-    <card blueprintId="226_28" horizontal="false" title="The Hidden Path"/>
+    <card blueprintId="226_28o" horizontal="false" title="The Hidden Path"/>
     <card blueprintId="218_31" horizontal="false" title="Tydirium"/>
-    <card blueprintId="214_15" horizontal="false" title="Ahsoka's Shoto Lightsaber"/>
+    <card blueprintId="214_15o" horizontal="false" title="Ahsoka's Shoto Lightsaber"/>
     <card blueprintId="3_71" horizontal="false" title="Anakin's Lightsaber"/>
     <card blueprintId="1_157" horizontal="false" title="Obi-Wan's Lightsaber"/>
     <cardOutsideDeck blueprintId="206_4^" horizontal="false" title="Jyn Erso"/>

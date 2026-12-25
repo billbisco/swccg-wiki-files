@@ -3,7 +3,7 @@
     <card blueprintId="9_3" horizontal="false" title="Concentrate All Fire"/>
     <card blueprintId="200_18" horizontal="false" title="Leia"/>
     <card blueprintId="200_20" horizontal="false" title="Luke Skywalker"/>
-    <card blueprintId="204_9" horizontal="false" title="Rey"/>
+    <card blueprintId="204_9o" horizontal="false" title="Rey"/>
     <card blueprintId="204_11" horizontal="false" title="Solo"/>
     <card blueprintId="9_29" horizontal="false" title="Ten Numb"/>
     <card blueprintId="11_14" horizontal="false" title="Threepio With His Parts Showing"/>
@@ -12,12 +12,12 @@
     <card blueprintId="200_35" horizontal="false" title="Anger, Fear, Aggression"/>
     <card blueprintId="6_56" horizontal="false" title="Projection Of A Skywalker"/>
     <card blueprintId="9_39" horizontal="false" title="Squadron Assignments"/>
-    <card blueprintId="200_47" horizontal="false" title="Wokling"/>
+    <card blueprintId="200_47o" horizontal="false" title="Wokling"/>
     <card blueprintId="12_53" horizontal="false" title="All Wings Report In &amp; Darklighter Spin"/>
     <card blueprintId="1_71" horizontal="false" title="Alter"/>
     <card blueprintId="10_4" horizontal="false" title="Control &amp; Tunnel Vision"/>
     <card blueprintId="10_4" horizontal="false" title="Control &amp; Tunnel Vision"/>
-    <card blueprintId="204_18" horizontal="false" title="Escape Pod &amp; We're Doomed"/>
+    <card blueprintId="204_18o" horizontal="false" title="Escape Pod &amp; We're Doomed"/>
     <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
     <card blueprintId="201_13" horizontal="false" title="Hear Me Baby, Hold Together"/>
     <card blueprintId="7_92" horizontal="false" title="Hit And Run"/>
@@ -35,10 +35,10 @@
     <card blueprintId="7_104" horizontal="false" title="Stay Sharp!"/>
     <card blueprintId="7_105" horizontal="false" title="Steady Aim"/>
     <card blueprintId="10_25" horizontal="false" title="The Bith Shuffle &amp; Desperate Reach"/>
-    <card blueprintId="207_14" horizontal="false" title="They're Tracking Us"/>
+    <card blueprintId="207_14o" horizontal="false" title="They're Tracking Us"/>
     <card blueprintId="204_26" horizontal="false" title="Jakku"/>
     <card blueprintId="211_43" horizontal="false" title="Kamino"/>
-    <card blueprintId="213_57" horizontal="false" title="Kessel"/>
+    <card blueprintId="213_57o" horizontal="false" title="Kessel"/>
     <card blueprintId="6_83" horizontal="false" title="Kiffex"/>
     <card blueprintId="219_36" horizontal="false" title="Malachor"/>
     <card blueprintId="200_58" horizontal="false" title="Nar Shaddaa"/>

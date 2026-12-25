@@ -14,10 +14,10 @@
     <card blueprintId="7_175" horizontal="false" title="Darth Vader, Dark Lord Of The Sith"/>
     <card blueprintId="10_37" horizontal="false" title="Dr. Evazan &amp; Ponda Baba"/>
     <card blueprintId="10_37" horizontal="false" title="Dr. Evazan &amp; Ponda Baba"/>
-    <card blueprintId="207_30" horizontal="false" title="Grand Admiral Thrawn"/>
+    <card blueprintId="207_21" horizontal="false" title="Grand Admiral Thrawn"/>
     <card blueprintId="200_82" horizontal="false" title="Grand Moff Tarkin"/>
     <card blueprintId="200_82" horizontal="false" title="Grand Moff Tarkin"/>
-    <card blueprintId="209_37^" horizontal="false" title="Kylo Ren With Lightsaber"/>
+    <card blueprintId="209_37" horizontal="false" title="Kylo Ren With Lightsaber"/>
     <card blueprintId="200_86" horizontal="false" title="Mara Jade With Lightsaber"/>
     <card blueprintId="10_45" horizontal="false" title="Prince Xizor"/>
     <card blueprintId="219_19" horizontal="false" title="The Emperor, Relentless"/>
@@ -26,11 +26,11 @@
     <card blueprintId="219_19" horizontal="false" title="The Emperor, Relentless"/>
     <card blueprintId="217_14" horizontal="false" title="Blast Door Controls"/>
     <card blueprintId="201_29" horizontal="false" title="Endor Shield"/>
-    <card blueprintId="207_25" horizontal="false" title="Establish Secret Base"/>
+    <card blueprintId="207_25o" horizontal="false" title="Establish Secret Base"/>
     <card blueprintId="7_229" horizontal="false" title="First Strike"/>
     <card blueprintId="200_110" horizontal="false" title="Knowledge And Defense"/>
     <card blueprintId="112_16" horizontal="false" title="No Escape"/>
-    <card blueprintId="223_19" horizontal="false" title="Ominous Rumors"/>
+    <card blueprintId="223_19o" horizontal="false" title="Ominous Rumors"/>
     <card blueprintId="208_41" horizontal="false" title="Tarkin's Bounty"/>
     <card blueprintId="12_139" horizontal="false" title="The Phantom Menace"/>
     <card blueprintId="12_139" horizontal="false" title="The Phantom Menace"/>
@@ -38,8 +38,8 @@
     <card blueprintId="109_7" horizontal="false" title="Any Methods Necessary"/>
     <card blueprintId="200_119" horizontal="false" title="Force Field"/>
     <card blueprintId="200_119" horizontal="false" title="Force Field"/>
-    <card blueprintId="200_120" horizontal="false" title="Force Push"/>
-    <card blueprintId="200_120" horizontal="false" title="Force Push"/>
+    <card blueprintId="601_80" horizontal="false" title="Force Push"/>
+    <card blueprintId="601_80" horizontal="false" title="Force Push"/>
     <card blueprintId="2_132" horizontal="false" title="Ghhhk"/>
     <card blueprintId="1_248" horizontal="false" title="I Have You Now"/>
     <card blueprintId="7_257" horizontal="false" title="Masterful Move"/>
