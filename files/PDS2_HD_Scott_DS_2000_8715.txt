@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Darth Vader (Decipher Errata 1998) played: GEMP has no card with its text; 1_168 (Darth Vader) stands in -->
     <card blueprintId="7_297" horizontal="false" title="Hunt Down And Destroy The Jedi"/>
+    <card blueprintId="9_96" horizontal="false" title="We're In Attack Position Now"/>
+    <card blueprintId="9_92" horizontal="false" title="Battle Deployment"/>
     <card blueprintId="1_168" horizontal="false" title="Darth Vader"/>
     <card blueprintId="1_168" horizontal="false" title="Darth Vader"/>
     <card blueprintId="7_175" horizontal="false" title="Darth Vader, Dark Lord Of The Sith"/>
@@ -13,27 +16,6 @@
     <card blueprintId="9_97" horizontal="false" title="Admiral Chiraneau"/>
     <card blueprintId="3_82" horizontal="false" title="Admiral Ozzel"/>
     <card blueprintId="9_106" horizontal="false" title="Commander Merrejk"/>
-    <card blueprintId="4_161" horizontal="true" title="Executor: Holotheatre"/>
-    <card blueprintId="4_163" horizontal="true" title="Executor: Meditation Chamber"/>
-    <card blueprintId="3_150" horizontal="true" title="Hoth: Wampa Cave (7th Marker)"/>
-    <card blueprintId="8_157" horizontal="false" title="Endor"/>
-    <card blueprintId="9_150" horizontal="false" title="Sullust"/>
-    <card blueprintId="2_146" horizontal="false" title="Kashyyyk"/>
-    <card blueprintId="2_147" horizontal="false" title="Kiffex"/>
-    <card blueprintId="9_171" horizontal="false" title="Scythe Squadron TIE"/>
-    <card blueprintId="9_171" horizontal="false" title="Scythe Squadron TIE"/>
-    <card blueprintId="9_171" horizontal="false" title="Scythe Squadron TIE"/>
-    <card blueprintId="9_171" horizontal="false" title="Scythe Squadron TIE"/>
-    <card blueprintId="106_13" horizontal="false" title="Dreadnaught-Class Heavy Cruiser"/>
-    <card blueprintId="106_13" horizontal="false" title="Dreadnaught-Class Heavy Cruiser"/>
-    <card blueprintId="106_13" horizontal="false" title="Dreadnaught-Class Heavy Cruiser"/>
-    <card blueprintId="9_172" horizontal="false" title="The Emperor's Shield"/>
-    <card blueprintId="7_310" horizontal="false" title="Vengeance"/>
-    <card blueprintId="4_166" horizontal="false" title="Avenger"/>
-    <card blueprintId="9_155" horizontal="false" title="Dominator"/>
-    <card blueprintId="110_12" horizontal="false" title="Zuckuss In Mist Hunter"/>
-    <card blueprintId="7_301" horizontal="false" title="Bossk In Hound's Tooth"/>
-    <card blueprintId="1_301" horizontal="false" title="Devastator"/>
     <card blueprintId="4_135" horizontal="false" title="Visage Of The Emperor"/>
     <card blueprintId="109_9" horizontal="false" title="Crush The Rebellion"/>
     <card blueprintId="9_132" horizontal="false" title="Something Special Planned For Them"/>
@@ -55,9 +37,28 @@
     <card blueprintId="7_257" horizontal="false" title="Masterful Move"/>
     <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
     <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
-    <card blueprintId="2_132" horizontal="false" title="Ghhhk"/>
+    <card blueprintId="2_132o" horizontal="false" title="Ghhhk"/>
     <card blueprintId="7_246" horizontal="false" title="All Power To Weapons"/>
     <card blueprintId="7_246" horizontal="false" title="All Power To Weapons"/>
-    <card blueprintId="9_96" horizontal="false" title="We're In Attack Position Now"/>
-    <card blueprintId="9_92" horizontal="false" title="Battle Deployment"/>
+    <card blueprintId="4_161o" horizontal="false" title="Executor: Holotheatre"/>
+    <card blueprintId="4_163" horizontal="true" title="Executor: Meditation Chamber"/>
+    <card blueprintId="3_150" horizontal="true" title="Hoth: Wampa Cave (7th Marker)"/>
+    <card blueprintId="8_157" horizontal="false" title="Endor"/>
+    <card blueprintId="9_150" horizontal="false" title="Sullust"/>
+    <card blueprintId="2_146" horizontal="false" title="Kashyyyk"/>
+    <card blueprintId="2_147" horizontal="false" title="Kiffex"/>
+    <card blueprintId="9_171" horizontal="false" title="Scythe Squadron TIE"/>
+    <card blueprintId="9_171" horizontal="false" title="Scythe Squadron TIE"/>
+    <card blueprintId="9_171" horizontal="false" title="Scythe Squadron TIE"/>
+    <card blueprintId="9_171" horizontal="false" title="Scythe Squadron TIE"/>
+    <card blueprintId="106_13" horizontal="false" title="Dreadnaught-Class Heavy Cruiser"/>
+    <card blueprintId="106_13" horizontal="false" title="Dreadnaught-Class Heavy Cruiser"/>
+    <card blueprintId="106_13" horizontal="false" title="Dreadnaught-Class Heavy Cruiser"/>
+    <card blueprintId="9_172" horizontal="false" title="The Emperor's Shield"/>
+    <card blueprintId="7_310" horizontal="false" title="Vengeance"/>
+    <card blueprintId="4_166" horizontal="false" title="Avenger"/>
+    <card blueprintId="9_155" horizontal="false" title="Dominator"/>
+    <card blueprintId="110_12o" horizontal="false" title="Zuckuss In Mist Hunter"/>
+    <card blueprintId="7_301" horizontal="false" title="Bossk In Hound's Tooth"/>
+    <card blueprintId="1_301" horizontal="false" title="Devastator"/>
 </deck>

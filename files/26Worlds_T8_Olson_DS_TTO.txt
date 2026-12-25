@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <card blueprintId="8_167" horizontal="false" title="Endor Operations"/>
     <card blueprintId="3_82" horizontal="false" title="Admiral Ozzel"/>
     <card blueprintId="9_99" horizontal="false" title="Baron Soontir Fel"/>
     <card blueprintId="206_9" horizontal="false" title="Boba Fett"/>
@@ -48,7 +49,6 @@
     <card blueprintId="8_166" horizontal="true" title="Endor: Landing Platform (Docking Bay)"/>
     <card blueprintId="12_169" horizontal="false" title="Naboo"/>
     <card blueprintId="9_150" horizontal="false" title="Sullust"/>
-    <card blueprintId="8_167" horizontal="false" title="Endor Operations"/>
     <card blueprintId="12_182" horizontal="false" title="Maul's Sith Infiltrator"/>
     <card blueprintId="9_162" horizontal="false" title="Saber 1"/>
     <card blueprintId="9_165" horizontal="false" title="Saber 4"/>
@@ -79,7 +79,7 @@
     <cardOutsideDeck blueprintId="13_84" horizontal="false" title="Resistance"/>
     <cardOutsideDeck blueprintId="13_86" horizontal="false" title="Secret Plans"/>
     <cardOutsideDeck blueprintId="13_90" horizontal="false" title="There Is No Try"/>
-    <cardOutsideDeck blueprintId="200_99" horizontal="false" title="Vote Of No Confidence"/>
+    <cardOutsideDeck blueprintId="200_99o" horizontal="false" title="Vote Of No Confidence"/>
     <cardOutsideDeck blueprintId="13_96" horizontal="false" title="We'll Let Fate-a Decide, Huh?"/>
     <cardOutsideDeck blueprintId="223_26" horizontal="false" title="We'll Let Fate-a Decide, Huh?"/>
     <cardOutsideDeck blueprintId="13_95" horizontal="false" title="Weapon Of A Sith"/>

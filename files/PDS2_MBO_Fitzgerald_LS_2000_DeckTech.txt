@@ -1,19 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Enhanced Proton Torpedoes played: GEMP has no card with its text; 9_88 (Enhanced Proton Torpedoes) stands in -->
     <card blueprintId="111_4" horizontal="false" title="Massassi Base Operations"/>
-    <card blueprintId="2_73" horizontal="false" title="Tantive IV"/>
-    <card blueprintId="9_74" horizontal="false" title="Home One"/>
-    <card blueprintId="9_75" horizontal="false" title="Independence"/>
-    <card blueprintId="9_76" horizontal="false" title="Liberty"/>
-    <card blueprintId="9_64" horizontal="false" title="Blue Squadron B-wing"/>
-    <card blueprintId="9_64" horizontal="false" title="Blue Squadron B-wing"/>
-    <card blueprintId="9_64" horizontal="false" title="Blue Squadron B-wing"/>
-    <card blueprintId="106_4" horizontal="false" title="Gold Squadron Y-wing"/>
-    <card blueprintId="106_4" horizontal="false" title="Gold Squadron Y-wing"/>
-    <card blueprintId="106_4" horizontal="false" title="Gold Squadron Y-wing"/>
-    <card blueprintId="106_7" horizontal="false" title="Red Squadron X-wing"/>
-    <card blueprintId="106_7" horizontal="false" title="Red Squadron X-wing"/>
-    <card blueprintId="106_7" horizontal="false" title="Red Squadron X-wing"/>
+    <card blueprintId="9_3" horizontal="false" title="Concentrate All Fire"/>
+    <card blueprintId="9_3" horizontal="false" title="Concentrate All Fire"/>
     <card blueprintId="7_20" horizontal="false" title="Harc Seff"/>
     <card blueprintId="1_32" horizontal="false" title="WED-9-M1 'Bantha' Droid"/>
     <card blueprintId="9_6" horizontal="false" title="Admiral Ackbar"/>
@@ -29,18 +19,7 @@
     <card blueprintId="108_3" horizontal="false" title="Luke With Lightsaber"/>
     <card blueprintId="108_4" horizontal="false" title="Obi-Wan With Lightsaber"/>
     <card blueprintId="108_4" horizontal="false" title="Obi-Wan With Lightsaber"/>
-    <card blueprintId="9_88" horizontal="false" title="Enhanced Proton Torpedoes"/>
-    <card blueprintId="9_88" horizontal="false" title="Enhanced Proton Torpedoes"/>
-    <card blueprintId="9_88" horizontal="false" title="Enhanced Proton Torpedoes"/>
-    <card blueprintId="7_159" horizontal="false" title="Intruder Missile"/>
-    <card blueprintId="7_159" horizontal="false" title="Intruder Missile"/>
-    <card blueprintId="1_158" horizontal="false" title="Proton Torpedoes"/>
-    <card blueprintId="1_158" horizontal="false" title="Proton Torpedoes"/>
-    <card blueprintId="7_162" horizontal="false" title="X-wing Laser Cannon"/>
-    <card blueprintId="7_162" horizontal="false" title="X-wing Laser Cannon"/>
     <card blueprintId="8_34" horizontal="false" title="Aim High"/>
-    <card blueprintId="9_3" horizontal="false" title="Concentrate All Fire"/>
-    <card blueprintId="9_3" horizontal="false" title="Concentrate All Fire"/>
     <card blueprintId="9_33" horizontal="false" title="Honor Of The Jedi"/>
     <card blueprintId="6_56" horizontal="false" title="Projection Of A Skywalker"/>
     <card blueprintId="6_56" horizontal="false" title="Projection Of A Skywalker"/>
@@ -60,4 +39,26 @@
     <card blueprintId="7_134" horizontal="true" title="Yavin 4: Massassi Headquarters"/>
     <card blueprintId="2_68" horizontal="true" title="Yavin 4: Massassi Ruins"/>
     <card blueprintId="1_139" horizontal="true" title="Yavin 4: Massassi War Room"/>
+    <card blueprintId="2_73" horizontal="false" title="Tantive IV"/>
+    <card blueprintId="9_74" horizontal="false" title="Home One"/>
+    <card blueprintId="9_75" horizontal="false" title="Independence"/>
+    <card blueprintId="9_76" horizontal="false" title="Liberty"/>
+    <card blueprintId="9_64" horizontal="false" title="Blue Squadron B-wing"/>
+    <card blueprintId="9_64" horizontal="false" title="Blue Squadron B-wing"/>
+    <card blueprintId="9_64" horizontal="false" title="Blue Squadron B-wing"/>
+    <card blueprintId="106_4" horizontal="false" title="Gold Squadron Y-wing"/>
+    <card blueprintId="106_4" horizontal="false" title="Gold Squadron Y-wing"/>
+    <card blueprintId="106_4" horizontal="false" title="Gold Squadron Y-wing"/>
+    <card blueprintId="106_7" horizontal="false" title="Red Squadron X-wing"/>
+    <card blueprintId="106_7" horizontal="false" title="Red Squadron X-wing"/>
+    <card blueprintId="106_7" horizontal="false" title="Red Squadron X-wing"/>
+    <card blueprintId="9_88" horizontal="false" title="Enhanced Proton Torpedoes"/>
+    <card blueprintId="9_88" horizontal="false" title="Enhanced Proton Torpedoes"/>
+    <card blueprintId="9_88" horizontal="false" title="Enhanced Proton Torpedoes"/>
+    <card blueprintId="7_159o" horizontal="false" title="Intruder Missile"/>
+    <card blueprintId="7_159o" horizontal="false" title="Intruder Missile"/>
+    <card blueprintId="1_158" horizontal="false" title="Proton Torpedoes"/>
+    <card blueprintId="1_158" horizontal="false" title="Proton Torpedoes"/>
+    <card blueprintId="7_162" horizontal="false" title="X-wing Laser Cannon"/>
+    <card blueprintId="7_162" horizontal="false" title="X-wing Laser Cannon"/>
 </deck>

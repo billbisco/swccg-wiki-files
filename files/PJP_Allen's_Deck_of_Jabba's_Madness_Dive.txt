@@ -1,17 +1,19 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="6_3" horizontal="false" title="Artoo"/>
+    <!-- Grimtaash played: GEMP has no card with its text; 2_49 (Grimtaash) stands in -->
+    <!-- Skiff played: GEMP has no card with its text; 6_88 (Skiff) stands in -->
+    <card blueprintId="2_14" horizontal="false" title="R2-D2 (Artoo-Detoo)"/>
     <card blueprintId="1_5" horizontal="false" title="C-3PO (See-Threepio)"/>
-    <card blueprintId="2_3" horizontal="false" title="Chewbacca"/>
-    <card blueprintId="1_11" horizontal="false" title="Han Solo"/>
-    <card blueprintId="1_11" horizontal="false" title="Han Solo"/>
-    <card blueprintId="4_1" horizontal="false" title="Son Of Skywalker"/>
-    <card blueprintId="4_1" horizontal="false" title="Son Of Skywalker"/>
+    <card blueprintId="2_3o" horizontal="false" title="Chewbacca"/>
+    <card blueprintId="1_11o" horizontal="false" title="Han Solo"/>
+    <card blueprintId="1_11o" horizontal="false" title="Han Solo"/>
+    <card blueprintId="4_1o" horizontal="false" title="Son Of Skywalker"/>
+    <card blueprintId="4_1o" horizontal="false" title="Son Of Skywalker"/>
     <card blueprintId="6_32" horizontal="false" title="Princess Leia Organa"/>
-    <card blueprintId="6_42" horizontal="false" title="Tamtel Skreej"/>
-    <card blueprintId="6_42" horizontal="false" title="Tamtel Skreej"/>
-    <card blueprintId="1_21" horizontal="false" title="Obi-Wan Kenobi"/>
-    <card blueprintId="1_21" horizontal="false" title="Obi-Wan Kenobi"/>
+    <card blueprintId="6_42o" horizontal="false" title="Tamtel Skreej"/>
+    <card blueprintId="6_42o" horizontal="false" title="Tamtel Skreej"/>
+    <card blueprintId="1_21o" horizontal="false" title="Obi-Wan Kenobi"/>
+    <card blueprintId="1_21o" horizontal="false" title="Obi-Wan Kenobi"/>
     <card blueprintId="1_14" horizontal="false" title="Kabe"/>
     <card blueprintId="1_14" horizontal="false" title="Kabe"/>
     <card blueprintId="6_9" horizontal="false" title="Chadra-Fan"/>
@@ -22,10 +24,27 @@
     <card blueprintId="6_9" horizontal="false" title="Chadra-Fan"/>
     <card blueprintId="6_9" horizontal="false" title="Chadra-Fan"/>
     <card blueprintId="6_9" horizontal="false" title="Chadra-Fan"/>
-    <card blueprintId="6_88" horizontal="false" title="Skiff"/>
-    <card blueprintId="6_88" horizontal="false" title="Skiff"/>
-    <card blueprintId="1_154" horizontal="false" title="Han's Heavy Blaster Pistol"/>
-    <card blueprintId="3_71" horizontal="false" title="Anakin's Lightsaber"/>
+    <card blueprintId="1_20" horizontal="false" title="Momaw Nadon"/>
+    <card blueprintId="6_53" horizontal="false" title="Bargaining Table"/>
+    <card blueprintId="6_52" horizontal="false" title="A Gift"/>
+    <card blueprintId="6_54" horizontal="false" title="Bo Shuda"/>
+    <card blueprintId="6_55" horizontal="false" title="I Must Be Allowed To Speak"/>
+    <card blueprintId="1_66" horizontal="false" title="Traffic Control"/>
+    <card blueprintId="6_58" horizontal="false" title="Ultimatum"/>
+    <card blueprintId="2_40o" horizontal="false" title="Undercover"/>
+    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
+    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
+    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
+    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
+    <card blueprintId="2_49" horizontal="false" title="Grimtaash"/>
+    <card blueprintId="2_50o" horizontal="false" title="Houjix"/>
+    <card blueprintId="2_50o" horizontal="false" title="Houjix"/>
+    <card blueprintId="2_48o" horizontal="false" title="Double Agent"/>
+    <card blueprintId="6_76" horizontal="false" title="Strangle"/>
+    <card blueprintId="6_72" horizontal="false" title="Nar Shaddaa Wind Chimes"/>
+    <card blueprintId="6_72" horizontal="false" title="Nar Shaddaa Wind Chimes"/>
+    <card blueprintId="6_72" horizontal="false" title="Nar Shaddaa Wind Chimes"/>
+    <card blueprintId="6_72" horizontal="false" title="Nar Shaddaa Wind Chimes"/>
     <card blueprintId="6_81" horizontal="true" title="Jabba's Palace: Audience Chamber"/>
     <card blueprintId="6_82" horizontal="true" title="Jabba's Palace: Entrance Cavern"/>
     <card blueprintId="1_133" horizontal="true" title="Tatooine: Mos Eisley"/>
@@ -34,19 +53,11 @@
     <card blueprintId="5_83" horizontal="true" title="Cloud City: Platform 327 (Docking Bay)"/>
     <card blueprintId="6_85" horizontal="true" title="Tatooine: Desert"/>
     <card blueprintId="6_85" horizontal="true" title="Tatooine: Desert"/>
-    <card blueprintId="6_52" horizontal="false" title="A Gift"/>
-    <card blueprintId="6_54" horizontal="false" title="Bo Shuda"/>
-    <card blueprintId="6_55" horizontal="false" title="I Must Be Allowed To Speak"/>
-    <card blueprintId="1_66" horizontal="false" title="Traffic Control"/>
-    <card blueprintId="6_58" horizontal="false" title="Ultimatum"/>
-    <card blueprintId="2_40" horizontal="false" title="Undercover"/>
-    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
-    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
-    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
-    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
-    <card blueprintId="2_49" horizontal="false" title="Grimtaash"/>
-    <card blueprintId="2_50" horizontal="false" title="Houjix"/>
-    <card blueprintId="2_50" horizontal="false" title="Houjix"/>
-    <card blueprintId="2_48" horizontal="false" title="Double Agent"/>
-    <card blueprintId="6_76" horizontal="false" title="Strangle"/>
+    <card blueprintId="1_134" horizontal="true" title="Tatooine: Obi-Wan's Hut"/>
+    <card blueprintId="1_129" horizontal="true" title="Tatooine: Docking Bay 94"/>
+    <card blueprintId="6_88" horizontal="false" title="Skiff"/>
+    <card blueprintId="6_88" horizontal="false" title="Skiff"/>
+    <card blueprintId="1_154o" horizontal="false" title="Han's Heavy Blaster Pistol"/>
+    <card blueprintId="3_71o" horizontal="false" title="Anakin's Lightsaber"/>
+    <card blueprintId="1_157o" horizontal="false" title="Obi-Wan's Lightsaber"/>
 </deck>

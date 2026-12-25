@@ -1,17 +1,20 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Geonosis (Separatist Controlled) / Geonosis (Republic Controlled) played: GEMP has no card with its text; 227_9 (Geonosis) stands in -->
+    <!-- Utapau (Republic Controlled) / Utapau (Separatist Controlled) played: GEMP has no card with its text; 227_15 (Utapau) stands in -->
+    <card blueprintId="227_11" horizontal="false" title="More Systems Will Rally To Our Cause"/>
     <card blueprintId="14_67" horizontal="false" title="Nothing Can Get Through Our Shield"/>
     <card blueprintId="301_3" horizontal="false" title="Asajj Ventress With Lightsabers"/>
     <card blueprintId="212_3" horizontal="false" title="Aurra Sing With Blaster Rifle"/>
     <card blueprintId="212_3" horizontal="false" title="Aurra Sing With Blaster Rifle"/>
-    <card blueprintId="200_76^" horizontal="false" title="Count Dooku"/>
-    <card blueprintId="200_76^" horizontal="false" title="Count Dooku"/>
-    <card blueprintId="200_76^" horizontal="false" title="Count Dooku"/>
+    <card blueprintId="200_76" horizontal="false" title="Count Dooku"/>
+    <card blueprintId="200_76" horizontal="false" title="Count Dooku"/>
+    <card blueprintId="200_76" horizontal="false" title="Count Dooku"/>
     <card blueprintId="14_77" horizontal="false" title="Darth Maul With Lightsaber"/>
     <card blueprintId="14_77" horizontal="false" title="Darth Maul With Lightsaber"/>
     <card blueprintId="14_77" horizontal="false" title="Darth Maul With Lightsaber"/>
     <card blueprintId="14_77" horizontal="false" title="Darth Maul With Lightsaber"/>
-    <card blueprintId="203_27^" horizontal="false" title="General Grievous"/>
+    <card blueprintId="203_27" horizontal="false" title="General Grievous"/>
     <card blueprintId="208_35" horizontal="false" title="Lord Sidious"/>
     <card blueprintId="208_35" horizontal="false" title="Lord Sidious"/>
     <card blueprintId="210_40" horizontal="false" title="Nute Gunray"/>
@@ -19,13 +22,13 @@
     <card blueprintId="12_114" horizontal="false" title="P-59"/>
     <card blueprintId="217_3" horizontal="false" title="Begin Landing Your Troops &amp; Fighters Straight Ahead"/>
     <card blueprintId="208_39" horizontal="false" title="Droid Racks"/>
-    <card blueprintId="200_108^" horizontal="false" title="Imperial Decree"/>
+    <card blueprintId="200_108" horizontal="false" title="Imperial Decree"/>
     <card blueprintId="9_126" horizontal="false" title="Inconsequential Losses"/>
     <card blueprintId="200_110" horizontal="false" title="Knowledge And Defense"/>
-    <card blueprintId="112_16*" horizontal="false" title="No Escape"/>
-    <card blueprintId="12_139*" horizontal="false" title="The Phantom Menace"/>
-    <card blueprintId="12_139*" horizontal="false" title="The Phantom Menace"/>
-    <card blueprintId="12_139*" horizontal="false" title="The Phantom Menace"/>
+    <card blueprintId="112_16" horizontal="false" title="No Escape"/>
+    <card blueprintId="12_139" horizontal="false" title="The Phantom Menace"/>
+    <card blueprintId="12_139" horizontal="false" title="The Phantom Menace"/>
+    <card blueprintId="12_139" horizontal="false" title="The Phantom Menace"/>
     <card blueprintId="12_143" horizontal="false" title="Wipe Them Out, All Of Them"/>
     <card blueprintId="221_13" horizontal="false" title="ComScan Detection"/>
     <card blueprintId="227_8" horizontal="false" title="Dark Lightning"/>
@@ -37,8 +40,8 @@
     <card blueprintId="12_148" horizontal="false" title="Imperial Artillery"/>
     <card blueprintId="223_14" horizontal="false" title="Imperial Assault"/>
     <card blueprintId="209_48" horizontal="false" title="Lana Dobreed &amp; Sacrifice"/>
-    <card blueprintId="7_257*" horizontal="false" title="Masterful Move"/>
-    <card blueprintId="7_257*" horizontal="false" title="Masterful Move"/>
+    <card blueprintId="7_257" horizontal="false" title="Masterful Move"/>
+    <card blueprintId="7_257" horizontal="false" title="Masterful Move"/>
     <card blueprintId="12_153" horizontal="false" title="Maul Strikes"/>
     <card blueprintId="12_153" horizontal="false" title="Maul Strikes"/>
     <card blueprintId="205_20" horizontal="false" title="Point Man"/>
@@ -51,7 +54,6 @@
     <card blueprintId="211_20" horizontal="true" title="Invisible Hand: Bridge"/>
     <card blueprintId="227_15" horizontal="false" title="Utapau"/>
     <card blueprintId="227_16" horizontal="true" title="Utapau: Pau City"/>
-    <card blueprintId="227_11" horizontal="false" title="More Systems Will Rally To Our Cause"/>
     <card blueprintId="12_183" horizontal="false" title="Maul's Sith Infiltrator"/>
     <card blueprintId="12_183" horizontal="false" title="Maul's Sith Infiltrator"/>
     <card blueprintId="14_127" horizontal="false" title="Droid Starfighter Laser Cannons"/>
@@ -79,7 +81,7 @@
     <cardOutsideDeck blueprintId="13_84" horizontal="false" title="Resistance"/>
     <cardOutsideDeck blueprintId="13_86" horizontal="false" title="Secret Plans"/>
     <cardOutsideDeck blueprintId="13_90" horizontal="false" title="There Is No Try"/>
-    <cardOutsideDeck blueprintId="200_99" horizontal="false" title="Vote Of No Confidence"/>
+    <cardOutsideDeck blueprintId="200_99o" horizontal="false" title="Vote Of No Confidence"/>
     <cardOutsideDeck blueprintId="13_96" horizontal="false" title="We'll Let Fate-a Decide, Huh?"/>
     <cardOutsideDeck blueprintId="223_26" horizontal="false" title="We'll Let Fate-a Decide, Huh?"/>
     <cardOutsideDeck blueprintId="13_95" horizontal="false" title="Weapon Of A Sith"/>

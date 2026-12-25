@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <card blueprintId="216_11" horizontal="false" title="On The Verge Of Greatness"/>
     <card blueprintId="3_82" horizontal="false" title="Admiral Ozzel"/>
     <card blueprintId="208_30" horizontal="false" title="Darth Vader, Emperor's Enforcer"/>
     <card blueprintId="208_30" horizontal="false" title="Darth Vader, Emperor's Enforcer"/>
@@ -27,8 +28,8 @@
     <card blueprintId="217_14" horizontal="false" title="Blast Door Controls"/>
     <card blueprintId="218_9" horizontal="false" title="Crush The Rebellion"/>
     <card blueprintId="7_229" horizontal="false" title="First Strike"/>
-    <card blueprintId="205_17^" horizontal="false" title="I Am Your Father"/>
-    <card blueprintId="205_17^" horizontal="false" title="I Am Your Father"/>
+    <card blueprintId="205_17" horizontal="false" title="I Am Your Father"/>
+    <card blueprintId="205_17" horizontal="false" title="I Am Your Father"/>
     <card blueprintId="12_135" horizontal="false" title="Imperial Arrest Order &amp; Secret Plans"/>
     <card blueprintId="201_30" horizontal="false" title="Imperial Enforcement"/>
     <card blueprintId="200_110" horizontal="false" title="Knowledge And Defense"/>
@@ -36,8 +37,8 @@
     <card blueprintId="7_242" horizontal="false" title="Strategic Reserves"/>
     <card blueprintId="208_41" horizontal="false" title="Tarkin's Bounty"/>
     <card blueprintId="225_2" horizontal="false" title="Blast Points"/>
-    <card blueprintId="221_13" horizontal="false" title="ComScan Detection"/>
     <card blueprintId="8_136" horizontal="false" title="Combat Readiness"/>
+    <card blueprintId="221_13" horizontal="false" title="ComScan Detection"/>
     <card blueprintId="200_120" horizontal="false" title="Force Push"/>
     <card blueprintId="200_120" horizontal="false" title="Force Push"/>
     <card blueprintId="10_39" horizontal="false" title="Ghhhk &amp; Those Rebels Won't Escape Us"/>
@@ -56,11 +57,9 @@
     <card blueprintId="216_15" horizontal="true" title="Scarif: Citadel Tower"/>
     <card blueprintId="216_16" horizontal="true" title="Scarif: Command Center"/>
     <card blueprintId="216_17" horizontal="true" title="Scarif: Landing Pad Five (Docking Bay)"/>
-    <card blueprintId="216_11" horizontal="false" title="On The Verge Of Greatness"/>
     <card blueprintId="216_8" horizontal="false" title="Devastator"/>
     <card blueprintId="2_155" horizontal="false" title="Victory-Class Star Destroyer"/>
     <card blueprintId="1_324" horizontal="false" title="Vader's Lightsaber"/>
-    <cardOutsideDeck blueprintId="1_180" horizontal="false" title="Imperial Pilot"/>
     <cardOutsideDeck blueprintId="13_51" horizontal="false" title="A Useless Gesture"/>
     <cardOutsideDeck blueprintId="223_7" horizontal="false" title="A Useless Gesture &amp; Death Star Sentry"/>
     <cardOutsideDeck blueprintId="13_52" horizontal="false" title="Allegations Of Corruption"/>
@@ -80,7 +79,7 @@
     <cardOutsideDeck blueprintId="13_84" horizontal="false" title="Resistance"/>
     <cardOutsideDeck blueprintId="13_86" horizontal="false" title="Secret Plans"/>
     <cardOutsideDeck blueprintId="13_90" horizontal="false" title="There Is No Try"/>
-    <cardOutsideDeck blueprintId="200_99" horizontal="false" title="Vote Of No Confidence"/>
+    <cardOutsideDeck blueprintId="200_99o" horizontal="false" title="Vote Of No Confidence"/>
     <cardOutsideDeck blueprintId="13_96" horizontal="false" title="We'll Let Fate-a Decide, Huh?"/>
     <cardOutsideDeck blueprintId="223_26" horizontal="false" title="We'll Let Fate-a Decide, Huh?"/>
     <cardOutsideDeck blueprintId="13_95" horizontal="false" title="Weapon Of A Sith"/>
@@ -89,5 +88,6 @@
     <cardOutsideDeck blueprintId="200_100" horizontal="false" title="You Cannot Hide Forever"/>
     <cardOutsideDeck blueprintId="13_100" horizontal="false" title="You've Never Won A Race?"/>
     <cardOutsideDeck blueprintId="223_29" horizontal="false" title="You've Never Won A Race?"/>
+    <cardOutsideDeck blueprintId="1_180" horizontal="false" title="Imperial Pilot"/>
     <cardOutsideDeck blueprintId="106_13" horizontal="false" title="Dreadnaught-Class Heavy Cruiser"/>
 </deck>

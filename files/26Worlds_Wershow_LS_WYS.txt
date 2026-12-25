@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <card blueprintId="10_26" horizontal="false" title="Watch Your Step"/>
     <card blueprintId="210_6" horizontal="false" title="BoShek, Gritty Smuggler"/>
     <card blueprintId="213_35" horizontal="false" title="Captain Lando Calrissian"/>
     <card blueprintId="213_36" horizontal="false" title="Chewbacca"/>
@@ -56,7 +57,6 @@
     <card blueprintId="1_128" horizontal="true" title="Tatooine: Cantina"/>
     <card blueprintId="1_129" horizontal="true" title="Tatooine: Docking Bay 94"/>
     <card blueprintId="1_133" horizontal="true" title="Tatooine: Mos Eisley"/>
-    <card blueprintId="10_26" horizontal="false" title="Watch Your Step"/>
     <card blueprintId="220_7" horizontal="false" title="Millennium Falcon"/>
     <card blueprintId="218_27" horizontal="false" title="Outrider"/>
     <card blueprintId="10_20" horizontal="false" title="Pulsar Skate"/>
@@ -73,7 +73,7 @@
     <cardOutsideDeck blueprintId="13_37" horizontal="false" title="Ounee Ta"/>
     <cardOutsideDeck blueprintId="203_13" horizontal="false" title="Planetary Defenses"/>
     <cardOutsideDeck blueprintId="200_28" horizontal="false" title="Simple Tricks And Nonsense"/>
-    <cardOutsideDeck blueprintId="200_29" horizontal="false" title="The Republic No Longer Functions"/>
+    <cardOutsideDeck blueprintId="200_29o" horizontal="false" title="The Republic No Longer Functions"/>
     <cardOutsideDeck blueprintId="209_15" horizontal="false" title="There Is Another"/>
     <cardOutsideDeck blueprintId="220_10" horizontal="false" title="Thrown Back"/>
     <cardOutsideDeck blueprintId="13_44" horizontal="false" title="Ultimatum"/>

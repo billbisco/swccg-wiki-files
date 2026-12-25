@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <card blueprintId="7_297" horizontal="false" title="Hunt Down And Destroy The Jedi"/>
     <card blueprintId="200_71" horizontal="false" title="4-LOM With Concussion Rifle"/>
     <card blueprintId="301_3" horizontal="false" title="Asajj Ventress With Lightsabers"/>
     <card blueprintId="212_3" horizontal="false" title="Aurra Sing With Blaster Rifle"/>
@@ -25,7 +26,7 @@
     <card blueprintId="7_229" horizontal="false" title="First Strike"/>
     <card blueprintId="205_17" horizontal="false" title="I Am Your Father"/>
     <card blueprintId="205_17" horizontal="false" title="I Am Your Father"/>
-    <card blueprintId="200_110*" horizontal="false" title="Knowledge And Defense"/>
+    <card blueprintId="200_110" horizontal="false" title="Knowledge And Defense"/>
     <card blueprintId="112_16" horizontal="false" title="No Escape"/>
     <card blueprintId="13_85" horizontal="false" title="Sando Aqua Monster"/>
     <card blueprintId="12_139" horizontal="false" title="The Phantom Menace"/>
@@ -55,7 +56,6 @@
     <card blueprintId="4_161" horizontal="true" title="Executor: Holotheatre"/>
     <card blueprintId="4_163" horizontal="true" title="Executor: Meditation Chamber"/>
     <card blueprintId="209_50" horizontal="true" title="Mustafar: Vader's Castle"/>
-    <card blueprintId="7_297" horizontal="false" title="Hunt Down And Destroy The Jedi"/>
     <card blueprintId="9_156" horizontal="false" title="Emperor's Personal Shuttle"/>
     <card blueprintId="9_156" horizontal="false" title="Emperor's Personal Shuttle"/>
     <card blueprintId="12_182" horizontal="false" title="Maul's Sith Infiltrator"/>
@@ -75,7 +75,7 @@
     <cardOutsideDeck blueprintId="13_84" horizontal="false" title="Resistance"/>
     <cardOutsideDeck blueprintId="13_86" horizontal="false" title="Secret Plans"/>
     <cardOutsideDeck blueprintId="13_90" horizontal="false" title="There Is No Try"/>
-    <cardOutsideDeck blueprintId="200_99" horizontal="false" title="Vote Of No Confidence"/>
+    <cardOutsideDeck blueprintId="200_99o" horizontal="false" title="Vote Of No Confidence"/>
     <cardOutsideDeck blueprintId="13_96" horizontal="false" title="We'll Let Fate-a Decide, Huh?"/>
     <cardOutsideDeck blueprintId="13_95" horizontal="false" title="Weapon Of A Sith"/>
     <cardOutsideDeck blueprintId="13_98" horizontal="false" title="Wipe Them Out, All Of Them"/>

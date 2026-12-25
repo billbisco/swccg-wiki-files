@@ -1,11 +1,12 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <card blueprintId="221_67" horizontal="false" title="Hunt For The Droid General"/>
     <card blueprintId="200_1" horizontal="false" title="Aayla Secura"/>
     <card blueprintId="221_45" horizontal="false" title="Admiral Yularen"/>
     <card blueprintId="301_1" horizontal="false" title="Ahsoka Tano With Lightsabers"/>
     <card blueprintId="200_2" horizontal="false" title="Anakin Skywalker, Padawan Learner"/>
-    <card blueprintId="208_3" horizontal="false" title="CC-2237 (Odd Ball)"/>
     <card blueprintId="200_3" horizontal="false" title="Captain Rex, 501st Legion"/>
+    <card blueprintId="208_3" horizontal="false" title="CC-2237 (Odd Ball)"/>
     <card blueprintId="210_8" horizontal="false" title="Clone Squad Leader"/>
     <card blueprintId="210_8" horizontal="false" title="Clone Squad Leader"/>
     <card blueprintId="210_9" horizontal="false" title="Clone Trooper"/>
@@ -50,7 +51,6 @@
     <card blueprintId="221_63" horizontal="true" title="Geonosis: Badlands Of N'g'zi"/>
     <card blueprintId="211_42" horizontal="true" title="Kamino: Clone Birthing Center"/>
     <card blueprintId="221_74" horizontal="true" title="Supply Route"/>
-    <card blueprintId="221_67" horizontal="false" title="Hunt For The Droid General"/>
     <card blueprintId="221_58" horizontal="false" title="Endurance"/>
     <card blueprintId="221_71" horizontal="false" title="Resolute"/>
     <card blueprintId="200_69" horizontal="false" title="Blaster Rifle"/>
@@ -60,7 +60,6 @@
     <card blueprintId="211_33" horizontal="false" title="Jedi Lightsaber"/>
     <card blueprintId="211_33" horizontal="false" title="Jedi Lightsaber"/>
     <card blueprintId="13_40" horizontal="false" title="Qui-Gon's Lightsaber"/>
-    <cardOutsideDeck blueprintId="200_16" horizontal="false" title="The Mythrol"/>
     <cardOutsideDeck blueprintId="223_30" horizontal="false" title="A Close Race"/>
     <cardOutsideDeck blueprintId="13_3" horizontal="false" title="A Tragedy Has Occurred"/>
     <cardOutsideDeck blueprintId="13_4" horizontal="false" title="Aim High"/>
@@ -74,7 +73,7 @@
     <cardOutsideDeck blueprintId="13_37" horizontal="false" title="Ounee Ta"/>
     <cardOutsideDeck blueprintId="203_13" horizontal="false" title="Planetary Defenses"/>
     <cardOutsideDeck blueprintId="200_28" horizontal="false" title="Simple Tricks And Nonsense"/>
-    <cardOutsideDeck blueprintId="200_29" horizontal="false" title="The Republic No Longer Functions"/>
+    <cardOutsideDeck blueprintId="200_29o" horizontal="false" title="The Republic No Longer Functions"/>
     <cardOutsideDeck blueprintId="209_15" horizontal="false" title="There Is Another"/>
     <cardOutsideDeck blueprintId="220_10" horizontal="false" title="Thrown Back"/>
     <cardOutsideDeck blueprintId="13_44" horizontal="false" title="Ultimatum"/>
@@ -82,4 +81,5 @@
     <cardOutsideDeck blueprintId="223_49" horizontal="false" title="Yavin Sentry &amp; Goldenrod"/>
     <cardOutsideDeck blueprintId="200_32" horizontal="false" title="Your Insight Serves You Well"/>
     <cardOutsideDeck blueprintId="301_5" horizontal="false" title="Your Ship?"/>
+    <cardOutsideDeck blueprintId="200_16" horizontal="false" title="The Mythrol"/>
 </deck>

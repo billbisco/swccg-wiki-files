@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Trooper Davin Felth played: GEMP has no card with its text; 2_106 (Trooper Davin Felth) stands in -->
+    <card blueprintId="219_1" horizontal="false" title="A Great Tactician Creates Plans"/>
     <card blueprintId="9_95" horizontal="false" title="Intensify The Forward Batteries"/>
     <card blueprintId="200_73" horizontal="false" title="Admiral Motti"/>
     <card blueprintId="213_1" horizontal="false" title="Admiral Ozzel"/>
@@ -57,7 +59,6 @@
     <card blueprintId="219_12" horizontal="true" title="Lothal: Capital City"/>
     <card blueprintId="219_13" horizontal="true" title="Lothal: Imperial Complex"/>
     <card blueprintId="12_175" horizontal="false" title="Tatooine"/>
-    <card blueprintId="219_1" horizontal="false" title="A Great Tactician Creates Plans"/>
     <card blueprintId="219_2" horizontal="false" title="Chimaera"/>
     <card blueprintId="211_24" horizontal="false" title="Vengeance"/>
     <cardOutsideDeck blueprintId="13_51" horizontal="false" title="A Useless Gesture"/>
@@ -79,7 +80,7 @@
     <cardOutsideDeck blueprintId="13_84" horizontal="false" title="Resistance"/>
     <cardOutsideDeck blueprintId="13_86" horizontal="false" title="Secret Plans"/>
     <cardOutsideDeck blueprintId="13_90" horizontal="false" title="There Is No Try"/>
-    <cardOutsideDeck blueprintId="200_99" horizontal="false" title="Vote Of No Confidence"/>
+    <cardOutsideDeck blueprintId="200_99o" horizontal="false" title="Vote Of No Confidence"/>
     <cardOutsideDeck blueprintId="13_96" horizontal="false" title="We'll Let Fate-a Decide, Huh?"/>
     <cardOutsideDeck blueprintId="223_26" horizontal="false" title="We'll Let Fate-a Decide, Huh?"/>
     <cardOutsideDeck blueprintId="13_95" horizontal="false" title="Weapon Of A Sith"/>

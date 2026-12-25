@@ -1,15 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Blizzard 2 (Decipher Errata 1998) played: GEMP has no card with its text; 3_155 (Blizzard 2) stands in -->
     <card blueprintId="8_167" horizontal="false" title="Endor Operations"/>
-    <card blueprintId="8_157" horizontal="false" title="Endor"/>
-    <card blueprintId="8_160" horizontal="true" title="Endor: Bunker"/>
-    <card blueprintId="8_166" horizontal="true" title="Endor: Landing Platform (Docking Bay)"/>
-    <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
-    <card blueprintId="8_128" horizontal="false" title="Perimeter Patrol"/>
-    <card blueprintId="8_159" horizontal="true" title="Endor: Back Door"/>
-    <card blueprintId="8_158" horizontal="true" title="Endor: Ancient Forest"/>
-    <card blueprintId="8_164" horizontal="true" title="Endor: Forest Clearing"/>
-    <card blueprintId="2_146" horizontal="false" title="Kashyyyk"/>
     <card blueprintId="7_175" horizontal="false" title="Darth Vader, Dark Lord Of The Sith"/>
     <card blueprintId="1_179" horizontal="false" title="Grand Moff Tarkin"/>
     <card blueprintId="8_97" horizontal="false" title="Corporal Drelosyn"/>
@@ -29,6 +21,37 @@
     <card blueprintId="7_186" horizontal="false" title="Lobel"/>
     <card blueprintId="109_6" horizontal="false" title="4-LOM With Concussion Rifle"/>
     <card blueprintId="109_11" horizontal="false" title="IG-88 With Riot Gun"/>
+    <card blueprintId="8_128" horizontal="false" title="Perimeter Patrol"/>
+    <card blueprintId="8_124" horizontal="false" title="Establish Secret Base"/>
+    <card blueprintId="8_127" horizontal="false" title="Ominous Rumors"/>
+    <card blueprintId="7_234" horizontal="false" title="Oppressive Enforcement"/>
+    <card blueprintId="4_134" horizontal="false" title="There Is No Try"/>
+    <card blueprintId="8_131" horizontal="false" title="Search And Destroy"/>
+    <card blueprintId="1_228" horizontal="false" title="Reactor Terminal"/>
+    <card blueprintId="2_128o" horizontal="false" title="There'll Be Hell To Pay"/>
+    <card blueprintId="2_128o" horizontal="false" title="There'll Be Hell To Pay"/>
+    <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
+    <card blueprintId="8_145" horizontal="false" title="High-speed Tactics"/>
+    <card blueprintId="8_145" horizontal="false" title="High-speed Tactics"/>
+    <card blueprintId="8_145" horizontal="false" title="High-speed Tactics"/>
+    <card blueprintId="2_141" horizontal="false" title="This Is Some Rescue!"/>
+    <card blueprintId="2_141" horizontal="false" title="This Is Some Rescue!"/>
+    <card blueprintId="5_147" horizontal="false" title="Point Man"/>
+    <card blueprintId="5_163" horizontal="false" title="You Are Beaten"/>
+    <card blueprintId="7_257" horizontal="false" title="Masterful Move"/>
+    <card blueprintId="8_157" horizontal="false" title="Endor"/>
+    <card blueprintId="8_160" horizontal="true" title="Endor: Bunker"/>
+    <card blueprintId="8_166" horizontal="true" title="Endor: Landing Platform (Docking Bay)"/>
+    <card blueprintId="8_159" horizontal="true" title="Endor: Back Door"/>
+    <card blueprintId="8_158" horizontal="true" title="Endor: Ancient Forest"/>
+    <card blueprintId="8_164" horizontal="true" title="Endor: Forest Clearing"/>
+    <card blueprintId="2_146" horizontal="false" title="Kashyyyk"/>
+    <card blueprintId="106_13" horizontal="false" title="Dreadnaught-Class Heavy Cruiser"/>
+    <card blueprintId="106_13" horizontal="false" title="Dreadnaught-Class Heavy Cruiser"/>
+    <card blueprintId="7_301" horizontal="false" title="Bossk In Hound's Tooth"/>
+    <card blueprintId="110_12o" horizontal="false" title="Zuckuss In Mist Hunter"/>
+    <card blueprintId="109_8" horizontal="false" title="Boba Fett In Slave I"/>
+    <card blueprintId="109_10" horizontal="false" title="Dengar In Punishing One"/>
     <card blueprintId="8_169" horizontal="false" title="Speeder Bike"/>
     <card blueprintId="8_169" horizontal="false" title="Speeder Bike"/>
     <card blueprintId="8_169" horizontal="false" title="Speeder Bike"/>
@@ -38,26 +61,4 @@
     <card blueprintId="8_170" horizontal="false" title="Tempest 1"/>
     <card blueprintId="8_174" horizontal="false" title="Tempest Scout 3"/>
     <card blueprintId="8_177" horizontal="false" title="Tempest Scout 6"/>
-    <card blueprintId="106_13" horizontal="false" title="Dreadnaught-Class Heavy Cruiser"/>
-    <card blueprintId="106_13" horizontal="false" title="Dreadnaught-Class Heavy Cruiser"/>
-    <card blueprintId="7_301" horizontal="false" title="Bossk In Hound's Tooth"/>
-    <card blueprintId="110_12" horizontal="false" title="Zuckuss In Mist Hunter"/>
-    <card blueprintId="109_8" horizontal="false" title="Boba Fett In Slave I"/>
-    <card blueprintId="109_10" horizontal="false" title="Dengar In Punishing One"/>
-    <card blueprintId="8_124" horizontal="false" title="Establish Secret Base"/>
-    <card blueprintId="8_127" horizontal="false" title="Ominous Rumors"/>
-    <card blueprintId="7_234" horizontal="false" title="Oppressive Enforcement"/>
-    <card blueprintId="4_134" horizontal="false" title="There Is No Try"/>
-    <card blueprintId="8_131" horizontal="false" title="Search And Destroy"/>
-    <card blueprintId="1_228" horizontal="false" title="Reactor Terminal"/>
-    <card blueprintId="2_128" horizontal="false" title="There'll Be Hell To Pay"/>
-    <card blueprintId="2_128" horizontal="false" title="There'll Be Hell To Pay"/>
-    <card blueprintId="8_145" horizontal="false" title="High-speed Tactics"/>
-    <card blueprintId="8_145" horizontal="false" title="High-speed Tactics"/>
-    <card blueprintId="8_145" horizontal="false" title="High-speed Tactics"/>
-    <card blueprintId="2_141" horizontal="false" title="This Is Some Rescue!"/>
-    <card blueprintId="2_141" horizontal="false" title="This Is Some Rescue!"/>
-    <card blueprintId="5_147" horizontal="false" title="Point Man"/>
-    <card blueprintId="5_163" horizontal="false" title="You Are Beaten"/>
-    <card blueprintId="7_257" horizontal="false" title="Masterful Move"/>
 </deck>

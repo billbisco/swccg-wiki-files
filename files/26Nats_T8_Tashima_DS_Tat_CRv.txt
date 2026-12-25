@@ -2,14 +2,14 @@
 <deck>
     <card blueprintId="200_71" horizontal="false" title="4-LOM With Concussion Rifle"/>
     <card blueprintId="222_2" horizontal="false" title="Ap'lek"/>
-    <card blueprintId="200_74" horizontal="false" title="Arica"/>
+    <card blueprintId="601_180" horizontal="false" title="Arica"/>
     <card blueprintId="212_3" horizontal="false" title="Aurra Sing With Blaster Rifle"/>
     <card blueprintId="200_76" horizontal="false" title="Count Dooku"/>
     <card blueprintId="200_76" horizontal="false" title="Count Dooku"/>
     <card blueprintId="14_77" horizontal="false" title="Darth Maul With Lightsaber"/>
     <card blueprintId="7_175" horizontal="false" title="Darth Vader, Dark Lord Of The Sith"/>
     <card blueprintId="7_175" horizontal="false" title="Darth Vader, Dark Lord Of The Sith"/>
-    <card blueprintId="201_24" horizontal="false" title="Djas Puhr"/>
+    <card blueprintId="201_24o" horizontal="false" title="Djas Puhr"/>
     <card blueprintId="10_37" horizontal="false" title="Dr. Evazan &amp; Ponda Baba"/>
     <card blueprintId="9_109" horizontal="false" title="Emperor Palpatine"/>
     <card blueprintId="9_109" horizontal="false" title="Emperor Palpatine"/>
@@ -17,16 +17,16 @@
     <card blueprintId="205_13" horizontal="false" title="Hondo Ohnaka"/>
     <card blueprintId="9_110" horizontal="false" title="Janus Greejatus"/>
     <card blueprintId="209_37" horizontal="false" title="Kylo Ren With Lightsaber"/>
-    <card blueprintId="208_34" horizontal="false" title="Lord Maul With Lightsaber"/>
-    <card blueprintId="208_34" horizontal="false" title="Lord Maul With Lightsaber"/>
+    <card blueprintId="208_34o" horizontal="false" title="Lord Maul With Lightsaber"/>
+    <card blueprintId="208_34o" horizontal="false" title="Lord Maul With Lightsaber"/>
     <card blueprintId="10_45" horizontal="false" title="Prince Xizor"/>
     <card blueprintId="200_92" horizontal="false" title="Ysanne Isard"/>
     <card blueprintId="217_14" horizontal="false" title="Blast Door Controls"/>
     <card blueprintId="7_229" horizontal="false" title="First Strike"/>
-    <card blueprintId="201_31" horizontal="false" title="Jabba's Haven"/>
+    <card blueprintId="201_31o" horizontal="false" title="Jabba's Haven"/>
     <card blueprintId="221_24" horizontal="false" title="Juri Juice"/>
     <card blueprintId="200_110" horizontal="false" title="Knowledge And Defense"/>
-    <card blueprintId="219_16" horizontal="false" title="No Escape"/>
+    <card blueprintId="219_16o" horizontal="false" title="No Escape"/>
     <card blueprintId="207_26" horizontal="false" title="Security Precautions"/>
     <card blueprintId="200_112" horizontal="false" title="Something Special Planned For Them"/>
     <card blueprintId="12_139" horizontal="false" title="The Phantom Menace"/>
@@ -40,7 +40,7 @@
     <card blueprintId="9_136" horizontal="false" title="Force Lightning"/>
     <card blueprintId="9_136" horizontal="false" title="Force Lightning"/>
     <card blueprintId="9_136" horizontal="false" title="Force Lightning"/>
-    <card blueprintId="200_120" horizontal="false" title="Force Push"/>
+    <card blueprintId="601_80" horizontal="false" title="Force Push"/>
     <card blueprintId="2_132" horizontal="false" title="Ghhhk"/>
     <card blueprintId="1_249" horizontal="false" title="Imperial Barrier"/>
     <card blueprintId="1_249" horizontal="false" title="Imperial Barrier"/>

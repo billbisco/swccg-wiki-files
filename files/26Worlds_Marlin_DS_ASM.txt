@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Coruscant (V) (PC Errata 2022 card) played: GEMP has no card with its text; 203_31 (Coruscant) stands in -->
+    <card blueprintId="211_26" horizontal="false" title="A Stunning Move"/>
     <card blueprintId="9_96" horizontal="false" title="We're In Attack Position Now"/>
     <card blueprintId="212_5" horizontal="false" title="Admiral Trench"/>
     <card blueprintId="212_3" horizontal="false" title="Aurra Sing With Blaster Rifle"/>
@@ -9,7 +11,7 @@
     <card blueprintId="213_3" horizontal="false" title="Darth Tyranus"/>
     <card blueprintId="213_3" horizontal="false" title="Darth Tyranus"/>
     <card blueprintId="216_6" horizontal="false" title="Darth Vader, Betrayer Of The Jedi"/>
-    <card blueprintId="200_79" horizontal="false" title="Dengar With Blaster Carbine"/>
+    <card blueprintId="601_6" horizontal="false" title="Dengar With Blaster Carbine"/>
     <card blueprintId="209_35" horizontal="false" title="Dr. Chelli Lona Aphra"/>
     <card blueprintId="10_37" horizontal="false" title="Dr. Evazan &amp; Ponda Baba"/>
     <card blueprintId="203_27" horizontal="false" title="General Grievous"/>
@@ -54,12 +56,11 @@
     <card blueprintId="211_20" horizontal="true" title="Invisible Hand: Bridge"/>
     <card blueprintId="211_21" horizontal="true" title="Invisible Hand: Docking Bay"/>
     <card blueprintId="227_3" horizontal="true" title="Invisible Hand: Observation Platform"/>
-    <card blueprintId="211_26" horizontal="false" title="A Stunning Move"/>
     <card blueprintId="211_23" horizontal="false" title="Invisible Hand"/>
     <card blueprintId="221_42" horizontal="false" title="Zuckuss And 4-LOM In Mist Hunter"/>
     <card blueprintId="211_25" horizontal="false" title="Dark Jedi Lightsaber"/>
     <card blueprintId="211_25" horizontal="false" title="Dark Jedi Lightsaber"/>
-    <card blueprintId="13_75" horizontal="true" title="Maul's Double-Bladed Lightsaber"/>
+    <card blueprintId="13_75" horizontal="false" title="Maul's Double-Bladed Lightsaber"/>
     <cardOutsideDeck blueprintId="223_7" horizontal="false" title="A Useless Gesture &amp; Death Star Sentry"/>
     <cardOutsideDeck blueprintId="13_52" horizontal="false" title="Allegations Of Corruption"/>
     <cardOutsideDeck blueprintId="13_54" horizontal="false" title="Battle Order"/>
@@ -75,7 +76,7 @@
     <cardOutsideDeck blueprintId="13_84" horizontal="false" title="Resistance"/>
     <cardOutsideDeck blueprintId="13_86" horizontal="false" title="Secret Plans"/>
     <cardOutsideDeck blueprintId="13_90" horizontal="false" title="There Is No Try"/>
-    <cardOutsideDeck blueprintId="200_99" horizontal="false" title="Vote Of No Confidence"/>
+    <cardOutsideDeck blueprintId="200_99o" horizontal="false" title="Vote Of No Confidence"/>
     <cardOutsideDeck blueprintId="223_26" horizontal="false" title="We'll Let Fate-a Decide, Huh?"/>
     <cardOutsideDeck blueprintId="13_95" horizontal="false" title="Weapon Of A Sith"/>
     <cardOutsideDeck blueprintId="13_98" horizontal="false" title="Wipe Them Out, All Of Them"/>

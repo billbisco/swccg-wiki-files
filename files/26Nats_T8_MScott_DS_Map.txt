@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="212_6" horizontal="false" title="Allegiant General Pryde"/>
+    <card blueprintId="212_6o" horizontal="false" title="Allegiant General Pryde"/>
     <card blueprintId="222_2" horizontal="false" title="Ap'lek"/>
     <card blueprintId="222_2" horizontal="false" title="Ap'lek"/>
     <card blueprintId="212_3" horizontal="false" title="Aurra Sing With Blaster Rifle"/>
@@ -12,30 +12,30 @@
     <card blueprintId="204_39" horizontal="false" title="FN-2003"/>
     <card blueprintId="204_39" horizontal="false" title="FN-2003"/>
     <card blueprintId="208_31" horizontal="false" title="FN-2199 (Nines)"/>
-    <card blueprintId="204_41" horizontal="false" title="General Hux"/>
+    <card blueprintId="204_41o" horizontal="false" title="General Hux"/>
     <card blueprintId="222_10" horizontal="false" title="Kylo, Master Of The Knights Of Ren"/>
     <card blueprintId="222_10" horizontal="false" title="Kylo, Master Of The Knights Of Ren"/>
     <card blueprintId="222_10" horizontal="false" title="Kylo, Master Of The Knights Of Ren"/>
-    <card blueprintId="208_33" horizontal="false" title="Lieutenant Dopheld Mitaka"/>
-    <card blueprintId="208_33" horizontal="false" title="Lieutenant Dopheld Mitaka"/>
+    <card blueprintId="208_33o" horizontal="false" title="Lieutenant Dopheld Mitaka"/>
+    <card blueprintId="208_33o" horizontal="false" title="Lieutenant Dopheld Mitaka"/>
     <card blueprintId="200_86" horizontal="false" title="Mara Jade With Lightsaber"/>
     <card blueprintId="12_114" horizontal="false" title="P-59"/>
     <card blueprintId="209_39" horizontal="false" title="Supreme Leader Snoke"/>
     <card blueprintId="225_35" horizontal="false" title="Vicrul"/>
-    <card blueprintId="204_47^" horizontal="false" title="Bow To The First Order"/>
+    <card blueprintId="204_47o" horizontal="false" title="Bow To The First Order"/>
     <card blueprintId="7_229" horizontal="false" title="First Strike"/>
     <card blueprintId="208_40" horizontal="false" title="I Will Finish What You Started"/>
     <card blueprintId="200_110" horizontal="false" title="Knowledge And Defense"/>
     <card blueprintId="225_24" horizontal="false" title="Navy Of The First Order"/>
-    <card blueprintId="214_12" horizontal="false" title="The First Order Was Just The Beginning"/>
-    <card blueprintId="218_7" horizontal="false" title="A Dark Time For The Rebellion &amp; Tarkin's Orders"/>
+    <card blueprintId="214_12o" horizontal="false" title="The First Order Was Just The Beginning"/>
+    <card blueprintId="218_7o" horizontal="false" title="A Dark Time For The Rebellion &amp; Tarkin's Orders"/>
     <card blueprintId="225_2" horizontal="false" title="Blast Points"/>
     <card blueprintId="200_116" horizontal="false" title="Close Call"/>
     <card blueprintId="200_116" horizontal="false" title="Close Call"/>
     <card blueprintId="201_35" horizontal="false" title="Cold Feet"/>
     <card blueprintId="221_13" horizontal="false" title="ComScan Detection"/>
-    <card blueprintId="200_120" horizontal="false" title="Force Push"/>
-    <card blueprintId="200_120" horizontal="false" title="Force Push"/>
+    <card blueprintId="601_80" horizontal="false" title="Force Push"/>
+    <card blueprintId="601_80" horizontal="false" title="Force Push"/>
     <card blueprintId="3_125" horizontal="false" title="Furry Fury"/>
     <card blueprintId="10_39" horizontal="false" title="Ghhhk &amp; Those Rebels Won't Escape Us"/>
     <card blueprintId="9_137" horizontal="false" title="Imperial Command"/>
@@ -58,7 +58,7 @@
     <card blueprintId="204_54" horizontal="true" title="Finalizer"/>
     <card blueprintId="204_55" horizontal="false" title="Kylo Ren's Command Shuttle"/>
     <card blueprintId="222_11" horizontal="false" title="Night Buzzard"/>
-    <card blueprintId="214_9" horizontal="false" title="Steadfast"/>
+    <card blueprintId="214_9o" horizontal="false" title="Steadfast"/>
     <card blueprintId="204_58" horizontal="false" title="Kylo Ren's Lightsaber"/>
     <cardOutsideDeck blueprintId="10_40" horizontal="false" title="Grand Admiral Thrawn"/>
     <cardOutsideDeck blueprintId="13_51" horizontal="false" title="A Useless Gesture"/>

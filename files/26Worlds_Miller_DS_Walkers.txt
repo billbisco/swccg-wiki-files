@@ -1,9 +1,11 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Echo Base Destroyed played: GEMP has no card with its text; 223_10 (Echo Base Destroyed) stands in -->
+    <card blueprintId="222_30" horizontal="false" title="The Shield Will Be Down In Moments"/>
     <card blueprintId="3_82" horizontal="false" title="Admiral Ozzel"/>
-    <card blueprintId="225_18" horizontal="false" title="DS-61-3"/>
     <card blueprintId="7_175" horizontal="false" title="Darth Vader, Dark Lord Of The Sith"/>
     <card blueprintId="207_20" horizontal="false" title="Director Orson Krennic"/>
+    <card blueprintId="225_18" horizontal="false" title="DS-61-3"/>
     <card blueprintId="202_10" horizontal="false" title="General Nevar"/>
     <card blueprintId="207_30" horizontal="false" title="Grand Admiral Thrawn"/>
     <card blueprintId="200_82" horizontal="false" title="Grand Moff Tarkin"/>
@@ -50,7 +52,6 @@
     <card blueprintId="104_4" horizontal="true" title="Hoth: Mountains (6th Marker)"/>
     <card blueprintId="217_12" horizontal="true" title="Hoth: North Ridge (4th Marker)"/>
     <card blueprintId="3_150" horizontal="true" title="Hoth: Wampa Cave (7th Marker)"/>
-    <card blueprintId="222_30" horizontal="false" title="The Shield Will Be Down in Moments"/>
     <card blueprintId="217_4" horizontal="false" title="Blizzard 1"/>
     <card blueprintId="200_139" horizontal="false" title="Blizzard 2"/>
     <card blueprintId="13_56" horizontal="false" title="Blizzard 4"/>
@@ -79,7 +80,7 @@
     <cardOutsideDeck blueprintId="13_84" horizontal="false" title="Resistance"/>
     <cardOutsideDeck blueprintId="13_86" horizontal="false" title="Secret Plans"/>
     <cardOutsideDeck blueprintId="13_90" horizontal="false" title="There Is No Try"/>
-    <cardOutsideDeck blueprintId="200_99" horizontal="false" title="Vote Of No Confidence"/>
+    <cardOutsideDeck blueprintId="200_99o" horizontal="false" title="Vote Of No Confidence"/>
     <cardOutsideDeck blueprintId="13_96" horizontal="false" title="We'll Let Fate-a Decide, Huh?"/>
     <cardOutsideDeck blueprintId="223_26" horizontal="false" title="We'll Let Fate-a Decide, Huh?"/>
     <cardOutsideDeck blueprintId="13_95" horizontal="false" title="Weapon Of A Sith"/>

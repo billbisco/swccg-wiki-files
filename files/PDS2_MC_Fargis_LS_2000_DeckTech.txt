@@ -1,10 +1,34 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="9_59" horizontal="false" title="Mon Calamari"/>
-    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
+    <!-- Luke Skywalker (Decipher Errata 1998) played: GEMP has no card with its text; 1_19o (Luke Skywalker) stands in -->
+    <!-- Defiance played: GEMP has no card with its text; 9_67 (Defiance) stands in -->
+    <card blueprintId="9_1" horizontal="false" title="Capital Support"/>
+    <card blueprintId="9_3" horizontal="false" title="Concentrate All Fire"/>
+    <card blueprintId="1_19o" horizontal="false" title="Luke Skywalker"/>
+    <card blueprintId="110_1" horizontal="false" title="Boushh"/>
+    <card blueprintId="7_48" horizontal="false" title="TK-422"/>
+    <card blueprintId="9_6" horizontal="false" title="Admiral Ackbar"/>
+    <card blueprintId="9_12o" horizontal="false" title="First Officer Thaneespi"/>
+    <card blueprintId="9_25" horizontal="false" title="Major Haash'n"/>
+    <card blueprintId="9_7" horizontal="false" title="Captain Verrack"/>
+    <card blueprintId="9_31" horizontal="false" title="Wedge Antilles, Red Squadron Leader"/>
+    <card blueprintId="3_5" horizontal="false" title="Derek 'Hobbie' Klivian"/>
+    <card blueprintId="9_19o" horizontal="false" title="Keir Santage"/>
+    <card blueprintId="9_29" horizontal="false" title="Ten Numb"/>
+    <card blueprintId="1_4" horizontal="false" title="BoShek"/>
     <card blueprintId="9_40" horizontal="false" title="Staging Areas"/>
     <card blueprintId="9_39" horizontal="false" title="Squadron Assignments"/>
     <card blueprintId="8_34" horizontal="false" title="Aim High"/>
+    <card blueprintId="9_36" horizontal="false" title="Launching The Assault"/>
+    <card blueprintId="7_76" horizontal="false" title="Slayn &amp; Korpil Facilities"/>
+    <card blueprintId="7_75" horizontal="false" title="S-foils"/>
+    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
+    <card blueprintId="7_104o" horizontal="false" title="Stay Sharp!"/>
+    <card blueprintId="7_104o" horizontal="false" title="Stay Sharp!"/>
+    <card blueprintId="7_98" horizontal="false" title="Power Pivot"/>
+    <card blueprintId="7_98" horizontal="false" title="Power Pivot"/>
+    <card blueprintId="7_100" horizontal="false" title="Rapid Fire"/>
+    <card blueprintId="9_59" horizontal="false" title="Mon Calamari"/>
     <card blueprintId="9_60" horizontal="false" title="Sullust"/>
     <card blueprintId="8_67" horizontal="false" title="Chandrila"/>
     <card blueprintId="1_126" horizontal="false" title="Kessel"/>
@@ -32,32 +56,10 @@
     <card blueprintId="106_7" horizontal="false" title="Red Squadron X-wing"/>
     <card blueprintId="106_7" horizontal="false" title="Red Squadron X-wing"/>
     <card blueprintId="106_7" horizontal="false" title="Red Squadron X-wing"/>
-    <card blueprintId="1_19" horizontal="false" title="Luke Skywalker"/>
-    <card blueprintId="110_1" horizontal="false" title="Boushh"/>
-    <card blueprintId="7_48" horizontal="false" title="TK-422"/>
-    <card blueprintId="9_6" horizontal="false" title="Admiral Ackbar"/>
-    <card blueprintId="9_12" horizontal="false" title="First Officer Thaneespi"/>
-    <card blueprintId="9_25" horizontal="false" title="Major Haash'n"/>
-    <card blueprintId="9_7" horizontal="false" title="Captain Verrack"/>
-    <card blueprintId="9_31" horizontal="false" title="Wedge Antilles, Red Squadron Leader"/>
-    <card blueprintId="3_5" horizontal="false" title="Derek 'Hobbie' Klivian"/>
-    <card blueprintId="9_19" horizontal="false" title="Keir Santage"/>
-    <card blueprintId="9_29" horizontal="false" title="Ten Numb"/>
-    <card blueprintId="1_4" horizontal="false" title="BoShek"/>
-    <card blueprintId="9_36" horizontal="false" title="Launching The Assault"/>
-    <card blueprintId="7_76" horizontal="false" title="Slayn &amp; Korpil Facilities"/>
-    <card blueprintId="7_75" horizontal="false" title="S-foils"/>
-    <card blueprintId="7_104" horizontal="false" title="Stay Sharp!"/>
-    <card blueprintId="7_104" horizontal="false" title="Stay Sharp!"/>
-    <card blueprintId="7_98" horizontal="false" title="Power Pivot"/>
-    <card blueprintId="7_98" horizontal="false" title="Power Pivot"/>
-    <card blueprintId="7_100" horizontal="false" title="Rapid Fire"/>
-    <card blueprintId="9_1" horizontal="false" title="Capital Support"/>
-    <card blueprintId="9_3" horizontal="false" title="Concentrate All Fire"/>
     <card blueprintId="9_89" horizontal="false" title="Heavy Turbolaser Battery"/>
     <card blueprintId="9_89" horizontal="false" title="Heavy Turbolaser Battery"/>
     <card blueprintId="7_162" horizontal="false" title="X-wing Laser Cannon"/>
     <card blueprintId="7_162" horizontal="false" title="X-wing Laser Cannon"/>
-    <card blueprintId="7_159" horizontal="false" title="Intruder Missile"/>
-    <card blueprintId="7_159" horizontal="false" title="Intruder Missile"/>
+    <card blueprintId="7_159o" horizontal="false" title="Intruder Missile"/>
+    <card blueprintId="7_159o" horizontal="false" title="Intruder Missile"/>
 </deck>

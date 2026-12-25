@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Jabiim: Path Operations Center played: GEMP has no card with its text; 226_15 (Jabiim: Path Operations Center) stands in -->
+    <card blueprintId="226_28" horizontal="false" title="The Hidden Path"/>
     <card blueprintId="301_1" horizontal="false" title="Ahsoka Tano With Lightsabers"/>
     <card blueprintId="207_1" horizontal="false" title="Baze Malbus With Cannon"/>
     <card blueprintId="215_4" horizontal="false" title="Cal Kestis"/>
@@ -53,14 +55,12 @@
     <card blueprintId="226_22" horizontal="true" title="Mapuzo: Safehouse"/>
     <card blueprintId="226_23" horizontal="true" title="Mapuzo: Underground Corridor"/>
     <card blueprintId="211_32" horizontal="false" title="Yavin 4"/>
-    <card blueprintId="226_28" horizontal="false" title="The Hidden Path"/>
     <card blueprintId="111_2" horizontal="false" title="Artoo-Detoo In Red 5"/>
     <card blueprintId="220_7" horizontal="false" title="Millennium Falcon"/>
     <card blueprintId="10_17" horizontal="false" title="Outrider"/>
     <card blueprintId="211_33" horizontal="false" title="Jedi Lightsaber"/>
     <card blueprintId="211_33" horizontal="false" title="Jedi Lightsaber"/>
     <card blueprintId="211_33" horizontal="false" title="Jedi Lightsaber"/>
-    <cardOutsideDeck blueprintId="200_16" horizontal="false" title="The Mythrol"/>
     <cardOutsideDeck blueprintId="223_30" horizontal="false" title="A Close Race"/>
     <cardOutsideDeck blueprintId="13_3" horizontal="false" title="A Tragedy Has Occurred"/>
     <cardOutsideDeck blueprintId="13_4" horizontal="false" title="Aim High"/>
@@ -76,7 +76,7 @@
     <cardOutsideDeck blueprintId="13_37" horizontal="false" title="Ounee Ta"/>
     <cardOutsideDeck blueprintId="203_13" horizontal="false" title="Planetary Defenses"/>
     <cardOutsideDeck blueprintId="200_28" horizontal="false" title="Simple Tricks And Nonsense"/>
-    <cardOutsideDeck blueprintId="200_29" horizontal="false" title="The Republic No Longer Functions"/>
+    <cardOutsideDeck blueprintId="200_29o" horizontal="false" title="The Republic No Longer Functions"/>
     <cardOutsideDeck blueprintId="209_15" horizontal="false" title="There Is Another"/>
     <cardOutsideDeck blueprintId="220_10" horizontal="false" title="Thrown Back"/>
     <cardOutsideDeck blueprintId="13_44" horizontal="false" title="Ultimatum"/>
@@ -84,4 +84,5 @@
     <cardOutsideDeck blueprintId="223_49" horizontal="false" title="Yavin Sentry &amp; Goldenrod"/>
     <cardOutsideDeck blueprintId="200_32" horizontal="false" title="Your Insight Serves You Well"/>
     <cardOutsideDeck blueprintId="301_5" horizontal="false" title="Your Ship?"/>
+    <cardOutsideDeck blueprintId="200_16" horizontal="false" title="The Mythrol"/>
 </deck>

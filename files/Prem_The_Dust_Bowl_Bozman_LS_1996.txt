@@ -1,46 +1,69 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="1_127" horizontal="false" title="Tatooine"/>
-    <card blueprintId="1_127" horizontal="false" title="Tatooine"/>
+    <!-- LIN-V8K (Elleyein-Veeatekay) played: GEMP has no card with its text; 1_18o (LIN-V8K (Elleyein-Veeatekay)) stands in -->
+    <!-- R4-E1 (Arfour-Eeone) played: GEMP has no card with its text; 1_25 (R4-E1 (Arfour-Eeone)) stands in -->
+    <!-- Millennium Falcon played: GEMP has no card with its text; 1_143 (Millennium Falcon) stands in -->
+    <!-- Luke's X-34 Landspeeder played: GEMP has no card with its text; 1_149 (Luke's X-34 Landspeeder) stands in -->
+    <!-- SoroSuub V-35 Landspeeder played: GEMP has no card with its text; 1_151 (SoroSuub V-35 Landspeeder) stands in -->
+    <card blueprintId="101_2" horizontal="false" title="Luke"/>
+    <card blueprintId="1_1" horizontal="false" title="2X-3KPR (Tooex)"/>
+    <card blueprintId="1_22o" horizontal="false" title="Owen Lars"/>
+    <card blueprintId="1_2" horizontal="false" title="Beru Lars"/>
+    <card blueprintId="1_4o" horizontal="false" title="BoShek"/>
+    <card blueprintId="1_9" horizontal="false" title="Figrin D'an"/>
+    <card blueprintId="1_14" horizontal="false" title="Kabe"/>
+    <card blueprintId="1_33o" horizontal="false" title="Wioslea"/>
+    <card blueprintId="1_12" horizontal="false" title="Jawa"/>
+    <card blueprintId="1_12" horizontal="false" title="Jawa"/>
+    <card blueprintId="1_12" horizontal="false" title="Jawa"/>
+    <card blueprintId="1_18o" horizontal="false" title="LIN-V8K (Elleyein-Veeatekay)"/>
+    <card blueprintId="1_25" horizontal="false" title="R4-E1 (Arfour-Eeone)"/>
+    <card blueprintId="1_25" horizontal="false" title="R4-E1 (Arfour-Eeone)"/>
+    <card blueprintId="1_25" horizontal="false" title="R4-E1 (Arfour-Eeone)"/>
+    <card blueprintId="1_30" horizontal="false" title="Shistavanen Wolfman"/>
+    <card blueprintId="1_30" horizontal="false" title="Shistavanen Wolfman"/>
+    <card blueprintId="1_30" horizontal="false" title="Shistavanen Wolfman"/>
+    <card blueprintId="1_31" horizontal="false" title="Talz"/>
+    <card blueprintId="1_31" horizontal="false" title="Talz"/>
+    <card blueprintId="1_31" horizontal="false" title="Talz"/>
+    <card blueprintId="1_6" horizontal="false" title="CZ-3 (Seezee-Three)"/>
+    <card blueprintId="1_6" horizontal="false" title="CZ-3 (Seezee-Three)"/>
+    <card blueprintId="1_5" horizontal="false" title="C-3PO (See-Threepio)"/>
+    <card blueprintId="1_21o" horizontal="false" title="Obi-Wan Kenobi"/>
+    <card blueprintId="1_32o" horizontal="false" title="WED-9-M1 'Bantha' Droid"/>
+    <card blueprintId="1_20" horizontal="false" title="Momaw Nadon"/>
     <card blueprintId="1_34" horizontal="false" title="Caller"/>
     <card blueprintId="1_38" horizontal="false" title="Restraining Bolt"/>
     <card blueprintId="1_38" horizontal="false" title="Restraining Bolt"/>
-    <card blueprintId="1_37" horizontal="false" title="Hydroponics Station"/>
+    <card blueprintId="1_37o" horizontal="false" title="Hydroponics Station"/>
     <card blueprintId="1_41" horizontal="false" title="Vaporator"/>
     <card blueprintId="1_40" horizontal="false" title="Tatooine Utility Belt"/>
     <card blueprintId="1_40" horizontal="false" title="Tatooine Utility Belt"/>
     <card blueprintId="1_40" horizontal="false" title="Tatooine Utility Belt"/>
-    <card blueprintId="1_35" horizontal="false" title="Electrobinoculars"/>
-    <card blueprintId="1_162" horizontal="false" title="Timer Mine"/>
-    <card blueprintId="1_162" horizontal="false" title="Timer Mine"/>
-    <card blueprintId="1_162" horizontal="false" title="Timer Mine"/>
-    <card blueprintId="1_157" horizontal="false" title="Obi-Wan's Lightsaber"/>
-    <card blueprintId="1_154" horizontal="false" title="Han's Heavy Blaster Pistol"/>
-    <card blueprintId="101_2" horizontal="false" title="Luke"/>
-    <card blueprintId="1_1" horizontal="false" title="2X-3KPR (Tooex)"/>
-    <card blueprintId="1_22" horizontal="false" title="Owen Lars"/>
-    <card blueprintId="1_2" horizontal="false" title="Beru Lars"/>
-    <card blueprintId="1_4" horizontal="false" title="BoShek"/>
-    <card blueprintId="1_9" horizontal="false" title="Figrin D'an"/>
-    <card blueprintId="1_14" horizontal="false" title="Kabe"/>
-    <card blueprintId="1_33" horizontal="false" title="Wioslea"/>
-    <card blueprintId="1_12" horizontal="false" title="Jawa"/>
-    <card blueprintId="1_12" horizontal="false" title="Jawa"/>
-    <card blueprintId="1_12" horizontal="false" title="Jawa"/>
-    <card blueprintId="1_18" horizontal="false" title="LIN-V8K (Elleyein-Veeatekay)"/>
-    <card blueprintId="1_25" horizontal="false" title="R4-E1 (Arfour-Eeone)"/>
-    <card blueprintId="1_25" horizontal="false" title="R4-E1 (Arfour-Eeone)"/>
-    <card blueprintId="1_25" horizontal="false" title="R4-E1 (Arfour-Eeone)"/>
-    <card blueprintId="1_30" horizontal="false" title="Shistavanen Wolfman"/>
-    <card blueprintId="1_30" horizontal="false" title="Shistavanen Wolfman"/>
-    <card blueprintId="1_30" horizontal="false" title="Shistavanen Wolfman"/>
-    <card blueprintId="1_31" horizontal="false" title="Talz"/>
-    <card blueprintId="1_31" horizontal="false" title="Talz"/>
-    <card blueprintId="1_31" horizontal="false" title="Talz"/>
-    <card blueprintId="1_6" horizontal="false" title="CZ-3 (Seezee-Three)"/>
-    <card blueprintId="1_6" horizontal="false" title="CZ-3 (Seezee-Three)"/>
-    <card blueprintId="1_151" horizontal="false" title="SoroSuub V-35 Landspeeder"/>
-    <card blueprintId="1_151" horizontal="false" title="SoroSuub V-35 Landspeeder"/>
-    <card blueprintId="1_151" horizontal="false" title="SoroSuub V-35 Landspeeder"/>
+    <card blueprintId="1_35o" horizontal="false" title="Electrobinoculars"/>
+    <card blueprintId="1_127" horizontal="false" title="Tatooine"/>
+    <card blueprintId="1_127" horizontal="false" title="Tatooine"/>
+    <card blueprintId="1_128" horizontal="true" title="Tatooine: Cantina"/>
+    <card blueprintId="1_134" horizontal="true" title="Tatooine: Obi-Wan's Hut"/>
+    <card blueprintId="1_133" horizontal="true" title="Tatooine: Mos Eisley"/>
+    <card blueprintId="1_129" horizontal="true" title="Tatooine: Docking Bay 94"/>
+    <card blueprintId="1_129" horizontal="true" title="Tatooine: Docking Bay 94"/>
+    <card blueprintId="1_130" horizontal="true" title="Tatooine: Dune Sea"/>
+    <card blueprintId="1_131" horizontal="true" title="Tatooine: Jawa Camp"/>
+    <card blueprintId="1_132o" horizontal="false" title="Tatooine: Lars' Moisture Farm"/>
+    <card blueprintId="1_140" horizontal="false" title="Corellian Corvette"/>
+    <card blueprintId="1_140" horizontal="false" title="Corellian Corvette"/>
+    <card blueprintId="1_140" horizontal="false" title="Corellian Corvette"/>
+    <card blueprintId="1_140" horizontal="false" title="Corellian Corvette"/>
+    <card blueprintId="1_140" horizontal="false" title="Corellian Corvette"/>
     <card blueprintId="1_143" horizontal="false" title="Millennium Falcon"/>
+    <card blueprintId="1_149" horizontal="false" title="Luke's X-34 Landspeeder"/>
+    <card blueprintId="1_151" horizontal="false" title="SoroSuub V-35 Landspeeder"/>
+    <card blueprintId="1_151" horizontal="false" title="SoroSuub V-35 Landspeeder"/>
+    <card blueprintId="1_151" horizontal="false" title="SoroSuub V-35 Landspeeder"/>
+    <card blueprintId="1_162" horizontal="false" title="Timer Mine"/>
+    <card blueprintId="1_162" horizontal="false" title="Timer Mine"/>
+    <card blueprintId="1_162" horizontal="false" title="Timer Mine"/>
+    <card blueprintId="1_157o" horizontal="false" title="Obi-Wan's Lightsaber"/>
+    <card blueprintId="1_154o" horizontal="false" title="Han's Heavy Blaster Pistol"/>
 </deck>

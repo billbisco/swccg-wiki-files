@@ -1,12 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Nar Shaddaa Wind Chimes played: GEMP has no card with its text; 6_72 (Nar Shaddaa Wind Chimes) stands in -->
     <card blueprintId="110_4" horizontal="false" title="You Can Either Profit By This..."/>
-    <card blueprintId="7_131" horizontal="true" title="Tatooine: Jabba's Palace"/>
-    <card blueprintId="6_81" horizontal="true" title="Jabba's Palace: Audience Chamber"/>
-    <card blueprintId="1_128" horizontal="true" title="Tatooine: Cantina"/>
-    <card blueprintId="1_128" horizontal="true" title="Tatooine: Cantina"/>
-    <card blueprintId="1_133" horizontal="true" title="Tatooine: Mos Eisley"/>
-    <card blueprintId="1_133" horizontal="true" title="Tatooine: Mos Eisley"/>
     <card blueprintId="1_11" horizontal="false" title="Han Solo"/>
     <card blueprintId="108_1" horizontal="false" title="Han With Heavy Blaster Pistol"/>
     <card blueprintId="108_1" horizontal="false" title="Han With Heavy Blaster Pistol"/>
@@ -19,15 +14,18 @@
     <card blueprintId="110_2" horizontal="false" title="Master Luke"/>
     <card blueprintId="110_2" horizontal="false" title="Master Luke"/>
     <card blueprintId="110_2" horizontal="false" title="Master Luke"/>
-    <card blueprintId="7_4" horizontal="false" title="Ben Kenobi"/>
-    <card blueprintId="7_4" horizontal="false" title="Ben Kenobi"/>
-    <card blueprintId="7_4" horizontal="false" title="Ben Kenobi"/>
-    <card blueprintId="7_4" horizontal="false" title="Ben Kenobi"/>
-    <card blueprintId="7_4" horizontal="false" title="Ben Kenobi"/>
+    <card blueprintId="7_4o" horizontal="false" title="Ben Kenobi"/>
+    <card blueprintId="7_4o" horizontal="false" title="Ben Kenobi"/>
+    <card blueprintId="7_4o" horizontal="false" title="Ben Kenobi"/>
+    <card blueprintId="7_4o" horizontal="false" title="Ben Kenobi"/>
+    <card blueprintId="7_4o" horizontal="false" title="Ben Kenobi"/>
     <card blueprintId="6_8" horizontal="false" title="B'omarr Monk"/>
     <card blueprintId="6_8" horizontal="false" title="B'omarr Monk"/>
     <card blueprintId="6_8" horizontal="false" title="B'omarr Monk"/>
     <card blueprintId="6_44" horizontal="false" title="Tessek"/>
+    <card blueprintId="7_62" horizontal="false" title="Goo Nee Tay"/>
+    <card blueprintId="4_30" horizontal="false" title="Order To Engage"/>
+    <card blueprintId="4_43" horizontal="false" title="Yoda's Gimer Stick"/>
     <card blueprintId="2_57" horizontal="false" title="Sorry About The Mess"/>
     <card blueprintId="2_57" horizontal="false" title="Sorry About The Mess"/>
     <card blueprintId="2_57" horizontal="false" title="Sorry About The Mess"/>
@@ -51,9 +49,12 @@
     <card blueprintId="1_82" horizontal="false" title="Gift Of The Mentor"/>
     <card blueprintId="6_77" horizontal="false" title="The Signal"/>
     <card blueprintId="6_77" horizontal="false" title="The Signal"/>
-    <card blueprintId="7_62" horizontal="false" title="Goo Nee Tay"/>
-    <card blueprintId="4_30" horizontal="false" title="Order To Engage"/>
-    <card blueprintId="4_43" horizontal="false" title="Yoda's Gimer Stick"/>
+    <card blueprintId="7_131" horizontal="true" title="Tatooine: Jabba's Palace"/>
+    <card blueprintId="6_81" horizontal="true" title="Jabba's Palace: Audience Chamber"/>
+    <card blueprintId="1_128" horizontal="true" title="Tatooine: Cantina"/>
+    <card blueprintId="1_128" horizontal="true" title="Tatooine: Cantina"/>
+    <card blueprintId="1_133" horizontal="true" title="Tatooine: Mos Eisley"/>
+    <card blueprintId="1_133" horizontal="true" title="Tatooine: Mos Eisley"/>
     <card blueprintId="3_71" horizontal="false" title="Anakin's Lightsaber"/>
     <card blueprintId="3_71" horizontal="false" title="Anakin's Lightsaber"/>
     <card blueprintId="3_71" horizontal="false" title="Anakin's Lightsaber"/>

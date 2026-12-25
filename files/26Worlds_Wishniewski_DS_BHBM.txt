@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <card blueprintId="9_151" horizontal="false" title="Bring Him Before Me"/>
     <card blueprintId="208_30" horizontal="false" title="Darth Vader, Emperor's Enforcer"/>
     <card blueprintId="208_30" horizontal="false" title="Darth Vader, Emperor's Enforcer"/>
     <card blueprintId="208_30" horizontal="false" title="Darth Vader, Emperor's Enforcer"/>
@@ -56,11 +57,9 @@
     <card blueprintId="200_126" horizontal="true" title="Cloud City: Security Tower"/>
     <card blueprintId="7_273" horizontal="true" title="Cloud City: Upper Walkway"/>
     <card blueprintId="9_147" horizontal="true" title="Death Star II: Throne Room"/>
-    <card blueprintId="9_151" horizontal="false" title="Bring Him Before Me"/>
     <card blueprintId="214_5" horizontal="false" title="Intimidator &amp; Persecutor"/>
     <card blueprintId="214_5" horizontal="false" title="Intimidator &amp; Persecutor"/>
     <card blueprintId="1_324" horizontal="false" title="Vader's Lightsaber"/>
-    <cardOutsideDeck blueprintId="205_14" horizontal="false" title="Luke Skywalker, The Emperor's Prize"/>
     <cardOutsideDeck blueprintId="13_51" horizontal="false" title="A Useless Gesture"/>
     <cardOutsideDeck blueprintId="223_7" horizontal="false" title="A Useless Gesture &amp; Death Star Sentry"/>
     <cardOutsideDeck blueprintId="13_52" horizontal="false" title="Allegations Of Corruption"/>
@@ -80,7 +79,7 @@
     <cardOutsideDeck blueprintId="13_84" horizontal="false" title="Resistance"/>
     <cardOutsideDeck blueprintId="13_86" horizontal="false" title="Secret Plans"/>
     <cardOutsideDeck blueprintId="13_90" horizontal="false" title="There Is No Try"/>
-    <cardOutsideDeck blueprintId="200_99" horizontal="false" title="Vote Of No Confidence"/>
+    <cardOutsideDeck blueprintId="200_99o" horizontal="false" title="Vote Of No Confidence"/>
     <cardOutsideDeck blueprintId="13_96" horizontal="false" title="We'll Let Fate-a Decide, Huh?"/>
     <cardOutsideDeck blueprintId="223_26" horizontal="false" title="We'll Let Fate-a Decide, Huh?"/>
     <cardOutsideDeck blueprintId="13_95" horizontal="false" title="Weapon Of A Sith"/>
@@ -89,4 +88,5 @@
     <cardOutsideDeck blueprintId="200_100" horizontal="false" title="You Cannot Hide Forever"/>
     <cardOutsideDeck blueprintId="13_100" horizontal="false" title="You've Never Won A Race?"/>
     <cardOutsideDeck blueprintId="223_29" horizontal="false" title="You've Never Won A Race?"/>
+    <cardOutsideDeck blueprintId="205_14" horizontal="false" title="Luke Skywalker, The Emperor's Prize"/>
 </deck>

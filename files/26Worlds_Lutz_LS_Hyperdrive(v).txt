@@ -1,16 +1,17 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <card blueprintId="210_25" horizontal="false" title="The Hyperdrive Generator's Gone"/>
     <card blueprintId="301_1" horizontal="false" title="Ahsoka Tano With Lightsabers"/>
     <card blueprintId="221_46" horizontal="false" title="Anakin Skywalker, Junkyard Slave"/>
     <card blueprintId="221_46" horizontal="false" title="Anakin Skywalker, Junkyard Slave"/>
     <card blueprintId="14_3" horizontal="false" title="Artoo, Brave Little Droid"/>
-    <card blueprintId="200_3^" horizontal="false" title="Captain Rex, 501st Legion"/>
+    <card blueprintId="200_3" horizontal="false" title="Captain Rex, 501st Legion"/>
     <card blueprintId="226_18" horizontal="false" title="Kelleran Beq"/>
     <card blueprintId="201_2" horizontal="false" title="Mace Windu"/>
     <card blueprintId="200_23" horizontal="false" title="Obi-Wan Kenobi, Padawan Learner"/>
     <card blueprintId="200_23" horizontal="false" title="Obi-Wan Kenobi, Padawan Learner"/>
     <card blueprintId="11_8" horizontal="false" title="Padme Naberrie"/>
-    <card blueprintId="210_23^" horizontal="false" title="Plo Koon"/>
+    <card blueprintId="210_23" horizontal="false" title="Plo Koon"/>
     <card blueprintId="227_22" horizontal="false" title="Qui-Gon Jinn"/>
     <card blueprintId="227_22" horizontal="false" title="Qui-Gon Jinn"/>
     <card blueprintId="204_11" horizontal="false" title="Solo"/>
@@ -53,14 +54,12 @@
     <card blueprintId="11_44" horizontal="true" title="Tatooine: Podrace Arena"/>
     <card blueprintId="217_47" horizontal="true" title="Tatooine: Skywalker Hut"/>
     <card blueprintId="12_87" horizontal="true" title="Tatooine: Watto's Junkyard"/>
-    <card blueprintId="210_25" horizontal="false" title="The Hyperdrive Generator's Gone"/>
     <card blueprintId="11_47" horizontal="false" title="Anakin's Podracer"/>
     <card blueprintId="205_9" horizontal="false" title="Ric In Queen's Royal Starship"/>
     <card blueprintId="205_9" horizontal="false" title="Ric In Queen's Royal Starship"/>
     <card blueprintId="211_33" horizontal="false" title="Jedi Lightsaber"/>
     <card blueprintId="211_33" horizontal="false" title="Jedi Lightsaber"/>
     <card blueprintId="221_69" horizontal="false" title="Qui-Gon Jinn's Lightsaber"/>
-    <cardOutsideDeck blueprintId="200_16" horizontal="false" title="The Mythrol"/>
     <cardOutsideDeck blueprintId="223_30" horizontal="false" title="A Close Race"/>
     <cardOutsideDeck blueprintId="13_3" horizontal="false" title="A Tragedy Has Occurred"/>
     <cardOutsideDeck blueprintId="13_4" horizontal="false" title="Aim High"/>
@@ -74,12 +73,13 @@
     <cardOutsideDeck blueprintId="13_37" horizontal="false" title="Ounee Ta"/>
     <cardOutsideDeck blueprintId="203_13" horizontal="false" title="Planetary Defenses"/>
     <cardOutsideDeck blueprintId="200_28" horizontal="false" title="Simple Tricks And Nonsense"/>
-    <cardOutsideDeck blueprintId="200_29" horizontal="false" title="The Republic No Longer Functions"/>
-    <cardOutsideDeck blueprintId="209_15" horizontal="false" title="There Is Another"/>
+    <cardOutsideDeck blueprintId="200_29o" horizontal="false" title="The Republic No Longer Functions"/>
+    <cardOutsideDeck blueprintId="209_15o" horizontal="false" title="There Is Another"/>
     <cardOutsideDeck blueprintId="220_10" horizontal="false" title="Thrown Back"/>
     <cardOutsideDeck blueprintId="13_44" horizontal="false" title="Ultimatum"/>
     <cardOutsideDeck blueprintId="13_47" horizontal="false" title="Wise Advice"/>
     <cardOutsideDeck blueprintId="223_49" horizontal="false" title="Yavin Sentry &amp; Goldenrod"/>
     <cardOutsideDeck blueprintId="200_32" horizontal="false" title="Your Insight Serves You Well"/>
     <cardOutsideDeck blueprintId="301_5" horizontal="false" title="Your Ship?"/>
+    <cardOutsideDeck blueprintId="200_16" horizontal="false" title="The Mythrol"/>
 </deck>

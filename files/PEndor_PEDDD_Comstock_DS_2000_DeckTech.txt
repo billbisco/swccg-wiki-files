@@ -1,16 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="5_165" horizontal="false" title="Bespin: Cloud City"/>
-    <card blueprintId="5_166" horizontal="true" title="Cloud City: Carbonite Chamber"/>
-    <card blueprintId="5_166" horizontal="true" title="Cloud City: Carbonite Chamber"/>
-    <card blueprintId="5_167" horizontal="true" title="Cloud City: Chasm Walkway"/>
-    <card blueprintId="5_167" horizontal="true" title="Cloud City: Chasm Walkway"/>
-    <card blueprintId="5_173" horizontal="true" title="Cloud City: Upper Plaza Corridor"/>
-    <card blueprintId="5_171" horizontal="true" title="Cloud City: Lower Corridor"/>
-    <card blueprintId="5_172" horizontal="true" title="Cloud City: Security Tower"/>
-    <card blueprintId="5_169" horizontal="true" title="Cloud City: East Platform (Docking Bay)"/>
-    <card blueprintId="5_170" horizontal="true" title="Cloud City: Incinerator"/>
-    <card blueprintId="5_168" horizontal="true" title="Cloud City: Dining Room"/>
+    <!-- Trooper Davin Felth played: GEMP has no card with its text; 2_106 (Trooper Davin Felth) stands in -->
+    <!-- Dengar (Decipher Errata 1998) played: GEMP has no card with its text; 4_100 (Dengar) stands in -->
+    <!-- Bossk (Decipher Errata 1998) played: GEMP has no card with its text; 4_92 (Bossk) stands in -->
+    <!-- Trooper Jerrol Blendin played: GEMP has no card with its text; 5_103 (Trooper Jerrol Blendin) stands in -->
     <card blueprintId="2_106" horizontal="false" title="Trooper Davin Felth"/>
     <card blueprintId="4_100" horizontal="false" title="Dengar"/>
     <card blueprintId="5_99" horizontal="false" title="Lando Calrissian"/>
@@ -24,28 +17,13 @@
     <card blueprintId="1_184" horizontal="false" title="Labria"/>
     <card blueprintId="1_164" horizontal="false" title="Admiral Motti"/>
     <card blueprintId="6_94" horizontal="false" title="Aqualish"/>
-    <card blueprintId="1_195" horizontal="false" title="Tonnika Sisters"/>
+    <card blueprintId="1_195o" horizontal="false" title="Tonnika Sisters"/>
     <card blueprintId="3_82" horizontal="false" title="Admiral Ozzel"/>
     <card blueprintId="5_103" horizontal="false" title="Trooper Jerrol Blendin"/>
     <card blueprintId="1_183" horizontal="false" title="Kitik Keed'kak"/>
     <card blueprintId="3_85" horizontal="false" title="Captain Piett"/>
     <card blueprintId="1_179" horizontal="false" title="Grand Moff Tarkin"/>
     <card blueprintId="1_174" horizontal="false" title="DS-61-3"/>
-    <card blueprintId="2_155" horizontal="false" title="Victory-Class Star Destroyer"/>
-    <card blueprintId="2_155" horizontal="false" title="Victory-Class Star Destroyer"/>
-    <card blueprintId="1_302" horizontal="false" title="Imperial-Class Star Destroyer"/>
-    <card blueprintId="3_152" horizontal="false" title="Stalker"/>
-    <card blueprintId="5_178" horizontal="false" title="Cloud Car"/>
-    <card blueprintId="5_178" horizontal="false" title="Cloud Car"/>
-    <card blueprintId="5_178" horizontal="false" title="Cloud Car"/>
-    <card blueprintId="5_178" horizontal="false" title="Cloud Car"/>
-    <card blueprintId="5_178" horizontal="false" title="Cloud Car"/>
-    <card blueprintId="106_15" horizontal="false" title="Obsidian Squadron TIE"/>
-    <card blueprintId="106_15" horizontal="false" title="Obsidian Squadron TIE"/>
-    <card blueprintId="106_15" horizontal="false" title="Obsidian Squadron TIE"/>
-    <card blueprintId="5_176" horizontal="false" title="Obsidian 8"/>
-    <card blueprintId="1_314" horizontal="false" title="Dark Jedi Lightsaber"/>
-    <card blueprintId="6_179" horizontal="false" title="Thermal Detonator"/>
     <card blueprintId="5_115" horizontal="false" title="Dark Deal"/>
     <card blueprintId="5_115" horizontal="false" title="Dark Deal"/>
     <card blueprintId="5_115" horizontal="false" title="Dark Deal"/>
@@ -59,4 +37,30 @@
     <card blueprintId="2_129" horizontal="false" title="Undercover"/>
     <card blueprintId="6_155" horizontal="false" title="Hutt Smooch"/>
     <card blueprintId="3_125" horizontal="false" title="Furry Fury"/>
+    <card blueprintId="5_165" horizontal="false" title="Bespin: Cloud City"/>
+    <card blueprintId="5_166" horizontal="true" title="Cloud City: Carbonite Chamber"/>
+    <card blueprintId="5_166" horizontal="true" title="Cloud City: Carbonite Chamber"/>
+    <card blueprintId="5_167o" horizontal="false" title="Cloud City: Chasm Walkway"/>
+    <card blueprintId="5_167o" horizontal="false" title="Cloud City: Chasm Walkway"/>
+    <card blueprintId="5_173" horizontal="true" title="Cloud City: Upper Plaza Corridor"/>
+    <card blueprintId="5_171" horizontal="true" title="Cloud City: Lower Corridor"/>
+    <card blueprintId="5_172" horizontal="true" title="Cloud City: Security Tower"/>
+    <card blueprintId="5_169" horizontal="true" title="Cloud City: East Platform (Docking Bay)"/>
+    <card blueprintId="5_170" horizontal="true" title="Cloud City: Incinerator"/>
+    <card blueprintId="5_168" horizontal="true" title="Cloud City: Dining Room"/>
+    <card blueprintId="2_155" horizontal="false" title="Victory-Class Star Destroyer"/>
+    <card blueprintId="2_155" horizontal="false" title="Victory-Class Star Destroyer"/>
+    <card blueprintId="1_302" horizontal="false" title="Imperial-Class Star Destroyer"/>
+    <card blueprintId="3_152" horizontal="false" title="Stalker"/>
+    <card blueprintId="106_15" horizontal="false" title="Obsidian Squadron TIE"/>
+    <card blueprintId="106_15" horizontal="false" title="Obsidian Squadron TIE"/>
+    <card blueprintId="106_15" horizontal="false" title="Obsidian Squadron TIE"/>
+    <card blueprintId="5_176" horizontal="false" title="Obsidian 8"/>
+    <card blueprintId="5_178" horizontal="false" title="Cloud Car"/>
+    <card blueprintId="5_178" horizontal="false" title="Cloud Car"/>
+    <card blueprintId="5_178" horizontal="false" title="Cloud Car"/>
+    <card blueprintId="5_178" horizontal="false" title="Cloud Car"/>
+    <card blueprintId="5_178" horizontal="false" title="Cloud Car"/>
+    <card blueprintId="1_314" horizontal="false" title="Dark Jedi Lightsaber"/>
+    <card blueprintId="6_179" horizontal="false" title="Thermal Detonator"/>
 </deck>

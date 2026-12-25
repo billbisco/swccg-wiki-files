@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- Reegesk played: GEMP has no card with its text; 2_102 (Reegesk) stands in -->
+    <!-- Defel played: GEMP has no card with its text; 2_87 (Defel) stands in -->
+    <!-- Advosze played: GEMP has no card with its text; 2_82 (Advosze) stands in -->
+    <!-- General Veers played: GEMP has no card with its text; 3_87 (General Veers) stands in -->
+    <!-- R5-A2 (Arfive-Aytoo) played: GEMP has no card with its text; 2_101 (R5-A2 (Arfive-Aytoo)) stands in -->
+    <!-- Mynock (Dark) played: GEMP has no card with its text; 4_110 (Mynock) stands in -->
+    <!-- Fusion Generator Supply Tanks (Dark) played: GEMP has no card with its text; 1_203 (Fusion Generator Supply Tanks) stands in -->
+    <!-- Sniper played: GEMP has no card with its text; 2_139 (Sniper) stands in -->
+    <!-- Tallon Roll played: GEMP has no card with its text; 1_270 (Tallon Roll) stands in -->
+    <!-- Precise Attack played: GEMP has no card with its text; 1_265 (Precise Attack) stands in -->
+    <!-- Kessel (Dark) played: GEMP has no card with its text; 1_288 (Kessel) stands in -->
+    <card blueprintId="2_85o" horizontal="false" title="Danz Borin"/>
+    <card blueprintId="3_83" horizontal="false" title="AT-AT Driver"/>
+    <card blueprintId="1_180o" horizontal="false" title="Imperial Pilot"/>
+    <card blueprintId="2_102" horizontal="false" title="Reegesk"/>
+    <card blueprintId="3_84o" horizontal="false" title="Captain Lennox"/>
+    <card blueprintId="1_167o" horizontal="false" title="Commander Praji"/>
+    <card blueprintId="3_92" horizontal="false" title="Snowtrooper Officer"/>
+    <card blueprintId="3_92" horizontal="false" title="Snowtrooper Officer"/>
+    <card blueprintId="1_191" horizontal="false" title="Prophetess"/>
+    <card blueprintId="2_87" horizontal="false" title="Defel"/>
+    <card blueprintId="4_102o" horizontal="false" title="Imperial Helmsman"/>
+    <card blueprintId="1_181o" horizontal="false" title="Imperial Trooper Guard"/>
+    <card blueprintId="2_82" horizontal="false" title="Advosze"/>
+    <card blueprintId="4_105" horizontal="false" title="Lieutenant Venka"/>
+    <card blueprintId="3_87" horizontal="false" title="General Veers"/>
+    <card blueprintId="1_168o" horizontal="false" title="Darth Vader"/>
+    <card blueprintId="2_99o" horizontal="false" title="R2-Q2 (Artoo-Kyootoo)"/>
+    <card blueprintId="2_101" horizontal="false" title="R5-A2 (Arfive-Aytoo)"/>
+    <card blueprintId="4_110" horizontal="false" title="Mynock"/>
+    <card blueprintId="1_207" horizontal="false" title="Stormtrooper Utility Belt"/>
+    <card blueprintId="1_207" horizontal="false" title="Stormtrooper Utility Belt"/>
+    <card blueprintId="1_207" horizontal="false" title="Stormtrooper Utility Belt"/>
+    <card blueprintId="1_203" horizontal="false" title="Fusion Generator Supply Tanks"/>
+    <card blueprintId="2_122" horizontal="false" title="Krayt Dragon Bones"/>
+    <card blueprintId="1_221o" horizontal="false" title="Ket Maliss"/>
+    <card blueprintId="2_139" horizontal="false" title="Sniper"/>
+    <card blueprintId="4_138" horizontal="false" title="Close Call"/>
+    <card blueprintId="1_270" horizontal="false" title="Tallon Roll"/>
+    <card blueprintId="1_265" horizontal="false" title="Precise Attack"/>
+    <card blueprintId="4_154" horizontal="false" title="Anoat"/>
+    <card blueprintId="1_288" horizontal="false" title="Kessel"/>
+    <card blueprintId="2_146" horizontal="false" title="Kashyyyk"/>
+    <card blueprintId="3_143" horizontal="false" title="Hoth"/>
+    <card blueprintId="3_148" horizontal="true" title="Hoth: Ice Plains (5th Marker)"/>
+    <card blueprintId="3_149" horizontal="true" title="Hoth: North Ridge (4th Marker)"/>
+    <card blueprintId="3_144" horizontal="true" title="Hoth: Defensive Perimeter (3rd Marker)"/>
+    <card blueprintId="3_147" horizontal="true" title="Hoth: Echo Docking Bay"/>
+    <card blueprintId="1_297" horizontal="true" title="Yavin 4: Docking Bay"/>
+    <card blueprintId="1_298" horizontal="true" title="Yavin 4: Jungle"/>
+    <card blueprintId="2_155" horizontal="false" title="Victory-Class Star Destroyer"/>
+    <card blueprintId="2_155" horizontal="false" title="Victory-Class Star Destroyer"/>
+    <card blueprintId="1_302" horizontal="false" title="Imperial-Class Star Destroyer"/>
+    <card blueprintId="2_151o" horizontal="false" title="Black 4"/>
+    <card blueprintId="1_304" horizontal="false" title="TIE Fighter"/>
+    <card blueprintId="1_304" horizontal="false" title="TIE Fighter"/>
+    <card blueprintId="4_172o" horizontal="false" title="TIE Avenger"/>
+    <card blueprintId="4_170" horizontal="false" title="Mist Hunter"/>
+    <card blueprintId="3_155o" horizontal="false" title="Blizzard 2"/>
+    <card blueprintId="3_157o" horizontal="false" title="Blizzard Walker"/>
+    <card blueprintId="3_158o" horizontal="false" title="AT-AT Cannon"/>
+    <card blueprintId="3_158o" horizontal="false" title="AT-AT Cannon"/>
+    <card blueprintId="1_313o" horizontal="false" title="Boosted TIE Cannon"/>
+    <card blueprintId="2_158o" horizontal="false" title="Enhanced TIE Laser Cannon"/>
+    <card blueprintId="2_158o" horizontal="false" title="Enhanced TIE Laser Cannon"/>
+    <card blueprintId="1_312o" horizontal="false" title="Blaster Rifle"/>
+    <card blueprintId="1_312o" horizontal="false" title="Blaster Rifle"/>
+    <card blueprintId="1_317o" horizontal="false" title="Imperial Blaster"/>
+    <card blueprintId="1_324o" horizontal="false" title="Vader's Lightsaber"/>
+</deck>

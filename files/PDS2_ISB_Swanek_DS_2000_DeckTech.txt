@@ -1,17 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Darth Vader (Decipher Errata 1998) played: GEMP has no card with its text; 1_168 (Darth Vader) stands in -->
+    <!-- Blizzard 1 (Decipher Errata 1998) played: GEMP has no card with its text; 3_154 (Blizzard 1) stands in -->
     <card blueprintId="7_299" horizontal="false" title="ISB Operations"/>
-    <card blueprintId="7_277" horizontal="true" title="Coruscant: Imperial City"/>
-    <card blueprintId="1_297" horizontal="true" title="Yavin 4: Docking Bay"/>
-    <card blueprintId="3_143" horizontal="false" title="Hoth"/>
-    <card blueprintId="3_143" horizontal="false" title="Hoth"/>
-    <card blueprintId="3_145" horizontal="true" title="Hoth: Echo Command Center (War Room)"/>
-    <card blueprintId="3_146" horizontal="true" title="Hoth: Echo Corridor"/>
-    <card blueprintId="3_147" horizontal="true" title="Hoth: Echo Docking Bay"/>
-    <card blueprintId="3_144" horizontal="true" title="Hoth: Defensive Perimeter (3rd Marker)"/>
-    <card blueprintId="3_148" horizontal="true" title="Hoth: Ice Plains (5th Marker)"/>
-    <card blueprintId="2_146" horizontal="false" title="Kashyyyk"/>
-    <card blueprintId="8_157" horizontal="false" title="Endor"/>
     <card blueprintId="1_168" horizontal="false" title="Darth Vader"/>
     <card blueprintId="108_6" horizontal="false" title="Darth Vader With Lightsaber"/>
     <card blueprintId="1_179" horizontal="false" title="Grand Moff Tarkin"/>
@@ -32,19 +23,7 @@
     <card blueprintId="4_98" horizontal="false" title="Corporal Derdram"/>
     <card blueprintId="2_95" horizontal="false" title="Lt. Pol Treidum"/>
     <card blueprintId="2_97" horizontal="false" title="Mosep"/>
-    <card blueprintId="1_163" horizontal="false" title="5D6-RA-7 (Fivedesix)"/>
-    <card blueprintId="3_154" horizontal="false" title="Blizzard 1"/>
-    <card blueprintId="3_156" horizontal="false" title="Blizzard Scout 1"/>
-    <card blueprintId="8_174" horizontal="false" title="Tempest Scout 3"/>
-    <card blueprintId="8_175" horizontal="false" title="Tempest Scout 4"/>
-    <card blueprintId="8_177" horizontal="false" title="Tempest Scout 6"/>
-    <card blueprintId="4_167" horizontal="false" title="Executor"/>
-    <card blueprintId="1_301" horizontal="false" title="Devastator"/>
-    <card blueprintId="4_166" horizontal="false" title="Avenger"/>
-    <card blueprintId="9_174" horizontal="false" title="Thunderflare"/>
-    <card blueprintId="106_13" horizontal="false" title="Dreadnaught-Class Heavy Cruiser"/>
-    <card blueprintId="106_13" horizontal="false" title="Dreadnaught-Class Heavy Cruiser"/>
-    <card blueprintId="7_301" horizontal="false" title="Bossk In Hound's Tooth"/>
+    <card blueprintId="1_163o" horizontal="false" title="5D6-RA-7 (Fivedesix)"/>
     <card blueprintId="7_240" horizontal="false" title="Secret Plans"/>
     <card blueprintId="3_104" horizontal="false" title="Ice Storm"/>
     <card blueprintId="4_118" horizontal="false" title="Broken Concentration"/>
@@ -60,5 +39,28 @@
     <card blueprintId="1_234" horizontal="false" title="Alter"/>
     <card blueprintId="1_243" horizontal="false" title="Elis Helrot"/>
     <card blueprintId="6_158" horizontal="false" title="Torture"/>
+    <card blueprintId="7_277" horizontal="true" title="Coruscant: Imperial City"/>
+    <card blueprintId="1_297" horizontal="true" title="Yavin 4: Docking Bay"/>
+    <card blueprintId="3_143" horizontal="false" title="Hoth"/>
+    <card blueprintId="3_143" horizontal="false" title="Hoth"/>
+    <card blueprintId="3_145" horizontal="true" title="Hoth: Echo Command Center (War Room)"/>
+    <card blueprintId="3_146" horizontal="true" title="Hoth: Echo Corridor"/>
+    <card blueprintId="3_147" horizontal="true" title="Hoth: Echo Docking Bay"/>
+    <card blueprintId="3_144" horizontal="true" title="Hoth: Defensive Perimeter (3rd Marker)"/>
+    <card blueprintId="3_148" horizontal="true" title="Hoth: Ice Plains (5th Marker)"/>
+    <card blueprintId="2_146" horizontal="false" title="Kashyyyk"/>
+    <card blueprintId="8_157" horizontal="false" title="Endor"/>
+    <card blueprintId="4_167" horizontal="false" title="Executor"/>
+    <card blueprintId="1_301" horizontal="false" title="Devastator"/>
+    <card blueprintId="4_166" horizontal="false" title="Avenger"/>
+    <card blueprintId="59_174" horizontal="false" title="Thunderflare"/>
+    <card blueprintId="106_13" horizontal="false" title="Dreadnaught-Class Heavy Cruiser"/>
+    <card blueprintId="106_13" horizontal="false" title="Dreadnaught-Class Heavy Cruiser"/>
+    <card blueprintId="7_301" horizontal="false" title="Bossk In Hound's Tooth"/>
+    <card blueprintId="3_154" horizontal="false" title="Blizzard 1"/>
+    <card blueprintId="3_156" horizontal="false" title="Blizzard Scout 1"/>
+    <card blueprintId="8_174" horizontal="false" title="Tempest Scout 3"/>
+    <card blueprintId="8_175" horizontal="false" title="Tempest Scout 4"/>
+    <card blueprintId="8_177" horizontal="false" title="Tempest Scout 6"/>
     <card blueprintId="1_314" horizontal="false" title="Dark Jedi Lightsaber"/>
 </deck>

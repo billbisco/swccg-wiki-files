@@ -1,13 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="2_148" horizontal="false" title="Ralltiir"/>
-    <card blueprintId="7_289" horizontal="true" title="Spaceport Docking Bay"/>
-    <card blueprintId="7_292" horizontal="true" title="Swamp"/>
-    <card blueprintId="7_285" horizontal="true" title="Jungle"/>
-    <card blueprintId="7_284" horizontal="true" title="Forest"/>
-    <card blueprintId="9_145" horizontal="true" title="Death Star II: Docking Bay"/>
-    <card blueprintId="7_282" horizontal="true" title="Executor: Docking Bay"/>
-    <card blueprintId="2_146" horizontal="false" title="Kashyyyk"/>
+    <!-- Trooper Davin Felth played: GEMP has no card with its text; 2_106 (Trooper Davin Felth) stands in -->
+    <card blueprintId="7_300" horizontal="false" title="Ralltiir Operations"/>
+    <card blueprintId="9_96" horizontal="false" title="We're In Attack Position Now"/>
     <card blueprintId="9_109" horizontal="false" title="Emperor Palpatine"/>
     <card blueprintId="7_175" horizontal="false" title="Darth Vader, Dark Lord Of The Sith"/>
     <card blueprintId="7_175" horizontal="false" title="Darth Vader, Dark Lord Of The Sith"/>
@@ -28,24 +23,9 @@
     <card blueprintId="2_98" horizontal="false" title="Officer Evax"/>
     <card blueprintId="2_106" horizontal="false" title="Trooper Davin Felth"/>
     <card blueprintId="1_173" horizontal="false" title="DS-61-2"/>
-    <card blueprintId="7_301" horizontal="false" title="Bossk In Hound's Tooth"/>
-    <card blueprintId="109_8" horizontal="false" title="Boba Fett In Slave I"/>
-    <card blueprintId="110_12" horizontal="false" title="Zuckuss In Mist Hunter"/>
-    <card blueprintId="110_8" horizontal="false" title="IG-88 In IG-2000"/>
-    <card blueprintId="9_156" horizontal="false" title="Emperor's Personal Shuttle"/>
-    <card blueprintId="3_156" horizontal="false" title="Blizzard Scout 1"/>
-    <card blueprintId="8_172" horizontal="false" title="Tempest Scout 1"/>
-    <card blueprintId="8_173" horizontal="false" title="Tempest Scout 2"/>
-    <card blueprintId="8_174" horizontal="false" title="Tempest Scout 3"/>
-    <card blueprintId="8_175" horizontal="false" title="Tempest Scout 4"/>
-    <card blueprintId="8_176" horizontal="false" title="Tempest Scout 5"/>
-    <card blueprintId="8_177" horizontal="false" title="Tempest Scout 6"/>
-    <card blueprintId="8_171" horizontal="false" title="Tempest Scout"/>
-    <card blueprintId="1_324" horizontal="false" title="Vader's Lightsaber"/>
-    <card blueprintId="110_11" horizontal="false" title="Mara Jade's Lightsaber"/>
     <card blueprintId="9_129" horizontal="false" title="Mobilization Points"/>
     <card blueprintId="8_126" horizontal="false" title="Imperial Arrest Order"/>
-    <card blueprintId="5_120" horizontal="false" title="Imperial Decree"/>
+    <card blueprintId="5_120o" horizontal="false" title="Imperial Decree"/>
     <card blueprintId="4_116" horizontal="false" title="Bad Feeling Have I"/>
     <card blueprintId="9_130" horizontal="false" title="Overseeing It Personally"/>
     <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
@@ -58,6 +38,27 @@
     <card blueprintId="1_249" horizontal="false" title="Imperial Barrier"/>
     <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
     <card blueprintId="1_243" horizontal="false" title="Elis Helrot"/>
-    <card blueprintId="9_96" horizontal="false" title="We're In Attack Position Now"/>
-    <card blueprintId="7_300" horizontal="false" title="Ralltiir Operations"/>
+    <card blueprintId="2_148" horizontal="false" title="Ralltiir"/>
+    <card blueprintId="7_289" horizontal="true" title="Spaceport Docking Bay"/>
+    <card blueprintId="7_292" horizontal="true" title="Swamp"/>
+    <card blueprintId="7_285" horizontal="true" title="Jungle"/>
+    <card blueprintId="7_284" horizontal="true" title="Forest"/>
+    <card blueprintId="9_145" horizontal="true" title="Death Star II: Docking Bay"/>
+    <card blueprintId="7_282" horizontal="true" title="Executor: Docking Bay"/>
+    <card blueprintId="2_146" horizontal="false" title="Kashyyyk"/>
+    <card blueprintId="7_301" horizontal="false" title="Bossk In Hound's Tooth"/>
+    <card blueprintId="109_8" horizontal="false" title="Boba Fett In Slave I"/>
+    <card blueprintId="110_12o" horizontal="false" title="Zuckuss In Mist Hunter"/>
+    <card blueprintId="110_8" horizontal="false" title="IG-88 In IG-2000"/>
+    <card blueprintId="9_156" horizontal="false" title="Emperor's Personal Shuttle"/>
+    <card blueprintId="3_156" horizontal="false" title="Blizzard Scout 1"/>
+    <card blueprintId="8_172o" horizontal="false" title="Tempest Scout 1"/>
+    <card blueprintId="8_173" horizontal="false" title="Tempest Scout 2"/>
+    <card blueprintId="8_174" horizontal="false" title="Tempest Scout 3"/>
+    <card blueprintId="8_175" horizontal="false" title="Tempest Scout 4"/>
+    <card blueprintId="8_176" horizontal="false" title="Tempest Scout 5"/>
+    <card blueprintId="8_177" horizontal="false" title="Tempest Scout 6"/>
+    <card blueprintId="8_171" horizontal="false" title="Tempest Scout"/>
+    <card blueprintId="1_324" horizontal="false" title="Vader's Lightsaber"/>
+    <card blueprintId="110_11" horizontal="false" title="Mara Jade's Lightsaber"/>
 </deck>

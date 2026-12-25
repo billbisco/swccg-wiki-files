@@ -1,10 +1,12 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Anger, Fear, Aggression (V) (ALT) played: GEMP has no card with its text; 200_35 (Anger, Fear, Aggression) stands in -->
+    <card blueprintId="209_29" horizontal="false" title="They Have No Idea We're Coming"/>
     <card blueprintId="207_1" horizontal="false" title="Baze Malbus With Cannon"/>
     <card blueprintId="207_1" horizontal="false" title="Baze Malbus With Cannon"/>
     <card blueprintId="206_1" horizontal="false" title="Bodhi Rook"/>
     <card blueprintId="206_3" horizontal="false" title="Captain Cassian Andor"/>
-    <card blueprintId="207_2^" horizontal="false" title="Chirrut Imwe"/>
+    <card blueprintId="207_2" horizontal="false" title="Chirrut Imwe"/>
     <card blueprintId="209_2" horizontal="false" title="Commander Ruescott Melshi"/>
     <card blueprintId="211_58" horizontal="false" title="Commander Vanden Willard"/>
     <card blueprintId="211_58" horizontal="false" title="Commander Vanden Willard"/>
@@ -12,24 +14,24 @@
     <card blueprintId="10_5" horizontal="false" title="Corran Horn"/>
     <card blueprintId="205_2" horizontal="false" title="Ensign Chad Hilse"/>
     <card blueprintId="210_14" horizontal="false" title="Ezra Bridger"/>
-    <card blueprintId="209_4^" horizontal="false" title="Galen Erso"/>
+    <card blueprintId="209_4" horizontal="false" title="Galen Erso"/>
     <card blueprintId="223_5" horizontal="false" title="Jyn Erso, Heroic Rebel"/>
     <card blueprintId="223_5" horizontal="false" title="Jyn Erso, Heroic Rebel"/>
     <card blueprintId="202_1" horizontal="false" title="Leia Organa"/>
     <card blueprintId="9_21" horizontal="false" title="Lieutenant Blount"/>
-    <card blueprintId="200_20^" horizontal="false" title="Luke Skywalker"/>
-    <card blueprintId="200_20^" horizontal="false" title="Luke Skywalker"/>
+    <card blueprintId="200_20ai" horizontal="false" title="Luke Skywalker (V) (ALT)"/>
+    <card blueprintId="200_20ai" horizontal="false" title="Luke Skywalker (V) (ALT)"/>
     <card blueprintId="227_21" horizontal="false" title="Luthen Rael"/>
-    <card blueprintId="204_9^" horizontal="false" title="Rey"/>
-    <card blueprintId="204_9^" horizontal="false" title="Rey"/>
+    <card blueprintId="204_9" horizontal="false" title="Rey"/>
+    <card blueprintId="204_9" horizontal="false" title="Rey"/>
     <card blueprintId="209_12" horizontal="false" title="Saw Gerrera"/>
     <card blueprintId="209_13" horizontal="false" title="Taidu Sefla"/>
     <card blueprintId="203_12" horizontal="false" title="Toryn Farr"/>
-    <card blueprintId="200_35^" horizontal="false" title="Anger, Fear, Aggression"/>
+    <card blueprintId="200_35" horizontal="false" title="Anger, Fear, Aggression"/>
     <card blueprintId="200_39" horizontal="false" title="I Don't Like Sand"/>
     <card blueprintId="200_39" horizontal="false" title="I Don't Like Sand"/>
     <card blueprintId="8_40" horizontal="false" title="Insurrection"/>
-    <card blueprintId="211_29^" horizontal="false" title="Make Ten Men Feel Like A Hundred"/>
+    <card blueprintId="211_29" horizontal="false" title="Make Ten Men Feel Like A Hundred"/>
     <card blueprintId="9_38" horizontal="false" title="Menace Fades"/>
     <card blueprintId="218_26" horizontal="false" title="Ounee Ta"/>
     <card blueprintId="6_56" horizontal="false" title="Projection Of A Skywalker"/>
@@ -51,16 +53,14 @@
     <card blueprintId="217_44" horizontal="true" title="Profundity: Docking Bay"/>
     <card blueprintId="209_23" horizontal="false" title="Scarif"/>
     <card blueprintId="209_24" horizontal="true" title="Scarif: Beach"/>
-    <card blueprintId="209_25^" horizontal="true" title="Scarif: Data Vault"/>
+    <card blueprintId="209_25" horizontal="true" title="Scarif: Data Vault"/>
     <card blueprintId="208_24" horizontal="true" title="Yavin 4: Massassi War Room"/>
-    <card blueprintId="209_29" horizontal="false" title="They Have No Idea We're Coming"/>
     <card blueprintId="203_20" horizontal="false" title="Bright Hope"/>
     <card blueprintId="200_62" horizontal="false" title="Gold Leader In Gold 1"/>
     <card blueprintId="205_7" horizontal="false" title="Han, Chewie, And The Falcon"/>
     <card blueprintId="206_7" horizontal="false" title="Rogue One"/>
-    <card blueprintId="201_19^" horizontal="false" title="Tantive IV"/>
+    <card blueprintId="201_19" horizontal="false" title="Tantive IV"/>
     <card blueprintId="200_67" horizontal="false" title="Wedge In Red Squadron 1"/>
-    <cardOutsideDeck blueprintId="200_16" horizontal="false" title="The Mythrol"/>
     <cardOutsideDeck blueprintId="13_1" horizontal="false" title="A Close Race"/>
     <cardOutsideDeck blueprintId="223_30" horizontal="false" title="A Close Race"/>
     <cardOutsideDeck blueprintId="13_3" horizontal="false" title="A Tragedy Has Occurred"/>
@@ -75,7 +75,7 @@
     <cardOutsideDeck blueprintId="13_37" horizontal="false" title="Ounee Ta"/>
     <cardOutsideDeck blueprintId="203_13" horizontal="false" title="Planetary Defenses"/>
     <cardOutsideDeck blueprintId="200_28" horizontal="false" title="Simple Tricks And Nonsense"/>
-    <cardOutsideDeck blueprintId="200_29" horizontal="false" title="The Republic No Longer Functions"/>
+    <cardOutsideDeck blueprintId="200_29o" horizontal="false" title="The Republic No Longer Functions"/>
     <cardOutsideDeck blueprintId="209_15" horizontal="false" title="There Is Another"/>
     <cardOutsideDeck blueprintId="220_10" horizontal="false" title="Thrown Back"/>
     <cardOutsideDeck blueprintId="13_44" horizontal="false" title="Ultimatum"/>
@@ -83,4 +83,5 @@
     <cardOutsideDeck blueprintId="223_49" horizontal="false" title="Yavin Sentry &amp; Goldenrod"/>
     <cardOutsideDeck blueprintId="200_32" horizontal="false" title="Your Insight Serves You Well"/>
     <cardOutsideDeck blueprintId="301_5" horizontal="false" title="Your Ship?"/>
+    <cardOutsideDeck blueprintId="200_16" horizontal="false" title="The Mythrol"/>
 </deck>

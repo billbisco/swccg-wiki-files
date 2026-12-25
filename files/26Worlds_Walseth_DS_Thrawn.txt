@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <card blueprintId="219_1" horizontal="false" title="A Great Tactician Creates Plans"/>
     <card blueprintId="9_96" horizontal="false" title="We're In Attack Position Now"/>
     <card blueprintId="200_73" horizontal="false" title="Admiral Motti"/>
     <card blueprintId="213_1" horizontal="false" title="Admiral Ozzel"/>
@@ -51,9 +52,8 @@
     <card blueprintId="219_10" horizontal="false" title="Lothal"/>
     <card blueprintId="219_11" horizontal="true" title="Lothal: Advanced Projects Laboratory"/>
     <card blueprintId="219_13" horizontal="true" title="Lothal: Imperial Complex"/>
-    <card blueprintId="219_1" horizontal="false" title="A Great Tactician Creates Plans"/>
     <card blueprintId="219_2" horizontal="false" title="Chimaera"/>
-    <card blueprintId="9_157" horizontal="true" title="Flagship Executor"/>
+    <card blueprintId="9_157" horizontal="false" title="Flagship Executor"/>
     <card blueprintId="9_158" horizontal="false" title="Judicator"/>
     <card blueprintId="219_22" horizontal="false" title="Thunderflare"/>
     <card blueprintId="211_24" horizontal="false" title="Vengeance"/>
@@ -79,7 +79,7 @@
     <cardOutsideDeck blueprintId="13_84" horizontal="false" title="Resistance"/>
     <cardOutsideDeck blueprintId="13_86" horizontal="false" title="Secret Plans"/>
     <cardOutsideDeck blueprintId="13_90" horizontal="false" title="There Is No Try"/>
-    <cardOutsideDeck blueprintId="200_99" horizontal="false" title="Vote Of No Confidence"/>
+    <cardOutsideDeck blueprintId="200_99o" horizontal="false" title="Vote Of No Confidence"/>
     <cardOutsideDeck blueprintId="13_96" horizontal="false" title="We'll Let Fate-a Decide, Huh?"/>
     <cardOutsideDeck blueprintId="223_26" horizontal="false" title="We'll Let Fate-a Decide, Huh?"/>
     <cardOutsideDeck blueprintId="13_95" horizontal="false" title="Weapon Of A Sith"/>

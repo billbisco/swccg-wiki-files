@@ -1,19 +1,22 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Finn, Resistance Hero played: GEMP has no card with its text; 225_45 (Finn, Resistance Hero) stands in -->
+    <!-- Your Insight Serves You Well (Defensive Shield) played: GEMP has no card with its text; 13_49 (Your Insight Serves You Well) stands in -->
+    <card blueprintId="211_36" horizontal="false" title="The Galaxy May Need A Legend"/>
     <card blueprintId="224_11" horizontal="false" title="Ben Solo"/>
     <card blueprintId="224_11" horizontal="false" title="Ben Solo"/>
     <card blueprintId="223_33" horizontal="false" title="CB-23"/>
-    <card blueprintId="204_4^" horizontal="false" title="Chewie With Bowcaster"/>
+    <card blueprintId="204_4" horizontal="false" title="Chewie With Bowcaster"/>
     <card blueprintId="225_45" horizontal="false" title="Finn, Resistance Hero"/>
     <card blueprintId="218_20" horizontal="false" title="Fleet Admiral Gial Ackbar"/>
     <card blueprintId="207_5" horizontal="false" title="General Leia Organa"/>
     <card blueprintId="216_35" horizontal="false" title="Lando, Hero of the Rebellion"/>
     <card blueprintId="210_20" horizontal="false" title="Luke Skywalker, The Last Jedi"/>
-    <card blueprintId="204_8^" horizontal="false" title="Poe Dameron"/>
+    <card blueprintId="204_8" horizontal="false" title="Poe Dameron"/>
     <card blueprintId="214_22" horizontal="false" title="Rey, All Of The Jedi"/>
     <card blueprintId="214_22" horizontal="false" title="Rey, All Of The Jedi"/>
     <card blueprintId="209_11" horizontal="false" title="Rose Tico"/>
-    <card blueprintId="204_11^" horizontal="false" title="Solo"/>
+    <card blueprintId="204_11" horizontal="false" title="Solo"/>
     <card blueprintId="227_26" horizontal="false" title="The Mandalorian &amp; Grogu"/>
     <card blueprintId="209_16" horizontal="false" title="A Brave Resistance"/>
     <card blueprintId="200_35" horizontal="false" title="Anger, Fear, Aggression"/>
@@ -52,15 +55,13 @@
     <card blueprintId="210_1" horizontal="true" title="Ahch-To: Saddle"/>
     <card blueprintId="204_26" horizontal="false" title="Jakku"/>
     <card blueprintId="211_40" horizontal="true" title="Maz's Castle: Antechamber"/>
-    <card blueprintId="211_36" horizontal="false" title="The Galaxy May Need A Legend"/>
     <card blueprintId="203_20" horizontal="false" title="Bright Hope"/>
     <card blueprintId="200_62" horizontal="false" title="Gold Leader In Gold 1"/>
-    <card blueprintId="207_18^" horizontal="false" title="Profundity"/>
-    <card blueprintId="201_19^" horizontal="false" title="Tantive IV"/>
+    <card blueprintId="207_18" horizontal="false" title="Profundity"/>
+    <card blueprintId="201_19" horizontal="false" title="Tantive IV"/>
     <card blueprintId="206_8" horizontal="false" title="The Falcon"/>
     <card blueprintId="211_33" horizontal="false" title="Jedi Lightsaber"/>
     <card blueprintId="225_50" horizontal="false" title="Leia's Lightsaber"/>
-    <cardOutsideDeck blueprintId="200_16" horizontal="false" title="The Mythrol"/>
     <cardOutsideDeck blueprintId="13_1" horizontal="false" title="A Close Race"/>
     <cardOutsideDeck blueprintId="223_30" horizontal="false" title="A Close Race"/>
     <cardOutsideDeck blueprintId="13_3" horizontal="false" title="A Tragedy Has Occurred"/>
@@ -79,8 +80,8 @@
     <cardOutsideDeck blueprintId="13_38" horizontal="false" title="Planetary Defenses"/>
     <cardOutsideDeck blueprintId="203_13" horizontal="false" title="Planetary Defenses"/>
     <cardOutsideDeck blueprintId="200_28" horizontal="false" title="Simple Tricks And Nonsense"/>
-    <cardOutsideDeck blueprintId="200_29" horizontal="false" title="The Republic No Longer Functions"/>
-    <cardOutsideDeck blueprintId="209_15" horizontal="false" title="There Is Another"/>
+    <cardOutsideDeck blueprintId="200_29o" horizontal="false" title="The Republic No Longer Functions"/>
+    <cardOutsideDeck blueprintId="209_15o" horizontal="false" title="There Is Another"/>
     <cardOutsideDeck blueprintId="220_10" horizontal="false" title="Thrown Back"/>
     <cardOutsideDeck blueprintId="13_44" horizontal="false" title="Ultimatum"/>
     <cardOutsideDeck blueprintId="13_47" horizontal="false" title="Wise Advice"/>
@@ -89,4 +90,5 @@
     <cardOutsideDeck blueprintId="200_32" horizontal="false" title="Your Insight Serves You Well"/>
     <cardOutsideDeck blueprintId="13_50" horizontal="false" title="Your Ship?"/>
     <cardOutsideDeck blueprintId="301_5" horizontal="false" title="Your Ship?"/>
+    <cardOutsideDeck blueprintId="200_16" horizontal="false" title="The Mythrol"/>
 </deck>

@@ -1,11 +1,12 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <card blueprintId="201_39o1" horizontal="false" title="Imperial Entanglements"/>
     <card blueprintId="3_82" horizontal="false" title="Admiral Ozzel"/>
     <card blueprintId="221_10" horizontal="false" title="Captain Mod Terrik"/>
     <card blueprintId="201_22" horizontal="false" title="Colonel Wullf Yularen"/>
     <card blueprintId="8_97" horizontal="false" title="Corporal Drelosyn"/>
     <card blueprintId="221_16" horizontal="false" title="Corporal Oberk"/>
-    <card blueprintId="208_30^" horizontal="false" title="Darth Vader, Emperor's Enforcer"/>
+    <card blueprintId="208_30" horizontal="false" title="Darth Vader, Emperor's Enforcer"/>
     <card blueprintId="10_40" horizontal="false" title="Grand Admiral Thrawn"/>
     <card blueprintId="200_82" horizontal="false" title="Grand Moff Tarkin"/>
     <card blueprintId="223_15" horizontal="false" title="JS-1975"/>
@@ -22,9 +23,9 @@
     <card blueprintId="221_38" horizontal="false" title="TD-4445"/>
     <card blueprintId="2_106" horizontal="false" title="Trooper Davin Felth"/>
     <card blueprintId="7_220" horizontal="false" title="Alert My Star Destroyer!"/>
-    <card blueprintId="200_109^" horizontal="false" title="Coarse And Rough And Irritating"/>
+    <card blueprintId="200_109" horizontal="false" title="Coarse And Rough And Irritating"/>
     <card blueprintId="201_29" horizontal="false" title="Endor Shield"/>
-    <card blueprintId="200_108^" horizontal="false" title="Imperial Decree"/>
+    <card blueprintId="200_108" horizontal="false" title="Imperial Decree"/>
     <card blueprintId="201_30" horizontal="false" title="Imperial Enforcement"/>
     <card blueprintId="200_110" horizontal="false" title="Knowledge And Defense"/>
     <card blueprintId="219_16" horizontal="false" title="No Escape"/>
@@ -58,7 +59,6 @@
     <card blueprintId="1_293" horizontal="true" title="Tatooine: Jundland Wastes"/>
     <card blueprintId="1_294" horizontal="true" title="Tatooine: Lars' Moisture Farm"/>
     <card blueprintId="221_37" horizontal="true" title="Tatooine: Mos Eisley"/>
-    <card blueprintId="201_39" horizontal="false" title="Imperial Entanglements"/>
     <card blueprintId="216_8" horizontal="false" title="Devastator"/>
     <cardOutsideDeck blueprintId="13_51" horizontal="false" title="A Useless Gesture"/>
     <cardOutsideDeck blueprintId="223_7" horizontal="false" title="A Useless Gesture &amp; Death Star Sentry"/>
@@ -79,7 +79,7 @@
     <cardOutsideDeck blueprintId="13_84" horizontal="false" title="Resistance"/>
     <cardOutsideDeck blueprintId="13_86" horizontal="false" title="Secret Plans"/>
     <cardOutsideDeck blueprintId="13_90" horizontal="false" title="There Is No Try"/>
-    <cardOutsideDeck blueprintId="200_99" horizontal="false" title="Vote Of No Confidence"/>
+    <cardOutsideDeck blueprintId="200_99o" horizontal="false" title="Vote Of No Confidence"/>
     <cardOutsideDeck blueprintId="13_96" horizontal="false" title="We'll Let Fate-a Decide, Huh?"/>
     <cardOutsideDeck blueprintId="223_26" horizontal="false" title="We'll Let Fate-a Decide, Huh?"/>
     <cardOutsideDeck blueprintId="13_95" horizontal="false" title="Weapon Of A Sith"/>

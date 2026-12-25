@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <card blueprintId="216_11" horizontal="false" title="On The Verge Of Greatness"/>
     <card blueprintId="9_96" horizontal="false" title="We're In Attack Position Now"/>
     <card blueprintId="3_82" horizontal="false" title="Admiral Ozzel"/>
     <card blueprintId="208_30" horizontal="false" title="Darth Vader, Emperor's Enforcer"/>
@@ -55,7 +56,6 @@
     <card blueprintId="216_14" horizontal="true" title="Scarif: Beach"/>
     <card blueprintId="216_15" horizontal="true" title="Scarif: Citadel Tower"/>
     <card blueprintId="216_16" horizontal="true" title="Scarif: Command Center"/>
-    <card blueprintId="216_11" horizontal="false" title="On The Verge Of Greatness"/>
     <card blueprintId="216_8" horizontal="false" title="Devastator"/>
     <card blueprintId="223_12" horizontal="false" title="Eli Vanto In Dreadnaught"/>
     <card blueprintId="2_155" horizontal="false" title="Victory-Class Star Destroyer"/>
@@ -79,7 +79,7 @@
     <cardOutsideDeck blueprintId="13_84" horizontal="false" title="Resistance"/>
     <cardOutsideDeck blueprintId="13_86" horizontal="false" title="Secret Plans"/>
     <cardOutsideDeck blueprintId="13_90" horizontal="false" title="There Is No Try"/>
-    <cardOutsideDeck blueprintId="200_99" horizontal="false" title="Vote Of No Confidence"/>
+    <cardOutsideDeck blueprintId="200_99o" horizontal="false" title="Vote Of No Confidence"/>
     <cardOutsideDeck blueprintId="13_96" horizontal="false" title="We'll Let Fate-a Decide, Huh?"/>
     <cardOutsideDeck blueprintId="223_26" horizontal="false" title="We'll Let Fate-a Decide, Huh?"/>
     <cardOutsideDeck blueprintId="13_95" horizontal="false" title="Weapon Of A Sith"/>

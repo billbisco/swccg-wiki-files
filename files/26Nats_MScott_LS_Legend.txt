@@ -6,24 +6,24 @@
     <card blueprintId="204_4" horizontal="false" title="Chewie With Bowcaster"/>
     <card blueprintId="225_45" horizontal="false" title="Finn, Resistance Hero"/>
     <card blueprintId="218_20" horizontal="false" title="Fleet Admiral Gial Ackbar"/>
-    <card blueprintId="207_5" horizontal="false" title="General Leia Organa"/>
+    <card blueprintId="207_5o" horizontal="false" title="General Leia Organa"/>
     <card blueprintId="216_35" horizontal="false" title="Lando, Hero of the Rebellion"/>
     <card blueprintId="210_20" horizontal="false" title="Luke Skywalker, The Last Jedi"/>
     <card blueprintId="204_8" horizontal="false" title="Poe Dameron"/>
     <card blueprintId="214_22" horizontal="false" title="Rey, All Of The Jedi"/>
     <card blueprintId="214_22" horizontal="false" title="Rey, All Of The Jedi"/>
-    <card blueprintId="209_11" horizontal="false" title="Rose Tico"/>
+    <card blueprintId="209_11o" horizontal="false" title="Rose Tico"/>
     <card blueprintId="204_11" horizontal="false" title="Solo"/>
     <card blueprintId="211_55" horizontal="false" title="Vice Admiral Holdo"/>
-    <card blueprintId="209_16" horizontal="false" title="A Brave Resistance"/>
+    <card blueprintId="209_16o" horizontal="false" title="A Brave Resistance"/>
     <card blueprintId="200_35" horizontal="false" title="Anger, Fear, Aggression"/>
     <card blueprintId="1_48" horizontal="false" title="Disarmed"/>
     <card blueprintId="221_64" horizontal="false" title="Grappling Hook"/>
     <card blueprintId="200_39" horizontal="false" title="I Don't Like Sand"/>
     <card blueprintId="218_26" horizontal="false" title="Ounee Ta"/>
     <card blueprintId="221_72" horizontal="false" title="Scanner Techs"/>
-    <card blueprintId="200_47" horizontal="false" title="Wokling"/>
-    <card blueprintId="217_29" horizontal="false" title="Be With Me"/>
+    <card blueprintId="200_47o" horizontal="false" title="Wokling"/>
+    <card blueprintId="217_29o" horizontal="false" title="Be With Me"/>
     <card blueprintId="12_53" horizontal="false" title="All Wings Report In &amp; Darklighter Spin"/>
     <card blueprintId="12_53" horizontal="false" title="All Wings Report In &amp; Darklighter Spin"/>
     <card blueprintId="12_53" horizontal="false" title="All Wings Report In &amp; Darklighter Spin"/>
@@ -52,7 +52,7 @@
     <card blueprintId="210_1" horizontal="true" title="Ahch-To: Saddle"/>
     <card blueprintId="204_26" horizontal="false" title="Jakku"/>
     <card blueprintId="211_40" horizontal="true" title="Maz's Castle: Antechamber"/>
-    <card blueprintId="211_36" horizontal="false" title="The Galaxy May Need A Legend"/>
+    <card blueprintId="211_36o" horizontal="false" title="The Galaxy May Need A Legend"/>
     <card blueprintId="203_20" horizontal="false" title="Bright Hope"/>
     <card blueprintId="200_62" horizontal="false" title="Gold Leader In Gold 1"/>
     <card blueprintId="207_18" horizontal="false" title="Profundity"/>

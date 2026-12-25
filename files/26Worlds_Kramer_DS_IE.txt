@@ -1,10 +1,12 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Orbital Bombardment played: GEMP has no card with its text; 225_26 (Orbital Bombardment) stands in -->
+    <card blueprintId="201_39o1" horizontal="false" title="Imperial Entanglements"/>
     <card blueprintId="3_82" horizontal="false" title="Admiral Ozzel"/>
     <card blueprintId="221_10" horizontal="false" title="Captain Mod Terrik"/>
     <card blueprintId="221_12" horizontal="false" title="Commander Praji"/>
     <card blueprintId="7_175" horizontal="false" title="Darth Vader, Dark Lord Of The Sith"/>
-    <card blueprintId="208_30^" horizontal="false" title="Darth Vader, Emperor's Enforcer"/>
+    <card blueprintId="208_30" horizontal="false" title="Darth Vader, Emperor's Enforcer"/>
     <card blueprintId="10_40" horizontal="false" title="Grand Admiral Thrawn"/>
     <card blueprintId="200_82" horizontal="false" title="Grand Moff Tarkin"/>
     <card blueprintId="200_82" horizontal="false" title="Grand Moff Tarkin"/>
@@ -27,7 +29,7 @@
     <card blueprintId="204_44" horizontal="false" title="Stormtrooper Patrol"/>
     <card blueprintId="204_44" horizontal="false" title="Stormtrooper Patrol"/>
     <card blueprintId="223_23" horizontal="false" title="TD-110"/>
-    <card blueprintId="221_38*" horizontal="false" title="TD-4445"/>
+    <card blueprintId="221_38" horizontal="false" title="TD-4445"/>
     <card blueprintId="203_29" horizontal="false" title="Deflector Shield Generators"/>
     <card blueprintId="7_220" horizontal="false" title="Alert My Star Destroyer!"/>
     <card blueprintId="201_29" horizontal="false" title="Endor Shield"/>
@@ -52,12 +54,11 @@
     <card blueprintId="5_159" horizontal="false" title="Trooper Assault"/>
     <card blueprintId="5_159" horizontal="false" title="Trooper Assault"/>
     <card blueprintId="203_33" horizontal="false" title="Tatooine"/>
-    <card blueprintId="221_35*" horizontal="true" title="Tatooine: Imperial Landing Site"/>
+    <card blueprintId="221_35" horizontal="true" title="Tatooine: Imperial Landing Site"/>
     <card blueprintId="221_36" horizontal="true" title="Tatooine: Jawa Camp"/>
     <card blueprintId="1_294" horizontal="true" title="Tatooine: Lars' Moisture Farm"/>
     <card blueprintId="221_37" horizontal="true" title="Tatooine: Mos Eisley"/>
-    <card blueprintId="201_39*" horizontal="false" title="Imperial Entanglements"/>
-    <card blueprintId="216_8*" horizontal="false" title="Devastator"/>
+    <card blueprintId="216_8" horizontal="false" title="Devastator"/>
     <card blueprintId="13_56" horizontal="false" title="Blizzard 4"/>
     <card blueprintId="1_324" horizontal="false" title="Vader's Lightsaber"/>
     <cardOutsideDeck blueprintId="223_7" horizontal="false" title="A Useless Gesture &amp; Death Star Sentry"/>
@@ -75,11 +76,11 @@
     <cardOutsideDeck blueprintId="13_84" horizontal="false" title="Resistance"/>
     <cardOutsideDeck blueprintId="13_86" horizontal="false" title="Secret Plans"/>
     <cardOutsideDeck blueprintId="13_90" horizontal="false" title="There Is No Try"/>
-    <cardOutsideDeck blueprintId="200_99" horizontal="false" title="Vote Of No Confidence"/>
+    <cardOutsideDeck blueprintId="200_99o" horizontal="false" title="Vote Of No Confidence"/>
     <cardOutsideDeck blueprintId="223_26" horizontal="false" title="We'll Let Fate-a Decide, Huh?"/>
     <cardOutsideDeck blueprintId="13_95" horizontal="false" title="Weapon Of A Sith"/>
     <cardOutsideDeck blueprintId="13_98" horizontal="false" title="Wipe Them Out, All Of Them"/>
     <cardOutsideDeck blueprintId="200_100" horizontal="false" title="You Cannot Hide Forever"/>
     <cardOutsideDeck blueprintId="223_29" horizontal="false" title="You've Never Won A Race?"/>
-    <cardOutsideDeck blueprintId="7_312*" horizontal="false" title="Dewback"/>
+    <cardOutsideDeck blueprintId="7_312" horizontal="false" title="Dewback"/>
 </deck>

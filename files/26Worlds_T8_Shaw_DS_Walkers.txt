@@ -1,11 +1,13 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Echo Base Destroyed played: GEMP has no card with its text; 223_10 (Echo Base Destroyed) stands in -->
+    <card blueprintId="222_14" horizontal="false" title="The Shield Will Be Down In Moments"/>
     <card blueprintId="9_96" horizontal="false" title="We're In Attack Position Now"/>
     <card blueprintId="3_82" horizontal="false" title="Admiral Ozzel"/>
     <card blueprintId="301_6" horizontal="false" title="Captain Khurgee"/>
     <card blueprintId="201_22" horizontal="false" title="Colonel Wullf Yularen"/>
-    <card blueprintId="225_18" horizontal="false" title="DS-61-3"/>
     <card blueprintId="7_175" horizontal="false" title="Darth Vader, Dark Lord Of The Sith"/>
+    <card blueprintId="225_18" horizontal="false" title="DS-61-3"/>
     <card blueprintId="202_10" horizontal="false" title="General Nevar"/>
     <card blueprintId="200_82" horizontal="false" title="Grand Moff Tarkin"/>
     <card blueprintId="200_82" horizontal="false" title="Grand Moff Tarkin"/>
@@ -48,7 +50,6 @@
     <card blueprintId="222_9" horizontal="true" title="Hoth: Main Power Generators (1st Marker)"/>
     <card blueprintId="217_12" horizontal="true" title="Hoth: North Ridge (4th Marker)"/>
     <card blueprintId="3_150" horizontal="true" title="Hoth: Wampa Cave (7th Marker)"/>
-    <card blueprintId="222_14" horizontal="false" title="The Shield Will Be Down in Moments"/>
     <card blueprintId="223_12" horizontal="false" title="Eli Vanto In Dreadnaught"/>
     <card blueprintId="3_153" horizontal="false" title="Tyrant"/>
     <card blueprintId="217_4" horizontal="false" title="Blizzard 1"/>
@@ -60,7 +61,6 @@
     <card blueprintId="210_38" horizontal="false" title="Marquand In Blizzard 6"/>
     <card blueprintId="222_3" horizontal="false" title="AT-AT Cannon"/>
     <card blueprintId="222_3" horizontal="false" title="AT-AT Cannon"/>
-    <cardOutsideDeck blueprintId="1_180" horizontal="false" title="Imperial Pilot"/>
     <cardOutsideDeck blueprintId="13_51" horizontal="false" title="A Useless Gesture"/>
     <cardOutsideDeck blueprintId="223_7" horizontal="false" title="A Useless Gesture &amp; Death Star Sentry"/>
     <cardOutsideDeck blueprintId="13_52" horizontal="false" title="Allegations Of Corruption"/>
@@ -79,7 +79,7 @@
     <cardOutsideDeck blueprintId="13_84" horizontal="false" title="Resistance"/>
     <cardOutsideDeck blueprintId="13_86" horizontal="false" title="Secret Plans"/>
     <cardOutsideDeck blueprintId="13_90" horizontal="false" title="There Is No Try"/>
-    <cardOutsideDeck blueprintId="200_99" horizontal="false" title="Vote Of No Confidence"/>
+    <cardOutsideDeck blueprintId="200_99o" horizontal="false" title="Vote Of No Confidence"/>
     <cardOutsideDeck blueprintId="13_96" horizontal="false" title="We'll Let Fate-a Decide, Huh?"/>
     <cardOutsideDeck blueprintId="223_26" horizontal="false" title="We'll Let Fate-a Decide, Huh?"/>
     <cardOutsideDeck blueprintId="13_95" horizontal="false" title="Weapon Of A Sith"/>
@@ -88,4 +88,5 @@
     <cardOutsideDeck blueprintId="200_100" horizontal="false" title="You Cannot Hide Forever"/>
     <cardOutsideDeck blueprintId="13_100" horizontal="false" title="You've Never Won A Race?"/>
     <cardOutsideDeck blueprintId="223_29" horizontal="false" title="You've Never Won A Race?"/>
+    <cardOutsideDeck blueprintId="1_180" horizontal="false" title="Imperial Pilot"/>
 </deck>

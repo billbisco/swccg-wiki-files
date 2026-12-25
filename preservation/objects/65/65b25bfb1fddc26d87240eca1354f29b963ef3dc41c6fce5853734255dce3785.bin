@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- Fusion Generator Supply Tanks (V) (Light) (Virtual Set 1: Legacy) (Numbered) played: GEMP has no card with its text; 1101_2 (Fusion Generator Supply Tanks) stands in -->
+    <!-- Grimtaash played: GEMP has no card with its text; 2_49 (Grimtaash) stands in -->
+    <!-- Millennium Falcon played: GEMP has no card with its text; 1_143 (Millennium Falcon) stands in -->
+    <!-- Gold 1 played: GEMP has no card with its text; 1_141 (Gold 1) stands in -->
+    <card blueprintId="7_136o" horizontal="false" title="Hidden Base"/>
+    <card blueprintId="9_4" horizontal="false" title="I'll Take The Leader"/>
+    <card blueprintId="5_1o" horizontal="false" title="Captain Han Solo"/>
+    <card blueprintId="5_1o" horizontal="false" title="Captain Han Solo"/>
+    <card blueprintId="8_2" horizontal="false" title="Chewbacca Of Kashyyyk"/>
+    <card blueprintId="8_2" horizontal="false" title="Chewbacca Of Kashyyyk"/>
+    <card blueprintId="108_3" horizontal="false" title="Luke With Lightsaber"/>
+    <card blueprintId="108_3" horizontal="false" title="Luke With Lightsaber"/>
+    <card blueprintId="1_21o" horizontal="false" title="Obi-Wan Kenobi"/>
+    <card blueprintId="108_4" horizontal="false" title="Obi-Wan With Lightsaber"/>
+    <card blueprintId="11_10" horizontal="false" title="Qui-Gon Jinn"/>
+    <card blueprintId="4_2" horizontal="false" title="Yoda"/>
+    <card blueprintId="7_44" horizontal="false" title="Tawss Khaa"/>
+    <card blueprintId="8_23" horizontal="false" title="Orrimaarko"/>
+    <card blueprintId="7_24" horizontal="false" title="Kashyyyk Operative"/>
+    <card blueprintId="7_24" horizontal="false" title="Kashyyyk Operative"/>
+    <card blueprintId="7_24" horizontal="false" title="Kashyyyk Operative"/>
+    <card blueprintId="7_2" horizontal="false" title="Anoat Operative"/>
+    <card blueprintId="7_2" horizontal="false" title="Anoat Operative"/>
+    <card blueprintId="7_2" horizontal="false" title="Anoat Operative"/>
+    <card blueprintId="9_31" horizontal="false" title="Wedge Antilles, Red Squadron Leader"/>
+    <card blueprintId="1_8o" horizontal="false" title="Dutch"/>
+    <card blueprintId="9_30" horizontal="false" title="Tycho Celchu"/>
+    <card blueprintId="7_28" horizontal="false" title="Lieutenant Lepira"/>
+    <card blueprintId="7_21" horizontal="false" title="Hol Okand"/>
+    <card blueprintId="3_5o" horizontal="false" title="Derek 'Hobbie' Klivian"/>
+    <card blueprintId="1101_1" horizontal="false" title="BoShek"/>
+    <card blueprintId="1101_2" horizontal="false" title="Fusion Generator Supply Tanks"/>
+    <card blueprintId="9_39" horizontal="false" title="Squadron Assignments"/>
+    <card blueprintId="8_40" horizontal="false" title="Insurrection"/>
+    <card blueprintId="1101_6" horizontal="false" title="Sai'torr Kal Fas"/>
+    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
+    <card blueprintId="6_66o" horizontal="false" title="Fallen Portal"/>
+    <card blueprintId="6_66o" horizontal="false" title="Fallen Portal"/>
+    <card blueprintId="5_38" horizontal="false" title="Clash Of Sabers"/>
+    <card blueprintId="7_85" horizontal="false" title="Darklighter Spin"/>
+    <card blueprintId="1102_6" horizontal="false" title="Escape Pod"/>
+    <card blueprintId="2_50o" horizontal="false" title="Houjix"/>
+    <card blueprintId="2_49" horizontal="false" title="Grimtaash"/>
+    <card blueprintId="7_123o" horizontal="false" title="Rendezvous Point"/>
+    <card blueprintId="1_126" horizontal="false" title="Kessel"/>
+    <card blueprintId="8_68" horizontal="false" title="Endor"/>
+    <card blueprintId="9_60" horizontal="false" title="Sullust"/>
+    <card blueprintId="2_64" horizontal="false" title="Kashyyyk"/>
+    <card blueprintId="4_80" horizontal="false" title="Anoat"/>
+    <card blueprintId="7_126" horizontal="true" title="Spaceport Docking Bay"/>
+    <card blueprintId="7_126" horizontal="true" title="Spaceport Docking Bay"/>
+    <card blueprintId="8_72" horizontal="true" title="Endor: Dense Forest"/>
+    <card blueprintId="8_72" horizontal="true" title="Endor: Dense Forest"/>
+    <card blueprintId="1_143" horizontal="false" title="Millennium Falcon"/>
+    <card blueprintId="1_143" horizontal="false" title="Millennium Falcon"/>
+    <card blueprintId="1_141" horizontal="false" title="Gold 1"/>
+    <card blueprintId="7_142" horizontal="false" title="Gold 4"/>
+    <card blueprintId="7_143" horizontal="false" title="Gold 6"/>
+    <card blueprintId="9_81" horizontal="false" title="Red Squadron 1"/>
+    <card blueprintId="9_82" horizontal="false" title="Red Squadron 4"/>
+    <card blueprintId="9_72" horizontal="false" title="Green Squadron 3"/>
+    <card blueprintId="1_157o" horizontal="false" title="Obi-Wan's Lightsaber"/>
+    <card blueprintId="8_86" horizontal="false" title="Chewbacca's Bowcaster"/>
+    <card blueprintId="11_49" horizontal="false" title="Qui-Gon Jinn's Lightsaber"/>
+</deck>

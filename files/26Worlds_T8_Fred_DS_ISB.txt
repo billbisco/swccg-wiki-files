@@ -1,14 +1,15 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <card blueprintId="7_299" horizontal="false" title="ISB Operations"/>
     <card blueprintId="3_82" horizontal="false" title="Admiral Ozzel"/>
     <card blueprintId="203_22" horizontal="false" title="Agent Kallus"/>
     <card blueprintId="203_22" horizontal="false" title="Agent Kallus"/>
     <card blueprintId="201_22" horizontal="false" title="Colonel Wullf Yularen"/>
     <card blueprintId="201_22" horizontal="false" title="Colonel Wullf Yularen"/>
     <card blueprintId="201_23" horizontal="false" title="Corporal Vandolay"/>
-    <card blueprintId="225_18" horizontal="false" title="DS-61-3"/>
     <card blueprintId="7_175" horizontal="false" title="Darth Vader, Dark Lord Of The Sith"/>
     <card blueprintId="217_8" horizontal="false" title="Deputy Director Harus Ison"/>
+    <card blueprintId="225_18" horizontal="false" title="DS-61-3"/>
     <card blueprintId="208_32" horizontal="false" title="Kir Kanos"/>
     <card blueprintId="208_32" horizontal="false" title="Kir Kanos"/>
     <card blueprintId="221_25" horizontal="false" title="Lieutenant Dedra Meero"/>
@@ -56,7 +57,6 @@
     <card blueprintId="8_166" horizontal="true" title="Endor: Landing Platform (Docking Bay)"/>
     <card blueprintId="7_282" horizontal="true" title="Executor: Docking Bay"/>
     <card blueprintId="7_289" horizontal="true" title="Spaceport Docking Bay"/>
-    <card blueprintId="7_299" horizontal="false" title="ISB Operations"/>
     <card blueprintId="223_12" horizontal="false" title="Eli Vanto In Dreadnaught"/>
     <card blueprintId="208_58" horizontal="false" title="Mara Jade In VT-49 Decimator"/>
     <card blueprintId="208_58" horizontal="false" title="Mara Jade In VT-49 Decimator"/>
@@ -76,7 +76,7 @@
     <cardOutsideDeck blueprintId="13_84" horizontal="false" title="Resistance"/>
     <cardOutsideDeck blueprintId="13_86" horizontal="false" title="Secret Plans"/>
     <cardOutsideDeck blueprintId="13_90" horizontal="false" title="There Is No Try"/>
-    <cardOutsideDeck blueprintId="200_99" horizontal="false" title="Vote Of No Confidence"/>
+    <cardOutsideDeck blueprintId="200_99o" horizontal="false" title="Vote Of No Confidence"/>
     <cardOutsideDeck blueprintId="223_26" horizontal="false" title="We'll Let Fate-a Decide, Huh?"/>
     <cardOutsideDeck blueprintId="13_95" horizontal="false" title="Weapon Of A Sith"/>
     <cardOutsideDeck blueprintId="13_98" horizontal="false" title="Wipe Them Out, All Of Them"/>

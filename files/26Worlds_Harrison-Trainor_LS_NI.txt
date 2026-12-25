@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Your Insight Serves You Well (Defensive Shield) played: GEMP has no card with its text; 13_49 (Your Insight Serves You Well) stands in -->
+    <card blueprintId="209_29" horizontal="false" title="They Have No Idea We're Coming"/>
     <card blueprintId="207_1" horizontal="false" title="Baze Malbus With Cannon"/>
     <card blueprintId="207_1" horizontal="false" title="Baze Malbus With Cannon"/>
     <card blueprintId="206_1" horizontal="false" title="Bodhi Rook"/>
@@ -53,14 +55,12 @@
     <card blueprintId="209_24" horizontal="true" title="Scarif: Beach"/>
     <card blueprintId="209_25" horizontal="true" title="Scarif: Data Vault"/>
     <card blueprintId="208_24" horizontal="true" title="Yavin 4: Massassi War Room"/>
-    <card blueprintId="209_29" horizontal="false" title="They Have No Idea We're Coming"/>
     <card blueprintId="203_20" horizontal="false" title="Bright Hope"/>
     <card blueprintId="200_62" horizontal="false" title="Gold Leader In Gold 1"/>
     <card blueprintId="205_7" horizontal="false" title="Han, Chewie, And The Falcon"/>
     <card blueprintId="205_7" horizontal="false" title="Han, Chewie, And The Falcon"/>
     <card blueprintId="201_19" horizontal="false" title="Tantive IV"/>
     <card blueprintId="200_67" horizontal="false" title="Wedge In Red Squadron 1"/>
-    <cardOutsideDeck blueprintId="200_16" horizontal="false" title="The Mythrol"/>
     <cardOutsideDeck blueprintId="13_1" horizontal="false" title="A Close Race"/>
     <cardOutsideDeck blueprintId="223_30" horizontal="false" title="A Close Race"/>
     <cardOutsideDeck blueprintId="13_3" horizontal="false" title="A Tragedy Has Occurred"/>
@@ -79,8 +79,8 @@
     <cardOutsideDeck blueprintId="13_38" horizontal="false" title="Planetary Defenses"/>
     <cardOutsideDeck blueprintId="203_13" horizontal="false" title="Planetary Defenses"/>
     <cardOutsideDeck blueprintId="200_28" horizontal="false" title="Simple Tricks And Nonsense"/>
-    <cardOutsideDeck blueprintId="200_29" horizontal="false" title="The Republic No Longer Functions"/>
-    <cardOutsideDeck blueprintId="209_15" horizontal="false" title="There Is Another"/>
+    <cardOutsideDeck blueprintId="200_29o" horizontal="false" title="The Republic No Longer Functions"/>
+    <cardOutsideDeck blueprintId="209_15o" horizontal="false" title="There Is Another"/>
     <cardOutsideDeck blueprintId="220_10" horizontal="false" title="Thrown Back"/>
     <cardOutsideDeck blueprintId="13_44" horizontal="false" title="Ultimatum"/>
     <cardOutsideDeck blueprintId="13_47" horizontal="false" title="Wise Advice"/>
@@ -89,4 +89,5 @@
     <cardOutsideDeck blueprintId="200_32" horizontal="false" title="Your Insight Serves You Well"/>
     <cardOutsideDeck blueprintId="13_50" horizontal="false" title="Your Ship?"/>
     <cardOutsideDeck blueprintId="301_5" horizontal="false" title="Your Ship?"/>
+    <cardOutsideDeck blueprintId="200_16" horizontal="false" title="The Mythrol"/>
 </deck>

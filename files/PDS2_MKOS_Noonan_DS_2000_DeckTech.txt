@@ -1,5 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Jabba The Hutt played: GEMP has no card with its text; 6_109 (Jabba The Hutt) stands in -->
+    <!-- No Bargain played: GEMP has no card with its text; 7_233 (No Bargain) stands in -->
+    <!-- Abyssin Ornament played: GEMP has no card with its text; 6_151 (Abyssin Ornament) stands in -->
     <card blueprintId="112_15" horizontal="false" title="My Kind Of Scum"/>
     <card blueprintId="1_189" horizontal="false" title="Myo"/>
     <card blueprintId="1_189" horizontal="false" title="Myo"/>
@@ -31,6 +34,16 @@
     <card blueprintId="6_91" horizontal="false" title="Abyssin"/>
     <card blueprintId="6_91" horizontal="false" title="Abyssin"/>
     <card blueprintId="6_91" horizontal="false" title="Abyssin"/>
+    <card blueprintId="6_150" horizontal="false" title="Well Guarded"/>
+    <card blueprintId="112_17" horizontal="false" title="Power Of The Hutt"/>
+    <card blueprintId="7_234" horizontal="false" title="Oppressive Enforcement"/>
+    <card blueprintId="7_233" horizontal="false" title="No Bargain"/>
+    <card blueprintId="112_11" horizontal="false" title="Hutt Influence"/>
+    <card blueprintId="6_149" horizontal="false" title="Scum And Villainy"/>
+    <card blueprintId="4_134" horizontal="false" title="There Is No Try"/>
+    <card blueprintId="6_143" horizontal="false" title="Den Of Thieves"/>
+    <card blueprintId="1_227" horizontal="false" title="Presence Of The Force"/>
+    <card blueprintId="1_227" horizontal="false" title="Presence Of The Force"/>
     <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
     <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
     <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
@@ -44,16 +57,6 @@
     <card blueprintId="7_256" horizontal="false" title="Jabba's Twerps"/>
     <card blueprintId="7_261" horizontal="false" title="Sacrifice"/>
     <card blueprintId="1_255" horizontal="false" title="Limited Resources"/>
-    <card blueprintId="6_150" horizontal="false" title="Well Guarded"/>
-    <card blueprintId="112_17" horizontal="false" title="Power Of The Hutt"/>
-    <card blueprintId="7_234" horizontal="false" title="Oppressive Enforcement"/>
-    <card blueprintId="7_233" horizontal="false" title="No Bargain"/>
-    <card blueprintId="112_11" horizontal="false" title="Hutt Influence"/>
-    <card blueprintId="6_149" horizontal="false" title="Scum And Villainy"/>
-    <card blueprintId="4_134" horizontal="false" title="There Is No Try"/>
-    <card blueprintId="6_143" horizontal="false" title="Den Of Thieves"/>
-    <card blueprintId="1_227" horizontal="false" title="Presence Of The Force"/>
-    <card blueprintId="1_227" horizontal="false" title="Presence Of The Force"/>
     <card blueprintId="112_20" horizontal="true" title="Tatooine: Desert Heart"/>
     <card blueprintId="1_293" horizontal="true" title="Tatooine: Jundland Wastes"/>
     <card blueprintId="1_294" horizontal="true" title="Tatooine: Lars' Moisture Farm"/>

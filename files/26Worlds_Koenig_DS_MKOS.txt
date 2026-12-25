@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Jabba's Sail Barge: Passenger Deck (PC 2024 D-E1 card) played: GEMP has no card with its text; 6_167 (Jabba's Sail Barge: Passenger Deck) stands in -->
+    <card blueprintId="112_15" horizontal="false" title="My Kind Of Scum"/>
     <card blueprintId="216_2" horizontal="false" title="Alien Mob"/>
     <card blueprintId="216_2" horizontal="false" title="Alien Mob"/>
     <card blueprintId="216_2" horizontal="false" title="Alien Mob"/>
@@ -9,11 +11,11 @@
     <card blueprintId="13_59" horizontal="false" title="Boba Fett, Bounty Hunter"/>
     <card blueprintId="203_24" horizontal="false" title="Cad Bane"/>
     <card blueprintId="106_11" horizontal="false" title="Chall Bekan"/>
-    <card blueprintId="200_79" horizontal="false" title="Dengar With Blaster Carbine"/>
+    <card blueprintId="601_6" horizontal="false" title="Dengar With Blaster Carbine"/>
     <card blueprintId="10_37" horizontal="false" title="Dr. Evazan &amp; Ponda Baba"/>
     <card blueprintId="223_13" horizontal="false" title="Gor Koresh"/>
     <card blueprintId="204_42" horizontal="false" title="Greedo"/>
-    <card blueprintId="205_13^" horizontal="false" title="Hondo Ohnaka"/>
+    <card blueprintId="205_13" horizontal="false" title="Hondo Ohnaka"/>
     <card blueprintId="200_84" horizontal="false" title="Jabba The Hutt"/>
     <card blueprintId="201_25" horizontal="false" title="Jango Fett"/>
     <card blueprintId="211_3" horizontal="false" title="Lady Proxima"/>
@@ -57,7 +59,6 @@
     <card blueprintId="6_168" horizontal="false" title="Nal Hutta"/>
     <card blueprintId="225_30" horizontal="true" title="Tatooine: Desert Heart"/>
     <card blueprintId="6_171" horizontal="true" title="Tatooine: Jabba's Palace"/>
-    <card blueprintId="112_15" horizontal="false" title="My Kind Of Scum"/>
     <card blueprintId="221_19" horizontal="false" title="First Light"/>
     <card blueprintId="221_42" horizontal="false" title="Zuckuss And 4-LOM In Mist Hunter"/>
     <cardOutsideDeck blueprintId="13_51" horizontal="false" title="A Useless Gesture"/>
@@ -79,7 +80,7 @@
     <cardOutsideDeck blueprintId="13_84" horizontal="false" title="Resistance"/>
     <cardOutsideDeck blueprintId="13_86" horizontal="false" title="Secret Plans"/>
     <cardOutsideDeck blueprintId="13_90" horizontal="false" title="There Is No Try"/>
-    <cardOutsideDeck blueprintId="200_99" horizontal="false" title="Vote Of No Confidence"/>
+    <cardOutsideDeck blueprintId="200_99o" horizontal="false" title="Vote Of No Confidence"/>
     <cardOutsideDeck blueprintId="13_96" horizontal="false" title="We'll Let Fate-a Decide, Huh?"/>
     <cardOutsideDeck blueprintId="223_26" horizontal="false" title="We'll Let Fate-a Decide, Huh?"/>
     <cardOutsideDeck blueprintId="13_95" horizontal="false" title="Weapon Of A Sith"/>

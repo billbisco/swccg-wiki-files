@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Dengar (V) (PC Errata 2024 E1 card) played: GEMP has no card with its text; 205_23 (Dengar) stands in -->
+    <!-- Jabba's Through With You played: GEMP has no card with its text; 7_255 (Jabba's Through With You) stands in -->
+    <!-- Ord Mantell (V) played: GEMP has no card with its text; 224_5 (Ord Mantell) stands in -->
+    <card blueprintId="213_32" horizontal="false" title="Shadow Collective"/>
     <card blueprintId="301_3" horizontal="false" title="Asajj Ventress With Lightsabers"/>
     <card blueprintId="212_3" horizontal="false" title="Aurra Sing With Blaster Rifle"/>
     <card blueprintId="209_33" horizontal="false" title="Bala-Tik"/>
@@ -51,7 +55,6 @@
     <card blueprintId="213_26" horizontal="true" title="First Light: Dryden's Study"/>
     <card blueprintId="213_27" horizontal="true" title="First Light: Reception Area"/>
     <card blueprintId="224_5" horizontal="false" title="Ord Mantell"/>
-    <card blueprintId="213_32" horizontal="false" title="Shadow Collective"/>
     <card blueprintId="221_19" horizontal="false" title="First Light"/>
     <card blueprintId="221_42" horizontal="false" title="Zuckuss And 4-LOM In Mist Hunter"/>
     <card blueprintId="213_33" horizontal="false" title="Black Sun Blaster"/>
@@ -75,7 +78,7 @@
     <cardOutsideDeck blueprintId="13_84" horizontal="false" title="Resistance"/>
     <cardOutsideDeck blueprintId="13_86" horizontal="false" title="Secret Plans"/>
     <cardOutsideDeck blueprintId="13_90" horizontal="false" title="There Is No Try"/>
-    <cardOutsideDeck blueprintId="200_99" horizontal="false" title="Vote Of No Confidence"/>
+    <cardOutsideDeck blueprintId="200_99o" horizontal="false" title="Vote Of No Confidence"/>
     <cardOutsideDeck blueprintId="223_26" horizontal="false" title="We'll Let Fate-a Decide, Huh?"/>
     <cardOutsideDeck blueprintId="13_95" horizontal="false" title="Weapon Of A Sith"/>
     <cardOutsideDeck blueprintId="13_98" horizontal="false" title="Wipe Them Out, All Of Them"/>

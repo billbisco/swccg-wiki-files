@@ -1,10 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="9_121" horizontal="false" title="Combat Response"/>
-    <card blueprintId="8_126" horizontal="false" title="Imperial Arrest Order"/>
-    <card blueprintId="9_129" horizontal="false" title="Mobilization Points"/>
-    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
-    <card blueprintId="2_148" horizontal="false" title="Ralltiir"/>
+    <!-- Blizzard 2 (Decipher Errata 1998) played: GEMP has no card with its text; 3_155 (Blizzard 2) stands in -->
     <card blueprintId="7_300" horizontal="false" title="Ralltiir Operations"/>
     <card blueprintId="109_6" horizontal="false" title="4-LOM With Concussion Rifle"/>
     <card blueprintId="3_82" horizontal="false" title="Admiral Ozzel"/>
@@ -27,6 +23,9 @@
     <card blueprintId="110_10" horizontal="false" title="Mara Jade, The Emperor's Hand"/>
     <card blueprintId="2_98" horizontal="false" title="Officer Evax"/>
     <card blueprintId="6_138" horizontal="false" title="Bubo"/>
+    <card blueprintId="9_121" horizontal="false" title="Combat Response"/>
+    <card blueprintId="8_126" horizontal="false" title="Imperial Arrest Order"/>
+    <card blueprintId="9_129" horizontal="false" title="Mobilization Points"/>
     <card blueprintId="4_118" horizontal="false" title="Broken Concentration"/>
     <card blueprintId="7_229" horizontal="false" title="First Strike"/>
     <card blueprintId="9_127" horizontal="false" title="Insignificant Rebellion"/>
@@ -34,10 +33,12 @@
     <card blueprintId="8_131" horizontal="false" title="Search And Destroy"/>
     <card blueprintId="7_240" horizontal="false" title="Secret Plans"/>
     <card blueprintId="8_132" horizontal="false" title="Security Precautions"/>
-    <card blueprintId="2_128" horizontal="false" title="There'll Be Hell To Pay"/>
+    <card blueprintId="2_128o" horizontal="false" title="There'll Be Hell To Pay"/>
+    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
     <card blueprintId="1_249" horizontal="false" title="Imperial Barrier"/>
     <card blueprintId="7_257" horizontal="false" title="Masterful Move"/>
     <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
+    <card blueprintId="2_148" horizontal="false" title="Ralltiir"/>
     <card blueprintId="9_145" horizontal="true" title="Death Star II: Docking Bay"/>
     <card blueprintId="7_281" horizontal="true" title="Desert"/>
     <card blueprintId="7_285" horizontal="true" title="Jungle"/>
@@ -51,8 +52,8 @@
     <card blueprintId="1_301" horizontal="false" title="Devastator"/>
     <card blueprintId="9_162" horizontal="false" title="Saber 1"/>
     <card blueprintId="9_163" horizontal="false" title="Saber 2"/>
-    <card blueprintId="9_165" horizontal="false" title="Saber 4"/>
-    <card blueprintId="110_12" horizontal="false" title="Zuckuss In Mist Hunter"/>
+    <card blueprintId="9_165o" horizontal="false" title="Saber 4"/>
+    <card blueprintId="110_12o" horizontal="false" title="Zuckuss In Mist Hunter"/>
     <card blueprintId="3_155" horizontal="false" title="Blizzard 2"/>
     <card blueprintId="3_156" horizontal="false" title="Blizzard Scout 1"/>
     <card blueprintId="8_170" horizontal="false" title="Tempest 1"/>

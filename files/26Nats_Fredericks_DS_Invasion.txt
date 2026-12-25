@@ -9,9 +9,9 @@
     <card blueprintId="14_76" horizontal="false" title="Captain Daultay Dofine"/>
     <card blueprintId="213_3" horizontal="false" title="Darth Tyranus"/>
     <card blueprintId="203_27" horizontal="false" title="General Grievous"/>
-    <card blueprintId="208_34" horizontal="false" title="Lord Maul With Lightsaber"/>
-    <card blueprintId="208_34" horizontal="false" title="Lord Maul With Lightsaber"/>
-    <card blueprintId="208_34" horizontal="false" title="Lord Maul With Lightsaber"/>
+    <card blueprintId="208_34o" horizontal="false" title="Lord Maul With Lightsaber"/>
+    <card blueprintId="208_34o" horizontal="false" title="Lord Maul With Lightsaber"/>
+    <card blueprintId="208_34o" horizontal="false" title="Lord Maul With Lightsaber"/>
     <card blueprintId="208_35" horizontal="false" title="Lord Sidious"/>
     <card blueprintId="208_35" horizontal="false" title="Lord Sidious"/>
     <card blueprintId="210_40" horizontal="false" title="Nute Gunray"/>

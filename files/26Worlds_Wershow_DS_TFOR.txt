@@ -1,16 +1,18 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Supremacy: Bridge played: GEMP has no card with its text; 225_28 (Supremacy: Bridge) stands in -->
+    <card blueprintId="225_32" horizontal="false" title="The First Order Reigns"/>
     <card blueprintId="212_6" horizontal="false" title="Allegiant General Pryde"/>
     <card blueprintId="222_2" horizontal="false" title="Ap'lek"/>
     <card blueprintId="208_37" horizontal="false" title="Captain Peavey"/>
     <card blueprintId="204_38" horizontal="false" title="Captain Phasma"/>
     <card blueprintId="204_38" horizontal="false" title="Captain Phasma"/>
     <card blueprintId="225_14" horizontal="false" title="Cardo"/>
+    <card blueprintId="204_40" horizontal="false" title="First Order Stormtrooper"/>
+    <card blueprintId="204_40" horizontal="false" title="First Order Stormtrooper"/>
     <card blueprintId="204_39" horizontal="false" title="FN-2003"/>
     <card blueprintId="204_39" horizontal="false" title="FN-2003"/>
     <card blueprintId="208_31" horizontal="false" title="FN-2199 (Nines)"/>
-    <card blueprintId="204_40" horizontal="false" title="First Order Stormtrooper"/>
-    <card blueprintId="204_40" horizontal="false" title="First Order Stormtrooper"/>
     <card blueprintId="204_41" horizontal="false" title="General Hux"/>
     <card blueprintId="204_41" horizontal="false" title="General Hux"/>
     <card blueprintId="209_37" horizontal="false" title="Kylo Ren With Lightsaber"/>
@@ -43,8 +45,8 @@
     <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
     <card blueprintId="1_267" horizontal="false" title="Sense"/>
     <card blueprintId="1_267" horizontal="false" title="Sense"/>
-    <card blueprintId="2_140" horizontal="false" title="Stunning Leader"/>
-    <card blueprintId="2_140" horizontal="false" title="Stunning Leader"/>
+    <card blueprintId="2_140d" horizontal="false" title="Stunning Leader"/>
+    <card blueprintId="2_140d" horizontal="false" title="Stunning Leader"/>
     <card blueprintId="5_159" horizontal="false" title="Trooper Assault"/>
     <card blueprintId="5_159" horizontal="false" title="Trooper Assault"/>
     <card blueprintId="225_15" horizontal="false" title="Crait"/>
@@ -54,8 +56,7 @@
     <card blueprintId="204_52" horizontal="true" title="Jakku: Landing Site"/>
     <card blueprintId="225_28" horizontal="true" title="Supremacy: Bridge"/>
     <card blueprintId="225_29" horizontal="true" title="Supremacy: Throne Room"/>
-    <card blueprintId="225_32" horizontal="false" title="The First Order Reigns"/>
-    <card blueprintId="204_54" horizontal="true" title="Finalizer"/>
+    <card blueprintId="204_54" horizontal="false" title="Finalizer"/>
     <card blueprintId="225_20" horizontal="false" title="Fulminatrix"/>
     <card blueprintId="204_55" horizontal="false" title="Kylo Ren's Command Shuttle"/>
     <card blueprintId="225_27" horizontal="false" title="Supremacy"/>
@@ -75,7 +76,7 @@
     <cardOutsideDeck blueprintId="13_84" horizontal="false" title="Resistance"/>
     <cardOutsideDeck blueprintId="13_86" horizontal="false" title="Secret Plans"/>
     <cardOutsideDeck blueprintId="13_90" horizontal="false" title="There Is No Try"/>
-    <cardOutsideDeck blueprintId="200_99" horizontal="false" title="Vote Of No Confidence"/>
+    <cardOutsideDeck blueprintId="200_99o" horizontal="false" title="Vote Of No Confidence"/>
     <cardOutsideDeck blueprintId="223_26" horizontal="false" title="We'll Let Fate-a Decide, Huh?"/>
     <cardOutsideDeck blueprintId="13_95" horizontal="false" title="Weapon Of A Sith"/>
     <cardOutsideDeck blueprintId="13_98" horizontal="false" title="Wipe Them Out, All Of Them"/>

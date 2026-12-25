@@ -1,31 +1,36 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="1_164" horizontal="false" title="Admiral Motti"/>
-    <card blueprintId="1_174" horizontal="false" title="DS-61-3"/>
-    <card blueprintId="1_173" horizontal="false" title="DS-61-2"/>
-    <card blueprintId="3_84" horizontal="false" title="Captain Lennox"/>
-    <card blueprintId="2_98" horizontal="false" title="Officer Evax"/>
-    <card blueprintId="1_165" horizontal="false" title="Chief Bast"/>
-    <card blueprintId="3_89" horizontal="false" title="Lieutenant Cabbel"/>
-    <card blueprintId="1_185" horizontal="false" title="Lieutenant Tanbris"/>
+    <!-- Death Star played: GEMP has no card with its text; 2_143 (Death Star) stands in -->
+    <!-- Kessel (Dark) played: GEMP has no card with its text; 1_288 (Kessel) stands in -->
+    <!-- Black 3 played: GEMP has no card with its text; 1_300 (Black 3) stands in -->
+    <card blueprintId="1_164o" horizontal="false" title="Admiral Motti"/>
+    <card blueprintId="1_174o" horizontal="false" title="DS-61-3"/>
+    <card blueprintId="1_173o" horizontal="false" title="DS-61-2"/>
+    <card blueprintId="3_84o" horizontal="false" title="Captain Lennox"/>
+    <card blueprintId="2_98o" horizontal="false" title="Officer Evax"/>
+    <card blueprintId="1_165o" horizontal="false" title="Chief Bast"/>
+    <card blueprintId="3_89o" horizontal="false" title="Lieutenant Cabbel"/>
+    <card blueprintId="1_185o" horizontal="false" title="Lieutenant Tanbris"/>
     <card blueprintId="1_178" horizontal="false" title="General Tagge"/>
     <card blueprintId="1_166" horizontal="false" title="Colonel Wullf Yularen"/>
-    <card blueprintId="2_95" horizontal="false" title="Lt. Pol Treidum"/>
-    <card blueprintId="3_88" horizontal="false" title="Imperial Gunner"/>
-    <card blueprintId="2_85" horizontal="false" title="Danz Borin"/>
-    <card blueprintId="1_172" horizontal="false" title="Dr. Evazan"/>
-    <card blueprintId="1_190" horizontal="false" title="Ponda Baba"/>
+    <card blueprintId="2_95o" horizontal="false" title="Lt. Pol Treidum"/>
+    <card blueprintId="3_88o" horizontal="false" title="Imperial Gunner"/>
+    <card blueprintId="2_85o" horizontal="false" title="Danz Borin"/>
+    <card blueprintId="1_172o" horizontal="false" title="Dr. Evazan"/>
+    <card blueprintId="1_190o" horizontal="false" title="Ponda Baba"/>
     <card blueprintId="1_171" horizontal="false" title="Djas Puhr"/>
     <card blueprintId="1_169" horizontal="false" title="Dathcha"/>
-    <card blueprintId="2_97" horizontal="false" title="Mosep"/>
+    <card blueprintId="2_97o" horizontal="false" title="Mosep"/>
     <card blueprintId="1_177" horizontal="false" title="Garindan"/>
     <card blueprintId="1_184" horizontal="false" title="Labria"/>
+    <card blueprintId="2_109o" horizontal="false" title="WED15-l7 'Septoid' Droid"/>
+    <card blueprintId="2_115o" horizontal="false" title="Tractor Beam"/>
     <card blueprintId="1_228" horizontal="false" title="Reactor Terminal"/>
-    <card blueprintId="2_129" horizontal="false" title="Undercover"/>
+    <card blueprintId="2_129o" horizontal="false" title="Undercover"/>
     <card blueprintId="1_238" horizontal="false" title="Counter Assault"/>
     <card blueprintId="1_238" horizontal="false" title="Counter Assault"/>
-    <card blueprintId="1_243" horizontal="false" title="Elis Helrot"/>
-    <card blueprintId="1_243" horizontal="false" title="Elis Helrot"/>
+    <card blueprintId="1_243o" horizontal="false" title="Elis Helrot"/>
+    <card blueprintId="1_243o" horizontal="false" title="Elis Helrot"/>
     <card blueprintId="2_137" horizontal="false" title="Oo-ta Goo-ta, Solo?"/>
     <card blueprintId="1_241" horizontal="false" title="Dark Maneuvers"/>
     <card blueprintId="1_241" horizontal="false" title="Dark Maneuvers"/>
@@ -51,11 +56,10 @@
     <card blueprintId="1_303" horizontal="false" title="TIE Advanced x1"/>
     <card blueprintId="1_303" horizontal="false" title="TIE Advanced x1"/>
     <card blueprintId="1_303" horizontal="false" title="TIE Advanced x1"/>
-    <card blueprintId="3_154" horizontal="false" title="Blizzard 1"/>
-    <card blueprintId="1_318" horizontal="false" title="Ion Cannon"/>
-    <card blueprintId="2_115" horizontal="false" title="Tractor Beam"/>
-    <card blueprintId="1_313" horizontal="false" title="Boosted TIE Cannon"/>
-    <card blueprintId="1_323" horizontal="false" title="Turbolaser Battery"/>
-    <card blueprintId="2_161" horizontal="false" title="Superlaser"/>
-    <card blueprintId="1_314" horizontal="false" title="Dark Jedi Lightsaber"/>
+    <card blueprintId="3_154o" horizontal="false" title="Blizzard 1"/>
+    <card blueprintId="1_318o" horizontal="false" title="Ion Cannon"/>
+    <card blueprintId="1_313o" horizontal="false" title="Boosted TIE Cannon"/>
+    <card blueprintId="1_323o" horizontal="false" title="Turbolaser Battery"/>
+    <card blueprintId="2_161o" horizontal="false" title="Superlaser"/>
+    <card blueprintId="1_314o" horizontal="false" title="Dark Jedi Lightsaber"/>
 </deck>

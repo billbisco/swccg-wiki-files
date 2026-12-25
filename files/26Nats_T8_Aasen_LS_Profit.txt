@@ -2,19 +2,19 @@
 <deck>
     <card blueprintId="211_59" horizontal="false" title="Ahsoka Tano"/>
     <card blueprintId="200_2" horizontal="false" title="Anakin Skywalker, Padawan Learner"/>
-    <card blueprintId="219_28" horizontal="false" title="Artoo"/>
+    <card blueprintId="219_28o" horizontal="false" title="Artoo"/>
     <card blueprintId="223_32" horizontal="false" title="Boushh"/>
     <card blueprintId="10_3" horizontal="false" title="Chewbacca, Protector"/>
     <card blueprintId="112_3" horizontal="false" title="Lando With Vibro-Ax"/>
-    <card blueprintId="200_21" horizontal="false" title="Luke Skywalker, Rebel Scout"/>
-    <card blueprintId="200_21" horizontal="false" title="Luke Skywalker, Rebel Scout"/>
-    <card blueprintId="218_25" horizontal="false" title="Master Luke"/>
+    <card blueprintId="200_21o" horizontal="false" title="Luke Skywalker, Rebel Scout"/>
+    <card blueprintId="200_21o" horizontal="false" title="Luke Skywalker, Rebel Scout"/>
+    <card blueprintId="218_25o" horizontal="false" title="Master Luke"/>
     <card blueprintId="218_3" horizontal="false" title="Master Qui-Gon With Lightsaber"/>
-    <card blueprintId="201_4" horizontal="false" title="Obi-Wan Kenobi"/>
-    <card blueprintId="204_9" horizontal="false" title="Rey"/>
+    <card blueprintId="201_4o" horizontal="false" title="Obi-Wan Kenobi"/>
+    <card blueprintId="204_9o" horizontal="false" title="Rey"/>
     <card blueprintId="204_11" horizontal="false" title="Solo"/>
-    <card blueprintId="11_14" horizontal="false" title="Threepio With His Parts Showing"/>
-    <card blueprintId="213_44" horizontal="false" title="Yoda, Master Of The Force"/>
+    <card blueprintId="11_13" horizontal="false" title="Threepio With His Parts Showing"/>
+    <card blueprintId="213_44o" horizontal="false" title="Yoda, Master Of The Force"/>
     <card blueprintId="221_3" horizontal="false" title="A Gift"/>
     <card blueprintId="200_34" horizontal="false" title="A Good Blaster At Your Side"/>
     <card blueprintId="200_35" horizontal="false" title="Anger, Fear, Aggression"/>
@@ -22,22 +22,22 @@
     <card blueprintId="200_41" horizontal="false" title="I Must Be Allowed To Speak"/>
     <card blueprintId="223_39" horizontal="false" title="Jabba's Last Chance"/>
     <card blueprintId="218_26" horizontal="false" title="Ounee Ta"/>
-    <card blueprintId="201_9" horizontal="false" title="Seeking An Audience"/>
+    <card blueprintId="201_9o" horizontal="false" title="Seeking An Audience"/>
     <card blueprintId="214_13" horizontal="false" title="Alter &amp; Friendly Fire"/>
     <card blueprintId="2_45" horizontal="false" title="Blast The Door, Kid!"/>
     <card blueprintId="6_61" horizontal="false" title="Blaster Deflection"/>
     <card blueprintId="5_38" horizontal="false" title="Clash Of Sabers"/>
     <card blueprintId="5_38" horizontal="false" title="Clash Of Sabers"/>
-    <card blueprintId="216_28" horizontal="false" title="Free Ride &amp; Endor Celebration"/>
-    <card blueprintId="216_28" horizontal="false" title="Free Ride &amp; Endor Celebration"/>
+    <card blueprintId="216_28o" horizontal="false" title="Free Ride &amp; Endor Celebration"/>
+    <card blueprintId="216_28o" horizontal="false" title="Free Ride &amp; Endor Celebration"/>
     <card blueprintId="207_13" horizontal="false" title="I Think I Can Handle Myself"/>
     <card blueprintId="200_53" horizontal="false" title="Impressive, Most Impressive"/>
     <card blueprintId="12_59" horizontal="false" title="Inconsequential Barriers"/>
-    <card blueprintId="200_54" horizontal="false" title="Jedi Levitation"/>
+    <card blueprintId="200_54o" horizontal="false" title="Jedi Levitation"/>
     <card blueprintId="208_20" horizontal="false" title="Mandalorian Mishap"/>
     <card blueprintId="1_97" horizontal="false" title="Nabrun Leids"/>
     <card blueprintId="1_100" horizontal="false" title="Old Ben"/>
-    <card blueprintId="210_24" horizontal="false" title="Quite A Mercenary"/>
+    <card blueprintId="210_24o" horizontal="false" title="Quite A Mercenary"/>
     <card blueprintId="211_30" horizontal="false" title="Rendezvous Point On Tatooine"/>
     <card blueprintId="101_3" horizontal="false" title="Run Luke, Run!"/>
     <card blueprintId="201_15" horizontal="false" title="Sabotage"/>
@@ -57,7 +57,7 @@
     <card blueprintId="205_6" horizontal="true" title="Tatooine: Lars' Moisture Farm"/>
     <card blueprintId="110_4" horizontal="false" title="You Can Either Profit By This..."/>
     <card blueprintId="210_3" horizontal="false" title="Anakin's Lightsaber"/>
-    <card blueprintId="200_70" horizontal="false" title="Han's Heavy Blaster Pistol"/>
+    <card blueprintId="200_70o" horizontal="false" title="Han's Heavy Blaster Pistol"/>
     <card blueprintId="7_161" horizontal="false" title="Leia's Blaster Rifle"/>
     <card blueprintId="9_90" horizontal="false" title="Luke's Lightsaber"/>
     <cardOutsideDeck blueprintId="200_16" horizontal="false" title="The Mythrol"/>
