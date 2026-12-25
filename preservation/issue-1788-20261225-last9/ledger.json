@@ -1,0 +1,46 @@
+{
+ "checked": "Each File version was read from its public swccg.com URL (the new version after its upload, the replaced one before it); the SHA-1 MediaWiki records matches the bytes; SHA-256 recorded. role: replaced = the version an upload on this ticket replaced; new = the version uploaded.",
+ "checked_at": "2026-12-25T17:56:01.155985+00:00",
+ "files": [
+  {
+   "bytes": 6125,
+   "file": "Open QMC Kelly LS 2016 MPC.txt",
+   "mime": "application/xml",
+   "path": "preservation/issue-1788-20261225-last9/1917248aa1c32dabea13beec00ef1c21616b00f3/Open_QMC_Kelly_LS_2016_MPC.txt",
+   "role": "replaced",
+   "sha1": "1917248aa1c32dabea13beec00ef1c21616b00f3",
+   "sha256": "3efeae988ee97528012e2d3eb3add7b0df4a42be0ea1325d0708876203f488fe",
+   "size": 6125,
+   "timestamp": "2026-12-25T17:13:51Z",
+   "title": "File:Open QMC Kelly LS 2016 MPC.txt",
+   "url": "https://swccg.com/wiki/images/archive/8/83/20261225175556%21Open_QMC_Kelly_LS_2016_MPC.txt"
+  },
+  {
+   "bytes": 6221,
+   "file": "Open QMC Kelly LS 2016 MPC.txt",
+   "mime": "application/xml",
+   "path": "preservation/issue-1788-20261225-last9/932491b1c6c0d1d8f6bb5dbeed0f25d9120e74fc/Open_QMC_Kelly_LS_2016_MPC.txt",
+   "role": "new",
+   "sha1": "932491b1c6c0d1d8f6bb5dbeed0f25d9120e74fc",
+   "sha256": "20fc8b9f771597289abf6781102b0ededef2b370762cf494f87afeacd9142627",
+   "size": 6221,
+   "timestamp": "2026-12-25T17:55:56Z",
+   "title": "File:Open QMC Kelly LS 2016 MPC.txt",
+   "url": "https://swccg.com/wiki/images/8/83/Open_QMC_Kelly_LS_2016_MPC.txt"
+  },
+  {
+   "bytes": 4724,
+   "file": "PJP New Sanctuary Feldman LS 1999 Torch.txt",
+   "mime": "application/xml",
+   "path": "preservation/issue-1788-20261225-last9/66bc5a30e53c5e0c7e20d6e6aa02d9809716b176/PJP_New_Sanctuary_Feldman_LS_1999_Torch.txt",
+   "role": "new",
+   "sha1": "66bc5a30e53c5e0c7e20d6e6aa02d9809716b176",
+   "sha256": "3037b5953e348c24d2e77150de8d0fc818531e6a248160547d79f61c8b224d29",
+   "size": 4724,
+   "timestamp": "2026-12-25T17:55:47Z",
+   "title": "File:PJP New Sanctuary Feldman LS 1999 Torch.txt",
+   "url": "https://swccg.com/wiki/images/1/13/PJP_New_Sanctuary_Feldman_LS_1999_Torch.txt"
+  }
+ ],
+ "ticket": "https://github.com/swccg-guild/work/issues/1788"
+}
