@@ -1,5 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Luke Skywalker (Decipher Errata 1998) played: GEMP has no card with its text; 1_19o (Luke Skywalker) stands in -->
+    <!-- Death Star: Trench played: GEMP has no card with its text; 2_62 (Death Star: Trench) stands in -->
+    <card blueprintId="111_4" horizontal="false" title="Massassi Base Operations"/>
     <card blueprintId="9_4" horizontal="false" title="I'll Take The Leader"/>
     <card blueprintId="9_4" horizontal="false" title="I'll Take The Leader"/>
     <card blueprintId="110_1" horizontal="false" title="Boushh"/>
@@ -13,8 +16,8 @@
     <card blueprintId="9_21" horizontal="false" title="Lieutenant Blount"/>
     <card blueprintId="8_18" horizontal="false" title="Lieutenant Greeve"/>
     <card blueprintId="7_29" horizontal="false" title="Lieutenant Naytaan"/>
-    <card blueprintId="1_19" horizontal="false" title="Luke Skywalker"/>
-    <card blueprintId="1_19" horizontal="false" title="Luke Skywalker"/>
+    <card blueprintId="1_19o" horizontal="false" title="Luke Skywalker"/>
+    <card blueprintId="1_19o" horizontal="false" title="Luke Skywalker"/>
     <card blueprintId="9_28" horizontal="false" title="Nien Nunb"/>
     <card blueprintId="108_4" horizontal="false" title="Obi-Wan With Lightsaber"/>
     <card blueprintId="108_4" horizontal="false" title="Obi-Wan With Lightsaber"/>
@@ -27,8 +30,8 @@
     <card blueprintId="10_7" horizontal="false" title="Do, Or Do Not &amp; Wise Advice"/>
     <card blueprintId="7_74" horizontal="false" title="Scrambled Transmission"/>
     <card blueprintId="9_39" horizontal="false" title="Squadron Assignments"/>
-    <card blueprintId="2_42" horizontal="false" title="Attack Run"/>
-    <card blueprintId="2_42" horizontal="false" title="Attack Run"/>
+    <card blueprintId="2_42o" horizontal="false" title="Attack Run"/>
+    <card blueprintId="2_42o" horizontal="false" title="Attack Run"/>
     <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
     <card blueprintId="5_68" horizontal="false" title="Shocking Information"/>
     <card blueprintId="5_68" horizontal="false" title="Shocking Information"/>
@@ -44,7 +47,6 @@
     <card blueprintId="1_136" horizontal="true" title="Yavin 4: Docking Bay"/>
     <card blueprintId="2_68" horizontal="true" title="Yavin 4: Massassi Ruins"/>
     <card blueprintId="1_139" horizontal="true" title="Yavin 4: Massassi War Room"/>
-    <card blueprintId="111_4" horizontal="false" title="Massassi Base Operations"/>
     <card blueprintId="111_2" horizontal="false" title="Artoo-Detoo In Red 5"/>
     <card blueprintId="111_2" horizontal="false" title="Artoo-Detoo In Red 5"/>
     <card blueprintId="9_68" horizontal="false" title="Gold Squadron 1"/>

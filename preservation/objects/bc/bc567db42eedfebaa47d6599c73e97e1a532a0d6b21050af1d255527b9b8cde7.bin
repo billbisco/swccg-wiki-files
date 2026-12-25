@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- Admiral Motti (V) (Virtual Set 2: Our Most Desperate Hour) (Original) played: GEMP has no card with its text; 1102_26 (Admiral Motti) stands in -->
+    <!-- Darth Vader (V) (Virtual Set 1: Legacy) (Numbered black-on-white) played: GEMP has no card with its text; 1101_10 (Darth Vader) stands in -->
+    <!-- Fear Will Keep Them In Line (V) (Virtual Set 2: Our Most Desperate Hour) (PC Errata 2003 rules supplement) played: GEMP has no card with its text; 1102_32o (Fear Will Keep Them In Line (V)) stands in -->
+    <!-- Hyperwave Scan (V) (Virtual Set 3: Revolution) (Original) played: GEMP has no card with its text; 1103_34 (Hyperwave Scan) stands in -->
+    <!-- Death Star played: GEMP has no card with its text; 2_143 (Death Star) stands in -->
+    <!-- Imperial-Class Star Destroyer (V) (Virtual Set 2: Our Most Desperate Hour) (Original) played: GEMP has no card with its text; 1102_36 (Imperial-Class Star Destroyer) stands in -->
+    <!-- Thunderflare played: GEMP has no card with its text; 9_174 (Thunderflare) stands in -->
+    <!-- Death Star Sentry (V) (Virtual Set 2: Our Most Desperate Hour) (Original) played: GEMP has no card with its text; 1102_29 (Death Star Sentry) stands in -->
+    <card blueprintId="111_6" horizontal="false" title="Set Your Course For Alderaan"/>
+    <card blueprintId="9_96" horizontal="false" title="We're In Attack Position Now"/>
+    <card blueprintId="9_97" horizontal="false" title="Admiral Chiraneau"/>
+    <card blueprintId="3_82o" horizontal="false" title="Admiral Ozzel"/>
+    <card blueprintId="9_98" horizontal="false" title="Admiral Piett"/>
+    <card blueprintId="10_33" horizontal="false" title="Captain Gilad Pellaeon"/>
+    <card blueprintId="9_106" horizontal="false" title="Commander Merrejk"/>
+    <card blueprintId="1_173o" horizontal="false" title="DS-61-2"/>
+    <card blueprintId="1_174o" horizontal="false" title="DS-61-3"/>
+    <card blueprintId="10_40" horizontal="false" title="Grand Admiral Thrawn"/>
+    <card blueprintId="2_86" horizontal="false" title="Death Star Gunner"/>
+    <card blueprintId="1102_26" horizontal="false" title="Admiral Motti"/>
+    <card blueprintId="1101_10" horizontal="false" title="Darth Vader"/>
+    <card blueprintId="3_94" horizontal="false" title="Deflector Shield Generators"/>
+    <card blueprintId="7_217" horizontal="false" title="Homing Beacon"/>
+    <card blueprintId="2_115o" horizontal="false" title="Tractor Beam"/>
+    <card blueprintId="2_115o" horizontal="false" title="Tractor Beam"/>
+    <card blueprintId="13_69" horizontal="false" title="Fear Is My Ally"/>
+    <card blueprintId="13_60o" horizontal="false" title="Colo Claw Fish"/>
+    <card blueprintId="11_68" horizontal="false" title="A Million Voices Crying Out"/>
+    <card blueprintId="1104_39o" horizontal="false" title="Imperial Domination"/>
+    <card blueprintId="7_218" horizontal="false" title="A Bright Center To The Universe"/>
+    <card blueprintId="2_118o" horizontal="false" title="Come With Me"/>
+    <card blueprintId="1102_32o" horizontal="false" title="Fear Will Keep Them In Line"/>
+    <card blueprintId="1102_32o" horizontal="false" title="Fear Will Keep Them In Line"/>
+    <card blueprintId="1103_34" horizontal="false" title="Hyperwave Scan"/>
+    <card blueprintId="8_126" horizontal="false" title="Imperial Arrest Order"/>
+    <card blueprintId="1_222" horizontal="false" title="Lateral Damage"/>
+    <card blueprintId="3_108o" horizontal="false" title="Mournful Roar"/>
+    <card blueprintId="2_130" horizontal="false" title="Commence Primary Ignition"/>
+    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
+    <card blueprintId="1_244o" horizontal="false" title="Emergency Deployment"/>
+    <card blueprintId="1_244o" horizontal="false" title="Emergency Deployment"/>
+    <card blueprintId="7_254o" horizontal="false" title="In Range"/>
+    <card blueprintId="7_254o" horizontal="false" title="In Range"/>
+    <card blueprintId="9_137" horizontal="false" title="Imperial Command"/>
+    <card blueprintId="12_152" horizontal="false" title="Masterful Move &amp; Endor Occupation"/>
+    <card blueprintId="3_131" horizontal="false" title="Our First Catch Of The Day"/>
+    <card blueprintId="3_131" horizontal="false" title="Our First Catch Of The Day"/>
+    <card blueprintId="10_46o" horizontal="false" title="Sense &amp; Uncertain Is The Future"/>
+    <card blueprintId="10_46o" horizontal="false" title="Sense &amp; Uncertain Is The Future"/>
+    <card blueprintId="1_281" horizontal="false" title="Alderaan"/>
+    <card blueprintId="2_143" horizontal="false" title="Death Star"/>
+    <card blueprintId="1_285" horizontal="true" title="Death Star: Docking Bay 327"/>
+    <card blueprintId="8_156" horizontal="false" title="Carida"/>
+    <card blueprintId="7_280" horizontal="true" title="Death Star: Detention Block Control Room"/>
+    <card blueprintId="2_147" horizontal="false" title="Kiffex"/>
+    <card blueprintId="12_168" horizontal="false" title="Malastare"/>
+    <card blueprintId="6_168" horizontal="false" title="Nal Hutta"/>
+    <card blueprintId="7_287" horizontal="false" title="Rendili"/>
+    <card blueprintId="9_152" horizontal="false" title="Accuser"/>
+    <card blueprintId="9_154" horizontal="false" title="Chimaera"/>
+    <card blueprintId="2_152o" horizontal="false" title="Conquest"/>
+    <card blueprintId="1_301" horizontal="false" title="Devastator"/>
+    <card blueprintId="1102_36" horizontal="false" title="Imperial-Class Star Destroyer"/>
+    <card blueprintId="1102_36" horizontal="false" title="Imperial-Class Star Destroyer"/>
+    <card blueprintId="9_174" horizontal="false" title="Thunderflare"/>
+    <card blueprintId="3_153" horizontal="false" title="Tyrant"/>
+    <card blueprintId="9_176" horizontal="false" title="Visage"/>
+    <card blueprintId="2_161o" horizontal="false" title="Superlaser"/>
+    <cardOutsideDeck blueprintId="13_52o" horizontal="false" title="Allegations Of Corruption"/>
+    <cardOutsideDeck blueprintId="13_51" horizontal="false" title="A Useless Gesture"/>
+    <cardOutsideDeck blueprintId="13_54" horizontal="false" title="Battle Order"/>
+    <cardOutsideDeck blueprintId="13_61" horizontal="false" title="Come Here You Big Coward"/>
+    <cardOutsideDeck blueprintId="13_68" horizontal="false" title="Fanfare"/>
+    <cardOutsideDeck blueprintId="13_81" horizontal="false" title="Oppressive Enforcement"/>
+    <cardOutsideDeck blueprintId="13_86" horizontal="false" title="Secret Plans"/>
+    <cardOutsideDeck blueprintId="13_96" horizontal="false" title="We'll Let Fate-a Decide, Huh?"/>
+    <cardOutsideDeck blueprintId="1102_29" horizontal="false" title="Death Star Sentry"/>
+    <cardOutsideDeck blueprintId="13_99" horizontal="false" title="You Cannot Hide Forever"/>
+    <cardOutsideDeck blueprintId="109_9" horizontal="false" title="Crush The Rebellion"/>
+    <cardOutsideDeck blueprintId="9_137" horizontal="false" title="Imperial Command"/>
+    <cardOutsideDeck blueprintId="1104_32o" horizontal="false" title="Captain Lennox"/>
+    <cardOutsideDeck blueprintId="1_318" horizontal="false" title="Ion Cannon"/>
+    <cardOutsideDeck blueprintId="10_38" horizontal="false" title="Evader &amp; Monnok"/>
+    <cardOutsideDeck blueprintId="7_239" horizontal="false" title="Return To Base"/>
+</deck>

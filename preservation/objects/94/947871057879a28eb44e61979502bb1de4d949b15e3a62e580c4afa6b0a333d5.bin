@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- 8D8 played: GEMP has no card with its text; 6_1 (8D8) stands in -->
+    <!-- Descent Into The Dark played: GEMP has no card with its text; 4_20 (Descent Into The Dark) stands in -->
+    <!-- Effective Repairs played: GEMP has no card with its text; 4_49 (Effective Repairs) stands in -->
+    <!-- Nabrun Leids played: GEMP has no card with its text; 1_97 (Nabrun Leids) stands in -->
+    <!-- Put That Down played: GEMP has no card with its text; 5_65 (Put That Down) stands in -->
+    <!-- Dagobah (Light) played: GEMP has no card with its text; 4_84 (Dagobah) stands in -->
+    <!-- Your Insight Serves You Well (Defensive Shield) played: GEMP has no card with its text; 13_49 (Your Insight Serves You Well) stands in -->
+    <card blueprintId="9_2" horizontal="false" title="Combined Fleet Action"/>
+    <card blueprintId="108_3" horizontal="false" title="Luke With Lightsaber"/>
+    <card blueprintId="108_3" horizontal="false" title="Luke With Lightsaber"/>
+    <card blueprintId="108_1" horizontal="false" title="Han With Heavy Blaster Pistol"/>
+    <card blueprintId="108_1" horizontal="false" title="Han With Heavy Blaster Pistol"/>
+    <card blueprintId="108_2" horizontal="false" title="Leia With Blaster Rifle"/>
+    <card blueprintId="108_2" horizontal="false" title="Leia With Blaster Rifle"/>
+    <card blueprintId="10_3" horizontal="false" title="Chewbacca, Protector"/>
+    <card blueprintId="10_3" horizontal="false" title="Chewbacca, Protector"/>
+    <card blueprintId="11_4" horizontal="false" title="Jar Jar Binks"/>
+    <card blueprintId="9_13" horizontal="false" title="General Calrissian"/>
+    <card blueprintId="9_28" horizontal="false" title="Nien Nunb"/>
+    <card blueprintId="9_6" horizontal="false" title="Admiral Ackbar"/>
+    <card blueprintId="9_31" horizontal="false" title="Wedge Antilles, Red Squadron Leader"/>
+    <card blueprintId="11_13" horizontal="false" title="Threepio With His Parts Showing"/>
+    <card blueprintId="6_1" horizontal="false" title="8D8"/>
+    <card blueprintId="6_1" horizontal="false" title="8D8"/>
+    <card blueprintId="10_9" horizontal="false" title="LE-BO2D9 (Leebo)"/>
+    <card blueprintId="10_9" horizontal="false" title="LE-BO2D9 (Leebo)"/>
+    <card blueprintId="1_32o" horizontal="false" title="WED-9-M1 'Bantha' Droid"/>
+    <card blueprintId="1_32o" horizontal="false" title="WED-9-M1 'Bantha' Droid"/>
+    <card blueprintId="13_39" horizontal="false" title="Qui-Gon Jinn, Jedi Master"/>
+    <card blueprintId="13_5" horizontal="false" title="An Unusual Amount Of Fear"/>
+    <card blueprintId="111_1" horizontal="false" title="A New Secret Base"/>
+    <card blueprintId="111_3" horizontal="false" title="Echo Base Garrison"/>
+    <card blueprintId="106_3" horizontal="false" title="Faithful Service"/>
+    <card blueprintId="8_39" horizontal="false" title="I Wonder Who They Found"/>
+    <card blueprintId="8_41" horizontal="false" title="That's One"/>
+    <card blueprintId="8_37" horizontal="false" title="Count Me In"/>
+    <card blueprintId="9_35" horizontal="false" title="I'm With You Too"/>
+    <card blueprintId="9_39" horizontal="false" title="Squadron Assignments"/>
+    <card blueprintId="4_20" horizontal="false" title="Descent Into The Dark"/>
+    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
+    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
+    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
+    <card blueprintId="4_49" horizontal="false" title="Effective Repairs"/>
+    <card blueprintId="4_49" horizontal="false" title="Effective Repairs"/>
+    <card blueprintId="1_97" horizontal="false" title="Nabrun Leids"/>
+    <card blueprintId="1_97" horizontal="false" title="Nabrun Leids"/>
+    <card blueprintId="11_33" horizontal="false" title="End Of A Reign"/>
+    <card blueprintId="12_62" horizontal="false" title="Mindful Of The Future"/>
+    <card blueprintId="4_72" horizontal="false" title="Yoda Stew"/>
+    <card blueprintId="4_72" horizontal="false" title="Yoda Stew"/>
+    <card blueprintId="4_72" horizontal="false" title="Yoda Stew"/>
+    <card blueprintId="5_65" horizontal="false" title="Put That Down"/>
+    <card blueprintId="6_70" horizontal="false" title="Life Debt"/>
+    <card blueprintId="8_56" horizontal="false" title="I Know"/>
+    <card blueprintId="3_61" horizontal="true" title="Hoth: Main Power Generators (1st Marker)"/>
+    <card blueprintId="3_62" horizontal="true" title="Hoth: North Ridge (4th Marker)"/>
+    <card blueprintId="3_57" horizontal="true" title="Hoth: Echo Command Center (War Room)"/>
+    <card blueprintId="3_59" horizontal="true" title="Hoth: Echo Docking Bay"/>
+    <card blueprintId="5_81" horizontal="true" title="Cloud City: Incinerator"/>
+    <card blueprintId="3_55" horizontal="false" title="Hoth"/>
+    <card blueprintId="5_76" horizontal="false" title="Bespin"/>
+    <card blueprintId="4_84" horizontal="false" title="Dagobah"/>
+    <card blueprintId="4_89" horizontal="true" title="Dagobah: Yoda's Hut"/>
+    <card blueprintId="9_68" horizontal="false" title="Gold Squadron 1"/>
+    <card blueprintId="9_74" horizontal="false" title="Home One"/>
+    <card blueprintId="111_2" horizontal="false" title="Artoo-Detoo In Red 5"/>
+    <card blueprintId="9_81" horizontal="false" title="Red Squadron 1"/>
+    <cardOutsideDeck blueprintId="13_16" horizontal="false" title="Don't Do That Again"/>
+    <cardOutsideDeck blueprintId="13_4" horizontal="false" title="Aim High"/>
+    <cardOutsideDeck blueprintId="13_15" horizontal="false" title="Do, Or Do Not"/>
+    <cardOutsideDeck blueprintId="13_37" horizontal="false" title="Ounee Ta"/>
+    <cardOutsideDeck blueprintId="13_47" horizontal="false" title="Wise Advice"/>
+    <cardOutsideDeck blueprintId="13_49" horizontal="false" title="Your Insight Serves You Well"/>
+</deck>

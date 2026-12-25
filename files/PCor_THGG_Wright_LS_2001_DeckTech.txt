@@ -1,13 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="12_89" horizontal="false" title="The Hyperdrive Generator's Gone"/>
-    <card blueprintId="12_42" horizontal="false" title="Credits Will Do Fine"/>
-    <card blueprintId="11_42" horizontal="true" title="Tatooine: City Outskirts"/>
-    <card blueprintId="12_87" horizontal="true" title="Tatooine: Watto's Junkyard"/>
-    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
-    <card blueprintId="8_34" horizontal="false" title="Aim High"/>
-    <card blueprintId="112_4" horizontal="false" title="Ounee Ta"/>
-    <card blueprintId="11_21" horizontal="false" title="The Camp"/>
+    <!-- Sabé played: GEMP has no card with its text; 12_25 (Sabe) stands in -->
+    <!-- Yané played: GEMP has no card with its text; 12_33 (Yane) stands in -->
+    <card blueprintId="12_89o" horizontal="false" title="The Hyperdrive Generator's Gone"/>
     <card blueprintId="11_4" horizontal="false" title="Jar Jar Binks"/>
     <card blueprintId="12_2" horizontal="false" title="Captain Panaka"/>
     <card blueprintId="11_6" horizontal="false" title="Obi-Wan Kenobi, Padawan Learner"/>
@@ -19,16 +14,21 @@
     <card blueprintId="12_16" horizontal="false" title="Master Qui-Gon"/>
     <card blueprintId="12_21" horizontal="false" title="Plo Koon"/>
     <card blueprintId="12_35" horizontal="false" title="Yoda, Senior Council Member"/>
-    <card blueprintId="10_15" horizontal="false" title="Obi-Wan's Journal"/>
+    <card blueprintId="10_15o" horizontal="false" title="Obi-Wan's Journal"/>
+    <card blueprintId="12_42" horizontal="false" title="Credits Will Do Fine"/>
+    <card blueprintId="8_34" horizontal="false" title="Aim High"/>
+    <card blueprintId="112_4" horizontal="false" title="Ounee Ta"/>
+    <card blueprintId="11_21" horizontal="false" title="The Camp"/>
     <card blueprintId="5_17" horizontal="false" title="All My Urchins"/>
-    <card blueprintId="3_32" horizontal="false" title="Bacta Tank"/>
-    <card blueprintId="1_54" horizontal="false" title="Lightsaber Proficiency"/>
+    <card blueprintId="3_32o" horizontal="false" title="Bacta Tank"/>
+    <card blueprintId="1_54o" horizontal="false" title="Lightsaber Proficiency"/>
     <card blueprintId="7_71" horizontal="false" title="Meditation"/>
     <card blueprintId="6_56" horizontal="false" title="Projection Of A Skywalker"/>
     <card blueprintId="6_56" horizontal="false" title="Projection Of A Skywalker"/>
     <card blueprintId="12_49" horizontal="false" title="Thrown Back"/>
     <card blueprintId="1_66" horizontal="false" title="Traffic Control"/>
-    <card blueprintId="11_25" horizontal="false" title="I Did It!"/>
+    <card blueprintId="11_25o" horizontal="false" title="I Did It!"/>
+    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
     <card blueprintId="11_29" horizontal="false" title="A Jedi's Resilience"/>
     <card blueprintId="4_45" horizontal="false" title="Away Put Your Weapon"/>
     <card blueprintId="6_61" horizontal="false" title="Blaster Deflection"/>
@@ -46,6 +46,8 @@
     <card blueprintId="11_40" horizontal="false" title="Too Close For Comfort"/>
     <card blueprintId="4_66" horizontal="false" title="Transmission Terminated"/>
     <card blueprintId="6_79" horizontal="false" title="Weapon Levitation"/>
+    <card blueprintId="11_42" horizontal="true" title="Tatooine: City Outskirts"/>
+    <card blueprintId="12_87" horizontal="true" title="Tatooine: Watto's Junkyard"/>
     <card blueprintId="12_73" horizontal="false" title="Coruscant"/>
     <card blueprintId="12_76" horizontal="true" title="Coruscant: Jedi Council Chamber"/>
     <card blueprintId="12_84" horizontal="false" title="Tatooine"/>

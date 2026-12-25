@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="3_61" horizontal="true" title="Hoth: Main Power Generators (1st Marker)"/>
-    <card blueprintId="3_62" horizontal="true" title="Hoth: North Ridge (4th Marker)"/>
-    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
-    <card blueprintId="111_1" horizontal="false" title="A New Secret Base"/>
+    <!-- Millennium Falcon played: GEMP has no card with its text; 1_143 (Millennium Falcon) stands in -->
     <card blueprintId="5_1" horizontal="false" title="Captain Han Solo"/>
     <card blueprintId="12_1" horizontal="false" title="Captain Madakor"/>
     <card blueprintId="12_2" horizontal="false" title="Captain Panaka"/>
@@ -25,8 +22,9 @@
     <card blueprintId="11_8" horizontal="false" title="Padme Naberrie"/>
     <card blueprintId="11_6" horizontal="false" title="Obi-Wan Kenobi, Padawan Learner"/>
     <card blueprintId="11_10" horizontal="false" title="Qui-Gon Jinn"/>
+    <card blueprintId="111_1" horizontal="false" title="A New Secret Base"/>
     <card blueprintId="8_34" horizontal="false" title="Aim High"/>
-    <card blueprintId="3_32" horizontal="false" title="Bacta Tank"/>
+    <card blueprintId="3_32o" horizontal="false" title="Bacta Tank"/>
     <card blueprintId="3_34" horizontal="false" title="Echo Base Operations"/>
     <card blueprintId="3_37" horizontal="false" title="Ice Storm"/>
     <card blueprintId="3_37" horizontal="false" title="Ice Storm"/>
@@ -34,8 +32,11 @@
     <card blueprintId="6_77" horizontal="false" title="The Signal"/>
     <card blueprintId="6_77" horizontal="false" title="The Signal"/>
     <card blueprintId="6_77" horizontal="false" title="The Signal"/>
-    <card blueprintId="10_16" horizontal="false" title="Out Of Commission &amp; Transmission Terminated"/>
-    <card blueprintId="10_16" horizontal="false" title="Out Of Commission &amp; Transmission Terminated"/>
+    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
+    <card blueprintId="10_16" horizontal="false" title="Out of Commission &amp; Transmission Terminated"/>
+    <card blueprintId="10_16" horizontal="false" title="Out of Commission &amp; Transmission Terminated"/>
+    <card blueprintId="3_61" horizontal="true" title="Hoth: Main Power Generators (1st Marker)"/>
+    <card blueprintId="3_62" horizontal="true" title="Hoth: North Ridge (4th Marker)"/>
     <card blueprintId="8_67" horizontal="false" title="Chandrila"/>
     <card blueprintId="8_68" horizontal="false" title="Endor"/>
     <card blueprintId="3_57" horizontal="true" title="Hoth: Echo Command Center (War Room)"/>

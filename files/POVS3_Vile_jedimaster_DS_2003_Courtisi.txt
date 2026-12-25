@@ -1,15 +1,12 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Jabba The Hutt played: GEMP has no card with its text; 6_109 (Jabba The Hutt) stands in -->
+    <!-- Rodian (V) (Virtual Set 3: Revolution) (Original) played: GEMP has no card with its text; 1103_45 (Rodian) stands in -->
+    <!-- Bossk With Mortar Gun played: GEMP has no card with its text; 110_5 (Bossk With Mortar Gun) stands in -->
+    <!-- Snoova played: GEMP has no card with its text; 10_48 (Snoova) stands in -->
+    <!-- Undercover (V) (Dark) (Virtual Set 3: Revolution) (Original) played: GEMP has no card with its text; 1103_50 (Undercover) stands in -->
     <card blueprintId="110_6" horizontal="false" title="Court Of The Vile Gangster"/>
-    <card blueprintId="6_170" horizontal="true" title="Tatooine: Great Pit Of Carkoon"/>
-    <card blueprintId="6_162" horizontal="true" title="Jabba's Palace: Audience Chamber"/>
-    <card blueprintId="6_164" horizontal="true" title="Jabba's Palace: Dungeon"/>
-    <card blueprintId="109_7" horizontal="false" title="Any Methods Necessary"/>
     <card blueprintId="13_59" horizontal="false" title="Boba Fett, Bounty Hunter"/>
-    <card blueprintId="5_179" horizontal="false" title="Boba Fett's Blaster Rifle"/>
-    <card blueprintId="13_69" horizontal="false" title="Fear Is My Ally"/>
-    <card blueprintId="6_166" horizontal="true" title="Jabba's Palace: Rancor Pit"/>
-    <card blueprintId="1_289" horizontal="false" title="Tatooine"/>
     <card blueprintId="6_122" horizontal="false" title="Salacious Crumb"/>
     <card blueprintId="2_97" horizontal="false" title="Mosep"/>
     <card blueprintId="2_97" horizontal="false" title="Mosep"/>
@@ -19,7 +16,7 @@
     <card blueprintId="6_95" horizontal="false" title="Bane Malar"/>
     <card blueprintId="6_109" horizontal="false" title="Jabba The Hutt"/>
     <card blueprintId="112_14" horizontal="false" title="Mighty Jabba"/>
-    <card blueprintId="2_104" horizontal="false" title="Rodian"/>
+    <card blueprintId="1103_45" horizontal="false" title="Rodian"/>
     <card blueprintId="106_11" horizontal="false" title="Chall Bekan"/>
     <card blueprintId="10_41" horizontal="false" title="Guri"/>
     <card blueprintId="110_9" horizontal="false" title="Jodo Kast"/>
@@ -27,24 +24,24 @@
     <card blueprintId="110_5" horizontal="false" title="Bossk With Mortar Gun"/>
     <card blueprintId="10_48" horizontal="false" title="Snoova"/>
     <card blueprintId="6_121" horizontal="false" title="Ree-Yees"/>
-    <card blueprintId="6_139" horizontal="false" title="Rancor"/>
     <card blueprintId="5_91" horizontal="false" title="Boba Fett"/>
-    <card blueprintId="110_11" horizontal="false" title="Mara Jade's Lightsaber"/>
+    <card blueprintId="6_139" horizontal="false" title="Rancor"/>
     <card blueprintId="5_109" horizontal="false" title="Mandalorian Armor"/>
-    <card blueprintId="4_167" horizontal="false" title="Executor"/>
-    <card blueprintId="9_155" horizontal="false" title="Dominator"/>
+    <card blueprintId="13_69" horizontal="false" title="Fear Is My Ally"/>
     <card blueprintId="7_229" horizontal="false" title="First Strike"/>
     <card blueprintId="6_149" horizontal="false" title="Scum And Villainy"/>
     <card blueprintId="1_228" horizontal="false" title="Reactor Terminal"/>
-    <card blueprintId="5_113" horizontal="false" title="Bounty"/>
-    <card blueprintId="6_141" horizontal="false" title="All Wrapped Up"/>
-    <card blueprintId="5_110" horizontal="false" title="Ability, Ability, Ability"/>
+    <card blueprintId="1103_50" horizontal="false" title="Undercover"/>
+    <card blueprintId="5_113o" horizontal="false" title="Bounty"/>
+    <card blueprintId="6_141o" horizontal="false" title="All Wrapped Up"/>
+    <card blueprintId="5_110o" horizontal="false" title="Ability, Ability, Ability"/>
     <card blueprintId="2_122" horizontal="false" title="Krayt Dragon Bones"/>
-    <card blueprintId="2_132" horizontal="false" title="Ghhhk"/>
-    <card blueprintId="2_132" horizontal="false" title="Ghhhk"/>
+    <card blueprintId="109_7" horizontal="false" title="Any Methods Necessary"/>
+    <card blueprintId="2_132d" horizontal="false" title="Ghhhk"/>
+    <card blueprintId="2_132d" horizontal="false" title="Ghhhk"/>
     <card blueprintId="5_136" horizontal="false" title="Double Back"/>
     <card blueprintId="5_136" horizontal="false" title="Double Back"/>
-    <card blueprintId="10_46" horizontal="false" title="Sense &amp; Uncertain Is The Future"/>
+    <card blueprintId="10_46o" horizontal="false" title="Sense &amp; Uncertain Is The Future"/>
     <card blueprintId="10_30" horizontal="false" title="Alter &amp; Collateral Damage"/>
     <card blueprintId="6_159" horizontal="false" title="Trap Door"/>
     <card blueprintId="6_154" horizontal="false" title="Hidden Weapons"/>
@@ -53,4 +50,15 @@
     <card blueprintId="1_249" horizontal="false" title="Imperial Barrier"/>
     <card blueprintId="6_157" horizontal="false" title="None Shall Pass"/>
     <card blueprintId="6_157" horizontal="false" title="None Shall Pass"/>
+    <card blueprintId="1103_41o" horizontal="false" title="Oo-ta Goo-ta, Solo?"/>
+    <card blueprintId="1103_41o" horizontal="false" title="Oo-ta Goo-ta, Solo?"/>
+    <card blueprintId="6_170" horizontal="true" title="Tatooine: Great Pit Of Carkoon"/>
+    <card blueprintId="6_162" horizontal="true" title="Jabba's Palace: Audience Chamber"/>
+    <card blueprintId="6_164" horizontal="true" title="Jabba's Palace: Dungeon"/>
+    <card blueprintId="6_166" horizontal="true" title="Jabba's Palace: Rancor Pit"/>
+    <card blueprintId="1_289" horizontal="false" title="Tatooine"/>
+    <card blueprintId="4_167" horizontal="false" title="Executor"/>
+    <card blueprintId="9_155" horizontal="false" title="Dominator"/>
+    <card blueprintId="5_179" horizontal="false" title="Boba Fett's Blaster Rifle"/>
+    <card blueprintId="110_11" horizontal="false" title="Mara Jade's Lightsaber"/>
 </deck>

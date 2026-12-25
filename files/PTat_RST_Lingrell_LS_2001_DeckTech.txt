@@ -1,17 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
     <card blueprintId="8_78" horizontal="false" title="Rebel Strike Team"/>
-    <card blueprintId="8_68" horizontal="false" title="Endor"/>
-    <card blueprintId="8_77" horizontal="true" title="Endor: Rebel Landing Site (Forest)"/>
-    <card blueprintId="11_39" horizontal="false" title="Podrace Prep"/>
-    <card blueprintId="11_44" horizontal="true" title="Tatooine: Podrace Arena"/>
-    <card blueprintId="11_47" horizontal="false" title="Anakin's Podracer"/>
-    <card blueprintId="11_24" horizontal="false" title="Boonta Eve Podrace"/>
-    <card blueprintId="9_41" horizontal="false" title="Strike Planning"/>
-    <card blueprintId="8_43" horizontal="false" title="Deactivate The Shield Generator"/>
-    <card blueprintId="11_25" horizontal="false" title="I Did It!"/>
-    <card blueprintId="8_69" horizontal="true" title="Endor: Back Door"/>
-    <card blueprintId="8_70" horizontal="true" title="Endor: Bunker"/>
     <card blueprintId="9_24" horizontal="false" title="Luke Skywalker, Jedi Knight"/>
     <card blueprintId="9_24" horizontal="false" title="Luke Skywalker, Jedi Knight"/>
     <card blueprintId="108_3" horizontal="false" title="Luke With Lightsaber"/>
@@ -30,28 +19,7 @@
     <card blueprintId="7_32" horizontal="false" title="Melas"/>
     <card blueprintId="8_23" horizontal="false" title="Orrimaarko"/>
     <card blueprintId="4_11" horizontal="false" title="Landing Claw"/>
-    <card blueprintId="111_2" horizontal="false" title="Artoo-Detoo In Red 5"/>
-    <card blueprintId="9_74" horizontal="false" title="Home One"/>
-    <card blueprintId="8_90" horizontal="false" title="Explosive Charge"/>
-    <card blueprintId="8_90" horizontal="false" title="Explosive Charge"/>
-    <card blueprintId="8_90" horizontal="false" title="Explosive Charge"/>
-    <card blueprintId="8_63" horizontal="false" title="Throw Me Another Charge"/>
-    <card blueprintId="8_63" horizontal="false" title="Throw Me Another Charge"/>
-    <card blueprintId="8_63" horizontal="false" title="Throw Me Another Charge"/>
-    <card blueprintId="8_63" horizontal="false" title="Throw Me Another Charge"/>
-    <card blueprintId="2_54" horizontal="false" title="Out Of Commission"/>
-    <card blueprintId="2_54" horizontal="false" title="Out Of Commission"/>
-    <card blueprintId="2_54" horizontal="false" title="Out Of Commission"/>
-    <card blueprintId="2_54" horizontal="false" title="Out Of Commission"/>
-    <card blueprintId="2_54" horizontal="false" title="Out Of Commission"/>
-    <card blueprintId="2_54" horizontal="false" title="Out Of Commission"/>
-    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
-    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
-    <card blueprintId="2_48" horizontal="false" title="Double Agent"/>
-    <card blueprintId="2_48" horizontal="false" title="Double Agent"/>
-    <card blueprintId="11_40" horizontal="false" title="Too Close For Comfort"/>
-    <card blueprintId="11_40" horizontal="false" title="Too Close For Comfort"/>
-    <card blueprintId="11_40" horizontal="false" title="Too Close For Comfort"/>
+    <card blueprintId="9_41" horizontal="false" title="Strike Planning"/>
     <card blueprintId="10_7" horizontal="false" title="Do, Or Do Not &amp; Wise Advice"/>
     <card blueprintId="7_62" horizontal="false" title="Goo Nee Tay"/>
     <card blueprintId="8_35" horizontal="false" title="Battle Plan"/>
@@ -60,4 +28,36 @@
     <card blueprintId="11_22" horizontal="false" title="The Shield Is Down!"/>
     <card blueprintId="11_22" horizontal="false" title="The Shield Is Down!"/>
     <card blueprintId="11_22" horizontal="false" title="The Shield Is Down!"/>
+    <card blueprintId="11_24" horizontal="false" title="Boonta Eve Podrace"/>
+    <card blueprintId="8_43o" horizontal="false" title="Deactivate The Shield Generator"/>
+    <card blueprintId="11_25o" horizontal="false" title="I Did It!"/>
+    <card blueprintId="11_39" horizontal="false" title="Podrace Prep"/>
+    <card blueprintId="8_63" horizontal="false" title="Throw Me Another Charge"/>
+    <card blueprintId="8_63" horizontal="false" title="Throw Me Another Charge"/>
+    <card blueprintId="8_63" horizontal="false" title="Throw Me Another Charge"/>
+    <card blueprintId="8_63" horizontal="false" title="Throw Me Another Charge"/>
+    <card blueprintId="2_54" horizontal="false" title="Out Of Commission"/>
+    <card blueprintId="2_54" horizontal="false" title="Out Of Commission"/>
+    <card blueprintId="2_54" horizontal="false" title="Out Of Commission"/>
+    <card blueprintId="2_54" horizontal="false" title="Out Of Commission"/>
+    <card blueprintId="2_54" horizontal="false" title="Out Of Commission"/>
+    <card blueprintId="2_54" horizontal="false" title="Out Of Commission"/>
+    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
+    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
+    <card blueprintId="2_48" horizontal="false" title="Double Agent"/>
+    <card blueprintId="2_48" horizontal="false" title="Double Agent"/>
+    <card blueprintId="11_40" horizontal="false" title="Too Close For Comfort"/>
+    <card blueprintId="11_40" horizontal="false" title="Too Close For Comfort"/>
+    <card blueprintId="11_40" horizontal="false" title="Too Close For Comfort"/>
+    <card blueprintId="8_68" horizontal="false" title="Endor"/>
+    <card blueprintId="8_77" horizontal="true" title="Endor: Rebel Landing Site (Forest)"/>
+    <card blueprintId="11_44" horizontal="true" title="Tatooine: Podrace Arena"/>
+    <card blueprintId="8_69" horizontal="true" title="Endor: Back Door"/>
+    <card blueprintId="8_70" horizontal="true" title="Endor: Bunker"/>
+    <card blueprintId="11_47" horizontal="false" title="Anakin's Podracer"/>
+    <card blueprintId="111_2" horizontal="false" title="Artoo-Detoo In Red 5"/>
+    <card blueprintId="9_74" horizontal="false" title="Home One"/>
+    <card blueprintId="8_90" horizontal="false" title="Explosive Charge"/>
+    <card blueprintId="8_90" horizontal="false" title="Explosive Charge"/>
+    <card blueprintId="8_90" horizontal="false" title="Explosive Charge"/>
 </deck>

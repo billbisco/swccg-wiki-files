@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Wampa (V) (Virtual Set 4: Battle Of Hoth) (Original) played: GEMP has no card with its text; 1104_50 (Wampa) stands in -->
+    <!-- Debris Zone (V) (Virtual Set 4: Battle Of Hoth) (Original) played: GEMP has no card with its text; 1104_35 (Debris Zone) stands in -->
+    <!-- Blizzard 1 (Decipher Errata 1998) played: GEMP has no card with its text; 3_154 (Blizzard 1) stands in -->
+    <!-- AT-AT Cannon (V) (Virtual Set 4: Battle Of Hoth) (Original) played: GEMP has no card with its text; 1104_27 (AT-AT Cannon) stands in -->
     <card blueprintId="7_298" horizontal="false" title="Imperial Occupation"/>
     <card blueprintId="9_113" horizontal="false" title="Lord Vader"/>
     <card blueprintId="108_6" horizontal="false" title="Darth Vader With Lightsaber"/>
@@ -19,26 +23,22 @@
     <card blueprintId="10_41" horizontal="false" title="Guri"/>
     <card blueprintId="14_83" horizontal="false" title="OOM-9"/>
     <card blueprintId="14_72" horizontal="false" title="3B3-888"/>
-    <card blueprintId="3_93" horizontal="false" title="Wampa"/>
-    <card blueprintId="3_93" horizontal="false" title="Wampa"/>
+    <card blueprintId="1104_50" horizontal="false" title="Wampa"/>
+    <card blueprintId="1104_50" horizontal="false" title="Wampa"/>
     <card blueprintId="3_95" horizontal="false" title="Electro-Rangefinder"/>
-    <card blueprintId="13_75" horizontal="false" title="Maul's Double-Bladed Lightsaber"/>
-    <card blueprintId="9_178" horizontal="false" title="Darth Vader's Lightsaber"/>
-    <card blueprintId="110_11" horizontal="false" title="Mara Jade's Lightsaber"/>
-    <card blueprintId="14_128" horizontal="false" title="Energy Shell Launchers"/>
-    <card blueprintId="3_158" horizontal="false" title="AT-AT Cannon"/>
-    <card blueprintId="3_158" horizontal="false" title="AT-AT Cannon"/>
-    <card blueprintId="3_154" horizontal="false" title="Blizzard 1"/>
-    <card blueprintId="3_155" horizontal="false" title="Blizzard 2"/>
-    <card blueprintId="13_56" horizontal="false" title="Blizzard 4"/>
-    <card blueprintId="8_172" horizontal="false" title="Tempest Scout 1"/>
-    <card blueprintId="8_172" horizontal="false" title="Tempest Scout 1"/>
-    <card blueprintId="8_173" horizontal="false" title="Tempest Scout 2"/>
-    <card blueprintId="8_174" horizontal="false" title="Tempest Scout 3"/>
-    <card blueprintId="8_177" horizontal="false" title="Tempest Scout 6"/>
-    <card blueprintId="14_120" horizontal="false" title="AAT Assault Leader"/>
-    <card blueprintId="14_121" horizontal="false" title="Armored Attack Tank"/>
-    <card blueprintId="14_121" horizontal="false" title="Armored Attack Tank"/>
+    <card blueprintId="13_82" horizontal="false" title="Prepare For A Surface Attack"/>
+    <card blueprintId="8_121" horizontal="false" title="Crossfire"/>
+    <card blueprintId="9_126" horizontal="false" title="Inconsequential Losses"/>
+    <card blueprintId="4_134" horizontal="false" title="There Is No Try"/>
+    <card blueprintId="1_228" horizontal="false" title="Reactor Terminal"/>
+    <card blueprintId="3_115" horizontal="false" title="Target The Main Generator"/>
+    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
+    <card blueprintId="1104_35" horizontal="false" title="Debris Zone"/>
+    <card blueprintId="1104_35" horizontal="false" title="Debris Zone"/>
+    <card blueprintId="1104_35" horizontal="false" title="Debris Zone"/>
+    <card blueprintId="3_120" horizontal="false" title="Crash Landing"/>
+    <card blueprintId="3_120" horizontal="false" title="Crash Landing"/>
+    <card blueprintId="3_120" horizontal="false" title="Crash Landing"/>
     <card blueprintId="3_143" horizontal="false" title="Hoth"/>
     <card blueprintId="3_148" horizontal="true" title="Hoth: Ice Plains (5th Marker)"/>
     <card blueprintId="222_9" horizontal="true" title="Hoth: Main Power Generators (1st Marker)"/>
@@ -48,17 +48,21 @@
     <card blueprintId="3_149" horizontal="true" title="Hoth: North Ridge (4th Marker)"/>
     <card blueprintId="104_4" horizontal="true" title="Hoth: Mountains (6th Marker)"/>
     <card blueprintId="3_150" horizontal="true" title="Hoth: Wampa Cave (7th Marker)"/>
-    <card blueprintId="13_82" horizontal="false" title="Prepare For A Surface Attack"/>
-    <card blueprintId="8_121" horizontal="false" title="Crossfire"/>
-    <card blueprintId="9_126" horizontal="false" title="Inconsequential Losses"/>
-    <card blueprintId="4_134" horizontal="false" title="There Is No Try"/>
-    <card blueprintId="1_228" horizontal="false" title="Reactor Terminal"/>
-    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
-    <card blueprintId="3_121" horizontal="false" title="Debris Zone"/>
-    <card blueprintId="3_121" horizontal="false" title="Debris Zone"/>
-    <card blueprintId="3_121" horizontal="false" title="Debris Zone"/>
-    <card blueprintId="3_120" horizontal="false" title="Crash Landing"/>
-    <card blueprintId="3_120" horizontal="false" title="Crash Landing"/>
-    <card blueprintId="3_120" horizontal="false" title="Crash Landing"/>
-    <card blueprintId="3_115" horizontal="false" title="Target The Main Generator"/>
+    <card blueprintId="3_154" horizontal="false" title="Blizzard 1"/>
+    <card blueprintId="1104_29o" horizontal="false" title="Blizzard 2"/>
+    <card blueprintId="13_56" horizontal="false" title="Blizzard 4"/>
+    <card blueprintId="8_170" horizontal="false" title="Tempest 1"/>
+    <card blueprintId="8_172o" horizontal="false" title="Tempest Scout 1"/>
+    <card blueprintId="8_173" horizontal="false" title="Tempest Scout 2"/>
+    <card blueprintId="8_174" horizontal="false" title="Tempest Scout 3"/>
+    <card blueprintId="8_177" horizontal="false" title="Tempest Scout 6"/>
+    <card blueprintId="14_120" horizontal="false" title="AAT Assault Leader"/>
+    <card blueprintId="14_121" horizontal="false" title="Armored Attack Tank"/>
+    <card blueprintId="14_121" horizontal="false" title="Armored Attack Tank"/>
+    <card blueprintId="13_75o" horizontal="false" title="Maul's Double-Bladed Lightsaber"/>
+    <card blueprintId="9_178" horizontal="false" title="Darth Vader's Lightsaber"/>
+    <card blueprintId="110_11" horizontal="false" title="Mara Jade's Lightsaber"/>
+    <card blueprintId="14_128" horizontal="false" title="Energy Shell Launchers"/>
+    <card blueprintId="1104_27" horizontal="false" title="AT-AT Cannon"/>
+    <card blueprintId="1104_27" horizontal="false" title="AT-AT Cannon"/>
 </deck>

@@ -1,14 +1,11 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="200_35" horizontal="false" title="Anger, Fear, Aggression"/>
-    <card blueprintId="1_135" horizontal="false" title="Yavin 4"/>
-    <card blueprintId="1_139" horizontal="true" title="Yavin 4: Massassi War Room"/>
-    <card blueprintId="200_50" horizontal="false" title="Careful Planning"/>
-    <card blueprintId="200_47" horizontal="false" title="Wokling"/>
-    <card blueprintId="9_39" horizontal="false" title="Squadron Assignments"/>
-    <card blueprintId="12_41" horizontal="false" title="Battle Plan &amp; Draw Their Fire"/>
-    <card blueprintId="200_15" horizontal="false" title="Harc Seff"/>
-    <card blueprintId="200_15" horizontal="false" title="Harc Seff"/>
+    <!-- Millennium Falcon played: GEMP has no card with its text; 1_143 (Millennium Falcon) stands in -->
+    <!-- Jabba's Prize (V) (Set 0, Original) played: GEMP has no card with its text; 701_16 (Jabba's Prize) stands in; 2261_67 (Jabba's Prize, Legacy) has the same text -->
+    <card blueprintId="9_4" horizontal="false" title="I'll Take The Leader"/>
+    <card blueprintId="9_4" horizontal="false" title="I'll Take The Leader"/>
+    <card blueprintId="601_262" horizontal="false" title="Harc Seff"/>
+    <card blueprintId="601_262" horizontal="false" title="Harc Seff"/>
     <card blueprintId="10_6" horizontal="false" title="Dash Rendar"/>
     <card blueprintId="11_13" horizontal="false" title="Threepio With His Parts Showing"/>
     <card blueprintId="14_27" horizontal="false" title="Qui-Gon Jinn With Lightsaber"/>
@@ -23,20 +20,23 @@
     <card blueprintId="10_5" horizontal="false" title="Corran Horn"/>
     <card blueprintId="5_1" horizontal="false" title="Captain Han Solo"/>
     <card blueprintId="200_2" horizontal="false" title="Anakin Skywalker, Padawan Learner"/>
-    <card blueprintId="204_9" horizontal="false" title="Rey"/>
+    <card blueprintId="204_9o" horizontal="false" title="Rey"/>
     <card blueprintId="204_8" horizontal="false" title="Poe Dameron"/>
     <card blueprintId="204_4" horizontal="false" title="Chewie With Bowcaster"/>
-    <card blueprintId="202_4" horizontal="false" title="Yoda, Keeper Of The Peace"/>
+    <card blueprintId="202_4o" horizontal="false" title="Yoda, Keeper Of The Peace"/>
     <card blueprintId="9_31" horizontal="false" title="Wedge Antilles, Red Squadron Leader"/>
-    <card blueprintId="9_4" horizontal="false" title="I'll Take The Leader"/>
-    <card blueprintId="9_4" horizontal="false" title="I'll Take The Leader"/>
-    <card blueprintId="5_20" horizontal="false" title="Civil Disorder"/>
-    <card blueprintId="5_24" horizontal="false" title="Haven"/>
-    <card blueprintId="5_24" horizontal="false" title="Haven"/>
+    <card blueprintId="601_39" horizontal="false" title="Anger, Fear, Aggression"/>
+    <card blueprintId="200_47o" horizontal="false" title="Wokling"/>
+    <card blueprintId="9_39" horizontal="false" title="Squadron Assignments"/>
+    <card blueprintId="12_41" horizontal="false" title="Battle Plan &amp; Draw Their Fire"/>
+    <card blueprintId="702_200037" horizontal="false" title="Civil Disorder"/>
+    <card blueprintId="5_24o" horizontal="false" title="Haven"/>
+    <card blueprintId="5_24o" horizontal="false" title="Haven"/>
     <card blueprintId="6_52" horizontal="false" title="A Gift"/>
+    <card blueprintId="200_50" horizontal="false" title="Careful Planning"/>
     <card blueprintId="11_29" horizontal="false" title="A Jedi's Resilience"/>
     <card blueprintId="11_29" horizontal="false" title="A Jedi's Resilience"/>
-    <card blueprintId="204_18" horizontal="false" title="Escape Pod &amp; We're Doomed"/>
+    <card blueprintId="204_18o" horizontal="false" title="Escape Pod &amp; We're Doomed"/>
     <card blueprintId="12_59" horizontal="false" title="Inconsequential Barriers"/>
     <card blueprintId="12_59" horizontal="false" title="Inconsequential Barriers"/>
     <card blueprintId="1_70" horizontal="false" title="A Few Maneuvers"/>
@@ -51,13 +51,30 @@
     <card blueprintId="12_53" horizontal="false" title="All Wings Report In &amp; Darklighter Spin"/>
     <card blueprintId="10_8" horizontal="false" title="Houjix &amp; Out Of Nowhere"/>
     <card blueprintId="10_8" horizontal="false" title="Houjix &amp; Out Of Nowhere"/>
-    <card blueprintId="200_48" horizontal="false" title="Alter"/>
+    <card blueprintId="601_239" horizontal="false" title="Alter"/>
     <card blueprintId="1_109" horizontal="false" title="Sense"/>
     <card blueprintId="201_13" horizontal="false" title="Hear Me Baby, Hold Together"/>
+    <card blueprintId="1_135" horizontal="false" title="Yavin 4"/>
+    <card blueprintId="1_139" horizontal="true" title="Yavin 4: Massassi War Room"/>
     <card blueprintId="14_49" horizontal="true" title="Naboo: Boss Nass' Chambers"/>
     <card blueprintId="12_79" horizontal="true" title="Naboo: Battle Plains"/>
     <card blueprintId="1_143" horizontal="false" title="Millennium Falcon"/>
     <card blueprintId="200_64" horizontal="false" title="Overseer"/>
     <card blueprintId="10_17" horizontal="false" title="Outrider"/>
     <card blueprintId="111_2" horizontal="false" title="Artoo-Detoo In Red 5"/>
+    <cardOutsideDeck blueprintId="13_3o" horizontal="false" title="A Tragedy Has Occurred"/>
+    <cardOutsideDeck blueprintId="702_200025" horizontal="false" title="Affect Mind"/>
+    <cardOutsideDeck blueprintId="13_4" horizontal="false" title="Aim High"/>
+    <cardOutsideDeck blueprintId="13_8" horizontal="false" title="Battle Plan"/>
+    <cardOutsideDeck blueprintId="13_15" horizontal="false" title="Do, Or Do Not"/>
+    <cardOutsideDeck blueprintId="13_16" horizontal="false" title="Don't Do That Again"/>
+    <cardOutsideDeck blueprintId="702_200027o" horizontal="false" title="Goldenrod"/>
+    <cardOutsideDeck blueprintId="13_22" horizontal="false" title="He Can Go About His Business"/>
+    <cardOutsideDeck blueprintId="200_28" horizontal="false" title="Simple Tricks And Nonsense"/>
+    <cardOutsideDeck blueprintId="200_29o" horizontal="false" title="The Republic No Longer Functions"/>
+    <cardOutsideDeck blueprintId="702_200030" horizontal="false" title="Weapons Display"/>
+    <cardOutsideDeck blueprintId="13_47" horizontal="false" title="Wise Advice"/>
+    <cardOutsideDeck blueprintId="702_200031" horizontal="false" title="Yavin Sentry"/>
+    <cardOutsideDeck blueprintId="200_32o" horizontal="false" title="Your Insight Serves You Well"/>
+    <cardOutsideDeck blueprintId="701_16" horizontal="false" title="Jabba's Prize"/>
 </deck>

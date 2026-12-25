@@ -1,14 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Jabba The Hutt played: GEMP has no card with its text; 6_109 (Jabba The Hutt) stands in -->
     <card blueprintId="110_6" horizontal="false" title="Court Of The Vile Gangster"/>
-    <card blueprintId="6_162" horizontal="true" title="Jabba's Palace: Audience Chamber"/>
-    <card blueprintId="6_170" horizontal="true" title="Tatooine: Great Pit Of Carkoon"/>
-    <card blueprintId="6_164" horizontal="true" title="Jabba's Palace: Dungeon"/>
-    <card blueprintId="1_289" horizontal="false" title="Tatooine"/>
-    <card blueprintId="9_150" horizontal="false" title="Sullust"/>
-    <card blueprintId="6_167" horizontal="true" title="Jabba's Sail Barge: Passenger Deck"/>
-    <card blueprintId="7_282" horizontal="true" title="Executor: Docking Bay"/>
-    <card blueprintId="9_145" horizontal="true" title="Death Star II: Docking Bay"/>
+    <card blueprintId="9_92" horizontal="false" title="Battle Deployment"/>
     <card blueprintId="6_109" horizontal="false" title="Jabba The Hutt"/>
     <card blueprintId="6_101" horizontal="false" title="Ephant Mon"/>
     <card blueprintId="7_168" horizontal="false" title="Boelo"/>
@@ -24,7 +18,7 @@
     <card blueprintId="110_10" horizontal="false" title="Mara Jade, The Emperor's Hand"/>
     <card blueprintId="6_110" horizontal="false" title="J'Quille"/>
     <card blueprintId="1_183" horizontal="false" title="Kitik Keed'kak"/>
-    <card blueprintId="1_176" horizontal="false" title="Feltipern Trevagg"/>
+    <card blueprintId="1_176o" horizontal="false" title="Feltipern Trevagg"/>
     <card blueprintId="2_85" horizontal="false" title="Danz Borin"/>
     <card blueprintId="7_195" horizontal="false" title="Outer Rim Scout"/>
     <card blueprintId="7_195" horizontal="false" title="Outer Rim Scout"/>
@@ -34,17 +28,11 @@
     <card blueprintId="9_106" horizontal="false" title="Commander Merrejk"/>
     <card blueprintId="1_172" horizontal="false" title="Dr. Evazan"/>
     <card blueprintId="5_94" horizontal="false" title="Cloud City Engineer"/>
-    <card blueprintId="2_107" horizontal="false" title="U-3PO (Yoo-Threepio)"/>
+    <card blueprintId="2_107o" horizontal="false" title="U-3PO (Yoo-Threepio)"/>
     <card blueprintId="1_189" horizontal="false" title="Myo"/>
-    <card blueprintId="110_12" horizontal="false" title="Zuckuss In Mist Hunter"/>
-    <card blueprintId="109_10" horizontal="false" title="Dengar In Punishing One"/>
-    <card blueprintId="7_301" horizontal="false" title="Bossk In Hound's Tooth"/>
-    <card blueprintId="4_169" horizontal="false" title="IG-2000"/>
-    <card blueprintId="7_304" horizontal="false" title="Jabba's Space Cruiser"/>
-    <card blueprintId="6_172" horizontal="false" title="Jabba's Sail Barge"/>
-    <card blueprintId="110_11" horizontal="false" title="Mara Jade's Lightsaber"/>
+    <card blueprintId="7_214" horizontal="false" title="Sarlacc"/>
     <card blueprintId="7_233" horizontal="false" title="No Bargain"/>
-    <card blueprintId="6_141" horizontal="false" title="All Wrapped Up"/>
+    <card blueprintId="6_141o" horizontal="false" title="All Wrapped Up"/>
     <card blueprintId="112_17" horizontal="false" title="Power Of The Hutt"/>
     <card blueprintId="9_133" horizontal="false" title="You Cannot Hide Forever"/>
     <card blueprintId="6_149" horizontal="false" title="Scum And Villainy"/>
@@ -58,6 +46,19 @@
     <card blueprintId="7_257" horizontal="false" title="Masterful Move"/>
     <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
     <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
-    <card blueprintId="9_92" horizontal="false" title="Battle Deployment"/>
-    <card blueprintId="7_214" horizontal="false" title="Sarlacc"/>
+    <card blueprintId="6_162" horizontal="true" title="Jabba's Palace: Audience Chamber"/>
+    <card blueprintId="6_170" horizontal="true" title="Tatooine: Great Pit Of Carkoon"/>
+    <card blueprintId="6_164" horizontal="true" title="Jabba's Palace: Dungeon"/>
+    <card blueprintId="1_289" horizontal="false" title="Tatooine"/>
+    <card blueprintId="9_150" horizontal="false" title="Sullust"/>
+    <card blueprintId="6_167" horizontal="true" title="Jabba's Sail Barge: Passenger Deck"/>
+    <card blueprintId="7_282" horizontal="true" title="Executor: Docking Bay"/>
+    <card blueprintId="9_145" horizontal="true" title="Death Star II: Docking Bay"/>
+    <card blueprintId="110_12o" horizontal="false" title="Zuckuss In Mist Hunter"/>
+    <card blueprintId="109_10" horizontal="false" title="Dengar In Punishing One"/>
+    <card blueprintId="7_301" horizontal="false" title="Bossk In Hound's Tooth"/>
+    <card blueprintId="4_169" horizontal="false" title="IG-2000"/>
+    <card blueprintId="7_304" horizontal="false" title="Jabba's Space Cruiser"/>
+    <card blueprintId="6_172" horizontal="false" title="Jabba's Sail Barge"/>
+    <card blueprintId="110_11" horizontal="false" title="Mara Jade's Lightsaber"/>
 </deck>

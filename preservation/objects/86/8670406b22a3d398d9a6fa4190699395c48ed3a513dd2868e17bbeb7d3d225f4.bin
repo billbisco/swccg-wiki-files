@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- Chewbacca (V) (Virtual Set 3: Revolution) (Original) played: GEMP has no card with its text; 1103_4 (Chewbacca) stands in -->
+    <!-- Luke Skywalker (V) (Virtual Set 1: Legacy) (Numbered) played: GEMP has no card with its text; 1101_5 (Luke Skywalker) stands in -->
+    <!-- BoShek (V) (Virtual Set 1: Legacy) (Numbered) played: GEMP has no card with its text; 1101_1 (BoShek) stands in -->
+    <!-- Commander Vanden Willard (V) (Virtual Set 3: Revolution) (Original) played: GEMP has no card with its text; 1103_7 (Commander Vanden Willard) stands in -->
+    <!-- Wokling (V) (Virtual Set 3: Revolution) (Original) played: GEMP has no card with its text; 1103_25 (Wokling) stands in -->
+    <!-- Advance Preparation (V) (Virtual Set 3: Revolution) (Original) played: GEMP has no card with its text; 1103_2 (Advanced Preparation) stands in -->
+    <!-- Millennium Falcon played: GEMP has no card with its text; 1_143 (Millennium Falcon) stands in -->
+    <!-- Death Star: Trench played: GEMP has no card with its text; 2_62 (Death Star: Trench) stands in -->
+    <!-- Affect Mind (V) (Virtual Set 2: Our Most Desperate Hour) (Original) played: GEMP has no card with its text; 1102_1 (Affect Mind) stands in -->
+    <!-- Yavin Sentry (V) (Virtual Set 2: Our Most Desperate Hour) (Original) played: GEMP has no card with its text; 1102_25 (Yavin Sentry) stands in -->
+    <card blueprintId="7_139" horizontal="false" title="Rescue The Princess"/>
+    <card blueprintId="111_5" horizontal="false" title="Prisoner 2187"/>
+    <card blueprintId="2_14" horizontal="false" title="R2-D2 (Artoo-Detoo)"/>
+    <card blueprintId="13_29o" horizontal="false" title="Leia, Rebel Princess"/>
+    <card blueprintId="1103_4" horizontal="false" title="Chewbacca"/>
+    <card blueprintId="5_1o" horizontal="false" title="Captain Han Solo"/>
+    <card blueprintId="1101_5" horizontal="false" title="Luke Skywalker"/>
+    <card blueprintId="108_4" horizontal="false" title="Obi-Wan With Lightsaber"/>
+    <card blueprintId="108_4" horizontal="false" title="Obi-Wan With Lightsaber"/>
+    <card blueprintId="1101_1" horizontal="false" title="BoShek"/>
+    <card blueprintId="1103_7" horizontal="false" title="Commander Vanden Willard"/>
+    <card blueprintId="13_27" horizontal="false" title="Lando Calrissian, Scoundrel"/>
+    <card blueprintId="10_6" horizontal="false" title="Dash Rendar"/>
+    <card blueprintId="6_50" horizontal="false" title="Hidden Compartment"/>
+    <card blueprintId="10_15o" horizontal="false" title="Obi-Wan's Journal"/>
+    <card blueprintId="4_15o" horizontal="false" title="Retractable Arm"/>
+    <card blueprintId="1103_3o" horizontal="false" title="Cell 2187"/>
+    <card blueprintId="9_39" horizontal="false" title="Squadron Assignments"/>
+    <card blueprintId="1103_25" horizontal="false" title="Wokling"/>
+    <card blueprintId="13_5" horizontal="false" title="An Unusual Amount Of Fear"/>
+    <card blueprintId="1_46" horizontal="false" title="Death Star Plans"/>
+    <card blueprintId="11_18o" horizontal="false" title="Great Shot, Kid!"/>
+    <card blueprintId="5_25" horizontal="false" title="Hero Of A Thousand Devices"/>
+    <card blueprintId="12_49" horizontal="false" title="Thrown Back"/>
+    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
+    <card blueprintId="11_29" horizontal="false" title="A Jedi's Resilience"/>
+    <card blueprintId="1103_2" horizontal="false" title="Advanced Preparation"/>
+    <card blueprintId="1103_2" horizontal="false" title="Advanced Preparation"/>
+    <card blueprintId="1_87" horizontal="false" title="How Did We Get Into This Mess?"/>
+    <card blueprintId="1_87" horizontal="false" title="How Did We Get Into This Mess?"/>
+    <card blueprintId="1_87" horizontal="false" title="How Did We Get Into This Mess?"/>
+    <card blueprintId="1_87" horizontal="false" title="How Did We Get Into This Mess?"/>
+    <card blueprintId="1_87" horizontal="false" title="How Did We Get Into This Mess?"/>
+    <card blueprintId="8_56" horizontal="false" title="I Know"/>
+    <card blueprintId="5_57" horizontal="false" title="Lift Tube Escape"/>
+    <card blueprintId="5_57" horizontal="false" title="Lift Tube Escape"/>
+    <card blueprintId="5_57" horizontal="false" title="Lift Tube Escape"/>
+    <card blueprintId="5_57" horizontal="false" title="Lift Tube Escape"/>
+    <card blueprintId="5_63" horizontal="false" title="Protector"/>
+    <card blueprintId="12_66" horizontal="false" title="Rebel Artillery"/>
+    <card blueprintId="12_66" horizontal="false" title="Rebel Artillery"/>
+    <card blueprintId="7_118" horizontal="true" title="Death Star: Detention Block Corridor"/>
+    <card blueprintId="1_124" horizontal="true" title="Death Star: Docking Bay 327"/>
+    <card blueprintId="1_136" horizontal="true" title="Yavin 4: Docking Bay"/>
+    <card blueprintId="1_139" horizontal="true" title="Yavin 4: Massassi War Room"/>
+    <card blueprintId="12_76" horizontal="true" title="Coruscant: Jedi Council Chamber"/>
+    <card blueprintId="7_117" horizontal="false" title="Death Star"/>
+    <card blueprintId="1_135" horizontal="false" title="Yavin 4"/>
+    <card blueprintId="9_74" horizontal="false" title="Home One"/>
+    <card blueprintId="1_143" horizontal="false" title="Millennium Falcon"/>
+    <card blueprintId="10_17" horizontal="false" title="Outrider"/>
+    <card blueprintId="1103_18o" horizontal="false" title="Red 5"/>
+    <card blueprintId="2_72" horizontal="false" title="Red 6"/>
+    <card blueprintId="8_81" horizontal="false" title="Chewie's AT-ST"/>
+    <card blueprintId="1_148" horizontal="false" title="Lift Tube"/>
+    <card blueprintId="1_148" horizontal="false" title="Lift Tube"/>
+    <card blueprintId="7_153" horizontal="false" title="Patrol Craft"/>
+    <card blueprintId="3_71o" horizontal="false" title="Anakin's Lightsaber"/>
+    <card blueprintId="8_86" horizontal="false" title="Chewbacca's Bowcaster"/>
+    <card blueprintId="1101_4o" horizontal="false" title="Han's Heavy Blaster Pistol"/>
+    <cardOutsideDeck blueprintId="2_42o" horizontal="false" title="Attack Run"/>
+    <cardOutsideDeck blueprintId="2_62" horizontal="true" title="Death Star: Trench"/>
+    <cardOutsideDeck blueprintId="1_158o" horizontal="false" title="Proton Torpedoes"/>
+    <cardOutsideDeck blueprintId="1102_1" horizontal="false" title="Affect Mind"/>
+    <cardOutsideDeck blueprintId="13_15" horizontal="false" title="Do, Or Do Not"/>
+    <cardOutsideDeck blueprintId="13_16" horizontal="false" title="Don't Do That Again"/>
+    <cardOutsideDeck blueprintId="13_35" horizontal="false" title="Only Jedi Carry That Weapon"/>
+    <cardOutsideDeck blueprintId="13_44" horizontal="false" title="Ultimatum"/>
+    <cardOutsideDeck blueprintId="13_47" horizontal="false" title="Wise Advice"/>
+    <cardOutsideDeck blueprintId="1102_25" horizontal="false" title="Yavin Sentry"/>
+</deck>

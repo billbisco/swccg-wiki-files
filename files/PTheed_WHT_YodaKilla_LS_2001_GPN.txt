@@ -1,19 +1,11 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="13_5" horizontal="false" title="An Unusual Amount Of Fear"/>
-    <card blueprintId="11_47" horizontal="false" title="Anakin's Podracer"/>
-    <card blueprintId="11_24" horizontal="false" title="Boonta Eve Podrace"/>
-    <card blueprintId="7_62" horizontal="false" title="Goo Nee Tay"/>
-    <card blueprintId="13_24" horizontal="false" title="Inner Strength"/>
-    <card blueprintId="13_31" horizontal="true" title="Naboo: Theed Palace Generator"/>
-    <card blueprintId="13_32" horizontal="true" title="Naboo: Theed Palace Generator Core"/>
-    <card blueprintId="11_39" horizontal="false" title="Podrace Prep"/>
-    <card blueprintId="11_44" horizontal="true" title="Tatooine: Podrace Arena"/>
+    <!-- Run Luke, Run! played: GEMP has no card with its text; 101_3 (Run Luke, Run!) stands in -->
     <card blueprintId="13_46" horizontal="false" title="We'll Handle This"/>
     <card blueprintId="11_1" horizontal="false" title="Caldera Righim"/>
     <card blueprintId="13_27" horizontal="false" title="Lando Calrissian, Scoundrel"/>
     <card blueprintId="13_27" horizontal="false" title="Lando Calrissian, Scoundrel"/>
-    <card blueprintId="13_29" horizontal="false" title="Leia, Rebel Princess"/>
+    <card blueprintId="13_29o" horizontal="false" title="Leia, Rebel Princess"/>
     <card blueprintId="9_24" horizontal="false" title="Luke Skywalker, Jedi Knight"/>
     <card blueprintId="9_24" horizontal="false" title="Luke Skywalker, Jedi Knight"/>
     <card blueprintId="9_24" horizontal="false" title="Luke Skywalker, Jedi Knight"/>
@@ -25,13 +17,18 @@
     <card blueprintId="11_13" horizontal="false" title="Threepio With His Parts Showing"/>
     <card blueprintId="13_48" horizontal="false" title="Yoda, Master Of The Force"/>
     <card blueprintId="13_48" horizontal="false" title="Yoda, Master Of The Force"/>
+    <card blueprintId="13_5" horizontal="false" title="An Unusual Amount Of Fear"/>
+    <card blueprintId="7_62" horizontal="false" title="Goo Nee Tay"/>
     <card blueprintId="4_16" horizontal="false" title="Anger, Fear, Aggression"/>
     <card blueprintId="4_16" horizontal="false" title="Anger, Fear, Aggression"/>
-    <card blueprintId="5_23" horizontal="false" title="Frozen Assets"/>
     <card blueprintId="9_33" horizontal="false" title="Honor Of The Jedi"/>
     <card blueprintId="8_38" horizontal="false" title="I Hope She's All Right"/>
     <card blueprintId="4_30" horizontal="false" title="Order To Engage"/>
-    <card blueprintId="11_25" horizontal="false" title="I Did It!"/>
+    <card blueprintId="5_23" horizontal="false" title="Frozen Assets"/>
+    <card blueprintId="11_24" horizontal="false" title="Boonta Eve Podrace"/>
+    <card blueprintId="13_24" horizontal="false" title="Inner Strength"/>
+    <card blueprintId="11_25o" horizontal="false" title="I Did It!"/>
+    <card blueprintId="11_39" horizontal="false" title="Podrace Prep"/>
     <card blueprintId="11_30" horizontal="false" title="A Step Backward"/>
     <card blueprintId="11_30" horizontal="false" title="A Step Backward"/>
     <card blueprintId="11_30" horizontal="false" title="A Step Backward"/>
@@ -54,10 +51,14 @@
     <card blueprintId="11_40" horizontal="false" title="Too Close For Comfort"/>
     <card blueprintId="12_72" horizontal="false" title="We Wish To Board At Once"/>
     <card blueprintId="12_72" horizontal="false" title="We Wish To Board At Once"/>
+    <card blueprintId="13_31" horizontal="true" title="Naboo: Theed Palace Generator"/>
+    <card blueprintId="13_32o" horizontal="false" title="Naboo: Theed Palace Generator Core"/>
+    <card blueprintId="11_44" horizontal="true" title="Tatooine: Podrace Arena"/>
+    <card blueprintId="11_47" horizontal="false" title="Anakin's Podracer"/>
     <card blueprintId="13_21" horizontal="false" title="Han, Chewie, And The Falcon"/>
     <card blueprintId="13_21" horizontal="false" title="Han, Chewie, And The Falcon"/>
     <card blueprintId="7_149" horizontal="false" title="Spiral"/>
     <card blueprintId="9_90" horizontal="false" title="Luke's Lightsaber"/>
     <card blueprintId="1_157" horizontal="false" title="Obi-Wan's Lightsaber"/>
-    <card blueprintId="11_49" horizontal="false" title="Qui-Gon Jinn's Lightsaber"/>
+    <card blueprintId="13_40" horizontal="false" title="Qui-Gon's Lightsaber"/>
 </deck>

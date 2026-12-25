@@ -1,13 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="5_164" horizontal="false" title="Bespin"/>
-    <card blueprintId="5_165" horizontal="false" title="Bespin: Cloud City"/>
-    <card blueprintId="7_269" horizontal="true" title="Cloud City: Casino"/>
-    <card blueprintId="7_270" horizontal="true" title="Cloud City: Downtown Plaza"/>
-    <card blueprintId="5_169" horizontal="true" title="Cloud City: East Platform (Docking Bay)"/>
-    <card blueprintId="7_272" horizontal="true" title="Cloud City: Port Town District"/>
-    <card blueprintId="7_273" horizontal="true" title="Cloud City: Upper Walkway"/>
-    <card blueprintId="7_282" horizontal="true" title="Executor: Docking Bay"/>
+    <!-- Trample (Decipher Errata 1998) played: GEMP has no card with its text; 3_138 (Trample) stands in -->
+    <card blueprintId="109_12" horizontal="false" title="This Deal Is Getting Worse All The Time"/>
+    <card blueprintId="9_96" horizontal="false" title="We're In Attack Position Now"/>
+    <card blueprintId="9_96" horizontal="false" title="We're In Attack Position Now"/>
     <card blueprintId="9_97" horizontal="false" title="Admiral Chiraneau"/>
     <card blueprintId="1_164" horizontal="false" title="Admiral Motti"/>
     <card blueprintId="3_82" horizontal="false" title="Admiral Ozzel"/>
@@ -27,21 +23,6 @@
     <card blueprintId="2_97" horizontal="false" title="Mosep"/>
     <card blueprintId="10_45" horizontal="false" title="Prince Xizor"/>
     <card blueprintId="109_11" horizontal="false" title="IG-88 With Riot Gun"/>
-    <card blueprintId="7_301" horizontal="false" title="Bossk In Hound's Tooth"/>
-    <card blueprintId="109_10" horizontal="false" title="Dengar In Punishing One"/>
-    <card blueprintId="9_156" horizontal="false" title="Emperor's Personal Shuttle"/>
-    <card blueprintId="4_167" horizontal="false" title="Executor"/>
-    <card blueprintId="7_309" horizontal="false" title="Vader's Personal Shuttle"/>
-    <card blueprintId="110_12" horizontal="false" title="Zuckuss In Mist Hunter"/>
-    <card blueprintId="3_156" horizontal="false" title="Blizzard Scout 1"/>
-    <card blueprintId="8_170" horizontal="false" title="Tempest 1"/>
-    <card blueprintId="8_172" horizontal="false" title="Tempest Scout 1"/>
-    <card blueprintId="8_174" horizontal="false" title="Tempest Scout 3"/>
-    <card blueprintId="8_176" horizontal="false" title="Tempest Scout 5"/>
-    <card blueprintId="8_177" horizontal="false" title="Tempest Scout 6"/>
-    <card blueprintId="109_12" horizontal="false" title="This Deal Is Getting Worse All The Time"/>
-    <card blueprintId="9_96" horizontal="false" title="We're In Attack Position Now"/>
-    <card blueprintId="9_96" horizontal="false" title="We're In Attack Position Now"/>
     <card blueprintId="8_118" horizontal="false" title="Battle Order"/>
     <card blueprintId="7_223" horizontal="false" title="Cloud City Occupation"/>
     <card blueprintId="109_9" horizontal="false" title="Crush The Rebellion"/>
@@ -50,8 +31,8 @@
     <card blueprintId="9_129" horizontal="false" title="Mobilization Points"/>
     <card blueprintId="7_240" horizontal="false" title="Secret Plans"/>
     <card blueprintId="10_52" horizontal="false" title="There Is No Try &amp; Oppressive Enforcement"/>
-    <card blueprintId="2_128" horizontal="false" title="There'll Be Hell To Pay"/>
-    <card blueprintId="2_132" horizontal="false" title="Ghhhk"/>
+    <card blueprintId="2_128o" horizontal="false" title="There'll Be Hell To Pay"/>
+    <card blueprintId="2_132o" horizontal="false" title="Ghhhk"/>
     <card blueprintId="9_137" horizontal="false" title="Imperial Command"/>
     <card blueprintId="9_137" horizontal="false" title="Imperial Command"/>
     <card blueprintId="9_137" horizontal="false" title="Imperial Command"/>
@@ -60,4 +41,24 @@
     <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
     <card blueprintId="3_138" horizontal="false" title="Trample"/>
     <card blueprintId="3_138" horizontal="false" title="Trample"/>
+    <card blueprintId="5_164" horizontal="false" title="Bespin"/>
+    <card blueprintId="5_165" horizontal="false" title="Bespin: Cloud City"/>
+    <card blueprintId="7_269" horizontal="true" title="Cloud City: Casino"/>
+    <card blueprintId="7_270" horizontal="true" title="Cloud City: Downtown Plaza"/>
+    <card blueprintId="5_169" horizontal="true" title="Cloud City: East Platform (Docking Bay)"/>
+    <card blueprintId="7_272" horizontal="true" title="Cloud City: Port Town District"/>
+    <card blueprintId="7_273" horizontal="true" title="Cloud City: Upper Walkway"/>
+    <card blueprintId="7_282" horizontal="true" title="Executor: Docking Bay"/>
+    <card blueprintId="7_301" horizontal="false" title="Bossk In Hound's Tooth"/>
+    <card blueprintId="109_10" horizontal="false" title="Dengar In Punishing One"/>
+    <card blueprintId="9_156" horizontal="false" title="Emperor's Personal Shuttle"/>
+    <card blueprintId="4_167" horizontal="false" title="Executor"/>
+    <card blueprintId="7_309" horizontal="false" title="Vader's Personal Shuttle"/>
+    <card blueprintId="110_12o" horizontal="false" title="Zuckuss In Mist Hunter"/>
+    <card blueprintId="3_156" horizontal="false" title="Blizzard Scout 1"/>
+    <card blueprintId="8_170" horizontal="false" title="Tempest 1"/>
+    <card blueprintId="8_172o" horizontal="false" title="Tempest Scout 1"/>
+    <card blueprintId="8_174" horizontal="false" title="Tempest Scout 3"/>
+    <card blueprintId="8_176" horizontal="false" title="Tempest Scout 5"/>
+    <card blueprintId="8_177" horizontal="false" title="Tempest Scout 6"/>
 </deck>

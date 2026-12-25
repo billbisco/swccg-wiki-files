@@ -1,5 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Arica played: GEMP has no card with its text; 10_31 (Arica) stands in -->
+    <!-- Snoova played: GEMP has no card with its text; 10_48 (Snoova) stands in -->
+    <!-- Jabba's Through With You played: GEMP has no card with its text; 7_255 (Jabba's Through With You) stands in -->
     <card blueprintId="7_296" horizontal="false" title="Carbon Chamber Testing"/>
     <card blueprintId="110_10" horizontal="false" title="Mara Jade, The Emperor's Hand"/>
     <card blueprintId="10_31" horizontal="false" title="Arica"/>
@@ -11,7 +14,7 @@
     <card blueprintId="109_6" horizontal="false" title="4-LOM With Concussion Rifle"/>
     <card blueprintId="109_11" horizontal="false" title="IG-88 With Riot Gun"/>
     <card blueprintId="108_5" horizontal="false" title="Boba Fett With Blaster Rifle"/>
-    <card blueprintId="110_7" horizontal="false" title="Dengar With Blaster Carbine"/>
+    <card blueprintId="110_7o" horizontal="false" title="Dengar With Blaster Carbine"/>
     <card blueprintId="4_107" horizontal="false" title="Zuckuss"/>
     <card blueprintId="10_41" horizontal="false" title="Guri"/>
     <card blueprintId="10_45" horizontal="false" title="Prince Xizor"/>
@@ -22,23 +25,6 @@
     <card blueprintId="10_48" horizontal="false" title="Snoova"/>
     <card blueprintId="10_48" horizontal="false" title="Snoova"/>
     <card blueprintId="10_42" horizontal="false" title="Jabba's Prize"/>
-    <card blueprintId="5_166" horizontal="true" title="Cloud City: Carbonite Chamber"/>
-    <card blueprintId="5_172" horizontal="true" title="Cloud City: Security Tower"/>
-    <card blueprintId="5_169" horizontal="true" title="Cloud City: East Platform (Docking Bay)"/>
-    <card blueprintId="5_169" horizontal="true" title="Cloud City: East Platform (Docking Bay)"/>
-    <card blueprintId="1_291" horizontal="true" title="Tatooine: Docking Bay 94"/>
-    <card blueprintId="1_291" horizontal="true" title="Tatooine: Docking Bay 94"/>
-    <card blueprintId="7_289" horizontal="true" title="Spaceport Docking Bay"/>
-    <card blueprintId="7_289" horizontal="true" title="Spaceport Docking Bay"/>
-    <card blueprintId="6_162" horizontal="true" title="Jabba's Palace: Audience Chamber"/>
-    <card blueprintId="110_12" horizontal="false" title="Zuckuss In Mist Hunter"/>
-    <card blueprintId="109_8" horizontal="false" title="Boba Fett In Slave I"/>
-    <card blueprintId="7_301" horizontal="false" title="Bossk In Hound's Tooth"/>
-    <card blueprintId="110_8" horizontal="false" title="IG-88 In IG-2000"/>
-    <card blueprintId="109_10" horizontal="false" title="Dengar In Punishing One"/>
-    <card blueprintId="6_172" horizontal="false" title="Jabba's Sail Barge"/>
-    <card blueprintId="110_11" horizontal="false" title="Mara Jade's Lightsaber"/>
-    <card blueprintId="6_180" horizontal="false" title="Vibro-Ax"/>
     <card blueprintId="5_107" horizontal="false" title="Carbonite Chamber Console"/>
     <card blueprintId="9_133" horizontal="false" title="You Cannot Hide Forever"/>
     <card blueprintId="8_126" horizontal="false" title="Imperial Arrest Order"/>
@@ -59,4 +45,21 @@
     <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
     <card blueprintId="1_249" horizontal="false" title="Imperial Barrier"/>
     <card blueprintId="1_249" horizontal="false" title="Imperial Barrier"/>
+    <card blueprintId="5_166" horizontal="true" title="Cloud City: Carbonite Chamber"/>
+    <card blueprintId="5_172" horizontal="true" title="Cloud City: Security Tower"/>
+    <card blueprintId="5_169" horizontal="true" title="Cloud City: East Platform (Docking Bay)"/>
+    <card blueprintId="5_169" horizontal="true" title="Cloud City: East Platform (Docking Bay)"/>
+    <card blueprintId="1_291" horizontal="true" title="Tatooine: Docking Bay 94"/>
+    <card blueprintId="1_291" horizontal="true" title="Tatooine: Docking Bay 94"/>
+    <card blueprintId="7_289" horizontal="true" title="Spaceport Docking Bay"/>
+    <card blueprintId="7_289" horizontal="true" title="Spaceport Docking Bay"/>
+    <card blueprintId="6_162" horizontal="true" title="Jabba's Palace: Audience Chamber"/>
+    <card blueprintId="110_12o" horizontal="false" title="Zuckuss In Mist Hunter"/>
+    <card blueprintId="109_8" horizontal="false" title="Boba Fett In Slave I"/>
+    <card blueprintId="7_301" horizontal="false" title="Bossk In Hound's Tooth"/>
+    <card blueprintId="110_8" horizontal="false" title="IG-88 In IG-2000"/>
+    <card blueprintId="109_10" horizontal="false" title="Dengar In Punishing One"/>
+    <card blueprintId="6_172" horizontal="false" title="Jabba's Sail Barge"/>
+    <card blueprintId="110_11" horizontal="false" title="Mara Jade's Lightsaber"/>
+    <card blueprintId="6_180o" horizontal="false" title="Vibro-Ax"/>
 </deck>

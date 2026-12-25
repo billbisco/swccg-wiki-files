@@ -1,12 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Jabba The Hutt played: GEMP has no card with its text; 6_109 (Jabba The Hutt) stands in -->
     <card blueprintId="12_180" horizontal="false" title="No Money, No Parts, No Deal!"/>
-    <card blueprintId="12_178" horizontal="true" title="Tatooine: Watto's Junkyard"/>
-    <card blueprintId="11_93" horizontal="true" title="Tatooine: Mos Espa"/>
-    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
-    <card blueprintId="12_144" horizontal="false" title="You Cannot Hide Forever &amp; Mobilization Points"/>
-    <card blueprintId="9_132" horizontal="false" title="Something Special Planned For Them"/>
-    <card blueprintId="12_131" horizontal="false" title="Do They Have A Code Clearance?"/>
     <card blueprintId="11_65" horizontal="false" title="Watto"/>
     <card blueprintId="11_65" horizontal="false" title="Watto"/>
     <card blueprintId="11_65" horizontal="false" title="Watto"/>
@@ -19,7 +14,7 @@
     <card blueprintId="110_9" horizontal="false" title="Jodo Kast"/>
     <card blueprintId="9_104" horizontal="false" title="Colonel Davod Jon"/>
     <card blueprintId="10_41" horizontal="false" title="Guri"/>
-    <card blueprintId="110_7" horizontal="false" title="Dengar With Blaster Carbine"/>
+    <card blueprintId="110_7o" horizontal="false" title="Dengar With Blaster Carbine"/>
     <card blueprintId="108_6" horizontal="false" title="Darth Vader With Lightsaber"/>
     <card blueprintId="11_62" horizontal="false" title="Sebulba"/>
     <card blueprintId="10_40" horizontal="false" title="Grand Admiral Thrawn"/>
@@ -28,10 +23,25 @@
     <card blueprintId="3_82" horizontal="false" title="Admiral Ozzel"/>
     <card blueprintId="6_109" horizontal="false" title="Jabba The Hutt"/>
     <card blueprintId="11_58" horizontal="false" title="Gragra"/>
+    <card blueprintId="11_67" horizontal="false" title="Maul's Electrobinoculars"/>
+    <card blueprintId="12_144" horizontal="false" title="You Cannot Hide Forever &amp; Mobilization Points"/>
+    <card blueprintId="9_132" horizontal="false" title="Something Special Planned For Them"/>
+    <card blueprintId="12_131o" horizontal="false" title="Do They Have A Code Clearance?"/>
     <card blueprintId="3_100" horizontal="false" title="Death Squadron"/>
+    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
     <card blueprintId="1_272" horizontal="false" title="The Empire's Back"/>
     <card blueprintId="1_277" horizontal="false" title="Vader's Eye"/>
     <card blueprintId="101_6" horizontal="false" title="Vader's Obsession"/>
+    <card blueprintId="12_178" horizontal="true" title="Tatooine: Watto's Junkyard"/>
+    <card blueprintId="11_93" horizontal="true" title="Tatooine: Mos Espa"/>
+    <card blueprintId="1_296" horizontal="false" title="Yavin 4"/>
+    <card blueprintId="7_283" horizontal="false" title="Fondor"/>
+    <card blueprintId="9_150" horizontal="false" title="Sullust"/>
+    <card blueprintId="2_146" horizontal="false" title="Kashyyyk"/>
+    <card blueprintId="1_289" horizontal="false" title="Tatooine"/>
+    <card blueprintId="12_177" horizontal="true" title="Tatooine: Mos Espa Docking Bay"/>
+    <card blueprintId="9_149" horizontal="false" title="Mon Calamari"/>
+    <card blueprintId="8_157" horizontal="false" title="Endor"/>
     <card blueprintId="11_97" horizontal="false" title="Sebulba's Podracer"/>
     <card blueprintId="9_157" horizontal="false" title="Flagship Executor"/>
     <card blueprintId="9_152" horizontal="false" title="Accuser"/>
@@ -49,14 +59,5 @@
     <card blueprintId="2_155" horizontal="false" title="Victory-Class Star Destroyer"/>
     <card blueprintId="2_155" horizontal="false" title="Victory-Class Star Destroyer"/>
     <card blueprintId="11_99" horizontal="false" title="Maul's Lightsaber"/>
-    <card blueprintId="11_67" horizontal="false" title="Maul's Electrobinoculars"/>
     <card blueprintId="9_180" horizontal="false" title="Heavy Turbolaser Battery"/>
-    <card blueprintId="1_296" horizontal="false" title="Yavin 4"/>
-    <card blueprintId="7_283" horizontal="false" title="Fondor"/>
-    <card blueprintId="9_150" horizontal="false" title="Sullust"/>
-    <card blueprintId="2_146" horizontal="false" title="Kashyyyk"/>
-    <card blueprintId="1_289" horizontal="false" title="Tatooine"/>
-    <card blueprintId="12_177" horizontal="true" title="Tatooine: Mos Espa Docking Bay"/>
-    <card blueprintId="9_149" horizontal="false" title="Mon Calamari"/>
-    <card blueprintId="8_157" horizontal="false" title="Endor"/>
 </deck>

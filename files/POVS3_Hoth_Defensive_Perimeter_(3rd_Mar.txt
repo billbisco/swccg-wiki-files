@@ -1,13 +1,10 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="8_136" horizontal="false" title="Combat Readiness"/>
-    <card blueprintId="3_144" horizontal="true" title="Hoth: Defensive Perimeter (3rd Marker)"/>
-    <card blueprintId="3_148" horizontal="true" title="Hoth: Ice Plains (5th Marker)"/>
-    <card blueprintId="4_158" horizontal="true" title="Dagobah: Cave"/>
-    <card blueprintId="8_161" horizontal="true" title="Endor: Dark Forest"/>
-    <card blueprintId="8_164" horizontal="true" title="Endor: Forest Clearing"/>
-    <card blueprintId="1_294" horizontal="true" title="Tatooine: Lars' Moisture Farm"/>
-    <card blueprintId="1_293" horizontal="true" title="Tatooine: Jundland Wastes"/>
+    <!-- Arica played: GEMP has no card with its text; 10_31 (Arica) stands in -->
+    <!-- Darth Vader (Decipher Errata 1998) played: GEMP has no card with its text; 1_168 (Darth Vader) stands in -->
+    <!-- Labria (V) (Virtual Set 2: Our Most Desperate Hour) (Original) played: GEMP has no card with its text; 1102_40 (Labria) stands in -->
+    <!-- Presence Of The Force played: GEMP has no card with its text; 1_227 (Presence Of The Force) stands in -->
+    <!-- Undercover (V) (Dark) (Virtual Set 3: Revolution) (Original) played: GEMP has no card with its text; 1103_50 (Undercover) stands in -->
     <card blueprintId="10_31" horizontal="false" title="Arica"/>
     <card blueprintId="11_54" horizontal="false" title="Darth Maul"/>
     <card blueprintId="11_54" horizontal="false" title="Darth Maul"/>
@@ -17,16 +14,15 @@
     <card blueprintId="8_94" horizontal="false" title="Commander Igar"/>
     <card blueprintId="110_7" horizontal="false" title="Dengar With Blaster Carbine"/>
     <card blueprintId="1_179" horizontal="false" title="Grand Moff Tarkin"/>
-    <card blueprintId="1_184" horizontal="false" title="Labria"/>
-    <card blueprintId="102_10" horizontal="false" title="Motti"/>
+    <card blueprintId="1102_40" horizontal="false" title="Labria"/>
+    <card blueprintId="1103_40o" horizontal="false" title="Motti"/>
+    <card blueprintId="1103_47o" horizontal="false" title="Tarkin"/>
     <card blueprintId="4_107" horizontal="false" title="Zuckuss"/>
-    <card blueprintId="13_75" horizontal="false" title="Maul's Double-Bladed Lightsaber"/>
-    <card blueprintId="1_324" horizontal="false" title="Vader's Lightsaber"/>
-    <card blueprintId="8_172" horizontal="false" title="Tempest Scout 1"/>
     <card blueprintId="4_116" horizontal="false" title="Bad Feeling Have I"/>
     <card blueprintId="1_227" horizontal="false" title="Presence Of The Force"/>
     <card blueprintId="1_228" horizontal="false" title="Reactor Terminal"/>
-    <card blueprintId="2_129" horizontal="false" title="Undercover"/>
+    <card blueprintId="1103_50" horizontal="false" title="Undercover"/>
+    <card blueprintId="8_136" horizontal="false" title="Combat Readiness"/>
     <card blueprintId="4_136" horizontal="false" title="A Dangerous Time"/>
     <card blueprintId="4_136" horizontal="false" title="A Dangerous Time"/>
     <card blueprintId="4_136" horizontal="false" title="A Dangerous Time"/>
@@ -59,4 +55,14 @@
     <card blueprintId="4_153" horizontal="false" title="Voyeur"/>
     <card blueprintId="4_153" horizontal="false" title="Voyeur"/>
     <card blueprintId="4_153" horizontal="false" title="Voyeur"/>
+    <card blueprintId="3_144" horizontal="true" title="Hoth: Defensive Perimeter (3rd Marker)"/>
+    <card blueprintId="3_148" horizontal="true" title="Hoth: Ice Plains (5th Marker)"/>
+    <card blueprintId="4_158" horizontal="true" title="Dagobah: Cave"/>
+    <card blueprintId="8_161" horizontal="true" title="Endor: Dark Forest"/>
+    <card blueprintId="8_164" horizontal="true" title="Endor: Forest Clearing"/>
+    <card blueprintId="1_294" horizontal="true" title="Tatooine: Lars' Moisture Farm"/>
+    <card blueprintId="1_293" horizontal="true" title="Tatooine: Jundland Wastes"/>
+    <card blueprintId="8_170" horizontal="false" title="Tempest 1"/>
+    <card blueprintId="11_99" horizontal="false" title="Maul's Lightsaber"/>
+    <card blueprintId="1_324" horizontal="false" title="Vader's Lightsaber"/>
 </deck>

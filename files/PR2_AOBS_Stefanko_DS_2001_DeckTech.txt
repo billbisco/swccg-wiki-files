@@ -1,16 +1,14 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="7_275" horizontal="false" title="Coruscant"/>
-    <card blueprintId="7_277" horizontal="true" title="Coruscant: Imperial City"/>
-    <card blueprintId="6_162" horizontal="true" title="Jabba's Palace: Audience Chamber"/>
-    <card blueprintId="112_12" horizontal="true" title="Jabba's Palace: Lower Passages"/>
-    <card blueprintId="1_290" horizontal="true" title="Tatooine: Cantina"/>
-    <card blueprintId="6_171" horizontal="true" title="Tatooine: Jabba's Palace"/>
+    <!-- Snoova played: GEMP has no card with its text; 10_48 (Snoova) stands in -->
+    <!-- Jabba's Through With You played: GEMP has no card with its text; 7_255 (Jabba's Through With You) stands in -->
+    <card blueprintId="10_29" horizontal="false" title="Agents Of Black Sun"/>
+    <card blueprintId="9_95" horizontal="false" title="Intensify The Forward Batteries"/>
     <card blueprintId="6_95" horizontal="false" title="Bane Malar"/>
     <card blueprintId="108_5" horizontal="false" title="Boba Fett With Blaster Rifle"/>
-    <card blueprintId="110_7" horizontal="false" title="Dengar With Blaster Carbine"/>
+    <card blueprintId="110_7o" horizontal="false" title="Dengar With Blaster Carbine"/>
     <card blueprintId="1_171" horizontal="false" title="Djas Puhr"/>
-    <card blueprintId="1_176" horizontal="false" title="Feltipern Trevagg"/>
+    <card blueprintId="1_176o" horizontal="false" title="Feltipern Trevagg"/>
     <card blueprintId="110_9" horizontal="false" title="Jodo Kast"/>
     <card blueprintId="10_45" horizontal="false" title="Prince Xizor"/>
     <card blueprintId="10_45" horizontal="false" title="Prince Xizor"/>
@@ -26,13 +24,7 @@
     <card blueprintId="109_11" horizontal="false" title="IG-88 With Riot Gun"/>
     <card blueprintId="109_6" horizontal="false" title="4-LOM With Concussion Rifle"/>
     <card blueprintId="109_6" horizontal="false" title="4-LOM With Concussion Rifle"/>
-    <card blueprintId="109_8" horizontal="false" title="Boba Fett In Slave I"/>
-    <card blueprintId="7_301" horizontal="false" title="Bossk In Hound's Tooth"/>
-    <card blueprintId="110_12" horizontal="false" title="Zuckuss In Mist Hunter"/>
-    <card blueprintId="6_180" horizontal="false" title="Vibro-Ax"/>
-    <card blueprintId="10_29" horizontal="false" title="Agents Of Black Sun"/>
-    <card blueprintId="9_95" horizontal="false" title="Intensify The Forward Batteries"/>
-    <card blueprintId="6_141" horizontal="false" title="All Wrapped Up"/>
+    <card blueprintId="6_141o" horizontal="false" title="All Wrapped Up"/>
     <card blueprintId="1_210" horizontal="false" title="Blast Door Controls"/>
     <card blueprintId="3_99" horizontal="false" title="Death Mark"/>
     <card blueprintId="7_229" horizontal="false" title="First Strike"/>
@@ -43,21 +35,31 @@
     <card blueprintId="6_149" horizontal="false" title="Scum And Villainy"/>
     <card blueprintId="6_149" horizontal="false" title="Scum And Villainy"/>
     <card blueprintId="8_131" horizontal="false" title="Search And Destroy"/>
-    <card blueprintId="2_128" horizontal="false" title="There'll Be Hell To Pay"/>
-    <card blueprintId="2_128" horizontal="false" title="There'll Be Hell To Pay"/>
+    <card blueprintId="2_128o" horizontal="false" title="There'll Be Hell To Pay"/>
+    <card blueprintId="2_128o" horizontal="false" title="There'll Be Hell To Pay"/>
     <card blueprintId="6_151" horizontal="false" title="Abyssin Ornament"/>
     <card blueprintId="6_151" horizontal="false" title="Abyssin Ornament"/>
     <card blueprintId="10_36" horizontal="false" title="Defensive Fire &amp; Hutt Smooch"/>
     <card blueprintId="1_243" horizontal="false" title="Elis Helrot"/>
     <card blueprintId="1_243" horizontal="false" title="Elis Helrot"/>
-    <card blueprintId="10_39" horizontal="false" title="Ghhhk &amp; Those Rebels Won't Escape Us"/>
+    <card blueprintId="10_39o" horizontal="false" title="Ghhhk &amp; Those Rebels Won't Escape Us"/>
     <card blueprintId="6_154" horizontal="false" title="Hidden Weapons"/>
     <card blueprintId="1_249" horizontal="false" title="Imperial Barrier"/>
     <card blueprintId="7_255" horizontal="false" title="Jabba's Through With You"/>
     <card blueprintId="7_255" horizontal="false" title="Jabba's Through With You"/>
     <card blueprintId="6_157" horizontal="false" title="None Shall Pass"/>
-    <card blueprintId="5_149" horizontal="false" title="Projective Telepathy"/>
+    <card blueprintId="5_149o" horizontal="false" title="Projective Telepathy"/>
     <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
     <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
     <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
+    <card blueprintId="7_275" horizontal="false" title="Coruscant"/>
+    <card blueprintId="7_277" horizontal="true" title="Coruscant: Imperial City"/>
+    <card blueprintId="6_162" horizontal="true" title="Jabba's Palace: Audience Chamber"/>
+    <card blueprintId="112_12" horizontal="true" title="Jabba's Palace: Lower Passages"/>
+    <card blueprintId="1_290" horizontal="true" title="Tatooine: Cantina"/>
+    <card blueprintId="6_171" horizontal="true" title="Tatooine: Jabba's Palace"/>
+    <card blueprintId="109_8" horizontal="false" title="Boba Fett In Slave I"/>
+    <card blueprintId="7_301" horizontal="false" title="Bossk In Hound's Tooth"/>
+    <card blueprintId="110_12o" horizontal="false" title="Zuckuss In Mist Hunter"/>
+    <card blueprintId="6_180o" horizontal="false" title="Vibro-Ax"/>
 </deck>

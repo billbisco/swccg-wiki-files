@@ -1,18 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="13_69" horizontal="false" title="Fear Is My Ally"/>
+    <!-- Trade Federation Droid Control Ship played: GEMP has no card with its text; 12_185 (Trade Federation Droid Control Ship) stands in -->
     <card blueprintId="14_113" horizontal="false" title="Invasion"/>
-    <card blueprintId="12_169" horizontal="false" title="Naboo"/>
-    <card blueprintId="14_114" horizontal="false" title="Blockade Flagship"/>
-    <card blueprintId="12_171" horizontal="true" title="Naboo: Swamp"/>
-    <card blueprintId="14_96" horizontal="false" title="Droid Racks"/>
-    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
-    <card blueprintId="8_116" horizontal="false" title="An Entire Legion Of My Best Troops"/>
-    <card blueprintId="8_121" horizontal="false" title="Crossfire"/>
-    <card blueprintId="12_144" horizontal="false" title="You Cannot Hide Forever &amp; Mobilization Points"/>
-    <card blueprintId="12_170" horizontal="true" title="Naboo: Battle Plains"/>
-    <card blueprintId="12_174" horizontal="true" title="Naboo: Theed Palace Throne Room"/>
-    <card blueprintId="11_54" horizontal="false" title="Darth Maul"/>
+    <card blueprintId="13_74o" horizontal="false" title="Lord Maul"/>
     <card blueprintId="12_112" horizontal="false" title="Nute Gunray"/>
     <card blueprintId="12_112" horizontal="false" title="Nute Gunray"/>
     <card blueprintId="14_86" horizontal="false" title="Rune Haako, Legal Counsel"/>
@@ -33,19 +23,16 @@
     <card blueprintId="14_89" horizontal="false" title="SSA-1015"/>
     <card blueprintId="14_83" horizontal="false" title="OOM-9"/>
     <card blueprintId="14_84" horizontal="false" title="OWO-1 With Backup"/>
-    <card blueprintId="12_186" horizontal="false" title="Battle Droid Blaster Rifle"/>
-    <card blueprintId="12_186" horizontal="false" title="Battle Droid Blaster Rifle"/>
-    <card blueprintId="12_186" horizontal="false" title="Battle Droid Blaster Rifle"/>
-    <card blueprintId="12_186" horizontal="false" title="Battle Droid Blaster Rifle"/>
-    <card blueprintId="12_186" horizontal="false" title="Battle Droid Blaster Rifle"/>
-    <card blueprintId="12_186" horizontal="false" title="Battle Droid Blaster Rifle"/>
-    <card blueprintId="14_118" horizontal="false" title="DFS-327"/>
-    <card blueprintId="14_116" horizontal="false" title="DFS-1015"/>
-    <card blueprintId="14_117" horizontal="false" title="DFS-1308"/>
-    <card blueprintId="12_185" horizontal="false" title="Trade Federation Droid Control Ship"/>
-    <card blueprintId="110_8" horizontal="false" title="IG-88 In IG-2000"/>
-    <card blueprintId="12_182" horizontal="false" title="Maul's Sith Infiltrator"/>
-    <card blueprintId="14_124" horizontal="false" title="TT-6"/>
+    <card blueprintId="13_69" horizontal="false" title="Fear Is My Ally"/>
+    <card blueprintId="14_96" horizontal="false" title="Droid Racks"/>
+    <card blueprintId="8_116" horizontal="false" title="An Entire Legion Of My Best Troops"/>
+    <card blueprintId="8_121" horizontal="false" title="Crossfire"/>
+    <card blueprintId="12_144" horizontal="false" title="You Cannot Hide Forever &amp; Mobilization Points"/>
+    <card blueprintId="14_93" horizontal="false" title="Activate The Droids"/>
+    <card blueprintId="9_126" horizontal="false" title="Inconsequential Losses"/>
+    <card blueprintId="1104_45o" horizontal="false" title="Security Precautions"/>
+    <card blueprintId="1_215" horizontal="false" title="Expand The Empire"/>
+    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
     <card blueprintId="3_130" horizontal="false" title="Oh, Switch Off"/>
     <card blueprintId="3_130" horizontal="false" title="Oh, Switch Off"/>
     <card blueprintId="3_130" horizontal="false" title="Oh, Switch Off"/>
@@ -56,10 +43,22 @@
     <card blueprintId="14_106" horizontal="false" title="Take Them Away"/>
     <card blueprintId="14_104" horizontal="false" title="Master, Destroyers!"/>
     <card blueprintId="14_105" horizontal="false" title="Rolling, Rolling, Rolling"/>
-    <card blueprintId="14_105" horizontal="false" title="Rolling, Rolling, Rolling"/>
-    <card blueprintId="14_105" horizontal="false" title="Rolling, Rolling, Rolling"/>
-    <card blueprintId="14_93" horizontal="false" title="Activate The Droids"/>
-    <card blueprintId="9_126" horizontal="false" title="Inconsequential Losses"/>
-    <card blueprintId="8_132" horizontal="false" title="Security Precautions"/>
-    <card blueprintId="1_215" horizontal="false" title="Expand The Empire"/>
+    <card blueprintId="12_169" horizontal="false" title="Naboo"/>
+    <card blueprintId="12_171" horizontal="true" title="Naboo: Swamp"/>
+    <card blueprintId="12_170o" horizontal="true" title="Naboo: Battle Plains"/>
+    <card blueprintId="12_174" horizontal="true" title="Naboo: Theed Palace Throne Room"/>
+    <card blueprintId="14_114" horizontal="false" title="Blockade Flagship"/>
+    <card blueprintId="14_118" horizontal="false" title="DFS-327"/>
+    <card blueprintId="14_116" horizontal="false" title="DFS-1015"/>
+    <card blueprintId="14_117" horizontal="false" title="DFS-1308"/>
+    <card blueprintId="12_185" horizontal="false" title="Trade Federation Droid Control Ship"/>
+    <card blueprintId="110_8" horizontal="false" title="IG-88 In IG-2000"/>
+    <card blueprintId="12_182" horizontal="false" title="Maul's Sith Infiltrator"/>
+    <card blueprintId="14_124" horizontal="false" title="TT-6"/>
+    <card blueprintId="12_186" horizontal="false" title="Battle Droid Blaster Rifle"/>
+    <card blueprintId="12_186" horizontal="false" title="Battle Droid Blaster Rifle"/>
+    <card blueprintId="12_186" horizontal="false" title="Battle Droid Blaster Rifle"/>
+    <card blueprintId="12_186" horizontal="false" title="Battle Droid Blaster Rifle"/>
+    <card blueprintId="12_186" horizontal="false" title="Battle Droid Blaster Rifle"/>
+    <card blueprintId="12_186" horizontal="false" title="Battle Droid Blaster Rifle"/>
 </deck>

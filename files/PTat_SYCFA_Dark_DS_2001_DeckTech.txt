@@ -1,43 +1,11 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Darth Vader (Decipher Errata 1998) played: GEMP has no card with its text; 1_168 (Darth Vader) stands in -->
+    <!-- Death Star played: GEMP has no card with its text; 2_143 (Death Star) stands in -->
+    <!-- Kessel (Dark) played: GEMP has no card with its text; 1_288 (Kessel) stands in -->
+    <!-- Thunderflare played: GEMP has no card with its text; 9_174 (Thunderflare) stands in -->
+    <!-- Vader's Custom TIE played: GEMP has no card with its text; 1_306 (Vader's Custom TIE) stands in -->
     <card blueprintId="111_6" horizontal="false" title="Set Your Course For Alderaan"/>
-    <card blueprintId="2_143" horizontal="false" title="Death Star"/>
-    <card blueprintId="1_281" horizontal="false" title="Alderaan"/>
-    <card blueprintId="1_285" horizontal="true" title="Death Star: Docking Bay 327"/>
-    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
-    <card blueprintId="11_68" horizontal="false" title="A Million Voices Crying Out"/>
-    <card blueprintId="9_121" horizontal="false" title="Combat Response"/>
-    <card blueprintId="2_130" horizontal="false" title="Commence Primary Ignition"/>
-    <card blueprintId="2_130" horizontal="false" title="Commence Primary Ignition"/>
-    <card blueprintId="2_161" horizontal="false" title="Superlaser"/>
-    <card blueprintId="1_318" horizontal="false" title="Ion Cannon"/>
-    <card blueprintId="1_318" horizontal="false" title="Ion Cannon"/>
-    <card blueprintId="1_323" horizontal="false" title="Turbolaser Battery"/>
-    <card blueprintId="1_323" horizontal="false" title="Turbolaser Battery"/>
-    <card blueprintId="7_324" horizontal="false" title="SFS L-s9.3 Laser Cannons"/>
-    <card blueprintId="7_324" horizontal="false" title="SFS L-s9.3 Laser Cannons"/>
-    <card blueprintId="7_324" horizontal="false" title="SFS L-s9.3 Laser Cannons"/>
-    <card blueprintId="7_219" horizontal="false" title="A Day Long Remembered"/>
-    <card blueprintId="7_227" horizontal="false" title="Dreaded Imperial Starfleet"/>
-    <card blueprintId="4_167" horizontal="false" title="Executor"/>
-    <card blueprintId="9_154" horizontal="false" title="Chimaera"/>
-    <card blueprintId="9_152" horizontal="false" title="Accuser"/>
-    <card blueprintId="3_153" horizontal="false" title="Tyrant"/>
-    <card blueprintId="2_152" horizontal="false" title="Conquest"/>
-    <card blueprintId="1_301" horizontal="false" title="Devastator"/>
-    <card blueprintId="9_158" horizontal="false" title="Judicator"/>
-    <card blueprintId="9_174" horizontal="false" title="Thunderflare"/>
-    <card blueprintId="1_306" horizontal="false" title="Vader's Custom TIE"/>
-    <card blueprintId="9_160" horizontal="false" title="Onyx 1"/>
-    <card blueprintId="9_161" horizontal="false" title="Onyx 2"/>
-    <card blueprintId="9_162" horizontal="false" title="Saber 1"/>
-    <card blueprintId="9_163" horizontal="false" title="Saber 2"/>
-    <card blueprintId="9_165" horizontal="false" title="Saber 4"/>
-    <card blueprintId="9_175" horizontal="false" title="TIE Interceptor"/>
-    <card blueprintId="9_175" horizontal="false" title="TIE Interceptor"/>
-    <card blueprintId="9_175" horizontal="false" title="TIE Interceptor"/>
-    <card blueprintId="9_175" horizontal="false" title="TIE Interceptor"/>
-    <card blueprintId="7_303" horizontal="false" title="Death Star Assault Squadron"/>
     <card blueprintId="9_98" horizontal="false" title="Admiral Piett"/>
     <card blueprintId="9_106" horizontal="false" title="Commander Merrejk"/>
     <card blueprintId="10_40" horizontal="false" title="Grand Admiral Thrawn"/>
@@ -51,6 +19,19 @@
     <card blueprintId="2_86" horizontal="false" title="Death Star Gunner"/>
     <card blueprintId="2_86" horizontal="false" title="Death Star Gunner"/>
     <card blueprintId="2_86" horizontal="false" title="Death Star Gunner"/>
+    <card blueprintId="11_68" horizontal="false" title="A Million Voices Crying Out"/>
+    <card blueprintId="9_121" horizontal="false" title="Combat Response"/>
+    <card blueprintId="7_219" horizontal="false" title="A Day Long Remembered"/>
+    <card blueprintId="7_227" horizontal="false" title="Dreaded Imperial Starfleet"/>
+    <card blueprintId="2_130" horizontal="false" title="Commence Primary Ignition"/>
+    <card blueprintId="2_130" horizontal="false" title="Commence Primary Ignition"/>
+    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
+    <card blueprintId="7_246" horizontal="false" title="All Power To Weapons"/>
+    <card blueprintId="7_246" horizontal="false" title="All Power To Weapons"/>
+    <card blueprintId="7_259" horizontal="false" title="Put All Sections On Alert"/>
+    <card blueprintId="2_143" horizontal="false" title="Death Star"/>
+    <card blueprintId="1_281" horizontal="false" title="Alderaan"/>
+    <card blueprintId="1_285" horizontal="true" title="Death Star: Docking Bay 327"/>
     <card blueprintId="1_287" horizontal="true" title="Death Star: War Room"/>
     <card blueprintId="1_284" horizontal="true" title="Death Star: Detention Block Corridor"/>
     <card blueprintId="7_280" horizontal="true" title="Death Star: Detention Block Control Room"/>
@@ -59,7 +40,31 @@
     <card blueprintId="1_289" horizontal="false" title="Tatooine"/>
     <card blueprintId="1_288" horizontal="false" title="Kessel"/>
     <card blueprintId="5_164" horizontal="false" title="Bespin"/>
-    <card blueprintId="7_246" horizontal="false" title="All Power To Weapons"/>
-    <card blueprintId="7_246" horizontal="false" title="All Power To Weapons"/>
-    <card blueprintId="7_259" horizontal="false" title="Put All Sections On Alert"/>
+    <card blueprintId="4_167" horizontal="false" title="Executor"/>
+    <card blueprintId="9_154" horizontal="false" title="Chimaera"/>
+    <card blueprintId="9_152" horizontal="false" title="Accuser"/>
+    <card blueprintId="3_153" horizontal="false" title="Tyrant"/>
+    <card blueprintId="2_152" horizontal="false" title="Conquest"/>
+    <card blueprintId="1_301" horizontal="false" title="Devastator"/>
+    <card blueprintId="9_158" horizontal="false" title="Judicator"/>
+    <card blueprintId="9_174" horizontal="false" title="Thunderflare"/>
+    <card blueprintId="1_306" horizontal="false" title="Vader's Custom TIE"/>
+    <card blueprintId="9_160" horizontal="false" title="Onyx 1"/>
+    <card blueprintId="9_161" horizontal="false" title="Onyx 2"/>
+    <card blueprintId="9_162" horizontal="false" title="Saber 1"/>
+    <card blueprintId="9_163" horizontal="false" title="Saber 2"/>
+    <card blueprintId="9_165o" horizontal="false" title="Saber 4"/>
+    <card blueprintId="9_175" horizontal="false" title="TIE Interceptor"/>
+    <card blueprintId="9_175" horizontal="false" title="TIE Interceptor"/>
+    <card blueprintId="9_175" horizontal="false" title="TIE Interceptor"/>
+    <card blueprintId="9_175" horizontal="false" title="TIE Interceptor"/>
+    <card blueprintId="7_303" horizontal="false" title="Death Star Assault Squadron"/>
+    <card blueprintId="2_161" horizontal="false" title="Superlaser"/>
+    <card blueprintId="1_318" horizontal="false" title="Ion Cannon"/>
+    <card blueprintId="1_318" horizontal="false" title="Ion Cannon"/>
+    <card blueprintId="1_323" horizontal="false" title="Turbolaser Battery"/>
+    <card blueprintId="1_323" horizontal="false" title="Turbolaser Battery"/>
+    <card blueprintId="7_324" horizontal="false" title="SFS L-s9.3 Laser Cannons"/>
+    <card blueprintId="7_324" horizontal="false" title="SFS L-s9.3 Laser Cannons"/>
+    <card blueprintId="7_324" horizontal="false" title="SFS L-s9.3 Laser Cannons"/>
 </deck>

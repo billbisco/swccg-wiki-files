@@ -1,12 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="11_93" horizontal="true" title="Tatooine: Mos Espa"/>
-    <card blueprintId="12_178" horizontal="true" title="Tatooine: Watto's Junkyard"/>
-    <card blueprintId="11_94" horizontal="true" title="Tatooine: Podrace Arena"/>
-    <card blueprintId="11_87" horizontal="false" title="Start Your Engines!"/>
-    <card blueprintId="11_75" horizontal="false" title="Watto's Box"/>
-    <card blueprintId="11_97" horizontal="false" title="Sebulba's Podracer"/>
-    <card blueprintId="11_79" horizontal="false" title="Boonta Eve Podrace"/>
     <card blueprintId="12_180" horizontal="false" title="No Money, No Parts, No Deal!"/>
     <card blueprintId="12_101" horizontal="false" title="Darth Maul, Young Apprentice"/>
     <card blueprintId="10_45" horizontal="false" title="Prince Xizor"/>
@@ -28,18 +21,14 @@
     <card blueprintId="12_104" horizontal="false" title="Destroyer Droid"/>
     <card blueprintId="9_113" horizontal="false" title="Lord Vader"/>
     <card blueprintId="9_120" horizontal="false" title="Sim Aloo"/>
-    <card blueprintId="12_186" horizontal="false" title="Battle Droid Blaster Rifle"/>
-    <card blueprintId="12_186" horizontal="false" title="Battle Droid Blaster Rifle"/>
-    <card blueprintId="12_186" horizontal="false" title="Battle Droid Blaster Rifle"/>
-    <card blueprintId="12_186" horizontal="false" title="Battle Droid Blaster Rifle"/>
-    <card blueprintId="11_99" horizontal="false" title="Maul's Lightsaber"/>
-    <card blueprintId="1_324" horizontal="false" title="Vader's Lightsaber"/>
-    <card blueprintId="110_11" horizontal="false" title="Mara Jade's Lightsaber"/>
+    <card blueprintId="11_75" horizontal="false" title="Watto's Box"/>
     <card blueprintId="11_69" horizontal="false" title="Fanfare"/>
     <card blueprintId="12_133" horizontal="false" title="Enter The Bureaucrat"/>
     <card blueprintId="12_132" horizontal="false" title="Drop!"/>
     <card blueprintId="11_70" horizontal="false" title="His Name Is Anakin"/>
     <card blueprintId="12_134" horizontal="false" title="Establish Control"/>
+    <card blueprintId="11_79" horizontal="false" title="Boonta Eve Podrace"/>
+    <card blueprintId="11_87" horizontal="false" title="Start Your Engines!"/>
     <card blueprintId="11_89" horizontal="false" title="Vader's Anger"/>
     <card blueprintId="11_89" horizontal="false" title="Vader's Anger"/>
     <card blueprintId="11_89" horizontal="false" title="Vader's Anger"/>
@@ -56,8 +45,19 @@
     <card blueprintId="101_6" horizontal="false" title="Vader's Obsession"/>
     <card blueprintId="12_163" horizontal="false" title="We Must Accelerate Our Plans"/>
     <card blueprintId="11_91" horizontal="false" title="You Swindled Me!"/>
+    <card blueprintId="11_93" horizontal="true" title="Tatooine: Mos Espa"/>
+    <card blueprintId="12_178" horizontal="true" title="Tatooine: Watto's Junkyard"/>
+    <card blueprintId="11_94" horizontal="true" title="Tatooine: Podrace Arena"/>
     <card blueprintId="12_177" horizontal="true" title="Tatooine: Mos Espa Docking Bay"/>
-    <card blueprintId="110_12" horizontal="false" title="Zuckuss In Mist Hunter"/>
+    <card blueprintId="11_97" horizontal="false" title="Sebulba's Podracer"/>
+    <card blueprintId="110_12o" horizontal="false" title="Zuckuss In Mist Hunter"/>
     <card blueprintId="109_8" horizontal="false" title="Boba Fett In Slave I"/>
     <card blueprintId="109_10" horizontal="false" title="Dengar In Punishing One"/>
+    <card blueprintId="12_186" horizontal="false" title="Battle Droid Blaster Rifle"/>
+    <card blueprintId="12_186" horizontal="false" title="Battle Droid Blaster Rifle"/>
+    <card blueprintId="12_186" horizontal="false" title="Battle Droid Blaster Rifle"/>
+    <card blueprintId="12_186" horizontal="false" title="Battle Droid Blaster Rifle"/>
+    <card blueprintId="11_99" horizontal="false" title="Maul's Lightsaber"/>
+    <card blueprintId="1_324" horizontal="false" title="Vader's Lightsaber"/>
+    <card blueprintId="110_11" horizontal="false" title="Mara Jade's Lightsaber"/>
 </deck>

@@ -1,5 +1,38 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Arica played: GEMP has no card with its text; 10_31 (Arica) stands in -->
+    <card blueprintId="9_96" horizontal="false" title="We're In Attack Position Now"/>
+    <card blueprintId="10_31" horizontal="false" title="Arica"/>
+    <card blueprintId="2_107o" horizontal="false" title="U-3PO (Yoo-Threepio)"/>
+    <card blueprintId="12_109" horizontal="false" title="Keder The Black"/>
+    <card blueprintId="9_99" horizontal="false" title="Baron Soontir Fel"/>
+    <card blueprintId="9_112" horizontal="false" title="Lieutenant Hebsly"/>
+    <card blueprintId="9_105" horizontal="false" title="Colonel Jendon"/>
+    <card blueprintId="9_114" horizontal="false" title="Major Mianda"/>
+    <card blueprintId="9_97" horizontal="false" title="Admiral Chiraneau"/>
+    <card blueprintId="10_40" horizontal="false" title="Grand Admiral Thrawn"/>
+    <card blueprintId="4_95" horizontal="false" title="Commander Brandei"/>
+    <card blueprintId="4_96" horizontal="false" title="Commander Gherant"/>
+    <card blueprintId="4_96" horizontal="false" title="Commander Gherant"/>
+    <card blueprintId="4_96" horizontal="false" title="Commander Gherant"/>
+    <card blueprintId="7_241o" horizontal="false" title="Sienar Fleet Systems"/>
+    <card blueprintId="7_241o" horizontal="false" title="Sienar Fleet Systems"/>
+    <card blueprintId="9_125" horizontal="false" title="Flagship Operations"/>
+    <card blueprintId="9_125" horizontal="false" title="Flagship Operations"/>
+    <card blueprintId="7_232" horizontal="false" title="Kuat Drive Yards"/>
+    <card blueprintId="9_121" horizontal="false" title="Combat Response"/>
+    <card blueprintId="9_129" horizontal="false" title="Mobilization Points"/>
+    <card blueprintId="8_126" horizontal="false" title="Imperial Arrest Order"/>
+    <card blueprintId="1_228" horizontal="false" title="Reactor Terminal"/>
+    <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
+    <card blueprintId="1_261o" horizontal="false" title="Nevar Yalnal"/>
+    <card blueprintId="1_261o" horizontal="false" title="Nevar Yalnal"/>
+    <card blueprintId="10_35" horizontal="false" title="Dark Maneuvers &amp; Tallon Roll"/>
+    <card blueprintId="10_35" horizontal="false" title="Dark Maneuvers &amp; Tallon Roll"/>
+    <card blueprintId="10_35" horizontal="false" title="Dark Maneuvers &amp; Tallon Roll"/>
+    <card blueprintId="10_35" horizontal="false" title="Dark Maneuvers &amp; Tallon Roll"/>
+    <card blueprintId="8_142" horizontal="false" title="Endor Occupation"/>
+    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
     <card blueprintId="7_295" horizontal="false" title="Wakeelmui"/>
     <card blueprintId="7_286" horizontal="false" title="Kuat"/>
     <card blueprintId="8_157" horizontal="false" title="Endor"/>
@@ -28,36 +61,4 @@
     <card blueprintId="1_301" horizontal="false" title="Devastator"/>
     <card blueprintId="9_154" horizontal="false" title="Chimaera"/>
     <card blueprintId="9_157" horizontal="false" title="Flagship Executor"/>
-    <card blueprintId="10_31" horizontal="false" title="Arica"/>
-    <card blueprintId="2_107" horizontal="false" title="U-3PO (Yoo-Threepio)"/>
-    <card blueprintId="12_109" horizontal="false" title="Keder The Black"/>
-    <card blueprintId="9_99" horizontal="false" title="Baron Soontir Fel"/>
-    <card blueprintId="9_112" horizontal="false" title="Lieutenant Hebsly"/>
-    <card blueprintId="9_105" horizontal="false" title="Colonel Jendon"/>
-    <card blueprintId="9_114" horizontal="false" title="Major Mianda"/>
-    <card blueprintId="9_97" horizontal="false" title="Admiral Chiraneau"/>
-    <card blueprintId="10_40" horizontal="false" title="Grand Admiral Thrawn"/>
-    <card blueprintId="4_95" horizontal="false" title="Commander Brandei"/>
-    <card blueprintId="4_96" horizontal="false" title="Commander Gherant"/>
-    <card blueprintId="4_96" horizontal="false" title="Commander Gherant"/>
-    <card blueprintId="4_96" horizontal="false" title="Commander Gherant"/>
-    <card blueprintId="7_241" horizontal="false" title="Sienar Fleet Systems"/>
-    <card blueprintId="7_241" horizontal="false" title="Sienar Fleet Systems"/>
-    <card blueprintId="9_125" horizontal="false" title="Flagship Operations"/>
-    <card blueprintId="9_125" horizontal="false" title="Flagship Operations"/>
-    <card blueprintId="7_232" horizontal="false" title="Kuat Drive Yards"/>
-    <card blueprintId="9_121" horizontal="false" title="Combat Response"/>
-    <card blueprintId="9_129" horizontal="false" title="Mobilization Points"/>
-    <card blueprintId="8_126" horizontal="false" title="Imperial Arrest Order"/>
-    <card blueprintId="1_228" horizontal="false" title="Reactor Terminal"/>
-    <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
-    <card blueprintId="1_261" horizontal="false" title="Nevar Yalnal"/>
-    <card blueprintId="1_261" horizontal="false" title="Nevar Yalnal"/>
-    <card blueprintId="10_35" horizontal="false" title="Dark Maneuvers &amp; Tallon Roll"/>
-    <card blueprintId="10_35" horizontal="false" title="Dark Maneuvers &amp; Tallon Roll"/>
-    <card blueprintId="10_35" horizontal="false" title="Dark Maneuvers &amp; Tallon Roll"/>
-    <card blueprintId="10_35" horizontal="false" title="Dark Maneuvers &amp; Tallon Roll"/>
-    <card blueprintId="8_142" horizontal="false" title="Endor Occupation"/>
-    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
-    <card blueprintId="9_96" horizontal="false" title="We're In Attack Position Now"/>
 </deck>

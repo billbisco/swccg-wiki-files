@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="10_26" horizontal="false" title="Watch Your Step"/>
+    <!-- Sorry About The Mess (Decipher Errata 1998) played: GEMP has no card with its text; 2_57 (Sorry About The Mess) stands in -->
+    <card blueprintId="10_26o" horizontal="false" title="Watch Your Step"/>
+    <card blueprintId="10_14" horizontal="false" title="No Questions Asked"/>
+    <card blueprintId="10_14" horizontal="false" title="No Questions Asked"/>
+    <card blueprintId="9_4" horizontal="false" title="I'll Take The Leader"/>
+    <card blueprintId="9_4" horizontal="false" title="I'll Take The Leader"/>
     <card blueprintId="7_38" horizontal="false" title="Ralltiir Freighter Captain"/>
     <card blueprintId="7_38" horizontal="false" title="Ralltiir Freighter Captain"/>
     <card blueprintId="7_38" horizontal="false" title="Ralltiir Freighter Captain"/>
@@ -19,22 +24,6 @@
     <card blueprintId="9_31" horizontal="false" title="Wedge Antilles, Red Squadron Leader"/>
     <card blueprintId="6_34" horizontal="false" title="Rayc Ryjerd"/>
     <card blueprintId="7_32" horizontal="false" title="Melas"/>
-    <card blueprintId="10_17" horizontal="false" title="Outrider"/>
-    <card blueprintId="10_20" horizontal="false" title="Pulsar Skate"/>
-    <card blueprintId="9_81" horizontal="false" title="Red Squadron 1"/>
-    <card blueprintId="2_72" horizontal="false" title="Red 6"/>
-    <card blueprintId="7_144" horizontal="false" title="Medium Bulk Freighter"/>
-    <card blueprintId="7_144" horizontal="false" title="Medium Bulk Freighter"/>
-    <card blueprintId="10_14" horizontal="false" title="No Questions Asked"/>
-    <card blueprintId="10_14" horizontal="false" title="No Questions Asked"/>
-    <card blueprintId="9_4" horizontal="false" title="I'll Take The Leader"/>
-    <card blueprintId="9_4" horizontal="false" title="I'll Take The Leader"/>
-    <card blueprintId="1_126" horizontal="false" title="Kessel"/>
-    <card blueprintId="1_127" horizontal="false" title="Tatooine"/>
-    <card blueprintId="1_129" horizontal="true" title="Tatooine: Docking Bay 94"/>
-    <card blueprintId="1_128" horizontal="true" title="Tatooine: Cantina"/>
-    <card blueprintId="7_126" horizontal="true" title="Spaceport Docking Bay"/>
-    <card blueprintId="7_126" horizontal="true" title="Spaceport Docking Bay"/>
     <card blueprintId="7_77" horizontal="false" title="Tatooine Celebration"/>
     <card blueprintId="1_52" horizontal="false" title="Kessel Run"/>
     <card blueprintId="1_52" horizontal="false" title="Kessel Run"/>
@@ -48,16 +37,28 @@
     <card blueprintId="10_4" horizontal="false" title="Control &amp; Tunnel Vision"/>
     <card blueprintId="10_4" horizontal="false" title="Control &amp; Tunnel Vision"/>
     <card blueprintId="10_4" horizontal="false" title="Control &amp; Tunnel Vision"/>
-    <card blueprintId="6_66" horizontal="false" title="Fallen Portal"/>
-    <card blueprintId="6_66" horizontal="false" title="Fallen Portal"/>
-    <card blueprintId="6_66" horizontal="false" title="Fallen Portal"/>
-    <card blueprintId="6_66" horizontal="false" title="Fallen Portal"/>
-    <card blueprintId="10_16" horizontal="false" title="Out Of Commission &amp; Transmission Terminated"/>
-    <card blueprintId="10_16" horizontal="false" title="Out Of Commission &amp; Transmission Terminated"/>
+    <card blueprintId="6_66o" horizontal="false" title="Fallen Portal"/>
+    <card blueprintId="6_66o" horizontal="false" title="Fallen Portal"/>
+    <card blueprintId="6_66o" horizontal="false" title="Fallen Portal"/>
+    <card blueprintId="6_66o" horizontal="false" title="Fallen Portal"/>
+    <card blueprintId="10_16" horizontal="false" title="Out of Commission &amp; Transmission Terminated"/>
+    <card blueprintId="10_16" horizontal="false" title="Out of Commission &amp; Transmission Terminated"/>
     <card blueprintId="2_57" horizontal="false" title="Sorry About The Mess"/>
     <card blueprintId="2_57" horizontal="false" title="Sorry About The Mess"/>
     <card blueprintId="3_49" horizontal="false" title="Rug Hug"/>
     <card blueprintId="1_99" horizontal="false" title="Noble Sacrifice"/>
     <card blueprintId="3_50" horizontal="false" title="Under Attack"/>
     <card blueprintId="3_50" horizontal="false" title="Under Attack"/>
+    <card blueprintId="1_126" horizontal="false" title="Kessel"/>
+    <card blueprintId="1_127" horizontal="false" title="Tatooine"/>
+    <card blueprintId="1_129" horizontal="true" title="Tatooine: Docking Bay 94"/>
+    <card blueprintId="1_128" horizontal="true" title="Tatooine: Cantina"/>
+    <card blueprintId="7_126" horizontal="true" title="Spaceport Docking Bay"/>
+    <card blueprintId="7_126" horizontal="true" title="Spaceport Docking Bay"/>
+    <card blueprintId="10_17" horizontal="false" title="Outrider"/>
+    <card blueprintId="10_20" horizontal="false" title="Pulsar Skate"/>
+    <card blueprintId="9_81" horizontal="false" title="Red Squadron 1"/>
+    <card blueprintId="2_72" horizontal="false" title="Red 6"/>
+    <card blueprintId="7_144" horizontal="false" title="Medium Bulk Freighter"/>
+    <card blueprintId="7_144" horizontal="false" title="Medium Bulk Freighter"/>
 </deck>

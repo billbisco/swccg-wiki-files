@@ -1,16 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Chewbacca (Decipher Errata 1998) played: GEMP has no card with its text; 2_3 (Chewbacca) stands in -->
+    <!-- Millennium Falcon played: GEMP has no card with its text; 1_143 (Millennium Falcon) stands in -->
     <card blueprintId="109_4" horizontal="false" title="Quiet Mining Colony"/>
-    <card blueprintId="5_76" horizontal="false" title="Bespin"/>
-    <card blueprintId="5_80" horizontal="true" title="Cloud City: Guest Quarters"/>
-    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
-    <card blueprintId="8_35" horizontal="false" title="Battle Plan"/>
-    <card blueprintId="10_7" horizontal="false" title="Do, Or Do Not &amp; Wise Advice"/>
-    <card blueprintId="11_20" horizontal="false" title="Keeping The Empire Out Forever"/>
-    <card blueprintId="5_78" horizontal="true" title="Cloud City: Carbonite Chamber"/>
-    <card blueprintId="7_112" horizontal="true" title="Cloud City: Core Tunnel"/>
-    <card blueprintId="7_114" horizontal="true" title="Cloud City: North Corridor"/>
-    <card blueprintId="5_84" horizontal="true" title="Cloud City: Upper Plaza Corridor"/>
+    <card blueprintId="9_1" horizontal="false" title="Capital Support"/>
     <card blueprintId="9_6" horizontal="false" title="Admiral Ackbar"/>
     <card blueprintId="7_3" horizontal="false" title="ASP-707 (Ayesspee)"/>
     <card blueprintId="7_3" horizontal="false" title="ASP-707 (Ayesspee)"/>
@@ -30,22 +23,19 @@
     <card blueprintId="6_33" horizontal="false" title="Pucumir Thryss"/>
     <card blueprintId="4_1" horizontal="false" title="Son Of Skywalker"/>
     <card blueprintId="4_1" horizontal="false" title="Son Of Skywalker"/>
-    <card blueprintId="1_148" horizontal="false" title="Lift Tube"/>
-    <card blueprintId="1_148" horizontal="false" title="Lift Tube"/>
-    <card blueprintId="1_148" horizontal="false" title="Lift Tube"/>
-    <card blueprintId="1_148" horizontal="false" title="Lift Tube"/>
-    <card blueprintId="1_148" horizontal="false" title="Lift Tube"/>
-    <card blueprintId="1_148" horizontal="false" title="Lift Tube"/>
-    <card blueprintId="9_74" horizontal="false" title="Home One"/>
-    <card blueprintId="9_75" horizontal="false" title="Independence"/>
-    <card blueprintId="9_76" horizontal="false" title="Liberty"/>
-    <card blueprintId="1_143" horizontal="false" title="Millennium Falcon"/>
+    <card blueprintId="8_35" horizontal="false" title="Battle Plan"/>
+    <card blueprintId="10_7" horizontal="false" title="Do, Or Do Not &amp; Wise Advice"/>
+    <card blueprintId="11_20" horizontal="false" title="Keeping The Empire Out Forever"/>
+    <card blueprintId="7_55" horizontal="false" title="Cloud City Celebration"/>
+    <card blueprintId="9_47" horizontal="false" title="Your Insight Serves You Well"/>
+    <card blueprintId="9_38" horizontal="false" title="Menace Fades"/>
+    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
     <card blueprintId="5_57" horizontal="false" title="Lift Tube Escape"/>
     <card blueprintId="5_57" horizontal="false" title="Lift Tube Escape"/>
     <card blueprintId="5_57" horizontal="false" title="Lift Tube Escape"/>
     <card blueprintId="10_13" horizontal="false" title="Nar Shaddaa Wind Chimes &amp; Out Of Somewhere"/>
-    <card blueprintId="1_98" horizontal="false" title="Narrow Escape"/>
-    <card blueprintId="1_98" horizontal="false" title="Narrow Escape"/>
+    <card blueprintId="1_98o" horizontal="false" title="Narrow Escape"/>
+    <card blueprintId="1_98o" horizontal="false" title="Narrow Escape"/>
     <card blueprintId="5_59" horizontal="false" title="Off The Edge"/>
     <card blueprintId="5_59" horizontal="false" title="Off The Edge"/>
     <card blueprintId="5_59" horizontal="false" title="Off The Edge"/>
@@ -54,10 +44,22 @@
     <card blueprintId="4_66" horizontal="false" title="Transmission Terminated"/>
     <card blueprintId="7_84" horizontal="false" title="Balanced Attack"/>
     <card blueprintId="7_84" horizontal="false" title="Balanced Attack"/>
-    <card blueprintId="7_55" horizontal="false" title="Cloud City Celebration"/>
-    <card blueprintId="9_47" horizontal="false" title="Your Insight Serves You Well"/>
-    <card blueprintId="9_38" horizontal="false" title="Menace Fades"/>
-    <card blueprintId="9_1" horizontal="false" title="Capital Support"/>
+    <card blueprintId="5_76" horizontal="false" title="Bespin"/>
+    <card blueprintId="5_80" horizontal="true" title="Cloud City: Guest Quarters"/>
+    <card blueprintId="5_78" horizontal="true" title="Cloud City: Carbonite Chamber"/>
+    <card blueprintId="7_112" horizontal="true" title="Cloud City: Core Tunnel"/>
+    <card blueprintId="7_114" horizontal="true" title="Cloud City: North Corridor"/>
+    <card blueprintId="5_84" horizontal="true" title="Cloud City: Upper Plaza Corridor"/>
+    <card blueprintId="9_74" horizontal="false" title="Home One"/>
+    <card blueprintId="9_75" horizontal="false" title="Independence"/>
+    <card blueprintId="9_76" horizontal="false" title="Liberty"/>
+    <card blueprintId="1_143" horizontal="false" title="Millennium Falcon"/>
+    <card blueprintId="1_148" horizontal="false" title="Lift Tube"/>
+    <card blueprintId="1_148" horizontal="false" title="Lift Tube"/>
+    <card blueprintId="1_148" horizontal="false" title="Lift Tube"/>
+    <card blueprintId="1_148" horizontal="false" title="Lift Tube"/>
+    <card blueprintId="1_148" horizontal="false" title="Lift Tube"/>
+    <card blueprintId="1_148" horizontal="false" title="Lift Tube"/>
     <card blueprintId="3_71" horizontal="false" title="Anakin's Lightsaber"/>
     <card blueprintId="7_161" horizontal="false" title="Leia's Blaster Rifle"/>
 </deck>

@@ -1,13 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Blizzard 1 (Decipher Errata 1998) played: GEMP has no card with its text; 3_154 (Blizzard 1) stands in -->
+    <!-- Blizzard 2 (Decipher Errata 1998) played: GEMP has no card with its text; 3_155 (Blizzard 2) stands in -->
     <card blueprintId="8_167" horizontal="false" title="Endor Operations"/>
-    <card blueprintId="8_116" horizontal="false" title="An Entire Legion Of My Best Troops"/>
-    <card blueprintId="8_118" horizontal="false" title="Battle Order"/>
-    <card blueprintId="9_121" horizontal="false" title="Combat Response"/>
-    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
-    <card blueprintId="8_160" horizontal="true" title="Endor: Bunker"/>
-    <card blueprintId="8_166" horizontal="true" title="Endor: Landing Platform (Docking Bay)"/>
-    <card blueprintId="8_157" horizontal="false" title="Endor"/>
     <card blueprintId="9_116" horizontal="false" title="Major Turr Phennir"/>
     <card blueprintId="9_107" horizontal="false" title="DS-181-3"/>
     <card blueprintId="9_108" horizontal="false" title="DS-181-4"/>
@@ -27,21 +22,33 @@
     <card blueprintId="1_179" horizontal="false" title="Grand Moff Tarkin"/>
     <card blueprintId="8_108" horizontal="false" title="Navy Trooper Fenson"/>
     <card blueprintId="110_10" horizontal="false" title="Mara Jade, The Emperor's Hand"/>
+    <card blueprintId="8_116" horizontal="false" title="An Entire Legion Of My Best Troops"/>
+    <card blueprintId="8_118" horizontal="false" title="Battle Order"/>
+    <card blueprintId="9_121" horizontal="false" title="Combat Response"/>
     <card blueprintId="9_124" horizontal="false" title="Endor Shield"/>
     <card blueprintId="8_128" horizontal="false" title="Perimeter Patrol"/>
     <card blueprintId="8_127" horizontal="false" title="Ominous Rumors"/>
     <card blueprintId="8_124" horizontal="false" title="Establish Secret Base"/>
+    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
     <card blueprintId="3_121" horizontal="false" title="Debris Zone"/>
-    <card blueprintId="4_143" horizontal="false" title="HoloNet Transmission"/>
+    <card blueprintId="4_143o" horizontal="false" title="HoloNet Transmission"/>
     <card blueprintId="5_159" horizontal="false" title="Trooper Assault"/>
     <card blueprintId="7_247" horizontal="false" title="Blast Points"/>
+    <card blueprintId="8_160" horizontal="true" title="Endor: Bunker"/>
+    <card blueprintId="8_166" horizontal="true" title="Endor: Landing Platform (Docking Bay)"/>
+    <card blueprintId="8_157" horizontal="false" title="Endor"/>
     <card blueprintId="8_161" horizontal="true" title="Endor: Dark Forest"/>
     <card blueprintId="8_164" horizontal="true" title="Endor: Forest Clearing"/>
     <card blueprintId="8_162" horizontal="true" title="Endor: Dense Forest"/>
     <card blueprintId="8_158" horizontal="true" title="Endor: Ancient Forest"/>
+    <card blueprintId="9_163" horizontal="false" title="Saber 2"/>
+    <card blueprintId="9_164" horizontal="false" title="Saber 3"/>
+    <card blueprintId="9_165o" horizontal="false" title="Saber 4"/>
+    <card blueprintId="4_167" horizontal="false" title="Executor"/>
+    <card blueprintId="2_152" horizontal="false" title="Conquest"/>
     <card blueprintId="8_170" horizontal="false" title="Tempest 1"/>
     <card blueprintId="8_171" horizontal="false" title="Tempest Scout"/>
-    <card blueprintId="8_172" horizontal="false" title="Tempest Scout 1"/>
+    <card blueprintId="8_172o" horizontal="false" title="Tempest Scout 1"/>
     <card blueprintId="8_173" horizontal="false" title="Tempest Scout 2"/>
     <card blueprintId="8_174" horizontal="false" title="Tempest Scout 3"/>
     <card blueprintId="8_175" horizontal="false" title="Tempest Scout 4"/>
@@ -49,11 +56,6 @@
     <card blueprintId="3_154" horizontal="false" title="Blizzard 1"/>
     <card blueprintId="3_155" horizontal="false" title="Blizzard 2"/>
     <card blueprintId="3_156" horizontal="false" title="Blizzard Scout 1"/>
-    <card blueprintId="9_163" horizontal="false" title="Saber 2"/>
-    <card blueprintId="9_164" horizontal="false" title="Saber 3"/>
-    <card blueprintId="9_165" horizontal="false" title="Saber 4"/>
-    <card blueprintId="4_167" horizontal="false" title="Executor"/>
-    <card blueprintId="2_152" horizontal="false" title="Conquest"/>
     <card blueprintId="1_312" horizontal="false" title="Blaster Rifle"/>
     <card blueprintId="1_312" horizontal="false" title="Blaster Rifle"/>
     <card blueprintId="1_312" horizontal="false" title="Blaster Rifle"/>

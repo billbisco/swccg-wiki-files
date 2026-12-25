@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="3_61" horizontal="true" title="Hoth: Main Power Generators (1st Marker)"/>
-    <card blueprintId="3_62" horizontal="true" title="Hoth: North Ridge (4th Marker)"/>
-    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
-    <card blueprintId="111_1" horizontal="false" title="A New Secret Base"/>
+    <!-- Millennium Falcon played: GEMP has no card with its text; 1_143 (Millennium Falcon) stands in -->
     <card blueprintId="108_1" horizontal="false" title="Han With Heavy Blaster Pistol"/>
     <card blueprintId="108_3" horizontal="false" title="Luke With Lightsaber"/>
     <card blueprintId="108_2" horizontal="false" title="Leia With Blaster Rifle"/>
@@ -18,12 +15,27 @@
     <card blueprintId="1_21" horizontal="false" title="Obi-Wan Kenobi"/>
     <card blueprintId="10_6" horizontal="false" title="Dash Rendar"/>
     <card blueprintId="1_32" horizontal="false" title="WED-9-M1 'Bantha' Droid"/>
-    <card blueprintId="7_159" horizontal="false" title="Intruder Missile"/>
-    <card blueprintId="7_159" horizontal="false" title="Intruder Missile"/>
-    <card blueprintId="7_159" horizontal="false" title="Intruder Missile"/>
-    <card blueprintId="7_159" horizontal="false" title="Intruder Missile"/>
     <card blueprintId="7_53" horizontal="false" title="Portable Scanner"/>
     <card blueprintId="7_53" horizontal="false" title="Portable Scanner"/>
+    <card blueprintId="111_1" horizontal="false" title="A New Secret Base"/>
+    <card blueprintId="3_34" horizontal="false" title="Echo Base Operations"/>
+    <card blueprintId="3_37" horizontal="false" title="Ice Storm"/>
+    <card blueprintId="3_37" horizontal="false" title="Ice Storm"/>
+    <card blueprintId="3_37" horizontal="false" title="Ice Storm"/>
+    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
+    <card blueprintId="1_101" horizontal="false" title="On The Edge"/>
+    <card blueprintId="1_101" horizontal="false" title="On The Edge"/>
+    <card blueprintId="1_101" horizontal="false" title="On The Edge"/>
+    <card blueprintId="1_113" horizontal="false" title="Surprise Assault"/>
+    <card blueprintId="1_113" horizontal="false" title="Surprise Assault"/>
+    <card blueprintId="1_113" horizontal="false" title="Surprise Assault"/>
+    <card blueprintId="1_113" horizontal="false" title="Surprise Assault"/>
+    <card blueprintId="1_113" horizontal="false" title="Surprise Assault"/>
+    <card blueprintId="8_57" horizontal="false" title="Lost In The Wilderness"/>
+    <card blueprintId="5_64o" horizontal="false" title="Punch It!"/>
+    <card blueprintId="5_64o" horizontal="false" title="Punch It!"/>
+    <card blueprintId="3_61" horizontal="true" title="Hoth: Main Power Generators (1st Marker)"/>
+    <card blueprintId="3_62" horizontal="true" title="Hoth: North Ridge (4th Marker)"/>
     <card blueprintId="3_55" horizontal="false" title="Hoth"/>
     <card blueprintId="8_68" horizontal="false" title="Endor"/>
     <card blueprintId="9_56" horizontal="false" title="Aquaris"/>
@@ -45,19 +57,8 @@
     <card blueprintId="9_64" horizontal="false" title="Blue Squadron B-wing"/>
     <card blueprintId="9_64" horizontal="false" title="Blue Squadron B-wing"/>
     <card blueprintId="9_64" horizontal="false" title="Blue Squadron B-wing"/>
-    <card blueprintId="3_34" horizontal="false" title="Echo Base Operations"/>
-    <card blueprintId="3_37" horizontal="false" title="Ice Storm"/>
-    <card blueprintId="3_37" horizontal="false" title="Ice Storm"/>
-    <card blueprintId="3_37" horizontal="false" title="Ice Storm"/>
-    <card blueprintId="1_101" horizontal="false" title="On The Edge"/>
-    <card blueprintId="1_101" horizontal="false" title="On The Edge"/>
-    <card blueprintId="1_101" horizontal="false" title="On The Edge"/>
-    <card blueprintId="1_113" horizontal="false" title="Surprise Assault"/>
-    <card blueprintId="1_113" horizontal="false" title="Surprise Assault"/>
-    <card blueprintId="1_113" horizontal="false" title="Surprise Assault"/>
-    <card blueprintId="1_113" horizontal="false" title="Surprise Assault"/>
-    <card blueprintId="1_113" horizontal="false" title="Surprise Assault"/>
-    <card blueprintId="8_57" horizontal="false" title="Lost In The Wilderness"/>
-    <card blueprintId="5_64" horizontal="false" title="Punch It!"/>
-    <card blueprintId="5_64" horizontal="false" title="Punch It!"/>
+    <card blueprintId="7_159o" horizontal="false" title="Intruder Missile"/>
+    <card blueprintId="7_159o" horizontal="false" title="Intruder Missile"/>
+    <card blueprintId="7_159o" horizontal="false" title="Intruder Missile"/>
+    <card blueprintId="7_159o" horizontal="false" title="Intruder Missile"/>
 </deck>

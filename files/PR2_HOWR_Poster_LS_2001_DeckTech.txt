@@ -1,15 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="7_123" horizontal="false" title="Rendezvous Point"/>
-    <card blueprintId="4_89" horizontal="true" title="Dagobah: Yoda's Hut"/>
-    <card blueprintId="8_71" horizontal="true" title="Endor: Chief Chirpa's Hut"/>
-    <card blueprintId="9_57" horizontal="true" title="Home One: Docking Bay"/>
-    <card blueprintId="9_58" horizontal="true" title="Home One: War Room"/>
-    <card blueprintId="3_57" horizontal="true" title="Hoth: Echo Command Center (War Room)"/>
-    <card blueprintId="7_134" horizontal="true" title="Yavin 4: Massassi Headquarters"/>
-    <card blueprintId="1_139" horizontal="true" title="Yavin 4: Massassi War Room"/>
-    <card blueprintId="1_128" horizontal="true" title="Tatooine: Cantina"/>
-    <card blueprintId="1_132" horizontal="true" title="Tatooine: Lars' Moisture Farm"/>
+    <!-- Seeking An Audience played: GEMP has no card with its text; 112_7 (Seeking An Audience) stands in -->
     <card blueprintId="108_1" horizontal="false" title="Han With Heavy Blaster Pistol"/>
     <card blueprintId="108_1" horizontal="false" title="Han With Heavy Blaster Pistol"/>
     <card blueprintId="108_2" horizontal="false" title="Leia With Blaster Rifle"/>
@@ -22,13 +13,13 @@
     <card blueprintId="108_4" horizontal="false" title="Obi-Wan With Lightsaber"/>
     <card blueprintId="10_18" horizontal="false" title="Owen Lars &amp; Beru Lars"/>
     <card blueprintId="10_18" horizontal="false" title="Owen Lars &amp; Beru Lars"/>
-    <card blueprintId="112_3" horizontal="false" title="Lando With Vibro-Ax"/>
+    <card blueprintId="112_3o" horizontal="false" title="Lando With Vibro-Ax"/>
     <card blueprintId="10_2" horizontal="false" title="Artoo &amp; Threepio"/>
     <card blueprintId="10_2" horizontal="false" title="Artoo &amp; Threepio"/>
-    <card blueprintId="5_16" horizontal="false" title="Advantage"/>
+    <card blueprintId="5_16o" horizontal="false" title="Advantage"/>
     <card blueprintId="8_34" horizontal="false" title="Aim High"/>
     <card blueprintId="9_33" horizontal="false" title="Honor Of The Jedi"/>
-    <card blueprintId="1_54" horizontal="false" title="Lightsaber Proficiency"/>
+    <card blueprintId="1_54o" horizontal="false" title="Lightsaber Proficiency"/>
     <card blueprintId="4_30" horizontal="false" title="Order To Engage"/>
     <card blueprintId="112_4" horizontal="false" title="Ounee Ta"/>
     <card blueprintId="112_7" horizontal="false" title="Seeking An Audience"/>
@@ -51,8 +42,8 @@
     <card blueprintId="8_56" horizontal="false" title="I Know"/>
     <card blueprintId="1_91" horizontal="false" title="I've Got A Bad Feeling About This"/>
     <card blueprintId="1_97" horizontal="false" title="Nabrun Leids"/>
-    <card blueprintId="10_16" horizontal="false" title="Out Of Commission &amp; Transmission Terminated"/>
-    <card blueprintId="10_16" horizontal="false" title="Out Of Commission &amp; Transmission Terminated"/>
+    <card blueprintId="10_16" horizontal="false" title="Out of Commission &amp; Transmission Terminated"/>
+    <card blueprintId="10_16" horizontal="false" title="Out of Commission &amp; Transmission Terminated"/>
     <card blueprintId="1_105" horizontal="false" title="Rebel Barrier"/>
     <card blueprintId="10_22" horizontal="false" title="Shocking Information &amp; Grimtaash"/>
     <card blueprintId="1_110" horizontal="false" title="Skywalkers"/>
@@ -60,4 +51,14 @@
     <card blueprintId="6_77" horizontal="false" title="The Signal"/>
     <card blueprintId="6_77" horizontal="false" title="The Signal"/>
     <card blueprintId="6_79" horizontal="false" title="Weapon Levitation"/>
+    <card blueprintId="7_123o" horizontal="false" title="Rendezvous Point"/>
+    <card blueprintId="4_89" horizontal="true" title="Dagobah: Yoda's Hut"/>
+    <card blueprintId="8_71" horizontal="true" title="Endor: Chief Chirpa's Hut"/>
+    <card blueprintId="9_57" horizontal="true" title="Home One: Docking Bay"/>
+    <card blueprintId="9_58" horizontal="true" title="Home One: War Room"/>
+    <card blueprintId="3_57" horizontal="true" title="Hoth: Echo Command Center (War Room)"/>
+    <card blueprintId="7_134" horizontal="true" title="Yavin 4: Massassi Headquarters"/>
+    <card blueprintId="1_139" horizontal="true" title="Yavin 4: Massassi War Room"/>
+    <card blueprintId="1_128" horizontal="true" title="Tatooine: Cantina"/>
+    <card blueprintId="1_132" horizontal="true" title="Tatooine: Lars' Moisture Farm"/>
 </deck>

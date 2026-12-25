@@ -1,10 +1,18 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
-    <card blueprintId="5_80" horizontal="true" title="Cloud City: Guest Quarters"/>
-    <card blueprintId="1_11" horizontal="false" title="Han Solo"/>
-    <card blueprintId="1_11" horizontal="false" title="Han Solo"/>
+    <!-- Han (V) (Virtual Set 3: Revolution) (Original) played: GEMP has no card with its text; 1103_11 (Han) stands in -->
+    <!-- Chewbacca (Decipher Errata 1998) played: GEMP has no card with its text; 2_3 (Chewbacca) stands in -->
+    <!-- Commander Vanden Willard (V) (Virtual Set 3: Revolution) (Original) played: GEMP has no card with its text; 1103_7 (Commander Vanden Willard) stands in -->
+    <!-- Luke Skywalker (Decipher Errata 1998) played: GEMP has no card with its text; 1_19o (Luke Skywalker) stands in -->
+    <!-- Wokling (V) (Virtual Set 3: Revolution) (Original) played: GEMP has no card with its text; 1103_25 (Wokling) stands in -->
+    <!-- Sai'torr Kal Fas (V) (Virtual Set 1: Legacy) (Numbered) played: GEMP has no card with its text; 1101_6 (Sai'torr Kal Fas) stands in -->
+    <!-- Sorry About The Mess (Decipher Errata 1998) played: GEMP has no card with its text; 2_57 (Sorry About The Mess) stands in -->
+    <!-- Han's Back (V) (Virtual Set 2: Our Most Desperate Hour) (Original) played: GEMP has no card with its text; 1102_8 (Han's Back) stands in -->
+    <!-- Leia's Sporting Blaster (V) (Virtual Set 3: Revolution) (Original) played: GEMP has no card with its text; 1103_13 (Leia's Sporting Blaster) stands in -->
+    <card blueprintId="1103_11" horizontal="false" title="Han"/>
+    <card blueprintId="1103_11" horizontal="false" title="Han"/>
     <card blueprintId="1_21" horizontal="false" title="Obi-Wan Kenobi"/>
+    <card blueprintId="1103_12o" horizontal="false" title="Leia"/>
     <card blueprintId="2_3" horizontal="false" title="Chewbacca"/>
     <card blueprintId="6_6" horizontal="false" title="Baragwin"/>
     <card blueprintId="1_9" horizontal="false" title="Figrin D'an"/>
@@ -12,14 +20,33 @@
     <card blueprintId="1_31" horizontal="false" title="Talz"/>
     <card blueprintId="7_20" horizontal="false" title="Harc Seff"/>
     <card blueprintId="7_20" horizontal="false" title="Harc Seff"/>
+    <card blueprintId="1103_16o" horizontal="false" title="R2-D2 (Artoo-Detoo)"/>
     <card blueprintId="5_9" horizontal="false" title="Treva Horme"/>
     <card blueprintId="5_9" horizontal="false" title="Treva Horme"/>
-    <card blueprintId="1_19" horizontal="false" title="Luke Skywalker"/>
+    <card blueprintId="1103_7" horizontal="false" title="Commander Vanden Willard"/>
+    <card blueprintId="1_19o" horizontal="false" title="Luke Skywalker"/>
+    <card blueprintId="2_25o" horizontal="false" title="Fire Extinguisher"/>
+    <card blueprintId="2_25o" horizontal="false" title="Fire Extinguisher"/>
+    <card blueprintId="2_25o" horizontal="false" title="Fire Extinguisher"/>
+    <card blueprintId="2_25o" horizontal="false" title="Fire Extinguisher"/>
+    <card blueprintId="2_25o" horizontal="false" title="Fire Extinguisher"/>
+    <card blueprintId="2_25o" horizontal="false" title="Fire Extinguisher"/>
+    <card blueprintId="1103_25" horizontal="false" title="Wokling"/>
+    <card blueprintId="1103_3o" horizontal="false" title="Cell 2187"/>
+    <card blueprintId="1101_6" horizontal="false" title="Sai'torr Kal Fas"/>
     <card blueprintId="5_25" horizontal="false" title="Hero Of A Thousand Devices"/>
     <card blueprintId="5_25" horizontal="false" title="Hero Of A Thousand Devices"/>
     <card blueprintId="5_25" horizontal="false" title="Hero Of A Thousand Devices"/>
     <card blueprintId="5_25" horizontal="false" title="Hero Of A Thousand Devices"/>
     <card blueprintId="5_25" horizontal="false" title="Hero Of A Thousand Devices"/>
+    <card blueprintId="6_56" horizontal="false" title="Projection Of A Skywalker"/>
+    <card blueprintId="4_41" horizontal="false" title="Wars Not Make One Great"/>
+    <card blueprintId="1_45o" horizontal="false" title="Crash Site Memorial"/>
+    <card blueprintId="8_35" horizontal="false" title="Battle Plan"/>
+    <card blueprintId="8_35" horizontal="false" title="Battle Plan"/>
+    <card blueprintId="5_23" horizontal="false" title="Frozen Assets"/>
+    <card blueprintId="5_23" horizontal="false" title="Frozen Assets"/>
+    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
     <card blueprintId="1_90" horizontal="false" title="It Could Be Worse"/>
     <card blueprintId="1_90" horizontal="false" title="It Could Be Worse"/>
     <card blueprintId="1_90" horizontal="false" title="It Could Be Worse"/>
@@ -30,24 +57,16 @@
     <card blueprintId="1_113" horizontal="false" title="Surprise Assault"/>
     <card blueprintId="2_57" horizontal="false" title="Sorry About The Mess"/>
     <card blueprintId="2_57" horizontal="false" title="Sorry About The Mess"/>
-    <card blueprintId="6_56" horizontal="false" title="Projection Of A Skywalker"/>
-    <card blueprintId="4_41" horizontal="false" title="Wars Not Make One Great"/>
     <card blueprintId="4_72" horizontal="false" title="Yoda Stew"/>
-    <card blueprintId="5_23" horizontal="false" title="Frozen Assets"/>
-    <card blueprintId="5_23" horizontal="false" title="Frozen Assets"/>
-    <card blueprintId="1_45" horizontal="false" title="Crash Site Memorial"/>
     <card blueprintId="6_72" horizontal="false" title="Nar Shaddaa Wind Chimes"/>
-    <card blueprintId="8_35" horizontal="false" title="Battle Plan"/>
-    <card blueprintId="8_35" horizontal="false" title="Battle Plan"/>
+    <card blueprintId="1102_8" horizontal="false" title="Han's Back"/>
+    <card blueprintId="1102_8" horizontal="false" title="Han's Back"/>
     <card blueprintId="5_59" horizontal="false" title="Off The Edge"/>
     <card blueprintId="5_59" horizontal="false" title="Off The Edge"/>
     <card blueprintId="5_59" horizontal="false" title="Off The Edge"/>
-    <card blueprintId="2_25" horizontal="false" title="Fire Extinguisher"/>
-    <card blueprintId="2_25" horizontal="false" title="Fire Extinguisher"/>
-    <card blueprintId="2_25" horizontal="false" title="Fire Extinguisher"/>
-    <card blueprintId="2_25" horizontal="false" title="Fire Extinguisher"/>
-    <card blueprintId="2_25" horizontal="false" title="Fire Extinguisher"/>
-    <card blueprintId="2_25" horizontal="false" title="Fire Extinguisher"/>
+    <card blueprintId="5_80" horizontal="true" title="Cloud City: Guest Quarters"/>
+    <card blueprintId="1103_13" horizontal="false" title="Leia's Sporting Blaster"/>
+    <card blueprintId="1101_4o" horizontal="false" title="Han's Heavy Blaster Pistol"/>
     <card blueprintId="1_157" horizontal="false" title="Obi-Wan's Lightsaber"/>
     <card blueprintId="3_71" horizontal="false" title="Anakin's Lightsaber"/>
 </deck>

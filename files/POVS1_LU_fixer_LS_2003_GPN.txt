@@ -1,50 +1,62 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="7_137" horizontal="false" title="Local Uprising"/>
-    <card blueprintId="3_55" horizontal="false" title="Hoth"/>
-    <card blueprintId="3_57" horizontal="true" title="Hoth: Echo Command Center (War Room)"/>
-    <card blueprintId="3_61" horizontal="true" title="Hoth: Main Power Generators (1st Marker)"/>
+    <!-- 2-1B (Too-Onebee) (V) (Virtual Set 4: Battle Of Hoth) (Original) played: GEMP has no card with its text; 1104_1 (2-1B (Too-Onebee)) stands in -->
+    <!-- BoShek (V) (Virtual Set 1: Legacy) (Numbered) played: GEMP has no card with its text; 1101_1 (BoShek) stands in -->
+    <!-- General Carlist Rieekan (V) (Virtual Set 4: Battle Of Hoth) (Original) played: GEMP has no card with its text; 1104_8 (General Carlist Rieekan) stands in -->
+    <!-- General Dodonna (V) (Virtual Set 2: Our Most Desperate Hour) (Original) played: GEMP has no card with its text; 1102_7 (General Dodonna) stands in -->
+    <!-- Romas "Lock" Navander (V) (Virtual Set 4: Battle Of Hoth) (Original) played: GEMP has no card with its text; 1104_17 (Romas 'Lock' Navander) stands in -->
+    <!-- Nick Of Time (V) (Virtual Set 4: Battle Of Hoth) (Original) played: GEMP has no card with its text; 1104_14 (Nick Of Time) stands in -->
+    <!-- Frostbite (V) (Virtual Set 4: Battle Of Hoth) (Original) played: GEMP has no card with its text; 1104_7 (Frostbite) stands in -->
+    <!-- Attack Pattern Delta (V) (Virtual Set 4: Battle Of Hoth) (Original) played: GEMP has no card with its text; 1104_2 (Attack Pattern Delta) stands in -->
+    <!-- Hoth: Echo Med Lab (V) (Virtual Set 4: Battle Of Hoth) (Original) played: GEMP has no card with its text; 1104_10 (Hoth: Echo Med Lab) stands in -->
+    <card blueprintId="1104_11o" horizontal="false" title="Local Uprising"/>
+    <card blueprintId="9_4" horizontal="false" title="I'll Take The Leader"/>
+    <card blueprintId="1104_1" horizontal="false" title="2-1B (Too-Onebee)"/>
+    <card blueprintId="1101_1" horizontal="false" title="BoShek"/>
+    <card blueprintId="1104_3o" horizontal="false" title="Commander Luke Skywalker"/>
+    <card blueprintId="7_12o" horizontal="false" title="Commander Wedge Antilles"/>
+    <card blueprintId="10_5" horizontal="false" title="Corran Horn"/>
+    <card blueprintId="10_6" horizontal="false" title="Dash Rendar"/>
+    <card blueprintId="3_5" horizontal="false" title="Derek 'Hobbie' Klivian"/>
+    <card blueprintId="3_9o" horizontal="false" title="FX-7 (Effex-Seven)"/>
+    <card blueprintId="1104_8" horizontal="false" title="General Carlist Rieekan"/>
+    <card blueprintId="1102_7" horizontal="false" title="General Dodonna"/>
+    <card blueprintId="13_27" horizontal="false" title="Lando Calrissian, Scoundrel"/>
+    <card blueprintId="13_29o" horizontal="false" title="Leia, Rebel Princess"/>
+    <card blueprintId="7_32" horizontal="false" title="Melas"/>
+    <card blueprintId="108_4" horizontal="false" title="Obi-Wan With Lightsaber"/>
+    <card blueprintId="14_27" horizontal="false" title="Qui-Gon Jinn With Lightsaber"/>
+    <card blueprintId="1104_17" horizontal="false" title="Romas 'Lock' Navander"/>
+    <card blueprintId="3_27" horizontal="false" title="Zev Senesca"/>
+    <card blueprintId="4_11" horizontal="false" title="Landing Claw"/>
     <card blueprintId="7_69" horizontal="false" title="Maneuvering Flaps"/>
     <card blueprintId="111_3" horizontal="false" title="Echo Base Garrison"/>
     <card blueprintId="13_5" horizontal="false" title="An Unusual Amount Of Fear"/>
-    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
     <card blueprintId="8_40" horizontal="false" title="Insurrection"/>
     <card blueprintId="9_41" horizontal="false" title="Strike Planning"/>
-    <card blueprintId="7_72" horizontal="false" title="Nick Of Time"/>
-    <card blueprintId="3_60" horizontal="true" title="Hoth: Echo Med Lab"/>
+    <card blueprintId="1104_14" horizontal="false" title="Nick Of Time"/>
+    <card blueprintId="3_32o" horizontal="false" title="Bacta Tank"/>
+    <card blueprintId="3_34" horizontal="false" title="Echo Base Operations"/>
+    <card blueprintId="5_24o" horizontal="false" title="Haven"/>
+    <card blueprintId="111_1" horizontal="false" title="A New Secret Base"/>
+    <card blueprintId="13_17" horizontal="false" title="Echo Base Sensors"/>
+    <card blueprintId="1104_7" horizontal="false" title="Frostbite"/>
+    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
+    <card blueprintId="12_53" horizontal="false" title="All Wings Report In &amp; Darklighter Spin"/>
+    <card blueprintId="1104_2" horizontal="false" title="Attack Pattern Delta"/>
+    <card blueprintId="1104_2" horizontal="false" title="Attack Pattern Delta"/>
+    <card blueprintId="1104_2" horizontal="false" title="Attack Pattern Delta"/>
+    <card blueprintId="7_107" horizontal="false" title="T-47 Battle Formation"/>
+    <card blueprintId="7_107" horizontal="false" title="T-47 Battle Formation"/>
+    <card blueprintId="3_55" horizontal="false" title="Hoth"/>
+    <card blueprintId="3_57" horizontal="true" title="Hoth: Echo Command Center (War Room)"/>
+    <card blueprintId="3_61" horizontal="true" title="Hoth: Main Power Generators (1st Marker)"/>
+    <card blueprintId="1104_10" horizontal="true" title="Hoth: Echo Med Lab"/>
     <card blueprintId="3_59" horizontal="true" title="Hoth: Echo Docking Bay"/>
     <card blueprintId="3_62" horizontal="true" title="Hoth: North Ridge (4th Marker)"/>
     <card blueprintId="3_56" horizontal="true" title="Hoth: Defensive Perimeter (3rd Marker)"/>
     <card blueprintId="3_63" horizontal="true" title="Hoth: Snow Trench (2nd Marker)"/>
     <card blueprintId="7_123" horizontal="false" title="Rendezvous Point"/>
-    <card blueprintId="3_1" horizontal="false" title="2-1B (Too-Onebee)"/>
-    <card blueprintId="3_3" horizontal="false" title="Commander Luke Skywalker"/>
-    <card blueprintId="7_12" horizontal="false" title="Commander Wedge Antilles"/>
-    <card blueprintId="10_5" horizontal="false" title="Corran Horn"/>
-    <card blueprintId="10_6" horizontal="false" title="Dash Rendar"/>
-    <card blueprintId="3_5" horizontal="false" title="Derek 'Hobbie' Klivian"/>
-    <card blueprintId="3_9" horizontal="false" title="FX-7 (Effex-Seven)"/>
-    <card blueprintId="3_10" horizontal="false" title="General Carlist Rieekan"/>
-    <card blueprintId="1_10" horizontal="false" title="General Dodonna"/>
-    <card blueprintId="13_27" horizontal="false" title="Lando Calrissian, Scoundrel"/>
-    <card blueprintId="5_7" horizontal="false" title="Princess Leia"/>
-    <card blueprintId="7_32" horizontal="false" title="Melas"/>
-    <card blueprintId="108_4" horizontal="false" title="Obi-Wan With Lightsaber"/>
-    <card blueprintId="14_27" horizontal="false" title="Qui-Gon Jinn With Lightsaber"/>
-    <card blueprintId="3_18" horizontal="false" title="Romas "Lock" Navander"/>
-    <card blueprintId="3_27" horizontal="false" title="Zev Senesca"/>
-    <card blueprintId="3_32" horizontal="false" title="Bacta Tank"/>
-    <card blueprintId="3_34" horizontal="false" title="Echo Base Operations"/>
-    <card blueprintId="5_24" horizontal="false" title="Haven"/>
-    <card blueprintId="111_1" horizontal="false" title="A New Secret Base"/>
-    <card blueprintId="13_17" horizontal="false" title="Echo Base Sensors"/>
-    <card blueprintId="3_36" horizontal="false" title="Frostbite"/>
-    <card blueprintId="12_53" horizontal="false" title="All Wings Report In &amp; Darklighter Spin"/>
-    <card blueprintId="3_40" horizontal="false" title="Attack Pattern Delta"/>
-    <card blueprintId="3_40" horizontal="false" title="Attack Pattern Delta"/>
-    <card blueprintId="3_40" horizontal="false" title="Attack Pattern Delta"/>
-    <card blueprintId="7_107" horizontal="false" title="T-47 Battle Formation"/>
-    <card blueprintId="7_107" horizontal="false" title="T-47 Battle Formation"/>
     <card blueprintId="111_2" horizontal="false" title="Artoo-Detoo In Red 5"/>
     <card blueprintId="13_21" horizontal="false" title="Han, Chewie, And The Falcon"/>
     <card blueprintId="9_76" horizontal="false" title="Liberty"/>
@@ -56,7 +68,5 @@
     <card blueprintId="3_67" horizontal="false" title="Rogue 2"/>
     <card blueprintId="3_68" horizontal="false" title="Rogue 3"/>
     <card blueprintId="7_154" horizontal="false" title="Rogue 4"/>
-    <card blueprintId="9_4" horizontal="false" title="I'll Take The Leader"/>
-    <card blueprintId="4_11" horizontal="false" title="Landing Claw"/>
     <card blueprintId="3_78" horizontal="false" title="Planet Defender Ion Cannon"/>
 </deck>
