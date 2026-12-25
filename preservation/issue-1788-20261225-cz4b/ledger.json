@@ -1,0 +1,20 @@
+{
+ "checked": "The File version was read from its public swccg.com URL after its upload; the SHA-1 MediaWiki records matches the bytes; SHA-256 recorded. role: replaced = the version an upload on this ticket replaced; new = the version uploaded.",
+ "checked_at": "2026-12-25T04:53:37.915481+00:00",
+ "files": [
+  {
+   "bytes": 4531,
+   "file": "PDS2 Jabba's Palace Droid Workshop Albi.txt",
+   "mime": "application/xml",
+   "path": "preservation/issue-1788-20261225-cz4b/730fc95c0aba347fad1054282d23daed36cbe536/PDS2_Jabba's_Palace_Droid_Workshop_Albi.txt",
+   "role": "new",
+   "sha1": "730fc95c0aba347fad1054282d23daed36cbe536",
+   "sha256": "939ba8353b02bb65500dd42aa7f0a198b4a1308d2091297f7f5e7780e9371403",
+   "size": 4531,
+   "timestamp": "2026-12-25T04:48:57Z",
+   "title": "File:PDS2 Jabba's Palace Droid Workshop Albi.txt",
+   "url": "https://swccg.com/wiki/images/1/13/PDS2_Jabba%27s_Palace_Droid_Workshop_Albi.txt"
+  }
+ ],
+ "ticket": "https://github.com/swccg-guild/work/issues/1788"
+}
