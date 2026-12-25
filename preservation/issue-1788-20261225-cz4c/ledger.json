@@ -1,0 +1,59 @@
+{
+ "checked": "Each File version was read from its public swccg.com URL (the new version after its upload, the replaced one before it); the SHA-1 MediaWiki records matches the bytes; SHA-256 recorded. role: replaced = the version an upload on this ticket replaced; new = the version uploaded.",
+ "checked_at": "2026-12-25T04:58:12.684753+00:00",
+ "files": [
+  {
+   "bytes": 4252,
+   "file": "POVS3 BHBM corky_jbs DS 2003 GPN.txt",
+   "mime": "application/xml",
+   "path": "preservation/issue-1788-20261225-cz4c/d352e39cc96cafa0b282bf0e2d5f3393920bfe5f/POVS3_BHBM_corky_jbs_DS_2003_GPN.txt",
+   "role": "replaced",
+   "sha1": "d352e39cc96cafa0b282bf0e2d5f3393920bfe5f",
+   "sha256": "31ba2a892d4710dd11d375b1eac74d0b5b4efa488fa88f21ba1e6565d468e00b",
+   "size": 4252,
+   "timestamp": "2026-12-24T23:09:10Z",
+   "title": "File:POVS3 BHBM corky jbs DS 2003 GPN.txt",
+   "url": "https://swccg.com/wiki/images/archive/8/8b/20261225045754%21POVS3_BHBM_corky_jbs_DS_2003_GPN.txt"
+  },
+  {
+   "bytes": 5278,
+   "file": "POVS3 BHBM corky_jbs DS 2003 GPN.txt",
+   "mime": "application/xml",
+   "path": "preservation/issue-1788-20261225-cz4c/ae7960c29c35589274e15fa1a8bff09133bde3ec/POVS3_BHBM_corky_jbs_DS_2003_GPN.txt",
+   "role": "new",
+   "sha1": "ae7960c29c35589274e15fa1a8bff09133bde3ec",
+   "sha256": "9878628aa4e70b8757732dbc8e9d1b3b4f28d5b1fb845da5e8193f299167c38a",
+   "size": 5278,
+   "timestamp": "2026-12-25T04:57:54Z",
+   "title": "File:POVS3 BHBM corky jbs DS 2003 GPN.txt",
+   "url": "https://swccg.com/wiki/images/8/8b/POVS3_BHBM_corky_jbs_DS_2003_GPN.txt"
+  },
+  {
+   "bytes": 4367,
+   "file": "POVS3 Profit Black_wraith LS 2003 GPN.txt",
+   "mime": "application/xml",
+   "path": "preservation/issue-1788-20261225-cz4c/89703fe3db06f15daa2eb6d7d0fd757cdb8c368a/POVS3_Profit_Black_wraith_LS_2003_GPN.txt",
+   "role": "replaced",
+   "sha1": "89703fe3db06f15daa2eb6d7d0fd757cdb8c368a",
+   "sha256": "9916102e58b68f866efc0526681e40fa647e3731092dab387a946766a443232e",
+   "size": 4367,
+   "timestamp": "2026-12-24T23:00:45Z",
+   "title": "File:POVS3 Profit Black wraith LS 2003 GPN.txt",
+   "url": "https://swccg.com/wiki/images/archive/3/3a/20261225045743%21POVS3_Profit_Black_wraith_LS_2003_GPN.txt"
+  },
+  {
+   "bytes": 4827,
+   "file": "POVS3 Profit Black_wraith LS 2003 GPN.txt",
+   "mime": "application/xml",
+   "path": "preservation/issue-1788-20261225-cz4c/305dd8c28e1d3941ad376367a2d6b7f7f0700f4b/POVS3_Profit_Black_wraith_LS_2003_GPN.txt",
+   "role": "new",
+   "sha1": "305dd8c28e1d3941ad376367a2d6b7f7f0700f4b",
+   "sha256": "64a6212baac377a4e06b56d860b06956ed620d79d4809da948ec9d6dcfa87222",
+   "size": 4827,
+   "timestamp": "2026-12-25T04:57:43Z",
+   "title": "File:POVS3 Profit Black wraith LS 2003 GPN.txt",
+   "url": "https://swccg.com/wiki/images/3/3a/POVS3_Profit_Black_wraith_LS_2003_GPN.txt"
+  }
+ ],
+ "ticket": "https://github.com/swccg-guild/work/issues/1788"
+}
