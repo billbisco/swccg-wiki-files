@@ -1,0 +1,33 @@
+{
+ "checked": "Each File version was read from its public swccg.com URL (the new version after its upload, the replaced one before it); the SHA-1 MediaWiki records matches the bytes; SHA-256 recorded. role: replaced = the version an upload on this ticket replaced; new = the version uploaded.",
+ "checked_at": "2026-12-25T06:36:34.127331+00:00",
+ "files": [
+  {
+   "bytes": 4424,
+   "file": "Open Senate Occupied Culver DS 2018 MPC.txt",
+   "mime": "application/xml",
+   "path": "preservation/issue-1811-20261225-02/de7fe0e03f5440801c220fbf0275b91fca24c7b5/Open_Senate_Occupied_Culver_DS_2018_MPC.txt",
+   "role": "replaced",
+   "sha1": "de7fe0e03f5440801c220fbf0275b91fca24c7b5",
+   "sha256": "bbb85131e6d27532da1f489bcaa78295942349c3b7fca2cc3d8b6648c0275dd8",
+   "size": 4424,
+   "timestamp": "2026-12-25T03:58:32Z",
+   "title": "File:Open Senate Occupied Culver DS 2018 MPC.txt",
+   "url": "https://swccg.com/wiki/images/archive/4/42/20261225063623%21Open_Senate_Occupied_Culver_DS_2018_MPC.txt"
+  },
+  {
+   "bytes": 4842,
+   "file": "Open Senate Occupied Culver DS 2018 MPC.txt",
+   "mime": "application/xml",
+   "path": "preservation/issue-1811-20261225-02/cf2e94126c0a8fd78a6f8000327d1971ff7e5921/Open_Senate_Occupied_Culver_DS_2018_MPC.txt",
+   "role": "new",
+   "sha1": "cf2e94126c0a8fd78a6f8000327d1971ff7e5921",
+   "sha256": "c8447e45bbac63b8bb9518f5fb15c3d188b38773e07d13839947128cea924656",
+   "size": 4842,
+   "timestamp": "2026-12-25T06:36:23Z",
+   "title": "File:Open Senate Occupied Culver DS 2018 MPC.txt",
+   "url": "https://swccg.com/wiki/images/4/42/Open_Senate_Occupied_Culver_DS_2018_MPC.txt"
+  }
+ ],
+ "ticket": "https://github.com/swccg-guild/work/issues/1811"
+}
