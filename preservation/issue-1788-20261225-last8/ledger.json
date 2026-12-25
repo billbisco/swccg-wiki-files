@@ -1,0 +1,33 @@
+{
+ "checked": "Each File version was read from its public swccg.com URL (the new version after its upload, the replaced one before it); the SHA-1 MediaWiki records matches the bytes; SHA-256 recorded. role: replaced = the version an upload on this ticket replaced; new = the version uploaded.",
+ "checked_at": "2026-12-25T17:07:31.822652+00:00",
+ "files": [
+  {
+   "bytes": 4686,
+   "file": "PDS2 Space It's Really Big JediPir.txt",
+   "mime": "application/xml",
+   "path": "preservation/issue-1788-20261225-last8/f12912ef803a2c88030a15f4289500f747bb65d0/PDS2_Space_It's_Really_Big_JediPir.txt",
+   "role": "new",
+   "sha1": "f12912ef803a2c88030a15f4289500f747bb65d0",
+   "sha256": "f0d729ac77ca2faba9dc24a4e5e3934c3c1ccbb2f34070963c83565687afb49a",
+   "size": 4686,
+   "timestamp": "2026-12-25T17:07:20Z",
+   "title": "File:PDS2 Space It's Really Big JediPir.txt",
+   "url": "https://swccg.com/wiki/images/c/c6/PDS2_Space_It%27s_Really_Big_JediPir.txt"
+  },
+  {
+   "bytes": 4953,
+   "file": "PEndor She Loves Me She Loves Me Not H.txt",
+   "mime": "application/xml",
+   "path": "preservation/issue-1788-20261225-last8/6be9664b0da61a70be20c0176698306bbaf0c259/PEndor_She_Loves_Me_She_Loves_Me_Not_H.txt",
+   "role": "new",
+   "sha1": "6be9664b0da61a70be20c0176698306bbaf0c259",
+   "sha256": "9cfe849fdc760476e74f28d2ac00de13c769795bd46830513f007a88f94b3f62",
+   "size": 4953,
+   "timestamp": "2026-12-25T17:07:25Z",
+   "title": "File:PEndor She Loves Me She Loves Me Not H.txt",
+   "url": "https://swccg.com/wiki/images/2/20/PEndor_She_Loves_Me_She_Loves_Me_Not_H.txt"
+  }
+ ],
+ "ticket": "https://github.com/swccg-guild/work/issues/1788"
+}
