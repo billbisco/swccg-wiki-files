@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- Kessel (Dark) played: GEMP has no card with its text; 1_288 (Kessel) stands in -->
+    <!-- Death Star played: GEMP has no card with its text; 2_143 (Death Star) stands in -->
+    <!-- Thunderflare played: GEMP has no card with its text; 9_174 (Thunderflare) stands in -->
+    <!-- Black 2 played: GEMP has no card with its text; 1_299 (Black 2) stands in -->
+    <!-- Black 3 played: GEMP has no card with its text; 1_300 (Black 3) stands in -->
+    <card blueprintId="7_298" horizontal="false" title="Imperial Occupation"/>
+    <card blueprintId="101_5" horizontal="false" title="Vader"/>
+    <card blueprintId="9_98" horizontal="false" title="Admiral Piett"/>
+    <card blueprintId="5_91o" horizontal="false" title="Boba Fett"/>
+    <card blueprintId="9_107" horizontal="false" title="DS-181-3"/>
+    <card blueprintId="9_108" horizontal="false" title="DS-181-4"/>
+    <card blueprintId="2_103o" horizontal="false" title="Reserve Pilot"/>
+    <card blueprintId="1_173o" horizontal="false" title="DS-61-2"/>
+    <card blueprintId="2_106" horizontal="false" title="Trooper Davin Felth"/>
+    <card blueprintId="9_101o" horizontal="false" title="Captain Jonus"/>
+    <card blueprintId="8_100" horizontal="false" title="Elite Squadron Stormtrooper"/>
+    <card blueprintId="8_100" horizontal="false" title="Elite Squadron Stormtrooper"/>
+    <card blueprintId="8_100" horizontal="false" title="Elite Squadron Stormtrooper"/>
+    <card blueprintId="6_95" horizontal="false" title="Bane Malar"/>
+    <card blueprintId="6_95" horizontal="false" title="Bane Malar"/>
+    <card blueprintId="110_7o" horizontal="false" title="Dengar With Blaster Carbine"/>
+    <card blueprintId="4_107o" horizontal="false" title="Zuckuss"/>
+    <card blueprintId="6_122" horizontal="false" title="Salacious Crumb"/>
+    <card blueprintId="1_198" horizontal="false" title="Wuher"/>
+    <card blueprintId="1_177" horizontal="false" title="Garindan"/>
+    <card blueprintId="6_97o" horizontal="false" title="Beedo"/>
+    <card blueprintId="6_104o" horizontal="false" title="Gailid"/>
+    <card blueprintId="2_93o" horizontal="false" title="IT-O (Eyetee-Oh)"/>
+    <card blueprintId="3_94" horizontal="false" title="Deflector Shield Generators"/>
+    <card blueprintId="3_94" horizontal="false" title="Deflector Shield Generators"/>
+    <card blueprintId="3_94" horizontal="false" title="Deflector Shield Generators"/>
+    <card blueprintId="3_94" horizontal="false" title="Deflector Shield Generators"/>
+    <card blueprintId="3_94" horizontal="false" title="Deflector Shield Generators"/>
+    <card blueprintId="3_94" horizontal="false" title="Deflector Shield Generators"/>
+    <card blueprintId="3_94" horizontal="false" title="Deflector Shield Generators"/>
+    <card blueprintId="3_94" horizontal="false" title="Deflector Shield Generators"/>
+    <card blueprintId="3_94" horizontal="false" title="Deflector Shield Generators"/>
+    <card blueprintId="3_94" horizontal="false" title="Deflector Shield Generators"/>
+    <card blueprintId="3_94" horizontal="false" title="Deflector Shield Generators"/>
+    <card blueprintId="3_94" horizontal="false" title="Deflector Shield Generators"/>
+    <card blueprintId="3_94" horizontal="false" title="Deflector Shield Generators"/>
+    <card blueprintId="3_94" horizontal="false" title="Deflector Shield Generators"/>
+    <card blueprintId="3_94" horizontal="false" title="Deflector Shield Generators"/>
+    <card blueprintId="3_94" horizontal="false" title="Deflector Shield Generators"/>
+    <card blueprintId="3_94" horizontal="false" title="Deflector Shield Generators"/>
+    <card blueprintId="3_94" horizontal="false" title="Deflector Shield Generators"/>
+    <card blueprintId="3_94" horizontal="false" title="Deflector Shield Generators"/>
+    <card blueprintId="3_94" horizontal="false" title="Deflector Shield Generators"/>
+    <card blueprintId="2_125o" horizontal="false" title="Spice Mines Of Kessel"/>
+    <card blueprintId="5_145o" horizontal="false" title="Human Shield"/>
+    <card blueprintId="1_288" horizontal="false" title="Kessel"/>
+    <card blueprintId="2_143" horizontal="false" title="Death Star"/>
+    <card blueprintId="9_149" horizontal="false" title="Mon Calamari"/>
+    <card blueprintId="9_150" horizontal="false" title="Sullust"/>
+    <card blueprintId="9_142" horizontal="false" title="Death Star II"/>
+    <card blueprintId="9_164" horizontal="false" title="Saber 3"/>
+    <card blueprintId="9_165o" horizontal="false" title="Saber 4"/>
+    <card blueprintId="9_176" horizontal="false" title="Visage"/>
+    <card blueprintId="9_174" horizontal="false" title="Thunderflare"/>
+    <card blueprintId="1_301" horizontal="false" title="Devastator"/>
+    <card blueprintId="2_152o" horizontal="false" title="Conquest"/>
+    <card blueprintId="3_152o" horizontal="false" title="Stalker"/>
+    <card blueprintId="4_167" horizontal="false" title="Executor"/>
+    <card blueprintId="7_302" horizontal="false" title="Death Squadron Star Destroyer"/>
+    <card blueprintId="2_155" horizontal="false" title="Victory-Class Star Destroyer"/>
+    <card blueprintId="2_155" horizontal="false" title="Victory-Class Star Destroyer"/>
+    <card blueprintId="2_155" horizontal="false" title="Victory-Class Star Destroyer"/>
+    <card blueprintId="2_155" horizontal="false" title="Victory-Class Star Destroyer"/>
+    <card blueprintId="2_155" horizontal="false" title="Victory-Class Star Destroyer"/>
+    <card blueprintId="106_13o" horizontal="false" title="Dreadnaught-Class Heavy Cruiser"/>
+    <card blueprintId="7_307" horizontal="false" title="Sentinel-Class Landing Craft"/>
+    <card blueprintId="1_299" horizontal="false" title="Black 2"/>
+    <card blueprintId="1_300" horizontal="false" title="Black 3"/>
+    <card blueprintId="2_151o" horizontal="false" title="Black 4"/>
+    <card blueprintId="9_175" horizontal="false" title="TIE Interceptor"/>
+    <card blueprintId="9_175" horizontal="false" title="TIE Interceptor"/>
+    <card blueprintId="9_175" horizontal="false" title="TIE Interceptor"/>
+    <card blueprintId="9_175" horizontal="false" title="TIE Interceptor"/>
+    <card blueprintId="7_308" horizontal="false" title="TIE Defender Mark I"/>
+    <card blueprintId="7_308" horizontal="false" title="TIE Defender Mark I"/>
+    <card blueprintId="7_308" horizontal="false" title="TIE Defender Mark I"/>
+    <card blueprintId="9_171" horizontal="false" title="Scythe Squadron TIE"/>
+    <card blueprintId="9_171" horizontal="false" title="Scythe Squadron TIE"/>
+    <card blueprintId="9_171" horizontal="false" title="Scythe Squadron TIE"/>
+    <card blueprintId="9_169" horizontal="false" title="Scythe 1"/>
+    <card blueprintId="9_170" horizontal="false" title="Scythe 3"/>
+    <card blueprintId="9_167" horizontal="false" title="Scimitar 2"/>
+    <card blueprintId="5_175" horizontal="false" title="Obsidian 7"/>
+    <card blueprintId="8_168" horizontal="false" title="Lambda-Class Shuttle"/>
+    <card blueprintId="110_8" horizontal="false" title="IG-88 In IG-2000"/>
+    <card blueprintId="4_171o" horizontal="false" title="Punishing One"/>
+    <card blueprintId="4_168" horizontal="false" title="Hound's Tooth"/>
+    <card blueprintId="4_170" horizontal="false" title="Mist Hunter"/>
+    <card blueprintId="8_170" horizontal="false" title="Tempest 1"/>
+    <card blueprintId="3_155o" horizontal="false" title="Blizzard 2"/>
+    <card blueprintId="8_171" horizontal="false" title="Tempest Scout"/>
+    <card blueprintId="8_171" horizontal="false" title="Tempest Scout"/>
+    <card blueprintId="8_174" horizontal="false" title="Tempest Scout 3"/>
+    <card blueprintId="8_176" horizontal="false" title="Tempest Scout 5"/>
+    <card blueprintId="2_161o" horizontal="false" title="Superlaser"/>
+    <card blueprintId="2_160o" horizontal="false" title="Leia Seeker"/>
+    <card blueprintId="1_321o" horizontal="false" title="Luke Seeker"/>
+    <card blueprintId="1_323o" horizontal="false" title="Turbolaser Battery"/>
+    <card blueprintId="4_178o" horizontal="false" title="IG-88's Pulse Cannon"/>
+    <card blueprintId="6_175o" horizontal="false" title="Dengar's Modified Riot Gun"/>
+    <card blueprintId="6_174o" horizontal="false" title="Antipersonnel Laser Cannon"/>
+    <card blueprintId="7_321" horizontal="false" title="Feltipern Trevagg's Stun Rifle"/>
+    <card blueprintId="9_181" horizontal="false" title="SFS L-s7.2 TIE Cannon"/>
+    <card blueprintId="9_181" horizontal="false" title="SFS L-s7.2 TIE Cannon"/>
+    <card blueprintId="7_324" horizontal="false" title="SFS L-s9.3 Laser Cannons"/>
+    <card blueprintId="1_318o" horizontal="false" title="Ion Cannon"/>
+    <card blueprintId="1_318o" horizontal="false" title="Ion Cannon"/>
+    <card blueprintId="1_318o" horizontal="false" title="Ion Cannon"/>
+    <card blueprintId="1_318o" horizontal="false" title="Ion Cannon"/>
+    <card blueprintId="1_318o" horizontal="false" title="Ion Cannon"/>
+    <card blueprintId="7_322" horizontal="false" title="Intruder Missile"/>
+    <card blueprintId="7_322" horizontal="false" title="Intruder Missile"/>
+    <card blueprintId="9_177" horizontal="false" title="Concussion Missiles"/>
+</deck>

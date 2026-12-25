@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- Luke Skywalker (V) (Virtual Set 1: Legacy) (Numbered) played: GEMP has no card with its text; 1101_5 (Luke Skywalker) stands in -->
+    <!-- BoShek (V) (Virtual Set 1: Legacy) (Numbered) played: GEMP has no card with its text; 1101_1 (BoShek) stands in -->
+    <!-- Fusion Generator Supply Tanks (V) (Light) (Virtual Set 1: Legacy) (Numbered) played: GEMP has no card with its text; 1101_2 (Fusion Generator Supply Tanks) stands in -->
+    <!-- Redemption played: GEMP has no card with its text; 5_87 (Redemption) stands in -->
+    <!-- Millennium Falcon played: GEMP has no card with its text; 1_143 (Millennium Falcon) stands in -->
+    <card blueprintId="9_9" horizontal="false" title="Colonel Salm"/>
+    <card blueprintId="9_18" horizontal="false" title="Karie Neth"/>
+    <card blueprintId="1_9" horizontal="false" title="Figrin D'an"/>
+    <card blueprintId="1_19o" horizontal="false" title="Luke Skywalker"/>
+    <card blueprintId="10_10" horizontal="false" title="Luke Skywalker, Rebel Scout"/>
+    <card blueprintId="9_19o" horizontal="false" title="Keir Santage"/>
+    <card blueprintId="9_6" horizontal="false" title="Admiral Ackbar"/>
+    <card blueprintId="9_20" horizontal="false" title="Kin Kian"/>
+    <card blueprintId="2_3o" horizontal="false" title="Chewbacca"/>
+    <card blueprintId="1103_16o" horizontal="false" title="R2-D2 (Artoo-Detoo)"/>
+    <card blueprintId="1101_5" horizontal="false" title="Luke Skywalker"/>
+    <card blueprintId="2_23o" horizontal="false" title="Wedge Antilles"/>
+    <card blueprintId="8_15" horizontal="false" title="General Solo"/>
+    <card blueprintId="9_23o" horizontal="false" title="Lieutenant Telsij"/>
+    <card blueprintId="1_11o" horizontal="false" title="Han Solo"/>
+    <card blueprintId="1_16" horizontal="false" title="Leesub Sirln"/>
+    <card blueprintId="1101_1" horizontal="false" title="BoShek"/>
+    <card blueprintId="1101_2" horizontal="false" title="Fusion Generator Supply Tanks"/>
+    <card blueprintId="4_37" horizontal="false" title="Scramble"/>
+    <card blueprintId="9_39" horizontal="false" title="Squadron Assignments"/>
+    <card blueprintId="4_30" horizontal="false" title="Order To Engage"/>
+    <card blueprintId="9_36" horizontal="false" title="Launching The Assault"/>
+    <card blueprintId="5_20o" horizontal="false" title="Civil Disorder"/>
+    <card blueprintId="5_24o" horizontal="false" title="Haven"/>
+    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
+    <card blueprintId="7_105" horizontal="false" title="Steady Aim"/>
+    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
+    <card blueprintId="9_60" horizontal="false" title="Sullust"/>
+    <card blueprintId="9_59" horizontal="false" title="Mon Calamari"/>
+    <card blueprintId="7_123o" horizontal="false" title="Rendezvous Point"/>
+    <card blueprintId="9_56" horizontal="false" title="Aquaris"/>
+    <card blueprintId="1_139" horizontal="true" title="Yavin 4: Massassi War Room"/>
+    <card blueprintId="9_58" horizontal="true" title="Home One: War Room"/>
+    <card blueprintId="9_57" horizontal="true" title="Home One: Docking Bay"/>
+    <card blueprintId="9_62" horizontal="false" title="A-wing"/>
+    <card blueprintId="9_62" horizontal="false" title="A-wing"/>
+    <card blueprintId="9_62" horizontal="false" title="A-wing"/>
+    <card blueprintId="9_69" horizontal="false" title="Gray Squadron 1"/>
+    <card blueprintId="9_70" horizontal="false" title="Gray Squadron 2"/>
+    <card blueprintId="5_87" horizontal="false" title="Redemption"/>
+    <card blueprintId="1_143" horizontal="false" title="Millennium Falcon"/>
+    <card blueprintId="9_80" horizontal="false" title="Nebulon-B Frigate"/>
+    <card blueprintId="9_80" horizontal="false" title="Nebulon-B Frigate"/>
+    <card blueprintId="9_76" horizontal="false" title="Liberty"/>
+    <card blueprintId="7_149" horizontal="false" title="Spiral"/>
+    <card blueprintId="9_83" horizontal="false" title="Red Squadron 7"/>
+    <card blueprintId="1_140" horizontal="false" title="Corellian Corvette"/>
+    <card blueprintId="9_74" horizontal="false" title="Home One"/>
+    <card blueprintId="1103_18o" horizontal="false" title="Red 5"/>
+    <card blueprintId="2_70o" horizontal="false" title="Red 2"/>
+    <card blueprintId="9_75" horizontal="false" title="Independence"/>
+    <card blueprintId="9_66" horizontal="false" title="B-wing Bomber"/>
+    <card blueprintId="9_63" horizontal="false" title="Blue Squadron 5"/>
+    <card blueprintId="9_86" horizontal="false" title="A-wing Cannon"/>
+    <card blueprintId="9_89" horizontal="false" title="Heavy Turbolaser Battery"/>
+    <card blueprintId="9_89" horizontal="false" title="Heavy Turbolaser Battery"/>
+    <card blueprintId="9_89" horizontal="false" title="Heavy Turbolaser Battery"/>
+    <card blueprintId="9_90" horizontal="false" title="Luke's Lightsaber"/>
+    <card blueprintId="7_162" horizontal="false" title="X-wing Laser Cannon"/>
+</deck>
