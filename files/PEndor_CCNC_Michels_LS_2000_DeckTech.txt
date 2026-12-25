@@ -1,15 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="5_76" horizontal="false" title="Bespin"/>
-    <card blueprintId="7_114" horizontal="true" title="Cloud City: North Corridor"/>
-    <card blueprintId="8_44" horizontal="false" title="Careful Planning"/>
-    <card blueprintId="7_113" horizontal="true" title="Cloud City: Downtown Plaza"/>
-    <card blueprintId="7_113" horizontal="true" title="Cloud City: Downtown Plaza"/>
-    <card blueprintId="5_78" horizontal="true" title="Cloud City: Carbonite Chamber"/>
-    <card blueprintId="7_112" horizontal="true" title="Cloud City: Core Tunnel"/>
-    <card blueprintId="5_82" horizontal="true" title="Cloud City: Lower Corridor"/>
-    <card blueprintId="8_8" horizontal="false" title="Daughter Of Skywalker"/>
-    <card blueprintId="8_8" horizontal="false" title="Daughter Of Skywalker"/>
+    <!-- Millennium Falcon played: GEMP has no card with its text; 1_143 (Millennium Falcon) stands in -->
+    <card blueprintId="8_8o" horizontal="false" title="Daughter Of Skywalker"/>
+    <card blueprintId="8_8o" horizontal="false" title="Daughter Of Skywalker"/>
     <card blueprintId="5_1" horizontal="false" title="Captain Han Solo"/>
     <card blueprintId="5_1" horizontal="false" title="Captain Han Solo"/>
     <card blueprintId="108_3" horizontal="false" title="Luke With Lightsaber"/>
@@ -25,17 +18,14 @@
     <card blueprintId="109_1" horizontal="false" title="Chewie With Blaster Rifle"/>
     <card blueprintId="2_23" horizontal="false" title="Wedge Antilles"/>
     <card blueprintId="7_20" horizontal="false" title="Harc Seff"/>
-    <card blueprintId="1_143" horizontal="false" title="Millennium Falcon"/>
-    <card blueprintId="1_143" horizontal="false" title="Millennium Falcon"/>
-    <card blueprintId="103_2" horizontal="false" title="Red Leader In Red 1"/>
-    <card blueprintId="103_1" horizontal="false" title="Gold Leader In Gold 1"/>
     <card blueprintId="7_55" horizontal="false" title="Cloud City Celebration"/>
     <card blueprintId="7_55" horizontal="false" title="Cloud City Celebration"/>
-    <card blueprintId="3_32" horizontal="false" title="Bacta Tank"/>
+    <card blueprintId="3_32o" horizontal="false" title="Bacta Tank"/>
     <card blueprintId="1_66" horizontal="false" title="Traffic Control"/>
     <card blueprintId="6_58" horizontal="false" title="Ultimatum"/>
     <card blueprintId="8_35" horizontal="false" title="Battle Plan"/>
-    <card blueprintId="2_41" horizontal="false" title="What're You Tryin' To Push On Us?"/>
+    <card blueprintId="2_41o" horizontal="false" title="What're You Tryin' To Push On Us?"/>
+    <card blueprintId="8_44" horizontal="false" title="Careful Planning"/>
     <card blueprintId="1_82" horizontal="false" title="Gift Of The Mentor"/>
     <card blueprintId="3_49" horizontal="false" title="Rug Hug"/>
     <card blueprintId="8_56" horizontal="false" title="I Know"/>
@@ -58,5 +48,16 @@
     <card blueprintId="1_71" horizontal="false" title="Alter"/>
     <card blueprintId="1_71" horizontal="false" title="Alter"/>
     <card blueprintId="1_71" horizontal="false" title="Alter"/>
+    <card blueprintId="5_76" horizontal="false" title="Bespin"/>
+    <card blueprintId="7_114" horizontal="true" title="Cloud City: North Corridor"/>
+    <card blueprintId="7_113" horizontal="true" title="Cloud City: Downtown Plaza"/>
+    <card blueprintId="7_113" horizontal="true" title="Cloud City: Downtown Plaza"/>
+    <card blueprintId="5_78" horizontal="true" title="Cloud City: Carbonite Chamber"/>
+    <card blueprintId="7_112" horizontal="true" title="Cloud City: Core Tunnel"/>
+    <card blueprintId="5_82" horizontal="true" title="Cloud City: Lower Corridor"/>
+    <card blueprintId="1_143" horizontal="false" title="Millennium Falcon"/>
+    <card blueprintId="1_143" horizontal="false" title="Millennium Falcon"/>
+    <card blueprintId="103_2" horizontal="false" title="Red Leader In Red 1"/>
+    <card blueprintId="103_1" horizontal="false" title="Gold Leader In Gold 1"/>
     <card blueprintId="3_71" horizontal="false" title="Anakin's Lightsaber"/>
 </deck>

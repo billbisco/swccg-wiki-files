@@ -1,11 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="1_290" horizontal="true" title="Tatooine: Cantina"/>
-    <card blueprintId="6_171" horizontal="true" title="Tatooine: Jabba's Palace"/>
-    <card blueprintId="8_136" horizontal="false" title="Combat Readiness"/>
-    <card blueprintId="6_162" horizontal="true" title="Jabba's Palace: Audience Chamber"/>
-    <card blueprintId="6_164" horizontal="true" title="Jabba's Palace: Dungeon"/>
-    <card blueprintId="6_163" horizontal="true" title="Jabba's Palace: Droid Workshop"/>
+    <!-- Bossk With Mortar Gun played: GEMP has no card with its text; 110_5 (Bossk With Mortar Gun) stands in -->
+    <!-- Jabba The Hutt played: GEMP has no card with its text; 6_109 (Jabba The Hutt) stands in -->
+    <!-- Blizzard 2 (Decipher Errata 1998) played: GEMP has no card with its text; 3_155 (Blizzard 2) stands in -->
     <card blueprintId="108_6" horizontal="false" title="Darth Vader With Lightsaber"/>
     <card blueprintId="108_6" horizontal="false" title="Darth Vader With Lightsaber"/>
     <card blueprintId="108_6" horizontal="false" title="Darth Vader With Lightsaber"/>
@@ -21,7 +18,7 @@
     <card blueprintId="6_110" horizontal="false" title="J'Quille"/>
     <card blueprintId="110_5" horizontal="false" title="Bossk With Mortar Gun"/>
     <card blueprintId="108_5" horizontal="false" title="Boba Fett With Blaster Rifle"/>
-    <card blueprintId="110_7" horizontal="false" title="Dengar With Blaster Carbine"/>
+    <card blueprintId="110_7o" horizontal="false" title="Dengar With Blaster Carbine"/>
     <card blueprintId="6_101" horizontal="false" title="Ephant Mon"/>
     <card blueprintId="7_169" horizontal="false" title="Brangus Glee"/>
     <card blueprintId="6_109" horizontal="false" title="Jabba The Hutt"/>
@@ -31,14 +28,13 @@
     <card blueprintId="2_84" horizontal="false" title="Dannik Jerriko"/>
     <card blueprintId="2_97" horizontal="false" title="Mosep"/>
     <card blueprintId="110_9" horizontal="false" title="Jodo Kast"/>
-    <card blueprintId="3_155" horizontal="false" title="Blizzard 2"/>
-    <card blueprintId="110_11" horizontal="false" title="Mara Jade's Lightsaber"/>
     <card blueprintId="1_227" horizontal="false" title="Presence Of The Force"/>
     <card blueprintId="1_227" horizontal="false" title="Presence Of The Force"/>
     <card blueprintId="1_214" horizontal="false" title="Disarmed"/>
     <card blueprintId="1_214" horizontal="false" title="Disarmed"/>
     <card blueprintId="4_116" horizontal="false" title="Bad Feeling Have I"/>
     <card blueprintId="1_228" horizontal="false" title="Reactor Terminal"/>
+    <card blueprintId="8_136" horizontal="false" title="Combat Readiness"/>
     <card blueprintId="1_249" horizontal="false" title="Imperial Barrier"/>
     <card blueprintId="1_249" horizontal="false" title="Imperial Barrier"/>
     <card blueprintId="1_249" horizontal="false" title="Imperial Barrier"/>
@@ -50,7 +46,7 @@
     <card blueprintId="5_163" horizontal="false" title="You Are Beaten"/>
     <card blueprintId="1_243" horizontal="false" title="Elis Helrot"/>
     <card blueprintId="1_243" horizontal="false" title="Elis Helrot"/>
-    <card blueprintId="1_271" horizontal="false" title="The Circle Is Now Complete"/>
+    <card blueprintId="1_271o" horizontal="false" title="The Circle Is Now Complete"/>
     <card blueprintId="1_267" horizontal="false" title="Sense"/>
     <card blueprintId="1_234" horizontal="false" title="Alter"/>
     <card blueprintId="3_133" horizontal="false" title="Scruffy-Looking Nerf Herder"/>
@@ -60,4 +56,11 @@
     <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
     <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
     <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
+    <card blueprintId="1_290" horizontal="true" title="Tatooine: Cantina"/>
+    <card blueprintId="6_171" horizontal="true" title="Tatooine: Jabba's Palace"/>
+    <card blueprintId="6_162" horizontal="true" title="Jabba's Palace: Audience Chamber"/>
+    <card blueprintId="6_164" horizontal="true" title="Jabba's Palace: Dungeon"/>
+    <card blueprintId="6_163" horizontal="true" title="Jabba's Palace: Droid Workshop"/>
+    <card blueprintId="3_155" horizontal="false" title="Blizzard 2"/>
+    <card blueprintId="110_11" horizontal="false" title="Mara Jade's Lightsaber"/>
 </deck>

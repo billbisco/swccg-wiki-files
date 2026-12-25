@@ -1,14 +1,10 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="5_76" horizontal="false" title="Bespin"/>
-    <card blueprintId="5_77" horizontal="false" title="Bespin: Cloud City"/>
-    <card blueprintId="7_111" horizontal="true" title="Cloud City: Casino"/>
-    <card blueprintId="7_113" horizontal="true" title="Cloud City: Downtown Plaza"/>
-    <card blueprintId="5_83" horizontal="true" title="Cloud City: Platform 327 (Docking Bay)"/>
-    <card blueprintId="5_85" horizontal="false" title="Clouds"/>
-    <card blueprintId="5_85" horizontal="false" title="Clouds"/>
-    <card blueprintId="5_85" horizontal="false" title="Clouds"/>
-    <card blueprintId="3_1" horizontal="false" title="2-1B (Too-Onebee)"/>
+    <!-- Kal'Falnl C'ndros (Decipher Errata 1998) played: GEMP has no card with its text; 1_15 (Kal'Falnl C'ndros) stands in -->
+    <!-- Nar Shaddaa Wind Chimes played: GEMP has no card with its text; 6_72 (Nar Shaddaa Wind Chimes) stands in -->
+    <!-- Millennium Falcon played: GEMP has no card with its text; 1_143 (Millennium Falcon) stands in -->
+    <card blueprintId="109_4" horizontal="false" title="Quiet Mining Colony"/>
+    <card blueprintId="3_1o" horizontal="false" title="2-1B (Too-Onebee)"/>
     <card blueprintId="5_1" horizontal="false" title="Captain Han Solo"/>
     <card blueprintId="5_1" horizontal="false" title="Captain Han Solo"/>
     <card blueprintId="8_4" horizontal="false" title="Corporal Beezer"/>
@@ -31,22 +27,9 @@
     <card blueprintId="5_8" horizontal="false" title="Tibanna Gas Miner"/>
     <card blueprintId="2_23" horizontal="false" title="Wedge Antilles"/>
     <card blueprintId="6_47" horizontal="false" title="Yoxgit"/>
-    <card blueprintId="5_88" horizontal="false" title="Cloud Car"/>
-    <card blueprintId="5_88" horizontal="false" title="Cloud Car"/>
-    <card blueprintId="5_88" horizontal="false" title="Cloud Car"/>
-    <card blueprintId="5_88" horizontal="false" title="Cloud Car"/>
-    <card blueprintId="5_88" horizontal="false" title="Cloud Car"/>
-    <card blueprintId="5_88" horizontal="false" title="Cloud Car"/>
-    <card blueprintId="5_88" horizontal="false" title="Cloud Car"/>
-    <card blueprintId="1_143" horizontal="false" title="Millennium Falcon"/>
-    <card blueprintId="1_143" horizontal="false" title="Millennium Falcon"/>
-    <card blueprintId="5_87" horizontal="false" title="Redemption"/>
-    <card blueprintId="7_149" horizontal="false" title="Spiral"/>
-    <card blueprintId="2_73" horizontal="false" title="Tantive IV"/>
-    <card blueprintId="109_5" horizontal="false" title="Z-95 Bespin Defense Fighter"/>
-    <card blueprintId="109_5" horizontal="false" title="Z-95 Bespin Defense Fighter"/>
-    <card blueprintId="109_5" horizontal="false" title="Z-95 Bespin Defense Fighter"/>
-    <card blueprintId="109_5" horizontal="false" title="Z-95 Bespin Defense Fighter"/>
+    <card blueprintId="3_32o" horizontal="false" title="Bacta Tank"/>
+    <card blueprintId="6_53" horizontal="false" title="Bargaining Table"/>
+    <card blueprintId="7_69" horizontal="false" title="Maneuvering Flaps"/>
     <card blueprintId="5_39" horizontal="false" title="Cloud City Sabacc"/>
     <card blueprintId="5_39" horizontal="false" title="Cloud City Sabacc"/>
     <card blueprintId="5_39" horizontal="false" title="Cloud City Sabacc"/>
@@ -56,8 +39,28 @@
     <card blueprintId="6_72" horizontal="false" title="Nar Shaddaa Wind Chimes"/>
     <card blueprintId="6_76" horizontal="false" title="Strangle"/>
     <card blueprintId="6_77" horizontal="false" title="The Signal"/>
-    <card blueprintId="3_32" horizontal="false" title="Bacta Tank"/>
-    <card blueprintId="6_53" horizontal="false" title="Bargaining Table"/>
-    <card blueprintId="7_69" horizontal="false" title="Maneuvering Flaps"/>
-    <card blueprintId="109_4" horizontal="false" title="Quiet Mining Colony"/>
+    <card blueprintId="5_76" horizontal="false" title="Bespin"/>
+    <card blueprintId="5_77" horizontal="false" title="Bespin: Cloud City"/>
+    <card blueprintId="7_111" horizontal="true" title="Cloud City: Casino"/>
+    <card blueprintId="7_113" horizontal="true" title="Cloud City: Downtown Plaza"/>
+    <card blueprintId="5_83" horizontal="true" title="Cloud City: Platform 327 (Docking Bay)"/>
+    <card blueprintId="5_85" horizontal="false" title="Clouds"/>
+    <card blueprintId="5_85" horizontal="false" title="Clouds"/>
+    <card blueprintId="5_85" horizontal="false" title="Clouds"/>
+    <card blueprintId="1_143" horizontal="false" title="Millennium Falcon"/>
+    <card blueprintId="1_143" horizontal="false" title="Millennium Falcon"/>
+    <card blueprintId="5_87" horizontal="false" title="Redemption"/>
+    <card blueprintId="7_149" horizontal="false" title="Spiral"/>
+    <card blueprintId="2_73" horizontal="false" title="Tantive IV"/>
+    <card blueprintId="109_5" horizontal="false" title="Z-95 Bespin Defense Fighter"/>
+    <card blueprintId="109_5" horizontal="false" title="Z-95 Bespin Defense Fighter"/>
+    <card blueprintId="109_5" horizontal="false" title="Z-95 Bespin Defense Fighter"/>
+    <card blueprintId="109_5" horizontal="false" title="Z-95 Bespin Defense Fighter"/>
+    <card blueprintId="5_88" horizontal="false" title="Cloud Car"/>
+    <card blueprintId="5_88" horizontal="false" title="Cloud Car"/>
+    <card blueprintId="5_88" horizontal="false" title="Cloud Car"/>
+    <card blueprintId="5_88" horizontal="false" title="Cloud Car"/>
+    <card blueprintId="5_88" horizontal="false" title="Cloud Car"/>
+    <card blueprintId="5_88" horizontal="false" title="Cloud Car"/>
+    <card blueprintId="5_88" horizontal="false" title="Cloud Car"/>
 </deck>

@@ -1,10 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Nar Shaddaa Wind Chimes played: GEMP has no card with its text; 6_72 (Nar Shaddaa Wind Chimes) stands in -->
     <card blueprintId="109_4" horizontal="false" title="Quiet Mining Colony"/>
-    <card blueprintId="5_76" horizontal="false" title="Bespin"/>
-    <card blueprintId="7_111" horizontal="true" title="Cloud City: Casino"/>
-    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
-    <card blueprintId="6_53" horizontal="false" title="Bargaining Table"/>
     <card blueprintId="5_3" horizontal="false" title="Cloud City Trooper"/>
     <card blueprintId="5_3" horizontal="false" title="Cloud City Trooper"/>
     <card blueprintId="5_3" horizontal="false" title="Cloud City Trooper"/>
@@ -20,6 +17,7 @@
     <card blueprintId="7_32" horizontal="false" title="Melas"/>
     <card blueprintId="4_1" horizontal="false" title="Son Of Skywalker"/>
     <card blueprintId="5_14" horizontal="false" title="Lando's Wrist Comlink"/>
+    <card blueprintId="6_53" horizontal="false" title="Bargaining Table"/>
     <card blueprintId="5_17" horizontal="false" title="All My Urchins"/>
     <card blueprintId="4_17" horizontal="false" title="Asteroid Sanctuary"/>
     <card blueprintId="4_17" horizontal="false" title="Asteroid Sanctuary"/>
@@ -29,6 +27,8 @@
     <card blueprintId="7_73" horizontal="false" title="Rebel Fleet"/>
     <card blueprintId="1_66" horizontal="false" title="Traffic Control"/>
     <card blueprintId="6_58" horizontal="false" title="Ultimatum"/>
+    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
+    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
     <card blueprintId="1_70" horizontal="false" title="A Few Maneuvers"/>
     <card blueprintId="5_39" horizontal="false" title="Cloud City Sabacc"/>
     <card blueprintId="5_39" horizontal="false" title="Cloud City Sabacc"/>
@@ -39,10 +39,11 @@
     <card blueprintId="7_94" horizontal="false" title="Local Defense"/>
     <card blueprintId="6_72" horizontal="false" title="Nar Shaddaa Wind Chimes"/>
     <card blueprintId="6_72" horizontal="false" title="Nar Shaddaa Wind Chimes"/>
-    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
     <card blueprintId="4_66" horizontal="false" title="Transmission Terminated"/>
     <card blueprintId="7_109" horizontal="false" title="Trooper Sabacc"/>
     <card blueprintId="7_109" horizontal="false" title="Trooper Sabacc"/>
+    <card blueprintId="5_76" horizontal="false" title="Bespin"/>
+    <card blueprintId="7_111" horizontal="true" title="Cloud City: Casino"/>
     <card blueprintId="4_81" horizontal="false" title="Asteroid Field"/>
     <card blueprintId="4_81" horizontal="false" title="Asteroid Field"/>
     <card blueprintId="4_81" horizontal="false" title="Asteroid Field"/>

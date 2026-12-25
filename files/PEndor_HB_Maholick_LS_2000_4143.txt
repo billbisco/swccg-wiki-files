@@ -1,14 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="7_136" horizontal="false" title="Hidden Base"/>
-    <card blueprintId="7_110" horizontal="false" title="Bothawui"/>
-    <card blueprintId="7_110" horizontal="false" title="Bothawui"/>
-    <card blueprintId="106_2" horizontal="false" title="Corulag"/>
-    <card blueprintId="2_64" horizontal="false" title="Kashyyyk"/>
-    <card blueprintId="1_126" horizontal="false" title="Kessel"/>
-    <card blueprintId="6_83" horizontal="false" title="Kiffex"/>
-    <card blueprintId="7_123" horizontal="false" title="Rendezvous Point"/>
-    <card blueprintId="1_127" horizontal="false" title="Tatooine"/>
+    <!-- Millennium Falcon played: GEMP has no card with its text; 1_143 (Millennium Falcon) stands in -->
+    <card blueprintId="7_136o" horizontal="false" title="Hidden Base"/>
     <card blueprintId="1_3" horizontal="false" title="Biggs Darklighter"/>
     <card blueprintId="1_4" horizontal="false" title="BoShek"/>
     <card blueprintId="5_1" horizontal="false" title="Captain Han Solo"/>
@@ -28,6 +21,34 @@
     <card blueprintId="2_14" horizontal="false" title="R2-D2 (Artoo-Detoo)"/>
     <card blueprintId="7_44" horizontal="false" title="Tawss Khaa"/>
     <card blueprintId="2_23" horizontal="false" title="Wedge Antilles"/>
+    <card blueprintId="3_32o" horizontal="false" title="Bacta Tank"/>
+    <card blueprintId="8_35" horizontal="false" title="Battle Plan"/>
+    <card blueprintId="4_21o" horizontal="false" title="Do, Or Do Not"/>
+    <card blueprintId="7_60" horizontal="false" title="Draw Their Fire"/>
+    <card blueprintId="8_40" horizontal="false" title="Insurrection"/>
+    <card blueprintId="7_68o" horizontal="false" title="Legendary Starfighter"/>
+    <card blueprintId="7_78" horizontal="false" title="The Planet That It's Farthest From"/>
+    <card blueprintId="1_66" horizontal="false" title="Traffic Control"/>
+    <card blueprintId="2_40" horizontal="false" title="Undercover"/>
+    <card blueprintId="2_40" horizontal="false" title="Undercover"/>
+    <card blueprintId="2_40" horizontal="false" title="Undercover"/>
+    <card blueprintId="2_41o" horizontal="false" title="What're You Tryin' To Push On Us?"/>
+    <card blueprintId="7_81" horizontal="false" title="Wise Advice"/>
+    <card blueprintId="6_64" horizontal="false" title="Don't Forget The Droids"/>
+    <card blueprintId="6_64" horizontal="false" title="Don't Forget The Droids"/>
+    <card blueprintId="2_49" horizontal="false" title="Grimtaash"/>
+    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
+    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
+    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
+    <card blueprintId="4_66" horizontal="false" title="Transmission Terminated"/>
+    <card blueprintId="7_110o" horizontal="false" title="Bothawui"/>
+    <card blueprintId="7_110o" horizontal="false" title="Bothawui"/>
+    <card blueprintId="106_2" horizontal="false" title="Corulag"/>
+    <card blueprintId="2_64" horizontal="false" title="Kashyyyk"/>
+    <card blueprintId="1_126" horizontal="false" title="Kessel"/>
+    <card blueprintId="6_83" horizontal="false" title="Kiffex"/>
+    <card blueprintId="7_123o" horizontal="false" title="Rendezvous Point"/>
+    <card blueprintId="1_127" horizontal="false" title="Tatooine"/>
     <card blueprintId="103_1" horizontal="false" title="Gold Leader In Gold 1"/>
     <card blueprintId="1_143" horizontal="false" title="Millennium Falcon"/>
     <card blueprintId="1_143" horizontal="false" title="Millennium Falcon"/>
@@ -38,26 +59,6 @@
     <card blueprintId="5_87" horizontal="false" title="Redemption"/>
     <card blueprintId="7_149" horizontal="false" title="Spiral"/>
     <card blueprintId="2_73" horizontal="false" title="Tantive IV"/>
-    <card blueprintId="6_64" horizontal="false" title="Don't Forget The Droids"/>
-    <card blueprintId="6_64" horizontal="false" title="Don't Forget The Droids"/>
-    <card blueprintId="2_49" horizontal="false" title="Grimtaash"/>
-    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
-    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
-    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
-    <card blueprintId="4_66" horizontal="false" title="Transmission Terminated"/>
-    <card blueprintId="3_32" horizontal="false" title="Bacta Tank"/>
-    <card blueprintId="8_35" horizontal="false" title="Battle Plan"/>
-    <card blueprintId="4_21" horizontal="false" title="Do, Or Do Not"/>
-    <card blueprintId="7_60" horizontal="false" title="Draw Their Fire"/>
-    <card blueprintId="8_40" horizontal="false" title="Insurrection"/>
-    <card blueprintId="7_68" horizontal="false" title="Legendary Starfighter"/>
-    <card blueprintId="7_78" horizontal="false" title="The Planet That It's Farthest From"/>
-    <card blueprintId="1_66" horizontal="false" title="Traffic Control"/>
-    <card blueprintId="2_40" horizontal="false" title="Undercover"/>
-    <card blueprintId="2_40" horizontal="false" title="Undercover"/>
-    <card blueprintId="2_40" horizontal="false" title="Undercover"/>
-    <card blueprintId="2_41" horizontal="false" title="What're You Tryin' To Push On Us?"/>
-    <card blueprintId="7_81" horizontal="false" title="Wise Advice"/>
     <card blueprintId="7_162" horizontal="false" title="X-wing Laser Cannon"/>
     <card blueprintId="7_162" horizontal="false" title="X-wing Laser Cannon"/>
 </deck>

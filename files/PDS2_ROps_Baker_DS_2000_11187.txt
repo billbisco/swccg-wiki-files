@@ -1,14 +1,10 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Jabba The Hutt played: GEMP has no card with its text; 6_109 (Jabba The Hutt) stands in -->
+    <!-- Trample (Decipher Errata 1998) played: GEMP has no card with its text; 3_138 (Trample) stands in -->
     <card blueprintId="7_300" horizontal="false" title="Ralltiir Operations"/>
-    <card blueprintId="8_172" horizontal="false" title="Tempest Scout 1"/>
-    <card blueprintId="8_177" horizontal="false" title="Tempest Scout 6"/>
-    <card blueprintId="7_304" horizontal="false" title="Jabba's Space Cruiser"/>
-    <card blueprintId="110_8" horizontal="false" title="IG-88 In IG-2000"/>
-    <card blueprintId="7_309" horizontal="false" title="Vader's Personal Shuttle"/>
-    <card blueprintId="110_12" horizontal="false" title="Zuckuss In Mist Hunter"/>
     <card blueprintId="108_5" horizontal="false" title="Boba Fett With Blaster Rifle"/>
-    <card blueprintId="110_7" horizontal="false" title="Dengar With Blaster Carbine"/>
+    <card blueprintId="110_7o" horizontal="false" title="Dengar With Blaster Carbine"/>
     <card blueprintId="1_172" horizontal="false" title="Dr. Evazan"/>
     <card blueprintId="6_109" horizontal="false" title="Jabba The Hutt"/>
     <card blueprintId="110_10" horizontal="false" title="Mara Jade, The Emperor's Hand"/>
@@ -30,11 +26,11 @@
     <card blueprintId="8_112" horizontal="false" title="Sergeant Elsek"/>
     <card blueprintId="7_202" horizontal="false" title="Sergeant Major Bursk"/>
     <card blueprintId="8_115" horizontal="false" title="Sergeant Wallen"/>
-    <card blueprintId="106_16" horizontal="false" title="Stormtrooper Cadet"/>
-    <card blueprintId="106_16" horizontal="false" title="Stormtrooper Cadet"/>
+    <card blueprintId="106_16o" horizontal="false" title="Stormtrooper Cadet"/>
+    <card blueprintId="106_16o" horizontal="false" title="Stormtrooper Cadet"/>
     <card blueprintId="7_229" horizontal="false" title="First Strike"/>
     <card blueprintId="8_126" horizontal="false" title="Imperial Arrest Order"/>
-    <card blueprintId="5_120" horizontal="false" title="Imperial Decree"/>
+    <card blueprintId="5_120o" horizontal="false" title="Imperial Decree"/>
     <card blueprintId="9_129" horizontal="false" title="Mobilization Points"/>
     <card blueprintId="8_131" horizontal="false" title="Search And Destroy"/>
     <card blueprintId="1_230" horizontal="false" title="Sunsdown"/>
@@ -47,8 +43,8 @@
     <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
     <card blueprintId="1_249" horizontal="false" title="Imperial Barrier"/>
     <card blueprintId="1_249" horizontal="false" title="Imperial Barrier"/>
-    <card blueprintId="5_149" horizontal="false" title="Projective Telepathy"/>
-    <card blueprintId="5_149" horizontal="false" title="Projective Telepathy"/>
+    <card blueprintId="5_149o" horizontal="false" title="Projective Telepathy"/>
+    <card blueprintId="5_149o" horizontal="false" title="Projective Telepathy"/>
     <card blueprintId="3_138" horizontal="false" title="Trample"/>
     <card blueprintId="5_159" horizontal="false" title="Trooper Assault"/>
     <card blueprintId="5_159" horizontal="false" title="Trooper Assault"/>
@@ -60,4 +56,10 @@
     <card blueprintId="7_289" horizontal="true" title="Spaceport Docking Bay"/>
     <card blueprintId="7_290" horizontal="true" title="Spaceport Prefect's Office"/>
     <card blueprintId="7_291" horizontal="true" title="Spaceport Street"/>
+    <card blueprintId="7_304" horizontal="false" title="Jabba's Space Cruiser"/>
+    <card blueprintId="110_8" horizontal="false" title="IG-88 In IG-2000"/>
+    <card blueprintId="7_309" horizontal="false" title="Vader's Personal Shuttle"/>
+    <card blueprintId="110_12o" horizontal="false" title="Zuckuss In Mist Hunter"/>
+    <card blueprintId="8_172o" horizontal="false" title="Tempest Scout 1"/>
+    <card blueprintId="8_177" horizontal="false" title="Tempest Scout 6"/>
 </deck>

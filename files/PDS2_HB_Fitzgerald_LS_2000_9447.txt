@@ -1,18 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="7_136" horizontal="false" title="Hidden Base"/>
-    <card blueprintId="7_123" horizontal="false" title="Rendezvous Point"/>
-    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
-    <card blueprintId="9_39" horizontal="false" title="Squadron Assignments"/>
-    <card blueprintId="9_43" horizontal="false" title="Superficial Damage"/>
-    <card blueprintId="6_83" horizontal="false" title="Kiffex"/>
-    <card blueprintId="2_64" horizontal="false" title="Kashyyyk"/>
-    <card blueprintId="106_2" horizontal="false" title="Corulag"/>
-    <card blueprintId="1_127" horizontal="false" title="Tatooine"/>
-    <card blueprintId="1_126" horizontal="false" title="Kessel"/>
-    <card blueprintId="5_85" horizontal="false" title="Clouds"/>
-    <card blueprintId="5_85" horizontal="false" title="Clouds"/>
-    <card blueprintId="5_85" horizontal="false" title="Clouds"/>
+    <!-- Kal'Falnl C'ndros (Decipher Errata 1998) played: GEMP has no card with its text; 1_15 (Kal'Falnl C'ndros) stands in -->
+    <!-- Millennium Falcon played: GEMP has no card with its text; 1_143 (Millennium Falcon) stands in -->
+    <!-- Red 6 played: GEMP has no card with its text; 2_72 (Red 6) stands in -->
+    <card blueprintId="7_136o" horizontal="false" title="Hidden Base"/>
     <card blueprintId="5_1" horizontal="false" title="Captain Han Solo"/>
     <card blueprintId="5_1" horizontal="false" title="Captain Han Solo"/>
     <card blueprintId="108_2" horizontal="false" title="Leia With Blaster Rifle"/>
@@ -32,22 +23,14 @@
     <card blueprintId="7_8" horizontal="false" title="Bron Burs"/>
     <card blueprintId="8_4" horizontal="false" title="Corporal Beezer"/>
     <card blueprintId="7_20" horizontal="false" title="Harc Seff"/>
-    <card blueprintId="2_73" horizontal="false" title="Tantive IV"/>
-    <card blueprintId="1_143" horizontal="false" title="Millennium Falcon"/>
-    <card blueprintId="1_143" horizontal="false" title="Millennium Falcon"/>
-    <card blueprintId="7_149" horizontal="false" title="Spiral"/>
-    <card blueprintId="9_81" horizontal="false" title="Red Squadron 1"/>
-    <card blueprintId="7_146" horizontal="false" title="Red 7"/>
-    <card blueprintId="2_72" horizontal="false" title="Red 6"/>
-    <card blueprintId="7_162" horizontal="false" title="X-wing Laser Cannon"/>
-    <card blueprintId="7_162" horizontal="false" title="X-wing Laser Cannon"/>
-    <card blueprintId="7_162" horizontal="false" title="X-wing Laser Cannon"/>
-    <card blueprintId="7_162" horizontal="false" title="X-wing Laser Cannon"/>
-    <card blueprintId="4_21" horizontal="false" title="Do, Or Do Not"/>
+    <card blueprintId="9_39" horizontal="false" title="Squadron Assignments"/>
+    <card blueprintId="9_43" horizontal="false" title="Superficial Damage"/>
+    <card blueprintId="4_21o" horizontal="false" title="Do, Or Do Not"/>
     <card blueprintId="7_60" horizontal="false" title="Draw Their Fire"/>
     <card blueprintId="9_33" horizontal="false" title="Honor Of The Jedi"/>
     <card blueprintId="8_35" horizontal="false" title="Battle Plan"/>
     <card blueprintId="9_37" horizontal="false" title="Let's Keep A Little Optimism Here"/>
+    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
     <card blueprintId="4_67" horizontal="false" title="Tunnel Vision"/>
     <card blueprintId="4_67" horizontal="false" title="Tunnel Vision"/>
     <card blueprintId="4_72" horizontal="false" title="Yoda Stew"/>
@@ -59,4 +42,24 @@
     <card blueprintId="1_105" horizontal="false" title="Rebel Barrier"/>
     <card blueprintId="1_105" horizontal="false" title="Rebel Barrier"/>
     <card blueprintId="1_70" horizontal="false" title="A Few Maneuvers"/>
+    <card blueprintId="7_123o" horizontal="false" title="Rendezvous Point"/>
+    <card blueprintId="6_83" horizontal="false" title="Kiffex"/>
+    <card blueprintId="2_64" horizontal="false" title="Kashyyyk"/>
+    <card blueprintId="106_2" horizontal="false" title="Corulag"/>
+    <card blueprintId="1_127" horizontal="false" title="Tatooine"/>
+    <card blueprintId="1_126" horizontal="false" title="Kessel"/>
+    <card blueprintId="5_85" horizontal="false" title="Clouds"/>
+    <card blueprintId="5_85" horizontal="false" title="Clouds"/>
+    <card blueprintId="5_85" horizontal="false" title="Clouds"/>
+    <card blueprintId="2_73" horizontal="false" title="Tantive IV"/>
+    <card blueprintId="1_143" horizontal="false" title="Millennium Falcon"/>
+    <card blueprintId="1_143" horizontal="false" title="Millennium Falcon"/>
+    <card blueprintId="7_149" horizontal="false" title="Spiral"/>
+    <card blueprintId="9_81" horizontal="false" title="Red Squadron 1"/>
+    <card blueprintId="7_146" horizontal="false" title="Red 7"/>
+    <card blueprintId="2_72" horizontal="false" title="Red 6"/>
+    <card blueprintId="7_162" horizontal="false" title="X-wing Laser Cannon"/>
+    <card blueprintId="7_162" horizontal="false" title="X-wing Laser Cannon"/>
+    <card blueprintId="7_162" horizontal="false" title="X-wing Laser Cannon"/>
+    <card blueprintId="7_162" horizontal="false" title="X-wing Laser Cannon"/>
 </deck>

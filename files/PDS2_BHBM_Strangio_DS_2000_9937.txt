@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Thunderflare played: GEMP has no card with its text; 9_174 (Thunderflare) stands in -->
+    <!-- Blizzard 1 (Decipher Errata 1998) played: GEMP has no card with its text; 3_154 (Blizzard 1) stands in -->
     <card blueprintId="9_151" horizontal="false" title="Bring Him Before Me"/>
     <card blueprintId="9_109" horizontal="false" title="Emperor Palpatine"/>
     <card blueprintId="9_120" horizontal="false" title="Sim Aloo"/>
@@ -46,17 +48,17 @@
     <card blueprintId="9_147" horizontal="true" title="Death Star II: Throne Room"/>
     <card blueprintId="9_145" horizontal="true" title="Death Star II: Docking Bay"/>
     <card blueprintId="7_289" horizontal="true" title="Spaceport Docking Bay"/>
-    <card blueprintId="8_170" horizontal="false" title="Tempest 1"/>
-    <card blueprintId="3_154" horizontal="false" title="Blizzard 1"/>
-    <card blueprintId="8_172" horizontal="false" title="Tempest Scout 1"/>
-    <card blueprintId="8_173" horizontal="false" title="Tempest Scout 2"/>
-    <card blueprintId="110_12" horizontal="false" title="Zuckuss In Mist Hunter"/>
+    <card blueprintId="110_12o" horizontal="false" title="Zuckuss In Mist Hunter"/>
     <card blueprintId="7_301" horizontal="false" title="Bossk In Hound's Tooth"/>
     <card blueprintId="110_8" horizontal="false" title="IG-88 In IG-2000"/>
     <card blueprintId="9_155" horizontal="false" title="Dominator"/>
     <card blueprintId="9_174" horizontal="false" title="Thunderflare"/>
     <card blueprintId="9_160" horizontal="false" title="Onyx 1"/>
     <card blueprintId="9_162" horizontal="false" title="Saber 1"/>
+    <card blueprintId="8_170" horizontal="false" title="Tempest 1"/>
+    <card blueprintId="3_154" horizontal="false" title="Blizzard 1"/>
+    <card blueprintId="8_172o" horizontal="false" title="Tempest Scout 1"/>
+    <card blueprintId="8_173" horizontal="false" title="Tempest Scout 2"/>
     <card blueprintId="9_178" horizontal="false" title="Darth Vader's Lightsaber"/>
     <card blueprintId="110_11" horizontal="false" title="Mara Jade's Lightsaber"/>
     <card blueprintId="9_179" horizontal="false" title="Force Pike"/>

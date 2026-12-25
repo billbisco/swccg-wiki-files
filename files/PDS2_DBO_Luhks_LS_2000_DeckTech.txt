@@ -1,25 +1,17 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Swamp played: GEMP has no card with its text; 7_128 (Swamp) stands in -->
+    <!-- Farm played: GEMP has no card with its text; 7_120 (Farm) stands in -->
+    <!-- Forest played: GEMP has no card with its text; 7_121 (Forest) stands in -->
+    <!-- Jungle played: GEMP has no card with its text; 7_122 (Jungle) stands in -->
     <card blueprintId="7_135" horizontal="false" title="Dantooine Base Operations"/>
-    <card blueprintId="1_122" horizontal="false" title="Dantooine"/>
-    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
-    <card blueprintId="8_40" horizontal="false" title="Insurrection"/>
-    <card blueprintId="9_39" horizontal="false" title="Squadron Assignments"/>
-    <card blueprintId="9_41" horizontal="false" title="Strike Planning"/>
-    <card blueprintId="7_128" horizontal="true" title="Swamp"/>
-    <card blueprintId="7_120" horizontal="true" title="Farm"/>
-    <card blueprintId="7_121" horizontal="true" title="Forest"/>
-    <card blueprintId="7_122" horizontal="true" title="Jungle"/>
-    <card blueprintId="8_68" horizontal="false" title="Endor"/>
-    <card blueprintId="7_123" horizontal="false" title="Rendezvous Point"/>
-    <card blueprintId="4_89" horizontal="true" title="Dagobah: Yoda's Hut"/>
-    <card blueprintId="3_57" horizontal="true" title="Hoth: Echo Command Center (War Room)"/>
+    <card blueprintId="9_1" horizontal="false" title="Capital Support"/>
     <card blueprintId="9_24" horizontal="false" title="Luke Skywalker, Jedi Knight"/>
     <card blueprintId="9_24" horizontal="false" title="Luke Skywalker, Jedi Knight"/>
     <card blueprintId="1_21" horizontal="false" title="Obi-Wan Kenobi"/>
     <card blueprintId="1_21" horizontal="false" title="Obi-Wan Kenobi"/>
-    <card blueprintId="8_8" horizontal="false" title="Daughter Of Skywalker"/>
-    <card blueprintId="8_8" horizontal="false" title="Daughter Of Skywalker"/>
+    <card blueprintId="8_8o" horizontal="false" title="Daughter Of Skywalker"/>
+    <card blueprintId="8_8o" horizontal="false" title="Daughter Of Skywalker"/>
     <card blueprintId="8_15" horizontal="false" title="General Solo"/>
     <card blueprintId="9_13" horizontal="false" title="General Calrissian"/>
     <card blueprintId="8_14" horizontal="false" title="General Crix Madine"/>
@@ -36,17 +28,10 @@
     <card blueprintId="6_20" horizontal="false" title="Ithorian"/>
     <card blueprintId="6_20" horizontal="false" title="Ithorian"/>
     <card blueprintId="6_20" horizontal="false" title="Ithorian"/>
-    <card blueprintId="1_157" horizontal="false" title="Obi-Wan's Lightsaber"/>
-    <card blueprintId="9_90" horizontal="false" title="Luke's Lightsaber"/>
-    <card blueprintId="3_71" horizontal="false" title="Anakin's Lightsaber"/>
-    <card blueprintId="9_1" horizontal="false" title="Capital Support"/>
-    <card blueprintId="9_81" horizontal="false" title="Red Squadron 1"/>
-    <card blueprintId="9_72" horizontal="false" title="Green Squadron 3"/>
-    <card blueprintId="9_84" horizontal="false" title="Tala 1"/>
-    <card blueprintId="9_85" horizontal="false" title="Tala 2"/>
-    <card blueprintId="9_74" horizontal="false" title="Home One"/>
-    <card blueprintId="9_75" horizontal="false" title="Independence"/>
-    <card blueprintId="4_21" horizontal="false" title="Do, Or Do Not"/>
+    <card blueprintId="8_40" horizontal="false" title="Insurrection"/>
+    <card blueprintId="9_39" horizontal="false" title="Squadron Assignments"/>
+    <card blueprintId="9_41" horizontal="false" title="Strike Planning"/>
+    <card blueprintId="4_21o" horizontal="false" title="Do, Or Do Not"/>
     <card blueprintId="7_81" horizontal="false" title="Wise Advice"/>
     <card blueprintId="7_62" horizontal="false" title="Goo Nee Tay"/>
     <card blueprintId="9_32" horizontal="false" title="Close Air Support"/>
@@ -54,11 +39,30 @@
     <card blueprintId="9_47" horizontal="false" title="Your Insight Serves You Well"/>
     <card blueprintId="5_29" horizontal="false" title="Uncontrollable Fury"/>
     <card blueprintId="9_38" horizontal="false" title="Menace Fades"/>
-    <card blueprintId="3_32" horizontal="false" title="Bacta Tank"/>
+    <card blueprintId="3_32o" horizontal="false" title="Bacta Tank"/>
+    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
     <card blueprintId="1_70" horizontal="false" title="A Few Maneuvers"/>
     <card blueprintId="1_70" horizontal="false" title="A Few Maneuvers"/>
     <card blueprintId="6_77" horizontal="false" title="The Signal"/>
     <card blueprintId="6_77" horizontal="false" title="The Signal"/>
     <card blueprintId="1_105" horizontal="false" title="Rebel Barrier"/>
     <card blueprintId="1_105" horizontal="false" title="Rebel Barrier"/>
+    <card blueprintId="1_122" horizontal="false" title="Dantooine"/>
+    <card blueprintId="7_128" horizontal="true" title="Swamp"/>
+    <card blueprintId="7_120" horizontal="true" title="Farm"/>
+    <card blueprintId="7_121" horizontal="true" title="Forest"/>
+    <card blueprintId="7_122" horizontal="true" title="Jungle"/>
+    <card blueprintId="8_68" horizontal="false" title="Endor"/>
+    <card blueprintId="7_123o" horizontal="false" title="Rendezvous Point"/>
+    <card blueprintId="4_89" horizontal="true" title="Dagobah: Yoda's Hut"/>
+    <card blueprintId="3_57" horizontal="true" title="Hoth: Echo Command Center (War Room)"/>
+    <card blueprintId="9_81" horizontal="false" title="Red Squadron 1"/>
+    <card blueprintId="9_72" horizontal="false" title="Green Squadron 3"/>
+    <card blueprintId="9_84" horizontal="false" title="Tala 1"/>
+    <card blueprintId="9_85" horizontal="false" title="Tala 2"/>
+    <card blueprintId="9_74" horizontal="false" title="Home One"/>
+    <card blueprintId="9_75" horizontal="false" title="Independence"/>
+    <card blueprintId="1_157" horizontal="false" title="Obi-Wan's Lightsaber"/>
+    <card blueprintId="9_90" horizontal="false" title="Luke's Lightsaber"/>
+    <card blueprintId="3_71" horizontal="false" title="Anakin's Lightsaber"/>
 </deck>

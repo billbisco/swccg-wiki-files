@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Jabba The Hutt played: GEMP has no card with its text; 6_109 (Jabba The Hutt) stands in -->
+    <!-- Bossk With Mortar Gun played: GEMP has no card with its text; 110_5 (Bossk With Mortar Gun) stands in -->
+    <!-- Hidden Weapons played: GEMP has no card with its text; 6_154 (Hidden Weapons) stands in -->
+    <card blueprintId="110_6" horizontal="false" title="Court Of The Vile Gangster"/>
     <card blueprintId="6_109" horizontal="false" title="Jabba The Hutt"/>
     <card blueprintId="6_109" horizontal="false" title="Jabba The Hutt"/>
     <card blueprintId="4_107" horizontal="false" title="Zuckuss"/>
@@ -7,34 +11,24 @@
     <card blueprintId="5_91" horizontal="false" title="Boba Fett"/>
     <card blueprintId="110_9" horizontal="false" title="Jodo Kast"/>
     <card blueprintId="110_5" horizontal="false" title="Bossk With Mortar Gun"/>
-    <card blueprintId="110_7" horizontal="false" title="Dengar With Blaster Carbine"/>
+    <card blueprintId="110_7o" horizontal="false" title="Dengar With Blaster Carbine"/>
     <card blueprintId="6_110" horizontal="false" title="J'Quille"/>
     <card blueprintId="6_104" horizontal="false" title="Gailid"/>
     <card blueprintId="2_97" horizontal="false" title="Mosep"/>
     <card blueprintId="109_11" horizontal="false" title="IG-88 With Riot Gun"/>
     <card blueprintId="4_91" horizontal="false" title="4-LOM"/>
-    <card blueprintId="7_304" horizontal="false" title="Jabba's Space Cruiser"/>
-    <card blueprintId="4_168" horizontal="false" title="Hound's Tooth"/>
-    <card blueprintId="5_177" horizontal="false" title="Slave I"/>
-    <card blueprintId="4_171" horizontal="false" title="Punishing One"/>
-    <card blueprintId="4_169" horizontal="false" title="IG-2000"/>
-    <card blueprintId="4_170" horizontal="false" title="Mist Hunter"/>
-    <card blueprintId="5_179" horizontal="false" title="Boba Fett's Blaster Rifle"/>
-    <card blueprintId="6_175" horizontal="false" title="Dengar's Modified Riot Gun"/>
-    <card blueprintId="7_321" horizontal="false" title="Feltipern Trevagg's Stun Rifle"/>
-    <card blueprintId="6_179" horizontal="false" title="Thermal Detonator"/>
     <card blueprintId="5_109" horizontal="false" title="Mandalorian Armor"/>
-    <card blueprintId="6_144" horizontal="false" title="Hutt Bounty"/>
+    <card blueprintId="6_144o" horizontal="false" title="Hutt Bounty"/>
     <card blueprintId="9_121" horizontal="false" title="Combat Response"/>
     <card blueprintId="6_149" horizontal="false" title="Scum And Villainy"/>
-    <card blueprintId="5_113" horizontal="false" title="Bounty"/>
-    <card blueprintId="5_113" horizontal="false" title="Bounty"/>
+    <card blueprintId="5_113o" horizontal="false" title="Bounty"/>
+    <card blueprintId="5_113o" horizontal="false" title="Bounty"/>
     <card blueprintId="4_134" horizontal="false" title="There Is No Try"/>
-    <card blueprintId="5_110" horizontal="false" title="Ability, Ability, Ability"/>
+    <card blueprintId="5_110o" horizontal="false" title="Ability, Ability, Ability"/>
     <card blueprintId="1_228" horizontal="false" title="Reactor Terminal"/>
     <card blueprintId="1_227" horizontal="false" title="Presence Of The Force"/>
     <card blueprintId="1_227" horizontal="false" title="Presence Of The Force"/>
-    <card blueprintId="6_141" horizontal="false" title="All Wrapped Up"/>
+    <card blueprintId="6_141o" horizontal="false" title="All Wrapped Up"/>
     <card blueprintId="6_155" horizontal="false" title="Hutt Smooch"/>
     <card blueprintId="6_154" horizontal="false" title="Hidden Weapons"/>
     <card blueprintId="6_154" horizontal="false" title="Hidden Weapons"/>
@@ -56,5 +50,14 @@
     <card blueprintId="6_171" horizontal="true" title="Tatooine: Jabba's Palace"/>
     <card blueprintId="1_291" horizontal="true" title="Tatooine: Docking Bay 94"/>
     <card blueprintId="1_289" horizontal="false" title="Tatooine"/>
-    <card blueprintId="110_6" horizontal="false" title="Court Of The Vile Gangster"/>
+    <card blueprintId="7_304" horizontal="false" title="Jabba's Space Cruiser"/>
+    <card blueprintId="4_168" horizontal="false" title="Hound's Tooth"/>
+    <card blueprintId="5_177" horizontal="false" title="Slave I"/>
+    <card blueprintId="4_171" horizontal="false" title="Punishing One"/>
+    <card blueprintId="4_169" horizontal="false" title="IG-2000"/>
+    <card blueprintId="4_170" horizontal="false" title="Mist Hunter"/>
+    <card blueprintId="5_179" horizontal="false" title="Boba Fett's Blaster Rifle"/>
+    <card blueprintId="6_175" horizontal="false" title="Dengar's Modified Riot Gun"/>
+    <card blueprintId="7_321" horizontal="false" title="Feltipern Trevagg's Stun Rifle"/>
+    <card blueprintId="6_179" horizontal="false" title="Thermal Detonator"/>
 </deck>

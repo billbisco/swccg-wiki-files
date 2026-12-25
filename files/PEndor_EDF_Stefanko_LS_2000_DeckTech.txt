@@ -1,13 +1,12 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="8_69" horizontal="true" title="Endor: Back Door"/>
-    <card blueprintId="8_72" horizontal="true" title="Endor: Dense Forest"/>
-    <card blueprintId="8_77" horizontal="true" title="Endor: Rebel Landing Site (Forest)"/>
-    <card blueprintId="7_120" horizontal="true" title="Farm"/>
-    <card blueprintId="7_122" horizontal="true" title="Jungle"/>
+    <!-- Kal'Falnl C'ndros (Decipher Errata 1998) played: GEMP has no card with its text; 1_15 (Kal'Falnl C'ndros) stands in -->
+    <!-- Nar Shaddaa Wind Chimes played: GEMP has no card with its text; 6_72 (Nar Shaddaa Wind Chimes) stands in -->
+    <!-- Farm played: GEMP has no card with its text; 7_120 (Farm) stands in -->
+    <!-- Jungle played: GEMP has no card with its text; 7_122 (Jungle) stands in -->
     <card blueprintId="109_1" horizontal="false" title="Chewie With Blaster Rifle"/>
-    <card blueprintId="7_12" horizontal="false" title="Commander Wedge Antilles"/>
-    <card blueprintId="8_8" horizontal="false" title="Daughter Of Skywalker"/>
+    <card blueprintId="7_12o" horizontal="false" title="Commander Wedge Antilles"/>
+    <card blueprintId="8_8o" horizontal="false" title="Daughter Of Skywalker"/>
     <card blueprintId="108_1" horizontal="false" title="Han With Heavy Blaster Pistol"/>
     <card blueprintId="108_3" horizontal="false" title="Luke With Lightsaber"/>
     <card blueprintId="108_4" horizontal="false" title="Obi-Wan With Lightsaber"/>
@@ -34,11 +33,10 @@
     <card blueprintId="8_17" horizontal="false" title="Kazak"/>
     <card blueprintId="109_3" horizontal="false" title="Lando With Blaster Pistol"/>
     <card blueprintId="8_31" horizontal="false" title="Threepio"/>
-    <card blueprintId="103_2" horizontal="false" title="Red Leader In Red 1"/>
     <card blueprintId="4_16" horizontal="false" title="Anger, Fear, Aggression"/>
     <card blueprintId="4_16" horizontal="false" title="Anger, Fear, Aggression"/>
     <card blueprintId="6_53" horizontal="false" title="Bargaining Table"/>
-    <card blueprintId="1_54" horizontal="false" title="Lightsaber Proficiency"/>
+    <card blueprintId="1_54o" horizontal="false" title="Lightsaber Proficiency"/>
     <card blueprintId="7_70" horizontal="false" title="Mechanical Failure"/>
     <card blueprintId="4_37" horizontal="false" title="Scramble"/>
     <card blueprintId="1_66" horizontal="false" title="Traffic Control"/>
@@ -60,4 +58,10 @@
     <card blueprintId="1_113" horizontal="false" title="Surprise Assault"/>
     <card blueprintId="6_77" horizontal="false" title="The Signal"/>
     <card blueprintId="4_66" horizontal="false" title="Transmission Terminated"/>
+    <card blueprintId="8_69" horizontal="true" title="Endor: Back Door"/>
+    <card blueprintId="8_72" horizontal="true" title="Endor: Dense Forest"/>
+    <card blueprintId="8_77" horizontal="true" title="Endor: Rebel Landing Site (Forest)"/>
+    <card blueprintId="7_120" horizontal="true" title="Farm"/>
+    <card blueprintId="7_122" horizontal="true" title="Jungle"/>
+    <card blueprintId="103_2" horizontal="false" title="Red Leader In Red 1"/>
 </deck>
