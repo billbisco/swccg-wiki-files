@@ -1,0 +1,63 @@
+{
+ "checked": "Each public File version was fetched from its own swccg.com original URL; its MediaWiki SHA-1 and size match the fetched bytes; SHA-256 recorded. role: replaced = the version an upload on this ticket replaced; new = the version uploaded.",
+ "checked_at": "2026-12-25T02:36:01.021266+00:00",
+ "files": [
+  {
+   "bytes": 4118,
+   "fetched_at": "2026-12-25T02:35:47.346496+00:00",
+   "file": "Open Imperial Entanglements Carulli 2.txt",
+   "mime": "application/xml",
+   "path": "preservation/issue-1787-20261224/d51987b61cb805b4d3cd62fbd8cd1335ba726d6f/Open_Imperial_Entanglements_Carulli_2.txt",
+   "role": "replaced",
+   "sha1": "d51987b61cb805b4d3cd62fbd8cd1335ba726d6f",
+   "sha256": "28208a1a8009568af5eadcc896e65f268d64d8ca312e2331189ae5b792d323c5",
+   "size": 4118,
+   "timestamp": "2026-12-25T00:47:30Z",
+   "title": "File:Open Imperial Entanglements Carulli 2.txt",
+   "url": "https://swccg.com/wiki/images/archive/9/9a/20261225023057%21Open_Imperial_Entanglements_Carulli_2.txt"
+  },
+  {
+   "bytes": 6283,
+   "fetched_at": "2026-12-25T02:35:38.875882+00:00",
+   "file": "Open Imperial Entanglements Carulli 2.txt",
+   "mime": "application/xml",
+   "path": "preservation/issue-1787-20261224/183bdd0e8adb7106081e61c4157660e50af7e862/Open_Imperial_Entanglements_Carulli_2.txt",
+   "role": "current",
+   "sha1": "183bdd0e8adb7106081e61c4157660e50af7e862",
+   "sha256": "ec2058ed26bdcd2b56c66f228ff45d3015af03d12747e4d2bf562b1618e5263e",
+   "size": 6283,
+   "timestamp": "2026-12-25T02:30:57Z",
+   "title": "File:Open Imperial Entanglements Carulli 2.txt",
+   "url": "https://swccg.com/wiki/images/9/9a/Open_Imperial_Entanglements_Carulli_2.txt"
+  },
+  {
+   "bytes": 3534,
+   "fetched_at": "2026-12-25T02:36:00.030328+00:00",
+   "file": "Open QMC Carulli LS 2016 Worlds.txt",
+   "mime": "application/xml",
+   "path": "preservation/issue-1787-20261224/979fafc8bbece5da78613e596e9e3ae7e69bc2be/Open_QMC_Carulli_LS_2016_Worlds.txt",
+   "role": "replaced",
+   "sha1": "979fafc8bbece5da78613e596e9e3ae7e69bc2be",
+   "sha256": "6f250b61085b04e3abbbb2be46686398cebe984e794dac1bfb044eff60b86aa7",
+   "size": 3534,
+   "timestamp": "2026-10-25T14:55:52Z",
+   "title": "File:Open QMC Carulli LS 2016 Worlds.txt",
+   "url": "https://swccg.com/wiki/images/archive/b/b7/20261225023130%21Open_QMC_Carulli_LS_2016_Worlds.txt"
+  },
+  {
+   "bytes": 6635,
+   "fetched_at": "2026-12-25T02:35:55.803813+00:00",
+   "file": "Open QMC Carulli LS 2016 Worlds.txt",
+   "mime": "application/xml",
+   "path": "preservation/issue-1787-20261224/16eb041303794f37e3b07a2ce8a7ab005407b662/Open_QMC_Carulli_LS_2016_Worlds.txt",
+   "role": "current",
+   "sha1": "16eb041303794f37e3b07a2ce8a7ab005407b662",
+   "sha256": "247b8a828eb975ca6e88503b493143affb778f4027e1b2b9e7f0f4d3697348c4",
+   "size": 6635,
+   "timestamp": "2026-12-25T02:31:30Z",
+   "title": "File:Open QMC Carulli LS 2016 Worlds.txt",
+   "url": "https://swccg.com/wiki/images/b/b7/Open_QMC_Carulli_LS_2016_Worlds.txt"
+  }
+ ],
+ "ticket": "https://github.com/swccg-guild/work/issues/1787"
+}
