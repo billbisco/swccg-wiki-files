@@ -1,0 +1,63 @@
+{
+ "checked": "Each public File version was fetched from its own swccg.com original URL; its MediaWiki SHA-1 and size match the fetched bytes; SHA-256 recorded. role: replaced = the version an upload on this ticket replaced; new = the version uploaded.",
+ "checked_at": "2026-12-25T02:02:31.814850+00:00",
+ "files": [
+  {
+   "bytes": 3329,
+   "fetched_at": "2026-12-25T02:02:31.597487+00:00",
+   "file": "PANH Vaderless Starship Deck Bozman DS.txt",
+   "mime": "application/xml",
+   "path": "preservation/issue-1761-20261225b/a843182e678fd3415c197cabd1f9683e095adc52/PANH_Vaderless_Starship_Deck_Bozman_DS.txt",
+   "role": "replaced",
+   "sha1": "a843182e678fd3415c197cabd1f9683e095adc52",
+   "sha256": "4738cfa4bdb2d0c97e5c0775bc4cd9643b89bd90610e1c6712370d8e22386109",
+   "size": 3329,
+   "timestamp": "2026-10-08T01:47:18Z",
+   "title": "File:PANH Vaderless Starship Deck Bozman DS.txt",
+   "url": "https://swccg.com/wiki/images/archive/8/86/20261225020117%21PANH_Vaderless_Starship_Deck_Bozman_DS.txt"
+  },
+  {
+   "bytes": 4079,
+   "fetched_at": "2026-12-25T02:02:30.547043+00:00",
+   "file": "PANH Vaderless Starship Deck Bozman DS.txt",
+   "mime": "application/xml",
+   "path": "preservation/issue-1761-20261225b/ed0825e21423c4c857a4378480aab56a718f6ebf/PANH_Vaderless_Starship_Deck_Bozman_DS.txt",
+   "role": "new",
+   "sha1": "ed0825e21423c4c857a4378480aab56a718f6ebf",
+   "sha256": "1ece32eda995b8d383481dcb1b1d91f74656efe61c62648752943fbebbf3663b",
+   "size": 4079,
+   "timestamp": "2026-12-25T02:01:17Z",
+   "title": "File:PANH Vaderless Starship Deck Bozman DS.txt",
+   "url": "https://swccg.com/wiki/images/8/86/PANH_Vaderless_Starship_Deck_Bozman_DS.txt"
+  },
+  {
+   "bytes": 2415,
+   "fetched_at": "2026-12-25T02:02:29.537606+00:00",
+   "file": "PEndor Texas-size ISB Operations VanDerM.txt",
+   "mime": "application/xml",
+   "path": "preservation/issue-1761-20261225b/7f838eb1ecf627c73c6a8756e034765ead597ef8/PEndor_Texas-size_ISB_Operations_VanDerM.txt",
+   "role": "replaced",
+   "sha1": "7f838eb1ecf627c73c6a8756e034765ead597ef8",
+   "sha256": "9ea1e2dd410d3418720c43f7d1a119a7e35cd9aa0d921465ea1579ae3c8d13ab",
+   "size": 2415,
+   "timestamp": "2026-10-08T01:47:18Z",
+   "title": "File:PEndor Texas-size ISB Operations VanDerM.txt",
+   "url": "https://swccg.com/wiki/images/archive/f/fb/20261225020127%21PEndor_Texas-size_ISB_Operations_VanDerM.txt"
+  },
+  {
+   "bytes": 4462,
+   "fetched_at": "2026-12-25T02:02:28.888441+00:00",
+   "file": "PEndor Texas-size ISB Operations VanDerM.txt",
+   "mime": "application/xml",
+   "path": "preservation/issue-1761-20261225b/2018696e92cbb0d45e47ff1393e35b2416cac36e/PEndor_Texas-size_ISB_Operations_VanDerM.txt",
+   "role": "new",
+   "sha1": "2018696e92cbb0d45e47ff1393e35b2416cac36e",
+   "sha256": "e7410b53af0768724a69a012a2b658eae83ddc8cba481419b1837904c4d8899d",
+   "size": 4462,
+   "timestamp": "2026-12-25T02:01:27Z",
+   "title": "File:PEndor Texas-size ISB Operations VanDerM.txt",
+   "url": "https://swccg.com/wiki/images/f/fb/PEndor_Texas-size_ISB_Operations_VanDerM.txt"
+  }
+ ],
+ "ticket": "https://github.com/swccg-guild/work/issues/1761"
+}
