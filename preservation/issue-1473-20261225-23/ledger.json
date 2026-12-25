@@ -1,0 +1,33 @@
+{
+ "checked": "Each File version was read from its public swccg.com URL (the new version after its upload, the replaced one before it); the SHA-1 MediaWiki records matches the bytes; SHA-256 recorded. role: replaced = the version an upload on this ticket replaced; new = the version uploaded.",
+ "checked_at": "2026-12-25T15:41:12.477836+00:00",
+ "files": [
+  {
+   "bytes": 6347,
+   "file": "Open HD Gogolen DS 2016 Worlds.txt",
+   "mime": "application/xml",
+   "path": "preservation/issue-1473-20261225-23/bb7e93b30c6d5e8e0d20ea50199089e770ab71f1/Open_HD_Gogolen_DS_2016_Worlds.txt",
+   "role": "replaced",
+   "sha1": "bb7e93b30c6d5e8e0d20ea50199089e770ab71f1",
+   "sha256": "c4bf978c93c454b2eb9bdf9f5f9d7dde3538a792c440ae797936f3edd77acd12",
+   "size": 6347,
+   "timestamp": "2026-12-25T15:22:29Z",
+   "title": "File:Open HD Gogolen DS 2016 Worlds.txt",
+   "url": "https://swccg.com/wiki/images/archive/8/88/20261225154106%21Open_HD_Gogolen_DS_2016_Worlds.txt"
+  },
+  {
+   "bytes": 6347,
+   "file": "Open HD Gogolen DS 2016 Worlds.txt",
+   "mime": "application/xml",
+   "path": "preservation/issue-1473-20261225-23/4418f2a25449baeeb7a17690247a1870b6b18269/Open_HD_Gogolen_DS_2016_Worlds.txt",
+   "role": "new",
+   "sha1": "4418f2a25449baeeb7a17690247a1870b6b18269",
+   "sha256": "49e15273c24a511b824f9d91818cfbd6f1b988c461160163d160291c55ecf356",
+   "size": 6347,
+   "timestamp": "2026-12-25T15:41:06Z",
+   "title": "File:Open HD Gogolen DS 2016 Worlds.txt",
+   "url": "https://swccg.com/wiki/images/8/88/Open_HD_Gogolen_DS_2016_Worlds.txt"
+  }
+ ],
+ "ticket": "https://github.com/swccg-guild/work/issues/1473"
+}
