@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- Arica played: GEMP has no card with its text; 10_31 (Arica) stands in -->
+    <!-- U-3PO (Yoo-Threepio) played: GEMP has no card with its text; 2_107 (U-3PO (Yoo-Threepio)) stands in -->
+    <!-- Quietly Observing (V) played: GEMP has no card with its text; 211_10 (Quietly Observing) stands in -->
+    <!-- Shadows Of The Empire played: GEMP has no card with its text; 209_43 (Shadows Of The Empire) stands in -->
+    <!-- Lana Dobreed & •Sacrifice played: GEMP has no card with its text; 209_48 (Lana Dobreed & Sacrifice) stands in -->
+    <!-- Oh, Switch Off played: GEMP has no card with its text; 3_130 (Oh, Switch Off) stands in -->
+    <!-- Coruscant (V) played: GEMP has no card with its text; 203_31 (Coruscant) stands in -->
+    <!-- Xizor's Palace: Sewer played: GEMP has no card with its text; 209_51 (Xizor's Palace: Sewer) stands in -->
+    <!-- Jabba's Space Cruiser (V) played: GEMP has no card with its text; 210_34 (Jabba's Space Cruiser) stands in -->
+    <card blueprintId="10_29" horizontal="false" title="Agents Of Black Sun"/>
+    <card blueprintId="109_6" horizontal="false" title="4-LOM With Concussion Rifle"/>
+    <card blueprintId="10_31" horizontal="false" title="Arica"/>
+    <card blueprintId="212_3" horizontal="false" title="Aurra Sing With Blaster Rifle"/>
+    <card blueprintId="212_3" horizontal="false" title="Aurra Sing With Blaster Rifle"/>
+    <card blueprintId="209_33" horizontal="false" title="Bala-Tik"/>
+    <card blueprintId="13_59" horizontal="false" title="Boba Fett, Bounty Hunter"/>
+    <card blueprintId="203_24" horizontal="false" title="Cad Bane"/>
+    <card blueprintId="601_6" horizontal="false" title="Dengar With Blaster Carbine"/>
+    <card blueprintId="209_35" horizontal="false" title="Dr. Chelli Lona Aphra"/>
+    <card blueprintId="9_109" horizontal="false" title="Emperor Palpatine"/>
+    <card blueprintId="9_109" horizontal="false" title="Emperor Palpatine"/>
+    <card blueprintId="9_109" horizontal="false" title="Emperor Palpatine"/>
+    <card blueprintId="9_109" horizontal="false" title="Emperor Palpatine"/>
+    <card blueprintId="9_109" horizontal="false" title="Emperor Palpatine"/>
+    <card blueprintId="204_42" horizontal="false" title="Greedo"/>
+    <card blueprintId="10_41" horizontal="false" title="Guri"/>
+    <card blueprintId="10_41" horizontal="false" title="Guri"/>
+    <card blueprintId="109_11" horizontal="false" title="IG-88 With Riot Gun"/>
+    <card blueprintId="201_25" horizontal="false" title="Jango Fett"/>
+    <card blueprintId="211_1" horizontal="false" title="Mitth'raw'nuruodo"/>
+    <card blueprintId="12_114" horizontal="false" title="P-59"/>
+    <card blueprintId="10_45" horizontal="false" title="Prince Xizor"/>
+    <card blueprintId="200_88" horizontal="false" title="Probot"/>
+    <card blueprintId="2_107" horizontal="false" title="U-3PO (Yoo-Threepio)"/>
+    <card blueprintId="2_107" horizontal="false" title="U-3PO (Yoo-Threepio)"/>
+    <card blueprintId="200_91" horizontal="false" title="Vigo"/>
+    <card blueprintId="200_91" horizontal="false" title="Vigo"/>
+    <card blueprintId="204_46" horizontal="false" title="Zam Wesell"/>
+    <card blueprintId="200_108" horizontal="false" title="Imperial Decree"/>
+    <card blueprintId="200_110" horizontal="false" title="Knowledge And Defense"/>
+    <card blueprintId="112_16" horizontal="false" title="No Escape"/>
+    <card blueprintId="211_10" horizontal="false" title="Quietly Observing"/>
+    <card blueprintId="209_43" horizontal="false" title="Shadows Of The Empire"/>
+    <card blueprintId="208_41" horizontal="false" title="Tarkin's Bounty"/>
+    <card blueprintId="12_143" horizontal="false" title="Wipe Them Out, All Of Them"/>
+    <card blueprintId="206_12" horizontal="false" title="Xizor's Bounty"/>
+    <card blueprintId="201_33" horizontal="false" title="A Dark Time For The Rebellion"/>
+    <card blueprintId="201_35" horizontal="false" title="Cold Feet"/>
+    <card blueprintId="9_136" horizontal="false" title="Force Lightning"/>
+    <card blueprintId="601_80" horizontal="false" title="Force Push"/>
+    <card blueprintId="10_39o" horizontal="false" title="Ghhhk &amp; Those Rebels Won't Escape Us"/>
+    <card blueprintId="200_122" horizontal="false" title="Imbalance &amp; Kintan Strider"/>
+    <card blueprintId="200_122" horizontal="false" title="Imbalance &amp; Kintan Strider"/>
+    <card blueprintId="209_48" horizontal="false" title="Lana Dobreed &amp; Sacrifice"/>
+    <card blueprintId="1_261o" horizontal="false" title="Nevar Yalnal"/>
+    <card blueprintId="3_130" horizontal="false" title="Oh, Switch Off"/>
+    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
+    <card blueprintId="10_47" horizontal="false" title="Sniper &amp; Dark Strike"/>
+    <card blueprintId="4_153" horizontal="false" title="Voyeur"/>
+    <card blueprintId="203_31" horizontal="false" title="Coruscant"/>
+    <card blueprintId="201_38" horizontal="true" title="Coruscant: Imperial City"/>
+    <card blueprintId="7_278o" horizontal="false" title="Coruscant: Imperial Square"/>
+    <card blueprintId="203_32" horizontal="true" title="Coruscant: Xizor's Palace"/>
+    <card blueprintId="209_51" horizontal="true" title="Xizor's Palace: Sewer"/>
+    <card blueprintId="203_34" horizontal="true" title="Xizor's Palace: Uplink Station"/>
+    <card blueprintId="200_131" horizontal="false" title="Bossk In Hound's Tooth"/>
+    <card blueprintId="203_35" horizontal="false" title="Falleen's Fist"/>
+    <card blueprintId="210_34" horizontal="false" title="Jabba's Space Cruiser"/>
+    <card blueprintId="110_12o" horizontal="false" title="Zuckuss In Mist Hunter"/>
+</deck>
