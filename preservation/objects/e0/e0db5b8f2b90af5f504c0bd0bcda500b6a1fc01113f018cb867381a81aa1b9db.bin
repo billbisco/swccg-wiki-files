@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- Han (V) (Virtual Set 3: Revolution) (Original) played: GEMP has no card with its text; 1103_11 (Han) stands in -->
+    <!-- Chewbacca (V) (Virtual Set 3: Revolution) (Original) played: GEMP has no card with its text; 1103_4 (Chewbacca) stands in -->
+    <!-- Rycar Ryjerd (V) (Virtual Set 2: Our Most Desperate Hour) (Original) played: GEMP has no card with its text; 1102_21 (Rycar Ryjerd) stands in -->
+    <!-- Sai'torr Kal Fas (V) (Virtual Set 1: Legacy) (Numbered) played: GEMP has no card with its text; 1101_6 (Sai'torr Kal Fas) stands in -->
+    <!-- Seeking An Audience (V) (Virtual Set 6: City In The Clouds) (Revised 2004) played: GEMP has no card with its text; 1106_20 (Seeking An Audience) stands in -->
+    <!-- Millennium Falcon played: GEMP has no card with its text; 1_143 (Millennium Falcon) stands in -->
+    <card blueprintId="110_4" horizontal="false" title="You Can Either Profit By This..."/>
+    <card blueprintId="1103_11" horizontal="false" title="Han"/>
+    <card blueprintId="7_4d" horizontal="false" title="Ben Kenobi"/>
+    <card blueprintId="11_13" horizontal="false" title="Threepio With His Parts Showing"/>
+    <card blueprintId="11_10" horizontal="false" title="Qui-Gon Jinn"/>
+    <card blueprintId="110_2" horizontal="false" title="Master Luke"/>
+    <card blueprintId="110_2" horizontal="false" title="Master Luke"/>
+    <card blueprintId="1103_4" horizontal="false" title="Chewbacca"/>
+    <card blueprintId="1103_4" horizontal="false" title="Chewbacca"/>
+    <card blueprintId="1106_17o" horizontal="false" title="Princess Leia"/>
+    <card blueprintId="1106_17o" horizontal="false" title="Princess Leia"/>
+    <card blueprintId="112_3" horizontal="false" title="Lando With Vibro-Ax"/>
+    <card blueprintId="108_1" horizontal="false" title="Han With Heavy Blaster Pistol"/>
+    <card blueprintId="13_27" horizontal="false" title="Lando Calrissian, Scoundrel"/>
+    <card blueprintId="9_24" horizontal="false" title="Luke Skywalker, Jedi Knight"/>
+    <card blueprintId="108_4" horizontal="false" title="Obi-Wan With Lightsaber"/>
+    <card blueprintId="13_5" horizontal="false" title="An Unusual Amount Of Fear"/>
+    <card blueprintId="1102_21" horizontal="false" title="Rycar Ryjerd"/>
+    <card blueprintId="1101_6" horizontal="false" title="Sai'torr Kal Fas"/>
+    <card blueprintId="1106_20" horizontal="false" title="Seeking An Audience"/>
+    <card blueprintId="8_41" horizontal="false" title="That's One"/>
+    <card blueprintId="8_37" horizontal="false" title="Count Me In"/>
+    <card blueprintId="9_35" horizontal="false" title="I'm With You Too"/>
+    <card blueprintId="12_44" horizontal="false" title="Insurrection &amp; Aim High"/>
+    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
+    <card blueprintId="12_66" horizontal="false" title="Rebel Artillery"/>
+    <card blueprintId="12_66" horizontal="false" title="Rebel Artillery"/>
+    <card blueprintId="12_66" horizontal="false" title="Rebel Artillery"/>
+    <card blueprintId="10_4" horizontal="false" title="Control &amp; Tunnel Vision"/>
+    <card blueprintId="10_4" horizontal="false" title="Control &amp; Tunnel Vision"/>
+    <card blueprintId="10_4" horizontal="false" title="Control &amp; Tunnel Vision"/>
+    <card blueprintId="1_97" horizontal="false" title="Nabrun Leids"/>
+    <card blueprintId="1_97" horizontal="false" title="Nabrun Leids"/>
+    <card blueprintId="10_23" horizontal="false" title="Sorry About The Mess &amp; Blaster Proficiency"/>
+    <card blueprintId="10_23" horizontal="false" title="Sorry About The Mess &amp; Blaster Proficiency"/>
+    <card blueprintId="6_76" horizontal="false" title="Strangle"/>
+    <card blueprintId="6_76" horizontal="false" title="Strangle"/>
+    <card blueprintId="6_64" horizontal="false" title="Don't Forget The Droids"/>
+    <card blueprintId="6_64" horizontal="false" title="Don't Forget The Droids"/>
+    <card blueprintId="6_61" horizontal="false" title="Blaster Deflection"/>
+    <card blueprintId="1_110" horizontal="false" title="Skywalkers"/>
+    <card blueprintId="3_49" horizontal="false" title="Rug Hug"/>
+    <card blueprintId="5_63" horizontal="false" title="Protector"/>
+    <card blueprintId="1_76" horizontal="false" title="Don't Get Cocky"/>
+    <card blueprintId="6_70" horizontal="false" title="Life Debt"/>
+    <card blueprintId="7_131" horizontal="true" title="Tatooine: Jabba's Palace"/>
+    <card blueprintId="6_81" horizontal="true" title="Jabba's Palace: Audience Chamber"/>
+    <card blueprintId="7_133" horizontal="true" title="Tatooine: Tosche Station"/>
+    <card blueprintId="11_42" horizontal="true" title="Tatooine: City Outskirts"/>
+    <card blueprintId="1_129" horizontal="true" title="Tatooine: Docking Bay 94"/>
+    <card blueprintId="1106_5o" horizontal="false" title="Bright Hope"/>
+    <card blueprintId="9_76" horizontal="false" title="Liberty"/>
+    <card blueprintId="7_149" horizontal="false" title="Spiral"/>
+    <card blueprintId="1_143" horizontal="false" title="Millennium Falcon"/>
+    <card blueprintId="13_40" horizontal="false" title="Qui-Gon's Lightsaber"/>
+    <card blueprintId="1_157" horizontal="false" title="Obi-Wan's Lightsaber"/>
+    <card blueprintId="3_71" horizontal="false" title="Anakin's Lightsaber"/>
+    <card blueprintId="9_90" horizontal="false" title="Luke's Lightsaber"/>
+    <card blueprintId="8_86" horizontal="false" title="Chewbacca's Bowcaster"/>
+    <card blueprintId="7_161" horizontal="false" title="Leia's Blaster Rifle"/>
+</deck>

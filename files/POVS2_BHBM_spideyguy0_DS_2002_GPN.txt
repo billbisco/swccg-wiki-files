@@ -1,13 +1,12 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Fusion Generator Supply Tanks (V) (Dark) (Virtual Set 1: Legacy) (Numbered black-on-white) played: GEMP has no card with its text; 1101_11 (Fusion Generator Supply Tanks) stands in -->
+    <!-- Blaster Rack (V) (Virtual Set 1: Legacy) (Numbered black-on-white) played: GEMP has no card with its text; 1101_9 (Blaster Rack) stands in -->
+    <!-- The Empire's Back (V) (Virtual Set 2: Our Most Desperate Hour) (Original) played: GEMP has no card with its text; 1102_48 (The Empire's Back) stands in -->
+    <!-- Death Star Sentry (V) (Virtual Set 2: Our Most Desperate Hour) (Original) played: GEMP has no card with its text; 1102_29 (Death Star Sentry) stands in -->
     <card blueprintId="9_151" horizontal="false" title="Bring Him Before Me"/>
-    <card blueprintId="9_134" horizontal="false" title="Your Destiny"/>
-    <card blueprintId="9_127" horizontal="false" title="Insignificant Rebellion"/>
-    <card blueprintId="9_147" horizontal="true" title="Death Star II: Throne Room"/>
-    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
-    <card blueprintId="12_135" horizontal="false" title="Imperial Arrest Order &amp; Secret Plans"/>
-    <card blueprintId="9_128" horizontal="false" title="Leave Them To Me"/>
-    <card blueprintId="13_69" horizontal="false" title="Fear Is My Ally"/>
+    <card blueprintId="10_32" horizontal="false" title="Black Sun Fleet"/>
+    <card blueprintId="10_32" horizontal="false" title="Black Sun Fleet"/>
     <card blueprintId="9_109" horizontal="false" title="Emperor Palpatine"/>
     <card blueprintId="9_113" horizontal="false" title="Lord Vader"/>
     <card blueprintId="9_113" horizontal="false" title="Lord Vader"/>
@@ -25,35 +24,54 @@
     <card blueprintId="10_37" horizontal="false" title="Dr. Evazan &amp; Ponda Baba"/>
     <card blueprintId="11_54" horizontal="false" title="Darth Maul"/>
     <card blueprintId="14_78" horizontal="false" title="Darth Sidious"/>
-    <card blueprintId="110_8" horizontal="false" title="IG-88 In IG-2000"/>
-    <card blueprintId="110_12" horizontal="false" title="Zuckuss In Mist Hunter"/>
-    <card blueprintId="109_10" horizontal="false" title="Dengar In Punishing One"/>
-    <card blueprintId="7_301" horizontal="false" title="Bossk In Hound's Tooth"/>
-    <card blueprintId="2_155" horizontal="false" title="Victory-Class Star Destroyer"/>
-    <card blueprintId="2_155" horizontal="false" title="Victory-Class Star Destroyer"/>
+    <card blueprintId="1102_39o" horizontal="false" title="Kitik Keed'kak"/>
+    <card blueprintId="1101_11" horizontal="false" title="Fusion Generator Supply Tanks"/>
+    <card blueprintId="9_134" horizontal="false" title="Your Destiny"/>
+    <card blueprintId="9_127" horizontal="false" title="Insignificant Rebellion"/>
+    <card blueprintId="12_135" horizontal="false" title="Imperial Arrest Order &amp; Secret Plans"/>
+    <card blueprintId="1101_9" horizontal="false" title="Blaster Rack"/>
+    <card blueprintId="9_128" horizontal="false" title="Leave Them To Me"/>
+    <card blueprintId="13_69" horizontal="false" title="Fear Is My Ally"/>
+    <card blueprintId="12_129" horizontal="false" title="Battle Order &amp; First Strike"/>
+    <card blueprintId="9_123" horizontal="false" title="Emperor's Power"/>
+    <card blueprintId="9_123" horizontal="false" title="Emperor's Power"/>
+    <card blueprintId="8_122" horizontal="false" title="Early Warning Network"/>
+    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
+    <card blueprintId="1102_48" horizontal="false" title="The Empire's Back"/>
+    <card blueprintId="10_30" horizontal="false" title="Alter &amp; Collateral Damage"/>
+    <card blueprintId="10_30" horizontal="false" title="Alter &amp; Collateral Damage"/>
+    <card blueprintId="10_30" horizontal="false" title="Alter &amp; Collateral Damage"/>
+    <card blueprintId="10_30" horizontal="false" title="Alter &amp; Collateral Damage"/>
+    <card blueprintId="10_46o" horizontal="false" title="Sense &amp; Uncertain Is The Future"/>
+    <card blueprintId="10_46o" horizontal="false" title="Sense &amp; Uncertain Is The Future"/>
+    <card blueprintId="10_46o" horizontal="false" title="Sense &amp; Uncertain Is The Future"/>
+    <card blueprintId="10_46o" horizontal="false" title="Sense &amp; Uncertain Is The Future"/>
+    <card blueprintId="8_142" horizontal="false" title="Endor Occupation"/>
+    <card blueprintId="9_147" horizontal="true" title="Death Star II: Throne Room"/>
     <card blueprintId="9_145" horizontal="true" title="Death Star II: Docking Bay"/>
     <card blueprintId="8_166" horizontal="true" title="Endor: Landing Platform (Docking Bay)"/>
     <card blueprintId="7_276" horizontal="true" title="Coruscant: Docking Bay"/>
     <card blueprintId="8_159" horizontal="true" title="Endor: Back Door"/>
     <card blueprintId="8_157" horizontal="false" title="Endor"/>
     <card blueprintId="7_289" horizontal="true" title="Spaceport Docking Bay"/>
+    <card blueprintId="110_8" horizontal="false" title="IG-88 In IG-2000"/>
+    <card blueprintId="110_12o" horizontal="false" title="Zuckuss In Mist Hunter"/>
+    <card blueprintId="109_10" horizontal="false" title="Dengar In Punishing One"/>
+    <card blueprintId="7_301" horizontal="false" title="Bossk In Hound's Tooth"/>
+    <card blueprintId="2_155" horizontal="false" title="Victory-Class Star Destroyer"/>
+    <card blueprintId="2_155" horizontal="false" title="Victory-Class Star Destroyer"/>
     <card blueprintId="110_11" horizontal="false" title="Mara Jade's Lightsaber"/>
     <card blueprintId="1_324" horizontal="false" title="Vader's Lightsaber"/>
     <card blueprintId="7_319" horizontal="false" title="Disruptor Pistol"/>
-    <card blueprintId="13_75" horizontal="false" title="Maul's Double-Bladed Lightsaber"/>
-    <card blueprintId="10_30" horizontal="false" title="Alter &amp; Collateral Damage"/>
-    <card blueprintId="10_30" horizontal="false" title="Alter &amp; Collateral Damage"/>
-    <card blueprintId="10_30" horizontal="false" title="Alter &amp; Collateral Damage"/>
-    <card blueprintId="10_30" horizontal="false" title="Alter &amp; Collateral Damage"/>
-    <card blueprintId="10_46" horizontal="false" title="Sense &amp; Uncertain Is The Future"/>
-    <card blueprintId="10_46" horizontal="false" title="Sense &amp; Uncertain Is The Future"/>
-    <card blueprintId="10_46" horizontal="false" title="Sense &amp; Uncertain Is The Future"/>
-    <card blueprintId="10_46" horizontal="false" title="Sense &amp; Uncertain Is The Future"/>
-    <card blueprintId="8_142" horizontal="false" title="Endor Occupation"/>
-    <card blueprintId="12_129" horizontal="false" title="Battle Order &amp; First Strike"/>
-    <card blueprintId="9_123" horizontal="false" title="Emperor's Power"/>
-    <card blueprintId="9_123" horizontal="false" title="Emperor's Power"/>
-    <card blueprintId="8_122" horizontal="false" title="Early Warning Network"/>
-    <card blueprintId="10_32" horizontal="false" title="Black Sun Fleet"/>
-    <card blueprintId="10_32" horizontal="false" title="Black Sun Fleet"/>
+    <card blueprintId="13_75o" horizontal="false" title="Maul's Double-Bladed Lightsaber"/>
+    <cardOutsideDeck blueprintId="13_52o" horizontal="false" title="Allegations Of Corruption"/>
+    <cardOutsideDeck blueprintId="13_61" horizontal="false" title="Come Here You Big Coward"/>
+    <cardOutsideDeck blueprintId="13_66o" horizontal="false" title="Do They Have A Code Clearance?"/>
+    <cardOutsideDeck blueprintId="13_78" horizontal="false" title="No Escape"/>
+    <cardOutsideDeck blueprintId="13_86" horizontal="false" title="Secret Plans"/>
+    <cardOutsideDeck blueprintId="13_98" horizontal="false" title="Wipe Them Out, All Of Them"/>
+    <cardOutsideDeck blueprintId="1102_29" horizontal="false" title="Death Star Sentry"/>
+    <cardOutsideDeck blueprintId="1103_42o" horizontal="false" title="Reactor Terminal"/>
+    <cardOutsideDeck blueprintId="13_96" horizontal="false" title="We'll Let Fate-a Decide, Huh?"/>
+    <cardOutsideDeck blueprintId="13_72" horizontal="false" title="Leave Them To Me"/>
 </deck>

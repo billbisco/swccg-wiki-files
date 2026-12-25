@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- General Carlist Rieekan (V) (Virtual Set 4: Battle Of Hoth) (Original) played: GEMP has no card with its text; 1104_8 (General Carlist Rieekan) stands in -->
+    <!-- Romas "Lock" Navander (V) (Virtual Set 4: Battle Of Hoth) (Original) played: GEMP has no card with its text; 1104_17 (Romas 'Lock' Navander) stands in -->
+    <!-- Commander Luke Skywalker (V) (Virtual Set 4: Battle Of Hoth) (Original) played: GEMP has no card with its text; 1104_3 (Commander Luke Skywalker) stands in -->
+    <!-- Princess Leia (V) (Virtual Set 6: City In The Clouds) (Original) played: GEMP has no card with its text; 1106_17 (Princess Leia) stands in -->
+    <!-- They're On Dantooine (V) (Virtual Set 3: Revolution) (Original) played: GEMP has no card with its text; 1103_22 (They're On Dantooine) stands in -->
+    <!-- Houjix played: GEMP has no card with its text; 2_50 (Houjix) stands in -->
+    <!-- Forest played: GEMP has no card with its text; 7_121 (Forest) stands in -->
+    <!-- Swamp played: GEMP has no card with its text; 7_128 (Swamp) stands in -->
+    <!-- Farm played: GEMP has no card with its text; 7_120 (Farm) stands in -->
+    <!-- Bright Hope (V) (Virtual Set 6: City In The Clouds) (Original) played: GEMP has no card with its text; 1106_5 (Bright Hope) stands in -->
+    <!-- Rogue 2 played: GEMP has no card with its text; 3_67 (Rogue 2) stands in -->
+    <card blueprintId="7_135" horizontal="false" title="Dantooine Base Operations"/>
+    <card blueprintId="1104_8" horizontal="false" title="General Carlist Rieekan"/>
+    <card blueprintId="1104_8" horizontal="false" title="General Carlist Rieekan"/>
+    <card blueprintId="3_27o" horizontal="false" title="Zev Senesca"/>
+    <card blueprintId="1104_17" horizontal="false" title="Romas 'Lock' Navander"/>
+    <card blueprintId="1104_3" horizontal="false" title="Commander Luke Skywalker"/>
+    <card blueprintId="104_1" horizontal="false" title="Chewie"/>
+    <card blueprintId="104_1" horizontal="false" title="Chewie"/>
+    <card blueprintId="108_4" horizontal="false" title="Obi-Wan With Lightsaber"/>
+    <card blueprintId="108_4" horizontal="false" title="Obi-Wan With Lightsaber"/>
+    <card blueprintId="14_27" horizontal="false" title="Qui-Gon Jinn With Lightsaber"/>
+    <card blueprintId="13_27" horizontal="false" title="Lando Calrissian, Scoundrel"/>
+    <card blueprintId="108_1" horizontal="false" title="Han With Heavy Blaster Pistol"/>
+    <card blueprintId="7_12o" horizontal="false" title="Commander Wedge Antilles"/>
+    <card blueprintId="1106_17" horizontal="false" title="Princess Leia"/>
+    <card blueprintId="4_5" horizontal="false" title="Nudj"/>
+    <card blueprintId="9_41" horizontal="false" title="Strike Planning"/>
+    <card blueprintId="1103_22" horizontal="false" title="They're On Dantooine"/>
+    <card blueprintId="1104_12" horizontal="false" title="Maneuvering Flaps"/>
+    <card blueprintId="13_5" horizontal="false" title="An Unusual Amount Of Fear"/>
+    <card blueprintId="5_24o" horizontal="false" title="Haven"/>
+    <card blueprintId="6_57" horizontal="false" title="Sandwhirl"/>
+    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
+    <card blueprintId="7_107" horizontal="false" title="T-47 Battle Formation"/>
+    <card blueprintId="7_107" horizontal="false" title="T-47 Battle Formation"/>
+    <card blueprintId="10_4" horizontal="false" title="Control &amp; Tunnel Vision"/>
+    <card blueprintId="10_4" horizontal="false" title="Control &amp; Tunnel Vision"/>
+    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
+    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
+    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
+    <card blueprintId="6_70" horizontal="false" title="Life Debt"/>
+    <card blueprintId="5_63" horizontal="false" title="Protector"/>
+    <card blueprintId="3_49" horizontal="false" title="Rug Hug"/>
+    <card blueprintId="12_66" horizontal="false" title="Rebel Artillery"/>
+    <card blueprintId="12_66" horizontal="false" title="Rebel Artillery"/>
+    <card blueprintId="7_82" horizontal="false" title="All Wings Report In"/>
+    <card blueprintId="7_82" horizontal="false" title="All Wings Report In"/>
+    <card blueprintId="2_50" horizontal="false" title="Houjix"/>
+    <card blueprintId="1_122" horizontal="false" title="Dantooine"/>
+    <card blueprintId="1_126" horizontal="false" title="Kessel"/>
+    <card blueprintId="7_119" horizontal="true" title="Desert"/>
+    <card blueprintId="7_121" horizontal="true" title="Forest"/>
+    <card blueprintId="7_128" horizontal="true" title="Swamp"/>
+    <card blueprintId="7_120" horizontal="true" title="Farm"/>
+    <card blueprintId="2_74" horizontal="false" title="Y-wing Assault Squadron"/>
+    <card blueprintId="2_74" horizontal="false" title="Y-wing Assault Squadron"/>
+    <card blueprintId="2_74" horizontal="false" title="Y-wing Assault Squadron"/>
+    <card blueprintId="7_150" horizontal="false" title="X-wing Assault Squadron"/>
+    <card blueprintId="7_150" horizontal="false" title="X-wing Assault Squadron"/>
+    <card blueprintId="7_150" horizontal="false" title="X-wing Assault Squadron"/>
+    <card blueprintId="9_76" horizontal="false" title="Liberty"/>
+    <card blueprintId="1106_5" horizontal="false" title="Bright Hope"/>
+    <card blueprintId="3_69o" horizontal="false" title="Snowspeeder"/>
+    <card blueprintId="3_69o" horizontal="false" title="Snowspeeder"/>
+    <card blueprintId="3_69o" horizontal="false" title="Snowspeeder"/>
+    <card blueprintId="3_66" horizontal="false" title="Rogue 1"/>
+    <card blueprintId="3_67" horizontal="false" title="Rogue 2"/>
+    <card blueprintId="3_68" horizontal="false" title="Rogue 3"/>
+    <card blueprintId="8_86" horizontal="false" title="Chewbacca's Bowcaster"/>
+    <card blueprintId="7_161" horizontal="false" title="Leia's Blaster Rifle"/>
+</deck>

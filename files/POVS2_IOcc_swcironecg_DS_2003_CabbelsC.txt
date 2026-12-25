@@ -22,9 +22,9 @@
     <card blueprintId="1102_28" horizontal="false" title="Commander Praji"/>
     <card blueprintId="1104_32o" horizontal="false" title="Captain Lennox"/>
     <card blueprintId="9_100" horizontal="false" title="Captain Godherdt"/>
-    <card blueprintId="3_89o" horizontal="false" title="Lieutenant Cabbel"/>
+    <card blueprintId="3_89" horizontal="false" title="Lieutenant Cabbel"/>
     <card blueprintId="3_95" horizontal="false" title="Electro-Rangefinder"/>
-    <card blueprintId="5_120o" horizontal="false" title="Imperial Decree"/>
+    <card blueprintId="5_120" horizontal="false" title="Imperial Decree"/>
     <card blueprintId="13_82" horizontal="false" title="Prepare For A Surface Attack"/>
     <card blueprintId="11_77" horizontal="false" title="You May Start Your Landing"/>
     <card blueprintId="8_126" horizontal="false" title="Imperial Arrest Order"/>
@@ -37,7 +37,7 @@
     <card blueprintId="1104_31" horizontal="false" title="Breached Defenses"/>
     <card blueprintId="3_115" horizontal="false" title="Target The Main Generator"/>
     <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
-    <card blueprintId="3_138o" horizontal="false" title="Trample"/>
+    <card blueprintId="3_138" horizontal="false" title="Trample"/>
     <card blueprintId="104_7" horizontal="false" title="Walker Garrison"/>
     <card blueprintId="104_7" horizontal="false" title="Walker Garrison"/>
     <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
@@ -48,7 +48,7 @@
     <card blueprintId="10_47" horizontal="false" title="Sniper &amp; Dark Strike"/>
     <card blueprintId="10_47" horizontal="false" title="Sniper &amp; Dark Strike"/>
     <card blueprintId="12_152" horizontal="false" title="Masterful Move &amp; Endor Occupation"/>
-    <card blueprintId="2_132o" horizontal="false" title="Ghhhk"/>
+    <card blueprintId="2_132d" horizontal="false" title="Ghhhk"/>
     <card blueprintId="3_128" horizontal="false" title="Imperial Supply"/>
     <card blueprintId="1102_37" horizontal="false" title="Imperial Reinforcements"/>
     <card blueprintId="3_143" horizontal="false" title="Hoth"/>

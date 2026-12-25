@@ -49,7 +49,7 @@
     <card blueprintId="1_288" horizontal="false" title="Kessel"/>
     <card blueprintId="9_152" horizontal="false" title="Accuser"/>
     <card blueprintId="4_166" horizontal="false" title="Avenger"/>
-    <card blueprintId="1101_8" horizontal="false" title="Black 2"/>
+    <card blueprintId="1101_8o" horizontal="false" title="Black 2"/>
     <card blueprintId="9_154" horizontal="false" title="Chimaera"/>
     <card blueprintId="2_152" horizontal="false" title="Conquest"/>
     <card blueprintId="7_302" horizontal="false" title="Death Squadron Star Destroyer"/>
