@@ -1,0 +1,33 @@
+{
+ "checked": "Each File version was read from its public swccg.com URL (the new version after its upload, the replaced one before it); the SHA-1 MediaWiki records matches the bytes; SHA-256 recorded. role: replaced = the version an upload on this ticket replaced; new = the version uploaded.",
+ "checked_at": "2026-12-25T09:08:16.709543+00:00",
+ "files": [
+  {
+   "bytes": 4810,
+   "file": "Open AOBS Speight DS 2017 Nats.txt",
+   "mime": "application/xml",
+   "path": "preservation/issue-1473-20261225-02/0a1707b696029a758ab3944d0e143213fed65d01/Open_AOBS_Speight_DS_2017_Nats.txt",
+   "role": "replaced",
+   "sha1": "0a1707b696029a758ab3944d0e143213fed65d01",
+   "sha256": "62791aaa38d4b694bed09cb7f9e6673d7f7d029af3599df73a7881911801178a",
+   "size": 4810,
+   "timestamp": "2026-12-25T08:20:30Z",
+   "title": "File:Open AOBS Speight DS 2017 Nats.txt",
+   "url": "https://swccg.com/wiki/images/archive/7/71/20261225085149%21Open_AOBS_Speight_DS_2017_Nats.txt"
+  },
+  {
+   "bytes": 4923,
+   "file": "Open AOBS Speight DS 2017 Nats.txt",
+   "mime": "application/xml",
+   "path": "preservation/issue-1473-20261225-02/22bcff4afa224dc7da92148a8b28c9072f9e9844/Open_AOBS_Speight_DS_2017_Nats.txt",
+   "role": "new",
+   "sha1": "22bcff4afa224dc7da92148a8b28c9072f9e9844",
+   "sha256": "65ffec2056b99bed74b2751d9f784201d26b2849ff8573ba337a1a9c88ab32ba",
+   "size": 4923,
+   "timestamp": "2026-12-25T08:51:49Z",
+   "title": "File:Open AOBS Speight DS 2017 Nats.txt",
+   "url": "https://swccg.com/wiki/images/7/71/Open_AOBS_Speight_DS_2017_Nats.txt"
+  }
+ ],
+ "ticket": "https://github.com/swccg-guild/work/issues/1473"
+}
