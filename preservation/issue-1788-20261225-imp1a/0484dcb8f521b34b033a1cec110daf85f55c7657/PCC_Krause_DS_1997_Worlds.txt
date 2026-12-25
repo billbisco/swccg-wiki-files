@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- General Veers played: GEMP has no card with its text; 3_87 (General Veers) stands in -->
+    <!-- Presence Of The Force played: GEMP has no card with its text; 1_227 (Presence Of The Force) stands in -->
+    <!-- Evader played: GEMP has no card with its text; 2_131 (Evader) stands in -->
+    <!-- Death Star played: GEMP has no card with its text; 2_143 (Death Star) stands in -->
+    <card blueprintId="3_82o" horizontal="false" title="Admiral Ozzel"/>
+    <card blueprintId="4_92o" horizontal="false" title="Bossk"/>
+    <card blueprintId="4_93o" horizontal="false" title="Captain Needa"/>
+    <card blueprintId="1_168o" horizontal="false" title="Darth Vader"/>
+    <card blueprintId="1_168o" horizontal="false" title="Darth Vader"/>
+    <card blueprintId="1_168o" horizontal="false" title="Darth Vader"/>
+    <card blueprintId="1_171" horizontal="false" title="Djas Puhr"/>
+    <card blueprintId="3_87" horizontal="false" title="General Veers"/>
+    <card blueprintId="1_179o" horizontal="false" title="Grand Moff Tarkin"/>
+    <card blueprintId="1_179o" horizontal="false" title="Grand Moff Tarkin"/>
+    <card blueprintId="2_97o" horizontal="false" title="Mosep"/>
+    <card blueprintId="4_107o" horizontal="false" title="Zuckuss"/>
+    <card blueprintId="1_214o" horizontal="false" title="Disarmed"/>
+    <card blueprintId="5_120o" horizontal="false" title="Imperial Decree"/>
+    <card blueprintId="1_227" horizontal="false" title="Presence Of The Force"/>
+    <card blueprintId="1_227" horizontal="false" title="Presence Of The Force"/>
+    <card blueprintId="1_228" horizontal="false" title="Reactor Terminal"/>
+    <card blueprintId="4_135" horizontal="false" title="Visage Of The Emperor"/>
+    <card blueprintId="1_234" horizontal="false" title="Alter"/>
+    <card blueprintId="1_234" horizontal="false" title="Alter"/>
+    <card blueprintId="1_234" horizontal="false" title="Alter"/>
+    <card blueprintId="4_139" horizontal="false" title="Control"/>
+    <card blueprintId="4_139" horizontal="false" title="Control"/>
+    <card blueprintId="4_139" horizontal="false" title="Control"/>
+    <card blueprintId="1_243o" horizontal="false" title="Elis Helrot"/>
+    <card blueprintId="1_243o" horizontal="false" title="Elis Helrot"/>
+    <card blueprintId="2_131" horizontal="false" title="Evader"/>
+    <card blueprintId="1_248" horizontal="false" title="I Have You Now"/>
+    <card blueprintId="2_135o" horizontal="false" title="Monnok"/>
+    <card blueprintId="2_135o" horizontal="false" title="Monnok"/>
+    <card blueprintId="2_137" horizontal="false" title="Oo-ta Goo-ta, Solo?"/>
+    <card blueprintId="1_267" horizontal="false" title="Sense"/>
+    <card blueprintId="1_267" horizontal="false" title="Sense"/>
+    <card blueprintId="1_267" horizontal="false" title="Sense"/>
+    <card blueprintId="1_267" horizontal="false" title="Sense"/>
+    <card blueprintId="1_267" horizontal="false" title="Sense"/>
+    <card blueprintId="2_139o" horizontal="false" title="Sniper"/>
+    <card blueprintId="2_139o" horizontal="false" title="Sniper"/>
+    <card blueprintId="1_271o" horizontal="false" title="The Circle Is Now Complete"/>
+    <card blueprintId="3_138o" horizontal="false" title="Trample"/>
+    <card blueprintId="3_138o" horizontal="false" title="Trample"/>
+    <card blueprintId="5_163" horizontal="false" title="You Are Beaten"/>
+    <card blueprintId="4_158" horizontal="true" title="Dagobah: Cave"/>
+    <card blueprintId="2_143" horizontal="false" title="Death Star"/>
+    <card blueprintId="4_163" horizontal="true" title="Executor: Meditation Chamber"/>
+    <card blueprintId="3_144" horizontal="true" title="Hoth: Defensive Perimeter (3rd Marker)"/>
+    <card blueprintId="3_148" horizontal="true" title="Hoth: Ice Plains (5th Marker)"/>
+    <card blueprintId="3_150" horizontal="true" title="Hoth: Wampa Cave (7th Marker)"/>
+    <card blueprintId="2_145" horizontal="true" title="Imperial Holotable"/>
+    <card blueprintId="1_290" horizontal="true" title="Tatooine: Cantina"/>
+    <card blueprintId="1_294" horizontal="true" title="Tatooine: Lars' Moisture Farm"/>
+    <card blueprintId="1_295" horizontal="true" title="Tatooine: Mos Eisley"/>
+    <card blueprintId="4_166" horizontal="false" title="Avenger"/>
+    <card blueprintId="4_167" horizontal="false" title="Executor"/>
+    <card blueprintId="3_154o" horizontal="false" title="Blizzard 1"/>
+    <card blueprintId="3_155o" horizontal="false" title="Blizzard 2"/>
+    <card blueprintId="3_156" horizontal="false" title="Blizzard Scout 1"/>
+    <card blueprintId="1_324o" horizontal="false" title="Vader's Lightsaber"/>
+</deck>
