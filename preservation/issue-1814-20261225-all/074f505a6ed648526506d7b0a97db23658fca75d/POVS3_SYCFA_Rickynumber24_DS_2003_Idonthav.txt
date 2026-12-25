@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- Admiral Motti (V) (Virtual Set 2: Our Most Desperate Hour) (Original) played: GEMP has no card with its text; 1102_26 (Admiral Motti) stands in -->
+    <!-- Arica played: GEMP has no card with its text; 10_31 (Arica) stands in -->
+    <!-- Corporal Derdram (V) (Virtual Set 5: A Dark Time) (Original) played: GEMP has no card with its text; 1105_31 (Corporal Derdram) stands in -->
+    <!-- Come With Me (V) (Virtual Set 3: Revolution) (Original) played: GEMP has no card with its text; 1103_29 (Come With Me) stands in -->
+    <!-- Fear Will Keep Them In Line (V) (Virtual Set 2: Our Most Desperate Hour) (PC Errata 2003 rules supplement) played: GEMP has no card with its text; 1102_32o (Fear Will Keep Them In Line (V)) stands in -->
+    <!-- Emergency Deployment (V) (Virtual Set 2: Our Most Desperate Hour) (Original) played: GEMP has no card with its text; 1102_31 (Emergency Deployment) stands in -->
+    <!-- The Empire's Back (V) (Virtual Set 2: Our Most Desperate Hour) (Original) played: GEMP has no card with its text; 1102_48 (The Empire's Back) stands in -->
+    <!-- Death Star played: GEMP has no card with its text; 2_143 (Death Star) stands in -->
+    <!-- Thunderflare played: GEMP has no card with its text; 9_174 (Thunderflare) stands in -->
+    <card blueprintId="111_6" horizontal="false" title="Set Your Course For Alderaan"/>
+    <card blueprintId="9_96" horizontal="false" title="We're In Attack Position Now"/>
+    <card blueprintId="10_40" horizontal="false" title="Grand Admiral Thrawn"/>
+    <card blueprintId="1102_26" horizontal="false" title="Admiral Motti"/>
+    <card blueprintId="2_86" horizontal="false" title="Death Star Gunner"/>
+    <card blueprintId="2_86" horizontal="false" title="Death Star Gunner"/>
+    <card blueprintId="2_86" horizontal="false" title="Death Star Gunner"/>
+    <card blueprintId="9_100" horizontal="false" title="Captain Godherdt"/>
+    <card blueprintId="10_33" horizontal="false" title="Captain Gilad Pellaeon"/>
+    <card blueprintId="1103_47o" horizontal="false" title="Tarkin"/>
+    <card blueprintId="9_98" horizontal="false" title="Admiral Piett"/>
+    <card blueprintId="10_31" horizontal="false" title="Arica"/>
+    <card blueprintId="3_82o" horizontal="false" title="Admiral Ozzel"/>
+    <card blueprintId="1105_31" horizontal="false" title="Corporal Derdram"/>
+    <card blueprintId="9_113" horizontal="false" title="Lord Vader"/>
+    <card blueprintId="1104_36o" horizontal="false" title="Deflector Shield Generators"/>
+    <card blueprintId="1104_36o" horizontal="false" title="Deflector Shield Generators"/>
+    <card blueprintId="13_69" horizontal="false" title="Fear Is My Ally"/>
+    <card blueprintId="1104_39o" horizontal="false" title="Imperial Domination"/>
+    <card blueprintId="7_234" horizontal="false" title="Oppressive Enforcement"/>
+    <card blueprintId="11_68" horizontal="false" title="A Million Voices Crying Out"/>
+    <card blueprintId="1103_29" horizontal="false" title="Come With Me"/>
+    <card blueprintId="7_218" horizontal="false" title="A Bright Center To The Universe"/>
+    <card blueprintId="1102_32o" horizontal="false" title="Fear Will Keep Them In Line"/>
+    <card blueprintId="9_132" horizontal="false" title="Something Special Planned For Them"/>
+    <card blueprintId="2_130" horizontal="false" title="Commence Primary Ignition"/>
+    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
+    <card blueprintId="13_94" horizontal="false" title="Unsalvageable"/>
+    <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
+    <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
+    <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
+    <card blueprintId="1102_31" horizontal="false" title="Emergency Deployment"/>
+    <card blueprintId="1102_31" horizontal="false" title="Emergency Deployment"/>
+    <card blueprintId="1102_48" horizontal="false" title="The Empire's Back"/>
+    <card blueprintId="1102_48" horizontal="false" title="The Empire's Back"/>
+    <card blueprintId="10_46o" horizontal="false" title="Sense &amp; Uncertain Is The Future"/>
+    <card blueprintId="10_46o" horizontal="false" title="Sense &amp; Uncertain Is The Future"/>
+    <card blueprintId="106_17" horizontal="false" title="Tarkin's Orders"/>
+    <card blueprintId="7_259" horizontal="false" title="Put All Sections On Alert"/>
+    <card blueprintId="7_259" horizontal="false" title="Put All Sections On Alert"/>
+    <card blueprintId="1_281" horizontal="false" title="Alderaan"/>
+    <card blueprintId="2_143" horizontal="false" title="Death Star"/>
+    <card blueprintId="1_285" horizontal="true" title="Death Star: Docking Bay 327"/>
+    <card blueprintId="2_147" horizontal="false" title="Kiffex"/>
+    <card blueprintId="1_287" horizontal="true" title="Death Star: War Room"/>
+    <card blueprintId="2_144" horizontal="true" title="Death Star: Conference Room"/>
+    <card blueprintId="2_146" horizontal="false" title="Kashyyyk"/>
+    <card blueprintId="106_12" horizontal="false" title="Corulag"/>
+    <card blueprintId="7_283" horizontal="false" title="Fondor"/>
+    <card blueprintId="1_301" horizontal="false" title="Devastator"/>
+    <card blueprintId="7_303" horizontal="false" title="Death Star Assault Squadron"/>
+    <card blueprintId="9_174" horizontal="false" title="Thunderflare"/>
+    <card blueprintId="1104_48o" horizontal="false" title="Stalker"/>
+    <card blueprintId="3_153" horizontal="false" title="Tyrant"/>
+    <card blueprintId="9_154" horizontal="false" title="Chimaera"/>
+    <card blueprintId="9_157" horizontal="false" title="Flagship Executor"/>
+    <card blueprintId="4_166" horizontal="false" title="Avenger"/>
+    <card blueprintId="9_176" horizontal="false" title="Visage"/>
+    <card blueprintId="2_161o" horizontal="false" title="Superlaser"/>
+</deck>
