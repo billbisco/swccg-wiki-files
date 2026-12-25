@@ -22,7 +22,7 @@
     <card blueprintId="7_227" horizontal="false" title="Dreaded Imperial Starfleet"/>
     <card blueprintId="12_132" horizontal="false" title="Drop!"/>
     <card blueprintId="7_239" horizontal="false" title="Return To Base"/>
-    <card blueprintId="1102_32o" horizontal="false" title="Fear Will Keep Them In Line"/>
+    <card blueprintId="1102_32o1" horizontal="false" title="Fear Will Keep Them In Line"/>
     <card blueprintId="6_150" horizontal="false" title="Well Guarded"/>
     <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
     <card blueprintId="9_137" horizontal="false" title="Imperial Command"/>

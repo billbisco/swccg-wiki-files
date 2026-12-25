@@ -1,35 +1,76 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="13_69" horizontal="false" title="Fear Is My Ally"/>
+    <!-- Boba Fett (V) (Virtual Set 6: City In The Clouds) (Revised 2004) played: GEMP has no card with its text; 1106_29 (Boba Fett) stands in -->
+    <!-- Bossk With Mortar Gun played: GEMP has no card with its text; 110_5 (Bossk With Mortar Gun) stands in -->
+    <!-- Djas Puhr (V) (Virtual Set 2: Our Most Desperate Hour) (Original) played: GEMP has no card with its text; 1102_30 (Djas Puhr) stands in -->
+    <!-- Greedo (V) (Virtual Set 3: Revolution) (Original) played: GEMP has no card with its text; 1103_32 (Greedo) stands in -->
+    <!-- Snoova played: GEMP has no card with its text; 10_48 (Snoova) stands in -->
+    <!-- Jabba The Hutt played: GEMP has no card with its text; 6_109 (Jabba The Hutt) stands in -->
+    <!-- Zuckuss (V) (Virtual Set 7: Shadows Of The Empire) (Original) played: GEMP has no card with its text; 1107_22 (Zuckuss) stands in -->
+    <!-- IT-0 (V) (Virtual Set 3: Revolution) (Original) played: GEMP has no card with its text; 1103_37 (IT-O (Eyetee-Oh)) stands in -->
+    <!-- Ket Maliss (V) (Virtual Set 3: Revolution) (Original) played: GEMP has no card with its text; 1103_38 (Ket Maliss) stands in -->
+    <!-- Information Exchange (V) (Virtual Set 7: Shadows Of The Empire) (Original) played: GEMP has no card with its text; 1107_17 (Information Exchange) stands in -->
+    <!-- Jabba's Through With You played: GEMP has no card with its text; 7_255 (Jabba's Through With You) stands in -->
+    <!-- Take Evasive Action (V) (Virtual Set 5: A Dark Time) (Original) played: GEMP has no card with its text; 1105_48 (Take Evasive Action) stands in -->
+    <!-- Unexpected Interruption (V) (Virtual Set 7: Shadows Of The Empire) (Original) played: GEMP has no card with its text; 1107_21 (Unexpected Interruption) stands in -->
+    <!-- IG-88's Neural Inhibitor (V) (Virtual Set 5: A Dark Time) (Original) played: GEMP has no card with its text; 1105_41 (IG-88's Neural Inhibitor) stands in -->
     <card blueprintId="10_29" horizontal="false" title="Agents Of Black Sun"/>
-    <card blueprintId="7_277" horizontal="true" title="Coruscant: Imperial City"/>
-    <card blueprintId="7_275" horizontal="false" title="Coruscant"/>
-    <card blueprintId="109_7" horizontal="false" title="Any Methods Necessary"/>
-    <card blueprintId="6_164" horizontal="true" title="Jabba's Palace: Dungeon"/>
     <card blueprintId="9_94" horizontal="false" title="Fighters Coming In"/>
+    <card blueprintId="1107_18o" horizontal="false" title="Prince Xizor"/>
+    <card blueprintId="1107_18o" horizontal="false" title="Prince Xizor"/>
+    <card blueprintId="1106_29" horizontal="false" title="Boba Fett"/>
     <card blueprintId="10_41" horizontal="false" title="Guri"/>
+    <card blueprintId="1105_40o" horizontal="false" title="IG-88"/>
     <card blueprintId="110_5" horizontal="false" title="Bossk With Mortar Gun"/>
     <card blueprintId="110_7" horizontal="false" title="Dengar With Blaster Carbine"/>
     <card blueprintId="109_6" horizontal="false" title="4-LOM With Concussion Rifle"/>
+    <card blueprintId="1102_30" horizontal="false" title="Djas Puhr"/>
+    <card blueprintId="1103_32o" horizontal="false" title="Greedo"/>
+    <card blueprintId="1107_12o" horizontal="false" title="Bane Malar"/>
     <card blueprintId="110_9" horizontal="false" title="Jodo Kast"/>
     <card blueprintId="10_48" horizontal="false" title="Snoova"/>
     <card blueprintId="10_53" horizontal="false" title="Vigo"/>
     <card blueprintId="10_53" horizontal="false" title="Vigo"/>
     <card blueprintId="6_109" horizontal="false" title="Jabba The Hutt"/>
-    <card blueprintId="6_141" horizontal="false" title="All Wrapped Up"/>
+    <card blueprintId="1107_22" horizontal="false" title="Zuckuss"/>
+    <card blueprintId="1107_16o" horizontal="false" title="Guri"/>
+    <card blueprintId="1103_37" horizontal="false" title="IT-O (Eyetee-Oh)"/>
+    <card blueprintId="13_69" horizontal="false" title="Fear Is My Ally"/>
+    <card blueprintId="6_141o" horizontal="false" title="All Wrapped Up"/>
     <card blueprintId="6_149" horizontal="false" title="Scum And Villainy"/>
     <card blueprintId="4_116" horizontal="false" title="Bad Feeling Have I"/>
     <card blueprintId="8_131" horizontal="false" title="Search And Destroy"/>
+    <card blueprintId="1105_35o" horizontal="false" title="Desilijic Tattoo"/>
+    <card blueprintId="1103_38o" horizontal="false" title="Ket Maliss"/>
+    <card blueprintId="1107_17" horizontal="false" title="Information Exchange"/>
+    <card blueprintId="1106_40o" horizontal="false" title="Jabba's Influence"/>
     <card blueprintId="12_144" horizontal="false" title="You Cannot Hide Forever &amp; Mobilization Points"/>
+    <card blueprintId="109_7" horizontal="false" title="Any Methods Necessary"/>
     <card blueprintId="12_163" horizontal="false" title="We Must Accelerate Our Plans"/>
     <card blueprintId="12_163" horizontal="false" title="We Must Accelerate Our Plans"/>
+    <card blueprintId="1103_41o" horizontal="false" title="Oo-ta Goo-ta, Solo?"/>
     <card blueprintId="10_47" horizontal="false" title="Sniper &amp; Dark Strike"/>
     <card blueprintId="10_47" horizontal="false" title="Sniper &amp; Dark Strike"/>
     <card blueprintId="7_255" horizontal="false" title="Jabba's Through With You"/>
+    <card blueprintId="1105_48" horizontal="false" title="Take Evasive Action"/>
+    <card blueprintId="1105_48" horizontal="false" title="Take Evasive Action"/>
+    <card blueprintId="1107_15o" horizontal="false" title="Frustration"/>
+    <card blueprintId="1107_15o" horizontal="false" title="Frustration"/>
+    <card blueprintId="1107_21" horizontal="false" title="Unexpected Interruption"/>
     <card blueprintId="4_152" horizontal="false" title="Unexpected Interruption"/>
-    <card blueprintId="7_276" horizontal="true" title="Coruscant: Docking Bay"/>
+    <card blueprintId="7_277" horizontal="true" title="Coruscant: Imperial City"/>
+    <card blueprintId="7_275" horizontal="false" title="Coruscant"/>
+    <card blueprintId="6_164" horizontal="true" title="Jabba's Palace: Dungeon"/>
+    <card blueprintId="12_166" horizontal="true" title="Coruscant: Docking Bay"/>
     <card blueprintId="1_291" horizontal="true" title="Tatooine: Docking Bay 94"/>
     <card blueprintId="6_162" horizontal="true" title="Jabba's Palace: Audience Chamber"/>
-    <card blueprintId="6_180" horizontal="false" title="Vibro-Ax"/>
+    <card blueprintId="1105_39o" horizontal="false" title="Hound's Tooth"/>
+    <card blueprintId="1105_44o" horizontal="false" title="Mist Hunter"/>
+    <card blueprintId="1105_44o" horizontal="false" title="Mist Hunter"/>
+    <card blueprintId="1105_46o" horizontal="false" title="Punishing One"/>
+    <card blueprintId="1107_19o" horizontal="false" title="Slave I"/>
+    <card blueprintId="1106_30o" horizontal="false" title="Boba Fett's Blaster Rifle"/>
+    <card blueprintId="1105_41" horizontal="false" title="IG-88's Neural Inhibitor"/>
+    <card blueprintId="6_180o" horizontal="false" title="Vibro-Ax"/>
     <card blueprintId="12_189" horizontal="false" title="Naboo Blaster Rifle"/>
 </deck>

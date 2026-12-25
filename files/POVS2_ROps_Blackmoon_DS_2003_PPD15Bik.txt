@@ -53,7 +53,7 @@
     <card blueprintId="4_167" horizontal="false" title="Executor"/>
     <card blueprintId="9_154" horizontal="false" title="Chimaera"/>
     <card blueprintId="9_162" horizontal="false" title="Saber 1"/>
-    <card blueprintId="1101_8" horizontal="false" title="Black 2"/>
+    <card blueprintId="1101_8o" horizontal="false" title="Black 2"/>
     <card blueprintId="1105_46o" horizontal="false" title="Punishing One"/>
     <card blueprintId="1105_44o" horizontal="false" title="Mist Hunter"/>
     <card blueprintId="1105_39o" horizontal="false" title="Hound's Tooth"/>

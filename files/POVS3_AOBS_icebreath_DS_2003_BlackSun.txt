@@ -1,13 +1,19 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
+    <!-- Greedo (V) (Virtual Set 3: Revolution) (Original) played: GEMP has no card with its text; 1103_32 (Greedo) stands in -->
+    <!-- Djas Puhr (V) (Virtual Set 2: Our Most Desperate Hour) (Original) played: GEMP has no card with its text; 1102_30 (Djas Puhr) stands in -->
+    <!-- Bossk (V) (Virtual Set 5: A Dark Time) (Original) played: GEMP has no card with its text; 1105_29 (Bossk) stands in -->
+    <!-- Dengar (V) (Virtual Set 5: A Dark Time) (Original) played: GEMP has no card with its text; 1105_34 (Dengar) stands in -->
+    <!-- IT-0 (V) (Virtual Set 3: Revolution) (Original) played: GEMP has no card with its text; 1103_37 (IT-O (Eyetee-Oh)) stands in -->
+    <!-- Snoova played: GEMP has no card with its text; 10_48 (Snoova) stands in -->
+    <!-- Ket Maliss (V) (Virtual Set 3: Revolution) (Original) played: GEMP has no card with its text; 1103_38 (Ket Maliss) stands in -->
+    <!-- Blaster Rack (V) (Virtual Set 1: Legacy) (Numbered black-on-white) played: GEMP has no card with its text; 1101_9 (Blaster Rack) stands in -->
+    <!-- Presence Of The Force played: GEMP has no card with its text; 1_227 (Presence Of The Force) stands in -->
+    <!-- Jabba's Through With You played: GEMP has no card with its text; 7_255 (Jabba's Through With You) stands in -->
+    <!-- IG-88's Neural Inhibitor (V) (Virtual Set 5: A Dark Time) (Original) played: GEMP has no card with its text; 1105_41 (IG-88's Neural Inhibitor) stands in -->
     <card blueprintId="10_29" horizontal="false" title="Agents Of Black Sun"/>
-    <card blueprintId="7_225" horizontal="false" title="Desilijic Tattoo"/>
+    <card blueprintId="9_94" horizontal="false" title="Fighters Coming In"/>
     <card blueprintId="10_45" horizontal="false" title="Prince Xizor"/>
-    <card blueprintId="7_277" horizontal="true" title="Coruscant: Imperial City"/>
-    <card blueprintId="7_275" horizontal="false" title="Coruscant"/>
-    <card blueprintId="7_276" horizontal="true" title="Coruscant: Docking Bay"/>
-    <card blueprintId="5_169" horizontal="true" title="Cloud City: East Platform (Docking Bay)"/>
     <card blueprintId="10_45" horizontal="false" title="Prince Xizor"/>
     <card blueprintId="109_6" horizontal="false" title="4-LOM With Concussion Rifle"/>
     <card blueprintId="10_41" horizontal="false" title="Guri"/>
@@ -15,44 +21,54 @@
     <card blueprintId="10_53" horizontal="false" title="Vigo"/>
     <card blueprintId="10_53" horizontal="false" title="Vigo"/>
     <card blueprintId="7_200" horizontal="false" title="Rystall"/>
-    <card blueprintId="4_101" horizontal="false" title="IG-88"/>
-    <card blueprintId="4_101" horizontal="false" title="IG-88"/>
-    <card blueprintId="4_92" horizontal="false" title="Bossk"/>
+    <card blueprintId="1103_32o" horizontal="false" title="Greedo"/>
+    <card blueprintId="1102_30" horizontal="false" title="Djas Puhr"/>
+    <card blueprintId="1105_40o" horizontal="false" title="IG-88"/>
+    <card blueprintId="1105_40o" horizontal="false" title="IG-88"/>
+    <card blueprintId="1105_29" horizontal="false" title="Bossk"/>
     <card blueprintId="1_176" horizontal="false" title="Feltipern Trevagg"/>
-    <card blueprintId="5_91" horizontal="false" title="Boba Fett"/>
-    <card blueprintId="9_109" horizontal="false" title="Emperor Palpatine"/>
-    <card blueprintId="4_100" horizontal="false" title="Dengar"/>
+    <card blueprintId="7_167" horizontal="false" title="Boba Fett"/>
+    <card blueprintId="10_51" horizontal="false" title="The Emperor"/>
+    <card blueprintId="1105_34" horizontal="false" title="Dengar"/>
     <card blueprintId="7_176" horizontal="false" title="Dodo Bodonawieedo"/>
     <card blueprintId="6_95" horizontal="false" title="Bane Malar"/>
     <card blueprintId="4_107" horizontal="false" title="Zuckuss"/>
-    <card blueprintId="2_93" horizontal="false" title="IT-O (Eyetee-Oh)"/>
+    <card blueprintId="1103_37" horizontal="false" title="IT-O (Eyetee-Oh)"/>
     <card blueprintId="110_9" horizontal="false" title="Jodo Kast"/>
     <card blueprintId="10_48" horizontal="false" title="Snoova"/>
-    <card blueprintId="4_176" horizontal="false" title="Dengar's Blaster Carbine"/>
-    <card blueprintId="6_180" horizontal="false" title="Vibro-Ax"/>
-    <card blueprintId="1_312" horizontal="false" title="Blaster Rifle"/>
     <card blueprintId="5_109" horizontal="false" title="Mandalorian Armor"/>
-    <card blueprintId="4_178" horizontal="false" title="IG-88's Pulse Cannon"/>
-    <card blueprintId="4_175" horizontal="false" title="Bossk's Mortar Gun"/>
-    <card blueprintId="7_323" horizontal="false" title="Ponda Baba's Hold-out Blaster"/>
-    <card blueprintId="4_177" horizontal="false" title="IG-88's Neural Inhibitor"/>
-    <card blueprintId="10_54" horizontal="false" title="Virago"/>
-    <card blueprintId="10_49" horizontal="false" title="Stinger"/>
-    <card blueprintId="4_168" horizontal="false" title="Hound's Tooth"/>
-    <card blueprintId="4_171" horizontal="false" title="Punishing One"/>
-    <card blueprintId="4_170" horizontal="false" title="Mist Hunter"/>
-    <card blueprintId="9_94" horizontal="false" title="Fighters Coming In"/>
-    <card blueprintId="7_255" horizontal="false" title="Jabba's Through With You"/>
-    <card blueprintId="7_255" horizontal="false" title="Jabba's Through With You"/>
-    <card blueprintId="6_154" horizontal="false" title="Hidden Weapons"/>
-    <card blueprintId="6_154" horizontal="false" title="Hidden Weapons"/>
-    <card blueprintId="6_154" horizontal="false" title="Hidden Weapons"/>
-    <card blueprintId="5_136" horizontal="false" title="Double Back"/>
-    <card blueprintId="5_136" horizontal="false" title="Double Back"/>
-    <card blueprintId="10_34" horizontal="false" title="Control &amp; Set For Stun"/>
-    <card blueprintId="10_38" horizontal="false" title="Evader &amp; Monnok"/>
-    <card blueprintId="10_44" horizontal="false" title="Ommni Box &amp; It's Worse"/>
+    <card blueprintId="1103_38o" horizontal="false" title="Ket Maliss"/>
+    <card blueprintId="1105_35o" horizontal="false" title="Desilijic Tattoo"/>
+    <card blueprintId="1101_9" horizontal="false" title="Blaster Rack"/>
     <card blueprintId="1_227" horizontal="false" title="Presence Of The Force"/>
     <card blueprintId="1_227" horizontal="false" title="Presence Of The Force"/>
     <card blueprintId="112_16" horizontal="false" title="No Escape"/>
+    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
+    <card blueprintId="7_255" horizontal="false" title="Jabba's Through With You"/>
+    <card blueprintId="7_255" horizontal="false" title="Jabba's Through With You"/>
+    <card blueprintId="6_154" horizontal="false" title="Hidden Weapons"/>
+    <card blueprintId="6_154" horizontal="false" title="Hidden Weapons"/>
+    <card blueprintId="6_154" horizontal="false" title="Hidden Weapons"/>
+    <card blueprintId="5_136" horizontal="false" title="Double Back"/>
+    <card blueprintId="5_136" horizontal="false" title="Double Back"/>
+    <card blueprintId="1103_41o" horizontal="false" title="Oo-ta Goo-ta, Solo?"/>
+    <card blueprintId="10_34" horizontal="false" title="Control &amp; Set For Stun"/>
+    <card blueprintId="10_38" horizontal="false" title="Evader &amp; Monnok"/>
+    <card blueprintId="10_44" horizontal="false" title="Ommni Box &amp; It's Worse"/>
+    <card blueprintId="7_277" horizontal="true" title="Coruscant: Imperial City"/>
+    <card blueprintId="7_275" horizontal="false" title="Coruscant"/>
+    <card blueprintId="7_276" horizontal="true" title="Coruscant: Docking Bay"/>
+    <card blueprintId="5_169" horizontal="true" title="Cloud City: East Platform (Docking Bay)"/>
+    <card blueprintId="10_54" horizontal="false" title="Virago"/>
+    <card blueprintId="10_49" horizontal="false" title="Stinger"/>
+    <card blueprintId="1105_39o" horizontal="false" title="Hound's Tooth"/>
+    <card blueprintId="1105_46o" horizontal="false" title="Punishing One"/>
+    <card blueprintId="1105_44o" horizontal="false" title="Mist Hunter"/>
+    <card blueprintId="4_176" horizontal="false" title="Dengar's Blaster Carbine"/>
+    <card blueprintId="6_180o" horizontal="false" title="Vibro-Ax"/>
+    <card blueprintId="1_312" horizontal="false" title="Blaster Rifle"/>
+    <card blueprintId="4_178" horizontal="false" title="IG-88's Pulse Cannon"/>
+    <card blueprintId="4_175" horizontal="false" title="Bossk's Mortar Gun"/>
+    <card blueprintId="7_323" horizontal="false" title="Ponda Baba's Hold-out Blaster"/>
+    <card blueprintId="1105_41" horizontal="false" title="IG-88's Neural Inhibitor"/>
 </deck>

@@ -22,7 +22,7 @@
     <card blueprintId="10_37" horizontal="false" title="Dr. Evazan &amp; Ponda Baba"/>
     <card blueprintId="109_6" horizontal="false" title="4-LOM With Concussion Rifle"/>
     <card blueprintId="1105_35o" horizontal="false" title="Desilijic Tattoo"/>
-    <card blueprintId="1103_38" horizontal="false" title="Ket Maliss"/>
+    <card blueprintId="1103_38o" horizontal="false" title="Ket Maliss"/>
     <card blueprintId="1101_9" horizontal="false" title="Blaster Rack"/>
     <card blueprintId="13_69" horizontal="false" title="Fear Is My Ally"/>
     <card blueprintId="112_16" horizontal="false" title="No Escape"/>

@@ -1,12 +1,10 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Arica played: GEMP has no card with its text; 10_31 (Arica) stands in -->
+    <!-- Snoova played: GEMP has no card with its text; 10_48 (Snoova) stands in -->
+    <!-- Presence Of The Force played: GEMP has no card with its text; 1_227 (Presence Of The Force) stands in -->
     <card blueprintId="7_296" horizontal="false" title="Carbon Chamber Testing"/>
-    <card blueprintId="5_166" horizontal="true" title="Cloud City: Carbonite Chamber"/>
-    <card blueprintId="5_107" horizontal="false" title="Carbonite Chamber Console"/>
-    <card blueprintId="5_172" horizontal="true" title="Cloud City: Security Tower"/>
     <card blueprintId="10_42" horizontal="false" title="Jabba's Prize"/>
-    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
-    <card blueprintId="9_129" horizontal="false" title="Mobilization Points"/>
     <card blueprintId="9_109" horizontal="false" title="Emperor Palpatine"/>
     <card blueprintId="9_109" horizontal="false" title="Emperor Palpatine"/>
     <card blueprintId="9_113" horizontal="false" title="Lord Vader"/>
@@ -18,16 +16,30 @@
     <card blueprintId="3_82" horizontal="false" title="Admiral Ozzel"/>
     <card blueprintId="110_10" horizontal="false" title="Mara Jade, The Emperor's Hand"/>
     <card blueprintId="10_31" horizontal="false" title="Arica"/>
+    <card blueprintId="1106_42o" horizontal="false" title="Lando Calrissian"/>
+    <card blueprintId="1108_37o" horizontal="false" title="Jabba The Hutt"/>
     <card blueprintId="10_48" horizontal="false" title="Snoova"/>
     <card blueprintId="10_37" horizontal="false" title="Dr. Evazan &amp; Ponda Baba"/>
-    <card blueprintId="4_167" horizontal="false" title="Executor"/>
-    <card blueprintId="9_154" horizontal="false" title="Chimaera"/>
-    <card blueprintId="1_301" horizontal="false" title="Devastator"/>
-    <card blueprintId="7_302" horizontal="false" title="Death Squadron Star Destroyer"/>
-    <card blueprintId="7_302" horizontal="false" title="Death Squadron Star Destroyer"/>
-    <card blueprintId="1_324" horizontal="false" title="Vader's Lightsaber"/>
-    <card blueprintId="110_11" horizontal="false" title="Mara Jade's Lightsaber"/>
-    <card blueprintId="6_180" horizontal="false" title="Vibro-Ax"/>
+    <card blueprintId="1108_40o" horizontal="false" title="J'Quille"/>
+    <card blueprintId="5_107" horizontal="false" title="Carbonite Chamber Console"/>
+    <card blueprintId="1106_45o" horizontal="false" title="Special Delivery"/>
+    <card blueprintId="1106_41o" horizontal="false" title="Kuat Drive Yards"/>
+    <card blueprintId="9_129" horizontal="false" title="Mobilization Points"/>
+    <card blueprintId="13_91" horizontal="false" title="They Must Never Again Leave This City"/>
+    <card blueprintId="1105_38o" horizontal="false" title="Flagship"/>
+    <card blueprintId="1106_32o" horizontal="false" title="Despair"/>
+    <card blueprintId="10_52" horizontal="false" title="There Is No Try &amp; Oppressive Enforcement"/>
+    <card blueprintId="12_129" horizontal="false" title="Battle Order &amp; First Strike"/>
+    <card blueprintId="109_9" horizontal="false" title="Crush The Rebellion"/>
+    <card blueprintId="1106_38o" horizontal="false" title="Imperial Decree"/>
+    <card blueprintId="1106_27o" horizontal="false" title="Ability, Ability, Ability"/>
+    <card blueprintId="6_147" horizontal="false" title="Resistance"/>
+    <card blueprintId="4_116" horizontal="false" title="Bad Feeling Have I"/>
+    <card blueprintId="1_210" horizontal="false" title="Blast Door Controls"/>
+    <card blueprintId="1_222" horizontal="false" title="Lateral Damage"/>
+    <card blueprintId="1_227" horizontal="false" title="Presence Of The Force"/>
+    <card blueprintId="2_128o" horizontal="false" title="There'll Be Hell To Pay"/>
+    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
     <card blueprintId="9_136" horizontal="false" title="Force Lightning"/>
     <card blueprintId="1_248" horizontal="false" title="I Have You Now"/>
     <card blueprintId="1_248" horizontal="false" title="I Have You Now"/>
@@ -35,20 +47,20 @@
     <card blueprintId="10_34" horizontal="false" title="Control &amp; Set For Stun"/>
     <card blueprintId="10_34" horizontal="false" title="Control &amp; Set For Stun"/>
     <card blueprintId="7_257" horizontal="false" title="Masterful Move"/>
-    <card blueprintId="2_132" horizontal="false" title="Ghhhk"/>
-    <card blueprintId="13_91" horizontal="false" title="They Must Never Again Leave This City"/>
-    <card blueprintId="10_52" horizontal="false" title="There Is No Try &amp; Oppressive Enforcement"/>
-    <card blueprintId="12_129" horizontal="false" title="Battle Order &amp; First Strike"/>
-    <card blueprintId="109_9" horizontal="false" title="Crush The Rebellion"/>
-    <card blueprintId="6_147" horizontal="false" title="Resistance"/>
-    <card blueprintId="4_116" horizontal="false" title="Bad Feeling Have I"/>
-    <card blueprintId="1_210" horizontal="false" title="Blast Door Controls"/>
-    <card blueprintId="1_222" horizontal="false" title="Lateral Damage"/>
-    <card blueprintId="1_227" horizontal="false" title="Presence Of The Force"/>
-    <card blueprintId="2_128" horizontal="false" title="There'll Be Hell To Pay"/>
+    <card blueprintId="2_132d" horizontal="false" title="Ghhhk"/>
+    <card blueprintId="5_166" horizontal="true" title="Cloud City: Carbonite Chamber"/>
+    <card blueprintId="5_172" horizontal="true" title="Cloud City: Security Tower"/>
     <card blueprintId="5_164" horizontal="false" title="Bespin"/>
     <card blueprintId="9_150" horizontal="false" title="Sullust"/>
     <card blueprintId="5_169" horizontal="true" title="Cloud City: East Platform (Docking Bay)"/>
     <card blueprintId="1_291" horizontal="true" title="Tatooine: Docking Bay 94"/>
     <card blueprintId="6_162" horizontal="true" title="Jabba's Palace: Audience Chamber"/>
+    <card blueprintId="4_167" horizontal="false" title="Executor"/>
+    <card blueprintId="9_154" horizontal="false" title="Chimaera"/>
+    <card blueprintId="1_301" horizontal="false" title="Devastator"/>
+    <card blueprintId="7_302" horizontal="false" title="Death Squadron Star Destroyer"/>
+    <card blueprintId="7_302" horizontal="false" title="Death Squadron Star Destroyer"/>
+    <card blueprintId="1_324" horizontal="false" title="Vader's Lightsaber"/>
+    <card blueprintId="110_11" horizontal="false" title="Mara Jade's Lightsaber"/>
+    <card blueprintId="6_180o" horizontal="false" title="Vibro-Ax"/>
 </deck>

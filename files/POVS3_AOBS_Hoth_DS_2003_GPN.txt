@@ -23,7 +23,7 @@
     <card blueprintId="110_7" horizontal="false" title="Dengar With Blaster Carbine"/>
     <card blueprintId="109_6" horizontal="false" title="4-LOM With Concussion Rifle"/>
     <card blueprintId="1102_30" horizontal="false" title="Djas Puhr"/>
-    <card blueprintId="1103_32" horizontal="false" title="Greedo"/>
+    <card blueprintId="1103_32o" horizontal="false" title="Greedo"/>
     <card blueprintId="1103_37" horizontal="false" title="IT-O (Eyetee-Oh)"/>
     <card blueprintId="6_95" horizontal="false" title="Bane Malar"/>
     <card blueprintId="110_9" horizontal="false" title="Jodo Kast"/>
@@ -33,7 +33,7 @@
     <card blueprintId="11_51" horizontal="false" title="Aurra Sing"/>
     <card blueprintId="4_107" horizontal="false" title="Zuckuss"/>
     <card blueprintId="13_69" horizontal="false" title="Fear Is My Ally"/>
-    <card blueprintId="1103_38" horizontal="false" title="Ket Maliss"/>
+    <card blueprintId="1103_38o" horizontal="false" title="Ket Maliss"/>
     <card blueprintId="1105_43" horizontal="false" title="Location, Location, Location"/>
     <card blueprintId="1101_9" horizontal="false" title="Blaster Rack"/>
     <card blueprintId="5_113o" horizontal="false" title="Bounty"/>

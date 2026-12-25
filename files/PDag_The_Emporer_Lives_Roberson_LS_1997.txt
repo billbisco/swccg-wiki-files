@@ -1,6 +1,59 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="4_48" horizontal="false" title="Control"/>
-    <card blueprintId="4_48" horizontal="false" title="Control"/>
-    <card blueprintId="4_48" horizontal="false" title="Control"/>
+    <card blueprintId="1_228" horizontal="false" title="Reactor Terminal"/>
+    <card blueprintId="1_228" horizontal="false" title="Reactor Terminal"/>
+    <card blueprintId="1_228" horizontal="false" title="Reactor Terminal"/>
+    <card blueprintId="2_127o" horizontal="false" title="Tentacle"/>
+    <card blueprintId="4_134" horizontal="false" title="There Is No Try"/>
+    <card blueprintId="4_134" horizontal="false" title="There Is No Try"/>
+    <card blueprintId="4_134" horizontal="false" title="There Is No Try"/>
+    <card blueprintId="4_135" horizontal="false" title="Visage Of The Emperor"/>
+    <card blueprintId="4_135" horizontal="false" title="Visage Of The Emperor"/>
+    <card blueprintId="4_135" horizontal="false" title="Visage Of The Emperor"/>
+    <card blueprintId="4_135" horizontal="false" title="Visage Of The Emperor"/>
+    <card blueprintId="4_135" horizontal="false" title="Visage Of The Emperor"/>
+    <card blueprintId="4_135" horizontal="false" title="Visage Of The Emperor"/>
+    <card blueprintId="4_135" horizontal="false" title="Visage Of The Emperor"/>
+    <card blueprintId="4_135" horizontal="false" title="Visage Of The Emperor"/>
+    <card blueprintId="4_135" horizontal="false" title="Visage Of The Emperor"/>
+    <card blueprintId="4_135" horizontal="false" title="Visage Of The Emperor"/>
+    <card blueprintId="4_135" horizontal="false" title="Visage Of The Emperor"/>
+    <card blueprintId="4_135" horizontal="false" title="Visage Of The Emperor"/>
+    <card blueprintId="4_135" horizontal="false" title="Visage Of The Emperor"/>
+    <card blueprintId="4_135" horizontal="false" title="Visage Of The Emperor"/>
+    <card blueprintId="4_135" horizontal="false" title="Visage Of The Emperor"/>
+    <card blueprintId="4_135" horizontal="false" title="Visage Of The Emperor"/>
+    <card blueprintId="4_135" horizontal="false" title="Visage Of The Emperor"/>
+    <card blueprintId="4_135" horizontal="false" title="Visage Of The Emperor"/>
+    <card blueprintId="4_135" horizontal="false" title="Visage Of The Emperor"/>
+    <card blueprintId="4_135" horizontal="false" title="Visage Of The Emperor"/>
+    <card blueprintId="4_139" horizontal="false" title="Control"/>
+    <card blueprintId="4_139" horizontal="false" title="Control"/>
+    <card blueprintId="4_139" horizontal="false" title="Control"/>
+    <card blueprintId="1_238" horizontal="false" title="Counter Assault"/>
+    <card blueprintId="1_238" horizontal="false" title="Counter Assault"/>
+    <card blueprintId="1_238" horizontal="false" title="Counter Assault"/>
+    <card blueprintId="1_238" horizontal="false" title="Counter Assault"/>
+    <card blueprintId="1_238" horizontal="false" title="Counter Assault"/>
+    <card blueprintId="1_238" horizontal="false" title="Counter Assault"/>
+    <card blueprintId="1_238" horizontal="false" title="Counter Assault"/>
+    <card blueprintId="1_238" horizontal="false" title="Counter Assault"/>
+    <card blueprintId="1_238" horizontal="false" title="Counter Assault"/>
+    <card blueprintId="1_238" horizontal="false" title="Counter Assault"/>
+    <card blueprintId="1_238" horizontal="false" title="Counter Assault"/>
+    <card blueprintId="1_238" horizontal="false" title="Counter Assault"/>
+    <card blueprintId="1_238" horizontal="false" title="Counter Assault"/>
+    <card blueprintId="1_238" horizontal="false" title="Counter Assault"/>
+    <card blueprintId="1_238" horizontal="false" title="Counter Assault"/>
+    <card blueprintId="4_141" horizontal="false" title="Fear"/>
+    <card blueprintId="4_141" horizontal="false" title="Fear"/>
+    <card blueprintId="4_141" horizontal="false" title="Fear"/>
+    <card blueprintId="4_143o" horizontal="false" title="HoloNet Transmission"/>
+    <card blueprintId="4_143o" horizontal="false" title="HoloNet Transmission"/>
+    <card blueprintId="4_143o" horizontal="false" title="HoloNet Transmission"/>
+    <card blueprintId="4_143o" horizontal="false" title="HoloNet Transmission"/>
+    <card blueprintId="4_143o" horizontal="false" title="HoloNet Transmission"/>
+    <card blueprintId="4_161o" horizontal="false" title="Executor: Holotheatre"/>
+    <card blueprintId="2_144" horizontal="true" title="Death Star: Conference Room"/>
+    <card blueprintId="2_145" horizontal="true" title="Imperial Holotable"/>
 </deck>

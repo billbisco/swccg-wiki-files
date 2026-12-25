@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- Boba Fett (V) (Virtual Set 6: City In The Clouds) (Revised 2004) played: GEMP has no card with its text; 1106_29 (Boba Fett) stands in -->
+    <!-- IG-88 (V) (Virtual Set 5: A Dark Time) (Original) played: GEMP has no card with its text; 1105_40 (IG-88) stands in -->
+    <!-- Bossk With Mortar Gun played: GEMP has no card with its text; 110_5 (Bossk With Mortar Gun) stands in -->
+    <!-- Greedo (V) (Virtual Set 3: Revolution) (Original) played: GEMP has no card with its text; 1103_32 (Greedo) stands in -->
+    <!-- Rodian (V) (Virtual Set 3: Revolution) (Original) played: GEMP has no card with its text; 1103_45 (Rodian) stands in -->
+    <!-- U-3PO (Yoo-Threepio) played: GEMP has no card with its text; 2_107 (U-3PO (Yoo-Threepio)) stands in -->
+    <!-- Arica played: GEMP has no card with its text; 10_31 (Arica) stands in -->
+    <!-- Special Delivery (V) (Virtual Set 6: City In The Clouds) (Original) played: GEMP has no card with its text; 1106_45 (Special Delivery) stands in -->
+    <!-- Despair (V) (Virtual Set 6: City In The Clouds) (Revised 2004) played: GEMP has no card with its text; 1106_32 (Despair) stands in -->
+    <!-- Jabba's Influence (V) (Virtual Set 6: City In The Clouds) (Original) played: GEMP has no card with its text; 1106_40 (Jabba's Influence) stands in -->
+    <!-- Desilijic Tattoo (V) (Virtual Set 5: A Dark Time) (Original) played: GEMP has no card with its text; 1105_35 (Desilijic Tattoo) stands in -->
+    <!-- Ability, Ability, Ability (V) (Virtual Set 6: City In The Clouds) (Original) played: GEMP has no card with its text; 1106_27 (Ability, Ability, Ability) stands in -->
+    <!-- He's All Yours, Bounty Hunter (V) (Virtual Set 6: City In The Clouds) (Original) played: GEMP has no card with its text; 1106_35 (He's All Yours, Bounty Hunter) stands in -->
+    <!-- Oo-ta Goo-ta, Solo? (V) (Virtual Set 3: Revolution) (Original) played: GEMP has no card with its text; 1103_41 (Oo-ta Goo-ta, Solo?) stands in -->
+    <!-- Hidden Weapons played: GEMP has no card with its text; 6_154 (Hidden Weapons) stands in -->
+    <!-- Hound's Tooth (V) (Virtual Set 5: A Dark Time) (Original) played: GEMP has no card with its text; 1105_39 (Hound's Tooth) stands in -->
+    <!-- Boba Fett's Blaster Rifle (V) (Virtual Set 6: City In The Clouds) (Original) played: GEMP has no card with its text; 1106_30 (Boba Fett's Blaster Rifle) stands in -->
+    <!-- IG-88's Neural Inhibitor (V) (Virtual Set 5: A Dark Time) (Original) played: GEMP has no card with its text; 1105_41 (IG-88's Neural Inhibitor) stands in -->
+    <card blueprintId="7_296" horizontal="false" title="Carbon Chamber Testing"/>
+    <card blueprintId="9_94" horizontal="false" title="Fighters Coming In"/>
+    <card blueprintId="10_42" horizontal="false" title="Jabba's Prize"/>
+    <card blueprintId="13_59" horizontal="false" title="Boba Fett, Bounty Hunter"/>
+    <card blueprintId="1106_29" horizontal="false" title="Boba Fett"/>
+    <card blueprintId="110_9" horizontal="false" title="Jodo Kast"/>
+    <card blueprintId="1105_40" horizontal="false" title="IG-88"/>
+    <card blueprintId="110_5" horizontal="false" title="Bossk With Mortar Gun"/>
+    <card blueprintId="110_7o" horizontal="false" title="Dengar With Blaster Carbine"/>
+    <card blueprintId="109_6" horizontal="false" title="4-LOM With Concussion Rifle"/>
+    <card blueprintId="109_6" horizontal="false" title="4-LOM With Concussion Rifle"/>
+    <card blueprintId="1103_32" horizontal="false" title="Greedo"/>
+    <card blueprintId="11_51" horizontal="false" title="Aurra Sing"/>
+    <card blueprintId="112_14" horizontal="false" title="Mighty Jabba"/>
+    <card blueprintId="106_11o" horizontal="false" title="Chall Bekan"/>
+    <card blueprintId="1106_42" horizontal="false" title="Lando Calrissian"/>
+    <card blueprintId="10_45" horizontal="false" title="Prince Xizor"/>
+    <card blueprintId="1103_45" horizontal="false" title="Rodian"/>
+    <card blueprintId="7_168" horizontal="false" title="Boelo"/>
+    <card blueprintId="10_37" horizontal="false" title="Dr. Evazan &amp; Ponda Baba"/>
+    <card blueprintId="10_41" horizontal="false" title="Guri"/>
+    <card blueprintId="2_107" horizontal="false" title="U-3PO (Yoo-Threepio)"/>
+    <card blueprintId="10_31" horizontal="false" title="Arica"/>
+    <card blueprintId="11_54" horizontal="false" title="Darth Maul"/>
+    <card blueprintId="5_107o" horizontal="false" title="Carbonite Chamber Console"/>
+    <card blueprintId="5_106" horizontal="false" title="Binders"/>
+    <card blueprintId="1106_45" horizontal="false" title="Special Delivery"/>
+    <card blueprintId="1106_32" horizontal="false" title="Despair"/>
+    <card blueprintId="1106_40" horizontal="false" title="Jabba's Influence"/>
+    <card blueprintId="13_69" horizontal="false" title="Fear Is My Ally"/>
+    <card blueprintId="1105_35" horizontal="false" title="Desilijic Tattoo"/>
+    <card blueprintId="1106_27" horizontal="false" title="Ability, Ability, Ability"/>
+    <card blueprintId="112_11" horizontal="false" title="Hutt Influence"/>
+    <card blueprintId="7_244" horizontal="false" title="Tatooine Occupation"/>
+    <card blueprintId="6_149" horizontal="false" title="Scum And Villainy"/>
+    <card blueprintId="1_227" horizontal="false" title="Presence Of The Force"/>
+    <card blueprintId="1_227" horizontal="false" title="Presence Of The Force"/>
+    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
+    <card blueprintId="1_259" horizontal="false" title="Look Sir, Droids"/>
+    <card blueprintId="1106_35" horizontal="false" title="He's All Yours, Bounty Hunter"/>
+    <card blueprintId="5_142" horizontal="false" title="Force Field"/>
+    <card blueprintId="1103_41" horizontal="false" title="Oo-ta Goo-ta, Solo?"/>
+    <card blueprintId="6_154" horizontal="false" title="Hidden Weapons"/>
+    <card blueprintId="6_154" horizontal="false" title="Hidden Weapons"/>
+    <card blueprintId="12_148" horizontal="false" title="Imperial Artillery"/>
+    <card blueprintId="12_148" horizontal="false" title="Imperial Artillery"/>
+    <card blueprintId="5_166" horizontal="true" title="Cloud City: Carbonite Chamber"/>
+    <card blueprintId="5_172" horizontal="true" title="Cloud City: Security Tower"/>
+    <card blueprintId="6_162" horizontal="true" title="Jabba's Palace: Audience Chamber"/>
+    <card blueprintId="1_291" horizontal="true" title="Tatooine: Docking Bay 94"/>
+    <card blueprintId="5_169" horizontal="true" title="Cloud City: East Platform (Docking Bay)"/>
+    <card blueprintId="1_290" horizontal="true" title="Tatooine: Cantina"/>
+    <card blueprintId="1_289" horizontal="false" title="Tatooine"/>
+    <card blueprintId="1105_39" horizontal="false" title="Hound's Tooth"/>
+    <card blueprintId="10_49" horizontal="false" title="Stinger"/>
+    <card blueprintId="12_182" horizontal="false" title="Maul's Sith Infiltrator"/>
+    <card blueprintId="110_12o" horizontal="false" title="Zuckuss In Mist Hunter"/>
+    <card blueprintId="1106_30" horizontal="false" title="Boba Fett's Blaster Rifle"/>
+    <card blueprintId="1105_41" horizontal="false" title="IG-88's Neural Inhibitor"/>
+    <card blueprintId="110_11" horizontal="false" title="Mara Jade's Lightsaber"/>
+</deck>

@@ -1,9 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="13_5" horizontal="false" title="An Unusual Amount Of Fear"/>
-    <card blueprintId="11_42" horizontal="true" title="Tatooine: City Outskirts"/>
-    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
-    <card blueprintId="12_47" horizontal="false" title="Security Control"/>
+    <!-- Sabé played: GEMP has no card with its text; 12_25 (Sabe) stands in -->
+    <!-- Sai'torr Kal Fas (V) (Virtual Set 1: Legacy) (Numbered) played: GEMP has no card with its text; 1101_6 (Sai'torr Kal Fas) stands in -->
     <card blueprintId="9_24" horizontal="false" title="Luke Skywalker, Jedi Knight"/>
     <card blueprintId="12_22" horizontal="false" title="Queen Amidala, Ruler Of Naboo"/>
     <card blueprintId="11_10" horizontal="false" title="Qui-Gon Jinn"/>
@@ -19,17 +17,15 @@
     <card blueprintId="1_11" horizontal="false" title="Han Solo"/>
     <card blueprintId="11_12" horizontal="false" title="Shmi Skywalker"/>
     <card blueprintId="12_27" horizontal="false" title="Sei Taria"/>
-    <card blueprintId="1_157" horizontal="false" title="Obi-Wan's Lightsaber"/>
-    <card blueprintId="11_49" horizontal="false" title="Qui-Gon Jinn's Lightsaber"/>
-    <card blueprintId="9_90" horizontal="false" title="Luke's Lightsaber"/>
-    <card blueprintId="14_62" horizontal="false" title="Amidala's Blaster"/>
-    <card blueprintId="7_162" horizontal="false" title="X-wing Laser Cannon"/>
-    <card blueprintId="7_162" horizontal="false" title="X-wing Laser Cannon"/>
-    <card blueprintId="10_15" horizontal="false" title="Obi-Wan's Journal"/>
+    <card blueprintId="10_15o" horizontal="false" title="Obi-Wan's Journal"/>
     <card blueprintId="1_34" horizontal="false" title="Caller"/>
     <card blueprintId="1_38" horizontal="false" title="Restraining Bolt"/>
     <card blueprintId="5_12" horizontal="false" title="Bionic Hand"/>
+    <card blueprintId="13_5" horizontal="false" title="An Unusual Amount Of Fear"/>
+    <card blueprintId="12_47" horizontal="false" title="Security Control"/>
+    <card blueprintId="1101_6" horizontal="false" title="Sai'torr Kal Fas"/>
     <card blueprintId="13_7" horizontal="false" title="Armament Dismantled"/>
+    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
     <card blueprintId="7_97" horizontal="false" title="Organized Attack"/>
     <card blueprintId="12_64" horizontal="false" title="New Leadership Is Needed"/>
     <card blueprintId="11_28" horizontal="false" title="A Jedi's Patience"/>
@@ -41,7 +37,8 @@
     <card blueprintId="12_71" horizontal="false" title="Vote Now!"/>
     <card blueprintId="1_107" horizontal="false" title="Return Of A Jedi"/>
     <card blueprintId="11_41" horizontal="false" title="You'll Find I'm Full Of Surprises"/>
-    <card blueprintId="1_71" horizontal="false" title="Alter"/>
+    <card blueprintId="12_54" horizontal="false" title="Alter"/>
+    <card blueprintId="11_42" horizontal="true" title="Tatooine: City Outskirts"/>
     <card blueprintId="4_84" horizontal="false" title="Dagobah"/>
     <card blueprintId="7_116" horizontal="false" title="Coruscant"/>
     <card blueprintId="1_127" horizontal="false" title="Tatooine"/>
@@ -52,7 +49,6 @@
     <card blueprintId="9_57" horizontal="true" title="Home One: Docking Bay"/>
     <card blueprintId="12_85" horizontal="true" title="Tatooine: Marketplace"/>
     <card blueprintId="11_46" horizontal="true" title="Tatooine: Slave Quarters"/>
-    <card blueprintId="11_48" horizontal="false" title="Eopie"/>
     <card blueprintId="9_74" horizontal="false" title="Home One"/>
     <card blueprintId="1_146" horizontal="false" title="X-wing"/>
     <card blueprintId="1_146" horizontal="false" title="X-wing"/>
@@ -60,4 +56,11 @@
     <card blueprintId="1_146" horizontal="false" title="X-wing"/>
     <card blueprintId="1_146" horizontal="false" title="X-wing"/>
     <card blueprintId="106_7" horizontal="false" title="Red Squadron X-wing"/>
+    <card blueprintId="11_48" horizontal="false" title="Eopie"/>
+    <card blueprintId="1_157" horizontal="false" title="Obi-Wan's Lightsaber"/>
+    <card blueprintId="13_40" horizontal="false" title="Qui-Gon's Lightsaber"/>
+    <card blueprintId="9_90" horizontal="false" title="Luke's Lightsaber"/>
+    <card blueprintId="14_62" horizontal="false" title="Amidala's Blaster"/>
+    <card blueprintId="7_162" horizontal="false" title="X-wing Laser Cannon"/>
+    <card blueprintId="7_162" horizontal="false" title="X-wing Laser Cannon"/>
 </deck>

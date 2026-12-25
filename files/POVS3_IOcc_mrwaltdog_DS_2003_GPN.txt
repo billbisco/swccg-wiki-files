@@ -32,7 +32,7 @@
     <card blueprintId="11_77" horizontal="false" title="You May Start Your Landing"/>
     <card blueprintId="13_69" horizontal="false" title="Fear Is My Ally"/>
     <card blueprintId="1_215" horizontal="false" title="Expand The Empire"/>
-    <card blueprintId="1103_34" horizontal="false" title="Hyperwave Scan"/>
+    <card blueprintId="1103_34o" horizontal="false" title="Hyperwave Scan"/>
     <card blueprintId="3_104" horizontal="false" title="Ice Storm"/>
     <card blueprintId="1104_38" horizontal="false" title="Image Of The Dark Lord"/>
     <card blueprintId="7_237" horizontal="false" title="Rebel Base Occupation"/>

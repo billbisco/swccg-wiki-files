@@ -1,18 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Mantellian Savrip (Decipher Errata 1996) played: GEMP has no card with its text; 1_55 (Mantellian Savrip) stands in -->
+    <!-- Escape Pod (V) (Virtual Set 2: Our Most Desperate Hour) (Original) played: GEMP has no card with its text; 1102_6 (Escape Pod) stands in -->
     <card blueprintId="7_139" horizontal="false" title="Rescue The Princess"/>
-    <card blueprintId="1_139" horizontal="true" title="Yavin 4: Massassi War Room"/>
-    <card blueprintId="1_136" horizontal="true" title="Yavin 4: Docking Bay"/>
-    <card blueprintId="1_124" horizontal="true" title="Death Star: Docking Bay 327"/>
-    <card blueprintId="7_118" horizontal="true" title="Death Star: Detention Block Corridor"/>
-    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
-    <card blueprintId="12_44" horizontal="false" title="Insurrection &amp; Aim High"/>
-    <card blueprintId="10_7" horizontal="false" title="Do, Or Do Not &amp; Wise Advice"/>
-    <card blueprintId="2_30" horizontal="false" title="Cell 2187"/>
-    <card blueprintId="13_5" horizontal="false" title="An Unusual Amount Of Fear"/>
-    <card blueprintId="2_63" horizontal="true" title="Dejarik Hologameboard"/>
-    <card blueprintId="9_57" horizontal="true" title="Home One: Docking Bay"/>
-    <card blueprintId="3_59" horizontal="true" title="Hoth: Echo Docking Bay"/>
     <card blueprintId="108_3" horizontal="false" title="Luke With Lightsaber"/>
     <card blueprintId="108_3" horizontal="false" title="Luke With Lightsaber"/>
     <card blueprintId="108_4" horizontal="false" title="Obi-Wan With Lightsaber"/>
@@ -28,14 +18,18 @@
     <card blueprintId="7_44" horizontal="false" title="Tawss Khaa"/>
     <card blueprintId="2_14" horizontal="false" title="R2-D2 (Artoo-Detoo)"/>
     <card blueprintId="11_13" horizontal="false" title="Threepio With His Parts Showing"/>
-    <card blueprintId="1_148" horizontal="false" title="Lift Tube"/>
+    <card blueprintId="12_44" horizontal="false" title="Insurrection &amp; Aim High"/>
+    <card blueprintId="10_7" horizontal="false" title="Do, Or Do Not &amp; Wise Advice"/>
+    <card blueprintId="2_30" horizontal="false" title="Cell 2187"/>
+    <card blueprintId="13_5" horizontal="false" title="An Unusual Amount Of Fear"/>
     <card blueprintId="1_46" horizontal="false" title="Death Star Plans"/>
     <card blueprintId="1_46" horizontal="false" title="Death Star Plans"/>
     <card blueprintId="1_46" horizontal="false" title="Death Star Plans"/>
     <card blueprintId="6_56" horizontal="false" title="Projection Of A Skywalker"/>
     <card blueprintId="6_56" horizontal="false" title="Projection Of A Skywalker"/>
-    <card blueprintId="3_32" horizontal="false" title="Bacta Tank"/>
+    <card blueprintId="3_32o" horizontal="false" title="Bacta Tank"/>
     <card blueprintId="1_55" horizontal="false" title="Mantellian Savrip"/>
+    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
     <card blueprintId="5_57" horizontal="false" title="Lift Tube Escape"/>
     <card blueprintId="5_57" horizontal="false" title="Lift Tube Escape"/>
     <card blueprintId="5_57" horizontal="false" title="Lift Tube Escape"/>
@@ -55,5 +49,16 @@
     <card blueprintId="1_105" horizontal="false" title="Rebel Barrier"/>
     <card blueprintId="5_38" horizontal="false" title="Clash Of Sabers"/>
     <card blueprintId="5_38" horizontal="false" title="Clash Of Sabers"/>
-    <card blueprintId="10_16" horizontal="false" title="Out Of Commission &amp; Transmission Terminated"/>
+    <card blueprintId="1102_6" horizontal="false" title="Escape Pod"/>
+    <card blueprintId="1102_6" horizontal="false" title="Escape Pod"/>
+    <card blueprintId="10_16" horizontal="false" title="Out of Commission &amp; Transmission Terminated"/>
+    <card blueprintId="1102_18" horizontal="false" title="Rebel Reinforcements"/>
+    <card blueprintId="1_139" horizontal="true" title="Yavin 4: Massassi War Room"/>
+    <card blueprintId="1_136" horizontal="true" title="Yavin 4: Docking Bay"/>
+    <card blueprintId="1_124" horizontal="true" title="Death Star: Docking Bay 327"/>
+    <card blueprintId="7_118" horizontal="true" title="Death Star: Detention Block Corridor"/>
+    <card blueprintId="2_63" horizontal="true" title="Dejarik Hologameboard"/>
+    <card blueprintId="9_57" horizontal="true" title="Home One: Docking Bay"/>
+    <card blueprintId="3_59" horizontal="true" title="Hoth: Echo Docking Bay"/>
+    <card blueprintId="1_148" horizontal="false" title="Lift Tube"/>
 </deck>

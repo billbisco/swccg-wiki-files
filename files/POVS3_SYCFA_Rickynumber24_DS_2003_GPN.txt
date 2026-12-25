@@ -32,7 +32,7 @@
     <card blueprintId="1104_39o" horizontal="false" title="Imperial Domination"/>
     <card blueprintId="11_68" horizontal="false" title="A Million Voices Crying Out"/>
     <card blueprintId="7_234" horizontal="false" title="Oppressive Enforcement"/>
-    <card blueprintId="1102_32o" horizontal="false" title="Fear Will Keep Them In Line"/>
+    <card blueprintId="1102_32o1" horizontal="false" title="Fear Will Keep Them In Line"/>
     <card blueprintId="7_219" horizontal="false" title="A Day Long Remembered"/>
     <card blueprintId="2_128o" horizontal="false" title="There'll Be Hell To Pay"/>
     <card blueprintId="1103_29" horizontal="false" title="Come With Me"/>

@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- Captain Han Solo played: GEMP has no card with its text; 5_1 (Captain Han Solo) stands in -->
+    <!-- Han Solo played: GEMP has no card with its text; 1_11 (Han Solo) stands in -->
+    <!-- Tamtel Skreej played: GEMP has no card with its text; 6_42 (Tamtel Skreej) stands in -->
+    <!-- Hyper Escape played: GEMP has no card with its text; 1_88 (Hyper Escape) stands in -->
+    <!-- Nabrun Leids played: GEMP has no card with its text; 1_97 (Nabrun Leids) stands in -->
+    <!-- Millennium Falcon played: GEMP has no card with its text; 1_143 (Millennium Falcon) stands in -->
+    <card blueprintId="7_4o" horizontal="false" title="Ben Kenobi"/>
+    <card blueprintId="5_1" horizontal="false" title="Captain Han Solo"/>
+    <card blueprintId="10_6" horizontal="false" title="Dash Rendar"/>
+    <card blueprintId="1_11" horizontal="false" title="Han Solo"/>
+    <card blueprintId="9_20" horizontal="false" title="Kin Kian"/>
+    <card blueprintId="6_24" horizontal="false" title="Klatooinian Revolutionary"/>
+    <card blueprintId="6_24" horizontal="false" title="Klatooinian Revolutionary"/>
+    <card blueprintId="112_3" horizontal="false" title="Lando With Vibro-Ax"/>
+    <card blueprintId="1_17" horizontal="false" title="Leia Organa"/>
+    <card blueprintId="1101_5" horizontal="false" title="Luke Skywalker"/>
+    <card blueprintId="6_17" horizontal="false" title="Gran"/>
+    <card blueprintId="6_17" horizontal="false" title="Gran"/>
+    <card blueprintId="1_21o" horizontal="false" title="Obi-Wan Kenobi"/>
+    <card blueprintId="10_18" horizontal="false" title="Owen Lars &amp; Beru Lars"/>
+    <card blueprintId="1_24" horizontal="false" title="R2-X2 (Artoo-Extoo)"/>
+    <card blueprintId="6_42" horizontal="false" title="Tamtel Skreej"/>
+    <card blueprintId="6_44" horizontal="false" title="Tessek"/>
+    <card blueprintId="1101_6" horizontal="false" title="Sai'torr Kal Fas"/>
+    <card blueprintId="9_39" horizontal="false" title="Squadron Assignments"/>
+    <card blueprintId="9_47" horizontal="false" title="Your Insight Serves You Well"/>
+    <card blueprintId="1_54o" horizontal="false" title="Lightsaber Proficiency"/>
+    <card blueprintId="12_49" horizontal="false" title="Thrown Back"/>
+    <card blueprintId="2_40o" horizontal="false" title="Undercover"/>
+    <card blueprintId="2_40o" horizontal="false" title="Undercover"/>
+    <card blueprintId="112_10" horizontal="false" title="Underworld Contacts"/>
+    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
+    <card blueprintId="1_70" horizontal="false" title="A Few Maneuvers"/>
+    <card blueprintId="1_70" horizontal="false" title="A Few Maneuvers"/>
+    <card blueprintId="1_70" horizontal="false" title="A Few Maneuvers"/>
+    <card blueprintId="10_1" horizontal="false" title="Alter &amp; Friendly Fire"/>
+    <card blueprintId="5_48" horizontal="false" title="Gambler's Luck"/>
+    <card blueprintId="1102_8" horizontal="false" title="Han's Back"/>
+    <card blueprintId="1_88" horizontal="false" title="Hyper Escape"/>
+    <card blueprintId="8_56" horizontal="false" title="I Know"/>
+    <card blueprintId="1_94" horizontal="false" title="Leia's Back"/>
+    <card blueprintId="1_97" horizontal="false" title="Nabrun Leids"/>
+    <card blueprintId="1_98o" horizontal="false" title="Narrow Escape"/>
+    <card blueprintId="1_102o" horizontal="false" title="Out Of Nowhere"/>
+    <card blueprintId="1_102o" horizontal="false" title="Out Of Nowhere"/>
+    <card blueprintId="5_64o" horizontal="false" title="Punch It!"/>
+    <card blueprintId="1_105" horizontal="false" title="Rebel Barrier"/>
+    <card blueprintId="1102_20" horizontal="false" title="Return Of A Jedi"/>
+    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
+    <card blueprintId="6_81" horizontal="true" title="Jabba's Palace: Audience Chamber"/>
+    <card blueprintId="5_76" horizontal="false" title="Bespin"/>
+    <card blueprintId="112_2" horizontal="true" title="Jabba's Palace: Antechamber"/>
+    <card blueprintId="6_82" horizontal="true" title="Jabba's Palace: Entrance Cavern"/>
+    <card blueprintId="1_126" horizontal="false" title="Kessel"/>
+    <card blueprintId="9_60" horizontal="false" title="Sullust"/>
+    <card blueprintId="1_127" horizontal="false" title="Tatooine"/>
+    <card blueprintId="9_69" horizontal="false" title="Gray Squadron 1"/>
+    <card blueprintId="9_76" horizontal="false" title="Liberty"/>
+    <card blueprintId="1_143" horizontal="false" title="Millennium Falcon"/>
+    <card blueprintId="10_17" horizontal="false" title="Outrider"/>
+    <card blueprintId="1103_18" horizontal="false" title="Red 5"/>
+    <card blueprintId="7_149" horizontal="false" title="Spiral"/>
+    <card blueprintId="7_159" horizontal="false" title="Intruder Missile"/>
+    <card blueprintId="7_159" horizontal="false" title="Intruder Missile"/>
+    <card blueprintId="7_160" horizontal="false" title="Lando's Blaster Rifle"/>
+    <card blueprintId="1_157o" horizontal="false" title="Obi-Wan's Lightsaber"/>
+</deck>

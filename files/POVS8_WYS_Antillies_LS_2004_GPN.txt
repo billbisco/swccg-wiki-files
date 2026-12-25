@@ -1,51 +1,74 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="10_26" horizontal="false" title="Watch Your Step"/>
-    <card blueprintId="1_127" horizontal="false" title="Tatooine"/>
-    <card blueprintId="1_129" horizontal="true" title="Tatooine: Docking Bay 94"/>
-    <card blueprintId="1_128" horizontal="true" title="Tatooine: Cantina"/>
-    <card blueprintId="13_5" horizontal="false" title="An Unusual Amount Of Fear"/>
-    <card blueprintId="7_4" horizontal="false" title="Ben Kenobi"/>
-    <card blueprintId="1_157" horizontal="false" title="Obi-Wan's Lightsaber"/>
+    <!-- Rayc Ryjerd (V) (Virtual Set 5: A Dark Time) (Original) played: GEMP has no card with its text; 1105_17 (Rayc Ryjerd) stands in -->
+    <!-- Princess Leia Organa (V) (Virtual Set 8: Jabba's Court) (Original) played: GEMP has no card with its text; 1108_15 (Princess Leia Organa) stands in -->
+    <!-- Master Luke (V) (Virtual Set 8: Jabba's Court) (Original) played: GEMP has no card with its text; 1108_13 (Master Luke) stands in -->
+    <!-- Lobot (V) (Virtual Set 6: City In The Clouds) (PC Errata 2004 slip) played: GEMP has no card with its text; 1106_15 (Lobot) stands in -->
+    <!-- Chewbacca (V) (Virtual Set 3: Revolution) (Original) played: GEMP has no card with its text; 1103_4 (Chewbacca) stands in -->
+    <!-- I Must Be Allowed To Speak (V) (Virtual Set 8: Jabba's Court) (Original) played: GEMP has no card with its text; 1108_8 (I Must Be Allowed To Speak) stands in -->
+    <!-- Krayt Dragon Howl (V) (Virtual Set 8: Jabba's Court) (Original) played: GEMP has no card with its text; 1108_10 (Krayt Dragon Howl) stands in -->
+    <!-- Surreptitious Glance (V) (Virtual Set 6: City In The Clouds) (Original) played: GEMP has no card with its text; 1106_21 (Surreptitious Glance) stands in -->
+    <!-- Millennium Falcon played: GEMP has no card with its text; 1_143 (Millennium Falcon) stands in -->
+    <!-- Luke's Blaster Pistol (V) (Virtual Set 6: City In The Clouds) (Original) played: GEMP has no card with its text; 1106_16 (Luke's Blaster Pistol) stands in -->
+    <card blueprintId="10_26o" horizontal="false" title="Watch Your Step"/>
+    <card blueprintId="7_4d" horizontal="false" title="Ben Kenobi"/>
     <card blueprintId="7_38" horizontal="false" title="Ralltiir Freighter Captain"/>
     <card blueprintId="7_38" horizontal="false" title="Ralltiir Freighter Captain"/>
+    <card blueprintId="1105_17" horizontal="false" title="Rayc Ryjerd"/>
     <card blueprintId="5_1" horizontal="false" title="Captain Han Solo"/>
+    <card blueprintId="1108_15" horizontal="false" title="Princess Leia Organa"/>
+    <card blueprintId="1108_15" horizontal="false" title="Princess Leia Organa"/>
+    <card blueprintId="1108_13" horizontal="false" title="Master Luke"/>
+    <card blueprintId="1108_13" horizontal="false" title="Master Luke"/>
     <card blueprintId="7_46" horizontal="false" title="Theron Nett"/>
+    <card blueprintId="1106_15" horizontal="false" title="Lobot"/>
+    <card blueprintId="1106_15" horizontal="false" title="Lobot"/>
     <card blueprintId="112_5" horizontal="false" title="Palace Raider"/>
     <card blueprintId="112_5" horizontal="false" title="Palace Raider"/>
     <card blueprintId="6_43" horizontal="false" title="Tanus Spijek"/>
     <card blueprintId="112_3" horizontal="false" title="Lando With Vibro-Ax"/>
     <card blueprintId="112_3" horizontal="false" title="Lando With Vibro-Ax"/>
     <card blueprintId="2_23" horizontal="false" title="Wedge Antilles"/>
+    <card blueprintId="1103_4" horizontal="false" title="Chewbacca"/>
+    <card blueprintId="13_5" horizontal="false" title="An Unusual Amount Of Fear"/>
+    <card blueprintId="9_39" horizontal="false" title="Squadron Assignments"/>
+    <card blueprintId="8_40" horizontal="false" title="Insurrection"/>
+    <card blueprintId="1_52" horizontal="false" title="Kessel Run"/>
+    <card blueprintId="1_52" horizontal="false" title="Kessel Run"/>
+    <card blueprintId="1108_8" horizontal="false" title="I Must Be Allowed To Speak"/>
+    <card blueprintId="7_77" horizontal="false" title="Tatooine Celebration"/>
+    <card blueprintId="9_38" horizontal="false" title="Menace Fades"/>
+    <card blueprintId="1108_10" horizontal="false" title="Krayt Dragon Howl"/>
+    <card blueprintId="6_66" horizontal="false" title="Fallen Portal"/>
+    <card blueprintId="6_66" horizontal="false" title="Fallen Portal"/>
+    <card blueprintId="10_4" horizontal="false" title="Control &amp; Tunnel Vision"/>
+    <card blueprintId="10_4" horizontal="false" title="Control &amp; Tunnel Vision"/>
+    <card blueprintId="10_4" horizontal="false" title="Control &amp; Tunnel Vision"/>
+    <card blueprintId="6_76" horizontal="false" title="Strangle"/>
+    <card blueprintId="6_76" horizontal="false" title="Strangle"/>
+    <card blueprintId="10_8o" horizontal="false" title="Houjix &amp; Out Of Nowhere"/>
+    <card blueprintId="10_8o" horizontal="false" title="Houjix &amp; Out Of Nowhere"/>
+    <card blueprintId="10_13" horizontal="false" title="Nar Shaddaa Wind Chimes &amp; Out Of Somewhere"/>
+    <card blueprintId="10_13" horizontal="false" title="Nar Shaddaa Wind Chimes &amp; Out Of Somewhere"/>
+    <card blueprintId="1_99" horizontal="false" title="Noble Sacrifice"/>
+    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
+    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
+    <card blueprintId="1108_19o" horizontal="false" title="The Signal"/>
+    <card blueprintId="1106_21" horizontal="false" title="Surreptitious Glance"/>
+    <card blueprintId="5_64" horizontal="false" title="Punch It!"/>
+    <card blueprintId="1_127" horizontal="false" title="Tatooine"/>
+    <card blueprintId="1_129" horizontal="true" title="Tatooine: Docking Bay 94"/>
+    <card blueprintId="1_128" horizontal="true" title="Tatooine: Cantina"/>
+    <card blueprintId="1_126" horizontal="false" title="Kessel"/>
+    <card blueprintId="7_126" horizontal="true" title="Spaceport Docking Bay"/>
+    <card blueprintId="2_65" horizontal="false" title="Ralltiir"/>
+    <card blueprintId="12_86" horizontal="true" title="Tatooine: Mos Espa Docking Bay"/>
     <card blueprintId="7_145" horizontal="false" title="Red 10"/>
     <card blueprintId="2_72" horizontal="false" title="Red 6"/>
     <card blueprintId="9_81" horizontal="false" title="Red Squadron 1"/>
     <card blueprintId="1_143" horizontal="false" title="Millennium Falcon"/>
     <card blueprintId="7_153" horizontal="false" title="Patrol Craft"/>
     <card blueprintId="7_153" horizontal="false" title="Patrol Craft"/>
-    <card blueprintId="1_126" horizontal="false" title="Kessel"/>
-    <card blueprintId="7_126" horizontal="true" title="Spaceport Docking Bay"/>
-    <card blueprintId="2_65" horizontal="false" title="Ralltiir"/>
-    <card blueprintId="12_86" horizontal="true" title="Tatooine: Mos Espa Docking Bay"/>
-    <card blueprintId="6_66" horizontal="false" title="Fallen Portal"/>
-    <card blueprintId="6_66" horizontal="false" title="Fallen Portal"/>
-    <card blueprintId="10_4" horizontal="false" title="Control &amp; Tunnel Vision"/>
-    <card blueprintId="10_4" horizontal="false" title="Control &amp; Tunnel Vision"/>
-    <card blueprintId="10_4" horizontal="false" title="Control &amp; Tunnel Vision"/>
-    <card blueprintId="6_76" horizontal="false" title="Strangle"/>
-    <card blueprintId="6_76" horizontal="false" title="Strangle"/>
-    <card blueprintId="10_8" horizontal="false" title="Houjix &amp; Out Of Nowhere"/>
-    <card blueprintId="10_8" horizontal="false" title="Houjix &amp; Out Of Nowhere"/>
-    <card blueprintId="10_13" horizontal="false" title="Nar Shaddaa Wind Chimes &amp; Out Of Somewhere"/>
-    <card blueprintId="10_13" horizontal="false" title="Nar Shaddaa Wind Chimes &amp; Out Of Somewhere"/>
-    <card blueprintId="1_99" horizontal="false" title="Noble Sacrifice"/>
-    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
-    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
-    <card blueprintId="5_64" horizontal="false" title="Punch It!"/>
-    <card blueprintId="9_39" horizontal="false" title="Squadron Assignments"/>
-    <card blueprintId="8_40" horizontal="false" title="Insurrection"/>
-    <card blueprintId="1_52" horizontal="false" title="Kessel Run"/>
-    <card blueprintId="1_52" horizontal="false" title="Kessel Run"/>
-    <card blueprintId="7_77" horizontal="false" title="Tatooine Celebration"/>
-    <card blueprintId="9_38" horizontal="false" title="Menace Fades"/>
+    <card blueprintId="1_157" horizontal="false" title="Obi-Wan's Lightsaber"/>
+    <card blueprintId="1106_16" horizontal="false" title="Luke's Blaster Pistol"/>
 </deck>

@@ -29,7 +29,7 @@
     <card blueprintId="9_126" horizontal="false" title="Inconsequential Losses"/>
     <card blueprintId="11_68" horizontal="false" title="A Million Voices Crying Out"/>
     <card blueprintId="13_69" horizontal="false" title="Fear Is My Ally"/>
-    <card blueprintId="1102_32o" horizontal="false" title="Fear Will Keep Them In Line"/>
+    <card blueprintId="1102_32o1" horizontal="false" title="Fear Will Keep Them In Line"/>
     <card blueprintId="1103_26" horizontal="false" title="A Disturbance In The Force"/>
     <card blueprintId="1_228" horizontal="false" title="Reactor Terminal"/>
     <card blueprintId="1103_46" horizontal="false" title="Spice Mines Of Kessel"/>

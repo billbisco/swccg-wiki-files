@@ -26,7 +26,7 @@
     <card blueprintId="6_56" horizontal="false" title="Projection Of A Skywalker"/>
     <card blueprintId="6_56" horizontal="false" title="Projection Of A Skywalker"/>
     <card blueprintId="5_29" horizontal="false" title="Uncontrollable Fury"/>
-    <card blueprintId="1102_12" horizontal="false" title="K'lor'slug"/>
+    <card blueprintId="1102_12o" horizontal="false" title="K'lor'slug"/>
     <card blueprintId="3_32o" horizontal="false" title="Bacta Tank"/>
     <card blueprintId="9_39" horizontal="false" title="Squadron Assignments"/>
     <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>

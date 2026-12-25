@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- Djas Puhr (V) (Virtual Set 2: Our Most Desperate Hour) (Original) played: GEMP has no card with its text; 1102_30 (Djas Puhr) stands in -->
+    <!-- Blaster Rack (V) (Virtual Set 1: Legacy) (Numbered black-on-white) played: GEMP has no card with its text; 1101_9 (Blaster Rack) stands in -->
+    <!-- Vader's Custom TIE played: GEMP has no card with its text; 1_306 (Vader's Custom TIE) stands in -->
+    <!-- Black 2 (V) (Virtual Set 1: Legacy) (Numbered black-on-white) played: GEMP has no card with its text; 1101_8 (Black 2) stands in -->
+    <!-- Black 3 played: GEMP has no card with its text; 1_300 (Black 3) stands in -->
+    <card blueprintId="10_51" horizontal="false" title="The Emperor"/>
+    <card blueprintId="110_10" horizontal="false" title="Mara Jade, The Emperor's Hand"/>
+    <card blueprintId="10_40" horizontal="false" title="Grand Admiral Thrawn"/>
+    <card blueprintId="9_98" horizontal="false" title="Admiral Piett"/>
+    <card blueprintId="10_33" horizontal="false" title="Captain Gilad Pellaeon"/>
+    <card blueprintId="4_95o" horizontal="false" title="Commander Brandei"/>
+    <card blueprintId="1_168o" horizontal="false" title="Darth Vader"/>
+    <card blueprintId="1_173o" horizontal="false" title="DS-61-2"/>
+    <card blueprintId="1_174o" horizontal="false" title="DS-61-3"/>
+    <card blueprintId="2_88o" horizontal="false" title="DS-61-4"/>
+    <card blueprintId="9_99" horizontal="false" title="Baron Soontir Fel"/>
+    <card blueprintId="9_116" horizontal="false" title="Major Turr Phennir"/>
+    <card blueprintId="9_107" horizontal="false" title="DS-181-3"/>
+    <card blueprintId="9_108" horizontal="false" title="DS-181-4"/>
+    <card blueprintId="6_95" horizontal="false" title="Bane Malar"/>
+    <card blueprintId="110_9" horizontal="false" title="Jodo Kast"/>
+    <card blueprintId="4_101o" horizontal="false" title="IG-88"/>
+    <card blueprintId="1102_30" horizontal="false" title="Djas Puhr"/>
+    <card blueprintId="9_129" horizontal="false" title="Mobilization Points"/>
+    <card blueprintId="8_126" horizontal="false" title="Imperial Arrest Order"/>
+    <card blueprintId="9_121" horizontal="false" title="Combat Response"/>
+    <card blueprintId="1101_9" horizontal="false" title="Blaster Rack"/>
+    <card blueprintId="1104_39o" horizontal="false" title="Imperial Domination"/>
+    <card blueprintId="5_120o" horizontal="false" title="Imperial Decree"/>
+    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
+    <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
+    <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
+    <card blueprintId="10_47" horizontal="false" title="Sniper &amp; Dark Strike"/>
+    <card blueprintId="10_47" horizontal="false" title="Sniper &amp; Dark Strike"/>
+    <card blueprintId="5_139o" horizontal="false" title="End This Destructive Conflict"/>
+    <card blueprintId="5_139o" horizontal="false" title="End This Destructive Conflict"/>
+    <card blueprintId="7_268" horizontal="false" title="Watch Your Back!"/>
+    <card blueprintId="7_268" horizontal="false" title="Watch Your Back!"/>
+    <card blueprintId="12_158" horizontal="false" title="Short Range Fighters &amp; Watch Your Back!"/>
+    <card blueprintId="7_246" horizontal="false" title="All Power To Weapons"/>
+    <card blueprintId="7_246" horizontal="false" title="All Power To Weapons"/>
+    <card blueprintId="1_241" horizontal="false" title="Dark Maneuvers"/>
+    <card blueprintId="10_35" horizontal="false" title="Dark Maneuvers &amp; Tallon Roll"/>
+    <card blueprintId="7_283" horizontal="false" title="Fondor"/>
+    <card blueprintId="9_148" horizontal="false" title="Gall"/>
+    <card blueprintId="9_150" horizontal="false" title="Sullust"/>
+    <card blueprintId="8_166" horizontal="true" title="Endor: Landing Platform (Docking Bay)"/>
+    <card blueprintId="9_145" horizontal="true" title="Death Star II: Docking Bay"/>
+    <card blueprintId="1_297" horizontal="true" title="Yavin 4: Docking Bay"/>
+    <card blueprintId="9_157" horizontal="false" title="Flagship Executor"/>
+    <card blueprintId="9_154" horizontal="false" title="Chimaera"/>
+    <card blueprintId="1_301" horizontal="false" title="Devastator"/>
+    <card blueprintId="9_162" horizontal="false" title="Saber 1"/>
+    <card blueprintId="9_163" horizontal="false" title="Saber 2"/>
+    <card blueprintId="9_164" horizontal="false" title="Saber 3"/>
+    <card blueprintId="9_165o" horizontal="false" title="Saber 4"/>
+    <card blueprintId="1_306" horizontal="false" title="Vader's Custom TIE"/>
+    <card blueprintId="1101_8" horizontal="false" title="Black 2"/>
+    <card blueprintId="1_300" horizontal="false" title="Black 3"/>
+    <card blueprintId="2_151o" horizontal="false" title="Black 4"/>
+    <card blueprintId="1_312o" horizontal="false" title="Blaster Rifle"/>
+    <card blueprintId="1_311o" horizontal="false" title="Assault Rifle"/>
+    <card blueprintId="1_324o" horizontal="false" title="Vader's Lightsaber"/>
+    <card blueprintId="4_178o" horizontal="false" title="IG-88's Pulse Cannon"/>
+    <card blueprintId="110_11" horizontal="false" title="Mara Jade's Lightsaber"/>
+</deck>

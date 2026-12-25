@@ -22,7 +22,7 @@
     <card blueprintId="13_60o" horizontal="false" title="Colo Claw Fish"/>
     <card blueprintId="11_68" horizontal="false" title="A Million Voices Crying Out"/>
     <card blueprintId="12_144" horizontal="false" title="You Cannot Hide Forever &amp; Mobilization Points"/>
-    <card blueprintId="1102_32o" horizontal="false" title="Fear Will Keep Them In Line"/>
+    <card blueprintId="1102_32o1" horizontal="false" title="Fear Will Keep Them In Line"/>
     <card blueprintId="7_232" horizontal="false" title="Kuat Drive Yards"/>
     <card blueprintId="13_91" horizontal="false" title="They Must Never Again Leave This City"/>
     <card blueprintId="2_130" horizontal="false" title="Commence Primary Ignition"/>

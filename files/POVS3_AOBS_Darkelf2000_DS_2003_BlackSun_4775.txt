@@ -23,12 +23,12 @@
     <card blueprintId="11_51" horizontal="false" title="Aurra Sing"/>
     <card blueprintId="110_9" horizontal="false" title="Jodo Kast"/>
     <card blueprintId="6_95" horizontal="false" title="Bane Malar"/>
-    <card blueprintId="1103_32" horizontal="false" title="Greedo"/>
+    <card blueprintId="1103_32o" horizontal="false" title="Greedo"/>
     <card blueprintId="1_176" horizontal="false" title="Feltipern Trevagg"/>
     <card blueprintId="1105_40o" horizontal="false" title="IG-88"/>
     <card blueprintId="12_115" horizontal="false" title="P-60"/>
     <card blueprintId="12_114" horizontal="false" title="P-59"/>
-    <card blueprintId="1103_38" horizontal="false" title="Ket Maliss"/>
+    <card blueprintId="1103_38o" horizontal="false" title="Ket Maliss"/>
     <card blueprintId="1105_43" horizontal="false" title="Location, Location, Location"/>
     <card blueprintId="7_229" horizontal="false" title="First Strike"/>
     <card blueprintId="13_69" horizontal="false" title="Fear Is My Ally"/>

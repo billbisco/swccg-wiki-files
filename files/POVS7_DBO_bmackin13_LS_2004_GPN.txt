@@ -62,9 +62,9 @@
     <card blueprintId="7_150" horizontal="false" title="X-wing Assault Squadron"/>
     <card blueprintId="7_150" horizontal="false" title="X-wing Assault Squadron"/>
     <card blueprintId="7_150" horizontal="false" title="X-wing Assault Squadron"/>
-    <card blueprintId="3_71o" horizontal="false" title="Anakin's Lightsaber"/>
+    <card blueprintId="3_71" horizontal="false" title="Anakin's Lightsaber"/>
     <card blueprintId="1101_4o" horizontal="false" title="Han's Heavy Blaster Pistol"/>
     <card blueprintId="9_90" horizontal="false" title="Luke's Lightsaber"/>
-    <card blueprintId="1_157o" horizontal="false" title="Obi-Wan's Lightsaber"/>
+    <card blueprintId="1_157" horizontal="false" title="Obi-Wan's Lightsaber"/>
     <card blueprintId="11_49" horizontal="false" title="Qui-Gon Jinn's Lightsaber"/>
 </deck>

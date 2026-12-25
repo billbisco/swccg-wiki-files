@@ -32,7 +32,7 @@
     <card blueprintId="11_68" horizontal="false" title="A Million Voices Crying Out"/>
     <card blueprintId="1103_29" horizontal="false" title="Come With Me"/>
     <card blueprintId="7_218" horizontal="false" title="A Bright Center To The Universe"/>
-    <card blueprintId="1102_32o" horizontal="false" title="Fear Will Keep Them In Line"/>
+    <card blueprintId="1102_32o1" horizontal="false" title="Fear Will Keep Them In Line"/>
     <card blueprintId="9_132" horizontal="false" title="Something Special Planned For Them"/>
     <card blueprintId="1105_38o" horizontal="false" title="Flagship"/>
     <card blueprintId="2_130" horizontal="false" title="Commence Primary Ignition"/>

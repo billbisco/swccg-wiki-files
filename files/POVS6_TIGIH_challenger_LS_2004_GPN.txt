@@ -1,16 +1,11 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Bionic Hand (V) (Virtual Set 6: City In The Clouds) (Original) played: GEMP has no card with its text; 1106_4 (Bionic Hand) stands in -->
+    <!-- Visored Vision (V) (Virtual Set 5: A Dark Time) (Original) played: GEMP has no card with its text; 1105_23 (Visored Vision) stands in -->
+    <!-- Keep Your Eyes Open (V) (Virtual Set 6: City In The Clouds) (Original) played: GEMP has no card with its text; 1106_13 (Keep Your Eyes Open) stands in -->
+    <!-- Escape Pod (V) (Virtual Set 2: Our Most Desperate Hour) (Original) played: GEMP has no card with its text; 1102_6 (Escape Pod) stands in -->
     <card blueprintId="9_61" horizontal="false" title="There Is Good In Him"/>
-    <card blueprintId="8_71" horizontal="true" title="Endor: Chief Chirpa's Hut"/>
-    <card blueprintId="9_34" horizontal="false" title="I Feel The Conflict"/>
     <card blueprintId="9_24" horizontal="false" title="Luke Skywalker, Jedi Knight"/>
-    <card blueprintId="9_90" horizontal="false" title="Luke's Lightsaber"/>
-    <card blueprintId="8_76" horizontal="true" title="Endor: Landing Platform (Docking Bay)"/>
-    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
-    <card blueprintId="12_44" horizontal="false" title="Insurrection &amp; Aim High"/>
-    <card blueprintId="7_60" horizontal="false" title="Draw Their Fire"/>
-    <card blueprintId="13_11" horizontal="false" title="Colo Claw Fish"/>
-    <card blueprintId="13_5" horizontal="false" title="An Unusual Amount Of Fear"/>
     <card blueprintId="14_27" horizontal="false" title="Qui-Gon Jinn With Lightsaber"/>
     <card blueprintId="14_27" horizontal="false" title="Qui-Gon Jinn With Lightsaber"/>
     <card blueprintId="108_4" horizontal="false" title="Obi-Wan With Lightsaber"/>
@@ -19,16 +14,34 @@
     <card blueprintId="13_27" horizontal="false" title="Lando Calrissian, Scoundrel"/>
     <card blueprintId="13_9" horizontal="false" title="Chewie, Enraged"/>
     <card blueprintId="13_9" horizontal="false" title="Chewie, Enraged"/>
+    <card blueprintId="1106_17o" horizontal="false" title="Princess Leia"/>
+    <card blueprintId="1106_17o" horizontal="false" title="Princess Leia"/>
     <card blueprintId="108_1" horizontal="false" title="Han With Heavy Blaster Pistol"/>
     <card blueprintId="108_1" horizontal="false" title="Han With Heavy Blaster Pistol"/>
     <card blueprintId="11_13" horizontal="false" title="Threepio With His Parts Showing"/>
     <card blueprintId="10_5" horizontal="false" title="Corran Horn"/>
+    <card blueprintId="1106_4" horizontal="false" title="Bionic Hand"/>
+    <card blueprintId="1106_4" horizontal="false" title="Bionic Hand"/>
+    <card blueprintId="9_34" horizontal="false" title="I Feel The Conflict"/>
+    <card blueprintId="12_44" horizontal="false" title="Insurrection &amp; Aim High"/>
+    <card blueprintId="7_60" horizontal="false" title="Draw Their Fire"/>
+    <card blueprintId="13_11o" horizontal="false" title="Colo Claw Fish"/>
+    <card blueprintId="13_5" horizontal="false" title="An Unusual Amount Of Fear"/>
+    <card blueprintId="1103_9o" horizontal="false" title="For Luck"/>
+    <card blueprintId="1105_6o" horizontal="false" title="Flash Of Insight"/>
+    <card blueprintId="1_54o" horizontal="false" title="Lightsaber Proficiency"/>
+    <card blueprintId="7_62" horizontal="false" title="Goo Nee Tay"/>
+    <card blueprintId="9_33" horizontal="false" title="Honor Of The Jedi"/>
+    <card blueprintId="1106_11o" horizontal="false" title="Imperial Atrocity"/>
+    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
     <card blueprintId="10_23" horizontal="false" title="Sorry About The Mess &amp; Blaster Proficiency"/>
     <card blueprintId="5_38" horizontal="false" title="Clash Of Sabers"/>
     <card blueprintId="6_77" horizontal="false" title="The Signal"/>
     <card blueprintId="6_77" horizontal="false" title="The Signal"/>
     <card blueprintId="12_66" horizontal="false" title="Rebel Artillery"/>
     <card blueprintId="12_66" horizontal="false" title="Rebel Artillery"/>
+    <card blueprintId="1105_23" horizontal="false" title="Visored Vision"/>
+    <card blueprintId="1106_13" horizontal="false" title="Keep Your Eyes Open"/>
     <card blueprintId="12_58" horizontal="false" title="Free Ride &amp; Endor Celebration"/>
     <card blueprintId="1_90" horizontal="false" title="It Could Be Worse"/>
     <card blueprintId="1_120" horizontal="false" title="We're Doomed"/>
@@ -41,13 +54,14 @@
     <card blueprintId="6_66" horizontal="false" title="Fallen Portal"/>
     <card blueprintId="6_66" horizontal="false" title="Fallen Portal"/>
     <card blueprintId="8_64" horizontal="false" title="Were You Looking For Me?"/>
+    <card blueprintId="1102_6" horizontal="false" title="Escape Pod"/>
     <card blueprintId="2_49" horizontal="false" title="Grimtaash"/>
     <card blueprintId="8_57" horizontal="false" title="Lost In The Wilderness"/>
-    <card blueprintId="1_54" horizontal="false" title="Lightsaber Proficiency"/>
-    <card blueprintId="7_62" horizontal="false" title="Goo Nee Tay"/>
-    <card blueprintId="9_33" horizontal="false" title="Honor Of The Jedi"/>
+    <card blueprintId="8_71" horizontal="true" title="Endor: Chief Chirpa's Hut"/>
+    <card blueprintId="8_76" horizontal="true" title="Endor: Landing Platform (Docking Bay)"/>
     <card blueprintId="14_49" horizontal="true" title="Naboo: Boss Nass' Chambers"/>
     <card blueprintId="12_76" horizontal="true" title="Coruscant: Jedi Council Chamber"/>
     <card blueprintId="8_69" horizontal="true" title="Endor: Back Door"/>
     <card blueprintId="9_57" horizontal="true" title="Home One: Docking Bay"/>
+    <card blueprintId="9_90" horizontal="false" title="Luke's Lightsaber"/>
 </deck>

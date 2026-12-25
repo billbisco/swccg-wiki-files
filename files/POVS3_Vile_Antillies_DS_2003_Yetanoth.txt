@@ -15,7 +15,7 @@
     <card blueprintId="12_115" horizontal="false" title="P-60"/>
     <card blueprintId="6_95" horizontal="false" title="Bane Malar"/>
     <card blueprintId="6_102" horizontal="false" title="EV-9D9"/>
-    <card blueprintId="1103_32" horizontal="false" title="Greedo"/>
+    <card blueprintId="1103_32o" horizontal="false" title="Greedo"/>
     <card blueprintId="6_97o" horizontal="false" title="Beedo"/>
     <card blueprintId="1103_45" horizontal="false" title="Rodian"/>
     <card blueprintId="1103_45" horizontal="false" title="Rodian"/>
@@ -27,7 +27,7 @@
     <card blueprintId="110_10" horizontal="false" title="Mara Jade, The Emperor's Hand"/>
     <card blueprintId="7_214" horizontal="false" title="Sarlacc"/>
     <card blueprintId="5_109" horizontal="false" title="Mandalorian Armor"/>
-    <card blueprintId="1103_38" horizontal="false" title="Ket Maliss"/>
+    <card blueprintId="1103_38o" horizontal="false" title="Ket Maliss"/>
     <card blueprintId="112_17" horizontal="false" title="Power Of The Hutt"/>
     <card blueprintId="6_141o" horizontal="false" title="All Wrapped Up"/>
     <card blueprintId="5_126" horizontal="false" title="Vader's Cape"/>

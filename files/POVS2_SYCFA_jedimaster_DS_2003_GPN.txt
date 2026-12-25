@@ -20,8 +20,8 @@
     <card blueprintId="11_68" horizontal="false" title="A Million Voices Crying Out"/>
     <card blueprintId="9_129" horizontal="false" title="Mobilization Points"/>
     <card blueprintId="13_69" horizontal="false" title="Fear Is My Ally"/>
-    <card blueprintId="1102_32o" horizontal="false" title="Fear Will Keep Them In Line"/>
-    <card blueprintId="1102_32o" horizontal="false" title="Fear Will Keep Them In Line"/>
+    <card blueprintId="1102_32o1" horizontal="false" title="Fear Will Keep Them In Line"/>
+    <card blueprintId="1102_32o1" horizontal="false" title="Fear Will Keep Them In Line"/>
     <card blueprintId="2_116" horizontal="false" title="Astromech Shortage"/>
     <card blueprintId="3_100" horizontal="false" title="Death Squadron"/>
     <card blueprintId="7_219" horizontal="false" title="A Day Long Remembered"/>

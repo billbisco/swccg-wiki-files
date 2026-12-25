@@ -1,15 +1,13 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="10_26" horizontal="false" title="Watch Your Step"/>
-    <card blueprintId="1_129" horizontal="true" title="Tatooine: Docking Bay 94"/>
-    <card blueprintId="1_128" horizontal="true" title="Tatooine: Cantina"/>
-    <card blueprintId="1_127" horizontal="false" title="Tatooine"/>
-    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
-    <card blueprintId="12_44" horizontal="false" title="Insurrection &amp; Aim High"/>
-    <card blueprintId="9_39" horizontal="false" title="Squadron Assignments"/>
-    <card blueprintId="12_86" horizontal="true" title="Tatooine: Mos Espa Docking Bay"/>
-    <card blueprintId="7_126" horizontal="true" title="Spaceport Docking Bay"/>
+    <!-- Chewbacca (V) (Virtual Set 3: Revolution) (Original) played: GEMP has no card with its text; 1103_4 (Chewbacca) stands in -->
+    <!-- Lobot (V) (Virtual Set 6: City In The Clouds) (Revised 2004) played: GEMP has no card with its text; 1106_15 (Lobot) stands in -->
+    <!-- Wokling (V) (Virtual Set 3: Revolution) (Original) played: GEMP has no card with its text; 1103_25 (Wokling) stands in -->
+    <!-- Millennium Falcon played: GEMP has no card with its text; 1_143 (Millennium Falcon) stands in -->
+    <card blueprintId="10_26o" horizontal="false" title="Watch Your Step"/>
+    <card blueprintId="9_4" horizontal="false" title="I'll Take The Leader"/>
     <card blueprintId="5_1" horizontal="false" title="Captain Han Solo"/>
+    <card blueprintId="1103_4" horizontal="false" title="Chewbacca"/>
     <card blueprintId="2_23" horizontal="false" title="Wedge Antilles"/>
     <card blueprintId="10_24" horizontal="false" title="Talon Karrde"/>
     <card blueprintId="10_24" horizontal="false" title="Talon Karrde"/>
@@ -22,8 +20,36 @@
     <card blueprintId="112_5" horizontal="false" title="Palace Raider"/>
     <card blueprintId="112_5" horizontal="false" title="Palace Raider"/>
     <card blueprintId="14_3" horizontal="false" title="Artoo, Brave Little Droid"/>
+    <card blueprintId="1104_3o" horizontal="false" title="Commander Luke Skywalker"/>
+    <card blueprintId="1104_3o" horizontal="false" title="Commander Luke Skywalker"/>
+    <card blueprintId="1106_15" horizontal="false" title="Lobot"/>
     <card blueprintId="112_3" horizontal="false" title="Lando With Vibro-Ax"/>
     <card blueprintId="12_20" horizontal="false" title="Phylo Gandish"/>
+    <card blueprintId="12_44" horizontal="false" title="Insurrection &amp; Aim High"/>
+    <card blueprintId="1103_25" horizontal="false" title="Wokling"/>
+    <card blueprintId="9_39" horizontal="false" title="Squadron Assignments"/>
+    <card blueprintId="7_77" horizontal="false" title="Tatooine Celebration"/>
+    <card blueprintId="111_3" horizontal="false" title="Echo Base Garrison"/>
+    <card blueprintId="3_32o" horizontal="false" title="Bacta Tank"/>
+    <card blueprintId="1106_11o" horizontal="false" title="Imperial Atrocity"/>
+    <card blueprintId="9_33" horizontal="false" title="Honor Of The Jedi"/>
+    <card blueprintId="1106_6o" horizontal="false" title="Civil Disorder"/>
+    <card blueprintId="9_40" horizontal="false" title="Staging Areas"/>
+    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
+    <card blueprintId="10_13" horizontal="false" title="Nar Shaddaa Wind Chimes &amp; Out Of Somewhere"/>
+    <card blueprintId="10_13" horizontal="false" title="Nar Shaddaa Wind Chimes &amp; Out Of Somewhere"/>
+    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
+    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
+    <card blueprintId="12_66" horizontal="false" title="Rebel Artillery"/>
+    <card blueprintId="12_66" horizontal="false" title="Rebel Artillery"/>
+    <card blueprintId="7_107" horizontal="false" title="T-47 Battle Formation"/>
+    <card blueprintId="6_70" horizontal="false" title="Life Debt"/>
+    <card blueprintId="10_8o" horizontal="false" title="Houjix &amp; Out Of Nowhere"/>
+    <card blueprintId="1_129" horizontal="true" title="Tatooine: Docking Bay 94"/>
+    <card blueprintId="1_128" horizontal="true" title="Tatooine: Cantina"/>
+    <card blueprintId="12_84" horizontal="false" title="Tatooine"/>
+    <card blueprintId="12_86" horizontal="true" title="Tatooine: Mos Espa Docking Bay"/>
+    <card blueprintId="7_126" horizontal="true" title="Spaceport Docking Bay"/>
     <card blueprintId="1_143" horizontal="false" title="Millennium Falcon"/>
     <card blueprintId="10_17" horizontal="false" title="Outrider"/>
     <card blueprintId="2_72" horizontal="false" title="Red 6"/>
@@ -35,20 +61,7 @@
     <card blueprintId="7_154" horizontal="false" title="Rogue 4"/>
     <card blueprintId="7_153" horizontal="false" title="Patrol Craft"/>
     <card blueprintId="7_153" horizontal="false" title="Patrol Craft"/>
+    <card blueprintId="1104_5" horizontal="false" title="Dual Laser Cannon"/>
+    <card blueprintId="1104_5" horizontal="false" title="Dual Laser Cannon"/>
     <card blueprintId="7_162" horizontal="false" title="X-wing Laser Cannon"/>
-    <card blueprintId="9_4" horizontal="false" title="I'll Take The Leader"/>
-    <card blueprintId="10_13" horizontal="false" title="Nar Shaddaa Wind Chimes &amp; Out Of Somewhere"/>
-    <card blueprintId="10_13" horizontal="false" title="Nar Shaddaa Wind Chimes &amp; Out Of Somewhere"/>
-    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
-    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
-    <card blueprintId="12_66" horizontal="false" title="Rebel Artillery"/>
-    <card blueprintId="12_66" horizontal="false" title="Rebel Artillery"/>
-    <card blueprintId="7_107" horizontal="false" title="T-47 Battle Formation"/>
-    <card blueprintId="6_70" horizontal="false" title="Life Debt"/>
-    <card blueprintId="10_8" horizontal="false" title="Houjix &amp; Out Of Nowhere"/>
-    <card blueprintId="7_77" horizontal="false" title="Tatooine Celebration"/>
-    <card blueprintId="111_3" horizontal="false" title="Echo Base Garrison"/>
-    <card blueprintId="3_32" horizontal="false" title="Bacta Tank"/>
-    <card blueprintId="9_33" horizontal="false" title="Honor Of The Jedi"/>
-    <card blueprintId="9_40" horizontal="false" title="Staging Areas"/>
 </deck>
