@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- U-3PO (Yoo-Threepio) played: GEMP has no card with its text; 2_107 (U-3PO (Yoo-Threepio)) stands in -->
+    <!-- Space Slug (Dark) played: GEMP has no card with its text; 4_112 (Space Slug) stands in -->
+    <!-- Ghhhk played: GEMP has no card with its text; 2_132 (Ghhhk) stands in -->
+    <!-- Evader played: GEMP has no card with its text; 2_131 (Evader) stands in -->
+    <!-- Black 2 played: GEMP has no card with its text; 1_299 (Black 2) stands in -->
+    <!-- Black 3 played: GEMP has no card with its text; 1_300 (Black 3) stands in -->
+    <card blueprintId="4_106o" horizontal="false" title="Warrant Officer M'Kae"/>
+    <card blueprintId="3_85o" horizontal="false" title="Captain Piett"/>
+    <card blueprintId="4_102o" horizontal="false" title="Imperial Helmsman"/>
+    <card blueprintId="1_190o" horizontal="false" title="Ponda Baba"/>
+    <card blueprintId="1_172o" horizontal="false" title="Dr. Evazan"/>
+    <card blueprintId="2_85o" horizontal="false" title="Danz Borin"/>
+    <card blueprintId="2_98o" horizontal="false" title="Officer Evax"/>
+    <card blueprintId="2_107" horizontal="false" title="U-3PO (Yoo-Threepio)"/>
+    <card blueprintId="2_103o" horizontal="false" title="Reserve Pilot"/>
+    <card blueprintId="2_103o" horizontal="false" title="Reserve Pilot"/>
+    <card blueprintId="2_103o" horizontal="false" title="Reserve Pilot"/>
+    <card blueprintId="1_192" horizontal="false" title="R1-G4 (Arone-Geefour)"/>
+    <card blueprintId="1_192" horizontal="false" title="R1-G4 (Arone-Geefour)"/>
+    <card blueprintId="4_112" horizontal="false" title="Space Slug"/>
+    <card blueprintId="4_112" horizontal="false" title="Space Slug"/>
+    <card blueprintId="1_208o" horizontal="false" title="A Disturbance In The Force"/>
+    <card blueprintId="1_208o" horizontal="false" title="A Disturbance In The Force"/>
+    <card blueprintId="4_120" horizontal="false" title="Failure At The Cave"/>
+    <card blueprintId="4_134" horizontal="false" title="There Is No Try"/>
+    <card blueprintId="1_228" horizontal="false" title="Reactor Terminal"/>
+    <card blueprintId="4_114" horizontal="false" title="3,720 To 1"/>
+    <card blueprintId="4_114" horizontal="false" title="3,720 To 1"/>
+    <card blueprintId="1_225" horizontal="false" title="Molator"/>
+    <card blueprintId="3_131" horizontal="false" title="Our First Catch Of The Day"/>
+    <card blueprintId="2_132" horizontal="false" title="Ghhhk"/>
+    <card blueprintId="2_132" horizontal="false" title="Ghhhk"/>
+    <card blueprintId="2_131" horizontal="false" title="Evader"/>
+    <card blueprintId="4_139" horizontal="false" title="Control"/>
+    <card blueprintId="4_139" horizontal="false" title="Control"/>
+    <card blueprintId="4_139" horizontal="false" title="Control"/>
+    <card blueprintId="4_139" horizontal="false" title="Control"/>
+    <card blueprintId="4_150" horizontal="false" title="Those Rebels Won't Escape Us"/>
+    <card blueprintId="2_135o" horizontal="false" title="Monnok"/>
+    <card blueprintId="2_135o" horizontal="false" title="Monnok"/>
+    <card blueprintId="2_145" horizontal="true" title="Imperial Holotable"/>
+    <card blueprintId="4_158" horizontal="true" title="Dagobah: Cave"/>
+    <card blueprintId="1_287" horizontal="true" title="Death Star: War Room"/>
+    <card blueprintId="3_148" horizontal="true" title="Hoth: Ice Plains (5th Marker)"/>
+    <card blueprintId="1_296" horizontal="false" title="Yavin 4"/>
+    <card blueprintId="2_147" horizontal="false" title="Kiffex"/>
+    <card blueprintId="3_143" horizontal="false" title="Hoth"/>
+    <card blueprintId="4_154" horizontal="false" title="Anoat"/>
+    <card blueprintId="4_156" horizontal="false" title="Big One"/>
+    <card blueprintId="4_156" horizontal="false" title="Big One"/>
+    <card blueprintId="4_167" horizontal="false" title="Executor"/>
+    <card blueprintId="2_152o" horizontal="false" title="Conquest"/>
+    <card blueprintId="4_166" horizontal="false" title="Avenger"/>
+    <card blueprintId="1_302" horizontal="false" title="Imperial-Class Star Destroyer"/>
+    <card blueprintId="1_302" horizontal="false" title="Imperial-Class Star Destroyer"/>
+    <card blueprintId="1_304" horizontal="false" title="TIE Fighter"/>
+    <card blueprintId="1_304" horizontal="false" title="TIE Fighter"/>
+    <card blueprintId="1_304" horizontal="false" title="TIE Fighter"/>
+    <card blueprintId="1_304" horizontal="false" title="TIE Fighter"/>
+    <card blueprintId="1_304" horizontal="false" title="TIE Fighter"/>
+    <card blueprintId="4_171o" horizontal="false" title="Punishing One"/>
+    <card blueprintId="1_299" horizontal="false" title="Black 2"/>
+    <card blueprintId="1_300" horizontal="false" title="Black 3"/>
+    <card blueprintId="2_151o" horizontal="false" title="Black 4"/>
+</deck>
