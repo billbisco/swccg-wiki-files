@@ -1,0 +1,33 @@
+{
+ "checked": "Each File version was read from its public swccg.com URL (the new version after its upload, the replaced one before it); the SHA-1 MediaWiki records matches the bytes; SHA-256 recorded. role: replaced = the version an upload on this ticket replaced; new = the version uploaded.",
+ "checked_at": "2026-12-25T18:58:30.144518+00:00",
+ "files": [
+  {
+   "bytes": 4916,
+   "file": "Open WYS Westergard LS 2017 EGP.txt",
+   "mime": "application/xml",
+   "path": "preservation/issue-1788-20261225-imp4/3e861af59293805241cd31529790320e5cf0698d/Open_WYS_Westergard_LS_2017_EGP.txt",
+   "role": "replaced",
+   "sha1": "3e861af59293805241cd31529790320e5cf0698d",
+   "sha256": "273198cb56ec6fa14e5db4a189bdb4594509e84c4b5743970926be2a15961d9b",
+   "size": 4916,
+   "timestamp": "2026-12-25T15:23:54Z",
+   "title": "File:Open WYS Westergard LS 2017 EGP.txt",
+   "url": "https://swccg.com/wiki/images/archive/3/3b/20261225185824%21Open_WYS_Westergard_LS_2017_EGP.txt"
+  },
+  {
+   "bytes": 4916,
+   "file": "Open WYS Westergard LS 2017 EGP.txt",
+   "mime": "application/xml",
+   "path": "preservation/issue-1788-20261225-imp4/c167b18b8e790bea44dbf8db195e22b66d90472d/Open_WYS_Westergard_LS_2017_EGP.txt",
+   "role": "new",
+   "sha1": "c167b18b8e790bea44dbf8db195e22b66d90472d",
+   "sha256": "2827491e381111e04b622c47e6dbc3a02273f2c4a2cbb6c777d8eb64e566cbf9",
+   "size": 4916,
+   "timestamp": "2026-12-25T18:58:24Z",
+   "title": "File:Open WYS Westergard LS 2017 EGP.txt",
+   "url": "https://swccg.com/wiki/images/3/3b/Open_WYS_Westergard_LS_2017_EGP.txt"
+  }
+ ],
+ "ticket": "https://github.com/swccg-guild/work/issues/1788"
+}
