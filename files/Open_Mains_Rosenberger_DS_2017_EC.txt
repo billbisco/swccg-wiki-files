@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Vader's Custom TIE played: GEMP has no card with its text; 1_306 (Vader's Custom TIE) stands in -->
+    <!-- Blizzard 2 (PC Errata 2017 slip) played: GEMP has no card with its text; 3_155o (Blizzard 2) stands in -->
     <card blueprintId="2_97" horizontal="false" title="Mosep"/>
     <card blueprintId="6_104" horizontal="false" title="Gailid"/>
     <card blueprintId="11_51" horizontal="false" title="Aurra Sing"/>
@@ -51,7 +53,7 @@
     <card blueprintId="12_182" horizontal="false" title="Maul's Sith Infiltrator"/>
     <card blueprintId="110_12" horizontal="false" title="Zuckuss In Mist Hunter"/>
     <card blueprintId="109_8" horizontal="false" title="Boba Fett In Slave I"/>
-    <card blueprintId="3_155" horizontal="false" title="Blizzard 2"/>
+    <card blueprintId="3_155o" horizontal="false" title="Blizzard 2"/>
     <card blueprintId="3_156" horizontal="false" title="Blizzard Scout 1"/>
     <card blueprintId="13_75" horizontal="false" title="Maul's Double-Bladed Lightsaber"/>
     <card blueprintId="13_75" horizontal="false" title="Maul's Double-Bladed Lightsaber"/>

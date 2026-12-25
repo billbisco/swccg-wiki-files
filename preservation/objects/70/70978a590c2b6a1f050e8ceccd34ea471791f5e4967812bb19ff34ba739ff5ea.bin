@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- Black Sun Fleet played: GEMP has no card with its text; 10_32 (Black Sun Fleet) stands in -->
+    <!-- Darth Maul With Lightsaber played: GEMP has no card with its text; 14_77 (Darth Maul With Lightsaber) stands in -->
+    <!-- Mara Jade With Lightsaber played: GEMP has no card with its text; 200_86 (Mara Jade With Lightsaber) stands in -->
+    <!-- Emperor Palpatine played: GEMP has no card with its text; 9_109 (Emperor Palpatine) stands in -->
+    <!-- Boba Fett (V) played: GEMP has no card with its text; 206_9 (Boba Fett) stands in -->
+    <!-- Count Dooku played: GEMP has no card with its text; 200_76 (Count Dooku) stands in -->
+    <!-- Grand Moff Tarkin (V) played: GEMP has no card with its text; 200_82 (Grand Moff Tarkin) stands in -->
+    <!-- Dr. Evazan & •Ponda Baba played: GEMP has no card with its text; 10_37 (Dr. Evazan & Ponda Baba) stands in -->
+    <!-- P-59 played: GEMP has no card with its text; 12_114 (P-59) stands in -->
+    <!-- Baron Soontir Fel played: GEMP has no card with its text; 9_99 (Baron Soontir Fel) stands in -->
+    <!-- Darth Vader (V) played: GEMP has no card with its text; 200_78 (Darth Vader) stands in -->
+    <!-- Dengar With Blaster Carbine (V) played: GEMP has no card with its text; 200_79 (Dengar With Blaster Carbine) stands in -->
+    <!-- Agent Kallus played: GEMP has no card with its text; 203_22 (Agent Kallus) stands in -->
+    <!-- Security Precautions (V) played: GEMP has no card with its text; 207_26 (Security Precautions) stands in -->
+    <!-- Imperial Arrest Order & •Secret Plans played: GEMP has no card with its text; 12_135 (Imperial Arrest Order & Secret Plans) stands in -->
+    <!-- Combat Response (V) played: GEMP has no card with its text; 200_105 (Combat Response) stands in -->
+    <!-- Image Of The Dark Lord (V) played: GEMP has no card with its text; 200_107 (Image Of The Dark Lord) stands in -->
+    <!-- Something Special Planned For Them (V) played: GEMP has no card with its text; 200_112 (Something Special Planned For Them) stands in -->
+    <!-- The Phantom Menace played: GEMP has no card with its text; 12_139 (The Phantom Menace) stands in -->
+    <!-- Imperial Justice played: GEMP has no card with its text; 2_121 (Imperial Justice) stands in -->
+    <!-- Imperial Decree (V) played: GEMP has no card with its text; 200_108 (Imperial Decree) stands in -->
+    <!-- Knowledge And Defense (V) (PC Errata 2016 errata post) played: GEMP has no card with its text; 200_110 (Knowledge And Defense) stands in -->
+    <!-- Lateral Damage played: GEMP has no card with its text; 1_222 (Lateral Damage) stands in -->
+    <!-- Combat Readiness (V) played: GEMP has no card with its text; 200_117 (Combat Readiness) stands in -->
+    <!-- Point Man (V) played: GEMP has no card with its text; 205_20 (Point Man) stands in -->
+    <!-- Force Push (V) played: GEMP has no card with its text; 200_120 (Force Push) stands in -->
+    <!-- Force Field (V) played: GEMP has no card with its text; 200_119 (Force Field) stands in -->
+    <!-- A Dark Time For The Rebellion (V) played: GEMP has no card with its text; 201_33 (A Dark Time For The Rebellion) stands in -->
+    <!-- Dark Maneuvers played: GEMP has no card with its text; 1_241 (Dark Maneuvers) stands in -->
+    <!-- Neimoidian Advisor played: GEMP has no card with its text; 12_154 (Neimoidian Advisor) stands in -->
+    <!-- Masterful Move played: GEMP has no card with its text; 7_257 (Masterful Move) stands in -->
+    <!-- Ghhhk played: GEMP has no card with its text; 2_132 (Ghhhk) stands in -->
+    <!-- Force Lightning played: GEMP has no card with its text; 9_136 (Force Lightning) stands in -->
+    <!-- Short Range Fighters & •Watch Your Back! played: GEMP has no card with its text; 12_158 (Short Range Fighters & Watch Your Back!) stands in -->
+    <!-- Close Call (V) played: GEMP has no card with its text; 200_116 (Close Call) stands in -->
+    <!-- Imbalance & •Kintan Strider played: GEMP has no card with its text; 200_122 (Imbalance & Kintan Strider) stands in -->
+    <!-- Coruscant (Dark) (Special Edition) played: GEMP has no card with its text; 7_275 (Coruscant) stands in -->
+    <!-- Coruscant: Xizor's Palace played: GEMP has no card with its text; 203_32 (Coruscant: Xizor's Palace) stands in -->
+    <!-- Executor: Docking Bay played: GEMP has no card with its text; 7_282 (Executor: Docking Bay) stands in -->
+    <!-- Coruscant: Docking Bay played: GEMP has no card with its text; 7_276 (Coruscant: Docking Bay) stands in -->
+    <!-- Xizor's Palace: Uplink Station played: GEMP has no card with its text; 203_34 (Xizor's Palace: Uplink Station) stands in -->
+    <!-- Kashyyyk (Dark) played: GEMP has no card with its text; 2_146 (Kashyyyk) stands in -->
+    <!-- Saber 1 played: GEMP has no card with its text; 9_162 (Saber 1) stands in -->
+    <!-- Slave I, Symbol Of Fear played: GEMP has no card with its text; 201_40 (Slave I, Symbol Of Fear) stands in -->
+    <!-- Maul's Sith Infiltrator played: GEMP has no card with its text; 12_182 (Maul's Sith Infiltrator) stands in -->
+    <!-- Emperor's Personal Shuttle played: GEMP has no card with its text; 9_156 (Emperor's Personal Shuttle) stands in -->
+    <!-- Vader's Personal Shuttle (V) played: GEMP has no card with its text; 200_138 (Vader's Personal Shuttle) stands in -->
+    <!-- Blizzard 4 played: GEMP has no card with its text; 13_56 (Blizzard 4) stands in -->
+    <card blueprintId="10_32" horizontal="false" title="Black Sun Fleet"/>
+    <card blueprintId="10_32" horizontal="false" title="Black Sun Fleet"/>
+    <card blueprintId="14_77" horizontal="false" title="Darth Maul With Lightsaber"/>
+    <card blueprintId="14_77" horizontal="false" title="Darth Maul With Lightsaber"/>
+    <card blueprintId="14_77" horizontal="false" title="Darth Maul With Lightsaber"/>
+    <card blueprintId="200_86" horizontal="false" title="Mara Jade With Lightsaber"/>
+    <card blueprintId="9_109" horizontal="false" title="Emperor Palpatine"/>
+    <card blueprintId="9_109" horizontal="false" title="Emperor Palpatine"/>
+    <card blueprintId="9_109" horizontal="false" title="Emperor Palpatine"/>
+    <card blueprintId="206_9" horizontal="false" title="Boba Fett"/>
+    <card blueprintId="200_76" horizontal="false" title="Count Dooku"/>
+    <card blueprintId="200_82" horizontal="false" title="Grand Moff Tarkin"/>
+    <card blueprintId="10_37" horizontal="false" title="Dr. Evazan &amp; Ponda Baba"/>
+    <card blueprintId="10_37" horizontal="false" title="Dr. Evazan &amp; Ponda Baba"/>
+    <card blueprintId="12_114" horizontal="false" title="P-59"/>
+    <card blueprintId="9_99" horizontal="false" title="Baron Soontir Fel"/>
+    <card blueprintId="200_78" horizontal="false" title="Darth Vader"/>
+    <card blueprintId="200_79" horizontal="false" title="Dengar With Blaster Carbine"/>
+    <card blueprintId="203_22" horizontal="false" title="Agent Kallus"/>
+    <card blueprintId="207_26" horizontal="false" title="Security Precautions"/>
+    <card blueprintId="12_135" horizontal="false" title="Imperial Arrest Order &amp; Secret Plans"/>
+    <card blueprintId="200_105" horizontal="false" title="Combat Response"/>
+    <card blueprintId="200_107" horizontal="false" title="Image Of The Dark Lord"/>
+    <card blueprintId="200_112" horizontal="false" title="Something Special Planned For Them"/>
+    <card blueprintId="12_139" horizontal="false" title="The Phantom Menace"/>
+    <card blueprintId="2_121" horizontal="false" title="Imperial Justice"/>
+    <card blueprintId="200_108" horizontal="false" title="Imperial Decree"/>
+    <card blueprintId="200_110" horizontal="false" title="Knowledge And Defense"/>
+    <card blueprintId="1_222" horizontal="false" title="Lateral Damage"/>
+    <card blueprintId="200_117" horizontal="false" title="Combat Readiness"/>
+    <card blueprintId="205_20" horizontal="false" title="Point Man"/>
+    <card blueprintId="205_20" horizontal="false" title="Point Man"/>
+    <card blueprintId="200_120" horizontal="false" title="Force Push"/>
+    <card blueprintId="200_120" horizontal="false" title="Force Push"/>
+    <card blueprintId="200_119" horizontal="false" title="Force Field"/>
+    <card blueprintId="201_33" horizontal="false" title="A Dark Time For The Rebellion"/>
+    <card blueprintId="1_241" horizontal="false" title="Dark Maneuvers"/>
+    <card blueprintId="12_154" horizontal="false" title="Neimoidian Advisor"/>
+    <card blueprintId="7_257" horizontal="false" title="Masterful Move"/>
+    <card blueprintId="2_132" horizontal="false" title="Ghhhk"/>
+    <card blueprintId="9_136" horizontal="false" title="Force Lightning"/>
+    <card blueprintId="12_158" horizontal="false" title="Short Range Fighters &amp; Watch Your Back!"/>
+    <card blueprintId="12_158" horizontal="false" title="Short Range Fighters &amp; Watch Your Back!"/>
+    <card blueprintId="12_158" horizontal="false" title="Short Range Fighters &amp; Watch Your Back!"/>
+    <card blueprintId="12_158" horizontal="false" title="Short Range Fighters &amp; Watch Your Back!"/>
+    <card blueprintId="12_158" horizontal="false" title="Short Range Fighters &amp; Watch Your Back!"/>
+    <card blueprintId="200_116" horizontal="false" title="Close Call"/>
+    <card blueprintId="200_122" horizontal="false" title="Imbalance &amp; Kintan Strider"/>
+    <card blueprintId="7_275" horizontal="false" title="Coruscant"/>
+    <card blueprintId="203_32" horizontal="true" title="Coruscant: Xizor's Palace"/>
+    <card blueprintId="7_282" horizontal="true" title="Executor: Docking Bay"/>
+    <card blueprintId="7_276" horizontal="true" title="Coruscant: Docking Bay"/>
+    <card blueprintId="203_34" horizontal="true" title="Xizor's Palace: Uplink Station"/>
+    <card blueprintId="2_146" horizontal="false" title="Kashyyyk"/>
+    <card blueprintId="9_162" horizontal="false" title="Saber 1"/>
+    <card blueprintId="201_40" horizontal="false" title="Slave I, Symbol Of Fear"/>
+    <card blueprintId="12_182" horizontal="false" title="Maul's Sith Infiltrator"/>
+    <card blueprintId="9_156" horizontal="false" title="Emperor's Personal Shuttle"/>
+    <card blueprintId="200_138" horizontal="false" title="Vader's Personal Shuttle"/>
+    <card blueprintId="13_56" horizontal="false" title="Blizzard 4"/>
+</deck>
