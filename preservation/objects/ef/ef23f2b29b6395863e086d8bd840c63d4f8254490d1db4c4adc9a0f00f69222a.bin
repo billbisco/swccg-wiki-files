@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- Mace Windu (V) (Virtual Block 5) played: GEMP has no card with its text; 201_2 (Mace Windu) stands in -->
+    <!-- Padmé Naberrie (V) (Virtual Block 5) played: GEMP has no card with its text; 203_10 (Padme Naberrie) stands in -->
+    <!-- Princess Leia (V) (Virtual Block 2) played: GEMP has no card with its text; 201_5 (Princess Leia) stands in -->
+    <!-- Admiral Ackbar (V) (Virtual Block 3) played: GEMP has no card with its text; 203_1 (Admiral Ackbar) stands in -->
+    <!-- Obi-Wan With Lightsaber played: GEMP has no card with its text; 108_4 (Obi-Wan With Lightsaber) stands in -->
+    <!-- Corran Horn played: GEMP has no card with its text; 10_5 (Corran Horn) stands in -->
+    <!-- Qui-Gon Jinn With Lightsaber played: GEMP has no card with its text; 14_27 (Qui-Gon Jinn With Lightsaber) stands in -->
+    <!-- Threepio With His Parts Showing played: GEMP has no card with its text; 11_13 (Threepio With His Parts Showing) stands in -->
+    <!-- Wokling (V) (Virtual Block 4) played: GEMP has no card with its text; 200_47 (Wokling) stands in -->
+    <!-- Goo Nee Tay played: GEMP has no card with its text; 7_62 (Goo Nee Tay) stands in -->
+    <!-- Draw Their Fire played: GEMP has no card with its text; 7_60 (Draw Their Fire) stands in -->
+    <!-- Projection Of A Skywalker played: GEMP has no card with its text; 6_56 (Projection Of A Skywalker) stands in -->
+    <!-- Mantellian Savrip played: GEMP has no card with its text; 1_55 (Mantellian Savrip) stands in -->
+    <!-- Revolution played: GEMP has no card with its text; 1_62 (Revolution) stands in -->
+    <!-- Anger, Fear, Aggression (V) (Virtual Block 4) played: GEMP has no card with its text; 200_35 (Anger, Fear, Aggression) stands in -->
+    <!-- Let the Wookiee Win (V) (Virtual Block 6) played: GEMP has no card with its text; 215_16 (Let The Wookiee Win) stands in -->
+    <!-- Jedi Levitation (V) (Virtual Block 2) played: GEMP has no card with its text; 200_54 (Jedi Levitation) stands in -->
+    <!-- Rebel Leadership (V) (Virtual Block 3) played: GEMP has no card with its text; 203_17 (Rebel Leadership) stands in -->
+    <!-- We Wish To Board At Once played: GEMP has no card with its text; 12_72 (We Wish To Board At Once) stands in -->
+    <!-- Sense (Light) (Premiere) played: GEMP has no card with its text; 1_109 (Sense) stands in -->
+    <!-- A Jedi's Resilience played: GEMP has no card with its text; 11_29 (A Jedi's Resilience) stands in -->
+    <!-- Sorry About The Mess & •Blaster Proficiency played: GEMP has no card with its text; 10_23 (Sorry About The Mess & Blaster Proficiency) stands in -->
+    <!-- Speak With The Jedi Council played: GEMP has no card with its text; 12_69 (Speak With The Jedi Council) stands in -->
+    <!-- Were You Looking For Me? played: GEMP has no card with its text; 8_64 (Were You Looking For Me?) stands in -->
+    <!-- Wesa Gotta Grand Army played: GEMP has no card with its text; 14_46 (Wesa Gotta Grand Army) stands in -->
+    <!-- On The Edge played: GEMP has no card with its text; 1_101 (On The Edge) stands in -->
+    <!-- Alter (Light) (Premiere) played: GEMP has no card with its text; 1_71 (Alter) stands in -->
+    <!-- Yavin 4: Massassi Throne Room played: GEMP has no card with its text; 1_138 (Yavin 4: Massassi Throne Room) stands in -->
+    <!-- Home One: War Room played: GEMP has no card with its text; 9_58 (Home One: War Room) stands in -->
+    <!-- Naboo: Boss Nass' Chambers played: GEMP has no card with its text; 14_49 (Naboo: Boss Nass' Chambers) stands in -->
+    <!-- Tantive IV (V) (Virtual Block 1) played: GEMP has no card with its text; 201_19 (Tantive IV) stands in -->
+    <!-- Spiral played: GEMP has no card with its text; 7_149 (Spiral) stands in -->
+    <!-- Artoo-Detoo In Red 5 played: GEMP has no card with its text; 111_2 (Artoo-Detoo In Red 5) stands in -->
+    <!-- Home One played: GEMP has no card with its text; 9_74 (Home One) stands in -->
+    <!-- Jedi Lightsaber (V) (Virtual Block 5) played: GEMP has no card with its text; 211_33 (Jedi Lightsaber) stands in -->
+    <!-- Luke's Lightsaber played: GEMP has no card with its text; 9_90 (Luke's Lightsaber) stands in -->
+    <!-- Your Insight Serves You Well (V) (Reflections III) (Virtual Shields) played: GEMP has no card with its text; 200_32 (Your Insight Serves You Well) stands in -->
+    <!-- Don't Do That Again (Defensive Shield) played: GEMP has no card with its text; 13_16 (Don't Do That Again) stands in -->
+    <!-- A Tragedy Has Occurred (Reflections III) played: GEMP has no card with its text; 13_3 (A Tragedy Has Occurred) stands in -->
+    <!-- Simple Tricks And Nonsense (Virtual Shields) played: GEMP has no card with its text; 200_28 (Simple Tricks And Nonsense) stands in -->
+    <!-- Battle Plan (Reflections III) played: GEMP has no card with its text; 13_8 (Battle Plan) stands in -->
+    <!-- Ultimatum (Reflections III) played: GEMP has no card with its text; 13_44 (Ultimatum) stands in -->
+    <!-- Aim High (Reflections III) played: GEMP has no card with its text; 13_4 (Aim High) stands in -->
+    <!-- Do, Or Do Not (Reflections III) played: GEMP has no card with its text; 13_15 (Do, Or Do Not) stands in -->
+    <card blueprintId="201_2" horizontal="false" title="Mace Windu"/>
+    <card blueprintId="201_2" horizontal="false" title="Mace Windu"/>
+    <card blueprintId="203_10" horizontal="false" title="Padme Naberrie"/>
+    <card blueprintId="201_5" horizontal="false" title="Princess Leia"/>
+    <card blueprintId="203_1" horizontal="false" title="Admiral Ackbar"/>
+    <card blueprintId="108_4" horizontal="false" title="Obi-Wan With Lightsaber"/>
+    <card blueprintId="108_4" horizontal="false" title="Obi-Wan With Lightsaber"/>
+    <card blueprintId="10_5" horizontal="false" title="Corran Horn"/>
+    <card blueprintId="14_27" horizontal="false" title="Qui-Gon Jinn With Lightsaber"/>
+    <card blueprintId="14_27" horizontal="false" title="Qui-Gon Jinn With Lightsaber"/>
+    <card blueprintId="11_13" horizontal="false" title="Threepio With His Parts Showing"/>
+    <card blueprintId="200_47" horizontal="false" title="Wokling"/>
+    <card blueprintId="7_62" horizontal="false" title="Goo Nee Tay"/>
+    <card blueprintId="7_62" horizontal="false" title="Goo Nee Tay"/>
+    <card blueprintId="7_60" horizontal="false" title="Draw Their Fire"/>
+    <card blueprintId="6_56" horizontal="false" title="Projection Of A Skywalker"/>
+    <card blueprintId="1_55" horizontal="false" title="Mantellian Savrip"/>
+    <card blueprintId="1_55" horizontal="false" title="Mantellian Savrip"/>
+    <card blueprintId="1_62" horizontal="false" title="Revolution"/>
+    <card blueprintId="1_62" horizontal="false" title="Revolution"/>
+    <card blueprintId="1_62" horizontal="false" title="Revolution"/>
+    <card blueprintId="1_62" horizontal="false" title="Revolution"/>
+    <card blueprintId="200_35" horizontal="false" title="Anger, Fear, Aggression"/>
+    <card blueprintId="215_16" horizontal="false" title="Let The Wookiee Win"/>
+    <card blueprintId="200_54" horizontal="false" title="Jedi Levitation"/>
+    <card blueprintId="203_17" horizontal="false" title="Rebel Leadership"/>
+    <card blueprintId="203_17" horizontal="false" title="Rebel Leadership"/>
+    <card blueprintId="12_72" horizontal="false" title="We Wish To Board At Once"/>
+    <card blueprintId="1_109" horizontal="false" title="Sense"/>
+    <card blueprintId="1_109" horizontal="false" title="Sense"/>
+    <card blueprintId="1_109" horizontal="false" title="Sense"/>
+    <card blueprintId="11_29" horizontal="false" title="A Jedi's Resilience"/>
+    <card blueprintId="11_29" horizontal="false" title="A Jedi's Resilience"/>
+    <card blueprintId="11_29" horizontal="false" title="A Jedi's Resilience"/>
+    <card blueprintId="10_23" horizontal="false" title="Sorry About The Mess &amp; Blaster Proficiency"/>
+    <card blueprintId="10_23" horizontal="false" title="Sorry About The Mess &amp; Blaster Proficiency"/>
+    <card blueprintId="12_69" horizontal="false" title="Speak With The Jedi Council"/>
+    <card blueprintId="8_64" horizontal="false" title="Were You Looking For Me?"/>
+    <card blueprintId="14_46" horizontal="false" title="Wesa Gotta Grand Army"/>
+    <card blueprintId="14_46" horizontal="false" title="Wesa Gotta Grand Army"/>
+    <card blueprintId="1_101" horizontal="false" title="On The Edge"/>
+    <card blueprintId="1_71" horizontal="false" title="Alter"/>
+    <card blueprintId="1_138" horizontal="true" title="Yavin 4: Massassi Throne Room"/>
+    <card blueprintId="9_58" horizontal="true" title="Home One: War Room"/>
+    <card blueprintId="14_49" horizontal="true" title="Naboo: Boss Nass' Chambers"/>
+    <card blueprintId="201_19" horizontal="false" title="Tantive IV"/>
+    <card blueprintId="7_149" horizontal="false" title="Spiral"/>
+    <card blueprintId="111_2" horizontal="false" title="Artoo-Detoo In Red 5"/>
+    <card blueprintId="9_74" horizontal="false" title="Home One"/>
+    <card blueprintId="211_33" horizontal="false" title="Jedi Lightsaber"/>
+    <card blueprintId="9_90" horizontal="false" title="Luke's Lightsaber"/>
+    <cardOutsideDeck blueprintId="200_32" horizontal="false" title="Your Insight Serves You Well"/>
+    <cardOutsideDeck blueprintId="13_16" horizontal="false" title="Don't Do That Again"/>
+    <cardOutsideDeck blueprintId="13_3" horizontal="false" title="A Tragedy Has Occurred"/>
+    <cardOutsideDeck blueprintId="200_28" horizontal="false" title="Simple Tricks And Nonsense"/>
+    <cardOutsideDeck blueprintId="13_8" horizontal="false" title="Battle Plan"/>
+    <cardOutsideDeck blueprintId="13_44" horizontal="false" title="Ultimatum"/>
+    <cardOutsideDeck blueprintId="13_4" horizontal="false" title="Aim High"/>
+    <cardOutsideDeck blueprintId="13_15" horizontal="false" title="Do, Or Do Not"/>
+</deck>
