@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- Carbon Chamber Testing / My Favorite Decoration played: GEMP has no card with its text; 7_296 (Carbon Chamber Testing) stands in -->
+    <!-- 4-LOM With Concussion Rifle played: GEMP has no card with its text; 109_6 (4-LOM With Concussion Rifle) stands in -->
+    <!-- Arica (V) played: GEMP has no card with its text; 200_74 (Arica) stands in -->
+    <!-- Aurra Sing With Blaster Rifle played: GEMP has no card with its text; 212_3 (Aurra Sing With Blaster Rifle) stands in -->
+    <!-- Boba Fett (V) played: GEMP has no card with its text; 206_9 (Boba Fett) stands in -->
+    <!-- Cad Bane played: GEMP has no card with its text; 203_24 (Cad Bane) stands in -->
+    <!-- Daroe (V) played: GEMP has no card with its text; 202_9 (Daroe) stands in -->
+    <!-- Djas Puhr (V) played: GEMP has no card with its text; 201_24 (Djas Puhr) stands in -->
+    <!-- Dr. Chelli Lona Aphra played: GEMP has no card with its text; 209_35 (Dr. Chelli Lona Aphra) stands in -->
+    <!-- Gragra played: GEMP has no card with its text; 11_58 (Gragra) stands in -->
+    <!-- Greedo (V) played: GEMP has no card with its text; 204_42 (Greedo) stands in -->
+    <!-- Guri played: GEMP has no card with its text; 10_41 (Guri) stands in -->
+    <!-- Hondo Ohnaka played: GEMP has no card with its text; 205_13 (Hondo Ohnaka) stands in -->
+    <!-- IG-88 (V) played: GEMP has no card with its text; 200_83 (IG-88) stands in -->
+    <!-- Jabba's Prize (Reflections II) played: GEMP has no card with its text; 10_42 (Jabba's Prize) stands in -->
+    <!-- Jango Fett played: GEMP has no card with its text; 201_25 (Jango Fett) stands in -->
+    <!-- Lady Proxima played: GEMP has no card with its text; 211_3 (Lady Proxima) stands in -->
+    <!-- Mighty Jabba played: GEMP has no card with its text; 112_14 (Mighty Jabba) stands in -->
+    <!-- Mitth'raw'nuruodo played: GEMP has no card with its text; 211_1 (Mitth'raw'nuruodo) stands in -->
+    <!-- Ponda Baba (V) played: GEMP has no card with its text; 200_87 (Ponda Baba) stands in -->
+    <!-- Prince Xizor played: GEMP has no card with its text; 10_45 (Prince Xizor) stands in -->
+    <!-- Probot played: GEMP has no card with its text; 200_88 (Probot) stands in -->
+    <!-- Sidon Ithano played: GEMP has no card with its text; 207_24 (Sidon Ithano) stands in -->
+    <!-- U-3PO (Yoo-Threepio) played: GEMP has no card with its text; 2_107 (U-3PO (Yoo-Threepio)) stands in -->
+    <!-- Wooof (V) played: GEMP has no card with its text; 201_27 (Wooof) stands in -->
+    <!-- Zam Wesell played: GEMP has no card with its text; 204_46 (Zam Wesell) stands in -->
+    <!-- Carbonite Chamber Console (V) played: GEMP has no card with its text; 211_8 (Carbonite Chamber Console) stands in -->
+    <!-- Despair (V) played: GEMP has no card with its text; 201_28 (Despair) stands in -->
+    <!-- Hutt Influence played: GEMP has no card with its text; 112_11 (Hutt Influence) stands in -->
+    <!-- Imperial Decree (V) played: GEMP has no card with its text; 200_108 (Imperial Decree) stands in -->
+    <!-- Jabba's Haven played: GEMP has no card with its text; 201_31 (Jabba's Haven) stands in -->
+    <!-- Knowledge And Defense (V) (PC Errata 2016 errata post) played: GEMP has no card with its text; 200_110 (Knowledge And Defense) stands in -->
+    <!-- Scum And Villainy played: GEMP has no card with its text; 6_149 (Scum And Villainy) stands in -->
+    <!-- Wipe Them Out, All Of Them played: GEMP has no card with its text; 12_143 (Wipe Them Out, All Of Them) stands in -->
+    <!-- You'll Be Dead! played: GEMP has no card with its text; 200_114 (You'll Be Dead!) stands in -->
+    <!-- A Dark Time For The Rebellion (V) played: GEMP has no card with its text; 201_33 (A Dark Time For The Rebellion) stands in -->
+    <!-- Any Methods Necessary played: GEMP has no card with its text; 109_7 (Any Methods Necessary) stands in -->
+    <!-- Cold Feet (V) played: GEMP has no card with its text; 201_35 (Cold Feet) stands in -->
+    <!-- Force Push (V) played: GEMP has no card with its text; 200_120 (Force Push) stands in -->
+    <!-- Ghhhk & Those Rebels Won't Escape Us played: GEMP has no card with its text; 10_39 (Ghhhk & Those Rebels Won't Escape Us) stands in -->
+    <!-- He's All Yours, Bounty Hunter (V) played: GEMP has no card with its text; 211_13 (He's All Yours, Bounty Hunter) stands in -->
+    <!-- Imbalance & •Kintan Strider played: GEMP has no card with its text; 200_122 (Imbalance & Kintan Strider) stands in -->
+    <!-- Imperial Barrier played: GEMP has no card with its text; 1_249 (Imperial Barrier) stands in -->
+    <!-- Oo-ta Goo-ta, Solo? (V) played: GEMP has no card with its text; 210_41 (Oo-ta Goo-ta, Solo?) stands in -->
+    <!-- Projective Telepathy (PC Errata 2019 disc card) played: GEMP has no card with its text; 5_149 (Projective Telepathy) stands in -->
+    <!-- Stunning Leader played: GEMP has no card with its text; 2_140 (Stunning Leader) stands in -->
+    <!-- Surface Defense (V) played: GEMP has no card with its text; 200_125 (Surface Defense) stands in -->
+    <!-- Cloud City: Carbonite Chamber (Dark) played: GEMP has no card with its text; 5_166 (Cloud City: Carbonite Chamber) stands in -->
+    <!-- Cloud City: Security Tower (V) played: GEMP has no card with its text; 200_126 (Cloud City: Security Tower) stands in -->
+    <!-- Jabba's Palace: Audience Chamber (Dark) played: GEMP has no card with its text; 6_162 (Jabba's Palace: Audience Chamber) stands in -->
+    <!-- Jabba's Palace: Dungeon played: GEMP has no card with its text; 6_164 (Jabba's Palace: Dungeon) stands in -->
+    <!-- Nal Hutta played: GEMP has no card with its text; 6_168 (Nal Hutta) stands in -->
+    <!-- Dengar In Punishing One played: GEMP has no card with its text; 109_10 (Dengar In Punishing One) stands in -->
+    <!-- Elis In Hinthra played: GEMP has no card with its text; 200_134 (Elis In Hinthra) stands in -->
+    <!-- Jabba's Space Cruiser (V) played: GEMP has no card with its text; 210_34 (Jabba's Space Cruiser) stands in -->
+    <!-- Slave I, Symbol Of Fear played: GEMP has no card with its text; 201_40 (Slave I, Symbol Of Fear) stands in -->
+    <!-- Stinger played: GEMP has no card with its text; 10_49 (Stinger) stands in -->
+    <!-- Boba Fett's Blaster Rifle (V) played: GEMP has no card with its text; 205_22 (Boba Fett's Blaster Rifle) stands in -->
+    <card blueprintId="7_296" horizontal="false" title="Carbon Chamber Testing"/>
+    <card blueprintId="109_6" horizontal="false" title="4-LOM With Concussion Rifle"/>
+    <card blueprintId="200_74" horizontal="false" title="Arica"/>
+    <card blueprintId="212_3" horizontal="false" title="Aurra Sing With Blaster Rifle"/>
+    <card blueprintId="206_9" horizontal="false" title="Boba Fett"/>
+    <card blueprintId="203_24" horizontal="false" title="Cad Bane"/>
+    <card blueprintId="202_9" horizontal="false" title="Daroe"/>
+    <card blueprintId="201_24" horizontal="false" title="Djas Puhr"/>
+    <card blueprintId="209_35" horizontal="false" title="Dr. Chelli Lona Aphra"/>
+    <card blueprintId="11_58" horizontal="false" title="Gragra"/>
+    <card blueprintId="204_42" horizontal="false" title="Greedo"/>
+    <card blueprintId="10_41" horizontal="false" title="Guri"/>
+    <card blueprintId="205_13" horizontal="false" title="Hondo Ohnaka"/>
+    <card blueprintId="200_83" horizontal="false" title="IG-88"/>
+    <card blueprintId="10_42" horizontal="false" title="Jabba's Prize"/>
+    <card blueprintId="201_25" horizontal="false" title="Jango Fett"/>
+    <card blueprintId="211_3" horizontal="false" title="Lady Proxima"/>
+    <card blueprintId="112_14" horizontal="false" title="Mighty Jabba"/>
+    <card blueprintId="211_1" horizontal="false" title="Mitth'raw'nuruodo"/>
+    <card blueprintId="200_87" horizontal="false" title="Ponda Baba"/>
+    <card blueprintId="10_45" horizontal="false" title="Prince Xizor"/>
+    <card blueprintId="200_88" horizontal="false" title="Probot"/>
+    <card blueprintId="207_24" horizontal="false" title="Sidon Ithano"/>
+    <card blueprintId="2_107" horizontal="false" title="U-3PO (Yoo-Threepio)"/>
+    <card blueprintId="201_27" horizontal="false" title="Wooof"/>
+    <card blueprintId="204_46" horizontal="false" title="Zam Wesell"/>
+    <card blueprintId="211_8" horizontal="false" title="Carbonite Chamber Console"/>
+    <card blueprintId="201_28" horizontal="false" title="Despair"/>
+    <card blueprintId="112_11" horizontal="false" title="Hutt Influence"/>
+    <card blueprintId="200_108" horizontal="false" title="Imperial Decree"/>
+    <card blueprintId="201_31" horizontal="false" title="Jabba's Haven"/>
+    <card blueprintId="200_110" horizontal="false" title="Knowledge And Defense"/>
+    <card blueprintId="6_149" horizontal="false" title="Scum And Villainy"/>
+    <card blueprintId="6_149" horizontal="false" title="Scum And Villainy"/>
+    <card blueprintId="12_143" horizontal="false" title="Wipe Them Out, All Of Them"/>
+    <card blueprintId="200_114" horizontal="false" title="You'll Be Dead!"/>
+    <card blueprintId="201_33" horizontal="false" title="A Dark Time For The Rebellion"/>
+    <card blueprintId="109_7" horizontal="false" title="Any Methods Necessary"/>
+    <card blueprintId="201_35" horizontal="false" title="Cold Feet"/>
+    <card blueprintId="200_120" horizontal="false" title="Force Push"/>
+    <card blueprintId="10_39" horizontal="false" title="Ghhhk &amp; Those Rebels Won't Escape Us"/>
+    <card blueprintId="10_39" horizontal="false" title="Ghhhk &amp; Those Rebels Won't Escape Us"/>
+    <card blueprintId="211_13" horizontal="false" title="He's All Yours, Bounty Hunter"/>
+    <card blueprintId="200_122" horizontal="false" title="Imbalance &amp; Kintan Strider"/>
+    <card blueprintId="1_249" horizontal="false" title="Imperial Barrier"/>
+    <card blueprintId="210_41" horizontal="false" title="Oo-ta Goo-ta, Solo?"/>
+    <card blueprintId="5_149" horizontal="false" title="Projective Telepathy"/>
+    <card blueprintId="2_140" horizontal="false" title="Stunning Leader"/>
+    <card blueprintId="200_125" horizontal="false" title="Surface Defense"/>
+    <card blueprintId="5_166" horizontal="true" title="Cloud City: Carbonite Chamber"/>
+    <card blueprintId="200_126" horizontal="true" title="Cloud City: Security Tower"/>
+    <card blueprintId="6_162" horizontal="true" title="Jabba's Palace: Audience Chamber"/>
+    <card blueprintId="6_164" horizontal="true" title="Jabba's Palace: Dungeon"/>
+    <card blueprintId="6_168" horizontal="false" title="Nal Hutta"/>
+    <card blueprintId="109_10" horizontal="false" title="Dengar In Punishing One"/>
+    <card blueprintId="200_134" horizontal="false" title="Elis In Hinthra"/>
+    <card blueprintId="210_34" horizontal="false" title="Jabba's Space Cruiser"/>
+    <card blueprintId="201_40" horizontal="false" title="Slave I, Symbol Of Fear"/>
+    <card blueprintId="10_49" horizontal="false" title="Stinger"/>
+    <card blueprintId="205_22" horizontal="false" title="Boba Fett's Blaster Rifle"/>
+</deck>

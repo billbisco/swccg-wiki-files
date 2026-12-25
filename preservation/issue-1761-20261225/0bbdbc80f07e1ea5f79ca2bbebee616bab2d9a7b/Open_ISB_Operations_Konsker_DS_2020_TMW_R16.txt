@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- ISB Operations / Empire's Sinister Agents played: GEMP has no card with its text; 7_299 (ISB Operations) stands in -->
+    <!-- Mara Jade With Lightsaber played: GEMP has no card with its text; 200_86 (Mara Jade With Lightsaber) stands in -->
+    <!-- Mitth'raw'nuruodo played: GEMP has no card with its text; 211_1 (Mitth'raw'nuruodo) stands in -->
+    <!-- Admiral Ozzel (PC Errata 2018 E card) played: GEMP has no card with its text; 3_82 (Admiral Ozzel) stands in -->
+    <!-- Agent Kallus played: GEMP has no card with its text; 203_22 (Agent Kallus) stands in -->
+    <!-- Colonel Wullf Yularen (V) played: GEMP has no card with its text; 201_22 (Colonel Wullf Yularen) stands in -->
+    <!-- Corporal Oberk played: GEMP has no card with its text; 8_99 (Corporal Oberk) stands in -->
+    <!-- Corporal Vandolay (V) played: GEMP has no card with its text; 201_23 (Corporal Vandolay) stands in -->
+    <!-- Darth Vader, Emperor's Enforcer played: GEMP has no card with its text; 208_30 (Darth Vader, Emperor's Enforcer) stands in -->
+    <!-- Kir Kanos (V) played: GEMP has no card with its text; 208_32 (Kir Kanos) stands in -->
+    <!-- Lieutenant Renz played: GEMP has no card with its text; 8_103 (Lieutenant Renz) stands in -->
+    <!-- Lt. Pol Treidum (V) played: GEMP has no card with its text; 201_26 (Lt. Pol Treidum) stands in -->
+    <!-- Moff Gideon played: GEMP has no card with its text; 212_2 (Moff Gideon) stands in -->
+    <!-- Myn Kyneugh (V) played: GEMP has no card with its text; 208_36 (Myn Kyneugh) stands in -->
+    <!-- Sergeant Barich played: GEMP has no card with its text; 8_111 (Sergeant Barich) stands in -->
+    <!-- Sergeant Elsek played: GEMP has no card with its text; 8_112 (Sergeant Elsek) stands in -->
+    <!-- Stormtrooper Garrison played: GEMP has no card with its text; 13_87 (Stormtrooper Garrison) stands in -->
+    <!-- Stormtrooper Patrol played: GEMP has no card with its text; 204_44 (Stormtrooper Patrol) stands in -->
+    <!-- Tarkin (V) played: GEMP has no card with its text; 204_45 (Tarkin) stands in -->
+    <!-- Ysanne Isard played: GEMP has no card with its text; 200_92 (Ysanne Isard) stands in -->
+    <!-- Knowledge And Defense (V) (PC Errata 2016 errata post) played: GEMP has no card with its text; 200_110 (Knowledge And Defense) stands in -->
+    <!-- Imperial Arrest Order played: GEMP has no card with its text; 8_126 (Imperial Arrest Order) stands in -->
+    <!-- Imperial Enforcement played: GEMP has no card with its text; 201_30 (Imperial Enforcement) stands in -->
+    <!-- Security Precautions (V) played: GEMP has no card with its text; 207_26 (Security Precautions) stands in -->
+    <!-- Imperial Decree (V) played: GEMP has no card with its text; 200_108 (Imperial Decree) stands in -->
+    <!-- Strategic Reserves played: GEMP has no card with its text; 7_242 (Strategic Reserves) stands in -->
+    <!-- Tarkin's Bounty (V) played: GEMP has no card with its text; 208_41 (Tarkin's Bounty) stands in -->
+    <!-- Slip Sliding Away (V) played: GEMP has no card with its text; 212_4 (Slip Sliding Away) stands in -->
+    <!-- Cease Fire! played: GEMP has no card with its text; 14_101 (Cease Fire!) stands in -->
+    <!-- Death Squadron Assignment played: GEMP has no card with its text; 209_47 (Death Squadron Assignment) stands in -->
+    <!-- Force Push (V) played: GEMP has no card with its text; 200_120 (Force Push) stands in -->
+    <!-- Ghhhk & Those Rebels Won't Escape Us played: GEMP has no card with its text; 10_39 (Ghhhk & Those Rebels Won't Escape Us) stands in -->
+    <!-- Imbalance & •Kintan Strider played: GEMP has no card with its text; 200_122 (Imbalance & Kintan Strider) stands in -->
+    <!-- Lana Dobreed & •Sacrifice played: GEMP has no card with its text; 209_48 (Lana Dobreed & Sacrifice) stands in -->
+    <!-- Look Sir, Droids played: GEMP has no card with its text; 1_259 (Look Sir, Droids) stands in -->
+    <!-- Nevar Yalnal played: GEMP has no card with its text; 1_261 (Nevar Yalnal) stands in -->
+    <!-- Sonic Bombardment (V) played: GEMP has no card with its text; 208_45 (Sonic Bombardment) stands in -->
+    <!-- Trooper Assault played: GEMP has no card with its text; 5_159 (Trooper Assault) stands in -->
+    <!-- Coruscant: Imperial Square played: GEMP has no card with its text; 7_278 (Coruscant: Imperial Square) stands in -->
+    <!-- Cloud City: Upper Walkway played: GEMP has no card with its text; 7_273 (Cloud City: Upper Walkway) stands in -->
+    <!-- Cloud City: Downtown Plaza (Dark) played: GEMP has no card with its text; 7_270 (Cloud City: Downtown Plaza) stands in -->
+    <!-- Cloud City: Security Tower (V) played: GEMP has no card with its text; 200_126 (Cloud City: Security Tower) stands in -->
+    <!-- Death Star II: Docking Bay played: GEMP has no card with its text; 9_145 (Death Star II: Docking Bay) stands in -->
+    <!-- Executor: Docking Bay played: GEMP has no card with its text; 7_282 (Executor: Docking Bay) stands in -->
+    <!-- Vengeance (V) played: GEMP has no card with its text; 211_24 (Vengeance) stands in -->
+    <!-- Blizzard 4 played: GEMP has no card with its text; 13_56 (Blizzard 4) stands in -->
+    <card blueprintId="7_299" horizontal="false" title="ISB Operations"/>
+    <card blueprintId="200_86" horizontal="false" title="Mara Jade With Lightsaber"/>
+    <card blueprintId="211_1" horizontal="false" title="Mitth'raw'nuruodo"/>
+    <card blueprintId="3_82" horizontal="false" title="Admiral Ozzel"/>
+    <card blueprintId="203_22" horizontal="false" title="Agent Kallus"/>
+    <card blueprintId="201_22" horizontal="false" title="Colonel Wullf Yularen"/>
+    <card blueprintId="8_99" horizontal="false" title="Corporal Oberk"/>
+    <card blueprintId="201_23" horizontal="false" title="Corporal Vandolay"/>
+    <card blueprintId="208_30" horizontal="false" title="Darth Vader, Emperor's Enforcer"/>
+    <card blueprintId="208_32" horizontal="false" title="Kir Kanos"/>
+    <card blueprintId="8_103" horizontal="false" title="Lieutenant Renz"/>
+    <card blueprintId="201_26" horizontal="false" title="Lt. Pol Treidum"/>
+    <card blueprintId="212_2" horizontal="false" title="Moff Gideon"/>
+    <card blueprintId="212_2" horizontal="false" title="Moff Gideon"/>
+    <card blueprintId="208_36" horizontal="false" title="Myn Kyneugh"/>
+    <card blueprintId="8_111" horizontal="false" title="Sergeant Barich"/>
+    <card blueprintId="8_112" horizontal="false" title="Sergeant Elsek"/>
+    <card blueprintId="8_114" horizontal="false" title="Sergeant Tarl"/>
+    <card blueprintId="13_87" horizontal="false" title="Stormtrooper Garrison"/>
+    <card blueprintId="13_87" horizontal="false" title="Stormtrooper Garrison"/>
+    <card blueprintId="204_44" horizontal="false" title="Stormtrooper Patrol"/>
+    <card blueprintId="204_44" horizontal="false" title="Stormtrooper Patrol"/>
+    <card blueprintId="204_44" horizontal="false" title="Stormtrooper Patrol"/>
+    <card blueprintId="204_44" horizontal="false" title="Stormtrooper Patrol"/>
+    <card blueprintId="204_45" horizontal="false" title="Tarkin"/>
+    <card blueprintId="204_45" horizontal="false" title="Tarkin"/>
+    <card blueprintId="200_92" horizontal="false" title="Ysanne Isard"/>
+    <card blueprintId="200_110" horizontal="false" title="Knowledge And Defense"/>
+    <card blueprintId="8_126" horizontal="false" title="Imperial Arrest Order"/>
+    <card blueprintId="201_30" horizontal="false" title="Imperial Enforcement"/>
+    <card blueprintId="207_26" horizontal="false" title="Security Precautions"/>
+    <card blueprintId="200_108" horizontal="false" title="Imperial Decree"/>
+    <card blueprintId="7_242" horizontal="false" title="Strategic Reserves"/>
+    <card blueprintId="208_41" horizontal="false" title="Tarkin's Bounty"/>
+    <card blueprintId="212_4" horizontal="false" title="Slip Sliding Away"/>
+    <card blueprintId="14_101" horizontal="false" title="Cease Fire!"/>
+    <card blueprintId="209_47" horizontal="false" title="Death Squadron Assignment"/>
+    <card blueprintId="209_47" horizontal="false" title="Death Squadron Assignment"/>
+    <card blueprintId="200_120" horizontal="false" title="Force Push"/>
+    <card blueprintId="10_39" horizontal="false" title="Ghhhk &amp; Those Rebels Won't Escape Us"/>
+    <card blueprintId="200_122" horizontal="false" title="Imbalance &amp; Kintan Strider"/>
+    <card blueprintId="209_48" horizontal="false" title="Lana Dobreed &amp; Sacrifice"/>
+    <card blueprintId="1_259" horizontal="false" title="Look Sir, Droids"/>
+    <card blueprintId="1_259" horizontal="false" title="Look Sir, Droids"/>
+    <card blueprintId="1_261" horizontal="false" title="Nevar Yalnal"/>
+    <card blueprintId="208_45" horizontal="false" title="Sonic Bombardment"/>
+    <card blueprintId="208_45" horizontal="false" title="Sonic Bombardment"/>
+    <card blueprintId="208_45" horizontal="false" title="Sonic Bombardment"/>
+    <card blueprintId="208_45" horizontal="false" title="Sonic Bombardment"/>
+    <card blueprintId="208_45" horizontal="false" title="Sonic Bombardment"/>
+    <card blueprintId="5_159" horizontal="false" title="Trooper Assault"/>
+    <card blueprintId="5_159" horizontal="false" title="Trooper Assault"/>
+    <card blueprintId="7_278" horizontal="true" title="Coruscant: Imperial Square"/>
+    <card blueprintId="7_273" horizontal="true" title="Cloud City: Upper Walkway"/>
+    <card blueprintId="7_270" horizontal="true" title="Cloud City: Downtown Plaza"/>
+    <card blueprintId="200_126" horizontal="true" title="Cloud City: Security Tower"/>
+    <card blueprintId="9_145" horizontal="true" title="Death Star II: Docking Bay"/>
+    <card blueprintId="7_282" horizontal="true" title="Executor: Docking Bay"/>
+    <card blueprintId="211_24" horizontal="false" title="Vengeance"/>
+    <card blueprintId="13_56" horizontal="false" title="Blizzard 4"/>
+</deck>

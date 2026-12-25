@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- The Galaxy May Need A Legend / We Need Luke Skywalker played: GEMP has no card with its text; 211_36 (The Galaxy May Need A Legend) stands in -->
+    <!-- Ahsoka Tano played: GEMP has no card with its text; 211_59 (Ahsoka Tano) stands in -->
+    <!-- Anakin Skywalker, Padawan Learner played: GEMP has no card with its text; 200_2 (Anakin Skywalker, Padawan Learner) stands in -->
+    <!-- BB-8 (Beebee-Ate) played: GEMP has no card with its text; 204_1 (BB-8 (Beebee-Ate)) stands in -->
+    <!-- Chewie With Bowcaster played: GEMP has no card with its text; 204_4 (Chewie With Bowcaster) stands in -->
+    <!-- Corran Horn played: GEMP has no card with its text; 10_5 (Corran Horn) stands in -->
+    <!-- Finn played: GEMP has no card with its text; 204_6 (Finn) stands in -->
+    <!-- General Leia Organa played: GEMP has no card with its text; 207_5 (General Leia Organa) stands in -->
+    <!-- Lando Calrissian, Scoundrel played: GEMP has no card with its text; 13_27 (Lando Calrissian, Scoundrel) stands in -->
+    <!-- Luke Skywalker, The Last Jedi played: GEMP has no card with its text; 210_20 (Luke Skywalker, The Last Jedi) stands in -->
+    <!-- Obi-Wan With Lightsaber played: GEMP has no card with its text; 108_4 (Obi-Wan With Lightsaber) stands in -->
+    <!-- Poe Dameron played: GEMP has no card with its text; 204_8 (Poe Dameron) stands in -->
+    <!-- Rey With Lightsaber played: GEMP has no card with its text; 209_10 (Rey With Lightsaber) stands in -->
+    <!-- Rose Tico played: GEMP has no card with its text; 209_11 (Rose Tico) stands in -->
+    <!-- Solo played: GEMP has no card with its text; 204_11 (Solo) stands in -->
+    <!-- Threepio With His Parts Showing (AI) played: GEMP has no card with its text; 11_14 (Threepio With His Parts Showing) stands in -->
+    <!-- Tuanul Villager played: GEMP has no card with its text; 204_13 (Tuanul Villager) stands in -->
+    <!-- Vice Admiral Holdo played: GEMP has no card with its text; 211_55 (Vice Admiral Holdo) stands in -->
+    <!-- A Brave Resistance played: GEMP has no card with its text; 209_16 (A Brave Resistance) stands in -->
+    <!-- Anger, Fear, Aggression (V) (PC Errata 2016 errata post) played: GEMP has no card with its text; 200_35 (Anger, Fear, Aggression) stands in -->
+    <!-- Gungan Energy Shield played: GEMP has no card with its text; 14_32 (Gungan Energy Shield) stands in -->
+    <!-- Rebellions Are Built On Hope played: GEMP has no card with its text; 207_11 (Rebellions Are Built On Hope) stands in -->
+    <!-- Wokling (V) played: GEMP has no card with its text; 200_47 (Wokling) stands in -->
+    <!-- Alter & Friendly Fire played: GEMP has no card with its text; 10_1 (Alter & Friendly Fire) stands in -->
+    <!-- Big Boomers! played: GEMP has no card with its text; 14_41 (Big Boomers!) stands in -->
+    <!-- Collision! played: GEMP has no card with its text; 1_74 (Collision!) stands in -->
+    <!-- Effective Repairs & Starship Levitation played: GEMP has no card with its text; 209_19 (Effective Repairs & Starship Levitation) stands in -->
+    <!-- Escape Pod & We're Doomed played: GEMP has no card with its text; 204_18 (Escape Pod & We're Doomed) stands in -->
+    <!-- Heading For The Medical Frigate played: GEMP has no card with its text; 9_51 (Heading For The Medical Frigate) stands in -->
+    <!-- Houjix played: GEMP has no card with its text; 2_50 (Houjix) stands in -->
+    <!-- Jedi Levitation (V) played: GEMP has no card with its text; 200_54 (Jedi Levitation) stands in -->
+    <!-- Rescue In The Clouds (V) played: GEMP has no card with its text; 209_22 (Rescue In The Clouds) stands in -->
+    <!-- Surprise Assault played: GEMP has no card with its text; 1_113 (Surprise Assault) stands in -->
+    <!-- Were You Looking For Me? played: GEMP has no card with its text; 8_64 (Were You Looking For Me?) stands in -->
+    <!-- Wesa Gotta Grand Army played: GEMP has no card with its text; 14_46 (Wesa Gotta Grand Army) stands in -->
+    <!-- Ahch-To played: GEMP has no card with its text; 211_48 (Ahch-To) stands in -->
+    <!-- Ahch-To: Saddle played: GEMP has no card with its text; 210_1 (Ahch-To: Saddle) stands in -->
+    <!-- Jakku played: GEMP has no card with its text; 204_26 (Jakku) stands in -->
+    <!-- Jakku: Starship Graveyard played: GEMP has no card with its text; 204_30 (Jakku: Starship Graveyard) stands in -->
+    <!-- Jakku: Tuanul Village played: GEMP has no card with its text; 204_31 (Jakku: Tuanul Village) stands in -->
+    <!-- Artoo-Detoo In Red 5 played: GEMP has no card with its text; 111_2 (Artoo-Detoo In Red 5) stands in -->
+    <!-- Profundity played: GEMP has no card with its text; 207_18 (Profundity) stands in -->
+    <!-- Tantive IV (V) played: GEMP has no card with its text; 201_19 (Tantive IV) stands in -->
+    <!-- The Falcon played: GEMP has no card with its text; 206_8 (The Falcon) stands in -->
+    <!-- Fambaa played: GEMP has no card with its text; 14_59 (Fambaa) stands in -->
+    <!-- Booma played: GEMP has no card with its text; 14_63 (Booma) stands in -->
+    <card blueprintId="211_36" horizontal="false" title="The Galaxy May Need A Legend"/>
+    <card blueprintId="211_59" horizontal="false" title="Ahsoka Tano"/>
+    <card blueprintId="200_2" horizontal="false" title="Anakin Skywalker, Padawan Learner"/>
+    <card blueprintId="204_1" horizontal="false" title="BB-8 (Beebee-Ate)"/>
+    <card blueprintId="204_4" horizontal="false" title="Chewie With Bowcaster"/>
+    <card blueprintId="10_5" horizontal="false" title="Corran Horn"/>
+    <card blueprintId="204_6" horizontal="false" title="Finn"/>
+    <card blueprintId="207_5" horizontal="false" title="General Leia Organa"/>
+    <card blueprintId="13_27" horizontal="false" title="Lando Calrissian, Scoundrel"/>
+    <card blueprintId="210_20" horizontal="false" title="Luke Skywalker, The Last Jedi"/>
+    <card blueprintId="108_4" horizontal="false" title="Obi-Wan With Lightsaber"/>
+    <card blueprintId="108_4" horizontal="false" title="Obi-Wan With Lightsaber"/>
+    <card blueprintId="204_8" horizontal="false" title="Poe Dameron"/>
+    <card blueprintId="209_10" horizontal="false" title="Rey With Lightsaber"/>
+    <card blueprintId="209_10" horizontal="false" title="Rey With Lightsaber"/>
+    <card blueprintId="209_11" horizontal="false" title="Rose Tico"/>
+    <card blueprintId="209_11" horizontal="false" title="Rose Tico"/>
+    <card blueprintId="204_11" horizontal="false" title="Solo"/>
+    <card blueprintId="11_14" horizontal="false" title="Threepio With His Parts Showing"/>
+    <card blueprintId="204_13" horizontal="false" title="Tuanul Villager"/>
+    <card blueprintId="211_55" horizontal="false" title="Vice Admiral Holdo"/>
+    <card blueprintId="209_16" horizontal="false" title="A Brave Resistance"/>
+    <card blueprintId="200_35" horizontal="false" title="Anger, Fear, Aggression"/>
+    <card blueprintId="14_32" horizontal="false" title="Gungan Energy Shield"/>
+    <card blueprintId="14_32" horizontal="false" title="Gungan Energy Shield"/>
+    <card blueprintId="207_11" horizontal="false" title="Rebellions Are Built On Hope"/>
+    <card blueprintId="200_47" horizontal="false" title="Wokling"/>
+    <card blueprintId="10_1" horizontal="false" title="Alter &amp; Friendly Fire"/>
+    <card blueprintId="14_41" horizontal="false" title="Big Boomers!"/>
+    <card blueprintId="14_41" horizontal="false" title="Big Boomers!"/>
+    <card blueprintId="1_74" horizontal="false" title="Collision!"/>
+    <card blueprintId="209_19" horizontal="false" title="Effective Repairs &amp; Starship Levitation"/>
+    <card blueprintId="204_18" horizontal="false" title="Escape Pod &amp; We're Doomed"/>
+    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
+    <card blueprintId="2_50" horizontal="false" title="Houjix"/>
+    <card blueprintId="200_54" horizontal="false" title="Jedi Levitation"/>
+    <card blueprintId="209_22" horizontal="false" title="Rescue In The Clouds"/>
+    <card blueprintId="1_113" horizontal="false" title="Surprise Assault"/>
+    <card blueprintId="8_64" horizontal="false" title="Were You Looking For Me?"/>
+    <card blueprintId="14_46" horizontal="false" title="Wesa Gotta Grand Army"/>
+    <card blueprintId="14_46" horizontal="false" title="Wesa Gotta Grand Army"/>
+    <card blueprintId="211_48" horizontal="false" title="Ahch-To"/>
+    <card blueprintId="210_1" horizontal="true" title="Ahch-To: Saddle"/>
+    <card blueprintId="204_26" horizontal="false" title="Jakku"/>
+    <card blueprintId="204_30" horizontal="true" title="Jakku: Starship Graveyard"/>
+    <card blueprintId="204_31" horizontal="true" title="Jakku: Tuanul Village"/>
+    <card blueprintId="111_2" horizontal="false" title="Artoo-Detoo In Red 5"/>
+    <card blueprintId="111_2" horizontal="false" title="Artoo-Detoo In Red 5"/>
+    <card blueprintId="111_2" horizontal="false" title="Artoo-Detoo In Red 5"/>
+    <card blueprintId="111_2" horizontal="false" title="Artoo-Detoo In Red 5"/>
+    <card blueprintId="111_2" horizontal="false" title="Artoo-Detoo In Red 5"/>
+    <card blueprintId="111_2" horizontal="false" title="Artoo-Detoo In Red 5"/>
+    <card blueprintId="111_2" horizontal="false" title="Artoo-Detoo In Red 5"/>
+    <card blueprintId="207_18" horizontal="false" title="Profundity"/>
+    <card blueprintId="201_19" horizontal="false" title="Tantive IV"/>
+    <card blueprintId="206_8" horizontal="false" title="The Falcon"/>
+    <card blueprintId="14_59" horizontal="false" title="Fambaa"/>
+    <card blueprintId="14_59" horizontal="false" title="Fambaa"/>
+    <card blueprintId="14_63" horizontal="false" title="Booma"/>
+    <card blueprintId="14_63" horizontal="false" title="Booma"/>
+</deck>

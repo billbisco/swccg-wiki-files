@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- This Deal Is Getting Worse All The Time / Pray I Don't Alter It Any Further played: GEMP has no card with its text; 109_12 (This Deal Is Getting Worse All The Time) stands in -->
+    <!-- Intensify The Forward Batteries played: GEMP has no card with its text; 9_95 (Intensify The Forward Batteries) stands in -->
+    <!-- Admiral Chiraneau played: GEMP has no card with its text; 9_97 (Admiral Chiraneau) stands in -->
+    <!-- Admiral Ozzel (PC Errata 2018 E card) played: GEMP has no card with its text; 3_82 (Admiral Ozzel) stands in -->
+    <!-- Admiral Piett played: GEMP has no card with its text; 9_98 (Admiral Piett) stands in -->
+    <!-- Aurra Sing With Blaster Rifle played: GEMP has no card with its text; 212_3 (Aurra Sing With Blaster Rifle) stands in -->
+    <!-- Boba Fett, Bounty Hunter played: GEMP has no card with its text; 13_59 (Boba Fett, Bounty Hunter) stands in -->
+    <!-- Cad Bane played: GEMP has no card with its text; 203_24 (Cad Bane) stands in -->
+    <!-- Chokk played: GEMP has no card with its text; 12_99 (Chokk) stands in -->
+    <!-- Director Orson Krennic played: GEMP has no card with its text; 207_20 (Director Orson Krennic) stands in -->
+    <!-- Dr. Evazan & •Ponda Baba played: GEMP has no card with its text; 10_37 (Dr. Evazan & Ponda Baba) stands in -->
+    <!-- General Grievous played: GEMP has no card with its text; 203_27 (General Grievous) stands in -->
+    <!-- Ghana Gleemort played: GEMP has no card with its text; 11_57 (Ghana Gleemort) stands in -->
+    <!-- Greedo (V) played: GEMP has no card with its text; 204_42 (Greedo) stands in -->
+    <!-- Hondo Ohnaka played: GEMP has no card with its text; 205_13 (Hondo Ohnaka) stands in -->
+    <!-- Jango Fett played: GEMP has no card with its text; 201_25 (Jango Fett) stands in -->
+    <!-- Kir Kanos (V) played: GEMP has no card with its text; 208_32 (Kir Kanos) stands in -->
+    <!-- Mara Jade With Lightsaber played: GEMP has no card with its text; 200_86 (Mara Jade With Lightsaber) stands in -->
+    <!-- Myn Kyneugh (V) played: GEMP has no card with its text; 208_36 (Myn Kyneugh) stands in -->
+    <!-- Ortugg (V) played: GEMP has no card with its text; 203_28 (Ortugg) stands in -->
+    <!-- Prince Xizor played: GEMP has no card with its text; 10_45 (Prince Xizor) stands in -->
+    <!-- Zam Wesell played: GEMP has no card with its text; 204_46 (Zam Wesell) stands in -->
+    <!-- Alert My Star Destroyer! (V) played: GEMP has no card with its text; 208_38 (Alert My Star Destroyer!) stands in -->
+    <!-- Cloud City Occupation played: GEMP has no card with its text; 7_223 (Cloud City Occupation) stands in -->
+    <!-- Endor Shield (V) played: GEMP has no card with its text; 201_29 (Endor Shield) stands in -->
+    <!-- Expand The Empire played: GEMP has no card with its text; 1_215 (Expand The Empire) stands in -->
+    <!-- Imperial Arrest Order & •Secret Plans played: GEMP has no card with its text; 12_135 (Imperial Arrest Order & Secret Plans) stands in -->
+    <!-- Imperial Decree (V) played: GEMP has no card with its text; 200_108 (Imperial Decree) stands in -->
+    <!-- Knowledge And Defense (V) (PC Errata 2016 errata post) played: GEMP has no card with its text; 200_110 (Knowledge And Defense) stands in -->
+    <!-- Quietly Observing (V) played: GEMP has no card with its text; 211_10 (Quietly Observing) stands in -->
+    <!-- Tarkin's Bounty (V) played: GEMP has no card with its text; 208_41 (Tarkin's Bounty) stands in -->
+    <!-- They Must Never Again Leave This City played: GEMP has no card with its text; 13_91 (They Must Never Again Leave This City) stands in -->
+    <!-- Xizor's Bounty played: GEMP has no card with its text; 206_12 (Xizor's Bounty) stands in -->
+    <!-- Cease Fire! played: GEMP has no card with its text; 14_101 (Cease Fire!) stands in -->
+    <!-- Force Push (V) played: GEMP has no card with its text; 200_120 (Force Push) stands in -->
+    <!-- Ghhhk played: GEMP has no card with its text; 2_132 (Ghhhk) stands in -->
+    <!-- Imperial Command played: GEMP has no card with its text; 9_137 (Imperial Command) stands in -->
+    <!-- Masterful Move & •Endor Occupation played: GEMP has no card with its text; 12_152 (Masterful Move & Endor Occupation) stands in -->
+    <!-- Oo-ta Goo-ta, Solo? (V) played: GEMP has no card with its text; 210_41 (Oo-ta Goo-ta, Solo?) stands in -->
+    <!-- Slip Sliding Away (V) played: GEMP has no card with its text; 212_4 (Slip Sliding Away) stands in -->
+    <!-- We Must Accelerate Our Plans played: GEMP has no card with its text; 12_163 (We Must Accelerate Our Plans) stands in -->
+    <!-- Bespin (Dark) played: GEMP has no card with its text; 5_164 (Bespin) stands in -->
+    <!-- Blockade Flagship: Bridge played: GEMP has no card with its text; 12_164 (Blockade Flagship: Bridge) stands in -->
+    <!-- Cloud City: East Platform (Docking Bay) played: GEMP has no card with its text; 5_169 (Cloud City: East Platform (Docking Bay)) stands in -->
+    <!-- Cloud City: Port Town District played: GEMP has no card with its text; 7_272 (Cloud City: Port Town District) stands in -->
+    <!-- Cloud City: Upper Walkway played: GEMP has no card with its text; 7_273 (Cloud City: Upper Walkway) stands in -->
+    <!-- Death Star II: Docking Bay played: GEMP has no card with its text; 9_145 (Death Star II: Docking Bay) stands in -->
+    <!-- Executor: Docking Bay played: GEMP has no card with its text; 7_282 (Executor: Docking Bay) stands in -->
+    <!-- Executor played: GEMP has no card with its text; 4_167 (Executor) stands in -->
+    <card blueprintId="109_12" horizontal="false" title="This Deal Is Getting Worse All The Time"/>
+    <card blueprintId="9_95" horizontal="false" title="Intensify The Forward Batteries"/>
+    <card blueprintId="9_97" horizontal="false" title="Admiral Chiraneau"/>
+    <card blueprintId="3_82" horizontal="false" title="Admiral Ozzel"/>
+    <card blueprintId="9_98" horizontal="false" title="Admiral Piett"/>
+    <card blueprintId="212_3" horizontal="false" title="Aurra Sing With Blaster Rifle"/>
+    <card blueprintId="212_3" horizontal="false" title="Aurra Sing With Blaster Rifle"/>
+    <card blueprintId="13_59" horizontal="false" title="Boba Fett, Bounty Hunter"/>
+    <card blueprintId="203_24" horizontal="false" title="Cad Bane"/>
+    <card blueprintId="12_99" horizontal="false" title="Chokk"/>
+    <card blueprintId="207_20" horizontal="false" title="Director Orson Krennic"/>
+    <card blueprintId="10_37" horizontal="false" title="Dr. Evazan &amp; Ponda Baba"/>
+    <card blueprintId="203_27" horizontal="false" title="General Grievous"/>
+    <card blueprintId="11_57" horizontal="false" title="Ghana Gleemort"/>
+    <card blueprintId="11_57" horizontal="false" title="Ghana Gleemort"/>
+    <card blueprintId="204_42" horizontal="false" title="Greedo"/>
+    <card blueprintId="205_13" horizontal="false" title="Hondo Ohnaka"/>
+    <card blueprintId="201_25" horizontal="false" title="Jango Fett"/>
+    <card blueprintId="208_32" horizontal="false" title="Kir Kanos"/>
+    <card blueprintId="200_86" horizontal="false" title="Mara Jade With Lightsaber"/>
+    <card blueprintId="200_86" horizontal="false" title="Mara Jade With Lightsaber"/>
+    <card blueprintId="208_36" horizontal="false" title="Myn Kyneugh"/>
+    <card blueprintId="203_28" horizontal="false" title="Ortugg"/>
+    <card blueprintId="10_45" horizontal="false" title="Prince Xizor"/>
+    <card blueprintId="204_46" horizontal="false" title="Zam Wesell"/>
+    <card blueprintId="208_38" horizontal="false" title="Alert My Star Destroyer!"/>
+    <card blueprintId="7_223" horizontal="false" title="Cloud City Occupation"/>
+    <card blueprintId="201_29" horizontal="false" title="Endor Shield"/>
+    <card blueprintId="1_215" horizontal="false" title="Expand The Empire"/>
+    <card blueprintId="1_215" horizontal="false" title="Expand The Empire"/>
+    <card blueprintId="12_135" horizontal="false" title="Imperial Arrest Order &amp; Secret Plans"/>
+    <card blueprintId="200_108" horizontal="false" title="Imperial Decree"/>
+    <card blueprintId="200_110" horizontal="false" title="Knowledge And Defense"/>
+    <card blueprintId="211_10" horizontal="false" title="Quietly Observing"/>
+    <card blueprintId="208_41" horizontal="false" title="Tarkin's Bounty"/>
+    <card blueprintId="13_91" horizontal="false" title="They Must Never Again Leave This City"/>
+    <card blueprintId="13_91" horizontal="false" title="They Must Never Again Leave This City"/>
+    <card blueprintId="13_91" horizontal="false" title="They Must Never Again Leave This City"/>
+    <card blueprintId="13_91" horizontal="false" title="They Must Never Again Leave This City"/>
+    <card blueprintId="206_12" horizontal="false" title="Xizor's Bounty"/>
+    <card blueprintId="14_101" horizontal="false" title="Cease Fire!"/>
+    <card blueprintId="200_120" horizontal="false" title="Force Push"/>
+    <card blueprintId="2_132" horizontal="false" title="Ghhhk"/>
+    <card blueprintId="9_137" horizontal="false" title="Imperial Command"/>
+    <card blueprintId="9_137" horizontal="false" title="Imperial Command"/>
+    <card blueprintId="12_152" horizontal="false" title="Masterful Move &amp; Endor Occupation"/>
+    <card blueprintId="210_41" horizontal="false" title="Oo-ta Goo-ta, Solo?"/>
+    <card blueprintId="212_4" horizontal="false" title="Slip Sliding Away"/>
+    <card blueprintId="12_163" horizontal="false" title="We Must Accelerate Our Plans"/>
+    <card blueprintId="12_163" horizontal="false" title="We Must Accelerate Our Plans"/>
+    <card blueprintId="12_163" horizontal="false" title="We Must Accelerate Our Plans"/>
+    <card blueprintId="12_163" horizontal="false" title="We Must Accelerate Our Plans"/>
+    <card blueprintId="5_164" horizontal="false" title="Bespin"/>
+    <card blueprintId="12_164" horizontal="true" title="Blockade Flagship: Bridge"/>
+    <card blueprintId="5_169" horizontal="true" title="Cloud City: East Platform (Docking Bay)"/>
+    <card blueprintId="7_272" horizontal="true" title="Cloud City: Port Town District"/>
+    <card blueprintId="7_273" horizontal="true" title="Cloud City: Upper Walkway"/>
+    <card blueprintId="9_145" horizontal="true" title="Death Star II: Docking Bay"/>
+    <card blueprintId="7_282" horizontal="true" title="Executor: Docking Bay"/>
+    <card blueprintId="4_167" horizontal="false" title="Executor"/>
+</deck>

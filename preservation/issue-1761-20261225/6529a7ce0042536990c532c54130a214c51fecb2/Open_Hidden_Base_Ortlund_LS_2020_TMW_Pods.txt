@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- Hidden Base / Systems Will Slip Through Your Fingers played: GEMP has no card with its text; 7_136 (Hidden Base) stands in -->
+    <!-- Taking Them With Us played: GEMP has no card with its text; 9_5 (Taking Them With Us) stands in -->
+    <!-- Admiral Ackbar (V) played: GEMP has no card with its text; 203_1 (Admiral Ackbar) stands in -->
+    <!-- Admiral Raddus played: GEMP has no card with its text; 209_1 (Admiral Raddus) stands in -->
+    <!-- Captain Verrack played: GEMP has no card with its text; 9_7 (Captain Verrack) stands in -->
+    <!-- Kin Kian played: GEMP has no card with its text; 9_20 (Kin Kian) stands in -->
+    <!-- Luke Skywalker (V) played: GEMP has no card with its text; 200_20 (Luke Skywalker) stands in -->
+    <!-- Poe Dameron played: GEMP has no card with its text; 204_8 (Poe Dameron) stands in -->
+    <!-- Rey played: GEMP has no card with its text; 204_9 (Rey) stands in -->
+    <!-- A New Secret Base (V) played: GEMP has no card with its text; 201_8 (A New Secret Base) stands in -->
+    <!-- A Vergence In The Force played: GEMP has no card with its text; 12_38 (A Vergence In The Force) stands in -->
+    <!-- Anger, Fear, Aggression (V) (PC Errata 2016 errata post) played: GEMP has no card with its text; 200_35 (Anger, Fear, Aggression) stands in -->
+    <!-- Haven played: GEMP has no card with its text; 5_24 (Haven) stands in -->
+    <!-- Mon Calamari Dockyards played: GEMP has no card with its text; 200_44 (Mon Calamari Dockyards) stands in -->
+    <!-- Wokling (V) played: GEMP has no card with its text; 200_47 (Wokling) stands in -->
+    <!-- Antilles Maneuver (V) played: GEMP has no card with its text; 200_49 (Antilles Maneuver) stands in -->
+    <!-- Control & Tunnel Vision played: GEMP has no card with its text; 10_4 (Control & Tunnel Vision) stands in -->
+    <!-- Effective Repairs & Starship Levitation played: GEMP has no card with its text; 209_19 (Effective Repairs & Starship Levitation) stands in -->
+    <!-- Heading For The Medical Frigate played: GEMP has no card with its text; 9_51 (Heading For The Medical Frigate) stands in -->
+    <!-- It Could Be Worse played: GEMP has no card with its text; 1_90 (It Could Be Worse) stands in -->
+    <!-- Out of Commission & Transmission Terminated played: GEMP has no card with its text; 10_16 (Out Of Commission & Transmission Terminated) stands in -->
+    <!-- Power Pivot played: GEMP has no card with its text; 7_98 (Power Pivot) stands in -->
+    <!-- Rapid Fire played: GEMP has no card with its text; 7_100 (Rapid Fire) stands in -->
+    <!-- Rebel Artillery played: GEMP has no card with its text; 12_66 (Rebel Artillery) stands in -->
+    <!-- Rebel Barrier played: GEMP has no card with its text; 1_105 (Rebel Barrier) stands in -->
+    <!-- Rebel Leadership (V) played: GEMP has no card with its text; 203_17 (Rebel Leadership) stands in -->
+    <!-- Rescue In The Clouds (V) played: GEMP has no card with its text; 209_22 (Rescue In The Clouds) stands in -->
+    <!-- Steady Aim played: GEMP has no card with its text; 7_105 (Steady Aim) stands in -->
+    <!-- Anoat (V) played: GEMP has no card with its text; 201_16 (Anoat) stands in -->
+    <!-- Kashyyyk played: GEMP has no card with its text; 2_64 (Kashyyyk) stands in -->
+    <!-- Kessel played: GEMP has no card with its text; 1_126 (Kessel) stands in -->
+    <!-- Mon Calamari played: GEMP has no card with its text; 9_59 (Mon Calamari) stands in -->
+    <!-- Naboo played: GEMP has no card with its text; 12_78 (Naboo) stands in -->
+    <!-- Rendezvous Point played: GEMP has no card with its text; 7_123 (Rendezvous Point) stands in -->
+    <!-- Sullust played: GEMP has no card with its text; 9_60 (Sullust) stands in -->
+    <!-- Bright Hope (V) played: GEMP has no card with its text; 203_20 (Bright Hope) stands in -->
+    <!-- Defiance played: GEMP has no card with its text; 9_67 (Defiance) stands in -->
+    <!-- Home One played: GEMP has no card with its text; 9_74 (Home One) stands in -->
+    <!-- Independence played: GEMP has no card with its text; 9_75 (Independence) stands in -->
+    <!-- Liberty played: GEMP has no card with its text; 9_76 (Liberty) stands in -->
+    <!-- Lightmaker played: GEMP has no card with its text; 209_30 (Lightmaker) stands in -->
+    <!-- Masanya (V) played: GEMP has no card with its text; 204_33 (Masanya) stands in -->
+    <!-- Nebulon-B Frigate played: GEMP has no card with its text; 9_80 (Nebulon-B Frigate) stands in -->
+    <!-- Profundity played: GEMP has no card with its text; 207_18 (Profundity) stands in -->
+    <!-- Heavy Turbolaser Battery played: GEMP has no card with its text; 9_89 (Heavy Turbolaser Battery) stands in -->
+    <!-- Quad Laser Cannon played: GEMP has no card with its text; 1_159 (Quad Laser Cannon) stands in -->
+    <card blueprintId="7_136" horizontal="false" title="Hidden Base"/>
+    <card blueprintId="9_5" horizontal="false" title="Taking Them With Us"/>
+    <card blueprintId="203_1" horizontal="false" title="Admiral Ackbar"/>
+    <card blueprintId="209_1" horizontal="false" title="Admiral Raddus"/>
+    <card blueprintId="9_7" horizontal="false" title="Captain Verrack"/>
+    <card blueprintId="9_20" horizontal="false" title="Kin Kian"/>
+    <card blueprintId="200_20" horizontal="false" title="Luke Skywalker"/>
+    <card blueprintId="204_8" horizontal="false" title="Poe Dameron"/>
+    <card blueprintId="204_9" horizontal="false" title="Rey"/>
+    <card blueprintId="201_8" horizontal="false" title="A New Secret Base"/>
+    <card blueprintId="12_38" horizontal="false" title="A Vergence In The Force"/>
+    <card blueprintId="200_35" horizontal="false" title="Anger, Fear, Aggression"/>
+    <card blueprintId="5_24" horizontal="false" title="Haven"/>
+    <card blueprintId="200_44" horizontal="false" title="Mon Calamari Dockyards"/>
+    <card blueprintId="200_47" horizontal="false" title="Wokling"/>
+    <card blueprintId="200_49" horizontal="false" title="Antilles Maneuver"/>
+    <card blueprintId="200_49" horizontal="false" title="Antilles Maneuver"/>
+    <card blueprintId="10_4" horizontal="false" title="Control &amp; Tunnel Vision"/>
+    <card blueprintId="10_4" horizontal="false" title="Control &amp; Tunnel Vision"/>
+    <card blueprintId="209_19" horizontal="false" title="Effective Repairs &amp; Starship Levitation"/>
+    <card blueprintId="209_19" horizontal="false" title="Effective Repairs &amp; Starship Levitation"/>
+    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
+    <card blueprintId="1_90" horizontal="false" title="It Could Be Worse"/>
+    <card blueprintId="10_16" horizontal="false" title="Out Of Commission &amp; Transmission Terminated"/>
+    <card blueprintId="7_98" horizontal="false" title="Power Pivot"/>
+    <card blueprintId="7_98" horizontal="false" title="Power Pivot"/>
+    <card blueprintId="7_100" horizontal="false" title="Rapid Fire"/>
+    <card blueprintId="7_100" horizontal="false" title="Rapid Fire"/>
+    <card blueprintId="12_66" horizontal="false" title="Rebel Artillery"/>
+    <card blueprintId="1_105" horizontal="false" title="Rebel Barrier"/>
+    <card blueprintId="203_17" horizontal="false" title="Rebel Leadership"/>
+    <card blueprintId="209_22" horizontal="false" title="Rescue In The Clouds"/>
+    <card blueprintId="209_22" horizontal="false" title="Rescue In The Clouds"/>
+    <card blueprintId="7_105" horizontal="false" title="Steady Aim"/>
+    <card blueprintId="7_105" horizontal="false" title="Steady Aim"/>
+    <card blueprintId="201_16" horizontal="false" title="Anoat"/>
+    <card blueprintId="2_64" horizontal="false" title="Kashyyyk"/>
+    <card blueprintId="1_126" horizontal="false" title="Kessel"/>
+    <card blueprintId="9_59" horizontal="false" title="Mon Calamari"/>
+    <card blueprintId="12_78" horizontal="false" title="Naboo"/>
+    <card blueprintId="7_123" horizontal="false" title="Rendezvous Point"/>
+    <card blueprintId="9_60" horizontal="false" title="Sullust"/>
+    <card blueprintId="1_127" horizontal="false" title="Tatooine"/>
+    <card blueprintId="203_20" horizontal="false" title="Bright Hope"/>
+    <card blueprintId="9_67" horizontal="false" title="Defiance"/>
+    <card blueprintId="9_74" horizontal="false" title="Home One"/>
+    <card blueprintId="9_75" horizontal="false" title="Independence"/>
+    <card blueprintId="9_76" horizontal="false" title="Liberty"/>
+    <card blueprintId="209_30" horizontal="false" title="Lightmaker"/>
+    <card blueprintId="204_33" horizontal="false" title="Masanya"/>
+    <card blueprintId="9_80" horizontal="false" title="Nebulon-B Frigate"/>
+    <card blueprintId="9_80" horizontal="false" title="Nebulon-B Frigate"/>
+    <card blueprintId="9_80" horizontal="false" title="Nebulon-B Frigate"/>
+    <card blueprintId="9_80" horizontal="false" title="Nebulon-B Frigate"/>
+    <card blueprintId="207_18" horizontal="false" title="Profundity"/>
+    <card blueprintId="9_89" horizontal="false" title="Heavy Turbolaser Battery"/>
+    <card blueprintId="9_89" horizontal="false" title="Heavy Turbolaser Battery"/>
+    <card blueprintId="9_89" horizontal="false" title="Heavy Turbolaser Battery"/>
+    <card blueprintId="1_159" horizontal="false" title="Quad Laser Cannon"/>
+    <card blueprintId="1_159" horizontal="false" title="Quad Laser Cannon"/>
+</deck>

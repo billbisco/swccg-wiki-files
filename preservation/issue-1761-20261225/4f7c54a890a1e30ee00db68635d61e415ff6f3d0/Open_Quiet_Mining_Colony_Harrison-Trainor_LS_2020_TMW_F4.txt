@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- Quiet Mining Colony / Independent Operation played: GEMP has no card with its text; 109_4 (Quiet Mining Colony) stands in -->
+    <!-- Admiral Ackbar (V) played: GEMP has no card with its text; 203_1 (Admiral Ackbar) stands in -->
+    <!-- Admiral Raddus played: GEMP has no card with its text; 209_1 (Admiral Raddus) stands in -->
+    <!-- Ahsoka Tano played: GEMP has no card with its text; 211_59 (Ahsoka Tano) stands in -->
+    <!-- Captain Cassian Andor played: GEMP has no card with its text; 206_3 (Captain Cassian Andor) stands in -->
+    <!-- Captain Yutani With Blaster Cannon played: GEMP has no card with its text; 200_4 (Captain Yutani With Blaster Cannon) stands in -->
+    <!-- Ellorrs Madak, Pilot Instructor played: GEMP has no card with its text; 203_4 (Ellorrs Madak, Pilot Instructor) stands in -->
+    <!-- General Airen Cracken played: GEMP has no card with its text; 200_12 (General Airen Cracken) stands in -->
+    <!-- General Leia Organa played: GEMP has no card with its text; 207_5 (General Leia Organa) stands in -->
+    <!-- H'nemthe played: GEMP has no card with its text; 6_18 (H'nemthe) stands in -->
+    <!-- Harc Seff (V) played: GEMP has no card with its text; 200_15 (Harc Seff) stands in -->
+    <!-- Kal'Falnl C'ndros played: GEMP has no card with its text; 1_15 (Kal'Falnl C'ndros) stands in -->
+    <!-- Lando With Blaster Pistol played: GEMP has no card with its text; 109_3 (Lando With Blaster Pistol) stands in -->
+    <!-- Lobot (V) played: GEMP has no card with its text; 200_19 (Lobot) stands in -->
+    <!-- Luke Skywalker, The Last Jedi played: GEMP has no card with its text; 210_20 (Luke Skywalker, The Last Jedi) stands in -->
+    <!-- Luke With Lightsaber played: GEMP has no card with its text; 108_3 (Luke With Lightsaber) stands in -->
+    <!-- Maz Kanata played: GEMP has no card with its text; 211_57 (Maz Kanata) stands in -->
+    <!-- Obi-Wan With Lightsaber played: GEMP has no card with its text; 108_4 (Obi-Wan With Lightsaber) stands in -->
+    <!-- Pucumir Thryss played: GEMP has no card with its text; 6_33 (Pucumir Thryss) stands in -->
+    <!-- Rey With Lightsaber played: GEMP has no card with its text; 209_10 (Rey With Lightsaber) stands in -->
+    <!-- Yoda, Keeper Of The Peace played: GEMP has no card with its text; 202_4 (Yoda, Keeper Of The Peace) stands in -->
+    <!-- Yoxgit (V) played: GEMP has no card with its text; 209_14 (Yoxgit) stands in -->
+    <!-- Anger, Fear, Aggression (V) (PC Errata 2016 errata post) played: GEMP has no card with its text; 200_35 (Anger, Fear, Aggression) stands in -->
+    <!-- Beldon's Eye & •All My Urchins played: GEMP has no card with its text; 211_31 (Beldon's Eye & All My Urchins) stands in -->
+    <!-- Cloud City Celebration played: GEMP has no card with its text; 7_55 (Cloud City Celebration) stands in -->
+    <!-- Keeping The Empire Out Forever played: GEMP has no card with its text; 11_20 (Keeping The Empire Out Forever) stands in -->
+    <!-- Menace Fades played: GEMP has no card with its text; 9_38 (Menace Fades) stands in -->
+    <!-- Wokling (V) played: GEMP has no card with its text; 200_47 (Wokling) stands in -->
+    <!-- You've Got A Lot Of Guts Coming Here played: GEMP has no card with its text; 12_52 (You've Got A Lot Of Guts Coming Here) stands in -->
+    <!-- Ascension Guns (V) played: GEMP has no card with its text; 201_11 (Ascension Guns) stands in -->
+    <!-- Heading For The Medical Frigate played: GEMP has no card with its text; 9_51 (Heading For The Medical Frigate) stands in -->
+    <!-- Houjix & Out Of Nowhere played: GEMP has no card with its text; 10_8 (Houjix & Out Of Nowhere) stands in -->
+    <!-- It's A Hit! played: GEMP has no card with its text; 106_5 (It's A Hit!) stands in -->
+    <!-- It's A Trap! played: GEMP has no card with its text; 5_55 (It's A Trap!) stands in -->
+    <!-- Path Of Least Resistance played: GEMP has no card with its text; 5_62 (Path Of Least Resistance) stands in -->
+    <!-- Rebel Barrier played: GEMP has no card with its text; 1_105 (Rebel Barrier) stands in -->
+    <!-- Rebel Leadership (V) played: GEMP has no card with its text; 203_17 (Rebel Leadership) stands in -->
+    <!-- Rescue In The Clouds (V) played: GEMP has no card with its text; 209_22 (Rescue In The Clouds) stands in -->
+    <!-- Where's Han? played: GEMP has no card with its text; 211_50 (Where's Han?) stands in -->
+    <!-- Bespin played: GEMP has no card with its text; 5_76 (Bespin) stands in -->
+    <!-- Cloud City: Guest Quarters played: GEMP has no card with its text; 5_80 (Cloud City: Guest Quarters) stands in -->
+    <!-- Cloud City: North Corridor played: GEMP has no card with its text; 7_114 (Cloud City: North Corridor) stands in -->
+    <!-- Cloud City: Upper Plaza Corridor played: GEMP has no card with its text; 5_84 (Cloud City: Upper Plaza Corridor) stands in -->
+    <!-- Cloud City: West Gallery played: GEMP has no card with its text; 7_115 (Cloud City: West Gallery) stands in -->
+    <!-- Home One: War Room played: GEMP has no card with its text; 9_58 (Home One: War Room) stands in -->
+    <!-- Han, Chewie, And The Falcon (V) played: GEMP has no card with its text; 205_7 (Han, Chewie, And The Falcon) stands in -->
+    <!-- Home One played: GEMP has no card with its text; 9_74 (Home One) stands in -->
+    <!-- Overseer played: GEMP has no card with its text; 200_64 (Overseer) stands in -->
+    <!-- Wedge In Red Squadron 1 played: GEMP has no card with its text; 200_67 (Wedge In Red Squadron 1) stands in -->
+    <!-- X-wing Laser Cannon played: GEMP has no card with its text; 7_162 (X-wing Laser Cannon) stands in -->
+    <card blueprintId="109_4" horizontal="false" title="Quiet Mining Colony"/>
+    <card blueprintId="203_1" horizontal="false" title="Admiral Ackbar"/>
+    <card blueprintId="209_1" horizontal="false" title="Admiral Raddus"/>
+    <card blueprintId="211_59" horizontal="false" title="Ahsoka Tano"/>
+    <card blueprintId="206_3" horizontal="false" title="Captain Cassian Andor"/>
+    <card blueprintId="200_4" horizontal="false" title="Captain Yutani With Blaster Cannon"/>
+    <card blueprintId="203_4" horizontal="false" title="Ellorrs Madak, Pilot Instructor"/>
+    <card blueprintId="200_12" horizontal="false" title="General Airen Cracken"/>
+    <card blueprintId="207_5" horizontal="false" title="General Leia Organa"/>
+    <card blueprintId="6_18" horizontal="false" title="H'nemthe"/>
+    <card blueprintId="6_18" horizontal="false" title="H'nemthe"/>
+    <card blueprintId="200_15" horizontal="false" title="Harc Seff"/>
+    <card blueprintId="1_15" horizontal="false" title="Kal'Falnl C'ndros"/>
+    <card blueprintId="109_3" horizontal="false" title="Lando With Blaster Pistol"/>
+    <card blueprintId="200_19" horizontal="false" title="Lobot"/>
+    <card blueprintId="210_20" horizontal="false" title="Luke Skywalker, The Last Jedi"/>
+    <card blueprintId="108_3" horizontal="false" title="Luke With Lightsaber"/>
+    <card blueprintId="211_57" horizontal="false" title="Maz Kanata"/>
+    <card blueprintId="108_4" horizontal="false" title="Obi-Wan With Lightsaber"/>
+    <card blueprintId="6_33" horizontal="false" title="Pucumir Thryss"/>
+    <card blueprintId="209_10" horizontal="false" title="Rey With Lightsaber"/>
+    <card blueprintId="202_4" horizontal="false" title="Yoda, Keeper Of The Peace"/>
+    <card blueprintId="209_14" horizontal="false" title="Yoxgit"/>
+    <card blueprintId="200_35" horizontal="false" title="Anger, Fear, Aggression"/>
+    <card blueprintId="211_31" horizontal="false" title="Beldon's Eye &amp; All My Urchins"/>
+    <card blueprintId="7_55" horizontal="false" title="Cloud City Celebration"/>
+    <card blueprintId="11_20" horizontal="false" title="Keeping The Empire Out Forever"/>
+    <card blueprintId="9_38" horizontal="false" title="Menace Fades"/>
+    <card blueprintId="200_47" horizontal="false" title="Wokling"/>
+    <card blueprintId="12_52" horizontal="false" title="You've Got A Lot Of Guts Coming Here"/>
+    <card blueprintId="201_11" horizontal="false" title="Ascension Guns"/>
+    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
+    <card blueprintId="10_8" horizontal="false" title="Houjix &amp; Out Of Nowhere"/>
+    <card blueprintId="106_5" horizontal="false" title="It's A Hit!"/>
+    <card blueprintId="5_55" horizontal="false" title="It's A Trap!"/>
+    <card blueprintId="5_62" horizontal="false" title="Path Of Least Resistance"/>
+    <card blueprintId="1_105" horizontal="false" title="Rebel Barrier"/>
+    <card blueprintId="1_105" horizontal="false" title="Rebel Barrier"/>
+    <card blueprintId="1_105" horizontal="false" title="Rebel Barrier"/>
+    <card blueprintId="1_105" horizontal="false" title="Rebel Barrier"/>
+    <card blueprintId="203_17" horizontal="false" title="Rebel Leadership"/>
+    <card blueprintId="203_17" horizontal="false" title="Rebel Leadership"/>
+    <card blueprintId="203_17" horizontal="false" title="Rebel Leadership"/>
+    <card blueprintId="203_17" horizontal="false" title="Rebel Leadership"/>
+    <card blueprintId="209_22" horizontal="false" title="Rescue In The Clouds"/>
+    <card blueprintId="209_22" horizontal="false" title="Rescue In The Clouds"/>
+    <card blueprintId="209_22" horizontal="false" title="Rescue In The Clouds"/>
+    <card blueprintId="209_22" horizontal="false" title="Rescue In The Clouds"/>
+    <card blueprintId="211_50" horizontal="false" title="Where's Han?"/>
+    <card blueprintId="5_76" horizontal="false" title="Bespin"/>
+    <card blueprintId="5_80" horizontal="true" title="Cloud City: Guest Quarters"/>
+    <card blueprintId="7_114" horizontal="true" title="Cloud City: North Corridor"/>
+    <card blueprintId="5_84" horizontal="true" title="Cloud City: Upper Plaza Corridor"/>
+    <card blueprintId="7_115" horizontal="true" title="Cloud City: West Gallery"/>
+    <card blueprintId="9_58" horizontal="true" title="Home One: War Room"/>
+    <card blueprintId="205_7" horizontal="false" title="Han, Chewie, And The Falcon"/>
+    <card blueprintId="9_74" horizontal="false" title="Home One"/>
+    <card blueprintId="200_64" horizontal="false" title="Overseer"/>
+    <card blueprintId="200_67" horizontal="false" title="Wedge In Red Squadron 1"/>
+    <card blueprintId="7_162" horizontal="false" title="X-wing Laser Cannon"/>
+</deck>
