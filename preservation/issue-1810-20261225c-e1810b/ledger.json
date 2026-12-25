@@ -1,0 +1,91 @@
+{
+ "checked": "Each public File version was fetched from its own swccg.com original URL; its MediaWiki SHA-1 and size match the fetched bytes; SHA-256 recorded. role: replaced = the version an upload on this ticket replaced; new = the version uploaded.",
+ "checked_at": "2026-12-25T08:20:16.067262+00:00",
+ "files": [
+  {
+   "bytes": 6091,
+   "fetched_at": "2026-12-25T08:20:11.147948+00:00",
+   "file": "Open Combat Preparedness Kingery LS 2016.txt",
+   "mime": "application/xml",
+   "path": "preservation/issue-1810-20261225c-e1810b/7e40466baaeba114184823ed15f6b717bc6ff4e8/Open_Combat_Preparedness_Kingery_LS_2016.txt",
+   "role": "replaced",
+   "sha1": "7e40466baaeba114184823ed15f6b717bc6ff4e8",
+   "sha256": "9829b52388d25b3fb09ec43fd4dc26cfd7537cfaeab4a65110f70249ff325127",
+   "size": 6091,
+   "timestamp": "2026-12-25T06:51:14Z",
+   "title": "File:Open Combat Preparedness Kingery LS 2016.txt",
+   "url": "https://swccg.com/wiki/images/archive/9/9c/20261225080714%21Open_Combat_Preparedness_Kingery_LS_2016.txt"
+  },
+  {
+   "bytes": 6089,
+   "fetched_at": "2026-12-25T08:20:10.455920+00:00",
+   "file": "Open Combat Preparedness Kingery LS 2016.txt",
+   "mime": "application/xml",
+   "path": "preservation/issue-1810-20261225c-e1810b/5b61bf6223ac04c06733ce16d5345d574ae751f7/Open_Combat_Preparedness_Kingery_LS_2016.txt",
+   "role": "new",
+   "sha1": "5b61bf6223ac04c06733ce16d5345d574ae751f7",
+   "sha256": "847278ae8abe9a77c9b7dd24017164d1469a68e45abaee88d670b641f5522ee9",
+   "size": 6089,
+   "timestamp": "2026-12-25T08:07:14Z",
+   "title": "File:Open Combat Preparedness Kingery LS 2016.txt",
+   "url": "https://swccg.com/wiki/images/9/9c/Open_Combat_Preparedness_Kingery_LS_2016.txt"
+  },
+  {
+   "bytes": 6105,
+   "fetched_at": "2026-12-25T08:20:13.220291+00:00",
+   "file": "Open EOps Li DS 2016 Worlds.txt",
+   "mime": "application/xml",
+   "path": "preservation/issue-1810-20261225c-e1810b/7b0ee0db50ba679dd78ab1bf3f10b3de0a651866/Open_EOps_Li_DS_2016_Worlds.txt",
+   "role": "replaced",
+   "sha1": "7b0ee0db50ba679dd78ab1bf3f10b3de0a651866",
+   "sha256": "d4a6cd793e15aa296a0fdde193f623ed2fcb70d3bc640d92f1ebaa574cc2ad33",
+   "size": 6105,
+   "timestamp": "2026-12-25T05:51:21Z",
+   "title": "File:Open EOps Li DS 2016 Worlds.txt",
+   "url": "https://swccg.com/wiki/images/archive/6/66/20261225080727%21Open_EOps_Li_DS_2016_Worlds.txt"
+  },
+  {
+   "bytes": 6249,
+   "fetched_at": "2026-12-25T08:20:12.274342+00:00",
+   "file": "Open EOps Li DS 2016 Worlds.txt",
+   "mime": "application/xml",
+   "path": "preservation/issue-1810-20261225c-e1810b/449721b20de5813b8fe712f475e46f6c21700d6e/Open_EOps_Li_DS_2016_Worlds.txt",
+   "role": "new",
+   "sha1": "449721b20de5813b8fe712f475e46f6c21700d6e",
+   "sha256": "fc4f53b57d8660418738d6d59d132aef9d54bdc5e06221b17de2e8c5e12dfd57",
+   "size": 6249,
+   "timestamp": "2026-12-25T08:07:27Z",
+   "title": "File:Open EOps Li DS 2016 Worlds.txt",
+   "url": "https://swccg.com/wiki/images/6/66/Open_EOps_Li_DS_2016_Worlds.txt"
+  },
+  {
+   "bytes": 6362,
+   "fetched_at": "2026-12-25T08:20:15.260497+00:00",
+   "file": "Open We'll Handle This Gravener LS 2016 MPC.txt",
+   "mime": "application/xml",
+   "path": "preservation/issue-1810-20261225c-e1810b/3f74d4c57002ba2716c1e769efcfa9e2210a6707/Open_We'll_Handle_This_Gravener_LS_2016_MPC.txt",
+   "role": "replaced",
+   "sha1": "3f74d4c57002ba2716c1e769efcfa9e2210a6707",
+   "sha256": "b88cdd64437d1741d912aab0849f8bbcde75fc6e0228aced00cee5f8ce5273e1",
+   "size": 6362,
+   "timestamp": "2026-12-25T06:46:11Z",
+   "title": "File:Open We'll Handle This Gravener LS 2016 MPC.txt",
+   "url": "https://swccg.com/wiki/images/archive/e/ee/20261225080723%21Open_We%27ll_Handle_This_Gravener_LS_2016_MPC.txt"
+  },
+  {
+   "bytes": 6360,
+   "fetched_at": "2026-12-25T08:20:14.185913+00:00",
+   "file": "Open We'll Handle This Gravener LS 2016 MPC.txt",
+   "mime": "application/xml",
+   "path": "preservation/issue-1810-20261225c-e1810b/f7ad8f1159afabc53d25ab120b73f0cba46a566e/Open_We'll_Handle_This_Gravener_LS_2016_MPC.txt",
+   "role": "new",
+   "sha1": "f7ad8f1159afabc53d25ab120b73f0cba46a566e",
+   "sha256": "730a9b106e28e363ba2b72fb100a56aae3437fd488165a7f021f32084a1ab6c3",
+   "size": 6360,
+   "timestamp": "2026-12-25T08:07:23Z",
+   "title": "File:Open We'll Handle This Gravener LS 2016 MPC.txt",
+   "url": "https://swccg.com/wiki/images/e/ee/Open_We%27ll_Handle_This_Gravener_LS_2016_MPC.txt"
+  }
+ ],
+ "ticket": "https://github.com/swccg-guild/work/issues/1810"
+}
