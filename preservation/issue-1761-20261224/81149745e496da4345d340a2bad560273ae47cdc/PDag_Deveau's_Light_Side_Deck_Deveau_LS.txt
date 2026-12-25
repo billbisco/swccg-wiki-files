@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- Hunchback played: GEMP has no card with its text; 2_10 (Hunchback) stands in -->
+    <!-- Wioslea played: GEMP has no card with its text; 1_33 (Wioslea) stands in -->
+    <!-- R4-E1 (Arfour-Eeone) played: GEMP has no card with its text; 1_25 (R4-E1 (Arfour-Eeone)) stands in -->
+    <card blueprintId="2_3o" horizontal="false" title="Chewbacca"/>
+    <card blueprintId="3_23o" horizontal="false" title="Toryn Farr"/>
+    <card blueprintId="2_23o" horizontal="false" title="Wedge Antilles"/>
+    <card blueprintId="2_23o" horizontal="false" title="Wedge Antilles"/>
+    <card blueprintId="2_10" horizontal="false" title="Hunchback"/>
+    <card blueprintId="1_16" horizontal="false" title="Leesub Sirln"/>
+    <card blueprintId="1_33" horizontal="false" title="Wioslea"/>
+    <card blueprintId="1_25" horizontal="false" title="R4-E1 (Arfour-Eeone)"/>
+    <card blueprintId="2_14" horizontal="false" title="R2-D2 (Artoo-Detoo)"/>
+    <card blueprintId="2_14" horizontal="false" title="R2-D2 (Artoo-Detoo)"/>
+    <card blueprintId="1_32o" horizontal="false" title="WED-9-M1 'Bantha' Droid"/>
+    <card blueprintId="3_37" horizontal="false" title="Ice Storm"/>
+    <card blueprintId="3_37" horizontal="false" title="Ice Storm"/>
+    <card blueprintId="4_21o" horizontal="false" title="Do, Or Do Not"/>
+    <card blueprintId="4_21o" horizontal="false" title="Do, Or Do Not"/>
+    <card blueprintId="4_41" horizontal="false" title="Wars Not Make One Great"/>
+    <card blueprintId="4_41" horizontal="false" title="Wars Not Make One Great"/>
+    <card blueprintId="4_16" horizontal="false" title="Anger, Fear, Aggression"/>
+    <card blueprintId="4_16" horizontal="false" title="Anger, Fear, Aggression"/>
+    <card blueprintId="4_16" horizontal="false" title="Anger, Fear, Aggression"/>
+    <card blueprintId="4_16" horizontal="false" title="Anger, Fear, Aggression"/>
+    <card blueprintId="4_16" horizontal="false" title="Anger, Fear, Aggression"/>
+    <card blueprintId="4_27" horizontal="false" title="Never Tell Me The Odds"/>
+    <card blueprintId="4_27" horizontal="false" title="Never Tell Me The Odds"/>
+    <card blueprintId="4_27" horizontal="false" title="Never Tell Me The Odds"/>
+    <card blueprintId="4_27" horizontal="false" title="Never Tell Me The Odds"/>
+    <card blueprintId="4_27" horizontal="false" title="Never Tell Me The Odds"/>
+    <card blueprintId="4_27" horizontal="false" title="Never Tell Me The Odds"/>
+    <card blueprintId="4_27" horizontal="false" title="Never Tell Me The Odds"/>
+    <card blueprintId="4_27" horizontal="false" title="Never Tell Me The Odds"/>
+    <card blueprintId="4_45" horizontal="false" title="Away Put Your Weapon"/>
+    <card blueprintId="4_52" horizontal="false" title="I Have A Bad Feeling About This"/>
+    <card blueprintId="4_52" horizontal="false" title="I Have A Bad Feeling About This"/>
+    <card blueprintId="1_90" horizontal="false" title="It Could Be Worse"/>
+    <card blueprintId="1_90" horizontal="false" title="It Could Be Worse"/>
+    <card blueprintId="4_58o" horizontal="false" title="Recoil In Fear"/>
+    <card blueprintId="4_58o" horizontal="false" title="Recoil In Fear"/>
+    <card blueprintId="4_58o" horizontal="false" title="Recoil In Fear"/>
+    <card blueprintId="3_61" horizontal="true" title="Hoth: Main Power Generators (1st Marker)"/>
+    <card blueprintId="3_56" horizontal="true" title="Hoth: Defensive Perimeter (3rd Marker)"/>
+    <card blueprintId="3_56" horizontal="true" title="Hoth: Defensive Perimeter (3rd Marker)"/>
+    <card blueprintId="3_63" horizontal="true" title="Hoth: Snow Trench (2nd Marker)"/>
+    <card blueprintId="3_63" horizontal="true" title="Hoth: Snow Trench (2nd Marker)"/>
+    <card blueprintId="3_60o" horizontal="false" title="Hoth: Echo Med Lab"/>
+    <card blueprintId="3_58" horizontal="true" title="Hoth: Echo Corridor"/>
+    <card blueprintId="3_57" horizontal="true" title="Hoth: Echo Command Center (War Room)"/>
+    <card blueprintId="3_57" horizontal="true" title="Hoth: Echo Command Center (War Room)"/>
+    <card blueprintId="2_73o" horizontal="false" title="Tantive IV"/>
+    <card blueprintId="103_1" horizontal="false" title="Gold Leader In Gold 1"/>
+    <card blueprintId="103_2" horizontal="false" title="Red Leader In Red 1"/>
+    <card blueprintId="1_140" horizontal="false" title="Corellian Corvette"/>
+    <card blueprintId="1_140" horizontal="false" title="Corellian Corvette"/>
+    <card blueprintId="3_68" horizontal="false" title="Rogue 3"/>
+    <card blueprintId="3_69o" horizontal="false" title="Snowspeeder"/>
+    <card blueprintId="3_69o" horizontal="false" title="Snowspeeder"/>
+    <card blueprintId="3_69o" horizontal="false" title="Snowspeeder"/>
+    <card blueprintId="3_69o" horizontal="false" title="Snowspeeder"/>
+    <card blueprintId="1_155o" horizontal="false" title="Jedi Lightsaber"/>
+</deck>

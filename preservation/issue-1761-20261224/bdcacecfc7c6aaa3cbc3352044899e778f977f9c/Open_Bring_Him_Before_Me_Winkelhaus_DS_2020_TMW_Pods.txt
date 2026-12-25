@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- Bring Him Before Me / Take Your Father's Place played: GEMP has no card with its text; 9_151 (Bring Him Before Me) stands in -->
+    <!-- Admiral Trench played: GEMP has no card with its text; 212_5 (Admiral Trench) stands in -->
+    <!-- Allegiant General Pryde played: GEMP has no card with its text; 212_6 (Allegiant General Pryde) stands in -->
+    <!-- Aurra Sing With Blaster Rifle played: GEMP has no card with its text; 212_3 (Aurra Sing With Blaster Rifle) stands in -->
+    <!-- Captain Phasma played: GEMP has no card with its text; 204_38 (Captain Phasma) stands in -->
+    <!-- Count Dooku played: GEMP has no card with its text; 200_76 (Count Dooku) stands in -->
+    <!-- Darth Maul With Lightsaber played: GEMP has no card with its text; 14_77 (Darth Maul With Lightsaber) stands in -->
+    <!-- Darth Vader With Lightsaber played: GEMP has no card with its text; 108_6 (Darth Vader With Lightsaber) stands in -->
+    <!-- Darth Vader, Emperor's Enforcer played: GEMP has no card with its text; 208_30 (Darth Vader, Emperor's Enforcer) stands in -->
+    <!-- Dr. Evazan & •Ponda Baba played: GEMP has no card with its text; 10_37 (Dr. Evazan & Ponda Baba) stands in -->
+    <!-- Emperor Palpatine played: GEMP has no card with its text; 9_109 (Emperor Palpatine) stands in -->
+    <!-- FN-2003 played: GEMP has no card with its text; 204_39 (FN-2003) stands in -->
+    <!-- FN-2199 (Nines) played: GEMP has no card with its text; 208_31 (FN-2199 (Nines)) stands in -->
+    <!-- General Grievous played: GEMP has no card with its text; 203_27 (General Grievous) stands in -->
+    <!-- General Hux played: GEMP has no card with its text; 204_41 (General Hux) stands in -->
+    <!-- Grand Moff Tarkin (V) played: GEMP has no card with its text; 200_82 (Grand Moff Tarkin) stands in -->
+    <!-- Kylo Ren With Lightsaber played: GEMP has no card with its text; 209_37 (Kylo Ren With Lightsaber) stands in -->
+    <!-- Lieutenant Dopheld Mitaka played: GEMP has no card with its text; 208_33 (Lieutenant Dopheld Mitaka) stands in -->
+    <!-- Mara Jade With Lightsaber played: GEMP has no card with its text; 200_86 (Mara Jade With Lightsaber) stands in -->
+    <!-- Sim Aloo (V) played: GEMP has no card with its text; 205_15 (Sim Aloo) stands in -->
+    <!-- Supreme Leader Snoke played: GEMP has no card with its text; 209_39 (Supreme Leader Snoke) stands in -->
+    <!-- Bow To The First Order played: GEMP has no card with its text; 204_47 (Bow To The First Order) stands in -->
+    <!-- Emperor's Power played: GEMP has no card with its text; 9_123 (Emperor's Power) stands in -->
+    <!-- Imperial Decree (V) played: GEMP has no card with its text; 200_108 (Imperial Decree) stands in -->
+    <!-- Insignificant Rebellion played: GEMP has no card with its text; 9_127 (Insignificant Rebellion) stands in -->
+    <!-- Knowledge And Defense (V) (PC Errata 2016 errata post) played: GEMP has no card with its text; 200_110 (Knowledge And Defense) stands in -->
+    <!-- Kuat Drive Yards (V) played: GEMP has no card with its text; 200_111 (Kuat Drive Yards) stands in -->
+    <!-- No Escape played: GEMP has no card with its text; 112_16 (No Escape) stands in -->
+    <!-- Security Precautions (V) played: GEMP has no card with its text; 207_26 (Security Precautions) stands in -->
+    <!-- Specter Of The Supreme Leader played: GEMP has no card with its text; 207_27 (Specter Of The Supreme Leader) stands in -->
+    <!-- Tarkin's Bounty (V) played: GEMP has no card with its text; 208_41 (Tarkin's Bounty) stands in -->
+    <!-- Your Destiny played: GEMP has no card with its text; 9_134 (Your Destiny) stands in -->
+    <!-- A Dark Time For The Rebellion (V) played: GEMP has no card with its text; 201_33 (A Dark Time For The Rebellion) stands in -->
+    <!-- Cold Feet (V) played: GEMP has no card with its text; 201_35 (Cold Feet) stands in -->
+    <!-- Force Lightning played: GEMP has no card with its text; 9_136 (Force Lightning) stands in -->
+    <!-- Imbalance & •Kintan Strider played: GEMP has no card with its text; 200_122 (Imbalance & Kintan Strider) stands in -->
+    <!-- Imperial Command played: GEMP has no card with its text; 9_137 (Imperial Command) stands in -->
+    <!-- Lana Dobreed & •Sacrifice played: GEMP has no card with its text; 209_48 (Lana Dobreed & Sacrifice) stands in -->
+    <!-- Point Man (V) played: GEMP has no card with its text; 205_20 (Point Man) stands in -->
+    <!-- Sith Fury (V) played: GEMP has no card with its text; 200_123 (Sith Fury) stands in -->
+    <!-- Slip Sliding Away (V) played: GEMP has no card with its text; 212_4 (Slip Sliding Away) stands in -->
+    <!-- They're Still Coming Through! played: GEMP has no card with its text; 12_161 (They're Still Coming Through!) stands in -->
+    <!-- Trade Federation Tactics (V) played: GEMP has no card with its text; 211_14 (Trade Federation Tactics) stands in -->
+    <!-- We Must Accelerate Our Plans played: GEMP has no card with its text; 12_163 (We Must Accelerate Our Plans) stands in -->
+    <!-- Blockade Flagship: Bridge played: GEMP has no card with its text; 12_164 (Blockade Flagship: Bridge) stands in -->
+    <!-- Cloud City: Upper Walkway played: GEMP has no card with its text; 7_273 (Cloud City: Upper Walkway) stands in -->
+    <!-- Death Star II: Throne Room played: GEMP has no card with its text; 9_147 (Death Star II: Throne Room) stands in -->
+    <!-- Mustafar played: GEMP has no card with its text; 210_39 (Mustafar) stands in -->
+    <!-- Mustafar: Vader's Castle played: GEMP has no card with its text; 209_50 (Mustafar: Vader's Castle) stands in -->
+    <!-- Invisible Hand played: GEMP has no card with its text; 211_23 (Invisible Hand) stands in -->
+    <!-- Zuckuss In Mist Hunter played: GEMP has no card with its text; 110_12 (Zuckuss In Mist Hunter) stands in -->
+    <!-- Blizzard 4 played: GEMP has no card with its text; 13_56 (Blizzard 4) stands in -->
+    <card blueprintId="9_151" horizontal="false" title="Bring Him Before Me"/>
+    <card blueprintId="212_5" horizontal="false" title="Admiral Trench"/>
+    <card blueprintId="212_6" horizontal="false" title="Allegiant General Pryde"/>
+    <card blueprintId="212_3" horizontal="false" title="Aurra Sing With Blaster Rifle"/>
+    <card blueprintId="204_38" horizontal="false" title="Captain Phasma"/>
+    <card blueprintId="200_76" horizontal="false" title="Count Dooku"/>
+    <card blueprintId="14_77" horizontal="false" title="Darth Maul With Lightsaber"/>
+    <card blueprintId="108_6" horizontal="false" title="Darth Vader With Lightsaber"/>
+    <card blueprintId="208_30" horizontal="false" title="Darth Vader, Emperor's Enforcer"/>
+    <card blueprintId="10_37" horizontal="false" title="Dr. Evazan &amp; Ponda Baba"/>
+    <card blueprintId="9_109" horizontal="false" title="Emperor Palpatine"/>
+    <card blueprintId="9_109" horizontal="false" title="Emperor Palpatine"/>
+    <card blueprintId="204_39" horizontal="false" title="FN-2003"/>
+    <card blueprintId="208_31" horizontal="false" title="FN-2199 (Nines)"/>
+    <card blueprintId="203_27" horizontal="false" title="General Grievous"/>
+    <card blueprintId="204_41" horizontal="false" title="General Hux"/>
+    <card blueprintId="200_82" horizontal="false" title="Grand Moff Tarkin"/>
+    <card blueprintId="209_37" horizontal="false" title="Kylo Ren With Lightsaber"/>
+    <card blueprintId="208_33" horizontal="false" title="Lieutenant Dopheld Mitaka"/>
+    <card blueprintId="200_86" horizontal="false" title="Mara Jade With Lightsaber"/>
+    <card blueprintId="205_15" horizontal="false" title="Sim Aloo"/>
+    <card blueprintId="209_39" horizontal="false" title="Supreme Leader Snoke"/>
+    <card blueprintId="204_47" horizontal="false" title="Bow To The First Order"/>
+    <card blueprintId="9_123" horizontal="false" title="Emperor's Power"/>
+    <card blueprintId="200_108" horizontal="false" title="Imperial Decree"/>
+    <card blueprintId="9_127" horizontal="false" title="Insignificant Rebellion"/>
+    <card blueprintId="200_110" horizontal="false" title="Knowledge And Defense"/>
+    <card blueprintId="200_111" horizontal="false" title="Kuat Drive Yards"/>
+    <card blueprintId="112_16" horizontal="false" title="No Escape"/>
+    <card blueprintId="207_26" horizontal="false" title="Security Precautions"/>
+    <card blueprintId="207_27" horizontal="false" title="Specter Of The Supreme Leader"/>
+    <card blueprintId="207_27" horizontal="false" title="Specter Of The Supreme Leader"/>
+    <card blueprintId="208_41" horizontal="false" title="Tarkin's Bounty"/>
+    <card blueprintId="9_134" horizontal="false" title="Your Destiny"/>
+    <card blueprintId="201_33" horizontal="false" title="A Dark Time For The Rebellion"/>
+    <card blueprintId="201_35" horizontal="false" title="Cold Feet"/>
+    <card blueprintId="9_136" horizontal="false" title="Force Lightning"/>
+    <card blueprintId="200_122" horizontal="false" title="Imbalance &amp; Kintan Strider"/>
+    <card blueprintId="9_137" horizontal="false" title="Imperial Command"/>
+    <card blueprintId="9_137" horizontal="false" title="Imperial Command"/>
+    <card blueprintId="209_48" horizontal="false" title="Lana Dobreed &amp; Sacrifice"/>
+    <card blueprintId="205_20" horizontal="false" title="Point Man"/>
+    <card blueprintId="205_20" horizontal="false" title="Point Man"/>
+    <card blueprintId="200_123" horizontal="false" title="Sith Fury"/>
+    <card blueprintId="212_4" horizontal="false" title="Slip Sliding Away"/>
+    <card blueprintId="12_161" horizontal="false" title="They're Still Coming Through!"/>
+    <card blueprintId="12_161" horizontal="false" title="They're Still Coming Through!"/>
+    <card blueprintId="211_14" horizontal="false" title="Trade Federation Tactics"/>
+    <card blueprintId="211_14" horizontal="false" title="Trade Federation Tactics"/>
+    <card blueprintId="12_163" horizontal="false" title="We Must Accelerate Our Plans"/>
+    <card blueprintId="12_163" horizontal="false" title="We Must Accelerate Our Plans"/>
+    <card blueprintId="12_164" horizontal="true" title="Blockade Flagship: Bridge"/>
+    <card blueprintId="7_273" horizontal="true" title="Cloud City: Upper Walkway"/>
+    <card blueprintId="9_147" horizontal="true" title="Death Star II: Throne Room"/>
+    <card blueprintId="210_39" horizontal="false" title="Mustafar"/>
+    <card blueprintId="209_50" horizontal="true" title="Mustafar: Vader's Castle"/>
+    <card blueprintId="211_23" horizontal="false" title="Invisible Hand"/>
+    <card blueprintId="110_12" horizontal="false" title="Zuckuss In Mist Hunter"/>
+    <card blueprintId="13_56" horizontal="false" title="Blizzard 4"/>
+</deck>

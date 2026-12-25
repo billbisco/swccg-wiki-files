@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- ISB Operations / Empire's Sinister Agents played: GEMP has no card with its text; 7_299 (ISB Operations) stands in -->
+    <!-- 5D6-RA-7 (Fivedesix) (V) played: GEMP has no card with its text; 200_72 (5D6-RA-7 (Fivedesix)) stands in -->
+    <!-- Admiral Chiraneau played: GEMP has no card with its text; 9_97 (Admiral Chiraneau) stands in -->
+    <!-- Admiral Ozzel (PC Errata 2018 E card) played: GEMP has no card with its text; 3_82 (Admiral Ozzel) stands in -->
+    <!-- Agent Kallus played: GEMP has no card with its text; 203_22 (Agent Kallus) stands in -->
+    <!-- Captain Jonus played: GEMP has no card with its text; 9_101 (Captain Jonus) stands in -->
+    <!-- Colonel Wullf Yularen (V) played: GEMP has no card with its text; 201_22 (Colonel Wullf Yularen) stands in -->
+    <!-- Commander Merrejk played: GEMP has no card with its text; 9_106 (Commander Merrejk) stands in -->
+    <!-- Corporal Vandolay (V) played: GEMP has no card with its text; 201_23 (Corporal Vandolay) stands in -->
+    <!-- Darth Vader, Emperor's Enforcer played: GEMP has no card with its text; 208_30 (Darth Vader, Emperor's Enforcer) stands in -->
+    <!-- Emperor Palpatine played: GEMP has no card with its text; 9_109 (Emperor Palpatine) stands in -->
+    <!-- General Nevar played: GEMP has no card with its text; 202_10 (General Nevar) stands in -->
+    <!-- Grand Admiral Thrawn played: GEMP has no card with its text; 10_40 (Grand Admiral Thrawn) stands in -->
+    <!-- Lord Maul With Lightsaber played: GEMP has no card with its text; 208_34 (Lord Maul With Lightsaber) stands in -->
+    <!-- Lt. Pol Treidum (V) played: GEMP has no card with its text; 201_26 (Lt. Pol Treidum) stands in -->
+    <!-- Moff Gideon played: GEMP has no card with its text; 212_2 (Moff Gideon) stands in -->
+    <!-- Tarkin (V) played: GEMP has no card with its text; 204_45 (Tarkin) stands in -->
+    <!-- Veers (V) played: GEMP has no card with its text; 206_11 (Veers) stands in -->
+    <!-- Ysanne Isard played: GEMP has no card with its text; 200_92 (Ysanne Isard) stands in -->
+    <!-- Abyss played: GEMP has no card with its text; 5_111 (Abyss) stands in -->
+    <!-- Crush The Rebellion played: GEMP has no card with its text; 109_9 (Crush The Rebellion) stands in -->
+    <!-- Endor Shield (V) played: GEMP has no card with its text; 201_29 (Endor Shield) stands in -->
+    <!-- Image Of The Dark Lord (V) played: GEMP has no card with its text; 200_107 (Image Of The Dark Lord) stands in -->
+    <!-- Imperial Arrest Order played: GEMP has no card with its text; 8_126 (Imperial Arrest Order) stands in -->
+    <!-- Imperial Decree (V) played: GEMP has no card with its text; 200_108 (Imperial Decree) stands in -->
+    <!-- Knowledge And Defense (V) (PC Errata 2016 errata post) played: GEMP has no card with its text; 200_110 (Knowledge And Defense) stands in -->
+    <!-- Kuat Drive Yards (V) played: GEMP has no card with its text; 200_111 (Kuat Drive Yards) stands in -->
+    <!-- Tarkin's Bounty (V) played: GEMP has no card with its text; 208_41 (Tarkin's Bounty) stands in -->
+    <!-- A Dark Time For The Rebellion (V) played: GEMP has no card with its text; 201_33 (A Dark Time For The Rebellion) stands in -->
+    <!-- Cold Feet (V) played: GEMP has no card with its text; 201_35 (Cold Feet) stands in -->
+    <!-- Death Squadron Assignment played: GEMP has no card with its text; 209_47 (Death Squadron Assignment) stands in -->
+    <!-- Force Push (V) played: GEMP has no card with its text; 200_120 (Force Push) stands in -->
+    <!-- Ghhhk & Those Rebels Won't Escape Us played: GEMP has no card with its text; 10_39 (Ghhhk & Those Rebels Won't Escape Us) stands in -->
+    <!-- I Can't Shake Him! (V) played: GEMP has no card with its text; 200_121 (I Can't Shake Him!) stands in -->
+    <!-- Imbalance & •Kintan Strider played: GEMP has no card with its text; 200_122 (Imbalance & Kintan Strider) stands in -->
+    <!-- Imperial Command played: GEMP has no card with its text; 9_137 (Imperial Command) stands in -->
+    <!-- Nevar Yalnal played: GEMP has no card with its text; 1_261 (Nevar Yalnal) stands in -->
+    <!-- Slip Sliding Away (V) played: GEMP has no card with its text; 212_4 (Slip Sliding Away) stands in -->
+    <!-- Trample played: GEMP has no card with its text; 3_138 (Trample) stands in -->
+    <!-- We Must Accelerate Our Plans played: GEMP has no card with its text; 12_163 (We Must Accelerate Our Plans) stands in -->
+    <!-- Blockade Flagship: Bridge played: GEMP has no card with its text; 12_164 (Blockade Flagship: Bridge) stands in -->
+    <!-- Coruscant: Imperial Square played: GEMP has no card with its text; 7_278 (Coruscant: Imperial Square) stands in -->
+    <!-- Executor: Docking Bay played: GEMP has no card with its text; 7_282 (Executor: Docking Bay) stands in -->
+    <!-- Hoth: Defensive Perimeter (3rd Marker) (Dark) played: GEMP has no card with its text; 3_144 (Hoth: Defensive Perimeter (3rd Marker)) stands in -->
+    <!-- Kashyyyk (Dark) played: GEMP has no card with its text; 2_146 (Kashyyyk) stands in -->
+    <!-- Mustafar played: GEMP has no card with its text; 210_39 (Mustafar) stands in -->
+    <!-- Mustafar: Vader's Castle played: GEMP has no card with its text; 209_50 (Mustafar: Vader's Castle) stands in -->
+    <!-- Mara Jade In VT-49 Decimator played: GEMP has no card with its text; 208_58 (Mara Jade In VT-49 Decimator) stands in -->
+    <!-- Stalker (V) played: GEMP has no card with its text; 201_41 (Stalker) stands in -->
+    <!-- Vengeance (V) played: GEMP has no card with its text; 211_24 (Vengeance) stands in -->
+    <!-- Blizzard 1 (PC Errata 2018 E card) played: GEMP has no card with its text; 3_154 (Blizzard 1) stands in -->
+    <!-- Blizzard 2 (V) played: GEMP has no card with its text; 200_139 (Blizzard 2) stands in -->
+    <!-- Blizzard 4 played: GEMP has no card with its text; 13_56 (Blizzard 4) stands in -->
+    <!-- Marquand In Blizzard 6 played: GEMP has no card with its text; 210_38 (Marquand In Blizzard 6) stands in -->
+    <card blueprintId="7_299" horizontal="false" title="ISB Operations"/>
+    <card blueprintId="200_72" horizontal="false" title="5D6-RA-7 (Fivedesix)"/>
+    <card blueprintId="9_97" horizontal="false" title="Admiral Chiraneau"/>
+    <card blueprintId="3_82" horizontal="false" title="Admiral Ozzel"/>
+    <card blueprintId="203_22" horizontal="false" title="Agent Kallus"/>
+    <card blueprintId="9_101" horizontal="false" title="Captain Jonus"/>
+    <card blueprintId="201_22" horizontal="false" title="Colonel Wullf Yularen"/>
+    <card blueprintId="9_106" horizontal="false" title="Commander Merrejk"/>
+    <card blueprintId="201_23" horizontal="false" title="Corporal Vandolay"/>
+    <card blueprintId="208_30" horizontal="false" title="Darth Vader, Emperor's Enforcer"/>
+    <card blueprintId="9_109" horizontal="false" title="Emperor Palpatine"/>
+    <card blueprintId="202_10" horizontal="false" title="General Nevar"/>
+    <card blueprintId="10_40" horizontal="false" title="Grand Admiral Thrawn"/>
+    <card blueprintId="208_34" horizontal="false" title="Lord Maul With Lightsaber"/>
+    <card blueprintId="201_26" horizontal="false" title="Lt. Pol Treidum"/>
+    <card blueprintId="212_2" horizontal="false" title="Moff Gideon"/>
+    <card blueprintId="204_45" horizontal="false" title="Tarkin"/>
+    <card blueprintId="206_11" horizontal="false" title="Veers"/>
+    <card blueprintId="200_92" horizontal="false" title="Ysanne Isard"/>
+    <card blueprintId="5_111" horizontal="false" title="Abyss"/>
+    <card blueprintId="109_9" horizontal="false" title="Crush The Rebellion"/>
+    <card blueprintId="201_29" horizontal="false" title="Endor Shield"/>
+    <card blueprintId="200_107" horizontal="false" title="Image Of The Dark Lord"/>
+    <card blueprintId="8_126" horizontal="false" title="Imperial Arrest Order"/>
+    <card blueprintId="200_108" horizontal="false" title="Imperial Decree"/>
+    <card blueprintId="200_110" horizontal="false" title="Knowledge And Defense"/>
+    <card blueprintId="200_111" horizontal="false" title="Kuat Drive Yards"/>
+    <card blueprintId="208_41" horizontal="false" title="Tarkin's Bounty"/>
+    <card blueprintId="201_33" horizontal="false" title="A Dark Time For The Rebellion"/>
+    <card blueprintId="201_35" horizontal="false" title="Cold Feet"/>
+    <card blueprintId="209_47" horizontal="false" title="Death Squadron Assignment"/>
+    <card blueprintId="209_47" horizontal="false" title="Death Squadron Assignment"/>
+    <card blueprintId="209_47" horizontal="false" title="Death Squadron Assignment"/>
+    <card blueprintId="200_120" horizontal="false" title="Force Push"/>
+    <card blueprintId="10_39" horizontal="false" title="Ghhhk &amp; Those Rebels Won't Escape Us"/>
+    <card blueprintId="200_121" horizontal="false" title="I Can't Shake Him!"/>
+    <card blueprintId="200_122" horizontal="false" title="Imbalance &amp; Kintan Strider"/>
+    <card blueprintId="9_137" horizontal="false" title="Imperial Command"/>
+    <card blueprintId="9_137" horizontal="false" title="Imperial Command"/>
+    <card blueprintId="1_261" horizontal="false" title="Nevar Yalnal"/>
+    <card blueprintId="212_4" horizontal="false" title="Slip Sliding Away"/>
+    <card blueprintId="3_138" horizontal="false" title="Trample"/>
+    <card blueprintId="12_163" horizontal="false" title="We Must Accelerate Our Plans"/>
+    <card blueprintId="12_163" horizontal="false" title="We Must Accelerate Our Plans"/>
+    <card blueprintId="12_163" horizontal="false" title="We Must Accelerate Our Plans"/>
+    <card blueprintId="12_164" horizontal="true" title="Blockade Flagship: Bridge"/>
+    <card blueprintId="7_278" horizontal="true" title="Coruscant: Imperial Square"/>
+    <card blueprintId="7_282" horizontal="true" title="Executor: Docking Bay"/>
+    <card blueprintId="3_144" horizontal="true" title="Hoth: Defensive Perimeter (3rd Marker)"/>
+    <card blueprintId="2_146" horizontal="false" title="Kashyyyk"/>
+    <card blueprintId="210_39" horizontal="false" title="Mustafar"/>
+    <card blueprintId="209_50" horizontal="true" title="Mustafar: Vader's Castle"/>
+    <card blueprintId="208_58" horizontal="false" title="Mara Jade In VT-49 Decimator"/>
+    <card blueprintId="201_41" horizontal="false" title="Stalker"/>
+    <card blueprintId="211_24" horizontal="false" title="Vengeance"/>
+    <card blueprintId="3_154" horizontal="false" title="Blizzard 1"/>
+    <card blueprintId="200_139" horizontal="false" title="Blizzard 2"/>
+    <card blueprintId="13_56" horizontal="false" title="Blizzard 4"/>
+    <card blueprintId="210_38" horizontal="false" title="Marquand In Blizzard 6"/>
+</deck>

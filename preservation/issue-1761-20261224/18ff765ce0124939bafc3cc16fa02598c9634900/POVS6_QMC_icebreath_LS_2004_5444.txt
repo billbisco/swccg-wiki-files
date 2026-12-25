@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- Princess Leia (V) (Virtual Set 6: City In The Clouds) (Original) played: GEMP has no card with its text; 1106_17 (Princess Leia) stands in -->
+    <!-- C-3PO (See-Threepio) (V) (Virtual Set 2: Our Most Desperate Hour) (Original) played: GEMP has no card with its text; 1102_3 (C-3PO (See-Threepio)) stands in -->
+    <!-- Luke Skywalker (V) (Virtual Set 1: Legacy) (Numbered) played: GEMP has no card with its text; 1101_5 (Luke Skywalker) stands in -->
+    <!-- Sai'torr Kal Fas (V) (Virtual Set 1: Legacy) (Numbered) played: GEMP has no card with its text; 1101_6 (Sai'torr Kal Fas) stands in -->
+    <!-- Hopping Mad (V) (Virtual Set 6: City In The Clouds) (Original) played: GEMP has no card with its text; 1106_10 (Hopping Mad) stands in -->
+    <!-- Imperial Atrocity (V) (Virtual Set 6: City In The Clouds) (Original) played: GEMP has no card with its text; 1106_11 (Imperial Atrocity) stands in -->
+    <!-- Patrol Craft played: GEMP has no card with its text; 7_153 (Patrol Craft) stands in -->
+    <!-- Anakin's Lightsaber played: GEMP has no card with its text; 3_71 (Anakin's Lightsaber) stands in -->
+    <card blueprintId="109_4" horizontal="false" title="Quiet Mining Colony"/>
+    <card blueprintId="1106_17" horizontal="false" title="Princess Leia"/>
+    <card blueprintId="1106_17" horizontal="false" title="Princess Leia"/>
+    <card blueprintId="1106_17" horizontal="false" title="Princess Leia"/>
+    <card blueprintId="1106_17" horizontal="false" title="Princess Leia"/>
+    <card blueprintId="1_21o" horizontal="false" title="Obi-Wan Kenobi"/>
+    <card blueprintId="12_16" horizontal="false" title="Master Qui-Gon"/>
+    <card blueprintId="12_2" horizontal="false" title="Captain Panaka"/>
+    <card blueprintId="6_47" horizontal="false" title="Yoxgit"/>
+    <card blueprintId="1102_3" horizontal="false" title="C-3PO (See-Threepio)"/>
+    <card blueprintId="5_8" horizontal="false" title="Tibanna Gas Miner"/>
+    <card blueprintId="1101_5" horizontal="false" title="Luke Skywalker"/>
+    <card blueprintId="1101_5" horizontal="false" title="Luke Skywalker"/>
+    <card blueprintId="9_31" horizontal="false" title="Wedge Antilles, Red Squadron Leader"/>
+    <card blueprintId="9_31" horizontal="false" title="Wedge Antilles, Red Squadron Leader"/>
+    <card blueprintId="3_5o" horizontal="false" title="Derek 'Hobbie' Klivian"/>
+    <card blueprintId="112_5" horizontal="false" title="Palace Raider"/>
+    <card blueprintId="112_5" horizontal="false" title="Palace Raider"/>
+    <card blueprintId="112_5" horizontal="false" title="Palace Raider"/>
+    <card blueprintId="112_5" horizontal="false" title="Palace Raider"/>
+    <card blueprintId="112_5" horizontal="false" title="Palace Raider"/>
+    <card blueprintId="11_20" horizontal="false" title="Keeping The Empire Out Forever"/>
+    <card blueprintId="9_39" horizontal="false" title="Squadron Assignments"/>
+    <card blueprintId="1101_6" horizontal="false" title="Sai'torr Kal Fas"/>
+    <card blueprintId="1106_10" horizontal="false" title="Hopping Mad"/>
+    <card blueprintId="1_55" horizontal="false" title="Mantellian Savrip"/>
+    <card blueprintId="1106_11" horizontal="false" title="Imperial Atrocity"/>
+    <card blueprintId="9_33" horizontal="false" title="Honor Of The Jedi"/>
+    <card blueprintId="7_55" horizontal="false" title="Cloud City Celebration"/>
+    <card blueprintId="4_33o" horizontal="false" title="Reflection"/>
+    <card blueprintId="3_32o" horizontal="false" title="Bacta Tank"/>
+    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
+    <card blueprintId="12_66" horizontal="false" title="Rebel Artillery"/>
+    <card blueprintId="12_66" horizontal="false" title="Rebel Artillery"/>
+    <card blueprintId="12_53" horizontal="false" title="All Wings Report In &amp; Darklighter Spin"/>
+    <card blueprintId="10_13" horizontal="false" title="Nar Shaddaa Wind Chimes &amp; Out Of Somewhere"/>
+    <card blueprintId="10_13" horizontal="false" title="Nar Shaddaa Wind Chimes &amp; Out Of Somewhere"/>
+    <card blueprintId="1_87" horizontal="false" title="How Did We Get Into This Mess?"/>
+    <card blueprintId="1_114" horizontal="false" title="Thank The Maker"/>
+    <card blueprintId="1_114" horizontal="false" title="Thank The Maker"/>
+    <card blueprintId="5_80" horizontal="true" title="Cloud City: Guest Quarters"/>
+    <card blueprintId="5_76" horizontal="false" title="Bespin"/>
+    <card blueprintId="5_85" horizontal="false" title="Clouds"/>
+    <card blueprintId="5_77" horizontal="false" title="Bespin: Cloud City"/>
+    <card blueprintId="7_115" horizontal="true" title="Cloud City: West Gallery"/>
+    <card blueprintId="111_2" horizontal="false" title="Artoo-Detoo In Red 5"/>
+    <card blueprintId="111_2" horizontal="false" title="Artoo-Detoo In Red 5"/>
+    <card blueprintId="9_81" horizontal="false" title="Red Squadron 1"/>
+    <card blueprintId="9_81" horizontal="false" title="Red Squadron 1"/>
+    <card blueprintId="9_82" horizontal="false" title="Red Squadron 4"/>
+    <card blueprintId="7_153" horizontal="false" title="Patrol Craft"/>
+    <card blueprintId="7_153" horizontal="false" title="Patrol Craft"/>
+    <card blueprintId="7_153" horizontal="false" title="Patrol Craft"/>
+    <card blueprintId="7_153" horizontal="false" title="Patrol Craft"/>
+    <card blueprintId="3_71" horizontal="false" title="Anakin's Lightsaber"/>
+    <card blueprintId="1_157o" horizontal="false" title="Obi-Wan's Lightsaber"/>
+    <card blueprintId="11_49" horizontal="false" title="Qui-Gon Jinn's Lightsaber"/>
+    <card blueprintId="12_96" horizontal="false" title="Panaka's Blaster"/>
+    <card blueprintId="7_162" horizontal="false" title="X-wing Laser Cannon"/>
+    <card blueprintId="7_162" horizontal="false" title="X-wing Laser Cannon"/>
+</deck>

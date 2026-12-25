@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- No Money, No Parts, No Deal! / You're A Slave? played: GEMP has no card with its text; 12_180 (No Money, No Parts, No Deal!) stands in -->
+    <!-- Dr. Evazan & •Ponda Baba played: GEMP has no card with its text; 10_37 (Dr. Evazan & Ponda Baba) stands in -->
+    <!-- Mara Jade With Lightsaber played: GEMP has no card with its text; 200_86 (Mara Jade With Lightsaber) stands in -->
+    <!-- Sebulba (V) played: GEMP has no card with its text; 211_6 (Sebulba) stands in -->
+    <!-- Watto played: GEMP has no card with its text; 11_65 (Watto) stands in -->
+    <!-- Emperor Palpatine played: GEMP has no card with its text; 9_109 (Emperor Palpatine) stands in -->
+    <!-- Lord Sidious played: GEMP has no card with its text; 208_35 (Lord Sidious) stands in -->
+    <!-- Kylo Ren With Lightsaber played: GEMP has no card with its text; 209_37 (Kylo Ren With Lightsaber) stands in -->
+    <!-- Admiral Motti (V) played: GEMP has no card with its text; 200_73 (Admiral Motti) stands in -->
+    <!-- Admiral Ozzel played: GEMP has no card with its text; 3_82 (Admiral Ozzel) stands in -->
+    <!-- Darth Vader, Emperor's Enforcer played: GEMP has no card with its text; 208_30 (Darth Vader, Emperor's Enforcer) stands in -->
+    <!-- General Veers (V) played: GEMP has no card with its text; 200_81 (General Veers) stands in -->
+    <!-- Grand Admiral Thrawn played: GEMP has no card with its text; 10_40 (Grand Admiral Thrawn) stands in -->
+    <!-- Grand Moff Tarkin (V) played: GEMP has no card with its text; 200_82 (Grand Moff Tarkin) stands in -->
+    <!-- General Grievous played: GEMP has no card with its text; 203_27 (General Grievous) stands in -->
+    <!-- Darth Maul With Lightsaber played: GEMP has no card with its text; 14_77 (Darth Maul With Lightsaber) stands in -->
+    <!-- Knowledge And Defense (V) (PC Errata 2016 errata post) played: GEMP has no card with its text; 200_110 (Knowledge And Defense) stands in -->
+    <!-- Kuat Drive Yards (V) played: GEMP has no card with its text; 200_111 (Kuat Drive Yards) stands in -->
+    <!-- Ni Chuba Na?? played: GEMP has no card with its text; 11_73 (Ni Chuba Na??) stands in -->
+    <!-- Crush The Rebellion played: GEMP has no card with its text; 109_9 (Crush The Rebellion) stands in -->
+    <!-- Imperial Decree (V) played: GEMP has no card with its text; 200_108 (Imperial Decree) stands in -->
+    <!-- No Escape played: GEMP has no card with its text; 112_16 (No Escape) stands in -->
+    <!-- Tarkin's Bounty (V) played: GEMP has no card with its text; 208_41 (Tarkin's Bounty) stands in -->
+    <!-- Tatooine Occupation played: GEMP has no card with its text; 7_244 (Tatooine Occupation) stands in -->
+    <!-- Prepared Defenses played: GEMP has no card with its text; 9_139 (Prepared Defenses) stands in -->
+    <!-- A Dark Time For The Rebellion (V) played: GEMP has no card with its text; 201_33 (A Dark Time For The Rebellion) stands in -->
+    <!-- According To My Design played: GEMP has no card with its text; 201_34 (According To My Design) stands in -->
+    <!-- Cease Fire! played: GEMP has no card with its text; 14_101 (Cease Fire!) stands in -->
+    <!-- Death Squadron Assignment played: GEMP has no card with its text; 209_47 (Death Squadron Assignment) stands in -->
+    <!-- Evader & Monnok played: GEMP has no card with its text; 10_38 (Evader & Monnok) stands in -->
+    <!-- Ghhhk & Those Rebels Won't Escape Us played: GEMP has no card with its text; 10_39 (Ghhhk & Those Rebels Won't Escape Us) stands in -->
+    <!-- Imbalance & •Kintan Strider played: GEMP has no card with its text; 200_122 (Imbalance & Kintan Strider) stands in -->
+    <!-- Imperial Barrier played: GEMP has no card with its text; 1_249 (Imperial Barrier) stands in -->
+    <!-- Imperial Command played: GEMP has no card with its text; 9_137 (Imperial Command) stands in -->
+    <!-- Projective Telepathy played: GEMP has no card with its text; 5_149 (Projective Telepathy) stands in -->
+    <!-- Surface Defense (V) played: GEMP has no card with its text; 200_125 (Surface Defense) stands in -->
+    <!-- Watto's Chance Cube played: GEMP has no card with its text; 11_90 (Watto's Chance Cube) stands in -->
+    <!-- Tatooine: Mos Espa (V) played: GEMP has no card with its text; 208_56 (Tatooine: Mos Espa) stands in -->
+    <!-- Tatooine: Watto's Junkyard (Dark) played: GEMP has no card with its text; 12_178 (Tatooine: Watto's Junkyard) stands in -->
+    <!-- Mustafar played: GEMP has no card with its text; 210_39 (Mustafar) stands in -->
+    <!-- Mustafar: Vader's Castle played: GEMP has no card with its text; 209_50 (Mustafar: Vader's Castle) stands in -->
+    <!-- Tatooine (Dark) (Coruscant) played: GEMP has no card with its text; 12_175 (Tatooine) stands in -->
+    <!-- Executor played: GEMP has no card with its text; 4_167 (Executor) stands in -->
+    <!-- Stalker (V) played: GEMP has no card with its text; 201_41 (Stalker) stands in -->
+    <!-- Tyrant played: GEMP has no card with its text; 3_153 (Tyrant) stands in -->
+    <!-- Vengeance (V) played: GEMP has no card with its text; 211_24 (Vengeance) stands in -->
+    <!-- Blizzard 4 played: GEMP has no card with its text; 13_56 (Blizzard 4) stands in -->
+    <!-- Blizzard Scout 1 (V) played: GEMP has no card with its text; 200_140 (Blizzard Scout 1) stands in -->
+    <!-- Marquand In Blizzard 6 played: GEMP has no card with its text; 210_38 (Marquand In Blizzard 6) stands in -->
+    <!-- Tempest Scout 6 played: GEMP has no card with its text; 8_177 (Tempest Scout 6) stands in -->
+    <card blueprintId="12_180" horizontal="false" title="No Money, No Parts, No Deal!"/>
+    <card blueprintId="10_37" horizontal="false" title="Dr. Evazan &amp; Ponda Baba"/>
+    <card blueprintId="200_86" horizontal="false" title="Mara Jade With Lightsaber"/>
+    <card blueprintId="211_6" horizontal="false" title="Sebulba"/>
+    <card blueprintId="211_6" horizontal="false" title="Sebulba"/>
+    <card blueprintId="11_65" horizontal="false" title="Watto"/>
+    <card blueprintId="11_65" horizontal="false" title="Watto"/>
+    <card blueprintId="11_65" horizontal="false" title="Watto"/>
+    <card blueprintId="11_65" horizontal="false" title="Watto"/>
+    <card blueprintId="9_109" horizontal="false" title="Emperor Palpatine"/>
+    <card blueprintId="208_35" horizontal="false" title="Lord Sidious"/>
+    <card blueprintId="209_37" horizontal="false" title="Kylo Ren With Lightsaber"/>
+    <card blueprintId="200_73" horizontal="false" title="Admiral Motti"/>
+    <card blueprintId="3_82" horizontal="false" title="Admiral Ozzel"/>
+    <card blueprintId="208_30" horizontal="false" title="Darth Vader, Emperor's Enforcer"/>
+    <card blueprintId="200_81" horizontal="false" title="General Veers"/>
+    <card blueprintId="10_40" horizontal="false" title="Grand Admiral Thrawn"/>
+    <card blueprintId="200_82" horizontal="false" title="Grand Moff Tarkin"/>
+    <card blueprintId="203_27" horizontal="false" title="General Grievous"/>
+    <card blueprintId="14_77" horizontal="false" title="Darth Maul With Lightsaber"/>
+    <card blueprintId="200_110" horizontal="false" title="Knowledge And Defense"/>
+    <card blueprintId="200_111" horizontal="false" title="Kuat Drive Yards"/>
+    <card blueprintId="11_73" horizontal="false" title="Ni Chuba Na??"/>
+    <card blueprintId="109_9" horizontal="false" title="Crush The Rebellion"/>
+    <card blueprintId="200_108" horizontal="false" title="Imperial Decree"/>
+    <card blueprintId="112_16" horizontal="false" title="No Escape"/>
+    <card blueprintId="208_41" horizontal="false" title="Tarkin's Bounty"/>
+    <card blueprintId="7_244" horizontal="false" title="Tatooine Occupation"/>
+    <card blueprintId="7_244" horizontal="false" title="Tatooine Occupation"/>
+    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
+    <card blueprintId="201_33" horizontal="false" title="A Dark Time For The Rebellion"/>
+    <card blueprintId="201_34" horizontal="false" title="According To My Design"/>
+    <card blueprintId="14_101" horizontal="false" title="Cease Fire!"/>
+    <card blueprintId="209_47" horizontal="false" title="Death Squadron Assignment"/>
+    <card blueprintId="209_47" horizontal="false" title="Death Squadron Assignment"/>
+    <card blueprintId="209_47" horizontal="false" title="Death Squadron Assignment"/>
+    <card blueprintId="10_38" horizontal="false" title="Evader &amp; Monnok"/>
+    <card blueprintId="10_39" horizontal="false" title="Ghhhk &amp; Those Rebels Won't Escape Us"/>
+    <card blueprintId="200_122" horizontal="false" title="Imbalance &amp; Kintan Strider"/>
+    <card blueprintId="1_249" horizontal="false" title="Imperial Barrier"/>
+    <card blueprintId="9_137" horizontal="false" title="Imperial Command"/>
+    <card blueprintId="9_137" horizontal="false" title="Imperial Command"/>
+    <card blueprintId="9_137" horizontal="false" title="Imperial Command"/>
+    <card blueprintId="5_149" horizontal="false" title="Projective Telepathy"/>
+    <card blueprintId="200_125" horizontal="false" title="Surface Defense"/>
+    <card blueprintId="11_90" horizontal="false" title="Watto's Chance Cube"/>
+    <card blueprintId="208_56" horizontal="true" title="Tatooine: Mos Espa"/>
+    <card blueprintId="12_178" horizontal="true" title="Tatooine: Watto's Junkyard"/>
+    <card blueprintId="210_39" horizontal="false" title="Mustafar"/>
+    <card blueprintId="209_50" horizontal="true" title="Mustafar: Vader's Castle"/>
+    <card blueprintId="12_175" horizontal="false" title="Tatooine"/>
+    <card blueprintId="4_167" horizontal="false" title="Executor"/>
+    <card blueprintId="201_41" horizontal="false" title="Stalker"/>
+    <card blueprintId="3_153" horizontal="false" title="Tyrant"/>
+    <card blueprintId="211_24" horizontal="false" title="Vengeance"/>
+    <card blueprintId="13_56" horizontal="false" title="Blizzard 4"/>
+    <card blueprintId="200_140" horizontal="false" title="Blizzard Scout 1"/>
+    <card blueprintId="210_38" horizontal="false" title="Marquand In Blizzard 6"/>
+    <card blueprintId="8_177" horizontal="false" title="Tempest Scout 6"/>
+</deck>

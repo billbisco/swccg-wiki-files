@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- Quiet Mining Colony / Independent Operation played: GEMP has no card with its text; 109_4 (Quiet Mining Colony) stands in -->
+    <!-- I'll Take The Leader played: GEMP has no card with its text; 9_4 (I'll Take The Leader) stands in -->
+    <!-- Son Of Skywalker played: GEMP has no card with its text; 4_1 (Son Of Skywalker) stands in -->
+    <!-- Princess Leia (V) played: GEMP has no card with its text; 201_5 (Princess Leia) stands in -->
+    <!-- Captain Han Solo played: GEMP has no card with its text; 5_1 (Captain Han Solo) stands in -->
+    <!-- Lando Calrissian (V) played: GEMP has no card with its text; 201_1 (Lando Calrissian) stands in -->
+    <!-- R2-D2 (Artoo-Detoo) (V) played: GEMP has no card with its text; 201_6 (R2-D2 (Artoo-Detoo)) stands in -->
+    <!-- Harc Seff (V) played: GEMP has no card with its text; 200_15 (Harc Seff) stands in -->
+    <!-- Pucumir Thryss played: GEMP has no card with its text; 6_33 (Pucumir Thryss) stands in -->
+    <!-- Lobot (V) played: GEMP has no card with its text; 200_19 (Lobot) stands in -->
+    <!-- Captain Hera Syndulla played: GEMP has no card with its text; 204_3 (Captain Hera Syndulla) stands in -->
+    <!-- Ellorrs Madak, Pilot Instructor played: GEMP has no card with its text; 203_4 (Ellorrs Madak, Pilot Instructor) stands in -->
+    <!-- Kal'Falnl C'ndros played: GEMP has no card with its text; 1_15 (Kal'Falnl C'ndros) stands in -->
+    <!-- Dash Rendar played: GEMP has no card with its text; 10_6 (Dash Rendar) stands in -->
+    <!-- Corran Horn played: GEMP has no card with its text; 10_5 (Corran Horn) stands in -->
+    <!-- Yoxgit played: GEMP has no card with its text; 6_47 (Yoxgit) stands in -->
+    <!-- Rebel Flight Suit (V) played: GEMP has no card with its text; 205_4 (Rebel Flight Suit) stands in -->
+    <!-- Beldon's Eye (V) played: GEMP has no card with its text; 200_36 (Beldon's Eye) stands in -->
+    <!-- Cloud City Celebration played: GEMP has no card with its text; 7_55 (Cloud City Celebration) stands in -->
+    <!-- Menace Fades played: GEMP has no card with its text; 9_38 (Menace Fades) stands in -->
+    <!-- Mantellian Savrip played: GEMP has no card with its text; 1_55 (Mantellian Savrip) stands in -->
+    <!-- Keeping The Empire Out Forever played: GEMP has no card with its text; 11_20 (Keeping The Empire Out Forever) stands in -->
+    <!-- Squadron Assignments played: GEMP has no card with its text; 9_39 (Squadron Assignments) stands in -->
+    <!-- Anger, Fear, Aggression (V) (PC Errata 2016 errata post) played: GEMP has no card with its text; 200_35 (Anger, Fear, Aggression) stands in -->
+    <!-- All Wings Report In & •Darklighter Spin played: GEMP has no card with its text; 12_53 (All Wings Report In & Darklighter Spin) stands in -->
+    <!-- Path Of Least Resistance played: GEMP has no card with its text; 5_62 (Path Of Least Resistance) stands in -->
+    <!-- Rebel Barrier played: GEMP has no card with its text; 1_105 (Rebel Barrier) stands in -->
+    <!-- It's A Hit! played: GEMP has no card with its text; 106_5 (It's A Hit!) stands in -->
+    <!-- Punch It! played: GEMP has no card with its text; 5_64 (Punch It!) stands in -->
+    <!-- Escape Pod (V) played: GEMP has no card with its text; 201_12 (Escape Pod) stands in -->
+    <!-- Houjix played: GEMP has no card with its text; 2_50 (Houjix) stands in -->
+    <!-- Keep Your Eyes Open (V) played: GEMP has no card with its text; 204_20 (Keep Your Eyes Open) stands in -->
+    <!-- It Could Be Worse played: GEMP has no card with its text; 1_90 (It Could Be Worse) stands in -->
+    <!-- Free Ride & •Endor Celebration played: GEMP has no card with its text; 12_58 (Free Ride & Endor Celebration) stands in -->
+    <!-- Surprise Assault played: GEMP has no card with its text; 1_113 (Surprise Assault) stands in -->
+    <!-- Hear Me Baby, Hold Together (V) played: GEMP has no card with its text; 201_13 (Hear Me Baby, Hold Together) stands in -->
+    <!-- A Few Maneuvers played: GEMP has no card with its text; 1_70 (A Few Maneuvers) stands in -->
+    <!-- Off The Edge played: GEMP has no card with its text; 5_59 (Off The Edge) stands in -->
+    <!-- Inconsequential Barriers played: GEMP has no card with its text; 12_59 (Inconsequential Barriers) stands in -->
+    <!-- Heading For The Medical Frigate played: GEMP has no card with its text; 9_51 (Heading For The Medical Frigate) stands in -->
+    <!-- Bespin played: GEMP has no card with its text; 5_76 (Bespin) stands in -->
+    <!-- Cloud City: Guest Quarters played: GEMP has no card with its text; 5_80 (Cloud City: Guest Quarters) stands in -->
+    <!-- Cloud City: North Corridor played: GEMP has no card with its text; 7_114 (Cloud City: North Corridor) stands in -->
+    <!-- Cloud City: Platform 327 (Docking Bay) played: GEMP has no card with its text; 5_83 (Cloud City: Platform 327 (Docking Bay)) stands in -->
+    <!-- Cloud City: Upper Plaza Corridor played: GEMP has no card with its text; 5_84 (Cloud City: Upper Plaza Corridor) stands in -->
+    <!-- Cloud City: West Gallery played: GEMP has no card with its text; 7_115 (Cloud City: West Gallery) stands in -->
+    <!-- Outrider played: GEMP has no card with its text; 10_17 (Outrider) stands in -->
+    <!-- Millennium Falcon played: GEMP has no card with its text; 1_143 (Millennium Falcon) stands in -->
+    <!-- Overseer played: GEMP has no card with its text; 200_64 (Overseer) stands in -->
+    <!-- Anakin's Lightsaber played: GEMP has no card with its text; 3_71 (Anakin's Lightsaber) stands in -->
+    <card blueprintId="109_4" horizontal="false" title="Quiet Mining Colony"/>
+    <card blueprintId="9_4" horizontal="false" title="I'll Take The Leader"/>
+    <card blueprintId="4_1" horizontal="false" title="Son Of Skywalker"/>
+    <card blueprintId="4_1" horizontal="false" title="Son Of Skywalker"/>
+    <card blueprintId="201_5" horizontal="false" title="Princess Leia"/>
+    <card blueprintId="201_5" horizontal="false" title="Princess Leia"/>
+    <card blueprintId="5_1" horizontal="false" title="Captain Han Solo"/>
+    <card blueprintId="201_1" horizontal="false" title="Lando Calrissian"/>
+    <card blueprintId="201_1" horizontal="false" title="Lando Calrissian"/>
+    <card blueprintId="201_6" horizontal="false" title="R2-D2 (Artoo-Detoo)"/>
+    <card blueprintId="200_15" horizontal="false" title="Harc Seff"/>
+    <card blueprintId="6_33" horizontal="false" title="Pucumir Thryss"/>
+    <card blueprintId="200_19" horizontal="false" title="Lobot"/>
+    <card blueprintId="204_3" horizontal="false" title="Captain Hera Syndulla"/>
+    <card blueprintId="203_4" horizontal="false" title="Ellorrs Madak, Pilot Instructor"/>
+    <card blueprintId="1_15" horizontal="false" title="Kal'Falnl C'ndros"/>
+    <card blueprintId="10_6" horizontal="false" title="Dash Rendar"/>
+    <card blueprintId="10_5" horizontal="false" title="Corran Horn"/>
+    <card blueprintId="6_47" horizontal="false" title="Yoxgit"/>
+    <card blueprintId="205_4" horizontal="false" title="Rebel Flight Suit"/>
+    <card blueprintId="200_36" horizontal="false" title="Beldon's Eye"/>
+    <card blueprintId="7_55" horizontal="false" title="Cloud City Celebration"/>
+    <card blueprintId="7_55" horizontal="false" title="Cloud City Celebration"/>
+    <card blueprintId="9_38" horizontal="false" title="Menace Fades"/>
+    <card blueprintId="1_55" horizontal="false" title="Mantellian Savrip"/>
+    <card blueprintId="11_20" horizontal="false" title="Keeping The Empire Out Forever"/>
+    <card blueprintId="9_39" horizontal="false" title="Squadron Assignments"/>
+    <card blueprintId="200_35" horizontal="false" title="Anger, Fear, Aggression"/>
+    <card blueprintId="12_53" horizontal="false" title="All Wings Report In &amp; Darklighter Spin"/>
+    <card blueprintId="12_53" horizontal="false" title="All Wings Report In &amp; Darklighter Spin"/>
+    <card blueprintId="5_62" horizontal="false" title="Path Of Least Resistance"/>
+    <card blueprintId="5_62" horizontal="false" title="Path Of Least Resistance"/>
+    <card blueprintId="1_105" horizontal="false" title="Rebel Barrier"/>
+    <card blueprintId="1_105" horizontal="false" title="Rebel Barrier"/>
+    <card blueprintId="106_5" horizontal="false" title="It's A Hit!"/>
+    <card blueprintId="5_64" horizontal="false" title="Punch It!"/>
+    <card blueprintId="201_12" horizontal="false" title="Escape Pod"/>
+    <card blueprintId="2_50" horizontal="false" title="Houjix"/>
+    <card blueprintId="204_20" horizontal="false" title="Keep Your Eyes Open"/>
+    <card blueprintId="1_90" horizontal="false" title="It Could Be Worse"/>
+    <card blueprintId="12_58" horizontal="false" title="Free Ride &amp; Endor Celebration"/>
+    <card blueprintId="1_113" horizontal="false" title="Surprise Assault"/>
+    <card blueprintId="201_13" horizontal="false" title="Hear Me Baby, Hold Together"/>
+    <card blueprintId="1_70" horizontal="false" title="A Few Maneuvers"/>
+    <card blueprintId="5_59" horizontal="false" title="Off The Edge"/>
+    <card blueprintId="12_59" horizontal="false" title="Inconsequential Barriers"/>
+    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
+    <card blueprintId="5_76" horizontal="false" title="Bespin"/>
+    <card blueprintId="5_80" horizontal="true" title="Cloud City: Guest Quarters"/>
+    <card blueprintId="7_114" horizontal="true" title="Cloud City: North Corridor"/>
+    <card blueprintId="5_83" horizontal="true" title="Cloud City: Platform 327 (Docking Bay)"/>
+    <card blueprintId="5_84" horizontal="true" title="Cloud City: Upper Plaza Corridor"/>
+    <card blueprintId="7_115" horizontal="true" title="Cloud City: West Gallery"/>
+    <card blueprintId="10_17" horizontal="false" title="Outrider"/>
+    <card blueprintId="1_143" horizontal="false" title="Millennium Falcon"/>
+    <card blueprintId="200_64" horizontal="false" title="Overseer"/>
+    <card blueprintId="3_71" horizontal="false" title="Anakin's Lightsaber"/>
+</deck>

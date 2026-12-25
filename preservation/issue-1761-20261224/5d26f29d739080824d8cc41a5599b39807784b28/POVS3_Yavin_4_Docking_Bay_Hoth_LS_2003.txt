@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- Captain Han Solo played: GEMP has no card with its text; 5_1 (Captain Han Solo) stands in -->
+    <!-- Advance Preparation (V) (Virtual Set 3: Revolution) (Original) played: GEMP has no card with its text; 1210_144 (Advance Preparation) stands in -->
+    <!-- Death Star: Trench played: GEMP has no card with its text; 2_62 (Death Star: Trench) stands in -->
+    <!-- Millennium Falcon played: GEMP has no card with its text; 1_143 (Millennium Falcon) stands in -->
+    <!-- Red 1 played: GEMP has no card with its text; 1_144 (Red 1) stands in -->
+    <!-- Red 3 played: GEMP has no card with its text; 1_145 (Red 3) stands in -->
+    <card blueprintId="1_10" horizontal="false" title="General Dodonna"/>
+    <card blueprintId="8_22" horizontal="false" title="Mon Mothma"/>
+    <card blueprintId="9_13" horizontal="false" title="General Calrissian"/>
+    <card blueprintId="5_1" horizontal="false" title="Captain Han Solo"/>
+    <card blueprintId="1101_5" horizontal="false" title="Luke Skywalker"/>
+    <card blueprintId="1101_5" horizontal="false" title="Luke Skywalker"/>
+    <card blueprintId="7_11" horizontal="false" title="Colonel Feyn Gospic"/>
+    <card blueprintId="1103_17" horizontal="false" title="Rebel Tech"/>
+    <card blueprintId="1103_17" horizontal="false" title="Rebel Tech"/>
+    <card blueprintId="1103_17" horizontal="false" title="Rebel Tech"/>
+    <card blueprintId="9_31" horizontal="false" title="Wedge Antilles, Red Squadron Leader"/>
+    <card blueprintId="7_46" horizontal="false" title="Theron Nett"/>
+    <card blueprintId="7_7" horizontal="false" title="Bren Quersey"/>
+    <card blueprintId="7_16" horizontal="false" title="Elyhek Rue"/>
+    <card blueprintId="7_29" horizontal="false" title="Lieutenant Naytaan"/>
+    <card blueprintId="1_29o" horizontal="false" title="Red Leader"/>
+    <card blueprintId="1_3o" horizontal="false" title="Biggs Darklighter"/>
+    <card blueprintId="9_19o" horizontal="false" title="Keir Santage"/>
+    <card blueprintId="3_5o" horizontal="false" title="Derek 'Hobbie' Klivian"/>
+    <card blueprintId="13_5" horizontal="false" title="An Unusual Amount Of Fear"/>
+    <card blueprintId="11_18o" horizontal="false" title="Great Shot, Kid!"/>
+    <card blueprintId="9_39" horizontal="false" title="Squadron Assignments"/>
+    <card blueprintId="9_41" horizontal="false" title="Strike Planning"/>
+    <card blueprintId="7_58" horizontal="false" title="Docking And Repair Facilities"/>
+    <card blueprintId="3_32o" horizontal="false" title="Bacta Tank"/>
+    <card blueprintId="7_75" horizontal="false" title="S-foils"/>
+    <card blueprintId="2_42d" horizontal="false" title="Attack Run"/>
+    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
+    <card blueprintId="1210_144" horizontal="false" title="Advance Preparation"/>
+    <card blueprintId="1210_144" horizontal="false" title="Advance Preparation"/>
+    <card blueprintId="12_53" horizontal="false" title="All Wings Report In &amp; Darklighter Spin"/>
+    <card blueprintId="12_53" horizontal="false" title="All Wings Report In &amp; Darklighter Spin"/>
+    <card blueprintId="7_98" horizontal="false" title="Power Pivot"/>
+    <card blueprintId="7_98" horizontal="false" title="Power Pivot"/>
+    <card blueprintId="7_98" horizontal="false" title="Power Pivot"/>
+    <card blueprintId="1_135" horizontal="false" title="Yavin 4"/>
+    <card blueprintId="1_136" horizontal="true" title="Yavin 4: Docking Bay"/>
+    <card blueprintId="2_62" horizontal="true" title="Death Star: Trench"/>
+    <card blueprintId="1_139" horizontal="true" title="Yavin 4: Massassi War Room"/>
+    <card blueprintId="2_67" horizontal="true" title="Yavin 4: Briefing Room"/>
+    <card blueprintId="7_134" horizontal="true" title="Yavin 4: Massassi Headquarters"/>
+    <card blueprintId="9_56" horizontal="false" title="Aquaris"/>
+    <card blueprintId="7_116" horizontal="false" title="Coruscant"/>
+    <card blueprintId="1_126" horizontal="false" title="Kessel"/>
+    <card blueprintId="3_55" horizontal="false" title="Hoth"/>
+    <card blueprintId="7_117" horizontal="false" title="Death Star"/>
+    <card blueprintId="1_143" horizontal="false" title="Millennium Falcon"/>
+    <card blueprintId="9_74" horizontal="false" title="Home One"/>
+    <card blueprintId="111_2" horizontal="false" title="Artoo-Detoo In Red 5"/>
+    <card blueprintId="111_2" horizontal="false" title="Artoo-Detoo In Red 5"/>
+    <card blueprintId="9_81" horizontal="false" title="Red Squadron 1"/>
+    <card blueprintId="9_82" horizontal="false" title="Red Squadron 4"/>
+    <card blueprintId="9_83" horizontal="false" title="Red Squadron 7"/>
+    <card blueprintId="9_83" horizontal="false" title="Red Squadron 7"/>
+    <card blueprintId="1_144" horizontal="false" title="Red 1"/>
+    <card blueprintId="1_145" horizontal="false" title="Red 3"/>
+    <card blueprintId="7_147" horizontal="false" title="Red 8"/>
+    <card blueprintId="7_148" horizontal="false" title="Red 9"/>
+    <card blueprintId="7_145" horizontal="false" title="Red 10"/>
+    <card blueprintId="1_158o" horizontal="false" title="Proton Torpedoes"/>
+    <card blueprintId="1_158o" horizontal="false" title="Proton Torpedoes"/>
+    <card blueprintId="1_158o" horizontal="false" title="Proton Torpedoes"/>
+</deck>

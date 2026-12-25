@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- Old Allies / We Need Your Help played: GEMP has no card with its text; 204_32 (Old Allies) stands in -->
+    <!-- Admiral Ackbar (V) played: GEMP has no card with its text; 203_1 (Admiral Ackbar) stands in -->
+    <!-- Anakin Skywalker, Padawan Learner played: GEMP has no card with its text; 200_2 (Anakin Skywalker, Padawan Learner) stands in -->
+    <!-- Captain Cassian Andor played: GEMP has no card with its text; 206_3 (Captain Cassian Andor) stands in -->
+    <!-- Captain Hera Syndulla played: GEMP has no card with its text; 204_3 (Captain Hera Syndulla) stands in -->
+    <!-- Chewie With Bowcaster played: GEMP has no card with its text; 204_4 (Chewie With Bowcaster) stands in -->
+    <!-- Colonel Cracken played: GEMP has no card with its text; 9_8 (Colonel Cracken) stands in -->
+    <!-- Corran Horn played: GEMP has no card with its text; 10_5 (Corran Horn) stands in -->
+    <!-- Finn played: GEMP has no card with its text; 204_6 (Finn) stands in -->
+    <!-- General Airen Cracken played: GEMP has no card with its text; 200_12 (General Airen Cracken) stands in -->
+    <!-- General Calrissian played: GEMP has no card with its text; 9_13 (General Calrissian) stands in -->
+    <!-- General Leia Organa played: GEMP has no card with its text; 207_5 (General Leia Organa) stands in -->
+    <!-- Jyn Erso played: GEMP has no card with its text; 206_4 (Jyn Erso) stands in -->
+    <!-- Lor San Tekka played: GEMP has no card with its text; 204_7 (Lor San Tekka) stands in -->
+    <!-- Padmé Naberrie (V) played: GEMP has no card with its text; 203_10 (Padme Naberrie) stands in -->
+    <!-- Poe Dameron played: GEMP has no card with its text; 204_8 (Poe Dameron) stands in -->
+    <!-- Rey played: GEMP has no card with its text; 204_9 (Rey) stands in -->
+    <!-- Rose Tico played: GEMP has no card with its text; 209_11 (Rose Tico) stands in -->
+    <!-- Saw Gerrera played: GEMP has no card with its text; 209_12 (Saw Gerrera) stands in -->
+    <!-- Solo played: GEMP has no card with its text; 204_11 (Solo) stands in -->
+    <!-- Vice Admiral Holdo played: GEMP has no card with its text; 211_55 (Vice Admiral Holdo) stands in -->
+    <!-- Wedge Antilles, Red Squadron Leader played: GEMP has no card with its text; 9_31 (Wedge Antilles, Red Squadron Leader) stands in -->
+    <!-- A Brave Resistance played: GEMP has no card with its text; 209_16 (A Brave Resistance) stands in -->
+    <!-- Anger, Fear, Aggression (V) (PC Errata 2016 errata post) played: GEMP has no card with its text; 200_35 (Anger, Fear, Aggression) stands in -->
+    <!-- Projection Of A Skywalker played: GEMP has no card with its text; 6_56 (Projection Of A Skywalker) stands in -->
+    <!-- Strike Planning played: GEMP has no card with its text; 9_41 (Strike Planning) stands in -->
+    <!-- Wokling (V) played: GEMP has no card with its text; 200_47 (Wokling) stands in -->
+    <!-- You've Got A Lot Of Guts Coming Here played: GEMP has no card with its text; 12_52 (You've Got A Lot Of Guts Coming Here) stands in -->
+    <!-- Antilles Maneuver (V) played: GEMP has no card with its text; 200_49 (Antilles Maneuver) stands in -->
+    <!-- Control & Tunnel Vision played: GEMP has no card with its text; 10_4 (Control & Tunnel Vision) stands in -->
+    <!-- Effective Repairs & Starship Levitation played: GEMP has no card with its text; 209_19 (Effective Repairs & Starship Levitation) stands in -->
+    <!-- Escape Pod & We're Doomed played: GEMP has no card with its text; 204_18 (Escape Pod & We're Doomed) stands in -->
+    <!-- Heading For The Medical Frigate played: GEMP has no card with its text; 9_51 (Heading For The Medical Frigate) stands in -->
+    <!-- Houjix played: GEMP has no card with its text; 2_50 (Houjix) stands in -->
+    <!-- I Think I Can Handle Myself played: GEMP has no card with its text; 207_13 (I Think I Can Handle Myself) stands in -->
+    <!-- It Could Be Worse played: GEMP has no card with its text; 1_90 (It Could Be Worse) stands in -->
+    <!-- It's A Hit! played: GEMP has no card with its text; 106_5 (It's A Hit!) stands in -->
+    <!-- Jedi Levitation (V) played: GEMP has no card with its text; 200_54 (Jedi Levitation) stands in -->
+    <!-- Perimeter Scan (V) played: GEMP has no card with its text; 201_14 (Perimeter Scan) stands in -->
+    <!-- Rebel Barrier played: GEMP has no card with its text; 1_105 (Rebel Barrier) stands in -->
+    <!-- Rebel Leadership (V) played: GEMP has no card with its text; 203_17 (Rebel Leadership) stands in -->
+    <!-- Rescue In The Clouds (V) played: GEMP has no card with its text; 209_22 (Rescue In The Clouds) stands in -->
+    <!-- Jakku played: GEMP has no card with its text; 204_26 (Jakku) stands in -->
+    <!-- Jakku: Docking Bay played: GEMP has no card with its text; 207_16 (Jakku: Docking Bay) stands in -->
+    <!-- Jakku: Niima Outpost Shipyard played: GEMP has no card with its text; 204_27 (Jakku: Niima Outpost Shipyard) stands in -->
+    <!-- Jakku: Rey's Encampment played: GEMP has no card with its text; 204_29 (Jakku: Rey's Encampment) stands in -->
+    <!-- Jakku: Starship Graveyard played: GEMP has no card with its text; 204_30 (Jakku: Starship Graveyard) stands in -->
+    <!-- Jakku: Tuanul Village played: GEMP has no card with its text; 204_31 (Jakku: Tuanul Village) stands in -->
+    <!-- Gold Leader In Gold 1 (V) played: GEMP has no card with its text; 200_62 (Gold Leader In Gold 1) stands in -->
+    <!-- Home One played: GEMP has no card with its text; 9_74 (Home One) stands in -->
+    <!-- Profundity played: GEMP has no card with its text; 207_18 (Profundity) stands in -->
+    <!-- The Falcon, Junkyard Garbage played: GEMP has no card with its text; 204_35 (The Falcon, Junkyard Garbage) stands in -->
+    <!-- Dash In Rogue 12 (PC Errata 2019 errata post) played: GEMP has no card with its text; 201_20 (Dash In Rogue 12) stands in -->
+    <!-- Rogue 3 played: GEMP has no card with its text; 3_68 (Rogue 3) stands in -->
+    <card blueprintId="204_32" horizontal="false" title="Old Allies"/>
+    <card blueprintId="203_1" horizontal="false" title="Admiral Ackbar"/>
+    <card blueprintId="200_2" horizontal="false" title="Anakin Skywalker, Padawan Learner"/>
+    <card blueprintId="206_3" horizontal="false" title="Captain Cassian Andor"/>
+    <card blueprintId="204_3" horizontal="false" title="Captain Hera Syndulla"/>
+    <card blueprintId="204_4" horizontal="false" title="Chewie With Bowcaster"/>
+    <card blueprintId="9_8" horizontal="false" title="Colonel Cracken"/>
+    <card blueprintId="10_5" horizontal="false" title="Corran Horn"/>
+    <card blueprintId="204_6" horizontal="false" title="Finn"/>
+    <card blueprintId="200_12" horizontal="false" title="General Airen Cracken"/>
+    <card blueprintId="9_13" horizontal="false" title="General Calrissian"/>
+    <card blueprintId="207_5" horizontal="false" title="General Leia Organa"/>
+    <card blueprintId="207_5" horizontal="false" title="General Leia Organa"/>
+    <card blueprintId="206_4" horizontal="false" title="Jyn Erso"/>
+    <card blueprintId="204_7" horizontal="false" title="Lor San Tekka"/>
+    <card blueprintId="203_10" horizontal="false" title="Padme Naberrie"/>
+    <card blueprintId="204_8" horizontal="false" title="Poe Dameron"/>
+    <card blueprintId="204_9" horizontal="false" title="Rey"/>
+    <card blueprintId="204_9" horizontal="false" title="Rey"/>
+    <card blueprintId="209_11" horizontal="false" title="Rose Tico"/>
+    <card blueprintId="209_11" horizontal="false" title="Rose Tico"/>
+    <card blueprintId="209_12" horizontal="false" title="Saw Gerrera"/>
+    <card blueprintId="204_11" horizontal="false" title="Solo"/>
+    <card blueprintId="204_11" horizontal="false" title="Solo"/>
+    <card blueprintId="211_55" horizontal="false" title="Vice Admiral Holdo"/>
+    <card blueprintId="9_31" horizontal="false" title="Wedge Antilles, Red Squadron Leader"/>
+    <card blueprintId="209_16" horizontal="false" title="A Brave Resistance"/>
+    <card blueprintId="200_35" horizontal="false" title="Anger, Fear, Aggression"/>
+    <card blueprintId="6_56" horizontal="false" title="Projection Of A Skywalker"/>
+    <card blueprintId="9_41" horizontal="false" title="Strike Planning"/>
+    <card blueprintId="200_47" horizontal="false" title="Wokling"/>
+    <card blueprintId="12_52" horizontal="false" title="You've Got A Lot Of Guts Coming Here"/>
+    <card blueprintId="200_49" horizontal="false" title="Antilles Maneuver"/>
+    <card blueprintId="10_4" horizontal="false" title="Control &amp; Tunnel Vision"/>
+    <card blueprintId="209_19" horizontal="false" title="Effective Repairs &amp; Starship Levitation"/>
+    <card blueprintId="204_18" horizontal="false" title="Escape Pod &amp; We're Doomed"/>
+    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
+    <card blueprintId="2_50" horizontal="false" title="Houjix"/>
+    <card blueprintId="207_13" horizontal="false" title="I Think I Can Handle Myself"/>
+    <card blueprintId="1_90" horizontal="false" title="It Could Be Worse"/>
+    <card blueprintId="106_5" horizontal="false" title="It's A Hit!"/>
+    <card blueprintId="200_54" horizontal="false" title="Jedi Levitation"/>
+    <card blueprintId="201_14" horizontal="false" title="Perimeter Scan"/>
+    <card blueprintId="1_105" horizontal="false" title="Rebel Barrier"/>
+    <card blueprintId="203_17" horizontal="false" title="Rebel Leadership"/>
+    <card blueprintId="203_17" horizontal="false" title="Rebel Leadership"/>
+    <card blueprintId="209_22" horizontal="false" title="Rescue In The Clouds"/>
+    <card blueprintId="204_26" horizontal="false" title="Jakku"/>
+    <card blueprintId="207_16" horizontal="true" title="Jakku: Docking Bay"/>
+    <card blueprintId="204_27" horizontal="true" title="Jakku: Niima Outpost Shipyard"/>
+    <card blueprintId="204_29" horizontal="true" title="Jakku: Rey's Encampment"/>
+    <card blueprintId="204_30" horizontal="true" title="Jakku: Starship Graveyard"/>
+    <card blueprintId="204_31" horizontal="true" title="Jakku: Tuanul Village"/>
+    <card blueprintId="200_62" horizontal="false" title="Gold Leader In Gold 1"/>
+    <card blueprintId="9_74" horizontal="false" title="Home One"/>
+    <card blueprintId="207_18" horizontal="false" title="Profundity"/>
+    <card blueprintId="204_35" horizontal="false" title="The Falcon, Junkyard Garbage"/>
+    <card blueprintId="201_20" horizontal="false" title="Dash In Rogue 12"/>
+    <card blueprintId="3_68" horizontal="false" title="Rogue 3"/>
+</deck>

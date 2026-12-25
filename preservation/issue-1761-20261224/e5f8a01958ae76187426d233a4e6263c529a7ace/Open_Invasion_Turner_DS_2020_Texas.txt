@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- Invasion / In Complete Control played: GEMP has no card with its text; 14_113 (Invasion) stands in -->
+    <!-- Lord Sidious played: GEMP has no card with its text; 208_35 (Lord Sidious) stands in -->
+    <!-- B2 Battle Droid played: GEMP has no card with its text; 204_36 (B2 Battle Droid) stands in -->
+    <!-- OOM-9 played: GEMP has no card with its text; 14_83 (OOM-9) stands in -->
+    <!-- OWO-1 With Backup played: GEMP has no card with its text; 14_84 (OWO-1 With Backup) stands in -->
+    <!-- P-59 played: GEMP has no card with its text; 12_114 (P-59) stands in -->
+    <!-- Probot played: GEMP has no card with its text; 200_88 (Probot) stands in -->
+    <!-- SSA-1015 played: GEMP has no card with its text; 14_89 (SSA-1015) stands in -->
+    <!-- SSA-306 played: GEMP has no card with its text; 14_90 (SSA-306) stands in -->
+    <!-- Daultay Dofine played: GEMP has no card with its text; 12_103 (Daultay Dofine) stands in -->
+    <!-- Nute Gunray (V) played: GEMP has no card with its text; 210_40 (Nute Gunray) stands in -->
+    <!-- Tey How played: GEMP has no card with its text; 12_121 (Tey How) stands in -->
+    <!-- Lord Maul With Lightsaber played: GEMP has no card with its text; 208_34 (Lord Maul With Lightsaber) stands in -->
+    <!-- Droid Racks played: GEMP has no card with its text; 14_96 (Droid Racks) stands in -->
+    <!-- An Entire Legion Of My Best Troops played: GEMP has no card with its text; 8_116 (An Entire Legion Of My Best Troops) stands in -->
+    <!-- Inconsequential Losses played: GEMP has no card with its text; 9_126 (Inconsequential Losses) stands in -->
+    <!-- You'll Be Dead! played: GEMP has no card with its text; 200_114 (You'll Be Dead!) stands in -->
+    <!-- Knowledge And Defense (V) (PC Errata 2016 errata post) played: GEMP has no card with its text; 200_110 (Knowledge And Defense) stands in -->
+    <!-- Quick Reflexes played: GEMP has no card with its text; 6_146 (Quick Reflexes) stands in -->
+    <!-- Something Special Planned For Them (V) played: GEMP has no card with its text; 200_112 (Something Special Planned For Them) stands in -->
+    <!-- Prepared Defenses played: GEMP has no card with its text; 9_139 (Prepared Defenses) stands in -->
+    <!-- Cold Feet (V) played: GEMP has no card with its text; 201_35 (Cold Feet) stands in -->
+    <!-- Force Push (V) played: GEMP has no card with its text; 200_120 (Force Push) stands in -->
+    <!-- Ghhhk & Those Rebels Won't Escape Us played: GEMP has no card with its text; 10_39 (Ghhhk & Those Rebels Won't Escape Us) stands in -->
+    <!-- Imbalance & •Kintan Strider played: GEMP has no card with its text; 200_122 (Imbalance & Kintan Strider) stands in -->
+    <!-- Oh, Switch Off played: GEMP has no card with its text; 3_130 (Oh, Switch Off) stands in -->
+    <!-- Point Man (V) played: GEMP has no card with its text; 205_20 (Point Man) stands in -->
+    <!-- Sonic Bombardment (V) played: GEMP has no card with its text; 208_45 (Sonic Bombardment) stands in -->
+    <!-- There They Are! played: GEMP has no card with its text; 14_107 (There They Are!) stands in -->
+    <!-- We Must Accelerate Our Plans played: GEMP has no card with its text; 12_163 (We Must Accelerate Our Plans) stands in -->
+    <!-- Naboo (Dark) played: GEMP has no card with its text; 12_169 (Naboo) stands in -->
+    <!-- Naboo: Swamp (Dark) played: GEMP has no card with its text; 12_171 (Naboo: Swamp) stands in -->
+    <!-- Naboo: Theed Palace Throne Room (Dark) played: GEMP has no card with its text; 12_174 (Naboo: Theed Palace Throne Room) stands in -->
+    <!-- Blockade Flagship: Bridge played: GEMP has no card with its text; 12_164 (Blockade Flagship: Bridge) stands in -->
+    <!-- Cloud City: Downtown Plaza (Dark) played: GEMP has no card with its text; 7_270 (Cloud City: Downtown Plaza) stands in -->
+    <!-- Cloud City: Security Tower (V) played: GEMP has no card with its text; 200_126 (Cloud City: Security Tower) stands in -->
+    <!-- Naboo: Theed Palace Generator (Dark) played: GEMP has no card with its text; 13_76 (Naboo: Theed Palace Generator) stands in -->
+    <!-- Blockade Flagship played: GEMP has no card with its text; 14_114 (Blockade Flagship) stands in -->
+    <!-- Battle Droid Blaster Rifle played: GEMP has no card with its text; 12_186 (Battle Droid Blaster Rifle) stands in -->
+    <!-- Laser Cannon Battery played: GEMP has no card with its text; 12_187 (Laser Cannon Battery) stands in -->
+    <card blueprintId="14_113" horizontal="false" title="Invasion"/>
+    <card blueprintId="208_35" horizontal="false" title="Lord Sidious"/>
+    <card blueprintId="204_36" horizontal="false" title="B2 Battle Droid"/>
+    <card blueprintId="204_36" horizontal="false" title="B2 Battle Droid"/>
+    <card blueprintId="204_36" horizontal="false" title="B2 Battle Droid"/>
+    <card blueprintId="14_83" horizontal="false" title="OOM-9"/>
+    <card blueprintId="14_84" horizontal="false" title="OWO-1 With Backup"/>
+    <card blueprintId="12_114" horizontal="false" title="P-59"/>
+    <card blueprintId="200_88" horizontal="false" title="Probot"/>
+    <card blueprintId="14_89" horizontal="false" title="SSA-1015"/>
+    <card blueprintId="14_90" horizontal="false" title="SSA-306"/>
+    <card blueprintId="12_103" horizontal="false" title="Daultay Dofine"/>
+    <card blueprintId="210_40" horizontal="false" title="Nute Gunray"/>
+    <card blueprintId="12_121" horizontal="false" title="Tey How"/>
+    <card blueprintId="208_34" horizontal="false" title="Lord Maul With Lightsaber"/>
+    <card blueprintId="14_96" horizontal="false" title="Droid Racks"/>
+    <card blueprintId="8_116" horizontal="false" title="An Entire Legion Of My Best Troops"/>
+    <card blueprintId="9_126" horizontal="false" title="Inconsequential Losses"/>
+    <card blueprintId="200_114" horizontal="false" title="You'll Be Dead!"/>
+    <card blueprintId="200_110" horizontal="false" title="Knowledge And Defense"/>
+    <card blueprintId="6_146" horizontal="false" title="Quick Reflexes"/>
+    <card blueprintId="200_112" horizontal="false" title="Something Special Planned For Them"/>
+    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
+    <card blueprintId="201_35" horizontal="false" title="Cold Feet"/>
+    <card blueprintId="200_120" horizontal="false" title="Force Push"/>
+    <card blueprintId="10_39" horizontal="false" title="Ghhhk &amp; Those Rebels Won't Escape Us"/>
+    <card blueprintId="10_39" horizontal="false" title="Ghhhk &amp; Those Rebels Won't Escape Us"/>
+    <card blueprintId="200_122" horizontal="false" title="Imbalance &amp; Kintan Strider"/>
+    <card blueprintId="3_130" horizontal="false" title="Oh, Switch Off"/>
+    <card blueprintId="3_130" horizontal="false" title="Oh, Switch Off"/>
+    <card blueprintId="205_20" horizontal="false" title="Point Man"/>
+    <card blueprintId="208_45" horizontal="false" title="Sonic Bombardment"/>
+    <card blueprintId="208_45" horizontal="false" title="Sonic Bombardment"/>
+    <card blueprintId="208_45" horizontal="false" title="Sonic Bombardment"/>
+    <card blueprintId="14_107" horizontal="false" title="There They Are!"/>
+    <card blueprintId="14_107" horizontal="false" title="There They Are!"/>
+    <card blueprintId="12_163" horizontal="false" title="We Must Accelerate Our Plans"/>
+    <card blueprintId="12_163" horizontal="false" title="We Must Accelerate Our Plans"/>
+    <card blueprintId="12_163" horizontal="false" title="We Must Accelerate Our Plans"/>
+    <card blueprintId="12_169" horizontal="false" title="Naboo"/>
+    <card blueprintId="12_171" horizontal="true" title="Naboo: Swamp"/>
+    <card blueprintId="12_174" horizontal="true" title="Naboo: Theed Palace Throne Room"/>
+    <card blueprintId="12_164" horizontal="true" title="Blockade Flagship: Bridge"/>
+    <card blueprintId="7_270" horizontal="true" title="Cloud City: Downtown Plaza"/>
+    <card blueprintId="200_126" horizontal="true" title="Cloud City: Security Tower"/>
+    <card blueprintId="13_76" horizontal="true" title="Naboo: Theed Palace Generator"/>
+    <card blueprintId="14_114" horizontal="false" title="Blockade Flagship"/>
+    <card blueprintId="12_186" horizontal="false" title="Battle Droid Blaster Rifle"/>
+    <card blueprintId="12_186" horizontal="false" title="Battle Droid Blaster Rifle"/>
+    <card blueprintId="12_186" horizontal="false" title="Battle Droid Blaster Rifle"/>
+    <card blueprintId="12_186" horizontal="false" title="Battle Droid Blaster Rifle"/>
+    <card blueprintId="12_186" horizontal="false" title="Battle Droid Blaster Rifle"/>
+    <card blueprintId="12_186" horizontal="false" title="Battle Droid Blaster Rifle"/>
+    <card blueprintId="12_186" horizontal="false" title="Battle Droid Blaster Rifle"/>
+    <card blueprintId="12_186" horizontal="false" title="Battle Droid Blaster Rifle"/>
+    <card blueprintId="12_186" horizontal="false" title="Battle Droid Blaster Rifle"/>
+    <card blueprintId="12_186" horizontal="false" title="Battle Droid Blaster Rifle"/>
+    <card blueprintId="12_187" horizontal="false" title="Laser Cannon Battery"/>
+</deck>

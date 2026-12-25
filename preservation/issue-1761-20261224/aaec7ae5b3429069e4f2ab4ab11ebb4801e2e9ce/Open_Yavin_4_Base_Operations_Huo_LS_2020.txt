@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- Yavin 4 Base Operations / The Time To Fight Is Now played: GEMP has no card with its text; 208_26 (Yavin 4 Base Operations) stands in -->
+    <!-- Commander Luke Skywalker (V) played: GEMP has no card with its text; 200_7 (Commander Luke Skywalker) stands in -->
+    <!-- Corran Horn played: GEMP has no card with its text; 10_5 (Corran Horn) stands in -->
+    <!-- Derek 'Hobbie' Klivian (V) played: GEMP has no card with its text; 200_10 (Derek 'Hobbie' Klivian) stands in -->
+    <!-- General Dodonna (V) played: GEMP has no card with its text; 209_5 (General Dodonna) stands in -->
+    <!-- Jyn Erso played: GEMP has no card with its text; 206_4 (Jyn Erso) stands in -->
+    <!-- Lando Calrissian, Scoundrel played: GEMP has no card with its text; 13_27 (Lando Calrissian, Scoundrel) stands in -->
+    <!-- Red Leader played: GEMP has no card with its text; 1_29 (Red Leader) stands in -->
+    <!-- Wedge Antilles, Red Squadron Leader played: GEMP has no card with its text; 9_31 (Wedge Antilles, Red Squadron Leader) stands in -->
+    <!-- Rey With Lightsaber played: GEMP has no card with its text; 209_10 (Rey With Lightsaber) stands in -->
+    <!-- Rebel Flight Suit (V) played: GEMP has no card with its text; 205_4 (Rebel Flight Suit) stands in -->
+    <!-- Anger, Fear, Aggression (V) (PC Errata 2016 errata post) played: GEMP has no card with its text; 200_35 (Anger, Fear, Aggression) stands in -->
+    <!-- Squadron Assignments (V) played: GEMP has no card with its text; 211_52 (Squadron Assignments) stands in -->
+    <!-- Wokling (V) played: GEMP has no card with its text; 200_47 (Wokling) stands in -->
+    <!-- Your Insight Serves You Well & •Staging Areas played: GEMP has no card with its text; 12_51 (Your Insight Serves You Well & Staging Areas) stands in -->
+    <!-- Echo Base Garrison played: GEMP has no card with its text; 111_3 (Echo Base Garrison) stands in -->
+    <!-- Haven played: GEMP has no card with its text; 5_24 (Haven) stands in -->
+    <!-- Honor Of The Jedi played: GEMP has no card with its text; 9_33 (Honor Of The Jedi) stands in -->
+    <!-- Projection Of A Skywalker played: GEMP has no card with its text; 6_56 (Projection Of A Skywalker) stands in -->
+    <!-- Strikeforce (V) played: GEMP has no card with its text; 200_46 (Strikeforce) stands in -->
+    <!-- Restore Freedom To The Galaxy played: GEMP has no card with its text; 208_17 (Restore Freedom To The Galaxy) stands in -->
+    <!-- Heading For The Medical Frigate played: GEMP has no card with its text; 9_51 (Heading For The Medical Frigate) stands in -->
+    <!-- All Wings Report In & •Darklighter Spin played: GEMP has no card with its text; 12_53 (All Wings Report In & Darklighter Spin) stands in -->
+    <!-- Corellian Slip (V) played: GEMP has no card with its text; 208_18 (Corellian Slip) stands in -->
+    <!-- Effective Repairs & Starship Levitation played: GEMP has no card with its text; 209_19 (Effective Repairs & Starship Levitation) stands in -->
+    <!-- Houjix & Out Of Nowhere played: GEMP has no card with its text; 10_8 (Houjix & Out Of Nowhere) stands in -->
+    <!-- Inconsequential Barriers played: GEMP has no card with its text; 12_59 (Inconsequential Barriers) stands in -->
+    <!-- Organized Attack played: GEMP has no card with its text; 7_97 (Organized Attack) stands in -->
+    <!-- Rescue In The Clouds (V) played: GEMP has no card with its text; 209_22 (Rescue In The Clouds) stands in -->
+    <!-- See You Around, Kid played: GEMP has no card with its text; 211_2 (See You Around, Kid) stands in -->
+    <!-- Wesa Gotta Grand Army played: GEMP has no card with its text; 14_46 (Wesa Gotta Grand Army) stands in -->
+    <!-- Yavin 4 (V) played: GEMP has no card with its text; 211_32 (Yavin 4) stands in -->
+    <!-- Yavin 4: Massassi War Room (V) played: GEMP has no card with its text; 208_24 (Yavin 4: Massassi War Room) stands in -->
+    <!-- Coruscant (Light) (Special Edition) played: GEMP has no card with its text; 7_116 (Coruscant) stands in -->
+    <!-- Naboo: Boss Nass' Chambers played: GEMP has no card with its text; 14_49 (Naboo: Boss Nass' Chambers) stands in -->
+    <!-- Nar Shaddaa played: GEMP has no card with its text; 200_58 (Nar Shaddaa) stands in -->
+    <!-- Yavin 4: Massassi Ruins (V) played: GEMP has no card with its text; 209_28 (Yavin 4: Massassi Ruins) stands in -->
+    <!-- Gold Leader In Gold 1 (V) played: GEMP has no card with its text; 200_62 (Gold Leader In Gold 1) stands in -->
+    <!-- Han, Chewie, And The Falcon (V) played: GEMP has no card with its text; 205_7 (Han, Chewie, And The Falcon) stands in -->
+    <!-- Red 1 (V) played: GEMP has no card with its text; 200_65 (Red 1) stands in -->
+    <!-- Red 8 (V) played: GEMP has no card with its text; 200_66 (Red 8) stands in -->
+    <!-- Red Squadron 1 played: GEMP has no card with its text; 9_81 (Red Squadron 1) stands in -->
+    <!-- Red Squadron 4 played: GEMP has no card with its text; 9_82 (Red Squadron 4) stands in -->
+    <!-- Spiral played: GEMP has no card with its text; 7_149 (Spiral) stands in -->
+    <!-- Dash In Rogue 12 (PC Errata 2019 errata post) played: GEMP has no card with its text; 201_20 (Dash In Rogue 12) stands in -->
+    <!-- Rogue 1 played: GEMP has no card with its text; 3_66 (Rogue 1) stands in -->
+    <!-- X-wing Laser Cannon played: GEMP has no card with its text; 7_162 (X-wing Laser Cannon) stands in -->
+    <card blueprintId="208_26" horizontal="false" title="Yavin 4 Base Operations"/>
+    <card blueprintId="200_7" horizontal="false" title="Commander Luke Skywalker"/>
+    <card blueprintId="200_7" horizontal="false" title="Commander Luke Skywalker"/>
+    <card blueprintId="10_5" horizontal="false" title="Corran Horn"/>
+    <card blueprintId="200_10" horizontal="false" title="Derek 'Hobbie' Klivian"/>
+    <card blueprintId="209_5" horizontal="false" title="General Dodonna"/>
+    <card blueprintId="206_4" horizontal="false" title="Jyn Erso"/>
+    <card blueprintId="13_27" horizontal="false" title="Lando Calrissian, Scoundrel"/>
+    <card blueprintId="1_29" horizontal="false" title="Red Leader"/>
+    <card blueprintId="9_31" horizontal="false" title="Wedge Antilles, Red Squadron Leader"/>
+    <card blueprintId="209_10" horizontal="false" title="Rey With Lightsaber"/>
+    <card blueprintId="205_4" horizontal="false" title="Rebel Flight Suit"/>
+    <card blueprintId="200_35" horizontal="false" title="Anger, Fear, Aggression"/>
+    <card blueprintId="211_52" horizontal="false" title="Squadron Assignments"/>
+    <card blueprintId="200_47" horizontal="false" title="Wokling"/>
+    <card blueprintId="12_51" horizontal="false" title="Your Insight Serves You Well &amp; Staging Areas"/>
+    <card blueprintId="111_3" horizontal="false" title="Echo Base Garrison"/>
+    <card blueprintId="111_3" horizontal="false" title="Echo Base Garrison"/>
+    <card blueprintId="111_3" horizontal="false" title="Echo Base Garrison"/>
+    <card blueprintId="5_24" horizontal="false" title="Haven"/>
+    <card blueprintId="9_33" horizontal="false" title="Honor Of The Jedi"/>
+    <card blueprintId="6_56" horizontal="false" title="Projection Of A Skywalker"/>
+    <card blueprintId="6_56" horizontal="false" title="Projection Of A Skywalker"/>
+    <card blueprintId="200_46" horizontal="false" title="Strikeforce"/>
+    <card blueprintId="208_17" horizontal="false" title="Restore Freedom To The Galaxy"/>
+    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
+    <card blueprintId="12_53" horizontal="false" title="All Wings Report In &amp; Darklighter Spin"/>
+    <card blueprintId="12_53" horizontal="false" title="All Wings Report In &amp; Darklighter Spin"/>
+    <card blueprintId="12_53" horizontal="false" title="All Wings Report In &amp; Darklighter Spin"/>
+    <card blueprintId="208_18" horizontal="false" title="Corellian Slip"/>
+    <card blueprintId="209_19" horizontal="false" title="Effective Repairs &amp; Starship Levitation"/>
+    <card blueprintId="10_8" horizontal="false" title="Houjix &amp; Out Of Nowhere"/>
+    <card blueprintId="10_8" horizontal="false" title="Houjix &amp; Out Of Nowhere"/>
+    <card blueprintId="12_59" horizontal="false" title="Inconsequential Barriers"/>
+    <card blueprintId="7_97" horizontal="false" title="Organized Attack"/>
+    <card blueprintId="7_97" horizontal="false" title="Organized Attack"/>
+    <card blueprintId="209_22" horizontal="false" title="Rescue In The Clouds"/>
+    <card blueprintId="209_22" horizontal="false" title="Rescue In The Clouds"/>
+    <card blueprintId="211_2" horizontal="false" title="See You Around, Kid"/>
+    <card blueprintId="14_46" horizontal="false" title="Wesa Gotta Grand Army"/>
+    <card blueprintId="14_46" horizontal="false" title="Wesa Gotta Grand Army"/>
+    <card blueprintId="14_46" horizontal="false" title="Wesa Gotta Grand Army"/>
+    <card blueprintId="211_32" horizontal="false" title="Yavin 4"/>
+    <card blueprintId="208_24" horizontal="true" title="Yavin 4: Massassi War Room"/>
+    <card blueprintId="7_116" horizontal="false" title="Coruscant"/>
+    <card blueprintId="14_49" horizontal="true" title="Naboo: Boss Nass' Chambers"/>
+    <card blueprintId="200_58" horizontal="false" title="Nar Shaddaa"/>
+    <card blueprintId="209_28" horizontal="true" title="Yavin 4: Massassi Ruins"/>
+    <card blueprintId="200_62" horizontal="false" title="Gold Leader In Gold 1"/>
+    <card blueprintId="205_7" horizontal="false" title="Han, Chewie, And The Falcon"/>
+    <card blueprintId="200_65" horizontal="false" title="Red 1"/>
+    <card blueprintId="200_66" horizontal="false" title="Red 8"/>
+    <card blueprintId="9_81" horizontal="false" title="Red Squadron 1"/>
+    <card blueprintId="9_82" horizontal="false" title="Red Squadron 4"/>
+    <card blueprintId="7_149" horizontal="false" title="Spiral"/>
+    <card blueprintId="201_20" horizontal="false" title="Dash In Rogue 12"/>
+    <card blueprintId="3_66" horizontal="false" title="Rogue 1"/>
+    <card blueprintId="7_162" horizontal="false" title="X-wing Laser Cannon"/>
+    <card blueprintId="7_162" horizontal="false" title="X-wing Laser Cannon"/>
+</deck>

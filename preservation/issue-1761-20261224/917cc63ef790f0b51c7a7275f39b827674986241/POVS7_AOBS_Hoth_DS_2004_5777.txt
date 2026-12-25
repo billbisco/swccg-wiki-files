@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- Prince Xizor (V) (Virtual Set 7: Shadows Of The Empire) (Original) played: GEMP has no card with its text; 1107_18 (Prince Xizor) stands in -->
+    <!-- Boba Fett (V) (Virtual Set 6: City In The Clouds) (Revised 2004) played: GEMP has no card with its text; 1106_29 (Boba Fett) stands in -->
+    <!-- IG-88 (V) (Virtual Set 5: A Dark Time) (Original) played: GEMP has no card with its text; 1105_40 (IG-88) stands in -->
+    <!-- Bossk With Mortar Gun played: GEMP has no card with its text; 110_5 (Bossk With Mortar Gun) stands in -->
+    <!-- Djas Puhr (V) (Virtual Set 2: Our Most Desperate Hour) (Original) played: GEMP has no card with its text; 1102_30 (Djas Puhr) stands in -->
+    <!-- Greedo (V) (Virtual Set 3: Revolution) (Original) played: GEMP has no card with its text; 1103_32 (Greedo) stands in -->
+    <!-- Bane Malar (V) (Virtual Set 7: Shadows Of The Empire) (Original) played: GEMP has no card with its text; 1107_12 (Bane Malar) stands in -->
+    <!-- Jabba The Hutt played: GEMP has no card with its text; 6_109 (Jabba The Hutt) stands in -->
+    <!-- Zuckuss (V) (Virtual Set 7: Shadows Of The Empire) (Original) played: GEMP has no card with its text; 1107_22 (Zuckuss) stands in -->
+    <!-- Guri (V) (Virtual Set 7: Shadows Of The Empire) (Original) played: GEMP has no card with its text; 1107_16 (Guri) stands in -->
+    <!-- Desilijic Tattoo (V) (Virtual Set 5: A Dark Time) (Original) played: GEMP has no card with its text; 1105_35 (Desilijic Tattoo) stands in -->
+    <!-- Ket Maliss (V) (Virtual Set 3: Revolution) (Original) played: GEMP has no card with its text; 1103_38 (Ket Maliss) stands in -->
+    <!-- Information Exchange (V) (Virtual Set 7: Shadows Of The Empire) (Original) played: GEMP has no card with its text; 1107_17 (Information Exchange) stands in -->
+    <!-- Jabba's Influence (V) (Virtual Set 6: City In The Clouds) (Original) played: GEMP has no card with its text; 1106_40 (Jabba's Influence) stands in -->
+    <!-- Oo-ta Goo-ta, Solo? (V) (Virtual Set 3: Revolution) (Original) played: GEMP has no card with its text; 1103_41 (Oo-ta Goo-ta, Solo?) stands in -->
+    <!-- Jabba's Through With You played: GEMP has no card with its text; 7_255 (Jabba's Through With You) stands in -->
+    <!-- Take Evasive Action (V) (Virtual Set 5: A Dark Time) (Original) played: GEMP has no card with its text; 1105_48 (Take Evasive Action) stands in -->
+    <!-- Frustration (V) (Virtual Set 7: Shadows Of The Empire) (Original) played: GEMP has no card with its text; 1107_15 (Frustration) stands in -->
+    <!-- Unexpected Interruption (V) (Virtual Set 7: Shadows Of The Empire) (Original) played: GEMP has no card with its text; 1107_21 (Unexpected Interruption) stands in -->
+    <!-- Hound's Tooth (V) (Virtual Set 5: A Dark Time) (Original) played: GEMP has no card with its text; 1105_39 (Hound's Tooth) stands in -->
+    <!-- Mist Hunter (V) (Virtual Set 5: A Dark Time) (Original) played: GEMP has no card with its text; 1105_44 (Mist Hunter) stands in -->
+    <!-- Punishing One (V) (Virtual Set 5: A Dark Time) (Original) played: GEMP has no card with its text; 1105_46 (Punishing One) stands in -->
+    <!-- Slave I (V) (Virtual Set 7: Shadows Of The Empire) (Original) played: GEMP has no card with its text; 1107_19 (Slave I) stands in -->
+    <!-- Boba Fett's Blaster Rifle (V) (Virtual Set 6: City In The Clouds) (Original) played: GEMP has no card with its text; 1106_30 (Boba Fett's Blaster Rifle) stands in -->
+    <!-- IG-88's Neural Inhibitor (V) (Virtual Set 5: A Dark Time) (Original) played: GEMP has no card with its text; 1105_41 (IG-88's Neural Inhibitor) stands in -->
+    <card blueprintId="10_29" horizontal="false" title="Agents Of Black Sun"/>
+    <card blueprintId="9_94" horizontal="false" title="Fighters Coming In"/>
+    <card blueprintId="1107_18" horizontal="false" title="Prince Xizor"/>
+    <card blueprintId="1107_18" horizontal="false" title="Prince Xizor"/>
+    <card blueprintId="1106_29" horizontal="false" title="Boba Fett"/>
+    <card blueprintId="10_41" horizontal="false" title="Guri"/>
+    <card blueprintId="1105_40" horizontal="false" title="IG-88"/>
+    <card blueprintId="110_5" horizontal="false" title="Bossk With Mortar Gun"/>
+    <card blueprintId="110_7o" horizontal="false" title="Dengar With Blaster Carbine"/>
+    <card blueprintId="109_6" horizontal="false" title="4-LOM With Concussion Rifle"/>
+    <card blueprintId="1102_30" horizontal="false" title="Djas Puhr"/>
+    <card blueprintId="1103_32" horizontal="false" title="Greedo"/>
+    <card blueprintId="1107_12" horizontal="false" title="Bane Malar"/>
+    <card blueprintId="110_9" horizontal="false" title="Jodo Kast"/>
+    <card blueprintId="10_48" horizontal="false" title="Snoova"/>
+    <card blueprintId="10_53" horizontal="false" title="Vigo"/>
+    <card blueprintId="10_53" horizontal="false" title="Vigo"/>
+    <card blueprintId="6_109" horizontal="false" title="Jabba The Hutt"/>
+    <card blueprintId="1107_22" horizontal="false" title="Zuckuss"/>
+    <card blueprintId="1107_16" horizontal="false" title="Guri"/>
+    <card blueprintId="13_69" horizontal="false" title="Fear Is My Ally"/>
+    <card blueprintId="6_141o" horizontal="false" title="All Wrapped Up"/>
+    <card blueprintId="6_149" horizontal="false" title="Scum And Villainy"/>
+    <card blueprintId="4_116" horizontal="false" title="Bad Feeling Have I"/>
+    <card blueprintId="8_131" horizontal="false" title="Search And Destroy"/>
+    <card blueprintId="1105_35" horizontal="false" title="Desilijic Tattoo"/>
+    <card blueprintId="1103_38" horizontal="false" title="Ket Maliss"/>
+    <card blueprintId="1107_17" horizontal="false" title="Information Exchange"/>
+    <card blueprintId="1106_40" horizontal="false" title="Jabba's Influence"/>
+    <card blueprintId="12_144" horizontal="false" title="You Cannot Hide Forever &amp; Mobilization Points"/>
+    <card blueprintId="109_7" horizontal="false" title="Any Methods Necessary"/>
+    <card blueprintId="12_163" horizontal="false" title="We Must Accelerate Our Plans"/>
+    <card blueprintId="12_163" horizontal="false" title="We Must Accelerate Our Plans"/>
+    <card blueprintId="1103_41" horizontal="false" title="Oo-ta Goo-ta, Solo?"/>
+    <card blueprintId="10_47" horizontal="false" title="Sniper &amp; Dark Strike"/>
+    <card blueprintId="10_47" horizontal="false" title="Sniper &amp; Dark Strike"/>
+    <card blueprintId="7_255" horizontal="false" title="Jabba's Through With You"/>
+    <card blueprintId="1105_48" horizontal="false" title="Take Evasive Action"/>
+    <card blueprintId="1105_48" horizontal="false" title="Take Evasive Action"/>
+    <card blueprintId="1107_15" horizontal="false" title="Frustration"/>
+    <card blueprintId="1107_15" horizontal="false" title="Frustration"/>
+    <card blueprintId="1107_21" horizontal="false" title="Unexpected Interruption"/>
+    <card blueprintId="4_152" horizontal="false" title="Unexpected Interruption"/>
+    <card blueprintId="7_277" horizontal="true" title="Coruscant: Imperial City"/>
+    <card blueprintId="7_275" horizontal="false" title="Coruscant"/>
+    <card blueprintId="6_164" horizontal="true" title="Jabba's Palace: Dungeon"/>
+    <card blueprintId="7_276" horizontal="true" title="Coruscant: Docking Bay"/>
+    <card blueprintId="1_291" horizontal="true" title="Tatooine: Docking Bay 94"/>
+    <card blueprintId="6_162" horizontal="true" title="Jabba's Palace: Audience Chamber"/>
+    <card blueprintId="1105_39" horizontal="false" title="Hound's Tooth"/>
+    <card blueprintId="1105_44" horizontal="false" title="Mist Hunter"/>
+    <card blueprintId="1105_44" horizontal="false" title="Mist Hunter"/>
+    <card blueprintId="1105_46" horizontal="false" title="Punishing One"/>
+    <card blueprintId="1107_19" horizontal="false" title="Slave I"/>
+    <card blueprintId="1106_30" horizontal="false" title="Boba Fett's Blaster Rifle"/>
+    <card blueprintId="1105_41" horizontal="false" title="IG-88's Neural Inhibitor"/>
+    <card blueprintId="6_180o" horizontal="false" title="Vibro-Ax"/>
+    <card blueprintId="12_189" horizontal="false" title="Naboo Blaster Rifle"/>
+</deck>

@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- He Is The Chosen One / He Will Bring Balance played: GEMP has no card with its text; 208_25 (He Is The Chosen One) stands in -->
+    <!-- Admiral Ackbar (V) played: GEMP has no card with its text; 203_1 (Admiral Ackbar) stands in -->
+    <!-- Ahsoka Tano played: GEMP has no card with its text; 211_59 (Ahsoka Tano) stands in -->
+    <!-- Captain Hera Syndulla played: GEMP has no card with its text; 204_3 (Captain Hera Syndulla) stands in -->
+    <!-- Chewie With Bowcaster played: GEMP has no card with its text; 204_4 (Chewie With Bowcaster) stands in -->
+    <!-- General Leia Organa played: GEMP has no card with its text; 207_5 (General Leia Organa) stands in -->
+    <!-- Jyn Erso played: GEMP has no card with its text; 206_4 (Jyn Erso) stands in -->
+    <!-- Lando Calrissian, Scoundrel played: GEMP has no card with its text; 13_27 (Lando Calrissian, Scoundrel) stands in -->
+    <!-- Luke Skywalker, Jedi Knight played: GEMP has no card with its text; 9_24 (Luke Skywalker, Jedi Knight) stands in -->
+    <!-- Obi-Wan With Lightsaber played: GEMP has no card with its text; 108_4 (Obi-Wan With Lightsaber) stands in -->
+    <!-- Padmé Naberrie (V) (ALT) played: GEMP has no card with its text; 203_10 (Padme Naberrie) stands in -->
+    <!-- Rey With Lightsaber played: GEMP has no card with its text; 209_10 (Rey With Lightsaber) stands in -->
+    <!-- Solo played: GEMP has no card with its text; 204_11 (Solo) stands in -->
+    <!-- Threepio With His Parts Showing (AI) played: GEMP has no card with its text; 11_14 (Threepio With His Parts Showing) stands in -->
+    <!-- Anger, Fear, Aggression (V) (PC Errata 2016 errata post) played: GEMP has no card with its text; 200_35 (Anger, Fear, Aggression) stands in -->
+    <!-- Draw Their Fire played: GEMP has no card with its text; 7_60 (Draw Their Fire) stands in -->
+    <!-- I Feel The Conflict played: GEMP has no card with its text; 9_34 (I Feel The Conflict) stands in -->
+    <!-- I Must Be Allowed To Speak (V) played: GEMP has no card with its text; 200_41 (I Must Be Allowed To Speak) stands in -->
+    <!-- Launching The Assault played: GEMP has no card with its text; 9_36 (Launching The Assault) stands in -->
+    <!-- Like My Father Before Me played: GEMP has no card with its text; 202_5 (Like My Father Before Me) stands in -->
+    <!-- Prophecy Of The Force played: GEMP has no card with its text; 208_14 (Prophecy Of The Force) stands in -->
+    <!-- Sando Aqua Monster played: GEMP has no card with its text; 13_41 (Sando Aqua Monster) stands in -->
+    <!-- Wokling (V) played: GEMP has no card with its text; 200_47 (Wokling) stands in -->
+    <!-- A Jedi's Resilience played: GEMP has no card with its text; 11_29 (A Jedi's Resilience) stands in -->
+    <!-- Clash Of Sabers played: GEMP has no card with its text; 5_38 (Clash Of Sabers) stands in -->
+    <!-- Heading For The Medical Frigate played: GEMP has no card with its text; 9_51 (Heading For The Medical Frigate) stands in -->
+    <!-- Hear Me Baby, Hold Together (V) played: GEMP has no card with its text; 201_13 (Hear Me Baby, Hold Together) stands in -->
+    <!-- Houjix & Out Of Nowhere played: GEMP has no card with its text; 10_8 (Houjix & Out Of Nowhere) stands in -->
+    <!-- Impressive, Most Impressive (V) played: GEMP has no card with its text; 200_53 (Impressive, Most Impressive) stands in -->
+    <!-- Jedi Levitation (V) played: GEMP has no card with its text; 200_54 (Jedi Levitation) stands in -->
+    <!-- Perimeter Scan (V) played: GEMP has no card with its text; 201_14 (Perimeter Scan) stands in -->
+    <!-- Quite A Mercenary (V) played: GEMP has no card with its text; 210_24 (Quite A Mercenary) stands in -->
+    <!-- Rebel Leadership (V) played: GEMP has no card with its text; 203_17 (Rebel Leadership) stands in -->
+    <!-- Rescue In The Clouds (V) played: GEMP has no card with its text; 209_22 (Rescue In The Clouds) stands in -->
+    <!-- Skywalkers played: GEMP has no card with its text; 1_110 (Skywalkers) stands in -->
+    <!-- Sorry About The Mess & •Blaster Proficiency played: GEMP has no card with its text; 10_23 (Sorry About The Mess & Blaster Proficiency) stands in -->
+    <!-- Too Close For Comfort played: GEMP has no card with its text; 11_40 (Too Close For Comfort) stands in -->
+    <!-- Were You Looking For Me? played: GEMP has no card with its text; 8_64 (Were You Looking For Me?) stands in -->
+    <!-- Wesa Gotta Grand Army played: GEMP has no card with its text; 14_46 (Wesa Gotta Grand Army) stands in -->
+    <!-- Coruscant: Jedi Council Chamber played: GEMP has no card with its text; 12_76 (Coruscant: Jedi Council Chamber) stands in -->
+    <!-- Endor: Ewok Village (V) played: GEMP has no card with its text; 208_23 (Endor: Ewok Village) stands in -->
+    <!-- Naboo: Battle Plains played: GEMP has no card with its text; 12_79 (Naboo: Battle Plains) stands in -->
+    <!-- Naboo: Boss Nass' Chambers played: GEMP has no card with its text; 14_49 (Naboo: Boss Nass' Chambers) stands in -->
+    <!-- Tatooine: Lars' Moisture Farm (V) played: GEMP has no card with its text; 205_6 (Tatooine: Lars' Moisture Farm) stands in -->
+    <!-- Bright Hope (V) played: GEMP has no card with its text; 203_20 (Bright Hope) stands in -->
+    <!-- Home One played: GEMP has no card with its text; 9_74 (Home One) stands in -->
+    <!-- Luke's Lightsaber played: GEMP has no card with its text; 9_90 (Luke's Lightsaber) stands in -->
+    <card blueprintId="208_25" horizontal="false" title="He Is The Chosen One"/>
+    <card blueprintId="203_1" horizontal="false" title="Admiral Ackbar"/>
+    <card blueprintId="211_59" horizontal="false" title="Ahsoka Tano"/>
+    <card blueprintId="204_3" horizontal="false" title="Captain Hera Syndulla"/>
+    <card blueprintId="204_4" horizontal="false" title="Chewie With Bowcaster"/>
+    <card blueprintId="207_5" horizontal="false" title="General Leia Organa"/>
+    <card blueprintId="206_4" horizontal="false" title="Jyn Erso"/>
+    <card blueprintId="13_27" horizontal="false" title="Lando Calrissian, Scoundrel"/>
+    <card blueprintId="9_24" horizontal="false" title="Luke Skywalker, Jedi Knight"/>
+    <card blueprintId="9_24" horizontal="false" title="Luke Skywalker, Jedi Knight"/>
+    <card blueprintId="9_24" horizontal="false" title="Luke Skywalker, Jedi Knight"/>
+    <card blueprintId="9_24" horizontal="false" title="Luke Skywalker, Jedi Knight"/>
+    <card blueprintId="9_24" horizontal="false" title="Luke Skywalker, Jedi Knight"/>
+    <card blueprintId="108_4" horizontal="false" title="Obi-Wan With Lightsaber"/>
+    <card blueprintId="108_4" horizontal="false" title="Obi-Wan With Lightsaber"/>
+    <card blueprintId="203_10" horizontal="false" title="Padme Naberrie"/>
+    <card blueprintId="209_10" horizontal="false" title="Rey With Lightsaber"/>
+    <card blueprintId="209_10" horizontal="false" title="Rey With Lightsaber"/>
+    <card blueprintId="204_11" horizontal="false" title="Solo"/>
+    <card blueprintId="11_14" horizontal="false" title="Threepio With His Parts Showing"/>
+    <card blueprintId="200_35" horizontal="false" title="Anger, Fear, Aggression"/>
+    <card blueprintId="7_60" horizontal="false" title="Draw Their Fire"/>
+    <card blueprintId="9_34" horizontal="false" title="I Feel The Conflict"/>
+    <card blueprintId="200_41" horizontal="false" title="I Must Be Allowed To Speak"/>
+    <card blueprintId="9_36" horizontal="false" title="Launching The Assault"/>
+    <card blueprintId="202_5" horizontal="false" title="Like My Father Before Me"/>
+    <card blueprintId="208_14" horizontal="false" title="Prophecy Of The Force"/>
+    <card blueprintId="13_41" horizontal="false" title="Sando Aqua Monster"/>
+    <card blueprintId="200_47" horizontal="false" title="Wokling"/>
+    <card blueprintId="11_29" horizontal="false" title="A Jedi's Resilience"/>
+    <card blueprintId="11_29" horizontal="false" title="A Jedi's Resilience"/>
+    <card blueprintId="5_38" horizontal="false" title="Clash Of Sabers"/>
+    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
+    <card blueprintId="201_13" horizontal="false" title="Hear Me Baby, Hold Together"/>
+    <card blueprintId="10_8" horizontal="false" title="Houjix &amp; Out Of Nowhere"/>
+    <card blueprintId="200_53" horizontal="false" title="Impressive, Most Impressive"/>
+    <card blueprintId="200_54" horizontal="false" title="Jedi Levitation"/>
+    <card blueprintId="200_54" horizontal="false" title="Jedi Levitation"/>
+    <card blueprintId="201_14" horizontal="false" title="Perimeter Scan"/>
+    <card blueprintId="210_24" horizontal="false" title="Quite A Mercenary"/>
+    <card blueprintId="203_17" horizontal="false" title="Rebel Leadership"/>
+    <card blueprintId="203_17" horizontal="false" title="Rebel Leadership"/>
+    <card blueprintId="209_22" horizontal="false" title="Rescue In The Clouds"/>
+    <card blueprintId="1_110" horizontal="false" title="Skywalkers"/>
+    <card blueprintId="10_23" horizontal="false" title="Sorry About The Mess &amp; Blaster Proficiency"/>
+    <card blueprintId="11_40" horizontal="false" title="Too Close For Comfort"/>
+    <card blueprintId="8_64" horizontal="false" title="Were You Looking For Me?"/>
+    <card blueprintId="14_46" horizontal="false" title="Wesa Gotta Grand Army"/>
+    <card blueprintId="14_46" horizontal="false" title="Wesa Gotta Grand Army"/>
+    <card blueprintId="14_46" horizontal="false" title="Wesa Gotta Grand Army"/>
+    <card blueprintId="12_76" horizontal="true" title="Coruscant: Jedi Council Chamber"/>
+    <card blueprintId="208_23" horizontal="true" title="Endor: Ewok Village"/>
+    <card blueprintId="12_79" horizontal="true" title="Naboo: Battle Plains"/>
+    <card blueprintId="14_49" horizontal="true" title="Naboo: Boss Nass' Chambers"/>
+    <card blueprintId="205_6" horizontal="true" title="Tatooine: Lars' Moisture Farm"/>
+    <card blueprintId="203_20" horizontal="false" title="Bright Hope"/>
+    <card blueprintId="9_74" horizontal="false" title="Home One"/>
+    <card blueprintId="9_90" horizontal="false" title="Luke's Lightsaber"/>
+    <card blueprintId="9_90" horizontal="false" title="Luke's Lightsaber"/>
+</deck>

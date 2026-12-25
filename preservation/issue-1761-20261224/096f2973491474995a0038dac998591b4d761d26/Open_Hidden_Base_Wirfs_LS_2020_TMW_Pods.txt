@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- Hidden Base / Systems Will Slip Through Your Fingers played: GEMP has no card with its text; 7_136 (Hidden Base) stands in -->
+    <!-- Ahsoka Tano played: GEMP has no card with its text; 211_59 (Ahsoka Tano) stands in -->
+    <!-- Anakin Skywalker, Padawan Learner played: GEMP has no card with its text; 200_2 (Anakin Skywalker, Padawan Learner) stands in -->
+    <!-- Boushh played: GEMP has no card with its text; 110_1 (Boushh) stands in -->
+    <!-- Jyn Erso played: GEMP has no card with its text; 206_4 (Jyn Erso) stands in -->
+    <!-- Lieutenant Tarn Mison played: GEMP has no card with its text; 7_30 (Lieutenant Tarn Mison) stands in -->
+    <!-- Luke Skywalker (V) played: GEMP has no card with its text; 200_20 (Luke Skywalker) stands in -->
+    <!-- Officer Dolphe played: GEMP has no card with its text; 14_20 (Officer Dolphe) stands in -->
+    <!-- Poe Dameron played: GEMP has no card with its text; 204_8 (Poe Dameron) stands in -->
+    <!-- Qui-Gon Jinn With Lightsaber played: GEMP has no card with its text; 14_27 (Qui-Gon Jinn With Lightsaber) stands in -->
+    <!-- Rey played: GEMP has no card with its text; 204_9 (Rey) stands in -->
+    <!-- Ric Olié, Bravo Leader played: GEMP has no card with its text; 14_29 (Ric Olie, Bravo Leader) stands in -->
+    <!-- Temmin 'Snap' Wexley played: GEMP has no card with its text; 208_11 (Temmin "Snap" Wexley) stands in -->
+    <!-- Wedge Antilles, Red Squadron Leader played: GEMP has no card with its text; 9_31 (Wedge Antilles, Red Squadron Leader) stands in -->
+    <!-- A New Secret Base (V) played: GEMP has no card with its text; 201_8 (A New Secret Base) stands in -->
+    <!-- Anger, Fear, Aggression (V) (PC Errata 2016 errata post) played: GEMP has no card with its text; 200_35 (Anger, Fear, Aggression) stands in -->
+    <!-- Projection Of A Skywalker played: GEMP has no card with its text; 6_56 (Projection Of A Skywalker) stands in -->
+    <!-- Squadron Assignments played: GEMP has no card with its text; 9_39 (Squadron Assignments) stands in -->
+    <!-- Wokling (V) played: GEMP has no card with its text; 200_47 (Wokling) stands in -->
+    <!-- All Wings Report In & •Darklighter Spin played: GEMP has no card with its text; 12_53 (All Wings Report In & Darklighter Spin) stands in -->
+    <!-- Control & Tunnel Vision played: GEMP has no card with its text; 10_4 (Control & Tunnel Vision) stands in -->
+    <!-- Direct Assault played: GEMP has no card with its text; 7_87 (Direct Assault) stands in -->
+    <!-- Escape Pod & We're Doomed played: GEMP has no card with its text; 204_18 (Escape Pod & We're Doomed) stands in -->
+    <!-- Free Ride & •Endor Celebration played: GEMP has no card with its text; 12_58 (Free Ride & Endor Celebration) stands in -->
+    <!-- Heading For The Medical Frigate played: GEMP has no card with its text; 9_51 (Heading For The Medical Frigate) stands in -->
+    <!-- Houjix played: GEMP has no card with its text; 2_50 (Houjix) stands in -->
+    <!-- It Could Be Worse played: GEMP has no card with its text; 1_90 (It Could Be Worse) stands in -->
+    <!-- Jedi Levitation (V) played: GEMP has no card with its text; 200_54 (Jedi Levitation) stands in -->
+    <!-- Organized Attack played: GEMP has no card with its text; 7_97 (Organized Attack) stands in -->
+    <!-- Out of Commission & Transmission Terminated played: GEMP has no card with its text; 10_16 (Out Of Commission & Transmission Terminated) stands in -->
+    <!-- Power Pivot played: GEMP has no card with its text; 7_98 (Power Pivot) stands in -->
+    <!-- Rebel Artillery played: GEMP has no card with its text; 12_66 (Rebel Artillery) stands in -->
+    <!-- Rebel Barrier played: GEMP has no card with its text; 1_105 (Rebel Barrier) stands in -->
+    <!-- Anoat (V) played: GEMP has no card with its text; 201_16 (Anoat) stands in -->
+    <!-- Aquaris played: GEMP has no card with its text; 9_56 (Aquaris) stands in -->
+    <!-- Jakku played: GEMP has no card with its text; 204_26 (Jakku) stands in -->
+    <!-- Kessel played: GEMP has no card with its text; 1_126 (Kessel) stands in -->
+    <!-- Kiffex (Jabba's Palace) played: GEMP has no card with its text; 6_83 (Kiffex) stands in -->
+    <!-- Naboo played: GEMP has no card with its text; 12_78 (Naboo) stands in -->
+    <!-- Nar Shaddaa played: GEMP has no card with its text; 200_58 (Nar Shaddaa) stands in -->
+    <!-- Rendezvous Point played: GEMP has no card with its text; 7_123 (Rendezvous Point) stands in -->
+    <!-- Azure Angel played: GEMP has no card with its text; 202_7 (Azure Angel) stands in -->
+    <!-- Blue Squadron 1 played: GEMP has no card with its text; 210_5 (Blue Squadron 1) stands in -->
+    <!-- Bravo 1 played: GEMP has no card with its text; 14_53 (Bravo 1) stands in -->
+    <!-- Bravo 2 played: GEMP has no card with its text; 14_54 (Bravo 2) stands in -->
+    <!-- Gold Leader In Gold 1 (V) played: GEMP has no card with its text; 200_62 (Gold Leader In Gold 1) stands in -->
+    <!-- Han, Chewie, And The Falcon (V) played: GEMP has no card with its text; 205_7 (Han, Chewie, And The Falcon) stands in -->
+    <!-- Red 5 (V) played: GEMP has no card with its text; 209_31 (Red 5) stands in -->
+    <!-- Red Squadron 1 played: GEMP has no card with its text; 9_81 (Red Squadron 1) stands in -->
+    <!-- The Falcon played: GEMP has no card with its text; 206_8 (The Falcon) stands in -->
+    <!-- Enhanced Proton Torpedoes played: GEMP has no card with its text; 9_88 (Enhanced Proton Torpedoes) stands in -->
+    <!-- X-wing Laser Cannon played: GEMP has no card with its text; 7_162 (X-wing Laser Cannon) stands in -->
+    <card blueprintId="7_136" horizontal="false" title="Hidden Base"/>
+    <card blueprintId="211_59" horizontal="false" title="Ahsoka Tano"/>
+    <card blueprintId="200_2" horizontal="false" title="Anakin Skywalker, Padawan Learner"/>
+    <card blueprintId="110_1" horizontal="false" title="Boushh"/>
+    <card blueprintId="206_4" horizontal="false" title="Jyn Erso"/>
+    <card blueprintId="7_30" horizontal="false" title="Lieutenant Tarn Mison"/>
+    <card blueprintId="200_20" horizontal="false" title="Luke Skywalker"/>
+    <card blueprintId="14_20" horizontal="false" title="Officer Dolphe"/>
+    <card blueprintId="204_8" horizontal="false" title="Poe Dameron"/>
+    <card blueprintId="14_27" horizontal="false" title="Qui-Gon Jinn With Lightsaber"/>
+    <card blueprintId="204_9" horizontal="false" title="Rey"/>
+    <card blueprintId="14_29" horizontal="false" title="Ric Olie, Bravo Leader"/>
+    <card blueprintId="208_11" horizontal="false" title="Temmin &quot;Snap&quot; Wexley"/>
+    <card blueprintId="9_31" horizontal="false" title="Wedge Antilles, Red Squadron Leader"/>
+    <card blueprintId="201_8" horizontal="false" title="A New Secret Base"/>
+    <card blueprintId="200_35" horizontal="false" title="Anger, Fear, Aggression"/>
+    <card blueprintId="6_56" horizontal="false" title="Projection Of A Skywalker"/>
+    <card blueprintId="9_39" horizontal="false" title="Squadron Assignments"/>
+    <card blueprintId="200_47" horizontal="false" title="Wokling"/>
+    <card blueprintId="12_53" horizontal="false" title="All Wings Report In &amp; Darklighter Spin"/>
+    <card blueprintId="12_53" horizontal="false" title="All Wings Report In &amp; Darklighter Spin"/>
+    <card blueprintId="12_53" horizontal="false" title="All Wings Report In &amp; Darklighter Spin"/>
+    <card blueprintId="10_4" horizontal="false" title="Control &amp; Tunnel Vision"/>
+    <card blueprintId="7_87" horizontal="false" title="Direct Assault"/>
+    <card blueprintId="204_18" horizontal="false" title="Escape Pod &amp; We're Doomed"/>
+    <card blueprintId="12_58" horizontal="false" title="Free Ride &amp; Endor Celebration"/>
+    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
+    <card blueprintId="2_50" horizontal="false" title="Houjix"/>
+    <card blueprintId="1_90" horizontal="false" title="It Could Be Worse"/>
+    <card blueprintId="200_54" horizontal="false" title="Jedi Levitation"/>
+    <card blueprintId="7_97" horizontal="false" title="Organized Attack"/>
+    <card blueprintId="10_16" horizontal="false" title="Out Of Commission &amp; Transmission Terminated"/>
+    <card blueprintId="10_16" horizontal="false" title="Out Of Commission &amp; Transmission Terminated"/>
+    <card blueprintId="7_98" horizontal="false" title="Power Pivot"/>
+    <card blueprintId="7_98" horizontal="false" title="Power Pivot"/>
+    <card blueprintId="12_66" horizontal="false" title="Rebel Artillery"/>
+    <card blueprintId="1_105" horizontal="false" title="Rebel Barrier"/>
+    <card blueprintId="1_105" horizontal="false" title="Rebel Barrier"/>
+    <card blueprintId="201_16" horizontal="false" title="Anoat"/>
+    <card blueprintId="9_56" horizontal="false" title="Aquaris"/>
+    <card blueprintId="7_116" horizontal="false" title="Coruscant"/>
+    <card blueprintId="204_26" horizontal="false" title="Jakku"/>
+    <card blueprintId="1_126" horizontal="false" title="Kessel"/>
+    <card blueprintId="6_83" horizontal="false" title="Kiffex"/>
+    <card blueprintId="12_78" horizontal="false" title="Naboo"/>
+    <card blueprintId="200_58" horizontal="false" title="Nar Shaddaa"/>
+    <card blueprintId="7_123" horizontal="false" title="Rendezvous Point"/>
+    <card blueprintId="202_7" horizontal="false" title="Azure Angel"/>
+    <card blueprintId="210_5" horizontal="false" title="Blue Squadron 1"/>
+    <card blueprintId="14_53" horizontal="false" title="Bravo 1"/>
+    <card blueprintId="14_54" horizontal="false" title="Bravo 2"/>
+    <card blueprintId="200_62" horizontal="false" title="Gold Leader In Gold 1"/>
+    <card blueprintId="205_7" horizontal="false" title="Han, Chewie, And The Falcon"/>
+    <card blueprintId="209_31" horizontal="false" title="Red 5"/>
+    <card blueprintId="9_81" horizontal="false" title="Red Squadron 1"/>
+    <card blueprintId="206_8" horizontal="false" title="The Falcon"/>
+    <card blueprintId="9_88" horizontal="false" title="Enhanced Proton Torpedoes"/>
+    <card blueprintId="7_162" horizontal="false" title="X-wing Laser Cannon"/>
+    <card blueprintId="7_162" horizontal="false" title="X-wing Laser Cannon"/>
+</deck>

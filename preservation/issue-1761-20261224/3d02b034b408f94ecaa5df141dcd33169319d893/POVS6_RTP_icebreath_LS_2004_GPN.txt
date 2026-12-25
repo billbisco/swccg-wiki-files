@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- Princess Leia (V) (Virtual Set 6: City In The Clouds) (Original) played: GEMP has no card with its text; 1106_17 (Princess Leia) stands in -->
+    <!-- Bionic Hand (V) (Virtual Set 6: City In The Clouds) (Original) played: GEMP has no card with its text; 1106_4 (Bionic Hand) stands in -->
+    <!-- Cell 2187 (V) (Virtual Set 3: Revolution) (Original) played: GEMP has no card with its text; 1103_3 (Cell 2187) stands in -->
+    <!-- Rycar Ryjerd (V) (Virtual Set 2: Our Most Desperate Hour) (Original) played: GEMP has no card with its text; 1102_21 (Rycar Ryjerd) stands in -->
+    <!-- Sai'torr Kal Fas (V) (Virtual Set 1: Legacy) (Numbered) played: GEMP has no card with its text; 1101_6 (Sai'torr Kal Fas) stands in -->
+    <!-- Undercover (V) (Light) (Virtual Set 3: Revolution) (Original) played: GEMP has no card with its text; 1103_24 (Undercover) stands in -->
+    <!-- Civil Disorder (V) (Virtual Set 6: City In The Clouds) (Revised 2004) played: GEMP has no card with its text; 1106_6 (Civil Disorder) stands in -->
+    <!-- Imperial Atrocity (V) (Virtual Set 6: City In The Clouds) (Original) played: GEMP has no card with its text; 1106_11 (Imperial Atrocity) stands in -->
+    <!-- Flash Of Insight (V) (Virtual Set 5: A Dark Time) (Original) played: GEMP has no card with its text; 1105_6 (Flash Of Insight) stands in -->
+    <!-- Houjix played: GEMP has no card with its text; 2_50 (Houjix) stands in -->
+    <!-- Sabotage (V) (Virtual Set 3: Revolution) (Original) played: GEMP has no card with its text; 1103_19 (Sabotage) stands in -->
+    <!-- Escape Pod (V) (Virtual Set 2: Our Most Desperate Hour) (Original) played: GEMP has no card with its text; 1102_6 (Escape Pod) stands in -->
+    <!-- Red 6 played: GEMP has no card with its text; 2_72 (Red 6) stands in -->
+    <card blueprintId="7_139" horizontal="false" title="Rescue The Princess"/>
+    <card blueprintId="111_5" horizontal="false" title="Prisoner 2187"/>
+    <card blueprintId="1106_17" horizontal="false" title="Princess Leia"/>
+    <card blueprintId="2_14" horizontal="false" title="R2-D2 (Artoo-Detoo)"/>
+    <card blueprintId="9_24" horizontal="false" title="Luke Skywalker, Jedi Knight"/>
+    <card blueprintId="9_24" horizontal="false" title="Luke Skywalker, Jedi Knight"/>
+    <card blueprintId="12_16" horizontal="false" title="Master Qui-Gon"/>
+    <card blueprintId="13_39" horizontal="false" title="Qui-Gon Jinn, Jedi Master"/>
+    <card blueprintId="1_21o" horizontal="false" title="Obi-Wan Kenobi"/>
+    <card blueprintId="112_3" horizontal="false" title="Lando With Vibro-Ax"/>
+    <card blueprintId="112_3" horizontal="false" title="Lando With Vibro-Ax"/>
+    <card blueprintId="10_5" horizontal="false" title="Corran Horn"/>
+    <card blueprintId="10_5" horizontal="false" title="Corran Horn"/>
+    <card blueprintId="9_31" horizontal="false" title="Wedge Antilles, Red Squadron Leader"/>
+    <card blueprintId="9_31" horizontal="false" title="Wedge Antilles, Red Squadron Leader"/>
+    <card blueprintId="12_20" horizontal="false" title="Phylo Gandish"/>
+    <card blueprintId="6_47" horizontal="false" title="Yoxgit"/>
+    <card blueprintId="11_13" horizontal="false" title="Threepio With His Parts Showing"/>
+    <card blueprintId="10_11" horizontal="false" title="Mercenary Armor"/>
+    <card blueprintId="1106_4" horizontal="false" title="Bionic Hand"/>
+    <card blueprintId="1106_4" horizontal="false" title="Bionic Hand"/>
+    <card blueprintId="1106_4" horizontal="false" title="Bionic Hand"/>
+    <card blueprintId="1106_4" horizontal="false" title="Bionic Hand"/>
+    <card blueprintId="1103_3" horizontal="false" title="Cell 2187"/>
+    <card blueprintId="1102_21" horizontal="false" title="Rycar Ryjerd"/>
+    <card blueprintId="1101_6" horizontal="false" title="Sai'torr Kal Fas"/>
+    <card blueprintId="1103_24" horizontal="false" title="Undercover"/>
+    <card blueprintId="1106_6" horizontal="false" title="Civil Disorder"/>
+    <card blueprintId="3_32o" horizontal="false" title="Bacta Tank"/>
+    <card blueprintId="1106_11" horizontal="false" title="Imperial Atrocity"/>
+    <card blueprintId="9_33" horizontal="false" title="Honor Of The Jedi"/>
+    <card blueprintId="1105_6" horizontal="false" title="Flash Of Insight"/>
+    <card blueprintId="1105_6" horizontal="false" title="Flash Of Insight"/>
+    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
+    <card blueprintId="8_64" horizontal="false" title="Were You Looking For Me?"/>
+    <card blueprintId="5_38" horizontal="false" title="Clash Of Sabers"/>
+    <card blueprintId="5_38" horizontal="false" title="Clash Of Sabers"/>
+    <card blueprintId="1_101" horizontal="false" title="On The Edge"/>
+    <card blueprintId="1_101" horizontal="false" title="On The Edge"/>
+    <card blueprintId="2_50" horizontal="false" title="Houjix"/>
+    <card blueprintId="2_50" horizontal="false" title="Houjix"/>
+    <card blueprintId="1103_19" horizontal="false" title="Sabotage"/>
+    <card blueprintId="1102_6" horizontal="false" title="Escape Pod"/>
+    <card blueprintId="1102_6" horizontal="false" title="Escape Pod"/>
+    <card blueprintId="7_118" horizontal="true" title="Death Star: Detention Block Corridor"/>
+    <card blueprintId="1_124" horizontal="true" title="Death Star: Docking Bay 327"/>
+    <card blueprintId="1_139" horizontal="true" title="Yavin 4: Massassi War Room"/>
+    <card blueprintId="1_136" horizontal="true" title="Yavin 4: Docking Bay"/>
+    <card blueprintId="12_76" horizontal="true" title="Coruscant: Jedi Council Chamber"/>
+    <card blueprintId="7_123o" horizontal="false" title="Rendezvous Point"/>
+    <card blueprintId="2_63" horizontal="true" title="Dejarik Hologameboard"/>
+    <card blueprintId="9_81" horizontal="false" title="Red Squadron 1"/>
+    <card blueprintId="2_72" horizontal="false" title="Red 6"/>
+    <card blueprintId="1_148" horizontal="false" title="Lift Tube"/>
+    <card blueprintId="1_148" horizontal="false" title="Lift Tube"/>
+    <card blueprintId="1_148" horizontal="false" title="Lift Tube"/>
+    <card blueprintId="9_90" horizontal="false" title="Luke's Lightsaber"/>
+    <card blueprintId="1_157o" horizontal="false" title="Obi-Wan's Lightsaber"/>
+    <card blueprintId="13_40" horizontal="false" title="Qui-Gon's Lightsaber"/>
+    <card blueprintId="7_162" horizontal="false" title="X-wing Laser Cannon"/>
+</deck>

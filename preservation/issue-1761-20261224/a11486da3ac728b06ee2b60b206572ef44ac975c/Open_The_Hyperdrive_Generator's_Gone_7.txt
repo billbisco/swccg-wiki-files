@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- The Hyperdrive Generator's Gone / We'll Need A New One (V) played: GEMP has no card with its text; 210_25 (The Hyperdrive Generator's Gone) stands in -->
+    <!-- Aayla Secura played: GEMP has no card with its text; 200_1 (Aayla Secura) stands in -->
+    <!-- Lando With Vibro-Ax played: GEMP has no card with its text; 112_3 (Lando With Vibro-Ax) stands in -->
+    <!-- Maz Kanata played: GEMP has no card with its text; 211_57 (Maz Kanata) stands in -->
+    <!-- Solo played: GEMP has no card with its text; 204_11 (Solo) stands in -->
+    <!-- Qui-Gon Jinn (AI) played: GEMP has no card with its text; 11_11 (Qui-Gon Jinn) stands in -->
+    <!-- Ahsoka Tano With Lightsabers played: GEMP has no card with its text; 301_1 (Ahsoka Tano With Lightsabers) stands in -->
+    <!-- Anakin Skywalker, Padawan Learner played: GEMP has no card with its text; 200_2 (Anakin Skywalker, Padawan Learner) stands in -->
+    <!-- CT-5385 (Tup) played: GEMP has no card with its text; 209_3 (CT-5385 (Tup)) stands in -->
+    <!-- Captain Rex, 501st Legion played: GEMP has no card with its text; 200_3 (Captain Rex, 501st Legion) stands in -->
+    <!-- Commander Cody played: GEMP has no card with its text; 200_6 (Commander Cody) stands in -->
+    <!-- Padmé Naberrie (V) played: GEMP has no card with its text; 203_10 (Padme Naberrie) stands in -->
+    <!-- Landing Claw played: GEMP has no card with its text; 4_11 (Landing Claw) stands in -->
+    <!-- Anger, Fear, Aggression (V) (PC Errata 2016 errata post) played: GEMP has no card with its text; 200_35 (Anger, Fear, Aggression) stands in -->
+    <!-- Credits Will Do Fine played: GEMP has no card with its text; 12_42 (Credits Will Do Fine) stands in -->
+    <!-- Jedi Business played: GEMP has no card with its text; 210_17 (Jedi Business) stands in -->
+    <!-- We're Leaving (V) played: GEMP has no card with its text; 204_15 (We're Leaving) stands in -->
+    <!-- Wokling (V) played: GEMP has no card with its text; 200_47 (Wokling) stands in -->
+    <!-- Projection Of A Skywalker played: GEMP has no card with its text; 6_56 (Projection Of A Skywalker) stands in -->
+    <!-- Relatively Unprotected played: GEMP has no card with its text; 209_17 (Relatively Unprotected) stands in -->
+    <!-- Heading For The Medical Frigate played: GEMP has no card with its text; 9_51 (Heading For The Medical Frigate) stands in -->
+    <!-- Blaster Deflection played: GEMP has no card with its text; 6_61 (Blaster Deflection) stands in -->
+    <!-- Clash Of Sabers played: GEMP has no card with its text; 5_38 (Clash Of Sabers) stands in -->
+    <!-- Escape Pod & We're Doomed played: GEMP has no card with its text; 204_18 (Escape Pod & We're Doomed) stands in -->
+    <!-- Free Ride & •Endor Celebration played: GEMP has no card with its text; 12_58 (Free Ride & Endor Celebration) stands in -->
+    <!-- Houjix played: GEMP has no card with its text; 2_50 (Houjix) stands in -->
+    <!-- Jedi Levitation (V) played: GEMP has no card with its text; 200_54 (Jedi Levitation) stands in -->
+    <!-- Odin Nesloor & •First Aid played: GEMP has no card with its text; 209_21 (Odin Nesloor & First Aid) stands in -->
+    <!-- Perimeter Scan (V) played: GEMP has no card with its text; 201_14 (Perimeter Scan) stands in -->
+    <!-- Quite A Mercenary (V) played: GEMP has no card with its text; 210_24 (Quite A Mercenary) stands in -->
+    <!-- Rebel Barrier played: GEMP has no card with its text; 1_105 (Rebel Barrier) stands in -->
+    <!-- Rescue In The Clouds (V) played: GEMP has no card with its text; 209_22 (Rescue In The Clouds) stands in -->
+    <!-- Sorry About The Mess & •Blaster Proficiency played: GEMP has no card with its text; 10_23 (Sorry About The Mess & Blaster Proficiency) stands in -->
+    <!-- The Bith Shuffle & Desperate Reach played: GEMP has no card with its text; 10_25 (The Bith Shuffle & Desperate Reach) stands in -->
+    <!-- Wesa Gotta Grand Army played: GEMP has no card with its text; 14_46 (Wesa Gotta Grand Army) stands in -->
+    <!-- Tatooine: City Outskirts played: GEMP has no card with its text; 11_42 (Tatooine: City Outskirts) stands in -->
+    <!-- Tatooine: Watto's Junkyard played: GEMP has no card with its text; 12_87 (Tatooine: Watto's Junkyard) stands in -->
+    <!-- Ahch-To: Saddle played: GEMP has no card with its text; 210_1 (Ahch-To: Saddle) stands in -->
+    <!-- Naboo: Boss Nass' Chambers played: GEMP has no card with its text; 14_49 (Naboo: Boss Nass' Chambers) stands in -->
+    <!-- Tatooine (Light) (Coruscant) played: GEMP has no card with its text; 12_84 (Tatooine) stands in -->
+    <!-- Acclamator-Class Assault Ship played: GEMP has no card with its text; 200_59 (Acclamator-Class Assault Ship) stands in -->
+    <!-- Ric In Queen's Royal Starship played: GEMP has no card with its text; 205_9 (Ric In Queen's Royal Starship) stands in -->
+    <!-- Jedi Lightsaber (V) played: GEMP has no card with its text; 211_33 (Jedi Lightsaber) stands in -->
+    <!-- Qui-Gon Jinn's Lightsaber (AI) played: GEMP has no card with its text; 11_50 (Qui-Gon Jinn's Lightsaber) stands in -->
+    <card blueprintId="210_25" horizontal="false" title="The Hyperdrive Generator's Gone"/>
+    <card blueprintId="200_1" horizontal="false" title="Aayla Secura"/>
+    <card blueprintId="112_3" horizontal="false" title="Lando With Vibro-Ax"/>
+    <card blueprintId="211_57" horizontal="false" title="Maz Kanata"/>
+    <card blueprintId="204_11" horizontal="false" title="Solo"/>
+    <card blueprintId="11_11" horizontal="false" title="Qui-Gon Jinn"/>
+    <card blueprintId="301_1" horizontal="false" title="Ahsoka Tano With Lightsabers"/>
+    <card blueprintId="200_2" horizontal="false" title="Anakin Skywalker, Padawan Learner"/>
+    <card blueprintId="200_2" horizontal="false" title="Anakin Skywalker, Padawan Learner"/>
+    <card blueprintId="209_3" horizontal="false" title="CT-5385 (Tup)"/>
+    <card blueprintId="200_3" horizontal="false" title="Captain Rex, 501st Legion"/>
+    <card blueprintId="200_3" horizontal="false" title="Captain Rex, 501st Legion"/>
+    <card blueprintId="200_6" horizontal="false" title="Commander Cody"/>
+    <card blueprintId="200_6" horizontal="false" title="Commander Cody"/>
+    <card blueprintId="200_23" horizontal="false" title="Obi-Wan Kenobi, Padawan Learner"/>
+    <card blueprintId="200_23" horizontal="false" title="Obi-Wan Kenobi, Padawan Learner"/>
+    <card blueprintId="200_23" horizontal="false" title="Obi-Wan Kenobi, Padawan Learner"/>
+    <card blueprintId="203_10" horizontal="false" title="Padme Naberrie"/>
+    <card blueprintId="203_10" horizontal="false" title="Padme Naberrie"/>
+    <card blueprintId="4_11" horizontal="false" title="Landing Claw"/>
+    <card blueprintId="200_35" horizontal="false" title="Anger, Fear, Aggression"/>
+    <card blueprintId="12_42" horizontal="false" title="Credits Will Do Fine"/>
+    <card blueprintId="210_17" horizontal="false" title="Jedi Business"/>
+    <card blueprintId="204_15" horizontal="false" title="We're Leaving"/>
+    <card blueprintId="200_47" horizontal="false" title="Wokling"/>
+    <card blueprintId="6_56" horizontal="false" title="Projection Of A Skywalker"/>
+    <card blueprintId="209_17" horizontal="false" title="Relatively Unprotected"/>
+    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
+    <card blueprintId="6_61" horizontal="false" title="Blaster Deflection"/>
+    <card blueprintId="6_61" horizontal="false" title="Blaster Deflection"/>
+    <card blueprintId="5_38" horizontal="false" title="Clash Of Sabers"/>
+    <card blueprintId="204_18" horizontal="false" title="Escape Pod &amp; We're Doomed"/>
+    <card blueprintId="12_58" horizontal="false" title="Free Ride &amp; Endor Celebration"/>
+    <card blueprintId="2_50" horizontal="false" title="Houjix"/>
+    <card blueprintId="200_54" horizontal="false" title="Jedi Levitation"/>
+    <card blueprintId="209_21" horizontal="false" title="Odin Nesloor &amp; First Aid"/>
+    <card blueprintId="201_14" horizontal="false" title="Perimeter Scan"/>
+    <card blueprintId="210_24" horizontal="false" title="Quite A Mercenary"/>
+    <card blueprintId="1_105" horizontal="false" title="Rebel Barrier"/>
+    <card blueprintId="209_22" horizontal="false" title="Rescue In The Clouds"/>
+    <card blueprintId="209_22" horizontal="false" title="Rescue In The Clouds"/>
+    <card blueprintId="209_22" horizontal="false" title="Rescue In The Clouds"/>
+    <card blueprintId="10_23" horizontal="false" title="Sorry About The Mess &amp; Blaster Proficiency"/>
+    <card blueprintId="10_23" horizontal="false" title="Sorry About The Mess &amp; Blaster Proficiency"/>
+    <card blueprintId="10_25" horizontal="false" title="The Bith Shuffle &amp; Desperate Reach"/>
+    <card blueprintId="14_46" horizontal="false" title="Wesa Gotta Grand Army"/>
+    <card blueprintId="14_46" horizontal="false" title="Wesa Gotta Grand Army"/>
+    <card blueprintId="14_46" horizontal="false" title="Wesa Gotta Grand Army"/>
+    <card blueprintId="11_42" horizontal="true" title="Tatooine: City Outskirts"/>
+    <card blueprintId="12_87" horizontal="true" title="Tatooine: Watto's Junkyard"/>
+    <card blueprintId="210_1" horizontal="true" title="Ahch-To: Saddle"/>
+    <card blueprintId="14_49" horizontal="true" title="Naboo: Boss Nass' Chambers"/>
+    <card blueprintId="12_84" horizontal="false" title="Tatooine"/>
+    <card blueprintId="200_59" horizontal="false" title="Acclamator-Class Assault Ship"/>
+    <card blueprintId="205_9" horizontal="false" title="Ric In Queen's Royal Starship"/>
+    <card blueprintId="211_33" horizontal="false" title="Jedi Lightsaber"/>
+    <card blueprintId="211_33" horizontal="false" title="Jedi Lightsaber"/>
+    <card blueprintId="11_50" horizontal="false" title="Qui-Gon Jinn's Lightsaber"/>
+</deck>

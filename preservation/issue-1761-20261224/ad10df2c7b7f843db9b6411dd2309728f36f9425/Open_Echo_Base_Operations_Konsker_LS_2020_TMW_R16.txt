@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- Combined Fleet Action played: GEMP has no card with its text; 9_2 (Combined Fleet Action) stands in -->
+    <!-- Anakin Skywalker, Padawan Learner played: GEMP has no card with its text; 200_2 (Anakin Skywalker, Padawan Learner) stands in -->
+    <!-- Captain Cassian Andor played: GEMP has no card with its text; 206_3 (Captain Cassian Andor) stands in -->
+    <!-- Captain Hera Syndulla played: GEMP has no card with its text; 204_3 (Captain Hera Syndulla) stands in -->
+    <!-- Commander Luke Skywalker (V) played: GEMP has no card with its text; 200_7 (Commander Luke Skywalker) stands in -->
+    <!-- Commander Wedge Antilles (V) played: GEMP has no card with its text; 205_1 (Commander Wedge Antilles) stands in -->
+    <!-- Derek 'Hobbie' Klivian (V) played: GEMP has no card with its text; 200_10 (Derek 'Hobbie' Klivian) stands in -->
+    <!-- General Airen Cracken played: GEMP has no card with its text; 200_12 (General Airen Cracken) stands in -->
+    <!-- General Carlist Rieekan (V) played: GEMP has no card with its text; 208_6 (General Carlist Rieekan) stands in -->
+    <!-- General Walex Blissex (V) played: GEMP has no card with its text; 209_7 (General Walex Blissex) stands in -->
+    <!-- Leia, Rebel Princess played: GEMP has no card with its text; 13_29 (Leia, Rebel Princess) stands in -->
+    <!-- A New Secret Base played: GEMP has no card with its text; 111_1 (A New Secret Base) stands in -->
+    <!-- A Vergence In The Force played: GEMP has no card with its text; 12_38 (A Vergence In The Force) stands in -->
+    <!-- Anger, Fear, Aggression (V) (PC Errata 2016 errata post) played: GEMP has no card with its text; 200_35 (Anger, Fear, Aggression) stands in -->
+    <!-- Echo Base Garrison played: GEMP has no card with its text; 111_3 (Echo Base Garrison) stands in -->
+    <!-- Echo Base Operations played: GEMP has no card with its text; 3_34 (Echo Base Operations) stands in -->
+    <!-- Haven played: GEMP has no card with its text; 5_24 (Haven) stands in -->
+    <!-- Projection Of A Skywalker played: GEMP has no card with its text; 6_56 (Projection Of A Skywalker) stands in -->
+    <!-- Strike Planning played: GEMP has no card with its text; 9_41 (Strike Planning) stands in -->
+    <!-- Strikeforce (V) played: GEMP has no card with its text; 200_46 (Strikeforce) stands in -->
+    <!-- The Planet That It's Farthest From played: GEMP has no card with its text; 7_78 (The Planet That It's Farthest From) stands in -->
+    <!-- Wokling (V) played: GEMP has no card with its text; 200_47 (Wokling) stands in -->
+    <!-- Careful Planning (V) played: GEMP has no card with its text; 200_50 (Careful Planning) stands in -->
+    <!-- Effective Repairs & Starship Levitation played: GEMP has no card with its text; 209_19 (Effective Repairs & Starship Levitation) stands in -->
+    <!-- Perimeter Scan (V) played: GEMP has no card with its text; 201_14 (Perimeter Scan) stands in -->
+    <!-- Rescue In The Clouds (V) played: GEMP has no card with its text; 209_22 (Rescue In The Clouds) stands in -->
+    <!-- They're Tracking Us (V) played: GEMP has no card with its text; 207_14 (They're Tracking Us) stands in -->
+    <!-- Hoth (Light) played: GEMP has no card with its text; 3_55 (Hoth) stands in -->
+    <!-- Hoth: Echo Command Center (War Room) played: GEMP has no card with its text; 3_57 (Hoth: Echo Command Center (War Room)) stands in -->
+    <!-- Hoth: Echo Corridor played: GEMP has no card with its text; 3_58 (Hoth: Echo Corridor) stands in -->
+    <!-- Hoth: Echo Docking Bay played: GEMP has no card with its text; 3_59 (Hoth: Echo Docking Bay) stands in -->
+    <!-- Hoth: Main Power Generators (1st Marker) (V) played: GEMP has no card with its text; 210_15 (Hoth: Main Power Generators (1st Marker)) stands in -->
+    <!-- Hoth: North Ridge (4th Marker) played: GEMP has no card with its text; 3_62 (Hoth: North Ridge (4th Marker)) stands in -->
+    <!-- Bravo Fighter (V) played: GEMP has no card with its text; 200_61 (Bravo Fighter) stands in -->
+    <!-- Bright Hope (V) played: GEMP has no card with its text; 203_20 (Bright Hope) stands in -->
+    <!-- Corran Horn In Rogue 9 played: GEMP has no card with its text; 202_8 (Corran Horn In Rogue 9) stands in -->
+    <!-- Gold Leader In Gold 1 (V) played: GEMP has no card with its text; 200_62 (Gold Leader In Gold 1) stands in -->
+    <!-- Green Leader In Green Squadron 1 played: GEMP has no card with its text; 201_18 (Green Leader In Green Squadron 1) stands in -->
+    <!-- Han, Chewie, And The Falcon (V) played: GEMP has no card with its text; 205_7 (Han, Chewie, And The Falcon) stands in -->
+    <!-- Lightmaker played: GEMP has no card with its text; 209_30 (Lightmaker) stands in -->
+    <!-- Masanya (V) played: GEMP has no card with its text; 204_33 (Masanya) stands in -->
+    <!-- Profundity played: GEMP has no card with its text; 207_18 (Profundity) stands in -->
+    <!-- Red 8 (V) played: GEMP has no card with its text; 200_66 (Red 8) stands in -->
+    <!-- Redemption (V) played: GEMP has no card with its text; 205_8 (Redemption) stands in -->
+    <!-- Ric In Queen's Royal Starship played: GEMP has no card with its text; 205_9 (Ric In Queen's Royal Starship) stands in -->
+    <!-- Spiral played: GEMP has no card with its text; 7_149 (Spiral) stands in -->
+    <!-- Tallie Lintra In Blue 1 played: GEMP has no card with its text; 211_35 (Tallie Lintra In Blue 1) stands in -->
+    <!-- Tantive IV (V) played: GEMP has no card with its text; 201_19 (Tantive IV) stands in -->
+    <!-- Tycho In Green Squadron 3 played: GEMP has no card with its text; 205_10 (Tycho In Green Squadron 3) stands in -->
+    <!-- Dash In Rogue 12 (PC Errata 2019 errata post) played: GEMP has no card with its text; 201_20 (Dash In Rogue 12) stands in -->
+    <!-- Rogue 1 played: GEMP has no card with its text; 3_66 (Rogue 1) stands in -->
+    <!-- Rogue 3 played: GEMP has no card with its text; 3_68 (Rogue 3) stands in -->
+    <!-- Rogue 4 played: GEMP has no card with its text; 7_154 (Rogue 4) stands in -->
+    <card blueprintId="9_2" horizontal="false" title="Combined Fleet Action"/>
+    <card blueprintId="9_2" horizontal="false" title="Combined Fleet Action"/>
+    <card blueprintId="200_2" horizontal="false" title="Anakin Skywalker, Padawan Learner"/>
+    <card blueprintId="206_3" horizontal="false" title="Captain Cassian Andor"/>
+    <card blueprintId="204_3" horizontal="false" title="Captain Hera Syndulla"/>
+    <card blueprintId="200_7" horizontal="false" title="Commander Luke Skywalker"/>
+    <card blueprintId="200_7" horizontal="false" title="Commander Luke Skywalker"/>
+    <card blueprintId="205_1" horizontal="false" title="Commander Wedge Antilles"/>
+    <card blueprintId="200_10" horizontal="false" title="Derek 'Hobbie' Klivian"/>
+    <card blueprintId="200_12" horizontal="false" title="General Airen Cracken"/>
+    <card blueprintId="208_6" horizontal="false" title="General Carlist Rieekan"/>
+    <card blueprintId="209_7" horizontal="false" title="General Walex Blissex"/>
+    <card blueprintId="13_29" horizontal="false" title="Leia, Rebel Princess"/>
+    <card blueprintId="111_1" horizontal="false" title="A New Secret Base"/>
+    <card blueprintId="12_38" horizontal="false" title="A Vergence In The Force"/>
+    <card blueprintId="200_35" horizontal="false" title="Anger, Fear, Aggression"/>
+    <card blueprintId="111_3" horizontal="false" title="Echo Base Garrison"/>
+    <card blueprintId="3_34" horizontal="false" title="Echo Base Operations"/>
+    <card blueprintId="5_24" horizontal="false" title="Haven"/>
+    <card blueprintId="6_56" horizontal="false" title="Projection Of A Skywalker"/>
+    <card blueprintId="6_56" horizontal="false" title="Projection Of A Skywalker"/>
+    <card blueprintId="9_41" horizontal="false" title="Strike Planning"/>
+    <card blueprintId="200_46" horizontal="false" title="Strikeforce"/>
+    <card blueprintId="7_78" horizontal="false" title="The Planet That It's Farthest From"/>
+    <card blueprintId="200_47" horizontal="false" title="Wokling"/>
+    <card blueprintId="200_50" horizontal="false" title="Careful Planning"/>
+    <card blueprintId="209_19" horizontal="false" title="Effective Repairs &amp; Starship Levitation"/>
+    <card blueprintId="209_19" horizontal="false" title="Effective Repairs &amp; Starship Levitation"/>
+    <card blueprintId="201_14" horizontal="false" title="Perimeter Scan"/>
+    <card blueprintId="209_22" horizontal="false" title="Rescue In The Clouds"/>
+    <card blueprintId="207_14" horizontal="false" title="They're Tracking Us"/>
+    <card blueprintId="3_55" horizontal="false" title="Hoth"/>
+    <card blueprintId="3_57" horizontal="true" title="Hoth: Echo Command Center (War Room)"/>
+    <card blueprintId="3_58" horizontal="true" title="Hoth: Echo Corridor"/>
+    <card blueprintId="3_59" horizontal="true" title="Hoth: Echo Docking Bay"/>
+    <card blueprintId="210_15" horizontal="true" title="Hoth: Main Power Generators (1st Marker)"/>
+    <card blueprintId="3_62" horizontal="true" title="Hoth: North Ridge (4th Marker)"/>
+    <card blueprintId="1_127" horizontal="false" title="Tatooine"/>
+    <card blueprintId="200_61" horizontal="false" title="Bravo Fighter"/>
+    <card blueprintId="203_20" horizontal="false" title="Bright Hope"/>
+    <card blueprintId="202_8" horizontal="false" title="Corran Horn In Rogue 9"/>
+    <card blueprintId="200_62" horizontal="false" title="Gold Leader In Gold 1"/>
+    <card blueprintId="201_18" horizontal="false" title="Green Leader In Green Squadron 1"/>
+    <card blueprintId="205_7" horizontal="false" title="Han, Chewie, And The Falcon"/>
+    <card blueprintId="209_30" horizontal="false" title="Lightmaker"/>
+    <card blueprintId="204_33" horizontal="false" title="Masanya"/>
+    <card blueprintId="207_18" horizontal="false" title="Profundity"/>
+    <card blueprintId="200_66" horizontal="false" title="Red 8"/>
+    <card blueprintId="205_8" horizontal="false" title="Redemption"/>
+    <card blueprintId="205_9" horizontal="false" title="Ric In Queen's Royal Starship"/>
+    <card blueprintId="7_149" horizontal="false" title="Spiral"/>
+    <card blueprintId="211_35" horizontal="false" title="Tallie Lintra In Blue 1"/>
+    <card blueprintId="201_19" horizontal="false" title="Tantive IV"/>
+    <card blueprintId="205_10" horizontal="false" title="Tycho In Green Squadron 3"/>
+    <card blueprintId="201_20" horizontal="false" title="Dash In Rogue 12"/>
+    <card blueprintId="3_66" horizontal="false" title="Rogue 1"/>
+    <card blueprintId="3_66" horizontal="false" title="Rogue 1"/>
+    <card blueprintId="3_68" horizontal="false" title="Rogue 3"/>
+    <card blueprintId="7_154" horizontal="false" title="Rogue 4"/>
+</deck>

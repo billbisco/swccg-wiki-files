@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- Ahsoka Tano played: GEMP has no card with its text; 211_59 (Ahsoka Tano) stands in -->
+    <!-- Anakin Skywalker, Padawan Learner played: GEMP has no card with its text; 200_2 (Anakin Skywalker, Padawan Learner) stands in -->
+    <!-- C1-10P (Chopper) played: GEMP has no card with its text; 208_2 (C1-10P (Chopper)) stands in -->
+    <!-- Captain Hera Syndulla played: GEMP has no card with its text; 204_3 (Captain Hera Syndulla) stands in -->
+    <!-- Corran Horn played: GEMP has no card with its text; 10_5 (Corran Horn) stands in -->
+    <!-- Lando Calrissian, Scoundrel played: GEMP has no card with its text; 13_27 (Lando Calrissian, Scoundrel) stands in -->
+    <!-- Leia (V) played: GEMP has no card with its text; 200_18 (Leia) stands in -->
+    <!-- Luke Skywalker, Rebel Scout (V) played: GEMP has no card with its text; 200_21 (Luke Skywalker, Rebel Scout) stands in -->
+    <!-- Obi-Wan With Lightsaber played: GEMP has no card with its text; 108_4 (Obi-Wan With Lightsaber) stands in -->
+    <!-- Padmé Naberrie (V) played: GEMP has no card with its text; 203_10 (Padme Naberrie) stands in -->
+    <!-- R2-D2 (Artoo-Detoo) (V) played: GEMP has no card with its text; 201_6 (R2-D2 (Artoo-Detoo)) stands in -->
+    <!-- Rey played: GEMP has no card with its text; 204_9 (Rey) stands in -->
+    <!-- Saw Gerrera played: GEMP has no card with its text; 209_12 (Saw Gerrera) stands in -->
+    <!-- Solo played: GEMP has no card with its text; 204_11 (Solo) stands in -->
+    <!-- Threepio With His Parts Showing (AI) played: GEMP has no card with its text; 11_14 (Threepio With His Parts Showing) stands in -->
+    <!-- Yoda, Keeper Of The Peace played: GEMP has no card with its text; 202_4 (Yoda, Keeper Of The Peace) stands in -->
+    <!-- Landing Claw played: GEMP has no card with its text; 4_11 (Landing Claw) stands in -->
+    <!-- Anger, Fear, Aggression (V) (PC Errata 2016 errata post) played: GEMP has no card with its text; 200_35 (Anger, Fear, Aggression) stands in -->
+    <!-- Insurrection & •Aim High played: GEMP has no card with its text; 12_44 (Insurrection & Aim High) stands in -->
+    <!-- Leia Of Alderaan (V) played: GEMP has no card with its text; 205_5 (Leia Of Alderaan) stands in -->
+    <!-- Sai'torr Kal Fas (V) played: GEMP has no card with its text; 200_45 (Sai'torr Kal Fas) stands in -->
+    <!-- Seeking An Audience played: GEMP has no card with its text; 112_7 (Seeking An Audience) stands in -->
+    <!-- Wokling (V) played: GEMP has no card with its text; 200_47 (Wokling) stands in -->
+    <!-- Clash Of Sabers played: GEMP has no card with its text; 5_38 (Clash Of Sabers) stands in -->
+    <!-- Double Agent played: GEMP has no card with its text; 2_48 (Double Agent) stands in -->
+    <!-- Droid Shutdown played: GEMP has no card with its text; 1_78 (Droid Shutdown) stands in -->
+    <!-- Escape Pod & We're Doomed played: GEMP has no card with its text; 204_18 (Escape Pod & We're Doomed) stands in -->
+    <!-- Heading For The Medical Frigate played: GEMP has no card with its text; 9_51 (Heading For The Medical Frigate) stands in -->
+    <!-- Houjix played: GEMP has no card with its text; 2_50 (Houjix) stands in -->
+    <!-- Inconsequential Barriers played: GEMP has no card with its text; 12_59 (Inconsequential Barriers) stands in -->
+    <!-- Jedi Levitation (V) played: GEMP has no card with its text; 200_54 (Jedi Levitation) stands in -->
+    <!-- Odin Nesloor & •First Aid played: GEMP has no card with its text; 209_21 (Odin Nesloor & First Aid) stands in -->
+    <!-- Perimeter Scan (V) played: GEMP has no card with its text; 201_14 (Perimeter Scan) stands in -->
+    <!-- Rescue In The Clouds (V) played: GEMP has no card with its text; 209_22 (Rescue In The Clouds) stands in -->
+    <!-- See You Around, Kid played: GEMP has no card with its text; 211_2 (See You Around, Kid) stands in -->
+    <!-- Sorry About The Mess & •Blaster Proficiency played: GEMP has no card with its text; 10_23 (Sorry About The Mess & Blaster Proficiency) stands in -->
+    <!-- Speak With The Jedi Council played: GEMP has no card with its text; 12_69 (Speak With The Jedi Council) stands in -->
+    <!-- Wesa Gotta Grand Army played: GEMP has no card with its text; 14_46 (Wesa Gotta Grand Army) stands in -->
+    <!-- Coruscant: Jedi Council Chamber played: GEMP has no card with its text; 12_76 (Coruscant: Jedi Council Chamber) stands in -->
+    <!-- Home One: Docking Bay played: GEMP has no card with its text; 9_57 (Home One: Docking Bay) stands in -->
+    <!-- Hoth: Echo Docking Bay played: GEMP has no card with its text; 3_59 (Hoth: Echo Docking Bay) stands in -->
+    <!-- Naboo: Boss Nass' Chambers played: GEMP has no card with its text; 14_49 (Naboo: Boss Nass' Chambers) stands in -->
+    <!-- Yavin 4: Massassi Throne Room played: GEMP has no card with its text; 1_138 (Yavin 4: Massassi Throne Room) stands in -->
+    <!-- Ric In Queen's Royal Starship played: GEMP has no card with its text; 205_9 (Ric In Queen's Royal Starship) stands in -->
+    <!-- Anakin's Lightsaber (V) played: GEMP has no card with its text; 210_3 (Anakin's Lightsaber) stands in -->
+    <!-- Leia's Blaster Rifle played: GEMP has no card with its text; 7_161 (Leia's Blaster Rifle) stands in -->
+    <!-- Luke's Lightsaber played: GEMP has no card with its text; 9_90 (Luke's Lightsaber) stands in -->
+    <card blueprintId="211_59" horizontal="false" title="Ahsoka Tano"/>
+    <card blueprintId="200_2" horizontal="false" title="Anakin Skywalker, Padawan Learner"/>
+    <card blueprintId="200_2" horizontal="false" title="Anakin Skywalker, Padawan Learner"/>
+    <card blueprintId="208_2" horizontal="false" title="C1-10P (Chopper)"/>
+    <card blueprintId="204_3" horizontal="false" title="Captain Hera Syndulla"/>
+    <card blueprintId="10_5" horizontal="false" title="Corran Horn"/>
+    <card blueprintId="13_27" horizontal="false" title="Lando Calrissian, Scoundrel"/>
+    <card blueprintId="200_18" horizontal="false" title="Leia"/>
+    <card blueprintId="200_18" horizontal="false" title="Leia"/>
+    <card blueprintId="200_21" horizontal="false" title="Luke Skywalker, Rebel Scout"/>
+    <card blueprintId="200_21" horizontal="false" title="Luke Skywalker, Rebel Scout"/>
+    <card blueprintId="200_21" horizontal="false" title="Luke Skywalker, Rebel Scout"/>
+    <card blueprintId="108_4" horizontal="false" title="Obi-Wan With Lightsaber"/>
+    <card blueprintId="203_10" horizontal="false" title="Padme Naberrie"/>
+    <card blueprintId="203_10" horizontal="false" title="Padme Naberrie"/>
+    <card blueprintId="201_6" horizontal="false" title="R2-D2 (Artoo-Detoo)"/>
+    <card blueprintId="204_9" horizontal="false" title="Rey"/>
+    <card blueprintId="204_9" horizontal="false" title="Rey"/>
+    <card blueprintId="209_12" horizontal="false" title="Saw Gerrera"/>
+    <card blueprintId="204_11" horizontal="false" title="Solo"/>
+    <card blueprintId="11_14" horizontal="false" title="Threepio With His Parts Showing"/>
+    <card blueprintId="202_4" horizontal="false" title="Yoda, Keeper Of The Peace"/>
+    <card blueprintId="4_11" horizontal="false" title="Landing Claw"/>
+    <card blueprintId="200_35" horizontal="false" title="Anger, Fear, Aggression"/>
+    <card blueprintId="12_44" horizontal="false" title="Insurrection &amp; Aim High"/>
+    <card blueprintId="205_5" horizontal="false" title="Leia Of Alderaan"/>
+    <card blueprintId="200_45" horizontal="false" title="Sai'torr Kal Fas"/>
+    <card blueprintId="112_7" horizontal="false" title="Seeking An Audience"/>
+    <card blueprintId="200_47" horizontal="false" title="Wokling"/>
+    <card blueprintId="5_38" horizontal="false" title="Clash Of Sabers"/>
+    <card blueprintId="2_48" horizontal="false" title="Double Agent"/>
+    <card blueprintId="1_78" horizontal="false" title="Droid Shutdown"/>
+    <card blueprintId="1_78" horizontal="false" title="Droid Shutdown"/>
+    <card blueprintId="204_18" horizontal="false" title="Escape Pod &amp; We're Doomed"/>
+    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
+    <card blueprintId="2_50" horizontal="false" title="Houjix"/>
+    <card blueprintId="12_59" horizontal="false" title="Inconsequential Barriers"/>
+    <card blueprintId="200_54" horizontal="false" title="Jedi Levitation"/>
+    <card blueprintId="209_21" horizontal="false" title="Odin Nesloor &amp; First Aid"/>
+    <card blueprintId="201_14" horizontal="false" title="Perimeter Scan"/>
+    <card blueprintId="209_22" horizontal="false" title="Rescue In The Clouds"/>
+    <card blueprintId="209_22" horizontal="false" title="Rescue In The Clouds"/>
+    <card blueprintId="211_2" horizontal="false" title="See You Around, Kid"/>
+    <card blueprintId="10_23" horizontal="false" title="Sorry About The Mess &amp; Blaster Proficiency"/>
+    <card blueprintId="12_69" horizontal="false" title="Speak With The Jedi Council"/>
+    <card blueprintId="12_69" horizontal="false" title="Speak With The Jedi Council"/>
+    <card blueprintId="12_69" horizontal="false" title="Speak With The Jedi Council"/>
+    <card blueprintId="14_46" horizontal="false" title="Wesa Gotta Grand Army"/>
+    <card blueprintId="14_46" horizontal="false" title="Wesa Gotta Grand Army"/>
+    <card blueprintId="14_46" horizontal="false" title="Wesa Gotta Grand Army"/>
+    <card blueprintId="12_76" horizontal="true" title="Coruscant: Jedi Council Chamber"/>
+    <card blueprintId="9_57" horizontal="true" title="Home One: Docking Bay"/>
+    <card blueprintId="3_59" horizontal="true" title="Hoth: Echo Docking Bay"/>
+    <card blueprintId="14_49" horizontal="true" title="Naboo: Boss Nass' Chambers"/>
+    <card blueprintId="1_138" horizontal="true" title="Yavin 4: Massassi Throne Room"/>
+    <card blueprintId="205_9" horizontal="false" title="Ric In Queen's Royal Starship"/>
+    <card blueprintId="210_3" horizontal="false" title="Anakin's Lightsaber"/>
+    <card blueprintId="7_161" horizontal="false" title="Leia's Blaster Rifle"/>
+    <card blueprintId="9_90" horizontal="false" title="Luke's Lightsaber"/>
+</deck>
