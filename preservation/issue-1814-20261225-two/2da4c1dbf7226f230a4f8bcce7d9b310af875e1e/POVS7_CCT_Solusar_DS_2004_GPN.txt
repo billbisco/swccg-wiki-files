@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- Dengar (V) (Virtual Set 5: A Dark Time) (Original) played: GEMP has no card with its text; 1105_34 (Dengar) stands in -->
+    <!-- Bossk (V) (Virtual Set 5: A Dark Time) (Original) played: GEMP has no card with its text; 1105_29 (Bossk) stands in -->
+    <!-- Tarkin (V) (Virtual Set 3: Revolution) (Original) played: GEMP has no card with its text; 1103_47 (Tarkin) stands in -->
+    <!-- Boba Fett (V) (Virtual Set 6: City In The Clouds) (Revised 2004) played: GEMP has no card with its text; 1106_29 (Boba Fett) stands in -->
+    <!-- Zuckuss (V) (Virtual Set 7: Shadows Of The Empire) (Original) played: GEMP has no card with its text; 1107_22 (Zuckuss) stands in -->
+    <!-- U-3PO (Yoo-Threepio) played: GEMP has no card with its text; 2_107 (U-3PO (Yoo-Threepio)) stands in -->
+    <!-- Sudden Impact (V) (Virtual Set 5: A Dark Time) (Original) played: GEMP has no card with its text; 1105_47 (Sudden Impact) stands in -->
+    <!-- Kuat Drive Yards (V) (Virtual Set 6: City In The Clouds) (Original) played: GEMP has no card with its text; 1106_41 (Kuat Drive Yards) stands in -->
+    <!-- Special Delivery (V) (Virtual Set 6: City In The Clouds) (Original) played: GEMP has no card with its text; 1106_45 (Special Delivery) stands in -->
+    <!-- Imperial Decree (V) (Virtual Set 6: City In The Clouds) (Original) played: GEMP has no card with its text; 1106_38 (Imperial Decree) stands in -->
+    <!-- Flagship (V) (Virtual Set 5: A Dark Time) (Original) played: GEMP has no card with its text; 1105_38 (Flagship) stands in -->
+    <!-- Despair (V) (Virtual Set 6: City In The Clouds) (Revised 2004) played: GEMP has no card with its text; 1106_32 (Despair) stands in -->
+    <!-- Take Evasive Action (V) (Virtual Set 5: A Dark Time) (Original) played: GEMP has no card with its text; 1105_48 (Take Evasive Action) stands in -->
+    <!-- Kessel (Dark) played: GEMP has no card with its text; 1_288 (Kessel) stands in -->
+    <!-- Hound's Tooth (V) (Virtual Set 5: A Dark Time) (Original) played: GEMP has no card with its text; 1105_39 (Hound's Tooth) stands in -->
+    <!-- Punishing One (V) (Virtual Set 5: A Dark Time) (Original) played: GEMP has no card with its text; 1105_46 (Punishing One) stands in -->
+    <!-- Mist Hunter (V) (Virtual Set 5: A Dark Time) (Original) played: GEMP has no card with its text; 1105_44 (Mist Hunter) stands in -->
+    <!-- Slave I (V) (Virtual Set 7: Shadows Of The Empire) (Original) played: GEMP has no card with its text; 1107_19 (Slave I) stands in -->
+    <!-- Firepower (V) (Virtual Set 6: City In The Clouds) (Original) played: GEMP has no card with its text; 1106_34 (Firepower) stands in -->
+    <card blueprintId="7_296" horizontal="false" title="Carbon Chamber Testing"/>
+    <card blueprintId="10_42" horizontal="false" title="Jabba's Prize"/>
+    <card blueprintId="109_11" horizontal="false" title="IG-88 With Riot Gun"/>
+    <card blueprintId="1105_34" horizontal="false" title="Dengar"/>
+    <card blueprintId="1105_29" horizontal="false" title="Bossk"/>
+    <card blueprintId="9_99" horizontal="false" title="Baron Soontir Fel"/>
+    <card blueprintId="108_6" horizontal="false" title="Darth Vader With Lightsaber"/>
+    <card blueprintId="108_6" horizontal="false" title="Darth Vader With Lightsaber"/>
+    <card blueprintId="14_77" horizontal="false" title="Darth Maul With Lightsaber"/>
+    <card blueprintId="1103_47" horizontal="false" title="Tarkin"/>
+    <card blueprintId="9_109" horizontal="false" title="Emperor Palpatine"/>
+    <card blueprintId="9_109" horizontal="false" title="Emperor Palpatine"/>
+    <card blueprintId="9_110" horizontal="false" title="Janus Greejatus"/>
+    <card blueprintId="9_110" horizontal="false" title="Janus Greejatus"/>
+    <card blueprintId="1106_29" horizontal="false" title="Boba Fett"/>
+    <card blueprintId="1107_22" horizontal="false" title="Zuckuss"/>
+    <card blueprintId="1106_42" horizontal="false" title="Lando Calrissian"/>
+    <card blueprintId="2_107" horizontal="false" title="U-3PO (Yoo-Threepio)"/>
+    <card blueprintId="110_10" horizontal="false" title="Mara Jade, The Emperor's Hand"/>
+    <card blueprintId="5_107o" horizontal="false" title="Carbonite Chamber Console"/>
+    <card blueprintId="1105_47" horizontal="false" title="Sudden Impact"/>
+    <card blueprintId="1106_41" horizontal="false" title="Kuat Drive Yards"/>
+    <card blueprintId="1106_45" horizontal="false" title="Special Delivery"/>
+    <card blueprintId="12_144" horizontal="false" title="You Cannot Hide Forever &amp; Mobilization Points"/>
+    <card blueprintId="1106_38" horizontal="false" title="Imperial Decree"/>
+    <card blueprintId="1105_38" horizontal="false" title="Flagship"/>
+    <card blueprintId="13_91" horizontal="false" title="They Must Never Again Leave This City"/>
+    <card blueprintId="9_121" horizontal="false" title="Combat Response"/>
+    <card blueprintId="5_112o" horizontal="false" title="All Too Easy"/>
+    <card blueprintId="1106_32" horizontal="false" title="Despair"/>
+    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
+    <card blueprintId="1_249" horizontal="false" title="Imperial Barrier"/>
+    <card blueprintId="1_249" horizontal="false" title="Imperial Barrier"/>
+    <card blueprintId="2_141" horizontal="false" title="This Is Some Rescue!"/>
+    <card blueprintId="106_17" horizontal="false" title="Tarkin's Orders"/>
+    <card blueprintId="5_161" horizontal="false" title="Weapon Of An Ungrateful Son"/>
+    <card blueprintId="4_147" horizontal="false" title="Shut Him Up Or Shut Him Down"/>
+    <card blueprintId="2_137" horizontal="false" title="Oo-ta Goo-ta, Solo?"/>
+    <card blueprintId="2_137" horizontal="false" title="Oo-ta Goo-ta, Solo?"/>
+    <card blueprintId="5_146" horizontal="false" title="Levitation Attack"/>
+    <card blueprintId="9_136" horizontal="false" title="Force Lightning"/>
+    <card blueprintId="9_136" horizontal="false" title="Force Lightning"/>
+    <card blueprintId="5_149" horizontal="false" title="Projective Telepathy"/>
+    <card blueprintId="1105_48" horizontal="false" title="Take Evasive Action"/>
+    <card blueprintId="5_172" horizontal="true" title="Cloud City: Security Tower"/>
+    <card blueprintId="5_166" horizontal="true" title="Cloud City: Carbonite Chamber"/>
+    <card blueprintId="5_164" horizontal="false" title="Bespin"/>
+    <card blueprintId="1_288" horizontal="false" title="Kessel"/>
+    <card blueprintId="2_146" horizontal="false" title="Kashyyyk"/>
+    <card blueprintId="7_283" horizontal="false" title="Fondor"/>
+    <card blueprintId="5_169" horizontal="true" title="Cloud City: East Platform (Docking Bay)"/>
+    <card blueprintId="9_162" horizontal="false" title="Saber 1"/>
+    <card blueprintId="4_167" horizontal="false" title="Executor"/>
+    <card blueprintId="1105_39" horizontal="false" title="Hound's Tooth"/>
+    <card blueprintId="1105_46" horizontal="false" title="Punishing One"/>
+    <card blueprintId="1105_44" horizontal="false" title="Mist Hunter"/>
+    <card blueprintId="1107_19" horizontal="false" title="Slave I"/>
+    <card blueprintId="110_11" horizontal="false" title="Mara Jade's Lightsaber"/>
+    <card blueprintId="7_324" horizontal="false" title="SFS L-s9.3 Laser Cannons"/>
+    <cardOutsideDeck blueprintId="1106_34" horizontal="false" title="Firepower"/>
+    <cardOutsideDeck blueprintId="13_86" horizontal="false" title="Secret Plans"/>
+</deck>

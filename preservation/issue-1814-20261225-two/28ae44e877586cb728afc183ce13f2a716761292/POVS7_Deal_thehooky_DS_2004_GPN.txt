@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- Arica played: GEMP has no card with its text; 10_31 (Arica) stands in -->
+    <!-- Probe Droid (V) (Virtual Set 4: Battle Of Hoth) (Original) played: GEMP has no card with its text; 1104_43 (Probe Droid) stands in -->
+    <!-- Sunsdown (V) (Virtual Set 2: Our Most Desperate Hour) (Original) played: GEMP has no card with its text; 1102_46 (Sunsdown) stands in -->
+    <!-- Krayt Dragon Bones (V) (Virtual Set 4: Battle Of Hoth) (Original) played: GEMP has no card with its text; 1104_41 (Krayt Dragon Bones) stands in -->
+    <!-- Image Of The Dark Lord (V) (Virtual Set 4: Battle Of Hoth) (Original) played: GEMP has no card with its text; 1104_38 (Image Of The Dark Lord) stands in -->
+    <!-- Self Destruct Mechanism (V) (Virtual Set 4: Battle Of Hoth) (Original) played: GEMP has no card with its text; 1104_46 (Self-Destruct Mechanism) stands in -->
+    <!-- Probe Telemetry (V) (Virtual Set 4: Battle Of Hoth) (Original) played: GEMP has no card with its text; 1104_44 (Probe Telemetry) stands in -->
+    <card blueprintId="109_12" horizontal="false" title="This Deal Is Getting Worse All The Time"/>
+    <card blueprintId="108_6" horizontal="false" title="Darth Vader With Lightsaber"/>
+    <card blueprintId="14_77" horizontal="false" title="Darth Maul With Lightsaber"/>
+    <card blueprintId="14_77" horizontal="false" title="Darth Maul With Lightsaber"/>
+    <card blueprintId="12_109" horizontal="false" title="Keder The Black"/>
+    <card blueprintId="9_109" horizontal="false" title="Emperor Palpatine"/>
+    <card blueprintId="1105_40o" horizontal="false" title="IG-88"/>
+    <card blueprintId="2_107o" horizontal="false" title="U-3PO (Yoo-Threepio)"/>
+    <card blueprintId="2_107o" horizontal="false" title="U-3PO (Yoo-Threepio)"/>
+    <card blueprintId="109_6" horizontal="false" title="4-LOM With Concussion Rifle"/>
+    <card blueprintId="12_115" horizontal="false" title="P-60"/>
+    <card blueprintId="12_114" horizontal="false" title="P-59"/>
+    <card blueprintId="13_59" horizontal="false" title="Boba Fett, Bounty Hunter"/>
+    <card blueprintId="2_97o" horizontal="false" title="Mosep"/>
+    <card blueprintId="10_31" horizontal="false" title="Arica"/>
+    <card blueprintId="6_102" horizontal="false" title="EV-9D9"/>
+    <card blueprintId="6_102" horizontal="false" title="EV-9D9"/>
+    <card blueprintId="6_102" horizontal="false" title="EV-9D9"/>
+    <card blueprintId="1104_43" horizontal="false" title="Probe Droid"/>
+    <card blueprintId="1104_43" horizontal="false" title="Probe Droid"/>
+    <card blueprintId="1104_43" horizontal="false" title="Probe Droid"/>
+    <card blueprintId="1104_43" horizontal="false" title="Probe Droid"/>
+    <card blueprintId="1104_43" horizontal="false" title="Probe Droid"/>
+    <card blueprintId="1104_43" horizontal="false" title="Probe Droid"/>
+    <card blueprintId="1104_43" horizontal="false" title="Probe Droid"/>
+    <card blueprintId="1104_43" horizontal="false" title="Probe Droid"/>
+    <card blueprintId="1104_43" horizontal="false" title="Probe Droid"/>
+    <card blueprintId="1104_43" horizontal="false" title="Probe Droid"/>
+    <card blueprintId="1107_16o" horizontal="false" title="Guri"/>
+    <card blueprintId="11_72" horizontal="false" title="I'm Sorry"/>
+    <card blueprintId="1102_46" horizontal="false" title="Sunsdown"/>
+    <card blueprintId="1104_41" horizontal="false" title="Krayt Dragon Bones"/>
+    <card blueprintId="13_69" horizontal="false" title="Fear Is My Ally"/>
+    <card blueprintId="1106_50o" horizontal="false" title="We're The Bait"/>
+    <card blueprintId="5_115" horizontal="false" title="Dark Deal"/>
+    <card blueprintId="1_228" horizontal="false" title="Reactor Terminal"/>
+    <card blueprintId="13_91" horizontal="false" title="They Must Never Again Leave This City"/>
+    <card blueprintId="5_112o" horizontal="false" title="All Too Easy"/>
+    <card blueprintId="1104_38" horizontal="false" title="Image Of The Dark Lord"/>
+    <card blueprintId="12_144" horizontal="false" title="You Cannot Hide Forever &amp; Mobilization Points"/>
+    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
+    <card blueprintId="1104_46" horizontal="false" title="Self-Destruct Mechanism"/>
+    <card blueprintId="1104_46" horizontal="false" title="Self-Destruct Mechanism"/>
+    <card blueprintId="1104_44" horizontal="false" title="Probe Telemetry"/>
+    <card blueprintId="10_39o" horizontal="false" title="Ghhhk &amp; Those Rebels Won't Escape Us"/>
+    <card blueprintId="5_166" horizontal="true" title="Cloud City: Carbonite Chamber"/>
+    <card blueprintId="5_165" horizontal="false" title="Bespin: Cloud City"/>
+    <card blueprintId="5_164" horizontal="false" title="Bespin"/>
+    <card blueprintId="5_170" horizontal="true" title="Cloud City: Incinerator"/>
+    <card blueprintId="7_274" horizontal="true" title="Cloud City: West Gallery"/>
+    <card blueprintId="110_12o" horizontal="false" title="Zuckuss In Mist Hunter"/>
+    <card blueprintId="109_10" horizontal="false" title="Dengar In Punishing One"/>
+    <card blueprintId="12_182" horizontal="false" title="Maul's Sith Infiltrator"/>
+    <card blueprintId="7_306" horizontal="false" title="OS-72-2 In Obsidian 2"/>
+    <card blueprintId="7_305" horizontal="false" title="OS-72-1 In Obsidian 1"/>
+    <card blueprintId="4_167" horizontal="false" title="Executor"/>
+    <card blueprintId="9_156" horizontal="false" title="Emperor's Personal Shuttle"/>
+    <card blueprintId="5_176" horizontal="false" title="Obsidian 8"/>
+    <card blueprintId="5_175" horizontal="false" title="Obsidian 7"/>
+    <card blueprintId="10_49" horizontal="false" title="Stinger"/>
+</deck>
