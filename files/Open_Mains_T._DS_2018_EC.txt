@@ -1,25 +1,24 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
-    <card blueprintId="200_74" horizontal="false" title="Arica"/>
+    <card blueprintId="200_74o" horizontal="false" title="Arica"/>
     <card blueprintId="206_9" horizontal="false" title="Boba Fett"/>
-    <card blueprintId="200_79" horizontal="false" title="Dengar With Blaster Carbine"/>
-    <card blueprintId="200_79" horizontal="false" title="Dengar With Blaster Carbine"/>
+    <card blueprintId="601_6" horizontal="false" title="Dengar With Blaster Carbine"/>
+    <card blueprintId="601_6" horizontal="false" title="Dengar With Blaster Carbine"/>
     <card blueprintId="209_35" horizontal="false" title="Dr. Chelli Lona Aphra"/>
     <card blueprintId="11_58" horizontal="false" title="Gragra"/>
     <card blueprintId="204_42" horizontal="false" title="Greedo"/>
     <card blueprintId="207_22" horizontal="false" title="Quiggold"/>
-    <card blueprintId="200_89" horizontal="false" title="R'tic H'weei"/>
-    <card blueprintId="200_89" horizontal="false" title="R'tic H'weei"/>
+    <card blueprintId="200_89o" horizontal="false" title="R'tic H'weei"/>
+    <card blueprintId="200_89o" horizontal="false" title="R'tic H'weei"/>
     <card blueprintId="200_71" horizontal="false" title="4-LOM With Concussion Rifle"/>
     <card blueprintId="209_37" horizontal="false" title="Kylo Ren With Lightsaber"/>
     <card blueprintId="209_37" horizontal="false" title="Kylo Ren With Lightsaber"/>
     <card blueprintId="9_102" horizontal="false" title="Captain Sarkli"/>
     <card blueprintId="208_30" horizontal="false" title="Darth Vader, Emperor's Enforcer"/>
     <card blueprintId="9_113" horizontal="false" title="Lord Vader"/>
-    <card blueprintId="209_40" horizontal="false" title="Vanee"/>
-    <card blueprintId="209_40" horizontal="false" title="Vanee"/>
-    <card blueprintId="209_40" horizontal="false" title="Vanee"/>
+    <card blueprintId="209_40o" horizontal="false" title="Vanee"/>
+    <card blueprintId="209_40o" horizontal="false" title="Vanee"/>
+    <card blueprintId="209_40o" horizontal="false" title="Vanee"/>
     <card blueprintId="14_77" horizontal="false" title="Darth Maul With Lightsaber"/>
     <card blueprintId="14_77" horizontal="false" title="Darth Maul With Lightsaber"/>
     <card blueprintId="5_110" horizontal="false" title="Ability, Ability, Ability"/>
@@ -31,9 +30,10 @@
     <card blueprintId="3_106" horizontal="false" title="Imperial Domination"/>
     <card blueprintId="3_106" horizontal="false" title="Imperial Domination"/>
     <card blueprintId="3_106" horizontal="false" title="Imperial Domination"/>
-    <card blueprintId="201_31" horizontal="false" title="Jabba's Haven"/>
+    <card blueprintId="201_31o" horizontal="false" title="Jabba's Haven"/>
     <card blueprintId="200_110" horizontal="false" title="Knowledge And Defense"/>
     <card blueprintId="112_16" horizontal="false" title="No Escape"/>
+    <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
     <card blueprintId="208_43" horizontal="false" title="Double Back"/>
     <card blueprintId="208_43" horizontal="false" title="Double Back"/>
     <card blueprintId="208_43" horizontal="false" title="Double Back"/>
@@ -55,7 +55,7 @@
     <card blueprintId="200_126" horizontal="true" title="Cloud City: Security Tower"/>
     <card blueprintId="4_161" horizontal="true" title="Executor: Holotheatre"/>
     <card blueprintId="4_163" horizontal="true" title="Executor: Meditation Chamber"/>
-    <card blueprintId="3_148" horizontal="true" title="Hoth: Ice Plains (5th Marker)"/>
+    <card blueprintId="208_49o" horizontal="true" title="Hoth: Ice Plains (5th Marker)"/>
     <card blueprintId="6_162" horizontal="true" title="Jabba's Palace: Audience Chamber"/>
     <card blueprintId="209_50" horizontal="true" title="Mustafar: Vader's Castle"/>
     <card blueprintId="201_40" horizontal="false" title="Slave I, Symbol Of Fear"/>

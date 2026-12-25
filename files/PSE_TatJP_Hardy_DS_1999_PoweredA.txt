@@ -1,15 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="6_171" horizontal="true" title="Tatooine: Jabba's Palace"/>
-    <card blueprintId="6_162" horizontal="true" title="Jabba's Palace: Audience Chamber"/>
-    <card blueprintId="6_163" horizontal="true" title="Jabba's Palace: Droid Workshop"/>
-    <card blueprintId="6_165" horizontal="true" title="Jabba's Palace: Entrance Cavern"/>
-    <card blueprintId="6_164" horizontal="true" title="Jabba's Palace: Dungeon"/>
-    <card blueprintId="6_166" horizontal="true" title="Jabba's Palace: Rancor Pit"/>
-    <card blueprintId="1_293" horizontal="true" title="Tatooine: Jundland Wastes"/>
-    <card blueprintId="1_294" horizontal="true" title="Tatooine: Lars' Moisture Farm"/>
-    <card blueprintId="106_18" horizontal="true" title="Tatooine: Tusken Canyon"/>
-    <card blueprintId="1_290" horizontal="true" title="Tatooine: Cantina"/>
+    <!-- Jabba The Hutt played: GEMP has no card with its text; 6_109 (Jabba The Hutt) stands in -->
+    <!-- No Bargain played: GEMP has no card with its text; 7_233 (No Bargain) stands in -->
+    <!-- Abyssin Ornament played: GEMP has no card with its text; 6_151 (Abyssin Ornament) stands in -->
+    <!-- Hidden Weapons played: GEMP has no card with its text; 6_154 (Hidden Weapons) stands in -->
     <card blueprintId="6_109" horizontal="false" title="Jabba The Hutt"/>
     <card blueprintId="6_104" horizontal="false" title="Gailid"/>
     <card blueprintId="6_104" horizontal="false" title="Gailid"/>
@@ -32,12 +26,6 @@
     <card blueprintId="6_133" horizontal="false" title="Weequay Skiff Master"/>
     <card blueprintId="6_133" horizontal="false" title="Weequay Skiff Master"/>
     <card blueprintId="6_133" horizontal="false" title="Weequay Skiff Master"/>
-    <card blueprintId="7_308" horizontal="false" title="TIE Defender Mark I"/>
-    <card blueprintId="7_308" horizontal="false" title="TIE Defender Mark I"/>
-    <card blueprintId="7_308" horizontal="false" title="TIE Defender Mark I"/>
-    <card blueprintId="6_173" horizontal="false" title="Skiff"/>
-    <card blueprintId="6_173" horizontal="false" title="Skiff"/>
-    <card blueprintId="6_173" horizontal="false" title="Skiff"/>
     <card blueprintId="5_109" horizontal="false" title="Mandalorian Armor"/>
     <card blueprintId="5_109" horizontal="false" title="Mandalorian Armor"/>
     <card blueprintId="6_143" horizontal="false" title="Den Of Thieves"/>
@@ -58,6 +46,22 @@
     <card blueprintId="6_154" horizontal="false" title="Hidden Weapons"/>
     <card blueprintId="6_154" horizontal="false" title="Hidden Weapons"/>
     <card blueprintId="6_154" horizontal="false" title="Hidden Weapons"/>
-    <card blueprintId="2_132" horizontal="false" title="Ghhhk"/>
-    <card blueprintId="2_132" horizontal="false" title="Ghhhk"/>
+    <card blueprintId="2_132o" horizontal="false" title="Ghhhk"/>
+    <card blueprintId="2_132o" horizontal="false" title="Ghhhk"/>
+    <card blueprintId="6_171" horizontal="true" title="Tatooine: Jabba's Palace"/>
+    <card blueprintId="6_162" horizontal="true" title="Jabba's Palace: Audience Chamber"/>
+    <card blueprintId="6_163" horizontal="true" title="Jabba's Palace: Droid Workshop"/>
+    <card blueprintId="6_165" horizontal="true" title="Jabba's Palace: Entrance Cavern"/>
+    <card blueprintId="6_164" horizontal="true" title="Jabba's Palace: Dungeon"/>
+    <card blueprintId="6_166" horizontal="true" title="Jabba's Palace: Rancor Pit"/>
+    <card blueprintId="1_293" horizontal="true" title="Tatooine: Jundland Wastes"/>
+    <card blueprintId="1_294" horizontal="true" title="Tatooine: Lars' Moisture Farm"/>
+    <card blueprintId="106_18" horizontal="true" title="Tatooine: Tusken Canyon"/>
+    <card blueprintId="1_290" horizontal="true" title="Tatooine: Cantina"/>
+    <card blueprintId="7_308" horizontal="false" title="TIE Defender Mark I"/>
+    <card blueprintId="7_308" horizontal="false" title="TIE Defender Mark I"/>
+    <card blueprintId="7_308" horizontal="false" title="TIE Defender Mark I"/>
+    <card blueprintId="6_173" horizontal="false" title="Skiff"/>
+    <card blueprintId="6_173" horizontal="false" title="Skiff"/>
+    <card blueprintId="6_173" horizontal="false" title="Skiff"/>
 </deck>

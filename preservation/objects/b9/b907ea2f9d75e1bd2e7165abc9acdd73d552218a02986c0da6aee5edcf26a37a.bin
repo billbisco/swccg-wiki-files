@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- Bring Him Before Me / Take Your Father's Place played: GEMP has no card with its text; 9_151 (Bring Him Before Me) stands in -->
+    <!-- Aurra Sing With Blaster Rifle played: GEMP has no card with its text; 212_3 (Aurra Sing With Blaster Rifle) stands in -->
+    <!-- Boba Fett, Bounty Hunter played: GEMP has no card with its text; 13_59 (Boba Fett, Bounty Hunter) stands in -->
+    <!-- Dr. Evazan & •Ponda Baba played: GEMP has no card with its text; 10_37 (Dr. Evazan & Ponda Baba) stands in -->
+    <!-- Count Dooku played: GEMP has no card with its text; 200_76 (Count Dooku) stands in -->
+    <!-- Darth Sidious played: GEMP has no card with its text; 14_78 (Darth Sidious) stands in -->
+    <!-- Emperor Palpatine, Foreseer played: GEMP has no card with its text; 205_12 (Emperor Palpatine, Foreseer) stands in -->
+    <!-- Kylo Ren played: GEMP has no card with its text; 204_43 (Kylo Ren) stands in -->
+    <!-- Kylo Ren With Lightsaber played: GEMP has no card with its text; 209_37 (Kylo Ren With Lightsaber) stands in -->
+    <!-- Darth Vader With Lightsaber played: GEMP has no card with its text; 108_6 (Darth Vader With Lightsaber) stands in -->
+    <!-- Grand Admiral Thrawn (V) played: GEMP has no card with its text; 207_21 (Grand Admiral Thrawn) stands in -->
+    <!-- Grand Moff Tarkin (V) played: GEMP has no card with its text; 200_82 (Grand Moff Tarkin) stands in -->
+    <!-- Ysanne Isard played: GEMP has no card with its text; 200_92 (Ysanne Isard) stands in -->
+    <!-- General Grievous played: GEMP has no card with its text; 203_27 (General Grievous) stands in -->
+    <!-- Nute Gunray (V) played: GEMP has no card with its text; 210_40 (Nute Gunray) stands in -->
+    <!-- Darth Maul With Lightsaber played: GEMP has no card with its text; 14_77 (Darth Maul With Lightsaber) stands in -->
+    <!-- Battle Order & •First Strike played: GEMP has no card with its text; 12_129 (Battle Order & First Strike) stands in -->
+    <!-- Imperial Arrest Order & •Secret Plans played: GEMP has no card with its text; 12_135 (Imperial Arrest Order & Secret Plans) stands in -->
+    <!-- Emperor's Power played: GEMP has no card with its text; 9_123 (Emperor's Power) stands in -->
+    <!-- Imperial Decree (V) played: GEMP has no card with its text; 200_108 (Imperial Decree) stands in -->
+    <!-- Molator played: GEMP has no card with its text; 1_225 (Molator) stands in -->
+    <!-- Specter Of The Supreme Leader played: GEMP has no card with its text; 207_27 (Specter Of The Supreme Leader) stands in -->
+    <!-- Tarkin's Bounty (V) played: GEMP has no card with its text; 208_41 (Tarkin's Bounty) stands in -->
+    <!-- The Phantom Menace (AI) played: GEMP has no card with its text; 12_140 (The Phantom Menace) stands in -->
+    <!-- Knowledge And Defense (V) (PC Errata 2016 errata post) played: GEMP has no card with its text; 200_110 (Knowledge And Defense) stands in -->
+    <!-- Prepared Defenses played: GEMP has no card with its text; 9_139 (Prepared Defenses) stands in -->
+    <!-- Combat Readiness played: GEMP has no card with its text; 8_136 (Combat Readiness) stands in -->
+    <!-- Force Lightning played: GEMP has no card with its text; 9_136 (Force Lightning) stands in -->
+    <!-- Force Push (V) played: GEMP has no card with its text; 200_120 (Force Push) stands in -->
+    <!-- Imperial Command played: GEMP has no card with its text; 9_137 (Imperial Command) stands in -->
+    <!-- Masterful Move played: GEMP has no card with its text; 7_257 (Masterful Move) stands in -->
+    <!-- Masterful Move & •Endor Occupation played: GEMP has no card with its text; 12_152 (Masterful Move & Endor Occupation) stands in -->
+    <!-- Monnok played: GEMP has no card with its text; 2_135 (Monnok) stands in -->
+    <!-- Sense (Dark) (Premiere) played: GEMP has no card with its text; 1_267 (Sense) stands in -->
+    <!-- Sith Fury (V) played: GEMP has no card with its text; 200_123 (Sith Fury) stands in -->
+    <!-- Sonic Bombardment (V) played: GEMP has no card with its text; 208_45 (Sonic Bombardment) stands in -->
+    <!-- You Are Beaten played: GEMP has no card with its text; 5_163 (You Are Beaten) stands in -->
+    <!-- Death Star II: Throne Room played: GEMP has no card with its text; 9_147 (Death Star II: Throne Room) stands in -->
+    <!-- Cloud City: Downtown Plaza (Dark) played: GEMP has no card with its text; 7_270 (Cloud City: Downtown Plaza) stands in -->
+    <!-- Cloud City: Security Tower (V) played: GEMP has no card with its text; 200_126 (Cloud City: Security Tower) stands in -->
+    <!-- Coruscant: Docking Bay played: GEMP has no card with its text; 7_276 (Coruscant: Docking Bay) stands in -->
+    <!-- Death Star II: Docking Bay played: GEMP has no card with its text; 9_145 (Death Star II: Docking Bay) stands in -->
+    <!-- Executor: Docking Bay played: GEMP has no card with its text; 7_282 (Executor: Docking Bay) stands in -->
+    <!-- Mara Jade In VT-49 Decimator played: GEMP has no card with its text; 208_58 (Mara Jade In VT-49 Decimator) stands in -->
+    <!-- Maul's Sith Infiltrator played: GEMP has no card with its text; 12_182 (Maul's Sith Infiltrator) stands in -->
+    <card blueprintId="9_151" horizontal="false" title="Bring Him Before Me"/>
+    <card blueprintId="212_3" horizontal="false" title="Aurra Sing With Blaster Rifle"/>
+    <card blueprintId="13_59" horizontal="false" title="Boba Fett, Bounty Hunter"/>
+    <card blueprintId="10_37" horizontal="false" title="Dr. Evazan &amp; Ponda Baba"/>
+    <card blueprintId="200_76" horizontal="false" title="Count Dooku"/>
+    <card blueprintId="14_78" horizontal="false" title="Darth Sidious"/>
+    <card blueprintId="205_12" horizontal="false" title="Emperor Palpatine, Foreseer"/>
+    <card blueprintId="204_43" horizontal="false" title="Kylo Ren"/>
+    <card blueprintId="209_37" horizontal="false" title="Kylo Ren With Lightsaber"/>
+    <card blueprintId="108_6" horizontal="false" title="Darth Vader With Lightsaber"/>
+    <card blueprintId="108_6" horizontal="false" title="Darth Vader With Lightsaber"/>
+    <card blueprintId="207_21" horizontal="false" title="Grand Admiral Thrawn"/>
+    <card blueprintId="200_82" horizontal="false" title="Grand Moff Tarkin"/>
+    <card blueprintId="200_82" horizontal="false" title="Grand Moff Tarkin"/>
+    <card blueprintId="200_92" horizontal="false" title="Ysanne Isard"/>
+    <card blueprintId="203_27" horizontal="false" title="General Grievous"/>
+    <card blueprintId="210_40" horizontal="false" title="Nute Gunray"/>
+    <card blueprintId="14_77" horizontal="false" title="Darth Maul With Lightsaber"/>
+    <card blueprintId="14_77" horizontal="false" title="Darth Maul With Lightsaber"/>
+    <card blueprintId="14_77" horizontal="false" title="Darth Maul With Lightsaber"/>
+    <card blueprintId="12_129" horizontal="false" title="Battle Order &amp; First Strike"/>
+    <card blueprintId="12_135" horizontal="false" title="Imperial Arrest Order &amp; Secret Plans"/>
+    <card blueprintId="9_123" horizontal="false" title="Emperor's Power"/>
+    <card blueprintId="200_108" horizontal="false" title="Imperial Decree"/>
+    <card blueprintId="1_225" horizontal="false" title="Molator"/>
+    <card blueprintId="207_27" horizontal="false" title="Specter Of The Supreme Leader"/>
+    <card blueprintId="207_27" horizontal="false" title="Specter Of The Supreme Leader"/>
+    <card blueprintId="208_41" horizontal="false" title="Tarkin's Bounty"/>
+    <card blueprintId="12_140" horizontal="false" title="The Phantom Menace"/>
+    <card blueprintId="200_110" horizontal="false" title="Knowledge And Defense"/>
+    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
+    <card blueprintId="8_136" horizontal="false" title="Combat Readiness"/>
+    <card blueprintId="8_136" horizontal="false" title="Combat Readiness"/>
+    <card blueprintId="8_136" horizontal="false" title="Combat Readiness"/>
+    <card blueprintId="8_136" horizontal="false" title="Combat Readiness"/>
+    <card blueprintId="9_136" horizontal="false" title="Force Lightning"/>
+    <card blueprintId="200_120" horizontal="false" title="Force Push"/>
+    <card blueprintId="9_137" horizontal="false" title="Imperial Command"/>
+    <card blueprintId="9_137" horizontal="false" title="Imperial Command"/>
+    <card blueprintId="7_257" horizontal="false" title="Masterful Move"/>
+    <card blueprintId="12_152" horizontal="false" title="Masterful Move &amp; Endor Occupation"/>
+    <card blueprintId="12_152" horizontal="false" title="Masterful Move &amp; Endor Occupation"/>
+    <card blueprintId="2_135" horizontal="false" title="Monnok"/>
+    <card blueprintId="1_267" horizontal="false" title="Sense"/>
+    <card blueprintId="200_123" horizontal="false" title="Sith Fury"/>
+    <card blueprintId="200_123" horizontal="false" title="Sith Fury"/>
+    <card blueprintId="208_45" horizontal="false" title="Sonic Bombardment"/>
+    <card blueprintId="208_45" horizontal="false" title="Sonic Bombardment"/>
+    <card blueprintId="208_45" horizontal="false" title="Sonic Bombardment"/>
+    <card blueprintId="5_163" horizontal="false" title="You Are Beaten"/>
+    <card blueprintId="5_163" horizontal="false" title="You Are Beaten"/>
+    <card blueprintId="9_147" horizontal="true" title="Death Star II: Throne Room"/>
+    <card blueprintId="7_270" horizontal="true" title="Cloud City: Downtown Plaza"/>
+    <card blueprintId="200_126" horizontal="true" title="Cloud City: Security Tower"/>
+    <card blueprintId="7_276" horizontal="true" title="Coruscant: Docking Bay"/>
+    <card blueprintId="9_145" horizontal="true" title="Death Star II: Docking Bay"/>
+    <card blueprintId="7_282" horizontal="true" title="Executor: Docking Bay"/>
+    <card blueprintId="208_58" horizontal="false" title="Mara Jade In VT-49 Decimator"/>
+    <card blueprintId="12_182" horizontal="false" title="Maul's Sith Infiltrator"/>
+</deck>

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- The Galaxy May Need A Legend / We Need Luke Skywalker played: GEMP has no card with its text; 211_36 (The Galaxy May Need A Legend) stands in -->
+    <!-- BB-8 (Beebee-Ate) played: GEMP has no card with its text; 204_1 (BB-8 (Beebee-Ate)) stands in -->
+    <!-- R2-D2 (Artoo-Detoo) (V) played: GEMP has no card with its text; 201_6 (R2-D2 (Artoo-Detoo)) stands in -->
+    <!-- Rose Tico played: GEMP has no card with its text; 209_11 (Rose Tico) stands in -->
+    <!-- A Brave Resistance played: GEMP has no card with its text; 209_16 (A Brave Resistance) stands in -->
+    <!-- Escape Pod & We're Doomed played: GEMP has no card with its text; 204_18 (Escape Pod & We're Doomed) stands in -->
+    <!-- Grimtaash played: GEMP has no card with its text; 2_49 (Grimtaash) stands in -->
+    <!-- Houjix played: GEMP has no card with its text; 2_50 (Houjix) stands in -->
+    <!-- Odin Nesloor & •First Aid played: GEMP has no card with its text; 209_21 (Odin Nesloor & First Aid) stands in -->
+    <!-- Rescue In The Clouds (V) played: GEMP has no card with its text; 209_22 (Rescue In The Clouds) stands in -->
+    <card blueprintId="211_36" horizontal="false" title="The Galaxy May Need A Legend"/>
+    <card blueprintId="211_59" horizontal="false" title="Ahsoka Tano"/>
+    <card blueprintId="200_2" horizontal="false" title="Anakin Skywalker, Padawan Learner"/>
+    <card blueprintId="204_1" horizontal="false" title="BB-8 (Beebee-Ate)"/>
+    <card blueprintId="204_4" horizontal="false" title="Chewie With Bowcaster"/>
+    <card blueprintId="10_5" horizontal="false" title="Corran Horn"/>
+    <card blueprintId="204_6" horizontal="false" title="Finn"/>
+    <card blueprintId="207_5" horizontal="false" title="General Leia Organa"/>
+    <card blueprintId="7_20" horizontal="false" title="Harc Seff"/>
+    <card blueprintId="206_4" horizontal="false" title="Jyn Erso"/>
+    <card blueprintId="13_27" horizontal="false" title="Lando Calrissian, Scoundrel"/>
+    <card blueprintId="13_27" horizontal="false" title="Lando Calrissian, Scoundrel"/>
+    <card blueprintId="210_20" horizontal="false" title="Luke Skywalker, The Last Jedi"/>
+    <card blueprintId="108_4" horizontal="false" title="Obi-Wan With Lightsaber"/>
+    <card blueprintId="203_10" horizontal="false" title="Padme Naberrie"/>
+    <card blueprintId="204_8" horizontal="false" title="Poe Dameron"/>
+    <card blueprintId="14_27" horizontal="false" title="Qui-Gon Jinn With Lightsaber"/>
+    <card blueprintId="200_24" horizontal="false" title="R-3PO (Ar-Threepio)"/>
+    <card blueprintId="201_6" horizontal="false" title="R2-D2 (Artoo-Detoo)"/>
+    <card blueprintId="209_10" horizontal="false" title="Rey With Lightsaber"/>
+    <card blueprintId="209_10" horizontal="false" title="Rey With Lightsaber"/>
+    <card blueprintId="209_11" horizontal="false" title="Rose Tico"/>
+    <card blueprintId="209_11" horizontal="false" title="Rose Tico"/>
+    <card blueprintId="204_11" horizontal="false" title="Solo"/>
+    <card blueprintId="204_13" horizontal="false" title="Tuanul Villager"/>
+    <card blueprintId="209_16" horizontal="false" title="A Brave Resistance"/>
+    <card blueprintId="200_35" horizontal="false" title="Anger, Fear, Aggression"/>
+    <card blueprintId="701_39" horizontal="false" title="Evacuation Control"/>
+    <card blueprintId="4_25" horizontal="false" title="Hiding In The Garbage"/>
+    <card blueprintId="9_38" horizontal="false" title="Menace Fades"/>
+    <card blueprintId="112_4" horizontal="false" title="Ounee Ta"/>
+    <card blueprintId="6_56" horizontal="false" title="Projection Of A Skywalker"/>
+    <card blueprintId="9_41" horizontal="false" title="Strike Planning"/>
+    <card blueprintId="601_61" horizontal="false" title="Wokling"/>
+    <card blueprintId="11_29" horizontal="false" title="A Jedi's Resilience"/>
+    <card blueprintId="11_29" horizontal="false" title="A Jedi's Resilience"/>
+    <card blueprintId="204_18" horizontal="false" title="Escape Pod &amp; We're Doomed"/>
+    <card blueprintId="8_51" horizontal="false" title="Fly Casual"/>
+    <card blueprintId="211_51" horizontal="false" title="Force Projection"/>
+    <card blueprintId="2_49" horizontal="false" title="Grimtaash"/>
+    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
+    <card blueprintId="2_50" horizontal="false" title="Houjix"/>
+    <card blueprintId="207_13" horizontal="false" title="I Think I Can Handle Myself"/>
+    <card blueprintId="204_19" horizontal="false" title="I'm Getting Pretty Good At This"/>
+    <card blueprintId="601_47" horizontal="false" title="Jedi Levitation"/>
+    <card blueprintId="601_47" horizontal="false" title="Jedi Levitation"/>
+    <card blueprintId="209_21" horizontal="false" title="Odin Nesloor &amp; First Aid"/>
+    <card blueprintId="201_14" horizontal="false" title="Perimeter Scan"/>
+    <card blueprintId="209_22" horizontal="false" title="Rescue In The Clouds"/>
+    <card blueprintId="209_22" horizontal="false" title="Rescue In The Clouds"/>
+    <card blueprintId="10_23" horizontal="false" title="Sorry About The Mess &amp; Blaster Proficiency"/>
+    <card blueprintId="10_25" horizontal="false" title="The Bith Shuffle &amp; Desperate Reach"/>
+    <card blueprintId="211_48" horizontal="false" title="Ahch-To"/>
+    <card blueprintId="211_45" horizontal="true" title="Ahch-To: Jedi Village"/>
+    <card blueprintId="211_44" horizontal="true" title="Ahch-To: Luke's Hut"/>
+    <card blueprintId="210_1" horizontal="true" title="Ahch-To: Saddle"/>
+    <card blueprintId="204_26" horizontal="false" title="Jakku"/>
+    <card blueprintId="211_40" horizontal="true" title="Maz's Castle: Antechamber"/>
+    <card blueprintId="207_18" horizontal="false" title="Profundity"/>
+    <card blueprintId="201_19" horizontal="false" title="Tantive IV"/>
+</deck>

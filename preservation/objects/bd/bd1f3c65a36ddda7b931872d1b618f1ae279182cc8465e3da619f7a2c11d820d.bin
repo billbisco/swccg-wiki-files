@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- Bossk With Mortar Gun played: GEMP has no card with its text; 110_5 (Bossk With Mortar Gun) stands in -->
+    <!-- Velken Tezeri (V) played: GEMP has no card with its text; 205_16 (Velken Tezeri) stands in -->
+    <card blueprintId="110_6" horizontal="false" title="Court Of The Vile Gangster"/>
+    <card blueprintId="200_71" horizontal="false" title="4-LOM With Concussion Rifle"/>
+    <card blueprintId="200_74o" horizontal="false" title="Arica"/>
+    <card blueprintId="212_3o" horizontal="false" title="Aurra Sing With Blaster Rifle"/>
+    <card blueprintId="212_3o" horizontal="false" title="Aurra Sing With Blaster Rifle"/>
+    <card blueprintId="5_91" horizontal="false" title="Boba Fett"/>
+    <card blueprintId="13_59" horizontal="false" title="Boba Fett, Bounty Hunter"/>
+    <card blueprintId="110_5" horizontal="false" title="Bossk With Mortar Gun"/>
+    <card blueprintId="14_77" horizontal="false" title="Darth Maul With Lightsaber"/>
+    <card blueprintId="14_77" horizontal="false" title="Darth Maul With Lightsaber"/>
+    <card blueprintId="10_37" horizontal="false" title="Dr. Evazan &amp; Ponda Baba"/>
+    <card blueprintId="10_37" horizontal="false" title="Dr. Evazan &amp; Ponda Baba"/>
+    <card blueprintId="7_182" horizontal="false" title="Jabba"/>
+    <card blueprintId="200_84o" horizontal="false" title="Jabba The Hutt"/>
+    <card blueprintId="110_9" horizontal="false" title="Jodo Kast"/>
+    <card blueprintId="110_9" horizontal="false" title="Jodo Kast"/>
+    <card blueprintId="202_11" horizontal="false" title="Pote Snitkin"/>
+    <card blueprintId="10_45" horizontal="false" title="Prince Xizor"/>
+    <card blueprintId="2_107o" horizontal="false" title="U-3PO (Yoo-Threepio)"/>
+    <card blueprintId="205_16" horizontal="false" title="Velken Tezeri"/>
+    <card blueprintId="205_16" horizontal="false" title="Velken Tezeri"/>
+    <card blueprintId="7_214" horizontal="false" title="Sarlacc"/>
+    <card blueprintId="200_104o" horizontal="false" title="Blaster Rack"/>
+    <card blueprintId="112_11" horizontal="false" title="Hutt Influence"/>
+    <card blueprintId="201_31o" horizontal="false" title="Jabba's Haven"/>
+    <card blueprintId="200_110" horizontal="false" title="Knowledge And Defense"/>
+    <card blueprintId="112_17" horizontal="false" title="Power Of The Hutt"/>
+    <card blueprintId="6_149" horizontal="false" title="Scum And Villainy"/>
+    <card blueprintId="200_114" horizontal="false" title="You'll Be Dead!"/>
+    <card blueprintId="601_196" horizontal="false" title="Alter"/>
+    <card blueprintId="200_118" horizontal="false" title="Defensive Fire"/>
+    <card blueprintId="200_118" horizontal="false" title="Defensive Fire"/>
+    <card blueprintId="6_154" horizontal="false" title="Hidden Weapons"/>
+    <card blueprintId="6_154" horizontal="false" title="Hidden Weapons"/>
+    <card blueprintId="6_154" horizontal="false" title="Hidden Weapons"/>
+    <card blueprintId="6_157" horizontal="false" title="None Shall Pass"/>
+    <card blueprintId="6_157" horizontal="false" title="None Shall Pass"/>
+    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
+    <card blueprintId="4_146o" horizontal="false" title="Res Luk Ra'auf"/>
+    <card blueprintId="4_146o" horizontal="false" title="Res Luk Ra'auf"/>
+    <card blueprintId="200_124" horizontal="false" title="Sneak Attack"/>
+    <card blueprintId="200_124" horizontal="false" title="Sneak Attack"/>
+    <card blueprintId="10_47" horizontal="false" title="Sniper &amp; Dark Strike"/>
+    <card blueprintId="6_162" horizontal="true" title="Jabba's Palace: Audience Chamber"/>
+    <card blueprintId="6_164" horizontal="true" title="Jabba's Palace: Dungeon"/>
+    <card blueprintId="6_167" horizontal="true" title="Jabba's Sail Barge: Passenger Deck"/>
+    <card blueprintId="6_168" horizontal="false" title="Nal Hutta"/>
+    <card blueprintId="1_291" horizontal="true" title="Tatooine: Docking Bay 94"/>
+    <card blueprintId="6_170" horizontal="true" title="Tatooine: Great Pit Of Carkoon"/>
+    <card blueprintId="109_10" horizontal="false" title="Dengar In Punishing One"/>
+    <card blueprintId="200_134o" horizontal="false" title="Elis In Hinthra"/>
+    <card blueprintId="110_8" horizontal="false" title="IG-88 In IG-2000"/>
+    <card blueprintId="110_12" horizontal="false" title="Zuckuss In Mist Hunter"/>
+    <card blueprintId="6_172" horizontal="false" title="Jabba's Sail Barge"/>
+    <card blueprintId="112_18" horizontal="false" title="Racing Skiff"/>
+    <card blueprintId="205_22" horizontal="false" title="Boba Fett's Blaster Rifle"/>
+    <card blueprintId="205_22" horizontal="false" title="Boba Fett's Blaster Rifle"/>
+    <card blueprintId="7_320" horizontal="false" title="Dr. Evazan's Sawed-off Blaster"/>
+    <card blueprintId="110_11" horizontal="false" title="Mara Jade's Lightsaber"/>
+    <card blueprintId="6_179" horizontal="false" title="Thermal Detonator"/>
+</deck>

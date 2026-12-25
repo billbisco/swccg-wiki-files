@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- Court Of The Vile Gangster / I Shall Enjoy Watching You Die played: GEMP has no card with its text; 110_6 (Court Of The Vile Gangster) stands in -->
+    <!-- 4-LOM With Concussion Rifle (V) played: GEMP has no card with its text; 200_71 (4-LOM With Concussion Rifle) stands in -->
+    <!-- Arica (V) played: GEMP has no card with its text; 200_74 (Arica) stands in -->
+    <!-- Aurra Sing With Blaster Rifle played: GEMP has no card with its text; 212_3 (Aurra Sing With Blaster Rifle) stands in -->
+    <!-- Boba Fett, Bounty Hunter played: GEMP has no card with its text; 13_59 (Boba Fett, Bounty Hunter) stands in -->
+    <!-- Bossk With Mortar Gun played: GEMP has no card with its text; 110_5 (Bossk With Mortar Gun) stands in -->
+    <!-- Darth Maul With Lightsaber played: GEMP has no card with its text; 14_77 (Darth Maul With Lightsaber) stands in -->
+    <!-- Dr. Evazan & •Ponda Baba played: GEMP has no card with its text; 10_37 (Dr. Evazan & Ponda Baba) stands in -->
+    <!-- Jabba played: GEMP has no card with its text; 7_182 (Jabba) stands in -->
+    <!-- Jabba The Hutt (V) played: GEMP has no card with its text; 200_84 (Jabba The Hutt) stands in -->
+    <!-- Jodo Kast played: GEMP has no card with its text; 110_9 (Jodo Kast) stands in -->
+    <!-- Pote Snitkin (V) played: GEMP has no card with its text; 202_11 (Pote Snitkin) stands in -->
+    <!-- Prince Xizor played: GEMP has no card with its text; 10_45 (Prince Xizor) stands in -->
+    <!-- U-3PO (Yoo-Threepio) played: GEMP has no card with its text; 2_107 (U-3PO (Yoo-Threepio)) stands in -->
+    <!-- Velken Tezeri (V) played: GEMP has no card with its text; 205_16 (Velken Tezeri) stands in -->
+    <!-- Sarlacc played: GEMP has no card with its text; 7_214 (Sarlacc) stands in -->
+    <!-- Blaster Rack (V) played: GEMP has no card with its text; 200_104 (Blaster Rack) stands in -->
+    <!-- Hutt Influence played: GEMP has no card with its text; 112_11 (Hutt Influence) stands in -->
+    <!-- Jabba's Haven played: GEMP has no card with its text; 201_31 (Jabba's Haven) stands in -->
+    <!-- Knowledge And Defense (V) (PC Errata 2016 errata post) played: GEMP has no card with its text; 200_110 (Knowledge And Defense) stands in -->
+    <!-- Power Of The Hutt played: GEMP has no card with its text; 112_17 (Power Of The Hutt) stands in -->
+    <!-- Scum And Villainy played: GEMP has no card with its text; 6_149 (Scum And Villainy) stands in -->
+    <!-- You'll Be Dead! played: GEMP has no card with its text; 200_114 (You'll Be Dead!) stands in -->
+    <!-- Defensive Fire (V) played: GEMP has no card with its text; 200_118 (Defensive Fire) stands in -->
+    <!-- Hidden Weapons played: GEMP has no card with its text; 6_154 (Hidden Weapons) stands in -->
+    <!-- None Shall Pass played: GEMP has no card with its text; 6_157 (None Shall Pass) stands in -->
+    <!-- Prepared Defenses played: GEMP has no card with its text; 9_139 (Prepared Defenses) stands in -->
+    <!-- Res Luk Ra'auf played: GEMP has no card with its text; 4_146 (Res Luk Ra'auf) stands in -->
+    <!-- Sneak Attack (V) played: GEMP has no card with its text; 200_124 (Sneak Attack) stands in -->
+    <!-- Sniper & •Dark Strike played: GEMP has no card with its text; 10_47 (Sniper & Dark Strike) stands in -->
+    <!-- Jabba's Palace: Audience Chamber (Dark) played: GEMP has no card with its text; 6_162 (Jabba's Palace: Audience Chamber) stands in -->
+    <!-- Jabba's Palace: Dungeon played: GEMP has no card with its text; 6_164 (Jabba's Palace: Dungeon) stands in -->
+    <!-- Jabba's Sail Barge: Passenger Deck played: GEMP has no card with its text; 6_167 (Jabba's Sail Barge: Passenger Deck) stands in -->
+    <!-- Nal Hutta played: GEMP has no card with its text; 6_168 (Nal Hutta) stands in -->
+    <!-- Tatooine: Docking Bay 94 (Dark) played: GEMP has no card with its text; 1_291 (Tatooine: Docking Bay 94) stands in -->
+    <!-- Tatooine: Great Pit Of Carkoon played: GEMP has no card with its text; 6_170 (Tatooine: Great Pit Of Carkoon) stands in -->
+    <!-- Dengar In Punishing One played: GEMP has no card with its text; 109_10 (Dengar In Punishing One) stands in -->
+    <!-- Elis In Hinthra played: GEMP has no card with its text; 200_134 (Elis In Hinthra) stands in -->
+    <!-- IG-88 In IG-2000 played: GEMP has no card with its text; 110_8 (IG-88 In IG-2000) stands in -->
+    <!-- Zuckuss In Mist Hunter played: GEMP has no card with its text; 110_12 (Zuckuss In Mist Hunter) stands in -->
+    <!-- Jabba's Sail Barge (PC Errata 2019 disc card) played: GEMP has no card with its text; 6_172 (Jabba's Sail Barge) stands in -->
+    <!-- Racing Skiff (Dark) played: GEMP has no card with its text; 112_18 (Racing Skiff) stands in -->
+    <!-- Boba Fett's Blaster Rifle (V) played: GEMP has no card with its text; 205_22 (Boba Fett's Blaster Rifle) stands in -->
+    <!-- Dr. Evazan's Sawed-off Blaster played: GEMP has no card with its text; 7_320 (Dr. Evazan's Sawed-off Blaster) stands in -->
+    <!-- Mara Jade's Lightsaber played: GEMP has no card with its text; 110_11 (Mara Jade's Lightsaber) stands in -->
+    <!-- Thermal Detonator played: GEMP has no card with its text; 6_179 (Thermal Detonator) stands in -->
+    <card blueprintId="110_6" horizontal="false" title="Court Of The Vile Gangster"/>
+    <card blueprintId="200_71" horizontal="false" title="4-LOM With Concussion Rifle"/>
+    <card blueprintId="200_74" horizontal="false" title="Arica"/>
+    <card blueprintId="212_3" horizontal="false" title="Aurra Sing With Blaster Rifle"/>
+    <card blueprintId="212_3" horizontal="false" title="Aurra Sing With Blaster Rifle"/>
+    <card blueprintId="5_91" horizontal="false" title="Boba Fett"/>
+    <card blueprintId="13_59" horizontal="false" title="Boba Fett, Bounty Hunter"/>
+    <card blueprintId="110_5" horizontal="false" title="Bossk With Mortar Gun"/>
+    <card blueprintId="14_77" horizontal="false" title="Darth Maul With Lightsaber"/>
+    <card blueprintId="14_77" horizontal="false" title="Darth Maul With Lightsaber"/>
+    <card blueprintId="10_37" horizontal="false" title="Dr. Evazan &amp; Ponda Baba"/>
+    <card blueprintId="10_37" horizontal="false" title="Dr. Evazan &amp; Ponda Baba"/>
+    <card blueprintId="7_182" horizontal="false" title="Jabba"/>
+    <card blueprintId="200_84" horizontal="false" title="Jabba The Hutt"/>
+    <card blueprintId="110_9" horizontal="false" title="Jodo Kast"/>
+    <card blueprintId="110_9" horizontal="false" title="Jodo Kast"/>
+    <card blueprintId="202_11" horizontal="false" title="Pote Snitkin"/>
+    <card blueprintId="10_45" horizontal="false" title="Prince Xizor"/>
+    <card blueprintId="2_107" horizontal="false" title="U-3PO (Yoo-Threepio)"/>
+    <card blueprintId="205_16" horizontal="false" title="Velken Tezeri"/>
+    <card blueprintId="205_16" horizontal="false" title="Velken Tezeri"/>
+    <card blueprintId="7_214" horizontal="false" title="Sarlacc"/>
+    <card blueprintId="200_104" horizontal="false" title="Blaster Rack"/>
+    <card blueprintId="112_11" horizontal="false" title="Hutt Influence"/>
+    <card blueprintId="201_31" horizontal="false" title="Jabba's Haven"/>
+    <card blueprintId="200_110" horizontal="false" title="Knowledge And Defense"/>
+    <card blueprintId="112_17" horizontal="false" title="Power Of The Hutt"/>
+    <card blueprintId="6_149" horizontal="false" title="Scum And Villainy"/>
+    <card blueprintId="200_114" horizontal="false" title="You'll Be Dead!"/>
+    <card blueprintId="200_115" horizontal="false" title="Alter"/>
+    <card blueprintId="200_118" horizontal="false" title="Defensive Fire"/>
+    <card blueprintId="200_118" horizontal="false" title="Defensive Fire"/>
+    <card blueprintId="6_154" horizontal="false" title="Hidden Weapons"/>
+    <card blueprintId="6_154" horizontal="false" title="Hidden Weapons"/>
+    <card blueprintId="6_154" horizontal="false" title="Hidden Weapons"/>
+    <card blueprintId="6_157" horizontal="false" title="None Shall Pass"/>
+    <card blueprintId="6_157" horizontal="false" title="None Shall Pass"/>
+    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
+    <card blueprintId="4_146" horizontal="false" title="Res Luk Ra'auf"/>
+    <card blueprintId="4_146" horizontal="false" title="Res Luk Ra'auf"/>
+    <card blueprintId="200_124" horizontal="false" title="Sneak Attack"/>
+    <card blueprintId="200_124" horizontal="false" title="Sneak Attack"/>
+    <card blueprintId="10_47" horizontal="false" title="Sniper &amp; Dark Strike"/>
+    <card blueprintId="6_162" horizontal="true" title="Jabba's Palace: Audience Chamber"/>
+    <card blueprintId="6_164" horizontal="true" title="Jabba's Palace: Dungeon"/>
+    <card blueprintId="6_167" horizontal="true" title="Jabba's Sail Barge: Passenger Deck"/>
+    <card blueprintId="6_168" horizontal="false" title="Nal Hutta"/>
+    <card blueprintId="1_291" horizontal="true" title="Tatooine: Docking Bay 94"/>
+    <card blueprintId="6_170" horizontal="true" title="Tatooine: Great Pit Of Carkoon"/>
+    <card blueprintId="109_10" horizontal="false" title="Dengar In Punishing One"/>
+    <card blueprintId="200_134" horizontal="false" title="Elis In Hinthra"/>
+    <card blueprintId="110_8" horizontal="false" title="IG-88 In IG-2000"/>
+    <card blueprintId="110_12" horizontal="false" title="Zuckuss In Mist Hunter"/>
+    <card blueprintId="6_172" horizontal="false" title="Jabba's Sail Barge"/>
+    <card blueprintId="112_18" horizontal="false" title="Racing Skiff"/>
+    <card blueprintId="205_22" horizontal="false" title="Boba Fett's Blaster Rifle"/>
+    <card blueprintId="205_22" horizontal="false" title="Boba Fett's Blaster Rifle"/>
+    <card blueprintId="7_320" horizontal="false" title="Dr. Evazan's Sawed-off Blaster"/>
+    <card blueprintId="110_11" horizontal="false" title="Mara Jade's Lightsaber"/>
+    <card blueprintId="6_179" horizontal="false" title="Thermal Detonator"/>
+</deck>

@@ -1,6 +1,37 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
     <card blueprintId="7_299" horizontal="false" title="ISB Operations"/>
+    <card blueprintId="1_163o" horizontal="false" title="5D6-RA-7 (Fivedesix)"/>
+    <card blueprintId="1_163o" horizontal="false" title="5D6-RA-7 (Fivedesix)"/>
+    <card blueprintId="1_166" horizontal="false" title="Colonel Wullf Yularen"/>
+    <card blueprintId="4_99" horizontal="false" title="Corporal Vandolay"/>
+    <card blueprintId="8_110" horizontal="false" title="Navy Trooper Vesden"/>
+    <card blueprintId="3_82" horizontal="false" title="Admiral Ozzel"/>
+    <card blueprintId="4_98" horizontal="false" title="Corporal Derdram"/>
+    <card blueprintId="8_99" horizontal="false" title="Corporal Oberk"/>
+    <card blueprintId="8_103" horizontal="false" title="Lieutenant Renz"/>
+    <card blueprintId="2_95" horizontal="false" title="Lt. Pol Treidum"/>
+    <card blueprintId="2_98" horizontal="false" title="Officer Evax"/>
+    <card blueprintId="3_90" horizontal="false" title="Probe Droid"/>
+    <card blueprintId="3_90" horizontal="false" title="Probe Droid"/>
+    <card blueprintId="3_90" horizontal="false" title="Probe Droid"/>
+    <card blueprintId="3_90" horizontal="false" title="Probe Droid"/>
+    <card blueprintId="3_90" horizontal="false" title="Probe Droid"/>
+    <card blueprintId="3_90" horizontal="false" title="Probe Droid"/>
+    <card blueprintId="8_114" horizontal="false" title="Sergeant Tarl"/>
+    <card blueprintId="7_206" horizontal="false" title="Sergeant Torent"/>
+    <card blueprintId="2_132o" horizontal="false" title="Ghhhk"/>
+    <card blueprintId="2_132o" horizontal="false" title="Ghhhk"/>
+    <card blueprintId="2_132o" horizontal="false" title="Ghhhk"/>
+    <card blueprintId="2_132o" horizontal="false" title="Ghhhk"/>
+    <card blueprintId="2_132o" horizontal="false" title="Ghhhk"/>
+    <card blueprintId="8_149" horizontal="false" title="Main Course"/>
+    <card blueprintId="8_149" horizontal="false" title="Main Course"/>
+    <card blueprintId="7_257" horizontal="false" title="Masterful Move"/>
+    <card blueprintId="7_257" horizontal="false" title="Masterful Move"/>
+    <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
+    <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
+    <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
     <card blueprintId="7_275" horizontal="false" title="Coruscant"/>
     <card blueprintId="7_270" horizontal="true" title="Cloud City: Downtown Plaza"/>
     <card blueprintId="7_272" horizontal="true" title="Cloud City: Port Town District"/>
@@ -21,38 +52,7 @@
     <card blueprintId="7_289" horizontal="true" title="Spaceport Docking Bay"/>
     <card blueprintId="7_289" horizontal="true" title="Spaceport Docking Bay"/>
     <card blueprintId="7_289" horizontal="true" title="Spaceport Docking Bay"/>
-    <card blueprintId="1_163" horizontal="false" title="5D6-RA-7 (Fivedesix)"/>
-    <card blueprintId="1_163" horizontal="false" title="5D6-RA-7 (Fivedesix)"/>
-    <card blueprintId="1_166" horizontal="false" title="Colonel Wullf Yularen"/>
-    <card blueprintId="4_99" horizontal="false" title="Corporal Vandolay"/>
-    <card blueprintId="8_110" horizontal="false" title="Navy Trooper Vesden"/>
-    <card blueprintId="3_82" horizontal="false" title="Admiral Ozzel"/>
-    <card blueprintId="4_98" horizontal="false" title="Corporal Derdram"/>
-    <card blueprintId="8_99" horizontal="false" title="Corporal Oberk"/>
-    <card blueprintId="8_103" horizontal="false" title="Lieutenant Renz"/>
-    <card blueprintId="2_95" horizontal="false" title="Lt. Pol Treidum"/>
-    <card blueprintId="2_98" horizontal="false" title="Officer Evax"/>
-    <card blueprintId="3_90" horizontal="false" title="Probe Droid"/>
-    <card blueprintId="3_90" horizontal="false" title="Probe Droid"/>
-    <card blueprintId="3_90" horizontal="false" title="Probe Droid"/>
-    <card blueprintId="3_90" horizontal="false" title="Probe Droid"/>
-    <card blueprintId="3_90" horizontal="false" title="Probe Droid"/>
-    <card blueprintId="3_90" horizontal="false" title="Probe Droid"/>
-    <card blueprintId="8_114" horizontal="false" title="Sergeant Tarl"/>
-    <card blueprintId="7_206" horizontal="false" title="Sergeant Torent"/>
     <card blueprintId="4_167" horizontal="false" title="Executor"/>
     <card blueprintId="4_167" horizontal="false" title="Executor"/>
     <card blueprintId="109_8" horizontal="false" title="Boba Fett In Slave I"/>
-    <card blueprintId="2_132" horizontal="false" title="Ghhhk"/>
-    <card blueprintId="2_132" horizontal="false" title="Ghhhk"/>
-    <card blueprintId="2_132" horizontal="false" title="Ghhhk"/>
-    <card blueprintId="2_132" horizontal="false" title="Ghhhk"/>
-    <card blueprintId="2_132" horizontal="false" title="Ghhhk"/>
-    <card blueprintId="8_149" horizontal="false" title="Main Course"/>
-    <card blueprintId="8_149" horizontal="false" title="Main Course"/>
-    <card blueprintId="7_257" horizontal="false" title="Masterful Move"/>
-    <card blueprintId="7_257" horizontal="false" title="Masterful Move"/>
-    <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
-    <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
-    <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
 </deck>

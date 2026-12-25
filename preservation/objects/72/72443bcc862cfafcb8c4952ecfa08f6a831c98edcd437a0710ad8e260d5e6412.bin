@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- Hunt Down And Destroy The Jedi / Their Fire Has Gone Out Of The Universe played: GEMP has no card with its text; 7_297 (Hunt Down And Destroy The Jedi) stands in -->
+    <!-- Aurra Sing With Blaster Rifle played: GEMP has no card with its text; 212_3 (Aurra Sing With Blaster Rifle) stands in -->
+    <!-- Boba Fett (V) played: GEMP has no card with its text; 206_9 (Boba Fett) stands in -->
+    <!-- Count Dooku played: GEMP has no card with its text; 200_76 (Count Dooku) stands in -->
+    <!-- Darth Maul (AI) played: GEMP has no card with its text; 11_55 (Darth Maul) stands in -->
+    <!-- Darth Maul With Lightsaber played: GEMP has no card with its text; 14_77 (Darth Maul With Lightsaber) stands in -->
+    <!-- Darth Vader, Emperor's Enforcer played: GEMP has no card with its text; 208_30 (Darth Vader, Emperor's Enforcer) stands in -->
+    <!-- Director Orson Krennic played: GEMP has no card with its text; 207_20 (Director Orson Krennic) stands in -->
+    <!-- Dr. Evazan & •Ponda Baba played: GEMP has no card with its text; 10_37 (Dr. Evazan & Ponda Baba) stands in -->
+    <!-- Emperor Palpatine played: GEMP has no card with its text; 9_109 (Emperor Palpatine) stands in -->
+    <!-- Grand Moff Tarkin (V) played: GEMP has no card with its text; 200_82 (Grand Moff Tarkin) stands in -->
+    <!-- Kylo Ren With Lightsaber played: GEMP has no card with its text; 209_37 (Kylo Ren With Lightsaber) stands in -->
+    <!-- Mara Jade With Lightsaber played: GEMP has no card with its text; 200_86 (Mara Jade With Lightsaber) stands in -->
+    <!-- P-59 played: GEMP has no card with its text; 12_114 (P-59) stands in -->
+    <!-- Vaneé played: GEMP has no card with its text; 209_40 (Vanee) stands in -->
+    <!-- Restraining Bolt (Dark) played: GEMP has no card with its text; 1_205 (Restraining Bolt) stands in -->
+    <!-- I Am Your Father (V) played: GEMP has no card with its text; 205_17 (I Am Your Father) stands in -->
+    <!-- Imperial Decree (V) played: GEMP has no card with its text; 200_108 (Imperial Decree) stands in -->
+    <!-- Knowledge And Defense (V) (PC Errata 2016 errata post) played: GEMP has no card with its text; 200_110 (Knowledge And Defense) stands in -->
+    <!-- No Escape played: GEMP has no card with its text; 112_16 (No Escape) stands in -->
+    <!-- Tarkin's Bounty (V) played: GEMP has no card with its text; 208_41 (Tarkin's Bounty) stands in -->
+    <!-- The Phantom Menace (AI) played: GEMP has no card with its text; 12_140 (The Phantom Menace) stands in -->
+    <!-- Visage Of The Emperor played: GEMP has no card with its text; 4_135 (Visage Of The Emperor) stands in -->
+    <!-- Cold Feet (V) played: GEMP has no card with its text; 201_35 (Cold Feet) stands in -->
+    <!-- Force Field (V) played: GEMP has no card with its text; 200_119 (Force Field) stands in -->
+    <!-- Force Lightning played: GEMP has no card with its text; 9_136 (Force Lightning) stands in -->
+    <!-- Force Push (V) played: GEMP has no card with its text; 200_120 (Force Push) stands in -->
+    <!-- Ghhhk played: GEMP has no card with its text; 2_132 (Ghhhk) stands in -->
+    <!-- Imbalance & •Kintan Strider played: GEMP has no card with its text; 200_122 (Imbalance & Kintan Strider) stands in -->
+    <!-- Masterful Move & •Endor Occupation played: GEMP has no card with its text; 12_152 (Masterful Move & Endor Occupation) stands in -->
+    <!-- Point Man (V) played: GEMP has no card with its text; 205_20 (Point Man) stands in -->
+    <!-- Short Range Fighters & •Watch Your Back! played: GEMP has no card with its text; 12_158 (Short Range Fighters & Watch Your Back!) stands in -->
+    <!-- Sith Fury (V) played: GEMP has no card with its text; 200_123 (Sith Fury) stands in -->
+    <!-- Sniper & •Dark Strike played: GEMP has no card with its text; 10_47 (Sniper & Dark Strike) stands in -->
+    <!-- Sonic Bombardment (V) played: GEMP has no card with its text; 208_45 (Sonic Bombardment) stands in -->
+    <!-- Surface Defense (V) played: GEMP has no card with its text; 200_125 (Surface Defense) stands in -->
+    <!-- Vader's Anger (V) played: GEMP has no card with its text; 211_16 (Vader's Anger) stands in -->
+    <!-- We Must Accelerate Our Plans played: GEMP has no card with its text; 12_163 (We Must Accelerate Our Plans) stands in -->
+    <!-- You Are Beaten played: GEMP has no card with its text; 5_163 (You Are Beaten) stands in -->
+    <!-- Blockade Flagship: Bridge played: GEMP has no card with its text; 12_164 (Blockade Flagship: Bridge) stands in -->
+    <!-- Cloud City: Downtown Plaza (Dark) played: GEMP has no card with its text; 7_270 (Cloud City: Downtown Plaza) stands in -->
+    <!-- Cloud City: Security Tower (V) played: GEMP has no card with its text; 200_126 (Cloud City: Security Tower) stands in -->
+    <!-- Executor: Holotheatre played: GEMP has no card with its text; 4_161 (Executor: Holotheatre) stands in -->
+    <!-- Executor: Meditation Chamber played: GEMP has no card with its text; 4_163 (Executor: Meditation Chamber) stands in -->
+    <!-- Mustafar: Vader's Castle played: GEMP has no card with its text; 209_50 (Mustafar: Vader's Castle) stands in -->
+    <!-- Maul's Sith Infiltrator (AI) played: GEMP has no card with its text; 12_183 (Maul's Sith Infiltrator) stands in -->
+    <!-- Slave I, Symbol Of Fear played: GEMP has no card with its text; 201_40 (Slave I, Symbol Of Fear) stands in -->
+    <!-- Blizzard 4 played: GEMP has no card with its text; 13_56 (Blizzard 4) stands in -->
+    <!-- Vader's Lightsaber played: GEMP has no card with its text; 1_324 (Vader's Lightsaber) stands in -->
+    <card blueprintId="7_297" horizontal="false" title="Hunt Down And Destroy The Jedi"/>
+    <card blueprintId="212_3" horizontal="false" title="Aurra Sing With Blaster Rifle"/>
+    <card blueprintId="206_9" horizontal="false" title="Boba Fett"/>
+    <card blueprintId="200_76" horizontal="false" title="Count Dooku"/>
+    <card blueprintId="11_55" horizontal="false" title="Darth Maul"/>
+    <card blueprintId="14_77" horizontal="false" title="Darth Maul With Lightsaber"/>
+    <card blueprintId="208_30" horizontal="false" title="Darth Vader, Emperor's Enforcer"/>
+    <card blueprintId="208_30" horizontal="false" title="Darth Vader, Emperor's Enforcer"/>
+    <card blueprintId="208_30" horizontal="false" title="Darth Vader, Emperor's Enforcer"/>
+    <card blueprintId="207_20" horizontal="false" title="Director Orson Krennic"/>
+    <card blueprintId="10_37" horizontal="false" title="Dr. Evazan &amp; Ponda Baba"/>
+    <card blueprintId="10_37" horizontal="false" title="Dr. Evazan &amp; Ponda Baba"/>
+    <card blueprintId="9_109" horizontal="false" title="Emperor Palpatine"/>
+    <card blueprintId="200_82" horizontal="false" title="Grand Moff Tarkin"/>
+    <card blueprintId="200_82" horizontal="false" title="Grand Moff Tarkin"/>
+    <card blueprintId="209_37" horizontal="false" title="Kylo Ren With Lightsaber"/>
+    <card blueprintId="200_86" horizontal="false" title="Mara Jade With Lightsaber"/>
+    <card blueprintId="12_114" horizontal="false" title="P-59"/>
+    <card blueprintId="209_40" horizontal="false" title="Vanee"/>
+    <card blueprintId="1_205" horizontal="false" title="Restraining Bolt"/>
+    <card blueprintId="205_17" horizontal="false" title="I Am Your Father"/>
+    <card blueprintId="205_17" horizontal="false" title="I Am Your Father"/>
+    <card blueprintId="200_108" horizontal="false" title="Imperial Decree"/>
+    <card blueprintId="200_110" horizontal="false" title="Knowledge And Defense"/>
+    <card blueprintId="112_16" horizontal="false" title="No Escape"/>
+    <card blueprintId="208_41" horizontal="false" title="Tarkin's Bounty"/>
+    <card blueprintId="12_140" horizontal="false" title="The Phantom Menace"/>
+    <card blueprintId="4_135" horizontal="false" title="Visage Of The Emperor"/>
+    <card blueprintId="4_135" horizontal="false" title="Visage Of The Emperor"/>
+    <card blueprintId="201_35" horizontal="false" title="Cold Feet"/>
+    <card blueprintId="200_119" horizontal="false" title="Force Field"/>
+    <card blueprintId="200_119" horizontal="false" title="Force Field"/>
+    <card blueprintId="9_136" horizontal="false" title="Force Lightning"/>
+    <card blueprintId="200_120" horizontal="false" title="Force Push"/>
+    <card blueprintId="2_132" horizontal="false" title="Ghhhk"/>
+    <card blueprintId="200_122" horizontal="false" title="Imbalance &amp; Kintan Strider"/>
+    <card blueprintId="12_152" horizontal="false" title="Masterful Move &amp; Endor Occupation"/>
+    <card blueprintId="205_20" horizontal="false" title="Point Man"/>
+    <card blueprintId="12_158" horizontal="false" title="Short Range Fighters &amp; Watch Your Back!"/>
+    <card blueprintId="200_123" horizontal="false" title="Sith Fury"/>
+    <card blueprintId="10_47" horizontal="false" title="Sniper &amp; Dark Strike"/>
+    <card blueprintId="208_45" horizontal="false" title="Sonic Bombardment"/>
+    <card blueprintId="208_45" horizontal="false" title="Sonic Bombardment"/>
+    <card blueprintId="208_45" horizontal="false" title="Sonic Bombardment"/>
+    <card blueprintId="200_125" horizontal="false" title="Surface Defense"/>
+    <card blueprintId="211_16" horizontal="false" title="Vader's Anger"/>
+    <card blueprintId="211_16" horizontal="false" title="Vader's Anger"/>
+    <card blueprintId="12_163" horizontal="false" title="We Must Accelerate Our Plans"/>
+    <card blueprintId="12_163" horizontal="false" title="We Must Accelerate Our Plans"/>
+    <card blueprintId="5_163" horizontal="false" title="You Are Beaten"/>
+    <card blueprintId="12_164" horizontal="true" title="Blockade Flagship: Bridge"/>
+    <card blueprintId="7_270" horizontal="true" title="Cloud City: Downtown Plaza"/>
+    <card blueprintId="200_126" horizontal="true" title="Cloud City: Security Tower"/>
+    <card blueprintId="4_161" horizontal="true" title="Executor: Holotheatre"/>
+    <card blueprintId="4_163" horizontal="true" title="Executor: Meditation Chamber"/>
+    <card blueprintId="209_50" horizontal="true" title="Mustafar: Vader's Castle"/>
+    <card blueprintId="12_183" horizontal="false" title="Maul's Sith Infiltrator"/>
+    <card blueprintId="201_40" horizontal="false" title="Slave I, Symbol Of Fear"/>
+    <card blueprintId="13_56" horizontal="false" title="Blizzard 4"/>
+    <card blueprintId="1_324" horizontal="false" title="Vader's Lightsaber"/>
+</deck>

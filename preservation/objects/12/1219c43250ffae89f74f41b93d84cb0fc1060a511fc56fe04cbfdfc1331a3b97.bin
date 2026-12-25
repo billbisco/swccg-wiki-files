@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- Admiral Trench played: GEMP has no card with its text; 212_5 (Admiral Trench) stands in -->
+    <!-- Aurra Sing With Blaster Rifle played: GEMP has no card with its text; 212_3 (Aurra Sing With Blaster Rifle) stands in -->
+    <!-- Count Dooku played: GEMP has no card with its text; 200_76 (Count Dooku) stands in -->
+    <!-- Darth Maul, Lone Hunter played: GEMP has no card with its text; 203_26 (Darth Maul, Lone Hunter) stands in -->
+    <!-- Dr. Evazan & •Ponda Baba played: GEMP has no card with its text; 10_37 (Dr. Evazan & Ponda Baba) stands in -->
+    <!-- General Grievous played: GEMP has no card with its text; 203_27 (General Grievous) stands in -->
+    <!-- Grand Admiral Thrawn (V) played: GEMP has no card with its text; 207_21 (Grand Admiral Thrawn) stands in -->
+    <!-- Kylo Ren With Lightsaber played: GEMP has no card with its text; 209_37 (Kylo Ren With Lightsaber) stands in -->
+    <!-- Lord Sidious played: GEMP has no card with its text; 208_35 (Lord Sidious) stands in -->
+    <!-- Mara Jade With Lightsaber played: GEMP has no card with its text; 200_86 (Mara Jade With Lightsaber) stands in -->
+    <!-- Nute Gunray (V) played: GEMP has no card with its text; 210_40 (Nute Gunray) stands in -->
+    <!-- Probot played: GEMP has no card with its text; 200_88 (Probot) stands in -->
+    <!-- U-3PO (Yoo-Threepio) played: GEMP has no card with its text; 2_107 (U-3PO (Yoo-Threepio)) stands in -->
+    <!-- Evil Is Everywhere played: GEMP has no card with its text; 212_1 (Evil Is Everywhere) stands in -->
+    <!-- I Will Find Them Quickly, Master played: GEMP has no card with its text; 11_71 (I Will Find Them Quickly, Master) stands in -->
+    <!-- Knowledge And Defense (V) (PC Errata 2016 errata post) played: GEMP has no card with its text; 200_110 (Knowledge And Defense) stands in -->
+    <!-- Security Precautions played: GEMP has no card with its text; 8_132 (Security Precautions) stands in -->
+    <!-- The Phantom Menace (AI) played: GEMP has no card with its text; 12_140 (The Phantom Menace) stands in -->
+    <!-- If The Trace Was Correct played: GEMP has no card with its text; 11_80 (If The Trace Was Correct) stands in -->
+    <!-- Force Field (V) played: GEMP has no card with its text; 200_119 (Force Field) stands in -->
+    <!-- Force Push (V) played: GEMP has no card with its text; 200_120 (Force Push) stands in -->
+    <!-- Ghhhk played: GEMP has no card with its text; 2_132 (Ghhhk) stands in -->
+    <!-- I Have You Now played: GEMP has no card with its text; 1_248 (I Have You Now) stands in -->
+    <!-- Imbalance & •Kintan Strider played: GEMP has no card with its text; 200_122 (Imbalance & Kintan Strider) stands in -->
+    <!-- Imperial Command played: GEMP has no card with its text; 9_137 (Imperial Command) stands in -->
+    <!-- Lana Dobreed & •Sacrifice played: GEMP has no card with its text; 209_48 (Lana Dobreed & Sacrifice) stands in -->
+    <!-- Masterful Move played: GEMP has no card with its text; 7_257 (Masterful Move) stands in -->
+    <!-- Maul Strikes played: GEMP has no card with its text; 12_153 (Maul Strikes) stands in -->
+    <!-- Point Man (V) played: GEMP has no card with its text; 205_20 (Point Man) stands in -->
+    <!-- Sith Fury (V) played: GEMP has no card with its text; 200_123 (Sith Fury) stands in -->
+    <!-- Slip Sliding Away (V) played: GEMP has no card with its text; 212_4 (Slip Sliding Away) stands in -->
+    <!-- Sniper & •Dark Strike played: GEMP has no card with its text; 10_47 (Sniper & Dark Strike) stands in -->
+    <!-- Trade Federation Tactics (V) played: GEMP has no card with its text; 211_14 (Trade Federation Tactics) stands in -->
+    <!-- We Must Accelerate Our Plans played: GEMP has no card with its text; 12_163 (We Must Accelerate Our Plans) stands in -->
+    <!-- Blockade Flagship: Bridge played: GEMP has no card with its text; 12_164 (Blockade Flagship: Bridge) stands in -->
+    <!-- Endor: Forest Clearing played: GEMP has no card with its text; 8_164 (Endor: Forest Clearing) stands in -->
+    <!-- Invisible Hand: Hallway 328 played: GEMP has no card with its text; 211_22 (Invisible Hand: Hallway 328) stands in -->
+    <!-- Tatooine: Desert Landing Site played: GEMP has no card with its text; 11_92 (Tatooine: Desert Landing Site) stands in -->
+    <!-- Invisible Hand played: GEMP has no card with its text; 211_23 (Invisible Hand) stands in -->
+    <!-- Dark Jedi Lightsaber (V) played: GEMP has no card with its text; 211_25 (Dark Jedi Lightsaber) stands in -->
+    <!-- Maul's Double-Bladed Lightsaber played: GEMP has no card with its text; 13_75 (Maul's Double-Bladed Lightsaber) stands in -->
+    <card blueprintId="212_5" horizontal="false" title="Admiral Trench"/>
+    <card blueprintId="212_3" horizontal="false" title="Aurra Sing With Blaster Rifle"/>
+    <card blueprintId="200_76" horizontal="false" title="Count Dooku"/>
+    <card blueprintId="200_76" horizontal="false" title="Count Dooku"/>
+    <card blueprintId="203_26" horizontal="false" title="Darth Maul, Lone Hunter"/>
+    <card blueprintId="203_26" horizontal="false" title="Darth Maul, Lone Hunter"/>
+    <card blueprintId="203_26" horizontal="false" title="Darth Maul, Lone Hunter"/>
+    <card blueprintId="203_26" horizontal="false" title="Darth Maul, Lone Hunter"/>
+    <card blueprintId="10_37" horizontal="false" title="Dr. Evazan &amp; Ponda Baba"/>
+    <card blueprintId="10_37" horizontal="false" title="Dr. Evazan &amp; Ponda Baba"/>
+    <card blueprintId="203_27" horizontal="false" title="General Grievous"/>
+    <card blueprintId="203_27" horizontal="false" title="General Grievous"/>
+    <card blueprintId="207_21" horizontal="false" title="Grand Admiral Thrawn"/>
+    <card blueprintId="209_37" horizontal="false" title="Kylo Ren With Lightsaber"/>
+    <card blueprintId="208_35" horizontal="false" title="Lord Sidious"/>
+    <card blueprintId="208_35" horizontal="false" title="Lord Sidious"/>
+    <card blueprintId="200_86" horizontal="false" title="Mara Jade With Lightsaber"/>
+    <card blueprintId="210_40" horizontal="false" title="Nute Gunray"/>
+    <card blueprintId="210_40" horizontal="false" title="Nute Gunray"/>
+    <card blueprintId="200_88" horizontal="false" title="Probot"/>
+    <card blueprintId="2_107" horizontal="false" title="U-3PO (Yoo-Threepio)"/>
+    <card blueprintId="212_1" horizontal="false" title="Evil Is Everywhere"/>
+    <card blueprintId="11_71" horizontal="false" title="I Will Find Them Quickly, Master"/>
+    <card blueprintId="200_110" horizontal="false" title="Knowledge And Defense"/>
+    <card blueprintId="8_132" horizontal="false" title="Security Precautions"/>
+    <card blueprintId="12_140" horizontal="false" title="The Phantom Menace"/>
+    <card blueprintId="12_140" horizontal="false" title="The Phantom Menace"/>
+    <card blueprintId="11_80" horizontal="false" title="If The Trace Was Correct"/>
+    <card blueprintId="200_119" horizontal="false" title="Force Field"/>
+    <card blueprintId="200_119" horizontal="false" title="Force Field"/>
+    <card blueprintId="200_120" horizontal="false" title="Force Push"/>
+    <card blueprintId="2_132" horizontal="false" title="Ghhhk"/>
+    <card blueprintId="1_248" horizontal="false" title="I Have You Now"/>
+    <card blueprintId="200_122" horizontal="false" title="Imbalance &amp; Kintan Strider"/>
+    <card blueprintId="9_137" horizontal="false" title="Imperial Command"/>
+    <card blueprintId="9_137" horizontal="false" title="Imperial Command"/>
+    <card blueprintId="9_137" horizontal="false" title="Imperial Command"/>
+    <card blueprintId="209_48" horizontal="false" title="Lana Dobreed &amp; Sacrifice"/>
+    <card blueprintId="7_257" horizontal="false" title="Masterful Move"/>
+    <card blueprintId="12_153" horizontal="false" title="Maul Strikes"/>
+    <card blueprintId="205_20" horizontal="false" title="Point Man"/>
+    <card blueprintId="1_267" horizontal="false" title="Sense"/>
+    <card blueprintId="200_123" horizontal="false" title="Sith Fury"/>
+    <card blueprintId="212_4" horizontal="false" title="Slip Sliding Away"/>
+    <card blueprintId="10_47" horizontal="false" title="Sniper &amp; Dark Strike"/>
+    <card blueprintId="10_47" horizontal="false" title="Sniper &amp; Dark Strike"/>
+    <card blueprintId="211_14" horizontal="false" title="Trade Federation Tactics"/>
+    <card blueprintId="12_163" horizontal="false" title="We Must Accelerate Our Plans"/>
+    <card blueprintId="12_163" horizontal="false" title="We Must Accelerate Our Plans"/>
+    <card blueprintId="12_163" horizontal="false" title="We Must Accelerate Our Plans"/>
+    <card blueprintId="12_163" horizontal="false" title="We Must Accelerate Our Plans"/>
+    <card blueprintId="12_164" horizontal="true" title="Blockade Flagship: Bridge"/>
+    <card blueprintId="8_164" horizontal="true" title="Endor: Forest Clearing"/>
+    <card blueprintId="211_22" horizontal="true" title="Invisible Hand: Hallway 328"/>
+    <card blueprintId="11_92" horizontal="true" title="Tatooine: Desert Landing Site"/>
+    <card blueprintId="211_23" horizontal="false" title="Invisible Hand"/>
+    <card blueprintId="211_25" horizontal="false" title="Dark Jedi Lightsaber"/>
+    <card blueprintId="13_75" horizontal="false" title="Maul's Double-Bladed Lightsaber"/>
+    <card blueprintId="13_75" horizontal="false" title="Maul's Double-Bladed Lightsaber"/>
+</deck>

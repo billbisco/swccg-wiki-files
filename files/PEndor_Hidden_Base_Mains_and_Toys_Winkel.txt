@@ -1,7 +1,39 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="7_136" horizontal="false" title="Hidden Base"/>
-    <card blueprintId="7_123" horizontal="false" title="Rendezvous Point"/>
+    <!-- Kal'Falnl C'ndros (Decipher Errata 1998) played: GEMP has no card with its text; 1_15 (Kal'Falnl C'ndros) stands in -->
+    <card blueprintId="7_136o" horizontal="false" title="Hidden Base"/>
+    <card blueprintId="108_3" horizontal="false" title="Luke With Lightsaber"/>
+    <card blueprintId="108_3" horizontal="false" title="Luke With Lightsaber"/>
+    <card blueprintId="108_2" horizontal="false" title="Leia With Blaster Rifle"/>
+    <card blueprintId="108_4" horizontal="false" title="Obi-Wan With Lightsaber"/>
+    <card blueprintId="108_4" horizontal="false" title="Obi-Wan With Lightsaber"/>
+    <card blueprintId="108_1" horizontal="false" title="Han With Heavy Blaster Pistol"/>
+    <card blueprintId="1_15" horizontal="false" title="Kal'Falnl C'ndros"/>
+    <card blueprintId="6_58" horizontal="false" title="Ultimatum"/>
+    <card blueprintId="4_21o" horizontal="false" title="Do, Or Do Not"/>
+    <card blueprintId="8_35" horizontal="false" title="Battle Plan"/>
+    <card blueprintId="7_75" horizontal="false" title="S-foils"/>
+    <card blueprintId="7_60" horizontal="false" title="Draw Their Fire"/>
+    <card blueprintId="7_73" horizontal="false" title="Rebel Fleet"/>
+    <card blueprintId="7_78" horizontal="false" title="The Planet That It's Farthest From"/>
+    <card blueprintId="6_59" horizontal="false" title="Yarna d'al' Gargan"/>
+    <card blueprintId="7_97" horizontal="false" title="Organized Attack"/>
+    <card blueprintId="7_97" horizontal="false" title="Organized Attack"/>
+    <card blueprintId="1_90" horizontal="false" title="It Could Be Worse"/>
+    <card blueprintId="1_90" horizontal="false" title="It Could Be Worse"/>
+    <card blueprintId="1_90" horizontal="false" title="It Could Be Worse"/>
+    <card blueprintId="1_105" horizontal="false" title="Rebel Barrier"/>
+    <card blueprintId="1_105" horizontal="false" title="Rebel Barrier"/>
+    <card blueprintId="1_88d" horizontal="false" title="Hyper Escape"/>
+    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
+    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
+    <card blueprintId="2_49" horizontal="false" title="Grimtaash"/>
+    <card blueprintId="7_82" horizontal="false" title="All Wings Report In"/>
+    <card blueprintId="7_82" horizontal="false" title="All Wings Report In"/>
+    <card blueprintId="106_5" horizontal="false" title="It's A Hit!"/>
+    <card blueprintId="106_5" horizontal="false" title="It's A Hit!"/>
+    <card blueprintId="106_5" horizontal="false" title="It's A Hit!"/>
+    <card blueprintId="7_123o" horizontal="false" title="Rendezvous Point"/>
     <card blueprintId="7_116" horizontal="false" title="Coruscant"/>
     <card blueprintId="5_76" horizontal="false" title="Bespin"/>
     <card blueprintId="1_127" horizontal="false" title="Tatooine"/>
@@ -29,26 +61,4 @@
     <card blueprintId="1_146" horizontal="false" title="X-wing"/>
     <card blueprintId="1_146" horizontal="false" title="X-wing"/>
     <card blueprintId="1_146" horizontal="false" title="X-wing"/>
-    <card blueprintId="108_3" horizontal="false" title="Luke With Lightsaber"/>
-    <card blueprintId="108_3" horizontal="false" title="Luke With Lightsaber"/>
-    <card blueprintId="108_2" horizontal="false" title="Leia With Blaster Rifle"/>
-    <card blueprintId="6_58" horizontal="false" title="Ultimatum"/>
-    <card blueprintId="4_21" horizontal="false" title="Do, Or Do Not"/>
-    <card blueprintId="8_35" horizontal="false" title="Battle Plan"/>
-    <card blueprintId="7_75" horizontal="false" title="S-foils"/>
-    <card blueprintId="7_60" horizontal="false" title="Draw Their Fire"/>
-    <card blueprintId="7_73" horizontal="false" title="Rebel Fleet"/>
-    <card blueprintId="7_97" horizontal="false" title="Organized Attack"/>
-    <card blueprintId="7_97" horizontal="false" title="Organized Attack"/>
-    <card blueprintId="1_90" horizontal="false" title="It Could Be Worse"/>
-    <card blueprintId="1_90" horizontal="false" title="It Could Be Worse"/>
-    <card blueprintId="1_90" horizontal="false" title="It Could Be Worse"/>
-    <card blueprintId="1_105" horizontal="false" title="Rebel Barrier"/>
-    <card blueprintId="1_105" horizontal="false" title="Rebel Barrier"/>
-    <card blueprintId="1_88" horizontal="false" title="Hyper Escape"/>
-    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
-    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
-    <card blueprintId="2_49" horizontal="false" title="Grimtaash"/>
-    <card blueprintId="7_82" horizontal="false" title="All Wings Report In"/>
-    <card blueprintId="7_82" horizontal="false" title="All Wings Report In"/>
 </deck>

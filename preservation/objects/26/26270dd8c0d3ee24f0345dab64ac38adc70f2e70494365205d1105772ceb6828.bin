@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- Admiral Chiraneau played: GEMP has no card with its text; 9_97 (Admiral Chiraneau) stands in -->
+    <!-- Admiral Motti played: GEMP has no card with its text; 1_164 (Admiral Motti) stands in -->
+    <!-- Admiral Ozzel (PC Errata 2018 E card) played: GEMP has no card with its text; 3_82 (Admiral Ozzel) stands in -->
+    <!-- Admiral Piett played: GEMP has no card with its text; 9_98 (Admiral Piett) stands in -->
+    <!-- Captain Gilad Pellaeon played: GEMP has no card with its text; 10_33 (Captain Gilad Pellaeon) stands in -->
+    <!-- Commander Nemet (V) played: GEMP has no card with its text; 203_25 (Commander Nemet) stands in -->
+    <!-- Grand Admiral Thrawn played: GEMP has no card with its text; 10_40 (Grand Admiral Thrawn) stands in -->
+    <!-- Grand Moff Tarkin (V) played: GEMP has no card with its text; 200_82 (Grand Moff Tarkin) stands in -->
+    <!-- U-3PO (Yoo-Threepio) played: GEMP has no card with its text; 2_107 (U-3PO (Yoo-Threepio)) stands in -->
+    <!-- Deflector Shield Generators (V) played: GEMP has no card with its text; 203_29 (Deflector Shield Generators) stands in -->
+    <!-- Droid Detector played: GEMP has no card with its text; 1_202 (Droid Detector) stands in -->
+    <!-- Homing Beacon played: GEMP has no card with its text; 7_217 (Homing Beacon) stands in -->
+    <!-- Death Star Reactor Terminal played: GEMP has no card with its text; 210_43 (Death Star Reactor Terminal) stands in -->
+    <!-- Endor Shield (V) played: GEMP has no card with its text; 201_29 (Endor Shield) stands in -->
+    <!-- Enter The Bureaucrat played: GEMP has no card with its text; 12_133 (Enter The Bureaucrat) stands in -->
+    <!-- Image Of The Dark Lord (V) played: GEMP has no card with its text; 200_107 (Image Of The Dark Lord) stands in -->
+    <!-- Imperial Decree (V) played: GEMP has no card with its text; 200_108 (Imperial Decree) stands in -->
+    <!-- Knowledge And Defense (V) (PC Errata 2016 errata post) played: GEMP has no card with its text; 200_110 (Knowledge And Defense) stands in -->
+    <!-- Kuat Drive Yards (V) played: GEMP has no card with its text; 200_111 (Kuat Drive Yards) stands in -->
+    <!-- Lateral Damage played: GEMP has no card with its text; 1_222 (Lateral Damage) stands in -->
+    <!-- They Must Never Again Leave This City played: GEMP has no card with its text; 13_91 (They Must Never Again Leave This City) stands in -->
+    <!-- Cold Feet (V) played: GEMP has no card with its text; 201_35 (Cold Feet) stands in -->
+    <!-- Combat Readiness (V) played: GEMP has no card with its text; 200_117 (Combat Readiness) stands in -->
+    <!-- Death Squadron Assignment played: GEMP has no card with its text; 209_47 (Death Squadron Assignment) stands in -->
+    <!-- Force Push (V) played: GEMP has no card with its text; 200_120 (Force Push) stands in -->
+    <!-- Imbalance & •Kintan Strider played: GEMP has no card with its text; 200_122 (Imbalance & Kintan Strider) stands in -->
+    <!-- Imperial Artillery played: GEMP has no card with its text; 12_148 (Imperial Artillery) stands in -->
+    <!-- Imperial Command played: GEMP has no card with its text; 9_137 (Imperial Command) stands in -->
+    <!-- Overwhelmed played: GEMP has no card with its text; 7_258 (Overwhelmed) stands in -->
+    <!-- Tarkin's Orders played: GEMP has no card with its text; 106_17 (Tarkin's Orders) stands in -->
+    <!-- They've Shut Down The Main Reactor played: GEMP has no card with its text; 7_266 (They've Shut Down The Main Reactor) stands in -->
+    <!-- TIE Sentry Ships (V) played: GEMP has no card with its text; 201_36 (TIE Sentry Ships) stands in -->
+    <!-- Bespin (Dark) played: GEMP has no card with its text; 5_164 (Bespin) stands in -->
+    <!-- Cloud City: Security Tower (V) played: GEMP has no card with its text; 200_126 (Cloud City: Security Tower) stands in -->
+    <!-- Kashyyyk (Dark) played: GEMP has no card with its text; 2_146 (Kashyyyk) stands in -->
+    <!-- Mustafar played: GEMP has no card with its text; 210_39 (Mustafar) stands in -->
+    <!-- Mustafar: Vader's Castle played: GEMP has no card with its text; 209_50 (Mustafar: Vader's Castle) stands in -->
+    <!-- Naboo (Dark) played: GEMP has no card with its text; 12_169 (Naboo) stands in -->
+    <!-- Binder played: GEMP has no card with its text; 202_13 (Binder) stands in -->
+    <!-- Conquest (V) played: GEMP has no card with its text; 200_133 (Conquest) stands in -->
+    <!-- Executor played: GEMP has no card with its text; 4_167 (Executor) stands in -->
+    <!-- Stalker (V) played: GEMP has no card with its text; 201_41 (Stalker) stands in -->
+    <!-- Tyrant played: GEMP has no card with its text; 3_153 (Tyrant) stands in -->
+    <!-- Vengeance (V) played: GEMP has no card with its text; 211_24 (Vengeance) stands in -->
+    <!-- Laser Cannon Battery played: GEMP has no card with its text; 12_187 (Laser Cannon Battery) stands in -->
+    <card blueprintId="9_97" horizontal="false" title="Admiral Chiraneau"/>
+    <card blueprintId="1_164" horizontal="false" title="Admiral Motti"/>
+    <card blueprintId="3_82" horizontal="false" title="Admiral Ozzel"/>
+    <card blueprintId="9_98" horizontal="false" title="Admiral Piett"/>
+    <card blueprintId="10_33" horizontal="false" title="Captain Gilad Pellaeon"/>
+    <card blueprintId="203_25" horizontal="false" title="Commander Nemet"/>
+    <card blueprintId="10_40" horizontal="false" title="Grand Admiral Thrawn"/>
+    <card blueprintId="200_82" horizontal="false" title="Grand Moff Tarkin"/>
+    <card blueprintId="2_107" horizontal="false" title="U-3PO (Yoo-Threepio)"/>
+    <card blueprintId="2_107" horizontal="false" title="U-3PO (Yoo-Threepio)"/>
+    <card blueprintId="203_29" horizontal="false" title="Deflector Shield Generators"/>
+    <card blueprintId="1_202" horizontal="false" title="Droid Detector"/>
+    <card blueprintId="7_217" horizontal="false" title="Homing Beacon"/>
+    <card blueprintId="210_43" horizontal="false" title="Death Star Reactor Terminal"/>
+    <card blueprintId="201_29" horizontal="false" title="Endor Shield"/>
+    <card blueprintId="12_133" horizontal="false" title="Enter The Bureaucrat"/>
+    <card blueprintId="200_107" horizontal="false" title="Image Of The Dark Lord"/>
+    <card blueprintId="200_108" horizontal="false" title="Imperial Decree"/>
+    <card blueprintId="200_110" horizontal="false" title="Knowledge And Defense"/>
+    <card blueprintId="200_111" horizontal="false" title="Kuat Drive Yards"/>
+    <card blueprintId="1_222" horizontal="false" title="Lateral Damage"/>
+    <card blueprintId="1_222" horizontal="false" title="Lateral Damage"/>
+    <card blueprintId="13_91" horizontal="false" title="They Must Never Again Leave This City"/>
+    <card blueprintId="13_91" horizontal="false" title="They Must Never Again Leave This City"/>
+    <card blueprintId="13_91" horizontal="false" title="They Must Never Again Leave This City"/>
+    <card blueprintId="13_91" horizontal="false" title="They Must Never Again Leave This City"/>
+    <card blueprintId="13_91" horizontal="false" title="They Must Never Again Leave This City"/>
+    <card blueprintId="201_35" horizontal="false" title="Cold Feet"/>
+    <card blueprintId="200_117" horizontal="false" title="Combat Readiness"/>
+    <card blueprintId="209_47" horizontal="false" title="Death Squadron Assignment"/>
+    <card blueprintId="209_47" horizontal="false" title="Death Squadron Assignment"/>
+    <card blueprintId="209_47" horizontal="false" title="Death Squadron Assignment"/>
+    <card blueprintId="209_47" horizontal="false" title="Death Squadron Assignment"/>
+    <card blueprintId="200_120" horizontal="false" title="Force Push"/>
+    <card blueprintId="200_120" horizontal="false" title="Force Push"/>
+    <card blueprintId="200_122" horizontal="false" title="Imbalance &amp; Kintan Strider"/>
+    <card blueprintId="12_148" horizontal="false" title="Imperial Artillery"/>
+    <card blueprintId="9_137" horizontal="false" title="Imperial Command"/>
+    <card blueprintId="9_137" horizontal="false" title="Imperial Command"/>
+    <card blueprintId="9_137" horizontal="false" title="Imperial Command"/>
+    <card blueprintId="7_258" horizontal="false" title="Overwhelmed"/>
+    <card blueprintId="106_17" horizontal="false" title="Tarkin's Orders"/>
+    <card blueprintId="7_266" horizontal="false" title="They've Shut Down The Main Reactor"/>
+    <card blueprintId="7_266" horizontal="false" title="They've Shut Down The Main Reactor"/>
+    <card blueprintId="201_36" horizontal="false" title="TIE Sentry Ships"/>
+    <card blueprintId="5_164" horizontal="false" title="Bespin"/>
+    <card blueprintId="200_126" horizontal="true" title="Cloud City: Security Tower"/>
+    <card blueprintId="2_146" horizontal="false" title="Kashyyyk"/>
+    <card blueprintId="210_39" horizontal="false" title="Mustafar"/>
+    <card blueprintId="209_50" horizontal="true" title="Mustafar: Vader's Castle"/>
+    <card blueprintId="12_169" horizontal="false" title="Naboo"/>
+    <card blueprintId="202_13" horizontal="false" title="Binder"/>
+    <card blueprintId="200_133" horizontal="false" title="Conquest"/>
+    <card blueprintId="4_167" horizontal="false" title="Executor"/>
+    <card blueprintId="201_41" horizontal="false" title="Stalker"/>
+    <card blueprintId="3_153" horizontal="false" title="Tyrant"/>
+    <card blueprintId="211_24" horizontal="false" title="Vengeance"/>
+    <card blueprintId="12_187" horizontal="false" title="Laser Cannon Battery"/>
+    <card blueprintId="12_187" horizontal="false" title="Laser Cannon Battery"/>
+    <card blueprintId="12_187" horizontal="false" title="Laser Cannon Battery"/>
+</deck>

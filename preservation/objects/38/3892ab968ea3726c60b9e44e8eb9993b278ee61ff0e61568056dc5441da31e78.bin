@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- The Galaxy May Need A Legend / We Need Luke Skywalker played: GEMP has no card with its text; 211_36 (The Galaxy May Need A Legend) stands in -->
+    <!-- Ahsoka Tano played: GEMP has no card with its text; 211_59 (Ahsoka Tano) stands in -->
+    <!-- BB-8 (Beebee-Ate) played: GEMP has no card with its text; 204_1 (BB-8 (Beebee-Ate)) stands in -->
+    <!-- Captain Hera Syndulla played: GEMP has no card with its text; 204_3 (Captain Hera Syndulla) stands in -->
+    <!-- Chewie With Bowcaster played: GEMP has no card with its text; 204_4 (Chewie With Bowcaster) stands in -->
+    <!-- Chirrut Îmwe played: GEMP has no card with its text; 207_2 (Chirrut Imwe) stands in -->
+    <!-- Finn played: GEMP has no card with its text; 204_6 (Finn) stands in -->
+    <!-- General Leia Organa played: GEMP has no card with its text; 207_5 (General Leia Organa) stands in -->
+    <!-- Jyn Erso played: GEMP has no card with its text; 206_4 (Jyn Erso) stands in -->
+    <!-- Luke Skywalker, The Last Jedi played: GEMP has no card with its text; 210_20 (Luke Skywalker, The Last Jedi) stands in -->
+    <!-- Mace Windu (V) played: GEMP has no card with its text; 201_2 (Mace Windu) stands in -->
+    <!-- Padmé Naberrie (V) played: GEMP has no card with its text; 203_10 (Padme Naberrie) stands in -->
+    <!-- Qui-Gon Jinn With Lightsaber played: GEMP has no card with its text; 14_27 (Qui-Gon Jinn With Lightsaber) stands in -->
+    <!-- R-3PO (Ar-Threepio) (V) played: GEMP has no card with its text; 200_24 (R-3PO (Ar-Threepio)) stands in -->
+    <!-- Rey With Lightsaber played: GEMP has no card with its text; 209_10 (Rey With Lightsaber) stands in -->
+    <!-- Rose Tico played: GEMP has no card with its text; 209_11 (Rose Tico) stands in -->
+    <!-- Solo played: GEMP has no card with its text; 204_11 (Solo) stands in -->
+    <!-- A Good Blaster At Your Side played: GEMP has no card with its text; 200_34 (A Good Blaster At Your Side) stands in -->
+    <!-- Anger, Fear, Aggression (V) (PC Errata 2016 errata post) played: GEMP has no card with its text; 200_35 (Anger, Fear, Aggression) stands in -->
+    <!-- Projection Of A Skywalker played: GEMP has no card with its text; 6_56 (Projection Of A Skywalker) stands in -->
+    <!-- Sai'torr Kal Fas (V) played: GEMP has no card with its text; 200_45 (Sai'torr Kal Fas) stands in -->
+    <!-- Wokling (V) played: GEMP has no card with its text; 200_47 (Wokling) stands in -->
+    <!-- A Jedi's Resilience played: GEMP has no card with its text; 11_29 (A Jedi's Resilience) stands in -->
+    <!-- Escape Pod & We're Doomed played: GEMP has no card with its text; 204_18 (Escape Pod & We're Doomed) stands in -->
+    <!-- Force Projection played: GEMP has no card with its text; 211_51 (Force Projection) stands in -->
+    <!-- Heading For The Medical Frigate played: GEMP has no card with its text; 9_51 (Heading For The Medical Frigate) stands in -->
+    <!-- Houjix played: GEMP has no card with its text; 2_50 (Houjix) stands in -->
+    <!-- I Think I Can Handle Myself played: GEMP has no card with its text; 207_13 (I Think I Can Handle Myself) stands in -->
+    <!-- I'm Getting Pretty Good At This played: GEMP has no card with its text; 204_19 (I'm Getting Pretty Good At This) stands in -->
+    <!-- Odin Nesloor & •First Aid played: GEMP has no card with its text; 209_21 (Odin Nesloor & First Aid) stands in -->
+    <!-- Out of Commission & Transmission Terminated played: GEMP has no card with its text; 10_16 (Out Of Commission & Transmission Terminated) stands in -->
+    <!-- Perimeter Scan (V) played: GEMP has no card with its text; 201_14 (Perimeter Scan) stands in -->
+    <!-- Quite A Mercenary played: GEMP has no card with its text; 2_55 (Quite A Mercenary) stands in -->
+    <!-- Rebel Barrier played: GEMP has no card with its text; 1_105 (Rebel Barrier) stands in -->
+    <!-- Rebel Leadership (V) played: GEMP has no card with its text; 203_17 (Rebel Leadership) stands in -->
+    <!-- Rescue In The Clouds (V) played: GEMP has no card with its text; 209_22 (Rescue In The Clouds) stands in -->
+    <!-- See You Around, Kid played: GEMP has no card with its text; 211_2 (See You Around, Kid) stands in -->
+    <!-- Sorry About The Mess & •Blaster Proficiency played: GEMP has no card with its text; 10_23 (Sorry About The Mess & Blaster Proficiency) stands in -->
+    <!-- The Bith Shuffle & Desperate Reach played: GEMP has no card with its text; 10_25 (The Bith Shuffle & Desperate Reach) stands in -->
+    <!-- Ahch-To played: GEMP has no card with its text; 211_48 (Ahch-To) stands in -->
+    <!-- Ahch-To: Luke's Hut played: GEMP has no card with its text; 211_44 (Ahch-To: Luke's Hut) stands in -->
+    <!-- Ahch-To: Saddle played: GEMP has no card with its text; 210_1 (Ahch-To: Saddle) stands in -->
+    <!-- Maz's Castle: Antechamber played: GEMP has no card with its text; 211_40 (Maz's Castle: Antechamber) stands in -->
+    <!-- Maz's Castle: Hidden Recess played: GEMP has no card with its text; 211_39 (Maz's Castle: Hidden Recess) stands in -->
+    <!-- Takodana: Maz's Castle played: GEMP has no card with its text; 211_38 (Takodana: Maz's Castle) stands in -->
+    <!-- Amidala's Blaster played: GEMP has no card with its text; 14_62 (Amidala's Blaster) stands in -->
+    <!-- Han's Heavy Blaster Pistol (V) played: GEMP has no card with its text; 200_70 (Han's Heavy Blaster Pistol) stands in -->
+    <!-- Leia's Blaster Rifle played: GEMP has no card with its text; 7_161 (Leia's Blaster Rifle) stands in -->
+    <!-- Mace Windu's Lightsaber played: GEMP has no card with its text; 201_21 (Mace Windu's Lightsaber) stands in -->
+    <card blueprintId="211_36" horizontal="false" title="The Galaxy May Need A Legend"/>
+    <card blueprintId="211_59" horizontal="false" title="Ahsoka Tano"/>
+    <card blueprintId="204_1" horizontal="false" title="BB-8 (Beebee-Ate)"/>
+    <card blueprintId="204_3" horizontal="false" title="Captain Hera Syndulla"/>
+    <card blueprintId="204_4" horizontal="false" title="Chewie With Bowcaster"/>
+    <card blueprintId="207_2" horizontal="false" title="Chirrut Imwe"/>
+    <card blueprintId="204_6" horizontal="false" title="Finn"/>
+    <card blueprintId="207_5" horizontal="false" title="General Leia Organa"/>
+    <card blueprintId="207_5" horizontal="false" title="General Leia Organa"/>
+    <card blueprintId="206_4" horizontal="false" title="Jyn Erso"/>
+    <card blueprintId="210_20" horizontal="false" title="Luke Skywalker, The Last Jedi"/>
+    <card blueprintId="201_2" horizontal="false" title="Mace Windu"/>
+    <card blueprintId="203_10" horizontal="false" title="Padme Naberrie"/>
+    <card blueprintId="203_10" horizontal="false" title="Padme Naberrie"/>
+    <card blueprintId="14_27" horizontal="false" title="Qui-Gon Jinn With Lightsaber"/>
+    <card blueprintId="200_24" horizontal="false" title="R-3PO (Ar-Threepio)"/>
+    <card blueprintId="209_10" horizontal="false" title="Rey With Lightsaber"/>
+    <card blueprintId="209_10" horizontal="false" title="Rey With Lightsaber"/>
+    <card blueprintId="209_11" horizontal="false" title="Rose Tico"/>
+    <card blueprintId="209_11" horizontal="false" title="Rose Tico"/>
+    <card blueprintId="204_11" horizontal="false" title="Solo"/>
+    <card blueprintId="204_11" horizontal="false" title="Solo"/>
+    <card blueprintId="200_34" horizontal="false" title="A Good Blaster At Your Side"/>
+    <card blueprintId="200_35" horizontal="false" title="Anger, Fear, Aggression"/>
+    <card blueprintId="6_56" horizontal="false" title="Projection Of A Skywalker"/>
+    <card blueprintId="200_45" horizontal="false" title="Sai'torr Kal Fas"/>
+    <card blueprintId="200_47" horizontal="false" title="Wokling"/>
+    <card blueprintId="11_29" horizontal="false" title="A Jedi's Resilience"/>
+    <card blueprintId="11_29" horizontal="false" title="A Jedi's Resilience"/>
+    <card blueprintId="204_18" horizontal="false" title="Escape Pod &amp; We're Doomed"/>
+    <card blueprintId="211_51" horizontal="false" title="Force Projection"/>
+    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
+    <card blueprintId="2_50" horizontal="false" title="Houjix"/>
+    <card blueprintId="207_13" horizontal="false" title="I Think I Can Handle Myself"/>
+    <card blueprintId="207_13" horizontal="false" title="I Think I Can Handle Myself"/>
+    <card blueprintId="204_19" horizontal="false" title="I'm Getting Pretty Good At This"/>
+    <card blueprintId="209_21" horizontal="false" title="Odin Nesloor &amp; First Aid"/>
+    <card blueprintId="10_16" horizontal="false" title="Out Of Commission &amp; Transmission Terminated"/>
+    <card blueprintId="201_14" horizontal="false" title="Perimeter Scan"/>
+    <card blueprintId="2_55" horizontal="false" title="Quite A Mercenary"/>
+    <card blueprintId="1_105" horizontal="false" title="Rebel Barrier"/>
+    <card blueprintId="1_105" horizontal="false" title="Rebel Barrier"/>
+    <card blueprintId="203_17" horizontal="false" title="Rebel Leadership"/>
+    <card blueprintId="203_17" horizontal="false" title="Rebel Leadership"/>
+    <card blueprintId="209_22" horizontal="false" title="Rescue In The Clouds"/>
+    <card blueprintId="209_22" horizontal="false" title="Rescue In The Clouds"/>
+    <card blueprintId="211_2" horizontal="false" title="See You Around, Kid"/>
+    <card blueprintId="10_23" horizontal="false" title="Sorry About The Mess &amp; Blaster Proficiency"/>
+    <card blueprintId="10_23" horizontal="false" title="Sorry About The Mess &amp; Blaster Proficiency"/>
+    <card blueprintId="10_25" horizontal="false" title="The Bith Shuffle &amp; Desperate Reach"/>
+    <card blueprintId="211_48" horizontal="false" title="Ahch-To"/>
+    <card blueprintId="211_44" horizontal="true" title="Ahch-To: Luke's Hut"/>
+    <card blueprintId="210_1" horizontal="true" title="Ahch-To: Saddle"/>
+    <card blueprintId="211_40" horizontal="true" title="Maz's Castle: Antechamber"/>
+    <card blueprintId="211_39" horizontal="true" title="Maz's Castle: Hidden Recess"/>
+    <card blueprintId="211_38" horizontal="true" title="Takodana: Maz's Castle"/>
+    <card blueprintId="14_62" horizontal="false" title="Amidala's Blaster"/>
+    <card blueprintId="200_70" horizontal="false" title="Han's Heavy Blaster Pistol"/>
+    <card blueprintId="7_161" horizontal="false" title="Leia's Blaster Rifle"/>
+    <card blueprintId="201_21" horizontal="false" title="Mace Windu's Lightsaber"/>
+</deck>

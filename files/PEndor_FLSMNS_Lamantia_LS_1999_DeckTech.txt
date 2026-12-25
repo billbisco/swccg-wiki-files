@@ -1,11 +1,10 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="5_78" horizontal="true" title="Cloud City: Carbonite Chamber"/>
-    <card blueprintId="5_82" horizontal="true" title="Cloud City: Lower Corridor"/>
-    <card blueprintId="1_132" horizontal="true" title="Tatooine: Lars' Moisture Farm"/>
-    <card blueprintId="7_121" horizontal="true" title="Forest"/>
-    <card blueprintId="1_126" horizontal="false" title="Kessel"/>
-    <card blueprintId="1_138" horizontal="true" title="Yavin 4: Massassi Throne Room"/>
+    <!-- Kal'Falnl C'ndros (Decipher Errata 1998) played: GEMP has no card with its text; 1_15 (Kal'Falnl C'ndros) stands in -->
+    <!-- Luke Skywalker (Decipher Errata 1998) played: GEMP has no card with its text; 1_19o (Luke Skywalker) stands in -->
+    <!-- Farm played: GEMP has no card with its text; 7_120 (Farm) stands in -->
+    <!-- Forest played: GEMP has no card with its text; 7_121 (Forest) stands in -->
+    <!-- Millennium Falcon played: GEMP has no card with its text; 1_143 (Millennium Falcon) stands in -->
     <card blueprintId="7_5" horizontal="false" title="Bothan Spy"/>
     <card blueprintId="7_5" horizontal="false" title="Bothan Spy"/>
     <card blueprintId="8_2" horizontal="false" title="Chewbacca Of Kashyyyk"/>
@@ -15,7 +14,7 @@
     <card blueprintId="1_15" horizontal="false" title="Kal'Falnl C'ndros"/>
     <card blueprintId="108_2" horizontal="false" title="Leia With Blaster Rifle"/>
     <card blueprintId="108_2" horizontal="false" title="Leia With Blaster Rifle"/>
-    <card blueprintId="1_19" horizontal="false" title="Luke Skywalker"/>
+    <card blueprintId="1_19o" horizontal="false" title="Luke Skywalker"/>
     <card blueprintId="108_3" horizontal="false" title="Luke With Lightsaber"/>
     <card blueprintId="108_3" horizontal="false" title="Luke With Lightsaber"/>
     <card blueprintId="1_21" horizontal="false" title="Obi-Wan Kenobi"/>
@@ -23,11 +22,13 @@
     <card blueprintId="108_4" horizontal="false" title="Obi-Wan With Lightsaber"/>
     <card blueprintId="6_29" horizontal="false" title="Oola"/>
     <card blueprintId="2_23" horizontal="false" title="Wedge Antilles"/>
-    <card blueprintId="103_1" horizontal="false" title="Gold Leader In Gold 1"/>
-    <card blueprintId="1_143" horizontal="false" title="Millennium Falcon"/>
-    <card blueprintId="103_2" horizontal="false" title="Red Leader In Red 1"/>
-    <card blueprintId="7_149" horizontal="false" title="Spiral"/>
-    <card blueprintId="2_73" horizontal="false" title="Tantive IV"/>
+    <card blueprintId="8_35" horizontal="false" title="Battle Plan"/>
+    <card blueprintId="7_60" horizontal="false" title="Draw Their Fire"/>
+    <card blueprintId="7_74" horizontal="false" title="Scrambled Transmission"/>
+    <card blueprintId="7_74" horizontal="false" title="Scrambled Transmission"/>
+    <card blueprintId="1_66" horizontal="false" title="Traffic Control"/>
+    <card blueprintId="6_58" horizontal="false" title="Ultimatum"/>
+    <card blueprintId="2_41o" horizontal="false" title="What're You Tryin' To Push On Us?"/>
     <card blueprintId="1_71" horizontal="false" title="Alter"/>
     <card blueprintId="1_71" horizontal="false" title="Alter"/>
     <card blueprintId="8_44" horizontal="false" title="Careful Planning"/>
@@ -53,11 +54,15 @@
     <card blueprintId="5_68" horizontal="false" title="Shocking Information"/>
     <card blueprintId="5_68" horizontal="false" title="Shocking Information"/>
     <card blueprintId="6_77" horizontal="false" title="The Signal"/>
-    <card blueprintId="8_35" horizontal="false" title="Battle Plan"/>
-    <card blueprintId="7_60" horizontal="false" title="Draw Their Fire"/>
-    <card blueprintId="7_74" horizontal="false" title="Scrambled Transmission"/>
-    <card blueprintId="7_74" horizontal="false" title="Scrambled Transmission"/>
-    <card blueprintId="1_66" horizontal="false" title="Traffic Control"/>
-    <card blueprintId="6_58" horizontal="false" title="Ultimatum"/>
-    <card blueprintId="2_41" horizontal="false" title="What're You Tryin' To Push On Us?"/>
+    <card blueprintId="5_78" horizontal="true" title="Cloud City: Carbonite Chamber"/>
+    <card blueprintId="5_82" horizontal="true" title="Cloud City: Lower Corridor"/>
+    <card blueprintId="7_120" horizontal="true" title="Farm"/>
+    <card blueprintId="7_121" horizontal="true" title="Forest"/>
+    <card blueprintId="1_126" horizontal="false" title="Kessel"/>
+    <card blueprintId="1_138" horizontal="true" title="Yavin 4: Massassi Throne Room"/>
+    <card blueprintId="103_1" horizontal="false" title="Gold Leader In Gold 1"/>
+    <card blueprintId="1_143" horizontal="false" title="Millennium Falcon"/>
+    <card blueprintId="103_2" horizontal="false" title="Red Leader In Red 1"/>
+    <card blueprintId="7_149" horizontal="false" title="Spiral"/>
+    <card blueprintId="2_73" horizontal="false" title="Tantive IV"/>
 </deck>

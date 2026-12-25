@@ -1,14 +1,10 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Darth Vader (Decipher Errata 1998) played: GEMP has no card with its text; 1_168 (Darth Vader) stands in -->
+    <!-- Trooper Davin Felth played: GEMP has no card with its text; 2_106 (Trooper Davin Felth) stands in -->
+    <!-- Trooper Jerrol Blendin played: GEMP has no card with its text; 5_103 (Trooper Jerrol Blendin) stands in -->
+    <!-- Abyssin Ornament played: GEMP has no card with its text; 6_151 (Abyssin Ornament) stands in -->
     <card blueprintId="109_12" horizontal="false" title="This Deal Is Getting Worse All The Time"/>
-    <card blueprintId="5_164" horizontal="false" title="Bespin"/>
-    <card blueprintId="5_165" horizontal="false" title="Bespin: Cloud City"/>
-    <card blueprintId="7_272" horizontal="true" title="Cloud City: Port Town District"/>
-    <card blueprintId="7_273" horizontal="true" title="Cloud City: Upper Walkway"/>
-    <card blueprintId="7_270" horizontal="true" title="Cloud City: Downtown Plaza"/>
-    <card blueprintId="5_166" horizontal="true" title="Cloud City: Carbonite Chamber"/>
-    <card blueprintId="5_172" horizontal="true" title="Cloud City: Security Tower"/>
-    <card blueprintId="7_274" horizontal="true" title="Cloud City: West Gallery"/>
     <card blueprintId="7_175" horizontal="false" title="Darth Vader, Dark Lord Of The Sith"/>
     <card blueprintId="7_175" horizontal="false" title="Darth Vader, Dark Lord Of The Sith"/>
     <card blueprintId="1_168" horizontal="false" title="Darth Vader"/>
@@ -30,14 +26,7 @@
     <card blueprintId="109_11" horizontal="false" title="IG-88 With Riot Gun"/>
     <card blueprintId="109_11" horizontal="false" title="IG-88 With Riot Gun"/>
     <card blueprintId="109_6" horizontal="false" title="4-LOM With Concussion Rifle"/>
-    <card blueprintId="2_107" horizontal="false" title="U-3PO (Yoo-Threepio)"/>
-    <card blueprintId="4_167" horizontal="false" title="Executor"/>
-    <card blueprintId="106_13" horizontal="false" title="Dreadnaught-Class Heavy Cruiser"/>
-    <card blueprintId="7_301" horizontal="false" title="Bossk In Hound's Tooth"/>
-    <card blueprintId="7_305" horizontal="false" title="OS-72-1 In Obsidian 1"/>
-    <card blueprintId="109_10" horizontal="false" title="Dengar In Punishing One"/>
-    <card blueprintId="109_10" horizontal="false" title="Dengar In Punishing One"/>
-    <card blueprintId="109_8" horizontal="false" title="Boba Fett In Slave I"/>
+    <card blueprintId="2_107o" horizontal="false" title="U-3PO (Yoo-Threepio)"/>
     <card blueprintId="5_115" horizontal="false" title="Dark Deal"/>
     <card blueprintId="5_115" horizontal="false" title="Dark Deal"/>
     <card blueprintId="7_234" horizontal="false" title="Oppressive Enforcement"/>
@@ -53,12 +42,27 @@
     <card blueprintId="109_7" horizontal="false" title="Any Methods Necessary"/>
     <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
     <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
-    <card blueprintId="5_149" horizontal="false" title="Projective Telepathy"/>
-    <card blueprintId="5_149" horizontal="false" title="Projective Telepathy"/>
+    <card blueprintId="5_149o" horizontal="false" title="Projective Telepathy"/>
+    <card blueprintId="5_149o" horizontal="false" title="Projective Telepathy"/>
     <card blueprintId="1_267" horizontal="false" title="Sense"/>
     <card blueprintId="1_267" horizontal="false" title="Sense"/>
     <card blueprintId="1_234" horizontal="false" title="Alter"/>
     <card blueprintId="2_131" horizontal="false" title="Evader"/>
     <card blueprintId="6_151" horizontal="false" title="Abyssin Ornament"/>
     <card blueprintId="5_153" horizontal="false" title="Shocking Revelation"/>
+    <card blueprintId="5_164" horizontal="false" title="Bespin"/>
+    <card blueprintId="5_165" horizontal="false" title="Bespin: Cloud City"/>
+    <card blueprintId="7_272" horizontal="true" title="Cloud City: Port Town District"/>
+    <card blueprintId="7_273" horizontal="true" title="Cloud City: Upper Walkway"/>
+    <card blueprintId="7_270" horizontal="true" title="Cloud City: Downtown Plaza"/>
+    <card blueprintId="5_166" horizontal="true" title="Cloud City: Carbonite Chamber"/>
+    <card blueprintId="5_172" horizontal="true" title="Cloud City: Security Tower"/>
+    <card blueprintId="7_274" horizontal="true" title="Cloud City: West Gallery"/>
+    <card blueprintId="4_167" horizontal="false" title="Executor"/>
+    <card blueprintId="106_13" horizontal="false" title="Dreadnaught-Class Heavy Cruiser"/>
+    <card blueprintId="7_301" horizontal="false" title="Bossk In Hound's Tooth"/>
+    <card blueprintId="7_305" horizontal="false" title="OS-72-1 In Obsidian 1"/>
+    <card blueprintId="109_10" horizontal="false" title="Dengar In Punishing One"/>
+    <card blueprintId="109_10" horizontal="false" title="Dengar In Punishing One"/>
+    <card blueprintId="109_8" horizontal="false" title="Boba Fett In Slave I"/>
 </deck>

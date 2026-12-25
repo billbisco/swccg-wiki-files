@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- Hunt Down And Destroy The Jedi / Their Fire Has Gone Out Of The Universe played: GEMP has no card with its text; 7_297 (Hunt Down And Destroy The Jedi) stands in -->
+    <!-- Darth Maul With Lightsaber played: GEMP has no card with its text; 14_77 (Darth Maul With Lightsaber) stands in -->
+    <!-- Darth Vader, Emperor's Enforcer played: GEMP has no card with its text; 208_30 (Darth Vader, Emperor's Enforcer) stands in -->
+    <!-- Moff Gideon played: GEMP has no card with its text; 212_2 (Moff Gideon) stands in -->
+    <!-- Stormtrooper played: GEMP has no card with its text; 1_194 (Stormtrooper) stands in -->
+    <!-- Stormtrooper Cadet played: GEMP has no card with its text; 106_16 (Stormtrooper Cadet) stands in -->
+    <!-- Stormtrooper Garrison played: GEMP has no card with its text; 13_87 (Stormtrooper Garrison) stands in -->
+    <!-- Stormtrooper Patrol played: GEMP has no card with its text; 204_44 (Stormtrooper Patrol) stands in -->
+    <!-- Vaneé played: GEMP has no card with its text; 209_40 (Vanee) stands in -->
+    <!-- Broken Concentration played: GEMP has no card with its text; 4_118 (Broken Concentration) stands in -->
+    <!-- Crush The Rebellion played: GEMP has no card with its text; 109_9 (Crush The Rebellion) stands in -->
+    <!-- First Strike played: GEMP has no card with its text; 7_229 (First Strike) stands in -->
+    <!-- I Am Your Father (V) played: GEMP has no card with its text; 205_17 (I Am Your Father) stands in -->
+    <!-- Knowledge And Defense (V) (PC Errata 2016 errata post) played: GEMP has no card with its text; 200_110 (Knowledge And Defense) stands in -->
+    <!-- Presence Of The Force played: GEMP has no card with its text; 1_227 (Presence Of The Force) stands in -->
+    <!-- Visage Of The Emperor played: GEMP has no card with its text; 4_135 (Visage Of The Emperor) stands in -->
+    <!-- Dark Jedi Presence played: GEMP has no card with its text; 1_240 (Dark Jedi Presence) stands in -->
+    <!-- Elis Helrot played: GEMP has no card with its text; 1_243 (Elis Helrot) stands in -->
+    <!-- Evader & Monnok played: GEMP has no card with its text; 10_38 (Evader & Monnok) stands in -->
+    <!-- Force Push (V) played: GEMP has no card with its text; 200_120 (Force Push) stands in -->
+    <!-- I Have You Now played: GEMP has no card with its text; 1_248 (I Have You Now) stands in -->
+    <!-- Prepared Defenses played: GEMP has no card with its text; 9_139 (Prepared Defenses) stands in -->
+    <!-- Sonic Bombardment (V) played: GEMP has no card with its text; 208_45 (Sonic Bombardment) stands in -->
+    <!-- Tactical Support played: GEMP has no card with its text; 3_136 (Tactical Support) stands in -->
+    <!-- Trooper Assault played: GEMP has no card with its text; 5_159 (Trooper Assault) stands in -->
+    <!-- We Must Accelerate Our Plans played: GEMP has no card with its text; 12_163 (We Must Accelerate Our Plans) stands in -->
+    <!-- Blockade Flagship: Bridge played: GEMP has no card with its text; 12_164 (Blockade Flagship: Bridge) stands in -->
+    <!-- Cloud City: Downtown Plaza (Dark) played: GEMP has no card with its text; 7_270 (Cloud City: Downtown Plaza) stands in -->
+    <!-- Cloud City: Security Tower (V) played: GEMP has no card with its text; 200_126 (Cloud City: Security Tower) stands in -->
+    <!-- Executor: Holotheatre played: GEMP has no card with its text; 4_161 (Executor: Holotheatre) stands in -->
+    <!-- Executor: Meditation Chamber played: GEMP has no card with its text; 4_163 (Executor: Meditation Chamber) stands in -->
+    <!-- Mustafar: Vader's Castle played: GEMP has no card with its text; 209_50 (Mustafar: Vader's Castle) stands in -->
+    <!-- Blizzard 4 played: GEMP has no card with its text; 13_56 (Blizzard 4) stands in -->
+    <!-- Vader's Lightsaber played: GEMP has no card with its text; 1_324 (Vader's Lightsaber) stands in -->
+    <card blueprintId="7_297" horizontal="false" title="Hunt Down And Destroy The Jedi"/>
+    <card blueprintId="14_77" horizontal="false" title="Darth Maul With Lightsaber"/>
+    <card blueprintId="14_77" horizontal="false" title="Darth Maul With Lightsaber"/>
+    <card blueprintId="208_30" horizontal="false" title="Darth Vader, Emperor's Enforcer"/>
+    <card blueprintId="208_30" horizontal="false" title="Darth Vader, Emperor's Enforcer"/>
+    <card blueprintId="208_30" horizontal="false" title="Darth Vader, Emperor's Enforcer"/>
+    <card blueprintId="208_30" horizontal="false" title="Darth Vader, Emperor's Enforcer"/>
+    <card blueprintId="212_2" horizontal="false" title="Moff Gideon"/>
+    <card blueprintId="1_194" horizontal="false" title="Stormtrooper"/>
+    <card blueprintId="1_194" horizontal="false" title="Stormtrooper"/>
+    <card blueprintId="1_194" horizontal="false" title="Stormtrooper"/>
+    <card blueprintId="106_16" horizontal="false" title="Stormtrooper Cadet"/>
+    <card blueprintId="106_16" horizontal="false" title="Stormtrooper Cadet"/>
+    <card blueprintId="106_16" horizontal="false" title="Stormtrooper Cadet"/>
+    <card blueprintId="106_16" horizontal="false" title="Stormtrooper Cadet"/>
+    <card blueprintId="13_87" horizontal="false" title="Stormtrooper Garrison"/>
+    <card blueprintId="13_87" horizontal="false" title="Stormtrooper Garrison"/>
+    <card blueprintId="204_44" horizontal="false" title="Stormtrooper Patrol"/>
+    <card blueprintId="204_44" horizontal="false" title="Stormtrooper Patrol"/>
+    <card blueprintId="209_40" horizontal="false" title="Vanee"/>
+    <card blueprintId="209_40" horizontal="false" title="Vanee"/>
+    <card blueprintId="209_40" horizontal="false" title="Vanee"/>
+    <card blueprintId="4_118" horizontal="false" title="Broken Concentration"/>
+    <card blueprintId="4_118" horizontal="false" title="Broken Concentration"/>
+    <card blueprintId="109_9" horizontal="false" title="Crush The Rebellion"/>
+    <card blueprintId="7_229" horizontal="false" title="First Strike"/>
+    <card blueprintId="205_17" horizontal="false" title="I Am Your Father"/>
+    <card blueprintId="200_110" horizontal="false" title="Knowledge And Defense"/>
+    <card blueprintId="1_227" horizontal="false" title="Presence Of The Force"/>
+    <card blueprintId="4_135" horizontal="false" title="Visage Of The Emperor"/>
+    <card blueprintId="1_240" horizontal="false" title="Dark Jedi Presence"/>
+    <card blueprintId="1_240" horizontal="false" title="Dark Jedi Presence"/>
+    <card blueprintId="1_240" horizontal="false" title="Dark Jedi Presence"/>
+    <card blueprintId="1_243" horizontal="false" title="Elis Helrot"/>
+    <card blueprintId="1_243" horizontal="false" title="Elis Helrot"/>
+    <card blueprintId="10_38" horizontal="false" title="Evader &amp; Monnok"/>
+    <card blueprintId="200_120" horizontal="false" title="Force Push"/>
+    <card blueprintId="1_248" horizontal="false" title="I Have You Now"/>
+    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
+    <card blueprintId="208_45" horizontal="false" title="Sonic Bombardment"/>
+    <card blueprintId="208_45" horizontal="false" title="Sonic Bombardment"/>
+    <card blueprintId="208_45" horizontal="false" title="Sonic Bombardment"/>
+    <card blueprintId="3_136" horizontal="false" title="Tactical Support"/>
+    <card blueprintId="3_136" horizontal="false" title="Tactical Support"/>
+    <card blueprintId="5_159" horizontal="false" title="Trooper Assault"/>
+    <card blueprintId="5_159" horizontal="false" title="Trooper Assault"/>
+    <card blueprintId="5_159" horizontal="false" title="Trooper Assault"/>
+    <card blueprintId="5_159" horizontal="false" title="Trooper Assault"/>
+    <card blueprintId="12_163" horizontal="false" title="We Must Accelerate Our Plans"/>
+    <card blueprintId="12_163" horizontal="false" title="We Must Accelerate Our Plans"/>
+    <card blueprintId="12_163" horizontal="false" title="We Must Accelerate Our Plans"/>
+    <card blueprintId="12_163" horizontal="false" title="We Must Accelerate Our Plans"/>
+    <card blueprintId="12_164" horizontal="true" title="Blockade Flagship: Bridge"/>
+    <card blueprintId="7_270" horizontal="true" title="Cloud City: Downtown Plaza"/>
+    <card blueprintId="200_126" horizontal="true" title="Cloud City: Security Tower"/>
+    <card blueprintId="4_161" horizontal="true" title="Executor: Holotheatre"/>
+    <card blueprintId="4_163" horizontal="true" title="Executor: Meditation Chamber"/>
+    <card blueprintId="209_50" horizontal="true" title="Mustafar: Vader's Castle"/>
+    <card blueprintId="13_56" horizontal="false" title="Blizzard 4"/>
+    <card blueprintId="1_324" horizontal="false" title="Vader's Lightsaber"/>
+</deck>

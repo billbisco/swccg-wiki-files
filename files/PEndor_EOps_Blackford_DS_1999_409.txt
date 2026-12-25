@@ -1,18 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Darth Vader (Decipher Errata 1998) played: GEMP has no card with its text; 1_168 (Darth Vader) stands in -->
+    <!-- Kessel (Dark) played: GEMP has no card with its text; 1_288 (Kessel) stands in -->
     <card blueprintId="8_167" horizontal="false" title="Endor Operations"/>
-    <card blueprintId="8_157" horizontal="false" title="Endor"/>
-    <card blueprintId="8_166" horizontal="true" title="Endor: Landing Platform (Docking Bay)"/>
-    <card blueprintId="8_160" horizontal="true" title="Endor: Bunker"/>
-    <card blueprintId="2_146" horizontal="false" title="Kashyyyk"/>
-    <card blueprintId="2_147" horizontal="false" title="Kiffex"/>
-    <card blueprintId="1_296" horizontal="false" title="Yavin 4"/>
-    <card blueprintId="3_143" horizontal="false" title="Hoth"/>
-    <card blueprintId="1_289" horizontal="false" title="Tatooine"/>
-    <card blueprintId="1_288" horizontal="false" title="Kessel"/>
-    <card blueprintId="7_284" horizontal="true" title="Forest"/>
-    <card blueprintId="7_292" horizontal="true" title="Swamp"/>
-    <card blueprintId="3_148" horizontal="true" title="Hoth: Ice Plains (5th Marker)"/>
     <card blueprintId="1_168" horizontal="false" title="Darth Vader"/>
     <card blueprintId="1_168" horizontal="false" title="Darth Vader"/>
     <card blueprintId="1_179" horizontal="false" title="Grand Moff Tarkin"/>
@@ -29,8 +19,37 @@
     <card blueprintId="8_101" horizontal="false" title="Lieutenant Arnet"/>
     <card blueprintId="1_164" horizontal="false" title="Admiral Motti"/>
     <card blueprintId="3_82" horizontal="false" title="Admiral Ozzel"/>
-    <card blueprintId="2_107" horizontal="false" title="U-3PO (Yoo-Threepio)"/>
+    <card blueprintId="2_107o" horizontal="false" title="U-3PO (Yoo-Threepio)"/>
     <card blueprintId="6_138" horizontal="false" title="Bubo"/>
+    <card blueprintId="8_127" horizontal="false" title="Ominous Rumors"/>
+    <card blueprintId="8_127" horizontal="false" title="Ominous Rumors"/>
+    <card blueprintId="1_222" horizontal="false" title="Lateral Damage"/>
+    <card blueprintId="1_222" horizontal="false" title="Lateral Damage"/>
+    <card blueprintId="8_118" horizontal="false" title="Battle Order"/>
+    <card blueprintId="7_224o" horizontal="false" title="Come Here You Big Coward"/>
+    <card blueprintId="4_116" horizontal="false" title="Bad Feeling Have I"/>
+    <card blueprintId="2_128o" horizontal="false" title="There'll Be Hell To Pay"/>
+    <card blueprintId="2_128o" horizontal="false" title="There'll Be Hell To Pay"/>
+    <card blueprintId="5_120o" horizontal="false" title="Imperial Decree"/>
+    <card blueprintId="8_126" horizontal="false" title="Imperial Arrest Order"/>
+    <card blueprintId="8_132" horizontal="false" title="Security Precautions"/>
+    <card blueprintId="6_147" horizontal="false" title="Resistance"/>
+    <card blueprintId="1_228" horizontal="false" title="Reactor Terminal"/>
+    <card blueprintId="1_227" horizontal="false" title="Presence Of The Force"/>
+    <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
+    <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
+    <card blueprintId="8_157" horizontal="false" title="Endor"/>
+    <card blueprintId="8_166" horizontal="true" title="Endor: Landing Platform (Docking Bay)"/>
+    <card blueprintId="8_160" horizontal="true" title="Endor: Bunker"/>
+    <card blueprintId="2_146" horizontal="false" title="Kashyyyk"/>
+    <card blueprintId="2_147" horizontal="false" title="Kiffex"/>
+    <card blueprintId="1_296" horizontal="false" title="Yavin 4"/>
+    <card blueprintId="3_143" horizontal="false" title="Hoth"/>
+    <card blueprintId="1_289" horizontal="false" title="Tatooine"/>
+    <card blueprintId="1_288" horizontal="false" title="Kessel"/>
+    <card blueprintId="7_284" horizontal="true" title="Forest"/>
+    <card blueprintId="7_292" horizontal="true" title="Swamp"/>
+    <card blueprintId="3_148" horizontal="true" title="Hoth: Ice Plains (5th Marker)"/>
     <card blueprintId="106_13" horizontal="false" title="Dreadnaught-Class Heavy Cruiser"/>
     <card blueprintId="106_13" horizontal="false" title="Dreadnaught-Class Heavy Cruiser"/>
     <card blueprintId="106_13" horizontal="false" title="Dreadnaught-Class Heavy Cruiser"/>
@@ -43,21 +62,4 @@
     <card blueprintId="8_174" horizontal="false" title="Tempest Scout 3"/>
     <card blueprintId="8_175" horizontal="false" title="Tempest Scout 4"/>
     <card blueprintId="3_156" horizontal="false" title="Blizzard Scout 1"/>
-    <card blueprintId="8_127" horizontal="false" title="Ominous Rumors"/>
-    <card blueprintId="8_127" horizontal="false" title="Ominous Rumors"/>
-    <card blueprintId="1_222" horizontal="false" title="Lateral Damage"/>
-    <card blueprintId="1_222" horizontal="false" title="Lateral Damage"/>
-    <card blueprintId="8_118" horizontal="false" title="Battle Order"/>
-    <card blueprintId="7_224" horizontal="false" title="Come Here You Big Coward"/>
-    <card blueprintId="4_116" horizontal="false" title="Bad Feeling Have I"/>
-    <card blueprintId="2_128" horizontal="false" title="There'll Be Hell To Pay"/>
-    <card blueprintId="2_128" horizontal="false" title="There'll Be Hell To Pay"/>
-    <card blueprintId="5_120" horizontal="false" title="Imperial Decree"/>
-    <card blueprintId="8_126" horizontal="false" title="Imperial Arrest Order"/>
-    <card blueprintId="8_132" horizontal="false" title="Security Precautions"/>
-    <card blueprintId="6_147" horizontal="false" title="Resistance"/>
-    <card blueprintId="1_228" horizontal="false" title="Reactor Terminal"/>
-    <card blueprintId="1_227" horizontal="false" title="Presence Of The Force"/>
-    <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
-    <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
 </deck>

@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="7_4" horizontal="false" title="Ben Kenobi"/>
-    <card blueprintId="7_4" horizontal="false" title="Ben Kenobi"/>
+    <!-- Kal'Falnl C'ndros (Decipher Errata 1998) played: GEMP has no card with its text; 1_15 (Kal'Falnl C'ndros) stands in -->
+    <card blueprintId="7_4o" horizontal="false" title="Ben Kenobi"/>
+    <card blueprintId="7_4o" horizontal="false" title="Ben Kenobi"/>
     <card blueprintId="1_21" horizontal="false" title="Obi-Wan Kenobi"/>
     <card blueprintId="108_4" horizontal="false" title="Obi-Wan With Lightsaber"/>
     <card blueprintId="108_3" horizontal="false" title="Luke With Lightsaber"/>
@@ -50,10 +51,10 @@
     <card blueprintId="7_84" horizontal="false" title="Balanced Attack"/>
     <card blueprintId="5_38" horizontal="false" title="Clash Of Sabers"/>
     <card blueprintId="8_44" horizontal="false" title="Careful Planning"/>
-    <card blueprintId="7_133" horizontal="false" title="Tatooine: Tosche Station"/>
-    <card blueprintId="7_133" horizontal="false" title="Tatooine: Tosche Station"/>
-    <card blueprintId="1_134" horizontal="false" title="Tatooine: Obi-Wan's Hut"/>
-    <card blueprintId="1_132" horizontal="false" title="Tatooine: Lars' Moisture Farm"/>
+    <card blueprintId="7_133" horizontal="true" title="Tatooine: Tosche Station"/>
+    <card blueprintId="7_133" horizontal="true" title="Tatooine: Tosche Station"/>
+    <card blueprintId="1_134" horizontal="true" title="Tatooine: Obi-Wan's Hut"/>
+    <card blueprintId="1_132" horizontal="true" title="Tatooine: Lars' Moisture Farm"/>
     <card blueprintId="2_73" horizontal="false" title="Tantive IV"/>
     <card blueprintId="109_2" horizontal="false" title="Lando In Millennium Falcon"/>
     <card blueprintId="103_1" horizontal="false" title="Gold Leader In Gold 1"/>
