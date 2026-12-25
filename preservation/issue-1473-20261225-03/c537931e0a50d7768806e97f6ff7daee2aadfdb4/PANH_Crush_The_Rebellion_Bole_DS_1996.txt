@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- Presence Of The Force played: GEMP has no card with its text; 1_227 (Presence Of The Force) stands in -->
+    <!-- Kessel (Dark) played: GEMP has no card with its text; 1_288 (Kessel) stands in -->
+    <!-- Ubrikkian 9000 Z001 played: GEMP has no card with its text; 1_310 (Ubrikkian 9000 Z001) stands in -->
+    <card blueprintId="1_168o" horizontal="false" title="Darth Vader"/>
+    <card blueprintId="1_164o" horizontal="false" title="Admiral Motti"/>
+    <card blueprintId="1_167o" horizontal="false" title="Commander Praji"/>
+    <card blueprintId="1_173o" horizontal="false" title="DS-61-2"/>
+    <card blueprintId="1_180o" horizontal="false" title="Imperial Pilot"/>
+    <card blueprintId="1_194" horizontal="false" title="Stormtrooper"/>
+    <card blueprintId="1_194" horizontal="false" title="Stormtrooper"/>
+    <card blueprintId="1_194" horizontal="false" title="Stormtrooper"/>
+    <card blueprintId="1_171" horizontal="false" title="Djas Puhr"/>
+    <card blueprintId="1_172o" horizontal="false" title="Dr. Evazan"/>
+    <card blueprintId="1_190o" horizontal="false" title="Ponda Baba"/>
+    <card blueprintId="1_191" horizontal="false" title="Prophetess"/>
+    <card blueprintId="1_201" horizontal="false" title="Comlink"/>
+    <card blueprintId="1_227" horizontal="false" title="Presence Of The Force"/>
+    <card blueprintId="1_228" horizontal="false" title="Reactor Terminal"/>
+    <card blueprintId="1_267" horizontal="false" title="Sense"/>
+    <card blueprintId="1_267" horizontal="false" title="Sense"/>
+    <card blueprintId="1_267" horizontal="false" title="Sense"/>
+    <card blueprintId="1_267" horizontal="false" title="Sense"/>
+    <card blueprintId="1_234" horizontal="false" title="Alter"/>
+    <card blueprintId="1_234" horizontal="false" title="Alter"/>
+    <card blueprintId="1_234" horizontal="false" title="Alter"/>
+    <card blueprintId="1_234" horizontal="false" title="Alter"/>
+    <card blueprintId="1_243o" horizontal="false" title="Elis Helrot"/>
+    <card blueprintId="1_243o" horizontal="false" title="Elis Helrot"/>
+    <card blueprintId="1_243o" horizontal="false" title="Elis Helrot"/>
+    <card blueprintId="1_243o" horizontal="false" title="Elis Helrot"/>
+    <card blueprintId="1_243o" horizontal="false" title="Elis Helrot"/>
+    <card blueprintId="1_272" horizontal="false" title="The Empire's Back"/>
+    <card blueprintId="1_272" horizontal="false" title="The Empire's Back"/>
+    <card blueprintId="1_272" horizontal="false" title="The Empire's Back"/>
+    <card blueprintId="1_272" horizontal="false" title="The Empire's Back"/>
+    <card blueprintId="1_269" horizontal="false" title="Takeel"/>
+    <card blueprintId="1_269" horizontal="false" title="Takeel"/>
+    <card blueprintId="1_248" horizontal="false" title="I Have You Now"/>
+    <card blueprintId="1_257o" horizontal="false" title="Lone Pilot"/>
+    <card blueprintId="1_258o" horizontal="false" title="Lone Warrior"/>
+    <card blueprintId="1_260o" horizontal="false" title="Moment Of Triumph"/>
+    <card blueprintId="1_247o" horizontal="false" title="Gravel Storm"/>
+    <card blueprintId="1_249" horizontal="false" title="Imperial Barrier"/>
+    <card blueprintId="1_294" horizontal="true" title="Tatooine: Lars' Moisture Farm"/>
+    <card blueprintId="1_293" horizontal="true" title="Tatooine: Jundland Wastes"/>
+    <card blueprintId="1_295" horizontal="true" title="Tatooine: Mos Eisley"/>
+    <card blueprintId="1_298" horizontal="true" title="Yavin 4: Jungle"/>
+    <card blueprintId="1_288" horizontal="false" title="Kessel"/>
+    <card blueprintId="1_289" horizontal="false" title="Tatooine"/>
+    <card blueprintId="1_296" horizontal="false" title="Yavin 4"/>
+    <card blueprintId="1_282o" horizontal="false" title="Dantooine"/>
+    <card blueprintId="1_302" horizontal="false" title="Imperial-Class Star Destroyer"/>
+    <card blueprintId="1_302" horizontal="false" title="Imperial-Class Star Destroyer"/>
+    <card blueprintId="1_302" horizontal="false" title="Imperial-Class Star Destroyer"/>
+    <card blueprintId="1_305" horizontal="false" title="TIE Scout"/>
+    <card blueprintId="1_305" horizontal="false" title="TIE Scout"/>
+    <card blueprintId="1_305" horizontal="false" title="TIE Scout"/>
+    <card blueprintId="1_305" horizontal="false" title="TIE Scout"/>
+    <card blueprintId="1_305" horizontal="false" title="TIE Scout"/>
+    <card blueprintId="1_310" horizontal="false" title="Ubrikkian 9000 Z001"/>
+    <card blueprintId="1_314o" horizontal="false" title="Dark Jedi Lightsaber"/>
+    <card blueprintId="1_314o" horizontal="false" title="Dark Jedi Lightsaber"/>
+    <card blueprintId="1_314o" horizontal="false" title="Dark Jedi Lightsaber"/>
+</deck>
