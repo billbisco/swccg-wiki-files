@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- Chewbacca (V) (Virtual Set 3: Revolution) (Original) played: GEMP has no card with its text; 1103_4 (Chewbacca) stands in -->
+    <!-- Son Of Skywalker (V) (Virtual Set 5: A Dark Time) (Revised 2003) played: GEMP has no card with its text; 1105_21 (Son Of Skywalker) stands in -->
+    <!-- 2-1B (Too-Onebee) (V) (Virtual Set 4: Battle Of Hoth) (Original) played: GEMP has no card with its text; 1104_1 (2-1B (Too-Onebee)) stands in -->
+    <!-- Sai'torr Kal Fas (V) (Virtual Set 1: Legacy) (Numbered) played: GEMP has no card with its text; 1101_6 (Sai'torr Kal Fas) stands in -->
+    <card blueprintId="109_4" horizontal="false" title="Quiet Mining Colony"/>
+    <card blueprintId="1103_4" horizontal="false" title="Chewbacca"/>
+    <card blueprintId="1103_4" horizontal="false" title="Chewbacca"/>
+    <card blueprintId="9_24" horizontal="false" title="Luke Skywalker, Jedi Knight"/>
+    <card blueprintId="1105_21" horizontal="false" title="Son Of Skywalker"/>
+    <card blueprintId="1_21o" horizontal="false" title="Obi-Wan Kenobi"/>
+    <card blueprintId="13_29o" horizontal="false" title="Leia, Rebel Princess"/>
+    <card blueprintId="5_7o" horizontal="false" title="Princess Leia"/>
+    <card blueprintId="5_1o" horizontal="false" title="Captain Han Solo"/>
+    <card blueprintId="8_15" horizontal="false" title="General Solo"/>
+    <card blueprintId="6_47" horizontal="false" title="Yoxgit"/>
+    <card blueprintId="8_23" horizontal="false" title="Orrimaarko"/>
+    <card blueprintId="10_5" horizontal="false" title="Corran Horn"/>
+    <card blueprintId="5_8" horizontal="false" title="Tibanna Gas Miner"/>
+    <card blueprintId="1104_1" horizontal="false" title="2-1B (Too-Onebee)"/>
+    <card blueprintId="1105_25o" horizontal="false" title="Yoda"/>
+    <card blueprintId="6_33o" horizontal="false" title="Pucumir Thryss"/>
+    <card blueprintId="3_5o" horizontal="false" title="Derek 'Hobbie' Klivian"/>
+    <card blueprintId="10_12" horizontal="false" title="Mirax Terrik"/>
+    <card blueprintId="9_31" horizontal="false" title="Wedge Antilles, Red Squadron Leader"/>
+    <card blueprintId="9_28" horizontal="false" title="Nien Nunb"/>
+    <card blueprintId="10_6" horizontal="false" title="Dash Rendar"/>
+    <card blueprintId="9_13" horizontal="false" title="General Calrissian"/>
+    <card blueprintId="9_8" horizontal="false" title="Colonel Cracken"/>
+    <card blueprintId="2_14" horizontal="false" title="R2-D2 (Artoo-Detoo)"/>
+    <card blueprintId="2_14" horizontal="false" title="R2-D2 (Artoo-Detoo)"/>
+    <card blueprintId="11_20" horizontal="false" title="Keeping The Empire Out Forever"/>
+    <card blueprintId="9_39" horizontal="false" title="Squadron Assignments"/>
+    <card blueprintId="1101_6" horizontal="false" title="Sai'torr Kal Fas"/>
+    <card blueprintId="3_32o" horizontal="false" title="Bacta Tank"/>
+    <card blueprintId="7_55" horizontal="false" title="Cloud City Celebration"/>
+    <card blueprintId="1_54o" horizontal="false" title="Lightsaber Proficiency"/>
+    <card blueprintId="4_43" horizontal="false" title="Yoda's Gimer Stick"/>
+    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
+    <card blueprintId="5_38" horizontal="false" title="Clash Of Sabers"/>
+    <card blueprintId="5_38" horizontal="false" title="Clash Of Sabers"/>
+    <card blueprintId="10_19" horizontal="false" title="Path Of Least Resistance &amp; Revealed"/>
+    <card blueprintId="10_19" horizontal="false" title="Path Of Least Resistance &amp; Revealed"/>
+    <card blueprintId="6_70" horizontal="false" title="Life Debt"/>
+    <card blueprintId="1105_12" horizontal="false" title="Levitation"/>
+    <card blueprintId="1105_12" horizontal="false" title="Levitation"/>
+    <card blueprintId="1105_12" horizontal="false" title="Levitation"/>
+    <card blueprintId="5_80" horizontal="true" title="Cloud City: Guest Quarters"/>
+    <card blueprintId="5_76" horizontal="false" title="Bespin"/>
+    <card blueprintId="5_77" horizontal="false" title="Bespin: Cloud City"/>
+    <card blueprintId="7_115" horizontal="true" title="Cloud City: West Gallery"/>
+    <card blueprintId="9_76" horizontal="false" title="Liberty"/>
+    <card blueprintId="9_84" horizontal="false" title="Tala 1"/>
+    <card blueprintId="9_68" horizontal="false" title="Gold Squadron 1"/>
+    <card blueprintId="10_17" horizontal="false" title="Outrider"/>
+    <card blueprintId="9_82" horizontal="false" title="Red Squadron 4"/>
+    <card blueprintId="9_81" horizontal="false" title="Red Squadron 1"/>
+    <card blueprintId="10_20" horizontal="false" title="Pulsar Skate"/>
+    <card blueprintId="1_157o" horizontal="false" title="Obi-Wan's Lightsaber"/>
+    <card blueprintId="1101_4o" horizontal="false" title="Han's Heavy Blaster Pistol"/>
+    <card blueprintId="3_71o" horizontal="false" title="Anakin's Lightsaber"/>
+    <card blueprintId="8_86" horizontal="false" title="Chewbacca's Bowcaster"/>
+    <card blueprintId="9_90" horizontal="false" title="Luke's Lightsaber"/>
+    <card blueprintId="7_162" horizontal="false" title="X-wing Laser Cannon"/>
+</deck>

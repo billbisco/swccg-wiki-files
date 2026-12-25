@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- Supreme Chancellor Valorum played: GEMP has no card with its text; 12_30 (Supreme Chancellor Valorum) stands in -->
+    <!-- Han (V) (Virtual Set 3: Revolution) (Original) played: GEMP has no card with its text; 1103_11 (Han) stands in -->
+    <!-- Chewbacca (V) (Virtual Set 3: Revolution) (Original) played: GEMP has no card with its text; 1103_4 (Chewbacca) stands in -->
+    <!-- 2-1B (Too-Onebee) (V) (Virtual Set 4: Battle Of Hoth) (Original) played: GEMP has no card with its text; 1104_1 (2-1B (Too-Onebee)) stands in -->
+    <!-- Sai'torr Kal Fas (V) (Virtual Set 1: Legacy) (Numbered) played: GEMP has no card with its text; 1101_6 (Sai'torr Kal Fas) stands in -->
+    <!-- Into The Garbage Chute, Flyboy (V) (Virtual Set 2: Our Most Desperate Hour) (Original) played: GEMP has no card with its text; 1102_10 (Into The Garbage Chute, Flyboy) stands in -->
+    <card blueprintId="12_89o" horizontal="false" title="The Hyperdrive Generator's Gone"/>
+    <card blueprintId="12_16" horizontal="false" title="Master Qui-Gon"/>
+    <card blueprintId="11_10" horizontal="false" title="Qui-Gon Jinn"/>
+    <card blueprintId="11_6" horizontal="false" title="Obi-Wan Kenobi, Padawan Learner"/>
+    <card blueprintId="13_33" horizontal="false" title="Obi-Wan Kenobi, Jedi Knight"/>
+    <card blueprintId="11_8" horizontal="false" title="Padme Naberrie"/>
+    <card blueprintId="11_8" horizontal="false" title="Padme Naberrie"/>
+    <card blueprintId="12_34" horizontal="false" title="Yarua"/>
+    <card blueprintId="12_11" horizontal="false" title="Liana Merian"/>
+    <card blueprintId="12_32" horizontal="false" title="Tendau Bendon"/>
+    <card blueprintId="14_20" horizontal="false" title="Officer Dolphe"/>
+    <card blueprintId="14_29" horizontal="false" title="Ric Olie, Bravo Leader"/>
+    <card blueprintId="12_27" horizontal="false" title="Sei Taria"/>
+    <card blueprintId="12_15" horizontal="false" title="Mas Amedda"/>
+    <card blueprintId="12_30" horizontal="false" title="Supreme Chancellor Valorum"/>
+    <card blueprintId="12_10" horizontal="false" title="Ki-Adi-Mundi"/>
+    <card blueprintId="14_23" horizontal="false" title="Panaka, Protector Of The Queen"/>
+    <card blueprintId="14_8" horizontal="false" title="Corporal Rushing"/>
+    <card blueprintId="14_14" horizontal="false" title="Jerus Jannick"/>
+    <card blueprintId="14_16" horizontal="false" title="Lieutenant Chamberlyn"/>
+    <card blueprintId="112_3" horizontal="false" title="Lando With Vibro-Ax"/>
+    <card blueprintId="1103_11" horizontal="false" title="Han"/>
+    <card blueprintId="1103_4" horizontal="false" title="Chewbacca"/>
+    <card blueprintId="10_6" horizontal="false" title="Dash Rendar"/>
+    <card blueprintId="1104_1" horizontal="false" title="2-1B (Too-Onebee)"/>
+    <card blueprintId="2_14" horizontal="false" title="R2-D2 (Artoo-Detoo)"/>
+    <card blueprintId="14_3" horizontal="false" title="Artoo, Brave Little Droid"/>
+    <card blueprintId="13_5" horizontal="false" title="An Unusual Amount Of Fear"/>
+    <card blueprintId="12_42" horizontal="false" title="Credits Will Do Fine"/>
+    <card blueprintId="1103_9o" horizontal="false" title="For Luck"/>
+    <card blueprintId="12_47" horizontal="false" title="Security Control"/>
+    <card blueprintId="1101_6" horizontal="false" title="Sai'torr Kal Fas"/>
+    <card blueprintId="3_32o" horizontal="false" title="Bacta Tank"/>
+    <card blueprintId="7_58" horizontal="false" title="Docking And Repair Facilities"/>
+    <card blueprintId="12_46" horizontal="false" title="Secure Route"/>
+    <card blueprintId="7_77" horizontal="false" title="Tatooine Celebration"/>
+    <card blueprintId="13_2" horizontal="false" title="A Remote Planet"/>
+    <card blueprintId="1_54o" horizontal="false" title="Lightsaber Proficiency"/>
+    <card blueprintId="9_39" horizontal="false" title="Squadron Assignments"/>
+    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
+    <card blueprintId="1102_10" horizontal="false" title="Into The Garbage Chute, Flyboy"/>
+    <card blueprintId="1102_10" horizontal="false" title="Into The Garbage Chute, Flyboy"/>
+    <card blueprintId="10_19" horizontal="false" title="Path Of Least Resistance &amp; Revealed"/>
+    <card blueprintId="10_19" horizontal="false" title="Path Of Least Resistance &amp; Revealed"/>
+    <card blueprintId="12_61" horizontal="false" title="Might Of The Republic"/>
+    <card blueprintId="10_21o" horizontal="false" title="Sense &amp; Recoil In Fear"/>
+    <card blueprintId="12_54" horizontal="false" title="Alter"/>
+    <card blueprintId="10_23" horizontal="false" title="Sorry About The Mess &amp; Blaster Proficiency"/>
+    <card blueprintId="11_42" horizontal="true" title="Tatooine: City Outskirts"/>
+    <card blueprintId="12_87" horizontal="true" title="Tatooine: Watto's Junkyard"/>
+    <card blueprintId="12_84" horizontal="false" title="Tatooine"/>
+    <card blueprintId="12_86" horizontal="true" title="Tatooine: Mos Espa Docking Bay"/>
+    <card blueprintId="12_91" horizontal="false" title="Queen's Royal Starship"/>
+    <card blueprintId="14_54" horizontal="false" title="Bravo 2"/>
+    <card blueprintId="14_58" horizontal="false" title="Bravo Fighter"/>
+    <card blueprintId="10_17" horizontal="false" title="Outrider"/>
+    <card blueprintId="1_157" horizontal="false" title="Obi-Wan's Lightsaber"/>
+    <card blueprintId="11_49" horizontal="false" title="Qui-Gon Jinn's Lightsaber"/>
+    <card blueprintId="8_86" horizontal="false" title="Chewbacca's Bowcaster"/>
+    <card blueprintId="1101_4o" horizontal="false" title="Han's Heavy Blaster Pistol"/>
+    <card blueprintId="12_95" horizontal="false" title="Naboo Security Officer Blaster"/>
+</deck>

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- Luke Skywalker (V) (Virtual Set 1: Legacy) (Numbered) played: GEMP has no card with its text; 1101_5 (Luke Skywalker) stands in -->
+    <!-- BoShek (V) (Virtual Set 1: Legacy) (Numbered) played: GEMP has no card with its text; 1101_1 (BoShek) stands in -->
+    <!-- General Carlist Rieekan (V) (Virtual Set 4: Battle Of Hoth) (Original) played: GEMP has no card with its text; 1104_8 (General Carlist Rieekan) stands in -->
+    <!-- Tauntaun Bones (V) (Virtual Set 4: Battle Of Hoth) (Original) played: GEMP has no card with its text; 1104_19 (Tauntaun Bones) stands in -->
+    <!-- Wokling (V) (Virtual Set 3: Revolution) (Original) played: GEMP has no card with its text; 1103_25 (Wokling) stands in -->
+    <!-- Jawa Siesta (V) (Virtual Set 2: Our Most Desperate Hour) (Original) played: GEMP has no card with its text; 1102_11 (Jawa Siesta) stands in -->
+    <!-- Advance Preparation (V) (Virtual Set 3: Revolution) (Original) played: GEMP has no card with its text; 1103_2 (Advanced Preparation) stands in -->
+    <!-- Utinni! (V) (Light) (Virtual Set 2: Our Most Desperate Hour) (Original) played: GEMP has no card with its text; 1102_24 (Utinni!) stands in -->
+    <!-- Death Star: Trench played: GEMP has no card with its text; 2_62 (Death Star: Trench) stands in -->
+    <card blueprintId="112_1" horizontal="false" title="Agents In The Court"/>
+    <card blueprintId="1101_5" horizontal="false" title="Luke Skywalker"/>
+    <card blueprintId="1101_1" horizontal="false" title="BoShek"/>
+    <card blueprintId="1104_8" horizontal="false" title="General Carlist Rieekan"/>
+    <card blueprintId="6_22" horizontal="false" title="Kalit"/>
+    <card blueprintId="6_22" horizontal="false" title="Kalit"/>
+    <card blueprintId="6_22" horizontal="false" title="Kalit"/>
+    <card blueprintId="6_22" horizontal="false" title="Kalit"/>
+    <card blueprintId="6_5" horizontal="false" title="Aved Luun"/>
+    <card blueprintId="6_5" horizontal="false" title="Aved Luun"/>
+    <card blueprintId="7_49" horizontal="false" title="Uutkik"/>
+    <card blueprintId="7_45" horizontal="false" title="Thedit"/>
+    <card blueprintId="106_1" horizontal="false" title="Arleil Schous"/>
+    <card blueprintId="6_44" horizontal="false" title="Tessek"/>
+    <card blueprintId="12_9" horizontal="false" title="Jawa"/>
+    <card blueprintId="12_9" horizontal="false" title="Jawa"/>
+    <card blueprintId="12_9" horizontal="false" title="Jawa"/>
+    <card blueprintId="12_9" horizontal="false" title="Jawa"/>
+    <card blueprintId="12_9" horizontal="false" title="Jawa"/>
+    <card blueprintId="12_9" horizontal="false" title="Jawa"/>
+    <card blueprintId="6_48" horizontal="false" title="Worrt"/>
+    <card blueprintId="6_48" horizontal="false" title="Worrt"/>
+    <card blueprintId="1104_19" horizontal="false" title="Tauntaun Bones"/>
+    <card blueprintId="1103_25" horizontal="false" title="Wokling"/>
+    <card blueprintId="9_41" horizontal="false" title="Strike Planning"/>
+    <card blueprintId="13_5" horizontal="false" title="An Unusual Amount Of Fear"/>
+    <card blueprintId="6_59" horizontal="false" title="Yarna d'al' Gargan"/>
+    <card blueprintId="1102_11" horizontal="false" title="Jawa Siesta"/>
+    <card blueprintId="1_51" horizontal="false" title="Jawa Siesta"/>
+    <card blueprintId="1_51" horizontal="false" title="Jawa Siesta"/>
+    <card blueprintId="7_77" horizontal="false" title="Tatooine Celebration"/>
+    <card blueprintId="6_57" horizontal="false" title="Sandwhirl"/>
+    <card blueprintId="6_57" horizontal="false" title="Sandwhirl"/>
+    <card blueprintId="6_54" horizontal="false" title="Bo Shuda"/>
+    <card blueprintId="7_79" horizontal="false" title="Uh-oh!"/>
+    <card blueprintId="2_42d" horizontal="false" title="Attack Run"/>
+    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
+    <card blueprintId="12_62" horizontal="false" title="Mindful Of The Future"/>
+    <card blueprintId="12_62" horizontal="false" title="Mindful Of The Future"/>
+    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
+    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
+    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
+    <card blueprintId="1103_2" horizontal="false" title="Advanced Preparation"/>
+    <card blueprintId="1102_24" horizontal="false" title="Utinni!"/>
+    <card blueprintId="1102_24" horizontal="false" title="Utinni!"/>
+    <card blueprintId="1102_24" horizontal="false" title="Utinni!"/>
+    <card blueprintId="12_66" horizontal="false" title="Rebel Artillery"/>
+    <card blueprintId="12_66" horizontal="false" title="Rebel Artillery"/>
+    <card blueprintId="112_9" horizontal="true" title="Tatooine: Hutt Trade Route (Desert)"/>
+    <card blueprintId="112_2" horizontal="true" title="Jabba's Palace: Antechamber"/>
+    <card blueprintId="2_62" horizontal="true" title="Death Star: Trench"/>
+    <card blueprintId="12_84" horizontal="false" title="Tatooine"/>
+    <card blueprintId="7_131" horizontal="true" title="Tatooine: Jabba's Palace"/>
+    <card blueprintId="6_82" horizontal="true" title="Jabba's Palace: Entrance Cavern"/>
+    <card blueprintId="6_81" horizontal="true" title="Jabba's Palace: Audience Chamber"/>
+    <card blueprintId="13_21" horizontal="false" title="Han, Chewie, And The Falcon"/>
+    <card blueprintId="13_21" horizontal="false" title="Han, Chewie, And The Falcon"/>
+    <card blueprintId="103_2" horizontal="false" title="Red Leader In Red 1"/>
+    <card blueprintId="7_149" horizontal="false" title="Spiral"/>
+    <card blueprintId="111_2" horizontal="false" title="Artoo-Detoo In Red 5"/>
+    <card blueprintId="111_2" horizontal="false" title="Artoo-Detoo In Red 5"/>
+    <card blueprintId="1_158" horizontal="false" title="Proton Torpedoes"/>
+    <card blueprintId="3_75" horizontal="false" title="Golan Laser Battery"/>
+    <card blueprintId="3_75" horizontal="false" title="Golan Laser Battery"/>
+</deck>

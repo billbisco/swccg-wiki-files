@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- Luke Skywalker (V) (Virtual Set 1: Legacy) (Numbered) played: GEMP has no card with its text; 1101_5 (Luke Skywalker) stands in -->
+    <!-- Keep Your Eyes Open (V) (Virtual Set 6: City In The Clouds) (Original) played: GEMP has no card with its text; 1106_13 (Keep Your Eyes Open) stands in -->
+    <!-- Millennium Falcon played: GEMP has no card with its text; 1_143 (Millennium Falcon) stands in -->
+    <card blueprintId="7_136d" horizontal="false" title="Hidden Base"/>
+    <card blueprintId="11_13" horizontal="false" title="Threepio With His Parts Showing"/>
+    <card blueprintId="6_23" horizontal="false" title="Kitonak"/>
+    <card blueprintId="11_4" horizontal="false" title="Jar Jar Binks"/>
+    <card blueprintId="110_1" horizontal="false" title="Boushh"/>
+    <card blueprintId="5_1" horizontal="false" title="Captain Han Solo"/>
+    <card blueprintId="1101_5" horizontal="false" title="Luke Skywalker"/>
+    <card blueprintId="10_6" horizontal="false" title="Dash Rendar"/>
+    <card blueprintId="14_20" horizontal="false" title="Officer Dolphe"/>
+    <card blueprintId="9_30" horizontal="false" title="Tycho Celchu"/>
+    <card blueprintId="12_24" horizontal="false" title="Ric Olie"/>
+    <card blueprintId="9_31" horizontal="false" title="Wedge Antilles, Red Squadron Leader"/>
+    <card blueprintId="1106_18o" horizontal="false" title="Rebel Planners"/>
+    <card blueprintId="9_39" horizontal="false" title="Squadron Assignments"/>
+    <card blueprintId="1103_15o" horizontal="false" title="Merc Sunlet"/>
+    <card blueprintId="11_16" horizontal="false" title="Brisky Morning Munchen"/>
+    <card blueprintId="9_33" horizontal="false" title="Honor Of The Jedi"/>
+    <card blueprintId="1106_11o" horizontal="false" title="Imperial Atrocity"/>
+    <card blueprintId="7_58" horizontal="false" title="Docking And Repair Facilities"/>
+    <card blueprintId="3_32o" horizontal="false" title="Bacta Tank"/>
+    <card blueprintId="2_32o" horizontal="false" title="Eject! Eject!"/>
+    <card blueprintId="1105_6o" horizontal="false" title="Flash Of Insight"/>
+    <card blueprintId="6_57" horizontal="false" title="Sandwhirl"/>
+    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
+    <card blueprintId="12_53" horizontal="false" title="All Wings Report In &amp; Darklighter Spin"/>
+    <card blueprintId="12_53" horizontal="false" title="All Wings Report In &amp; Darklighter Spin"/>
+    <card blueprintId="10_25" horizontal="false" title="The Bith Shuffle &amp; Desperate Reach"/>
+    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
+    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
+    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
+    <card blueprintId="1106_13" horizontal="false" title="Keep Your Eyes Open"/>
+    <card blueprintId="10_4" horizontal="false" title="Control &amp; Tunnel Vision"/>
+    <card blueprintId="10_4" horizontal="false" title="Control &amp; Tunnel Vision"/>
+    <card blueprintId="10_4" horizontal="false" title="Control &amp; Tunnel Vision"/>
+    <card blueprintId="1_74" horizontal="false" title="Collision!"/>
+    <card blueprintId="10_8o" horizontal="false" title="Houjix &amp; Out Of Nowhere"/>
+    <card blueprintId="5_37" horizontal="false" title="Captive Pursuit"/>
+    <card blueprintId="12_58" horizontal="false" title="Free Ride &amp; Endor Celebration"/>
+    <card blueprintId="8_64" horizontal="false" title="Were You Looking For Me?"/>
+    <card blueprintId="1_120" horizontal="false" title="We're Doomed"/>
+    <card blueprintId="1_90" horizontal="false" title="It Could Be Worse"/>
+    <card blueprintId="7_123" horizontal="false" title="Rendezvous Point"/>
+    <card blueprintId="1_126" horizontal="false" title="Kessel"/>
+    <card blueprintId="12_84" horizontal="false" title="Tatooine"/>
+    <card blueprintId="2_64" horizontal="false" title="Kashyyyk"/>
+    <card blueprintId="2_65" horizontal="false" title="Ralltiir"/>
+    <card blueprintId="7_119" horizontal="true" title="Desert"/>
+    <card blueprintId="1_143" horizontal="false" title="Millennium Falcon"/>
+    <card blueprintId="10_17" horizontal="false" title="Outrider"/>
+    <card blueprintId="111_2" horizontal="false" title="Artoo-Detoo In Red 5"/>
+    <card blueprintId="14_54" horizontal="false" title="Bravo 2"/>
+    <card blueprintId="9_81" horizontal="false" title="Red Squadron 1"/>
+    <card blueprintId="9_72" horizontal="false" title="Green Squadron 3"/>
+    <card blueprintId="12_91" horizontal="false" title="Queen's Royal Starship"/>
+    <card blueprintId="9_74" horizontal="false" title="Home One"/>
+    <card blueprintId="7_149" horizontal="false" title="Spiral"/>
+    <card blueprintId="1106_5o" horizontal="false" title="Bright Hope"/>
+    <card blueprintId="7_162" horizontal="false" title="X-wing Laser Cannon"/>
+    <cardOutsideDeck blueprintId="6_83" horizontal="false" title="Kiffex"/>
+    <cardOutsideDeck blueprintId="6_84" horizontal="false" title="Kirdo III"/>
+    <cardOutsideDeck blueprintId="12_78" horizontal="false" title="Naboo"/>
+    <cardOutsideDeck blueprintId="8_67" horizontal="false" title="Chandrila"/>
+    <cardOutsideDeck blueprintId="2_64" horizontal="false" title="Kashyyyk"/>
+    <cardOutsideDeck blueprintId="1106_24o" horizontal="false" title="Weapons Display"/>
+    <cardOutsideDeck blueprintId="13_3o" horizontal="false" title="A Tragedy Has Occurred"/>
+    <cardOutsideDeck blueprintId="13_44" horizontal="false" title="Ultimatum"/>
+    <cardOutsideDeck blueprintId="1103_23o" horizontal="false" title="Traffic Control"/>
+    <cardOutsideDeck blueprintId="13_8" horizontal="false" title="Battle Plan"/>
+</deck>

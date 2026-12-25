@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- Kal'Falnl C'ndros (Decipher Errata 1998) played: GEMP has no card with its text; 1_15 (Kal'Falnl C'ndros) stands in -->
+    <!-- Chewbacca (Decipher Errata 1998) played: GEMP has no card with its text; 2_3 (Chewbacca) stands in -->
+    <!-- Mantellian Savrip (Decipher Errata 1996) played: GEMP has no card with its text; 1_55 (Mantellian Savrip) stands in -->
+    <!-- Leia's Back (V) (Virtual Set 2: Our Most Desperate Hour) (Original) played: GEMP has no card with its text; 1102_13 (Leia's Back) stands in -->
+    <!-- Luke's Back (V) (Virtual Set 2: Our Most Desperate Hour) (Original) played: GEMP has no card with its text; 1102_14 (Luke's Back) stands in -->
+    <!-- Han's Back (V) (Virtual Set 2: Our Most Desperate Hour) (Original) played: GEMP has no card with its text; 1102_8 (Han's Back) stands in -->
+    <card blueprintId="110_4" horizontal="false" title="You Can Either Profit By This..."/>
+    <card blueprintId="1_11" horizontal="false" title="Han Solo"/>
+    <card blueprintId="110_2" horizontal="false" title="Master Luke"/>
+    <card blueprintId="6_42" horizontal="false" title="Tamtel Skreej"/>
+    <card blueprintId="108_3" horizontal="false" title="Luke With Lightsaber"/>
+    <card blueprintId="8_14" horizontal="false" title="General Crix Madine"/>
+    <card blueprintId="11_15" horizontal="false" title="Yotts Orren"/>
+    <card blueprintId="1_15" horizontal="false" title="Kal'Falnl C'ndros"/>
+    <card blueprintId="14_8" horizontal="false" title="Corporal Rushing"/>
+    <card blueprintId="1_21" horizontal="false" title="Obi-Wan Kenobi"/>
+    <card blueprintId="1_21" horizontal="false" title="Obi-Wan Kenobi"/>
+    <card blueprintId="108_4" horizontal="false" title="Obi-Wan With Lightsaber"/>
+    <card blueprintId="7_35" horizontal="false" title="Princess Organa"/>
+    <card blueprintId="8_23" horizontal="false" title="Orrimaarko"/>
+    <card blueprintId="11_8" horizontal="false" title="Padme Naberrie"/>
+    <card blueprintId="2_3" horizontal="false" title="Chewbacca"/>
+    <card blueprintId="6_38" horizontal="false" title="Sergeant Doallyn"/>
+    <card blueprintId="2_14" horizontal="false" title="R2-D2 (Artoo-Detoo)"/>
+    <card blueprintId="2_14" horizontal="false" title="R2-D2 (Artoo-Detoo)"/>
+    <card blueprintId="1_5" horizontal="false" title="C-3PO (See-Threepio)"/>
+    <card blueprintId="1_24" horizontal="false" title="R2-X2 (Artoo-Extoo)"/>
+    <card blueprintId="1_24" horizontal="false" title="R2-X2 (Artoo-Extoo)"/>
+    <card blueprintId="1_25" horizontal="false" title="R4-E1 (Arfour-Eeone)"/>
+    <card blueprintId="1_25" horizontal="false" title="R4-E1 (Arfour-Eeone)"/>
+    <card blueprintId="1_25" horizontal="false" title="R4-E1 (Arfour-Eeone)"/>
+    <card blueprintId="6_49" horizontal="false" title="Arc Welder"/>
+    <card blueprintId="6_49" horizontal="false" title="Arc Welder"/>
+    <card blueprintId="6_50" horizontal="false" title="Hidden Compartment"/>
+    <card blueprintId="6_50" horizontal="false" title="Hidden Compartment"/>
+    <card blueprintId="2_28" horizontal="false" title="Remote"/>
+    <card blueprintId="2_28" horizontal="false" title="Remote"/>
+    <card blueprintId="4_15o" horizontal="false" title="Retractable Arm"/>
+    <card blueprintId="6_55" horizontal="false" title="I Must Be Allowed To Speak"/>
+    <card blueprintId="6_52" horizontal="false" title="A Gift"/>
+    <card blueprintId="5_25" horizontal="false" title="Hero Of A Thousand Devices"/>
+    <card blueprintId="5_25" horizontal="false" title="Hero Of A Thousand Devices"/>
+    <card blueprintId="4_43" horizontal="false" title="Yoda's Gimer Stick"/>
+    <card blueprintId="12_52" horizontal="false" title="You've Got A Lot Of Guts Coming Here"/>
+    <card blueprintId="7_70" horizontal="false" title="Mechanical Failure"/>
+    <card blueprintId="1_66" horizontal="false" title="Traffic Control"/>
+    <card blueprintId="1_55" horizontal="false" title="Mantellian Savrip"/>
+    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
+    <card blueprintId="1102_13" horizontal="false" title="Leia's Back"/>
+    <card blueprintId="1102_14" horizontal="false" title="Luke's Back"/>
+    <card blueprintId="1102_8" horizontal="false" title="Han's Back"/>
+    <card blueprintId="1_83" horizontal="false" title="Han's Back"/>
+    <card blueprintId="1_71" horizontal="false" title="Alter"/>
+    <card blueprintId="1_71" horizontal="false" title="Alter"/>
+    <card blueprintId="1_109" horizontal="false" title="Sense"/>
+    <card blueprintId="1_109" horizontal="false" title="Sense"/>
+    <card blueprintId="6_81" horizontal="true" title="Jabba's Palace: Audience Chamber"/>
+    <card blueprintId="7_131" horizontal="true" title="Tatooine: Jabba's Palace"/>
+    <card blueprintId="6_88" horizontal="false" title="Skiff"/>
+    <card blueprintId="6_88" horizontal="false" title="Skiff"/>
+    <card blueprintId="1_154" horizontal="false" title="Han's Heavy Blaster Pistol"/>
+    <card blueprintId="1_153" horizontal="false" title="Blaster Rifle"/>
+    <card blueprintId="1_153" horizontal="false" title="Blaster Rifle"/>
+    <card blueprintId="1_157" horizontal="false" title="Obi-Wan's Lightsaber"/>
+    <card blueprintId="9_90" horizontal="false" title="Luke's Lightsaber"/>
+    <card blueprintId="1_161o" horizontal="false" title="Tarkin Seeker"/>
+</deck>

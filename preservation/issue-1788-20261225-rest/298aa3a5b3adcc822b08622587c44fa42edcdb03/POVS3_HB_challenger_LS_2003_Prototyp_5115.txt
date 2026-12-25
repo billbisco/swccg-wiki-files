@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- Luke Skywalker (V) (Virtual Set 1: Legacy) (Numbered) played: GEMP has no card with its text; 1101_5 (Luke Skywalker) stands in -->
+    <!-- Wokling (V) (Virtual Set 3: Revolution) (Original) played: GEMP has no card with its text; 1103_25 (Wokling) stands in -->
+    <!-- Rayc Ryjerd (V) (Virtual Set 5: A Dark Time) (Original) played: GEMP has no card with its text; 1105_17 (Rayc Ryjerd) stands in -->
+    <!-- Down With The Emperor! (V) (Virtual Set 6: City In The Clouds) (Original) played: GEMP has no card with its text; 1106_9 (Down With The Emperor!) stands in -->
+    <!-- Escape Pod (V) (Virtual Set 2: Our Most Desperate Hour) (Original) played: GEMP has no card with its text; 1102_6 (Escape Pod) stands in -->
+    <!-- Millennium Falcon played: GEMP has no card with its text; 1_143 (Millennium Falcon) stands in -->
+    <!-- Affect Mind (V) (Virtual Set 2: Our Most Desperate Hour) (Original) played: GEMP has no card with its text; 1102_1 (Affect Mind) stands in -->
+    <card blueprintId="7_136d" horizontal="false" title="Hidden Base"/>
+    <card blueprintId="5_1" horizontal="false" title="Captain Han Solo"/>
+    <card blueprintId="1101_5" horizontal="false" title="Luke Skywalker"/>
+    <card blueprintId="10_6" horizontal="false" title="Dash Rendar"/>
+    <card blueprintId="10_12" horizontal="false" title="Mirax Terrik"/>
+    <card blueprintId="14_20" horizontal="false" title="Officer Dolphe"/>
+    <card blueprintId="9_30" horizontal="false" title="Tycho Celchu"/>
+    <card blueprintId="12_24" horizontal="false" title="Ric Olie"/>
+    <card blueprintId="9_31" horizontal="false" title="Wedge Antilles, Red Squadron Leader"/>
+    <card blueprintId="110_1" horizontal="false" title="Boushh"/>
+    <card blueprintId="1106_18o" horizontal="false" title="Rebel Planners"/>
+    <card blueprintId="9_39" horizontal="false" title="Squadron Assignments"/>
+    <card blueprintId="1103_25" horizontal="false" title="Wokling"/>
+    <card blueprintId="1105_17" horizontal="false" title="Rayc Ryjerd"/>
+    <card blueprintId="1_52" horizontal="false" title="Kessel Run"/>
+    <card blueprintId="1_52" horizontal="false" title="Kessel Run"/>
+    <card blueprintId="1_52" horizontal="false" title="Kessel Run"/>
+    <card blueprintId="1106_9" horizontal="false" title="Down With The Emperor!"/>
+    <card blueprintId="1106_9" horizontal="false" title="Down With The Emperor!"/>
+    <card blueprintId="1106_9" horizontal="false" title="Down With The Emperor!"/>
+    <card blueprintId="7_58" horizontal="false" title="Docking And Repair Facilities"/>
+    <card blueprintId="2_32o" horizontal="false" title="Eject! Eject!"/>
+    <card blueprintId="3_32o" horizontal="false" title="Bacta Tank"/>
+    <card blueprintId="1106_11o" horizontal="false" title="Imperial Atrocity"/>
+    <card blueprintId="6_56" horizontal="false" title="Projection Of A Skywalker"/>
+    <card blueprintId="6_56" horizontal="false" title="Projection Of A Skywalker"/>
+    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
+    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
+    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
+    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
+    <card blueprintId="1_105" horizontal="false" title="Rebel Barrier"/>
+    <card blueprintId="1_105" horizontal="false" title="Rebel Barrier"/>
+    <card blueprintId="1_105" horizontal="false" title="Rebel Barrier"/>
+    <card blueprintId="1102_6" horizontal="false" title="Escape Pod"/>
+    <card blueprintId="1102_6" horizontal="false" title="Escape Pod"/>
+    <card blueprintId="1102_6" horizontal="false" title="Escape Pod"/>
+    <card blueprintId="10_4" horizontal="false" title="Control &amp; Tunnel Vision"/>
+    <card blueprintId="10_4" horizontal="false" title="Control &amp; Tunnel Vision"/>
+    <card blueprintId="10_4" horizontal="false" title="Control &amp; Tunnel Vision"/>
+    <card blueprintId="2_49" horizontal="false" title="Grimtaash"/>
+    <card blueprintId="10_8o" horizontal="false" title="Houjix &amp; Out Of Nowhere"/>
+    <card blueprintId="10_8o" horizontal="false" title="Houjix &amp; Out Of Nowhere"/>
+    <card blueprintId="7_123" horizontal="false" title="Rendezvous Point"/>
+    <card blueprintId="1_126" horizontal="false" title="Kessel"/>
+    <card blueprintId="6_83" horizontal="false" title="Kiffex"/>
+    <card blueprintId="12_78" horizontal="false" title="Naboo"/>
+    <card blueprintId="103_1" horizontal="false" title="Gold Leader In Gold 1"/>
+    <card blueprintId="103_2" horizontal="false" title="Red Leader In Red 1"/>
+    <card blueprintId="1_143" horizontal="false" title="Millennium Falcon"/>
+    <card blueprintId="10_17" horizontal="false" title="Outrider"/>
+    <card blueprintId="10_20" horizontal="false" title="Pulsar Skate"/>
+    <card blueprintId="111_2" horizontal="false" title="Artoo-Detoo In Red 5"/>
+    <card blueprintId="14_54" horizontal="false" title="Bravo 2"/>
+    <card blueprintId="9_74" horizontal="false" title="Home One"/>
+    <card blueprintId="12_91" horizontal="false" title="Queen's Royal Starship"/>
+    <card blueprintId="9_81" horizontal="false" title="Red Squadron 1"/>
+    <card blueprintId="9_72" horizontal="false" title="Green Squadron 3"/>
+    <cardOutsideDeck blueprintId="7_116" horizontal="false" title="Coruscant"/>
+    <cardOutsideDeck blueprintId="12_84" horizontal="false" title="Tatooine"/>
+    <cardOutsideDeck blueprintId="8_68" horizontal="false" title="Endor"/>
+    <cardOutsideDeck blueprintId="13_3o" horizontal="false" title="A Tragedy Has Occurred"/>
+    <cardOutsideDeck blueprintId="13_44" horizontal="false" title="Ultimatum"/>
+    <cardOutsideDeck blueprintId="1103_23o" horizontal="false" title="Traffic Control"/>
+    <cardOutsideDeck blueprintId="13_16" horizontal="false" title="Don't Do That Again"/>
+    <cardOutsideDeck blueprintId="13_4" horizontal="false" title="Aim High"/>
+    <cardOutsideDeck blueprintId="1102_1" horizontal="false" title="Affect Mind"/>
+</deck>
