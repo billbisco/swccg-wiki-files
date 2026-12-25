@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- Death Star: Trench played: GEMP has no card with its text; 2_62 (Death Star: Trench) stands in -->
+    <card blueprintId="111_4" horizontal="false" title="Massassi Base Operations"/>
+    <card blueprintId="206_2" horizontal="false" title="Cal Alder"/>
+    <card blueprintId="9_8" horizontal="false" title="Colonel Cracken"/>
+    <card blueprintId="7_11" horizontal="false" title="Colonel Feyn Gospic"/>
+    <card blueprintId="8_7" horizontal="false" title="Corporal Kensaric"/>
+    <card blueprintId="209_5" horizontal="false" title="General Dodonna"/>
+    <card blueprintId="200_13o" horizontal="false" title="General Solo"/>
+    <card blueprintId="200_13o" horizontal="false" title="General Solo"/>
+    <card blueprintId="13_27" horizontal="false" title="Lando Calrissian, Scoundrel"/>
+    <card blueprintId="13_29" horizontal="false" title="Leia, Rebel Princess"/>
+    <card blueprintId="200_20" horizontal="false" title="Luke Skywalker"/>
+    <card blueprintId="9_24" horizontal="false" title="Luke Skywalker, Jedi Knight"/>
+    <card blueprintId="8_22" horizontal="false" title="Mon Mothma"/>
+    <card blueprintId="108_4" horizontal="false" title="Obi-Wan With Lightsaber"/>
+    <card blueprintId="14_27" horizontal="false" title="Qui-Gon Jinn With Lightsaber"/>
+    <card blueprintId="2_19" horizontal="false" title="Rebel Tech"/>
+    <card blueprintId="2_19" horizontal="false" title="Rebel Tech"/>
+    <card blueprintId="7_40" horizontal="false" title="Ryle Torsyn"/>
+    <card blueprintId="9_31" horizontal="false" title="Wedge Antilles, Red Squadron Leader"/>
+    <card blueprintId="200_35" horizontal="false" title="Anger, Fear, Aggression"/>
+    <card blueprintId="2_32" horizontal="false" title="Eject! Eject!"/>
+    <card blueprintId="11_18" horizontal="false" title="Great Shot, Kid!"/>
+    <card blueprintId="5_24" horizontal="false" title="Haven"/>
+    <card blueprintId="6_56" horizontal="false" title="Projection Of A Skywalker"/>
+    <card blueprintId="211_52" horizontal="false" title="Squadron Assignments"/>
+    <card blueprintId="9_41" horizontal="false" title="Strike Planning"/>
+    <card blueprintId="200_47o" horizontal="false" title="Wokling"/>
+    <card blueprintId="2_42d" horizontal="false" title="Attack Run"/>
+    <card blueprintId="2_42d" horizontal="false" title="Attack Run"/>
+    <card blueprintId="2_44" horizontal="false" title="Alternatives To Fighting"/>
+    <card blueprintId="204_18o" horizontal="false" title="Escape Pod &amp; We're Doomed"/>
+    <card blueprintId="8_51" horizontal="false" title="Fly Casual"/>
+    <card blueprintId="8_51" horizontal="false" title="Fly Casual"/>
+    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
+    <card blueprintId="2_50" horizontal="false" title="Houjix"/>
+    <card blueprintId="2_50" horizontal="false" title="Houjix"/>
+    <card blueprintId="1_95" horizontal="false" title="Luke's Back"/>
+    <card blueprintId="1_111o" horizontal="false" title="Solo Han"/>
+    <card blueprintId="1_111o" horizontal="false" title="Solo Han"/>
+    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
+    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
+    <card blueprintId="7_117" horizontal="false" title="Death Star"/>
+    <card blueprintId="2_62" horizontal="true" title="Death Star: Trench"/>
+    <card blueprintId="1_126" horizontal="false" title="Kessel"/>
+    <card blueprintId="1_135" horizontal="false" title="Yavin 4"/>
+    <card blueprintId="2_67" horizontal="true" title="Yavin 4: Briefing Room"/>
+    <card blueprintId="1_136" horizontal="true" title="Yavin 4: Docking Bay"/>
+    <card blueprintId="1_137" horizontal="true" title="Yavin 4: Jungle"/>
+    <card blueprintId="1_139" horizontal="true" title="Yavin 4: Massassi War Room"/>
+    <card blueprintId="111_2" horizontal="false" title="Artoo-Detoo In Red 5"/>
+    <card blueprintId="7_141" horizontal="false" title="Gold 3"/>
+    <card blueprintId="200_62" horizontal="false" title="Gold Leader In Gold 1"/>
+    <card blueprintId="13_21" horizontal="false" title="Han, Chewie, And The Falcon"/>
+    <card blueprintId="9_74" horizontal="false" title="Home One"/>
+    <card blueprintId="2_71" horizontal="false" title="Red 5"/>
+    <card blueprintId="9_81" horizontal="false" title="Red Squadron 1"/>
+    <card blueprintId="7_149" horizontal="false" title="Spiral"/>
+    <card blueprintId="201_19" horizontal="false" title="Tantive IV"/>
+    <card blueprintId="1_158" horizontal="false" title="Proton Torpedoes"/>
+    <card blueprintId="1_158" horizontal="false" title="Proton Torpedoes"/>
+</deck>

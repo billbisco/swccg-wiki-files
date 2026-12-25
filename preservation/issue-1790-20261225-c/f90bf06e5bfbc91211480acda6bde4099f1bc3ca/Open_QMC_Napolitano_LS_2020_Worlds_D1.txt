@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- General Jar Jar played: GEMP has no card with its text; 14_10 (General Jar Jar) stands in -->
+    <card blueprintId="109_4" horizontal="false" title="Quiet Mining Colony"/>
+    <card blueprintId="200_1" horizontal="false" title="Aayla Secura"/>
+    <card blueprintId="200_2" horizontal="false" title="Anakin Skywalker, Padawan Learner"/>
+    <card blueprintId="204_4" horizontal="false" title="Chewie With Bowcaster"/>
+    <card blueprintId="10_6" horizontal="false" title="Dash Rendar"/>
+    <card blueprintId="203_4" horizontal="false" title="Ellorrs Madak, Pilot Instructor"/>
+    <card blueprintId="200_12" horizontal="false" title="General Airen Cracken"/>
+    <card blueprintId="14_10" horizontal="false" title="General Jar Jar"/>
+    <card blueprintId="207_5o" horizontal="false" title="General Leia Organa"/>
+    <card blueprintId="6_18" horizontal="false" title="H'nemthe"/>
+    <card blueprintId="601_262" horizontal="false" title="Harc Seff"/>
+    <card blueprintId="1_15" horizontal="false" title="Kal'Falnl C'ndros"/>
+    <card blueprintId="201_1" horizontal="false" title="Lando Calrissian"/>
+    <card blueprintId="200_19" horizontal="false" title="Lobot"/>
+    <card blueprintId="210_20" horizontal="false" title="Luke Skywalker, The Last Jedi"/>
+    <card blueprintId="211_57" horizontal="false" title="Maz Kanata"/>
+    <card blueprintId="201_3o" horizontal="false" title="Melas"/>
+    <card blueprintId="10_12" horizontal="false" title="Mirax Terrik"/>
+    <card blueprintId="201_4o" horizontal="false" title="Obi-Wan Kenobi"/>
+    <card blueprintId="203_10" horizontal="false" title="Padme Naberrie"/>
+    <card blueprintId="213_39" horizontal="false" title="Qi'ra"/>
+    <card blueprintId="204_9o" horizontal="false" title="Rey"/>
+    <card blueprintId="213_41" horizontal="false" title="Rio Durant"/>
+    <card blueprintId="204_11" horizontal="false" title="Solo"/>
+    <card blueprintId="10_24" horizontal="false" title="Talon Karrde"/>
+    <card blueprintId="7_44" horizontal="false" title="Tawss Khaa"/>
+    <card blueprintId="211_55" horizontal="false" title="Vice Admiral Holdo"/>
+    <card blueprintId="202_3" horizontal="false" title="Wedge Antilles"/>
+    <card blueprintId="202_4o" horizontal="false" title="Yoda, Keeper Of The Peace"/>
+    <card blueprintId="209_14o" horizontal="false" title="Yoxgit"/>
+    <card blueprintId="210_7o" horizontal="false" title="Ancient Watering Hole"/>
+    <card blueprintId="200_35" horizontal="false" title="Anger, Fear, Aggression"/>
+    <card blueprintId="211_31" horizontal="false" title="Beldon's Eye &amp; All My Urchins"/>
+    <card blueprintId="7_55" horizontal="false" title="Cloud City Celebration"/>
+    <card blueprintId="11_20" horizontal="false" title="Keeping The Empire Out Forever"/>
+    <card blueprintId="9_38" horizontal="false" title="Menace Fades"/>
+    <card blueprintId="200_47o" horizontal="false" title="Wokling"/>
+    <card blueprintId="2_44" horizontal="false" title="Alternatives To Fighting"/>
+    <card blueprintId="200_49" horizontal="false" title="Antilles Maneuver"/>
+    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
+    <card blueprintId="10_8" horizontal="false" title="Houjix &amp; Out Of Nowhere"/>
+    <card blueprintId="5_62" horizontal="false" title="Path Of Least Resistance"/>
+    <card blueprintId="5_62" horizontal="false" title="Path Of Least Resistance"/>
+    <card blueprintId="5_62" horizontal="false" title="Path Of Least Resistance"/>
+    <card blueprintId="5_62" horizontal="false" title="Path Of Least Resistance"/>
+    <card blueprintId="1_105" horizontal="false" title="Rebel Barrier"/>
+    <card blueprintId="203_17" horizontal="false" title="Rebel Leadership"/>
+    <card blueprintId="203_17" horizontal="false" title="Rebel Leadership"/>
+    <card blueprintId="209_22o" horizontal="false" title="Rescue In The Clouds"/>
+    <card blueprintId="5_76" horizontal="false" title="Bespin"/>
+    <card blueprintId="5_80" horizontal="true" title="Cloud City: Guest Quarters"/>
+    <card blueprintId="7_114" horizontal="true" title="Cloud City: North Corridor"/>
+    <card blueprintId="5_84" horizontal="true" title="Cloud City: Upper Plaza Corridor"/>
+    <card blueprintId="7_115" horizontal="true" title="Cloud City: West Gallery"/>
+    <card blueprintId="200_60" horizontal="false" title="Booster In Pulsar Skate"/>
+    <card blueprintId="213_58o" horizontal="false" title="Leia's Resistance Transport"/>
+    <card blueprintId="10_17" horizontal="false" title="Outrider"/>
+    <card blueprintId="200_64" horizontal="false" title="Overseer"/>
+    <card blueprintId="203_21" horizontal="false" title="Wild Karrde"/>
+</deck>
