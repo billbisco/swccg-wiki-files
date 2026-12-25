@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- What Chance Do We Have? played: GEMP has no card with its text; 206_6 (What Chance Do We Have?) stands in -->
+    <!-- Nar Shaddaa Wind Chimes played: GEMP has no card with its text; 6_72 (Nar Shaddaa Wind Chimes) stands in -->
+    <!-- Defiance played: GEMP has no card with its text; 9_67 (Defiance) stands in -->
+    <card blueprintId="7_136" horizontal="false" title="Hidden Base"/>
+    <card blueprintId="9_5" horizontal="false" title="Taking Them With Us"/>
+    <card blueprintId="9_5" horizontal="false" title="Taking Them With Us"/>
+    <card blueprintId="6_6" horizontal="false" title="Baragwin"/>
+    <card blueprintId="6_6" horizontal="false" title="Baragwin"/>
+    <card blueprintId="9_7" horizontal="false" title="Captain Verrack"/>
+    <card blueprintId="3_4" horizontal="false" title="Dack Ralter"/>
+    <card blueprintId="207_6" horizontal="false" title="Kin Kian"/>
+    <card blueprintId="13_29" horizontal="false" title="Leia, Rebel Princess"/>
+    <card blueprintId="200_20" horizontal="false" title="Luke Skywalker"/>
+    <card blueprintId="200_20" horizontal="false" title="Luke Skywalker"/>
+    <card blueprintId="204_9o" horizontal="false" title="Rey"/>
+    <card blueprintId="204_11" horizontal="false" title="Solo"/>
+    <card blueprintId="204_12" horizontal="false" title="Theron Nett"/>
+    <card blueprintId="11_14" horizontal="false" title="Threepio With His Parts Showing"/>
+    <card blueprintId="201_8" horizontal="false" title="A New Secret Base"/>
+    <card blueprintId="12_38" horizontal="false" title="A Vergence In The Force"/>
+    <card blueprintId="200_35" horizontal="false" title="Anger, Fear, Aggression"/>
+    <card blueprintId="6_56" horizontal="false" title="Projection Of A Skywalker"/>
+    <card blueprintId="207_11" horizontal="false" title="Rebellions Are Built On Hope"/>
+    <card blueprintId="206_6" horizontal="false" title="What Chance Do We Have?"/>
+    <card blueprintId="200_47o" horizontal="false" title="Wokling"/>
+    <card blueprintId="200_48" horizontal="false" title="Alter"/>
+    <card blueprintId="200_49" horizontal="false" title="Antilles Maneuver"/>
+    <card blueprintId="200_49" horizontal="false" title="Antilles Maneuver"/>
+    <card blueprintId="10_4" horizontal="false" title="Control &amp; Tunnel Vision"/>
+    <card blueprintId="10_4" horizontal="false" title="Control &amp; Tunnel Vision"/>
+    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
+    <card blueprintId="7_92" horizontal="false" title="Hit And Run"/>
+    <card blueprintId="7_92" horizontal="false" title="Hit And Run"/>
+    <card blueprintId="6_72" horizontal="false" title="Nar Shaddaa Wind Chimes"/>
+    <card blueprintId="7_96" horizontal="false" title="On Target"/>
+    <card blueprintId="7_96" horizontal="false" title="On Target"/>
+    <card blueprintId="7_96" horizontal="false" title="On Target"/>
+    <card blueprintId="7_98" horizontal="false" title="Power Pivot"/>
+    <card blueprintId="1_105" horizontal="false" title="Rebel Barrier"/>
+    <card blueprintId="1_105" horizontal="false" title="Rebel Barrier"/>
+    <card blueprintId="7_104" horizontal="false" title="Stay Sharp!"/>
+    <card blueprintId="7_104" horizontal="false" title="Stay Sharp!"/>
+    <card blueprintId="10_25" horizontal="false" title="The Bith Shuffle &amp; Desperate Reach"/>
+    <card blueprintId="8_67" horizontal="false" title="Chandrila"/>
+    <card blueprintId="211_43" horizontal="false" title="Kamino"/>
+    <card blueprintId="9_59" horizontal="false" title="Mon Calamari"/>
+    <card blueprintId="200_58" horizontal="false" title="Nar Shaddaa"/>
+    <card blueprintId="7_123" horizontal="false" title="Rendezvous Point"/>
+    <card blueprintId="1_127" horizontal="false" title="Tatooine"/>
+    <card blueprintId="1_135" horizontal="false" title="Yavin 4"/>
+    <card blueprintId="9_67" horizontal="false" title="Defiance"/>
+    <card blueprintId="9_67" horizontal="false" title="Defiance"/>
+    <card blueprintId="9_80" horizontal="false" title="Nebulon-B Frigate"/>
+    <card blueprintId="9_80" horizontal="false" title="Nebulon-B Frigate"/>
+    <card blueprintId="9_80" horizontal="false" title="Nebulon-B Frigate"/>
+    <card blueprintId="207_18" horizontal="false" title="Profundity"/>
+    <card blueprintId="9_89" horizontal="false" title="Heavy Turbolaser Battery"/>
+    <card blueprintId="9_89" horizontal="false" title="Heavy Turbolaser Battery"/>
+    <card blueprintId="9_89" horizontal="false" title="Heavy Turbolaser Battery"/>
+    <card blueprintId="9_89" horizontal="false" title="Heavy Turbolaser Battery"/>
+    <card blueprintId="9_89" horizontal="false" title="Heavy Turbolaser Battery"/>
+    <card blueprintId="9_89" horizontal="false" title="Heavy Turbolaser Battery"/>
+    <card blueprintId="1_159" horizontal="false" title="Quad Laser Cannon"/>
+</deck>
