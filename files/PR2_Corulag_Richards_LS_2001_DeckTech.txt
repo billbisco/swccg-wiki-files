@@ -1,14 +1,36 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
+    <card blueprintId="7_48" horizontal="false" title="TK-422"/>
+    <card blueprintId="110_1" horizontal="false" title="Boushh"/>
     <card blueprintId="10_7" horizontal="false" title="Do, Or Do Not &amp; Wise Advice"/>
     <card blueprintId="9_40" horizontal="false" title="Staging Areas"/>
     <card blueprintId="8_34" horizontal="false" title="Aim High"/>
+    <card blueprintId="4_30" horizontal="false" title="Order To Engage"/>
+    <card blueprintId="4_30" horizontal="false" title="Order To Engage"/>
+    <card blueprintId="7_73" horizontal="false" title="Rebel Fleet"/>
+    <card blueprintId="7_73" horizontal="false" title="Rebel Fleet"/>
+    <card blueprintId="1_66" horizontal="false" title="Traffic Control"/>
+    <card blueprintId="1_66" horizontal="false" title="Traffic Control"/>
+    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
+    <card blueprintId="1_77" horizontal="false" title="Don't Underestimate Our Chances"/>
+    <card blueprintId="1_77" horizontal="false" title="Don't Underestimate Our Chances"/>
+    <card blueprintId="1_77" horizontal="false" title="Don't Underestimate Our Chances"/>
+    <card blueprintId="1_77" horizontal="false" title="Don't Underestimate Our Chances"/>
+    <card blueprintId="7_99" horizontal="false" title="Precise Hit"/>
+    <card blueprintId="7_99" horizontal="false" title="Precise Hit"/>
+    <card blueprintId="7_99" horizontal="false" title="Precise Hit"/>
+    <card blueprintId="7_99" horizontal="false" title="Precise Hit"/>
+    <card blueprintId="7_98" horizontal="false" title="Power Pivot"/>
+    <card blueprintId="7_98" horizontal="false" title="Power Pivot"/>
+    <card blueprintId="7_98" horizontal="false" title="Power Pivot"/>
+    <card blueprintId="7_98" horizontal="false" title="Power Pivot"/>
+    <card blueprintId="1_103o" horizontal="false" title="Panic"/>
+    <card blueprintId="1_103o" horizontal="false" title="Panic"/>
+    <card blueprintId="1_103o" horizontal="false" title="Panic"/>
+    <card blueprintId="1_103o" horizontal="false" title="Panic"/>
     <card blueprintId="106_2" horizontal="false" title="Corulag"/>
-    <card blueprintId="7_48" horizontal="false" title="TK-422"/>
-    <card blueprintId="110_1" horizontal="false" title="Boushh"/>
     <card blueprintId="9_60" horizontal="false" title="Sullust"/>
-    <card blueprintId="7_110" horizontal="false" title="Bothawui"/>
+    <card blueprintId="7_110o" horizontal="false" title="Bothawui"/>
     <card blueprintId="8_67" horizontal="false" title="Chandrila"/>
     <card blueprintId="9_59" horizontal="false" title="Mon Calamari"/>
     <card blueprintId="8_68" horizontal="false" title="Endor"/>
@@ -38,26 +60,4 @@
     <card blueprintId="1_158" horizontal="false" title="Proton Torpedoes"/>
     <card blueprintId="1_158" horizontal="false" title="Proton Torpedoes"/>
     <card blueprintId="1_158" horizontal="false" title="Proton Torpedoes"/>
-    <card blueprintId="4_30" horizontal="false" title="Order To Engage"/>
-    <card blueprintId="4_30" horizontal="false" title="Order To Engage"/>
-    <card blueprintId="7_73" horizontal="false" title="Rebel Fleet"/>
-    <card blueprintId="7_73" horizontal="false" title="Rebel Fleet"/>
-    <card blueprintId="1_66" horizontal="false" title="Traffic Control"/>
-    <card blueprintId="1_66" horizontal="false" title="Traffic Control"/>
-    <card blueprintId="1_77" horizontal="false" title="Don't Underestimate Our Chances"/>
-    <card blueprintId="1_77" horizontal="false" title="Don't Underestimate Our Chances"/>
-    <card blueprintId="1_77" horizontal="false" title="Don't Underestimate Our Chances"/>
-    <card blueprintId="1_77" horizontal="false" title="Don't Underestimate Our Chances"/>
-    <card blueprintId="7_99" horizontal="false" title="Precise Hit"/>
-    <card blueprintId="7_99" horizontal="false" title="Precise Hit"/>
-    <card blueprintId="7_99" horizontal="false" title="Precise Hit"/>
-    <card blueprintId="7_99" horizontal="false" title="Precise Hit"/>
-    <card blueprintId="7_98" horizontal="false" title="Power Pivot"/>
-    <card blueprintId="7_98" horizontal="false" title="Power Pivot"/>
-    <card blueprintId="7_98" horizontal="false" title="Power Pivot"/>
-    <card blueprintId="7_98" horizontal="false" title="Power Pivot"/>
-    <card blueprintId="1_103" horizontal="false" title="Panic"/>
-    <card blueprintId="1_103" horizontal="false" title="Panic"/>
-    <card blueprintId="1_103" horizontal="false" title="Panic"/>
-    <card blueprintId="1_103" horizontal="false" title="Panic"/>
 </deck>

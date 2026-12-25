@@ -1,20 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
     <card blueprintId="9_61" horizontal="false" title="There Is Good In Him"/>
-    <card blueprintId="8_76" horizontal="true" title="Endor: Landing Platform (Docking Bay)"/>
-    <card blueprintId="9_90" horizontal="false" title="Luke's Lightsaber"/>
     <card blueprintId="10_10" horizontal="false" title="Luke Skywalker, Rebel Scout"/>
-    <card blueprintId="8_71" horizontal="true" title="Endor: Chief Chirpa's Hut"/>
-    <card blueprintId="9_34" horizontal="false" title="I Feel The Conflict"/>
-    <card blueprintId="12_51" horizontal="false" title="Your Insight Serves You Well &amp; Staging Areas"/>
-    <card blueprintId="8_40" horizontal="false" title="Insurrection"/>
-    <card blueprintId="9_41" horizontal="false" title="Strike Planning"/>
-    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
-    <card blueprintId="3_71" horizontal="false" title="Anakin's Lightsaber"/>
-    <card blueprintId="13_25" horizontal="false" title="Jar Jar's Electropole"/>
-    <card blueprintId="9_74" horizontal="false" title="Home One"/>
-    <card blueprintId="8_69" horizontal="true" title="Endor: Back Door"/>
-    <card blueprintId="8_77" horizontal="true" title="Endor: Rebel Landing Site (Forest)"/>
     <card blueprintId="2_23" horizontal="false" title="Wedge Antilles"/>
     <card blueprintId="9_6" horizontal="false" title="Admiral Ackbar"/>
     <card blueprintId="8_28" horizontal="false" title="Sergeant Bruckman"/>
@@ -31,21 +18,26 @@
     <card blueprintId="8_33" horizontal="false" title="Wuta"/>
     <card blueprintId="9_11" horizontal="false" title="Corporal Midge"/>
     <card blueprintId="8_15" horizontal="false" title="General Solo"/>
-    <card blueprintId="8_6" horizontal="false" title="Corporal Janse"/>
+    <card blueprintId="8_6o" horizontal="false" title="Corporal Janse"/>
     <card blueprintId="10_2" horizontal="false" title="Artoo &amp; Threepio"/>
     <card blueprintId="109_1" horizontal="false" title="Chewie With Blaster Rifle"/>
     <card blueprintId="108_2" horizontal="false" title="Leia With Blaster Rifle"/>
     <card blueprintId="11_4" horizontal="false" title="Jar Jar Binks"/>
     <card blueprintId="11_4" horizontal="false" title="Jar Jar Binks"/>
-    <card blueprintId="8_8" horizontal="false" title="Daughter Of Skywalker"/>
+    <card blueprintId="8_8o" horizontal="false" title="Daughter Of Skywalker"/>
     <card blueprintId="9_13" horizontal="false" title="General Calrissian"/>
     <card blueprintId="9_8" horizontal="false" title="Colonel Cracken"/>
     <card blueprintId="108_4" horizontal="false" title="Obi-Wan With Lightsaber"/>
     <card blueprintId="13_33" horizontal="false" title="Obi-Wan Kenobi, Jedi Knight"/>
+    <card blueprintId="9_34" horizontal="false" title="I Feel The Conflict"/>
+    <card blueprintId="12_51" horizontal="false" title="Your Insight Serves You Well &amp; Staging Areas"/>
+    <card blueprintId="8_40" horizontal="false" title="Insurrection"/>
+    <card blueprintId="9_41" horizontal="false" title="Strike Planning"/>
     <card blueprintId="4_37" horizontal="false" title="Scramble"/>
     <card blueprintId="12_49" horizontal="false" title="Thrown Back"/>
-    <card blueprintId="1_54" horizontal="false" title="Lightsaber Proficiency"/>
-    <card blueprintId="1_47" horizontal="false" title="Demotion"/>
+    <card blueprintId="1_54o" horizontal="false" title="Lightsaber Proficiency"/>
+    <card blueprintId="1_47o" horizontal="false" title="Demotion"/>
+    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
     <card blueprintId="8_63" horizontal="false" title="Throw Me Another Charge"/>
     <card blueprintId="6_77" horizontal="false" title="The Signal"/>
     <card blueprintId="6_77" horizontal="false" title="The Signal"/>
@@ -60,4 +52,12 @@
     <card blueprintId="1_101" horizontal="false" title="On The Edge"/>
     <card blueprintId="1_97" horizontal="false" title="Nabrun Leids"/>
     <card blueprintId="6_61" horizontal="false" title="Blaster Deflection"/>
+    <card blueprintId="8_76" horizontal="true" title="Endor: Landing Platform (Docking Bay)"/>
+    <card blueprintId="8_71" horizontal="true" title="Endor: Chief Chirpa's Hut"/>
+    <card blueprintId="8_69" horizontal="true" title="Endor: Back Door"/>
+    <card blueprintId="8_77" horizontal="true" title="Endor: Rebel Landing Site (Forest)"/>
+    <card blueprintId="9_74" horizontal="false" title="Home One"/>
+    <card blueprintId="9_90" horizontal="false" title="Luke's Lightsaber"/>
+    <card blueprintId="3_71" horizontal="false" title="Anakin's Lightsaber"/>
+    <card blueprintId="13_25" horizontal="false" title="Jar Jar's Electropole"/>
 </deck>

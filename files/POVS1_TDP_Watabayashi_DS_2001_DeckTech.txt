@@ -1,12 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="1_289" horizontal="false" title="Tatooine"/>
-    <card blueprintId="8_156" horizontal="false" title="Carida"/>
-    <card blueprintId="1_291" horizontal="true" title="Tatooine: Docking Bay 94"/>
-    <card blueprintId="12_177" horizontal="true" title="Tatooine: Mos Espa Docking Bay"/>
-    <card blueprintId="12_164" horizontal="true" title="Blockade Flagship: Bridge"/>
-    <card blueprintId="9_145" horizontal="true" title="Death Star II: Docking Bay"/>
-    <card blueprintId="7_289" horizontal="true" title="Spaceport Docking Bay"/>
+    <!-- Arica played: GEMP has no card with its text; 10_31 (Arica) stands in -->
+    <!-- Trample (Decipher Errata 1998) played: GEMP has no card with its text; 3_138 (Trample) stands in -->
+    <card blueprintId="9_94" horizontal="false" title="Fighters Coming In"/>
+    <card blueprintId="9_92" horizontal="false" title="Battle Deployment"/>
     <card blueprintId="9_116" horizontal="false" title="Major Turr Phennir"/>
     <card blueprintId="10_40" horizontal="false" title="Grand Admiral Thrawn"/>
     <card blueprintId="9_114" horizontal="false" title="Major Mianda"/>
@@ -29,8 +26,6 @@
     <card blueprintId="9_121" horizontal="false" title="Combat Response"/>
     <card blueprintId="12_135" horizontal="false" title="Imperial Arrest Order &amp; Secret Plans"/>
     <card blueprintId="13_69" horizontal="false" title="Fear Is My Ally"/>
-    <card blueprintId="7_324" horizontal="false" title="SFS L-s9.3 Laser Cannons"/>
-    <card blueprintId="9_181" horizontal="false" title="SFS L-s7.2 TIE Cannon"/>
     <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
     <card blueprintId="3_138" horizontal="false" title="Trample"/>
     <card blueprintId="3_138" horizontal="false" title="Trample"/>
@@ -45,19 +40,29 @@
     <card blueprintId="1_249" horizontal="false" title="Imperial Barrier"/>
     <card blueprintId="1_249" horizontal="false" title="Imperial Barrier"/>
     <card blueprintId="1_249" horizontal="false" title="Imperial Barrier"/>
-    <card blueprintId="9_94" horizontal="false" title="Fighters Coming In"/>
-    <card blueprintId="9_92" horizontal="false" title="Battle Deployment"/>
+    <card blueprintId="1_289" horizontal="false" title="Tatooine"/>
+    <card blueprintId="8_156" horizontal="false" title="Carida"/>
+    <card blueprintId="1_291" horizontal="true" title="Tatooine: Docking Bay 94"/>
+    <card blueprintId="12_177" horizontal="true" title="Tatooine: Mos Espa Docking Bay"/>
+    <card blueprintId="12_164" horizontal="true" title="Blockade Flagship: Bridge"/>
+    <card blueprintId="9_145" horizontal="true" title="Death Star II: Docking Bay"/>
+    <card blueprintId="7_289" horizontal="true" title="Spaceport Docking Bay"/>
     <card blueprintId="9_169" horizontal="false" title="Scythe 1"/>
     <card blueprintId="9_162" horizontal="false" title="Saber 1"/>
     <card blueprintId="9_163" horizontal="false" title="Saber 2"/>
     <card blueprintId="9_170" horizontal="false" title="Scythe 3"/>
     <card blueprintId="106_13" horizontal="false" title="Dreadnaught-Class Heavy Cruiser"/>
     <card blueprintId="106_13" horizontal="false" title="Dreadnaught-Class Heavy Cruiser"/>
-    <card blueprintId="110_12" horizontal="false" title="Zuckuss In Mist Hunter"/>
+    <card blueprintId="110_12o" horizontal="false" title="Zuckuss In Mist Hunter"/>
     <card blueprintId="3_156" horizontal="false" title="Blizzard Scout 1"/>
     <card blueprintId="8_177" horizontal="false" title="Tempest Scout 6"/>
     <card blueprintId="8_176" horizontal="false" title="Tempest Scout 5"/>
     <card blueprintId="8_173" horizontal="false" title="Tempest Scout 2"/>
-    <card blueprintId="8_172" horizontal="false" title="Tempest Scout 1"/>
+    <card blueprintId="8_172o" horizontal="false" title="Tempest Scout 1"/>
     <card blueprintId="13_56" horizontal="false" title="Blizzard 4"/>
+    <card blueprintId="7_324" horizontal="false" title="SFS L-s9.3 Laser Cannons"/>
+    <card blueprintId="9_181" horizontal="false" title="SFS L-s7.2 TIE Cannon"/>
+    <cardOutsideDeck blueprintId="13_54" horizontal="false" title="Battle Order"/>
+    <cardOutsideDeck blueprintId="13_52o" horizontal="false" title="Allegations Of Corruption"/>
+    <cardOutsideDeck blueprintId="13_61" horizontal="false" title="Come Here You Big Coward"/>
 </deck>

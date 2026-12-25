@@ -1,18 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="3_154" horizontal="false" title="Blizzard 1"/>
-    <card blueprintId="8_169" horizontal="false" title="Speeder Bike"/>
-    <card blueprintId="8_169" horizontal="false" title="Speeder Bike"/>
-    <card blueprintId="8_169" horizontal="false" title="Speeder Bike"/>
-    <card blueprintId="8_169" horizontal="false" title="Speeder Bike"/>
-    <card blueprintId="8_170" horizontal="false" title="Tempest 1"/>
-    <card blueprintId="8_172" horizontal="false" title="Tempest Scout 1"/>
-    <card blueprintId="8_177" horizontal="false" title="Tempest Scout 6"/>
-    <card blueprintId="9_154" horizontal="false" title="Chimaera"/>
-    <card blueprintId="4_167" horizontal="false" title="Executor"/>
-    <card blueprintId="4_168" horizontal="false" title="Hound's Tooth"/>
-    <card blueprintId="109_10" horizontal="false" title="Dengar In Punishing One"/>
-    <card blueprintId="110_12" horizontal="false" title="Zuckuss In Mist Hunter"/>
+    <!-- Trample (Decipher Errata 1998) played: GEMP has no card with its text; 3_138 (Trample) stands in -->
+    <!-- Blizzard 1 (Decipher Errata 1998) played: GEMP has no card with its text; 3_154 (Blizzard 1) stands in -->
+    <card blueprintId="7_300" horizontal="false" title="Ralltiir Operations"/>
     <card blueprintId="110_10" horizontal="false" title="Mara Jade, The Emperor's Hand"/>
     <card blueprintId="9_97" horizontal="false" title="Admiral Chiraneau"/>
     <card blueprintId="9_98" horizontal="false" title="Admiral Piett"/>
@@ -33,9 +23,7 @@
     <card blueprintId="9_113" horizontal="false" title="Lord Vader"/>
     <card blueprintId="9_109" horizontal="false" title="Emperor Palpatine"/>
     <card blueprintId="9_109" horizontal="false" title="Emperor Palpatine"/>
-    <card blueprintId="110_11" horizontal="false" title="Mara Jade's Lightsaber"/>
-    <card blueprintId="1_324" horizontal="false" title="Vader's Lightsaber"/>
-    <card blueprintId="5_120" horizontal="false" title="Imperial Decree"/>
+    <card blueprintId="5_120o" horizontal="false" title="Imperial Decree"/>
     <card blueprintId="9_129" horizontal="false" title="Mobilization Points"/>
     <card blueprintId="9_130" horizontal="false" title="Overseeing It Personally"/>
     <card blueprintId="1_228" horizontal="false" title="Reactor Terminal"/>
@@ -59,5 +47,19 @@
     <card blueprintId="7_284" horizontal="true" title="Forest"/>
     <card blueprintId="7_289" horizontal="true" title="Spaceport Docking Bay"/>
     <card blueprintId="7_290" horizontal="true" title="Spaceport Prefect's Office"/>
-    <card blueprintId="7_300" horizontal="false" title="Ralltiir Operations"/>
+    <card blueprintId="9_154" horizontal="false" title="Chimaera"/>
+    <card blueprintId="4_167" horizontal="false" title="Executor"/>
+    <card blueprintId="4_168" horizontal="false" title="Hound's Tooth"/>
+    <card blueprintId="109_10" horizontal="false" title="Dengar In Punishing One"/>
+    <card blueprintId="110_12o" horizontal="false" title="Zuckuss In Mist Hunter"/>
+    <card blueprintId="3_154" horizontal="false" title="Blizzard 1"/>
+    <card blueprintId="8_169" horizontal="false" title="Speeder Bike"/>
+    <card blueprintId="8_169" horizontal="false" title="Speeder Bike"/>
+    <card blueprintId="8_169" horizontal="false" title="Speeder Bike"/>
+    <card blueprintId="8_169" horizontal="false" title="Speeder Bike"/>
+    <card blueprintId="8_170" horizontal="false" title="Tempest 1"/>
+    <card blueprintId="8_172o" horizontal="false" title="Tempest Scout 1"/>
+    <card blueprintId="8_177" horizontal="false" title="Tempest Scout 6"/>
+    <card blueprintId="110_11" horizontal="false" title="Mara Jade's Lightsaber"/>
+    <card blueprintId="1_324" horizontal="false" title="Vader's Lightsaber"/>
 </deck>

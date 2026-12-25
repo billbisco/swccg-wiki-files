@@ -1,11 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="11_79" horizontal="false" title="Boonta Eve Podrace"/>
-    <card blueprintId="11_87" horizontal="false" title="Start Your Engines!"/>
-    <card blueprintId="11_94" horizontal="true" title="Tatooine: Podrace Arena"/>
-    <card blueprintId="11_97" horizontal="false" title="Sebulba's Podracer"/>
-    <card blueprintId="11_92" horizontal="true" title="Tatooine: Desert Landing Site"/>
-    <card blueprintId="11_71" horizontal="false" title="I Will Find Them Quickly, Master"/>
+    <!-- Snoova played: GEMP has no card with its text; 10_48 (Snoova) stands in -->
+    <!-- Jabba The Hutt played: GEMP has no card with its text; 6_109 (Jabba The Hutt) stands in -->
+    <!-- Trample (Decipher Errata 1998) played: GEMP has no card with its text; 3_138 (Trample) stands in -->
     <card blueprintId="108_6" horizontal="false" title="Darth Vader With Lightsaber"/>
     <card blueprintId="108_6" horizontal="false" title="Darth Vader With Lightsaber"/>
     <card blueprintId="11_54" horizontal="false" title="Darth Maul"/>
@@ -18,7 +15,7 @@
     <card blueprintId="108_5" horizontal="false" title="Boba Fett With Blaster Rifle"/>
     <card blueprintId="9_110" horizontal="false" title="Janus Greejatus"/>
     <card blueprintId="10_37" horizontal="false" title="Dr. Evazan &amp; Ponda Baba"/>
-    <card blueprintId="110_7" horizontal="false" title="Dengar With Blaster Carbine"/>
+    <card blueprintId="110_7o" horizontal="false" title="Dengar With Blaster Carbine"/>
     <card blueprintId="10_48" horizontal="false" title="Snoova"/>
     <card blueprintId="1_179" horizontal="false" title="Grand Moff Tarkin"/>
     <card blueprintId="6_109" horizontal="false" title="Jabba The Hutt"/>
@@ -34,21 +31,13 @@
     <card blueprintId="11_64" horizontal="false" title="Sith Probe Droid"/>
     <card blueprintId="11_64" horizontal="false" title="Sith Probe Droid"/>
     <card blueprintId="11_64" horizontal="false" title="Sith Probe Droid"/>
+    <card blueprintId="11_67" horizontal="false" title="Maul's Electrobinoculars"/>
+    <card blueprintId="11_71o" horizontal="false" title="I Will Find Them Quickly, Master"/>
     <card blueprintId="1_228" horizontal="false" title="Reactor Terminal"/>
     <card blueprintId="7_229" horizontal="false" title="First Strike"/>
-    <card blueprintId="3_156" horizontal="false" title="Blizzard Scout 1"/>
-    <card blueprintId="8_170" horizontal="false" title="Tempest 1"/>
-    <card blueprintId="1_291" horizontal="true" title="Tatooine: Docking Bay 94"/>
-    <card blueprintId="11_93" horizontal="true" title="Tatooine: Mos Espa"/>
-    <card blueprintId="1_290" horizontal="true" title="Tatooine: Cantina"/>
-    <card blueprintId="6_162" horizontal="true" title="Jabba's Palace: Audience Chamber"/>
-    <card blueprintId="11_99" horizontal="false" title="Maul's Lightsaber"/>
-    <card blueprintId="110_11" horizontal="false" title="Mara Jade's Lightsaber"/>
-    <card blueprintId="6_180" horizontal="false" title="Vibro-Ax"/>
-    <card blueprintId="11_67" horizontal="false" title="Maul's Electrobinoculars"/>
-    <card blueprintId="110_12" horizontal="false" title="Zuckuss In Mist Hunter"/>
-    <card blueprintId="4_166" horizontal="false" title="Avenger"/>
-    <card blueprintId="4_167" horizontal="false" title="Executor"/>
+    <card blueprintId="11_79" horizontal="false" title="Boonta Eve Podrace"/>
+    <card blueprintId="11_80" horizontal="false" title="If The Trace Was Correct"/>
+    <card blueprintId="11_87" horizontal="false" title="Start Your Engines!"/>
     <card blueprintId="8_154" horizontal="false" title="Wounded Warrior"/>
     <card blueprintId="5_163" horizontal="false" title="You Are Beaten"/>
     <card blueprintId="9_138" horizontal="false" title="Operational As Planned"/>
@@ -57,6 +46,20 @@
     <card blueprintId="10_47" horizontal="false" title="Sniper &amp; Dark Strike"/>
     <card blueprintId="11_85" horizontal="false" title="Podracer Collision"/>
     <card blueprintId="11_90" horizontal="false" title="Watto's Chance Cube"/>
-    <card blueprintId="5_142" horizontal="false" title="Force Field"/>
-    <card blueprintId="11_80" horizontal="false" title="If The Trace Was Correct"/>
+    <card blueprintId="5_142o" horizontal="false" title="Force Field"/>
+    <card blueprintId="11_94" horizontal="true" title="Tatooine: Podrace Arena"/>
+    <card blueprintId="11_92" horizontal="true" title="Tatooine: Desert Landing Site"/>
+    <card blueprintId="1_291" horizontal="true" title="Tatooine: Docking Bay 94"/>
+    <card blueprintId="11_93" horizontal="true" title="Tatooine: Mos Espa"/>
+    <card blueprintId="1_290" horizontal="true" title="Tatooine: Cantina"/>
+    <card blueprintId="6_162" horizontal="true" title="Jabba's Palace: Audience Chamber"/>
+    <card blueprintId="11_97" horizontal="false" title="Sebulba's Podracer"/>
+    <card blueprintId="110_12o" horizontal="false" title="Zuckuss In Mist Hunter"/>
+    <card blueprintId="4_166" horizontal="false" title="Avenger"/>
+    <card blueprintId="4_167" horizontal="false" title="Executor"/>
+    <card blueprintId="3_156" horizontal="false" title="Blizzard Scout 1"/>
+    <card blueprintId="8_170" horizontal="false" title="Tempest 1"/>
+    <card blueprintId="11_99" horizontal="false" title="Maul's Lightsaber"/>
+    <card blueprintId="110_11" horizontal="false" title="Mara Jade's Lightsaber"/>
+    <card blueprintId="6_180o" horizontal="false" title="Vibro-Ax"/>
 </deck>

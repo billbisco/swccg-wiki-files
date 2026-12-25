@@ -1,12 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="4_84" horizontal="false" title="Dagobah"/>
-    <card blueprintId="5_83" horizontal="true" title="Cloud City: Platform 327 (Docking Bay)"/>
-    <card blueprintId="4_89" horizontal="true" title="Dagobah: Yoda's Hut"/>
-    <card blueprintId="8_76" horizontal="true" title="Endor: Landing Platform (Docking Bay)"/>
-    <card blueprintId="9_57" horizontal="true" title="Home One: Docking Bay"/>
-    <card blueprintId="3_59" horizontal="true" title="Hoth: Echo Docking Bay"/>
-    <card blueprintId="112_3" horizontal="false" title="Lando With Vibro-Ax"/>
+    <!-- Run Luke, Run! played: GEMP has no card with its text; 101_3 (Run Luke, Run!) stands in -->
+    <!-- Sorry About The Mess (Decipher Errata 1998) played: GEMP has no card with its text; 2_57 (Sorry About The Mess) stands in -->
+    <card blueprintId="112_3o" horizontal="false" title="Lando With Vibro-Ax"/>
     <card blueprintId="7_32" horizontal="false" title="Melas"/>
     <card blueprintId="1_20" horizontal="false" title="Momaw Nadon"/>
     <card blueprintId="7_44" horizontal="false" title="Tawss Khaa"/>
@@ -26,8 +22,8 @@
     <card blueprintId="108_4" horizontal="false" title="Obi-Wan With Lightsaber"/>
     <card blueprintId="8_23" horizontal="false" title="Orrimaarko"/>
     <card blueprintId="8_34" horizontal="false" title="Aim High"/>
-    <card blueprintId="3_32" horizontal="false" title="Bacta Tank"/>
-    <card blueprintId="4_21" horizontal="false" title="Do, Or Do Not"/>
+    <card blueprintId="3_32o" horizontal="false" title="Bacta Tank"/>
+    <card blueprintId="4_21o" horizontal="false" title="Do, Or Do Not"/>
     <card blueprintId="8_40" horizontal="false" title="Insurrection"/>
     <card blueprintId="9_40" horizontal="false" title="Staging Areas"/>
     <card blueprintId="1_66" horizontal="false" title="Traffic Control"/>
@@ -48,13 +44,19 @@
     <card blueprintId="4_66" horizontal="false" title="Transmission Terminated"/>
     <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
     <card blueprintId="6_77" horizontal="false" title="The Signal"/>
-    <card blueprintId="6_66" horizontal="false" title="Fallen Portal"/>
-    <card blueprintId="6_66" horizontal="false" title="Fallen Portal"/>
-    <card blueprintId="1_98" horizontal="false" title="Narrow Escape"/>
-    <card blueprintId="1_98" horizontal="false" title="Narrow Escape"/>
+    <card blueprintId="6_66o" horizontal="false" title="Fallen Portal"/>
+    <card blueprintId="6_66o" horizontal="false" title="Fallen Portal"/>
+    <card blueprintId="1_98o" horizontal="false" title="Narrow Escape"/>
+    <card blueprintId="1_98o" horizontal="false" title="Narrow Escape"/>
     <card blueprintId="1_105" horizontal="false" title="Rebel Barrier"/>
     <card blueprintId="1_105" horizontal="false" title="Rebel Barrier"/>
     <card blueprintId="3_50" horizontal="false" title="Under Attack"/>
+    <card blueprintId="4_84o" horizontal="false" title="Dagobah"/>
+    <card blueprintId="5_83" horizontal="true" title="Cloud City: Platform 327 (Docking Bay)"/>
+    <card blueprintId="4_89" horizontal="true" title="Dagobah: Yoda's Hut"/>
+    <card blueprintId="8_76" horizontal="true" title="Endor: Landing Platform (Docking Bay)"/>
+    <card blueprintId="9_57" horizontal="true" title="Home One: Docking Bay"/>
+    <card blueprintId="3_59" horizontal="true" title="Hoth: Echo Docking Bay"/>
     <card blueprintId="8_88" horizontal="false" title="Ewok Catapult"/>
     <card blueprintId="8_88" horizontal="false" title="Ewok Catapult"/>
     <card blueprintId="8_88" horizontal="false" title="Ewok Catapult"/>

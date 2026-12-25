@@ -1,30 +1,28 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="1_290" horizontal="true" title="Tatooine: Cantina"/>
-    <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
+    <!-- Imperial Trooper Guard (Decipher Errata 1998) played: GEMP has no card with its text; 1_181 (Imperial Trooper Guard) stands in -->
+    <card blueprintId="1_181" horizontal="false" title="Imperial Trooper Guard"/>
+    <card blueprintId="1_181" horizontal="false" title="Imperial Trooper Guard"/>
+    <card blueprintId="1_181" horizontal="false" title="Imperial Trooper Guard"/>
+    <card blueprintId="1_181" horizontal="false" title="Imperial Trooper Guard"/>
+    <card blueprintId="1_181" horizontal="false" title="Imperial Trooper Guard"/>
+    <card blueprintId="1_181" horizontal="false" title="Imperial Trooper Guard"/>
+    <card blueprintId="1_181" horizontal="false" title="Imperial Trooper Guard"/>
+    <card blueprintId="1_181" horizontal="false" title="Imperial Trooper Guard"/>
+    <card blueprintId="1_181" horizontal="false" title="Imperial Trooper Guard"/>
+    <card blueprintId="1_181" horizontal="false" title="Imperial Trooper Guard"/>
+    <card blueprintId="1_181" horizontal="false" title="Imperial Trooper Guard"/>
+    <card blueprintId="1_181" horizontal="false" title="Imperial Trooper Guard"/>
+    <card blueprintId="1_181" horizontal="false" title="Imperial Trooper Guard"/>
+    <card blueprintId="1_181" horizontal="false" title="Imperial Trooper Guard"/>
+    <card blueprintId="1_181" horizontal="false" title="Imperial Trooper Guard"/>
+    <card blueprintId="1_181" horizontal="false" title="Imperial Trooper Guard"/>
+    <card blueprintId="1_181" horizontal="false" title="Imperial Trooper Guard"/>
+    <card blueprintId="1_181" horizontal="false" title="Imperial Trooper Guard"/>
+    <card blueprintId="1_181" horizontal="false" title="Imperial Trooper Guard"/>
+    <card blueprintId="1_181" horizontal="false" title="Imperial Trooper Guard"/>
     <card blueprintId="1_227" horizontal="false" title="Presence Of The Force"/>
-    <card blueprintId="8_159" horizontal="true" title="Endor: Back Door"/>
-    <card blueprintId="7_279" horizontal="false" title="Dagobah"/>
-    <card blueprintId="1_181" horizontal="false" title="Imperial Trooper Guard"/>
-    <card blueprintId="1_181" horizontal="false" title="Imperial Trooper Guard"/>
-    <card blueprintId="1_181" horizontal="false" title="Imperial Trooper Guard"/>
-    <card blueprintId="1_181" horizontal="false" title="Imperial Trooper Guard"/>
-    <card blueprintId="1_181" horizontal="false" title="Imperial Trooper Guard"/>
-    <card blueprintId="1_181" horizontal="false" title="Imperial Trooper Guard"/>
-    <card blueprintId="1_181" horizontal="false" title="Imperial Trooper Guard"/>
-    <card blueprintId="1_181" horizontal="false" title="Imperial Trooper Guard"/>
-    <card blueprintId="1_181" horizontal="false" title="Imperial Trooper Guard"/>
-    <card blueprintId="1_181" horizontal="false" title="Imperial Trooper Guard"/>
-    <card blueprintId="1_181" horizontal="false" title="Imperial Trooper Guard"/>
-    <card blueprintId="1_181" horizontal="false" title="Imperial Trooper Guard"/>
-    <card blueprintId="1_181" horizontal="false" title="Imperial Trooper Guard"/>
-    <card blueprintId="1_181" horizontal="false" title="Imperial Trooper Guard"/>
-    <card blueprintId="1_181" horizontal="false" title="Imperial Trooper Guard"/>
-    <card blueprintId="1_181" horizontal="false" title="Imperial Trooper Guard"/>
-    <card blueprintId="1_181" horizontal="false" title="Imperial Trooper Guard"/>
-    <card blueprintId="1_181" horizontal="false" title="Imperial Trooper Guard"/>
-    <card blueprintId="1_181" horizontal="false" title="Imperial Trooper Guard"/>
-    <card blueprintId="1_181" horizontal="false" title="Imperial Trooper Guard"/>
+    <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
     <card blueprintId="5_159" horizontal="false" title="Trooper Assault"/>
     <card blueprintId="5_159" horizontal="false" title="Trooper Assault"/>
     <card blueprintId="5_159" horizontal="false" title="Trooper Assault"/>
@@ -57,8 +55,11 @@
     <card blueprintId="7_264" horizontal="false" title="Tauntaun Skull"/>
     <card blueprintId="7_264" horizontal="false" title="Tauntaun Skull"/>
     <card blueprintId="7_264" horizontal="false" title="Tauntaun Skull"/>
-    <card blueprintId="2_140" horizontal="false" title="Stunning Leader"/>
-    <card blueprintId="2_140" horizontal="false" title="Stunning Leader"/>
+    <card blueprintId="2_140d" horizontal="false" title="Stunning Leader"/>
+    <card blueprintId="2_140d" horizontal="false" title="Stunning Leader"/>
     <card blueprintId="10_34" horizontal="false" title="Control &amp; Set For Stun"/>
     <card blueprintId="6_151" horizontal="false" title="Abyssin Ornament"/>
+    <card blueprintId="1_290" horizontal="true" title="Tatooine: Cantina"/>
+    <card blueprintId="8_159" horizontal="true" title="Endor: Back Door"/>
+    <card blueprintId="7_279o" horizontal="false" title="Dagobah"/>
 </deck>

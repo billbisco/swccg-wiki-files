@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Run Luke, Run! played: GEMP has no card with its text; 101_3 (Run Luke, Run!) stands in -->
     <card blueprintId="13_9" horizontal="false" title="Chewie, Enraged"/>
     <card blueprintId="108_1" horizontal="false" title="Han With Heavy Blaster Pistol"/>
     <card blueprintId="108_1" horizontal="false" title="Han With Heavy Blaster Pistol"/>
@@ -12,16 +13,6 @@
     <card blueprintId="108_4" horizontal="false" title="Obi-Wan With Lightsaber"/>
     <card blueprintId="10_18" horizontal="false" title="Owen Lars &amp; Beru Lars"/>
     <card blueprintId="10_18" horizontal="false" title="Owen Lars &amp; Beru Lars"/>
-    <card blueprintId="8_82" horizontal="false" title="Ewok Glider"/>
-    <card blueprintId="8_82" horizontal="false" title="Ewok Glider"/>
-    <card blueprintId="8_82" horizontal="false" title="Ewok Glider"/>
-    <card blueprintId="8_82" horizontal="false" title="Ewok Glider"/>
-    <card blueprintId="8_82" horizontal="false" title="Ewok Glider"/>
-    <card blueprintId="8_82" horizontal="false" title="Ewok Glider"/>
-    <card blueprintId="8_82" horizontal="false" title="Ewok Glider"/>
-    <card blueprintId="8_82" horizontal="false" title="Ewok Glider"/>
-    <card blueprintId="1_132" horizontal="true" title="Tatooine: Lars' Moisture Farm"/>
-    <card blueprintId="1_133" horizontal="true" title="Tatooine: Mos Eisley"/>
     <card blueprintId="8_44" horizontal="false" title="Careful Planning"/>
     <card blueprintId="1_76" horizontal="false" title="Don't Get Cocky"/>
     <card blueprintId="1_82" horizontal="false" title="Gift Of The Mentor"/>
@@ -40,16 +31,16 @@
     <card blueprintId="8_59" horizontal="false" title="Sound The Attack"/>
     <card blueprintId="8_59" horizontal="false" title="Sound The Attack"/>
     <card blueprintId="8_59" horizontal="false" title="Sound The Attack"/>
-    <card blueprintId="1_112" horizontal="false" title="Spaceport Speeders"/>
-    <card blueprintId="1_112" horizontal="false" title="Spaceport Speeders"/>
-    <card blueprintId="1_112" horizontal="false" title="Spaceport Speeders"/>
-    <card blueprintId="1_112" horizontal="false" title="Spaceport Speeders"/>
-    <card blueprintId="1_112" horizontal="false" title="Spaceport Speeders"/>
-    <card blueprintId="1_112" horizontal="false" title="Spaceport Speeders"/>
-    <card blueprintId="1_112" horizontal="false" title="Spaceport Speeders"/>
-    <card blueprintId="1_112" horizontal="false" title="Spaceport Speeders"/>
-    <card blueprintId="1_112" horizontal="false" title="Spaceport Speeders"/>
-    <card blueprintId="1_112" horizontal="false" title="Spaceport Speeders"/>
+    <card blueprintId="1_112o" horizontal="false" title="Spaceport Speeders"/>
+    <card blueprintId="1_112o" horizontal="false" title="Spaceport Speeders"/>
+    <card blueprintId="1_112o" horizontal="false" title="Spaceport Speeders"/>
+    <card blueprintId="1_112o" horizontal="false" title="Spaceport Speeders"/>
+    <card blueprintId="1_112o" horizontal="false" title="Spaceport Speeders"/>
+    <card blueprintId="1_112o" horizontal="false" title="Spaceport Speeders"/>
+    <card blueprintId="1_112o" horizontal="false" title="Spaceport Speeders"/>
+    <card blueprintId="1_112o" horizontal="false" title="Spaceport Speeders"/>
+    <card blueprintId="1_112o" horizontal="false" title="Spaceport Speeders"/>
+    <card blueprintId="1_112o" horizontal="false" title="Spaceport Speeders"/>
     <card blueprintId="10_25" horizontal="false" title="The Bith Shuffle &amp; Desperate Reach"/>
     <card blueprintId="10_25" horizontal="false" title="The Bith Shuffle &amp; Desperate Reach"/>
     <card blueprintId="10_25" horizontal="false" title="The Bith Shuffle &amp; Desperate Reach"/>
@@ -60,4 +51,14 @@
     <card blueprintId="4_67" horizontal="false" title="Tunnel Vision"/>
     <card blueprintId="4_67" horizontal="false" title="Tunnel Vision"/>
     <card blueprintId="4_67" horizontal="false" title="Tunnel Vision"/>
+    <card blueprintId="1_132" horizontal="true" title="Tatooine: Lars' Moisture Farm"/>
+    <card blueprintId="1_133" horizontal="true" title="Tatooine: Mos Eisley"/>
+    <card blueprintId="8_82" horizontal="false" title="Ewok Glider"/>
+    <card blueprintId="8_82" horizontal="false" title="Ewok Glider"/>
+    <card blueprintId="8_82" horizontal="false" title="Ewok Glider"/>
+    <card blueprintId="8_82" horizontal="false" title="Ewok Glider"/>
+    <card blueprintId="8_82" horizontal="false" title="Ewok Glider"/>
+    <card blueprintId="8_82" horizontal="false" title="Ewok Glider"/>
+    <card blueprintId="8_82" horizontal="false" title="Ewok Glider"/>
+    <card blueprintId="8_82" horizontal="false" title="Ewok Glider"/>
 </deck>

@@ -1,17 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
     <card blueprintId="110_4" horizontal="false" title="You Can Either Profit By This..."/>
-    <card blueprintId="7_131" horizontal="true" title="Tatooine: Jabba's Palace"/>
-    <card blueprintId="6_81" horizontal="true" title="Jabba's Palace: Audience Chamber"/>
     <card blueprintId="108_1" horizontal="false" title="Han With Heavy Blaster Pistol"/>
-    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
-    <card blueprintId="9_47" horizontal="false" title="Your Insight Serves You Well"/>
-    <card blueprintId="7_74" horizontal="false" title="Scrambled Transmission"/>
-    <card blueprintId="13_5" horizontal="false" title="An Unusual Amount Of Fear"/>
-    <card blueprintId="1_129" horizontal="true" title="Tatooine: Docking Bay 94"/>
-    <card blueprintId="12_86" horizontal="true" title="Tatooine: Mos Espa Docking Bay"/>
-    <card blueprintId="7_126" horizontal="true" title="Spaceport Docking Bay"/>
-    <card blueprintId="12_76" horizontal="true" title="Coruscant: Jedi Council Chamber"/>
     <card blueprintId="13_9" horizontal="false" title="Chewie, Enraged"/>
     <card blueprintId="13_9" horizontal="false" title="Chewie, Enraged"/>
     <card blueprintId="13_9" horizontal="false" title="Chewie, Enraged"/>
@@ -23,7 +13,7 @@
     <card blueprintId="14_27" horizontal="false" title="Qui-Gon Jinn With Lightsaber"/>
     <card blueprintId="108_4" horizontal="false" title="Obi-Wan With Lightsaber"/>
     <card blueprintId="108_4" horizontal="false" title="Obi-Wan With Lightsaber"/>
-    <card blueprintId="13_29" horizontal="false" title="Leia, Rebel Princess"/>
+    <card blueprintId="13_29o" horizontal="false" title="Leia, Rebel Princess"/>
     <card blueprintId="10_5" horizontal="false" title="Corran Horn"/>
     <card blueprintId="11_13" horizontal="false" title="Threepio With His Parts Showing"/>
     <card blueprintId="11_13" horizontal="false" title="Threepio With His Parts Showing"/>
@@ -33,6 +23,13 @@
     <card blueprintId="7_50" horizontal="false" title="Wookiee"/>
     <card blueprintId="10_11" horizontal="false" title="Mercenary Armor"/>
     <card blueprintId="10_11" horizontal="false" title="Mercenary Armor"/>
+    <card blueprintId="9_47" horizontal="false" title="Your Insight Serves You Well"/>
+    <card blueprintId="7_74" horizontal="false" title="Scrambled Transmission"/>
+    <card blueprintId="13_5" horizontal="false" title="An Unusual Amount Of Fear"/>
+    <card blueprintId="9_33" horizontal="false" title="Honor Of The Jedi"/>
+    <card blueprintId="1_54o" horizontal="false" title="Lightsaber Proficiency"/>
+    <card blueprintId="8_38" horizontal="false" title="I Hope She's All Right"/>
+    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
     <card blueprintId="12_62" horizontal="false" title="Mindful Of The Future"/>
     <card blueprintId="12_62" horizontal="false" title="Mindful Of The Future"/>
     <card blueprintId="6_70" horizontal="false" title="Life Debt"/>
@@ -56,7 +53,10 @@
     <card blueprintId="1_109" horizontal="false" title="Sense"/>
     <card blueprintId="1_109" horizontal="false" title="Sense"/>
     <card blueprintId="1_71" horizontal="false" title="Alter"/>
-    <card blueprintId="9_33" horizontal="false" title="Honor Of The Jedi"/>
-    <card blueprintId="1_54" horizontal="false" title="Lightsaber Proficiency"/>
-    <card blueprintId="8_38" horizontal="false" title="I Hope She's All Right"/>
+    <card blueprintId="7_131" horizontal="true" title="Tatooine: Jabba's Palace"/>
+    <card blueprintId="6_81" horizontal="true" title="Jabba's Palace: Audience Chamber"/>
+    <card blueprintId="1_129" horizontal="true" title="Tatooine: Docking Bay 94"/>
+    <card blueprintId="12_86" horizontal="true" title="Tatooine: Mos Espa Docking Bay"/>
+    <card blueprintId="7_126" horizontal="true" title="Spaceport Docking Bay"/>
+    <card blueprintId="12_76" horizontal="true" title="Coruscant: Jedi Council Chamber"/>
 </deck>

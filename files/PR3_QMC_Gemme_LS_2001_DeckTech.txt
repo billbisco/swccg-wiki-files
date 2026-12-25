@@ -1,20 +1,15 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="13_5" horizontal="false" title="An Unusual Amount Of Fear"/>
+    <!-- Run Luke, Run! played: GEMP has no card with its text; 101_3 (Run Luke, Run!) stands in -->
+    <!-- Sorry About The Mess (Decipher Errata 1998) played: GEMP has no card with its text; 2_57 (Sorry About The Mess) stands in -->
+    <!-- Millennium Falcon played: GEMP has no card with its text; 1_143 (Millennium Falcon) stands in -->
+    <!-- Your Insight Serves You Well (Defensive Shield) played: GEMP has no card with its text; 13_49 (Your Insight Serves You Well) stands in -->
     <card blueprintId="109_4" horizontal="false" title="Quiet Mining Colony"/>
-    <card blueprintId="5_76" horizontal="false" title="Bespin"/>
-    <card blueprintId="5_80" horizontal="true" title="Cloud City: Guest Quarters"/>
-    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
-    <card blueprintId="9_39" horizontal="false" title="Squadron Assignments"/>
-    <card blueprintId="11_20" horizontal="false" title="Keeping The Empire Out Forever"/>
-    <card blueprintId="7_115" horizontal="true" title="Cloud City: West Gallery"/>
-    <card blueprintId="5_81" horizontal="true" title="Cloud City: Incinerator"/>
-    <card blueprintId="5_78" horizontal="true" title="Cloud City: Carbonite Chamber"/>
-    <card blueprintId="5_77" horizontal="false" title="Bespin: Cloud City"/>
+    <card blueprintId="9_4" horizontal="false" title="I'll Take The Leader"/>
     <card blueprintId="108_3" horizontal="false" title="Luke With Lightsaber"/>
     <card blueprintId="108_3" horizontal="false" title="Luke With Lightsaber"/>
     <card blueprintId="108_2" horizontal="false" title="Leia With Blaster Rifle"/>
-    <card blueprintId="13_29" horizontal="false" title="Leia, Rebel Princess"/>
+    <card blueprintId="13_29o" horizontal="false" title="Leia, Rebel Princess"/>
     <card blueprintId="5_1" horizontal="false" title="Captain Han Solo"/>
     <card blueprintId="13_27" horizontal="false" title="Lando Calrissian, Scoundrel"/>
     <card blueprintId="13_27" horizontal="false" title="Lando Calrissian, Scoundrel"/>
@@ -28,11 +23,14 @@
     <card blueprintId="9_31" horizontal="false" title="Wedge Antilles, Red Squadron Leader"/>
     <card blueprintId="7_16" horizontal="false" title="Elyhek Rue"/>
     <card blueprintId="9_29" horizontal="false" title="Ten Numb"/>
-    <card blueprintId="10_17" horizontal="false" title="Outrider"/>
-    <card blueprintId="1_143" horizontal="false" title="Millennium Falcon"/>
-    <card blueprintId="9_81" horizontal="false" title="Red Squadron 1"/>
-    <card blueprintId="7_146" horizontal="false" title="Red 7"/>
-    <card blueprintId="9_63" horizontal="false" title="Blue Squadron 5"/>
+    <card blueprintId="13_5" horizontal="false" title="An Unusual Amount Of Fear"/>
+    <card blueprintId="9_39" horizontal="false" title="Squadron Assignments"/>
+    <card blueprintId="11_20" horizontal="false" title="Keeping The Empire Out Forever"/>
+    <card blueprintId="11_17" horizontal="false" title="Don't Do That Again"/>
+    <card blueprintId="9_38" horizontal="false" title="Menace Fades"/>
+    <card blueprintId="7_55" horizontal="false" title="Cloud City Celebration"/>
+    <card blueprintId="7_68o" horizontal="false" title="Legendary Starfighter"/>
+    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
     <card blueprintId="5_62" horizontal="false" title="Path Of Least Resistance"/>
     <card blueprintId="5_62" horizontal="false" title="Path Of Least Resistance"/>
     <card blueprintId="5_62" horizontal="false" title="Path Of Least Resistance"/>
@@ -52,13 +50,29 @@
     <card blueprintId="12_66" horizontal="false" title="Rebel Artillery"/>
     <card blueprintId="1_105" horizontal="false" title="Rebel Barrier"/>
     <card blueprintId="1_105" horizontal="false" title="Rebel Barrier"/>
-    <card blueprintId="11_17" horizontal="false" title="Don't Do That Again"/>
-    <card blueprintId="9_38" horizontal="false" title="Menace Fades"/>
-    <card blueprintId="7_55" horizontal="false" title="Cloud City Celebration"/>
-    <card blueprintId="7_68" horizontal="false" title="Legendary Starfighter"/>
-    <card blueprintId="7_159" horizontal="false" title="Intruder Missile"/>
-    <card blueprintId="7_159" horizontal="false" title="Intruder Missile"/>
+    <card blueprintId="5_76" horizontal="false" title="Bespin"/>
+    <card blueprintId="5_80" horizontal="true" title="Cloud City: Guest Quarters"/>
+    <card blueprintId="7_115" horizontal="true" title="Cloud City: West Gallery"/>
+    <card blueprintId="5_81" horizontal="true" title="Cloud City: Incinerator"/>
+    <card blueprintId="5_78" horizontal="true" title="Cloud City: Carbonite Chamber"/>
+    <card blueprintId="5_77" horizontal="false" title="Bespin: Cloud City"/>
+    <card blueprintId="10_17" horizontal="false" title="Outrider"/>
+    <card blueprintId="1_143" horizontal="false" title="Millennium Falcon"/>
+    <card blueprintId="9_81" horizontal="false" title="Red Squadron 1"/>
+    <card blueprintId="7_146" horizontal="false" title="Red 7"/>
+    <card blueprintId="9_63" horizontal="false" title="Blue Squadron 5"/>
+    <card blueprintId="7_159o" horizontal="false" title="Intruder Missile"/>
+    <card blueprintId="7_159o" horizontal="false" title="Intruder Missile"/>
     <card blueprintId="7_162" horizontal="false" title="X-wing Laser Cannon"/>
     <card blueprintId="7_162" horizontal="false" title="X-wing Laser Cannon"/>
-    <card blueprintId="9_4" horizontal="false" title="I'll Take The Leader"/>
+    <cardOutsideDeck blueprintId="13_8" horizontal="false" title="Battle Plan"/>
+    <cardOutsideDeck blueprintId="13_4" horizontal="false" title="Aim High"/>
+    <cardOutsideDeck blueprintId="13_44" horizontal="false" title="Ultimatum"/>
+    <cardOutsideDeck blueprintId="13_3o" horizontal="false" title="A Tragedy Has Occurred"/>
+    <cardOutsideDeck blueprintId="13_22" horizontal="false" title="He Can Go About His Business"/>
+    <cardOutsideDeck blueprintId="13_1" horizontal="false" title="A Close Race"/>
+    <cardOutsideDeck blueprintId="13_49" horizontal="false" title="Your Insight Serves You Well"/>
+    <cardOutsideDeck blueprintId="13_38" horizontal="false" title="Planetary Defenses"/>
+    <cardOutsideDeck blueprintId="13_15" horizontal="false" title="Do, Or Do Not"/>
+    <cardOutsideDeck blueprintId="13_37" horizontal="false" title="Ounee Ta"/>
 </deck>

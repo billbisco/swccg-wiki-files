@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- I Had No Choice played: GEMP has no card with its text; 5_119 (I Had No Choice) stands in -->
     <card blueprintId="112_15" horizontal="false" title="My Kind Of Scum"/>
     <card blueprintId="6_105" horizontal="false" title="Gamorrean Guard"/>
     <card blueprintId="6_105" horizontal="false" title="Gamorrean Guard"/>
@@ -29,14 +30,6 @@
     <card blueprintId="6_104" horizontal="false" title="Gailid"/>
     <card blueprintId="6_104" horizontal="false" title="Gailid"/>
     <card blueprintId="112_13" horizontal="false" title="Mercenary Pilot"/>
-    <card blueprintId="6_172" horizontal="false" title="Jabba's Sail Barge"/>
-    <card blueprintId="110_12" horizontal="false" title="Zuckuss In Mist Hunter"/>
-    <card blueprintId="7_301" horizontal="false" title="Bossk In Hound's Tooth"/>
-    <card blueprintId="109_8" horizontal="false" title="Boba Fett In Slave I"/>
-    <card blueprintId="109_10" horizontal="false" title="Dengar In Punishing One"/>
-    <card blueprintId="6_177" horizontal="false" title="Gamorrean Ax"/>
-    <card blueprintId="6_177" horizontal="false" title="Gamorrean Ax"/>
-    <card blueprintId="6_177" horizontal="false" title="Gamorrean Ax"/>
     <card blueprintId="112_11" horizontal="false" title="Hutt Influence"/>
     <card blueprintId="112_17" horizontal="false" title="Power Of The Hutt"/>
     <card blueprintId="6_149" horizontal="false" title="Scum And Villainy"/>
@@ -53,12 +46,20 @@
     <card blueprintId="10_28" horizontal="false" title="Abyssin Ornament &amp; Wounded Wookiee"/>
     <card blueprintId="10_34" horizontal="false" title="Control &amp; Set For Stun"/>
     <card blueprintId="1_249" horizontal="false" title="Imperial Barrier"/>
-    <card blueprintId="5_149" horizontal="false" title="Projective Telepathy"/>
-    <card blueprintId="2_132" horizontal="false" title="Ghhhk"/>
+    <card blueprintId="5_149o" horizontal="false" title="Projective Telepathy"/>
+    <card blueprintId="2_132o" horizontal="false" title="Ghhhk"/>
     <card blueprintId="1_243" horizontal="false" title="Elis Helrot"/>
     <card blueprintId="6_171" horizontal="true" title="Tatooine: Jabba's Palace"/>
     <card blueprintId="6_162" horizontal="true" title="Jabba's Palace: Audience Chamber"/>
     <card blueprintId="6_167" horizontal="true" title="Jabba's Sail Barge: Passenger Deck"/>
     <card blueprintId="112_12" horizontal="true" title="Jabba's Palace: Lower Passages"/>
     <card blueprintId="112_20" horizontal="true" title="Tatooine: Desert Heart"/>
+    <card blueprintId="110_12o" horizontal="false" title="Zuckuss In Mist Hunter"/>
+    <card blueprintId="7_301" horizontal="false" title="Bossk In Hound's Tooth"/>
+    <card blueprintId="109_8" horizontal="false" title="Boba Fett In Slave I"/>
+    <card blueprintId="109_10" horizontal="false" title="Dengar In Punishing One"/>
+    <card blueprintId="6_172" horizontal="false" title="Jabba's Sail Barge"/>
+    <card blueprintId="6_177" horizontal="false" title="Gamorrean Ax"/>
+    <card blueprintId="6_177" horizontal="false" title="Gamorrean Ax"/>
+    <card blueprintId="6_177" horizontal="false" title="Gamorrean Ax"/>
 </deck>

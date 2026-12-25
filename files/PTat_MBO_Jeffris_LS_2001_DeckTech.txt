@@ -1,22 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Death Star: Trench played: GEMP has no card with its text; 2_62 (Death Star: Trench) stands in -->
     <card blueprintId="111_4" horizontal="false" title="Massassi Base Operations"/>
-    <card blueprintId="1_135" horizontal="false" title="Yavin 4"/>
-    <card blueprintId="1_136" horizontal="true" title="Yavin 4: Docking Bay"/>
-    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
-    <card blueprintId="9_41" horizontal="false" title="Strike Planning"/>
-    <card blueprintId="9_39" horizontal="false" title="Squadron Assignments"/>
-    <card blueprintId="11_18" horizontal="false" title="Great Shot, Kid!"/>
-    <card blueprintId="6_83" horizontal="false" title="Kiffex"/>
-    <card blueprintId="2_64" horizontal="false" title="Kashyyyk"/>
-    <card blueprintId="7_110" horizontal="false" title="Bothawui"/>
-    <card blueprintId="7_117" horizontal="false" title="Death Star"/>
-    <card blueprintId="2_62" horizontal="true" title="Death Star: Trench"/>
-    <card blueprintId="2_67" horizontal="true" title="Yavin 4: Briefing Room"/>
-    <card blueprintId="1_139" horizontal="true" title="Yavin 4: Massassi War Room"/>
-    <card blueprintId="1_137" horizontal="true" title="Yavin 4: Jungle"/>
-    <card blueprintId="2_68" horizontal="true" title="Yavin 4: Massassi Ruins"/>
-    <card blueprintId="7_134" horizontal="true" title="Yavin 4: Massassi Headquarters"/>
+    <card blueprintId="9_4" horizontal="false" title="I'll Take The Leader"/>
+    <card blueprintId="9_4" horizontal="false" title="I'll Take The Leader"/>
     <card blueprintId="9_8" horizontal="false" title="Colonel Cracken"/>
     <card blueprintId="8_7" horizontal="false" title="Corporal Kensaric"/>
     <card blueprintId="9_21" horizontal="false" title="Lieutenant Blount"/>
@@ -35,6 +22,30 @@
     <card blueprintId="2_21" horizontal="false" title="Tiree"/>
     <card blueprintId="7_48" horizontal="false" title="TK-422"/>
     <card blueprintId="110_1" horizontal="false" title="Boushh"/>
+    <card blueprintId="9_41" horizontal="false" title="Strike Planning"/>
+    <card blueprintId="9_39" horizontal="false" title="Squadron Assignments"/>
+    <card blueprintId="11_18o" horizontal="false" title="Great Shot, Kid!"/>
+    <card blueprintId="1_49" horizontal="false" title="Ellorrs Madak"/>
+    <card blueprintId="2_42o" horizontal="false" title="Attack Run"/>
+    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
+    <card blueprintId="10_4" horizontal="false" title="Control &amp; Tunnel Vision"/>
+    <card blueprintId="10_4" horizontal="false" title="Control &amp; Tunnel Vision"/>
+    <card blueprintId="4_67" horizontal="false" title="Tunnel Vision"/>
+    <card blueprintId="4_67" horizontal="false" title="Tunnel Vision"/>
+    <card blueprintId="4_67" horizontal="false" title="Tunnel Vision"/>
+    <card blueprintId="4_67" horizontal="false" title="Tunnel Vision"/>
+    <card blueprintId="1_135" horizontal="false" title="Yavin 4"/>
+    <card blueprintId="1_136" horizontal="true" title="Yavin 4: Docking Bay"/>
+    <card blueprintId="6_83" horizontal="false" title="Kiffex"/>
+    <card blueprintId="2_64" horizontal="false" title="Kashyyyk"/>
+    <card blueprintId="7_110o" horizontal="false" title="Bothawui"/>
+    <card blueprintId="7_117" horizontal="false" title="Death Star"/>
+    <card blueprintId="2_62" horizontal="true" title="Death Star: Trench"/>
+    <card blueprintId="2_67" horizontal="true" title="Yavin 4: Briefing Room"/>
+    <card blueprintId="1_139" horizontal="true" title="Yavin 4: Massassi War Room"/>
+    <card blueprintId="1_137" horizontal="true" title="Yavin 4: Jungle"/>
+    <card blueprintId="2_68" horizontal="true" title="Yavin 4: Massassi Ruins"/>
+    <card blueprintId="7_134" horizontal="true" title="Yavin 4: Massassi Headquarters"/>
     <card blueprintId="2_73" horizontal="false" title="Tantive IV"/>
     <card blueprintId="7_149" horizontal="false" title="Spiral"/>
     <card blueprintId="9_74" horizontal="false" title="Home One"/>
@@ -48,15 +59,5 @@
     <card blueprintId="9_68" horizontal="false" title="Gold Squadron 1"/>
     <card blueprintId="2_69" horizontal="false" title="Gold 2"/>
     <card blueprintId="9_85" horizontal="false" title="Tala 2"/>
-    <card blueprintId="10_4" horizontal="false" title="Control &amp; Tunnel Vision"/>
-    <card blueprintId="10_4" horizontal="false" title="Control &amp; Tunnel Vision"/>
-    <card blueprintId="4_67" horizontal="false" title="Tunnel Vision"/>
-    <card blueprintId="4_67" horizontal="false" title="Tunnel Vision"/>
-    <card blueprintId="4_67" horizontal="false" title="Tunnel Vision"/>
-    <card blueprintId="4_67" horizontal="false" title="Tunnel Vision"/>
-    <card blueprintId="1_49" horizontal="false" title="Ellorrs Madak"/>
-    <card blueprintId="2_42" horizontal="false" title="Attack Run"/>
     <card blueprintId="9_88" horizontal="false" title="Enhanced Proton Torpedoes"/>
-    <card blueprintId="9_4" horizontal="false" title="I'll Take The Leader"/>
-    <card blueprintId="9_4" horizontal="false" title="I'll Take The Leader"/>
 </deck>

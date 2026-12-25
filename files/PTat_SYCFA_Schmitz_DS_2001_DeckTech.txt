@@ -1,11 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="11_68" horizontal="false" title="A Million Voices Crying Out"/>
-    <card blueprintId="2_143" horizontal="false" title="Death Star"/>
-    <card blueprintId="1_285" horizontal="true" title="Death Star: Docking Bay 327"/>
-    <card blueprintId="9_129" horizontal="false" title="Mobilization Points"/>
-    <card blueprintId="7_234" horizontal="false" title="Oppressive Enforcement"/>
-    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
+    <!-- Death Star played: GEMP has no card with its text; 2_143 (Death Star) stands in -->
+    <!-- Thunderflare played: GEMP has no card with its text; 9_174 (Thunderflare) stands in -->
     <card blueprintId="111_6" horizontal="false" title="Set Your Course For Alderaan"/>
     <card blueprintId="9_96" horizontal="false" title="We're In Attack Position Now"/>
     <card blueprintId="9_96" horizontal="false" title="We're In Attack Position Now"/>
@@ -23,15 +19,19 @@
     <card blueprintId="10_40" horizontal="false" title="Grand Admiral Thrawn"/>
     <card blueprintId="10_41" horizontal="false" title="Guri"/>
     <card blueprintId="2_98" horizontal="false" title="Officer Evax"/>
-    <card blueprintId="2_107" horizontal="false" title="U-3PO (Yoo-Threepio)"/>
-    <card blueprintId="5_120" horizontal="false" title="Imperial Decree"/>
+    <card blueprintId="2_107o" horizontal="false" title="U-3PO (Yoo-Threepio)"/>
+    <card blueprintId="11_68" horizontal="false" title="A Million Voices Crying Out"/>
+    <card blueprintId="9_129" horizontal="false" title="Mobilization Points"/>
+    <card blueprintId="7_234" horizontal="false" title="Oppressive Enforcement"/>
+    <card blueprintId="5_120o" horizontal="false" title="Imperial Decree"/>
     <card blueprintId="7_232" horizontal="false" title="Kuat Drive Yards"/>
     <card blueprintId="1_222" horizontal="false" title="Lateral Damage"/>
     <card blueprintId="1_222" horizontal="false" title="Lateral Damage"/>
     <card blueprintId="9_132" horizontal="false" title="Something Special Planned For Them"/>
-    <card blueprintId="2_128" horizontal="false" title="There'll Be Hell To Pay"/>
+    <card blueprintId="2_128o" horizontal="false" title="There'll Be Hell To Pay"/>
     <card blueprintId="9_133" horizontal="false" title="You Cannot Hide Forever"/>
     <card blueprintId="2_130" horizontal="false" title="Commence Primary Ignition"/>
+    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
     <card blueprintId="9_137" horizontal="false" title="Imperial Command"/>
     <card blueprintId="9_137" horizontal="false" title="Imperial Command"/>
     <card blueprintId="9_137" horizontal="false" title="Imperial Command"/>
@@ -44,6 +44,8 @@
     <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
     <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
     <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
+    <card blueprintId="2_143" horizontal="false" title="Death Star"/>
+    <card blueprintId="1_285" horizontal="true" title="Death Star: Docking Bay 327"/>
     <card blueprintId="2_144" horizontal="true" title="Death Star: Conference Room"/>
     <card blueprintId="1_287" horizontal="true" title="Death Star: War Room"/>
     <card blueprintId="3_143" horizontal="false" title="Hoth"/>
@@ -58,6 +60,6 @@
     <card blueprintId="9_157" horizontal="false" title="Flagship Executor"/>
     <card blueprintId="9_174" horizontal="false" title="Thunderflare"/>
     <card blueprintId="7_310" horizontal="false" title="Vengeance"/>
-    <card blueprintId="110_12" horizontal="false" title="Zuckuss In Mist Hunter"/>
+    <card blueprintId="110_12o" horizontal="false" title="Zuckuss In Mist Hunter"/>
     <card blueprintId="2_161" horizontal="false" title="Superlaser"/>
 </deck>

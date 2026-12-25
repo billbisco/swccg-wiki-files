@@ -1,14 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="112_20" horizontal="true" title="Tatooine: Desert Heart"/>
-    <card blueprintId="6_171" horizontal="true" title="Tatooine: Jabba's Palace"/>
-    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
-    <card blueprintId="112_17" horizontal="false" title="Power Of The Hutt"/>
-    <card blueprintId="10_52" horizontal="false" title="There Is No Try &amp; Oppressive Enforcement"/>
-    <card blueprintId="7_233" horizontal="false" title="No Bargain"/>
-    <card blueprintId="6_162" horizontal="true" title="Jabba's Palace: Audience Chamber"/>
-    <card blueprintId="112_12" horizontal="true" title="Jabba's Palace: Lower Passages"/>
-    <card blueprintId="6_167" horizontal="true" title="Jabba's Sail Barge: Passenger Deck"/>
+    <!-- Jabba's Through With You played: GEMP has no card with its text; 7_255 (Jabba's Through With You) stands in -->
     <card blueprintId="112_14" horizontal="false" title="Mighty Jabba"/>
     <card blueprintId="112_14" horizontal="false" title="Mighty Jabba"/>
     <card blueprintId="109_11" horizontal="false" title="IG-88 With Riot Gun"/>
@@ -30,23 +22,23 @@
     <card blueprintId="1_189" horizontal="false" title="Myo"/>
     <card blueprintId="1_189" horizontal="false" title="Myo"/>
     <card blueprintId="1_189" horizontal="false" title="Myo"/>
-    <card blueprintId="110_7" horizontal="false" title="Dengar With Blaster Carbine"/>
+    <card blueprintId="110_7o" horizontal="false" title="Dengar With Blaster Carbine"/>
     <card blueprintId="6_91" horizontal="false" title="Abyssin"/>
     <card blueprintId="6_91" horizontal="false" title="Abyssin"/>
-    <card blueprintId="10_49" horizontal="false" title="Stinger"/>
-    <card blueprintId="110_12" horizontal="false" title="Zuckuss In Mist Hunter"/>
-    <card blueprintId="7_301" horizontal="false" title="Bossk In Hound's Tooth"/>
-    <card blueprintId="6_172" horizontal="false" title="Jabba's Sail Barge"/>
+    <card blueprintId="112_17" horizontal="false" title="Power Of The Hutt"/>
+    <card blueprintId="10_52" horizontal="false" title="There Is No Try &amp; Oppressive Enforcement"/>
+    <card blueprintId="7_233" horizontal="false" title="No Bargain"/>
     <card blueprintId="6_149" horizontal="false" title="Scum And Villainy"/>
     <card blueprintId="6_149" horizontal="false" title="Scum And Villainy"/>
     <card blueprintId="7_229" horizontal="false" title="First Strike"/>
     <card blueprintId="8_131" horizontal="false" title="Search And Destroy"/>
-    <card blueprintId="2_128" horizontal="false" title="There'll Be Hell To Pay"/>
-    <card blueprintId="2_128" horizontal="false" title="There'll Be Hell To Pay"/>
+    <card blueprintId="2_128o" horizontal="false" title="There'll Be Hell To Pay"/>
+    <card blueprintId="2_128o" horizontal="false" title="There'll Be Hell To Pay"/>
     <card blueprintId="1_210" horizontal="false" title="Blast Door Controls"/>
     <card blueprintId="4_116" horizontal="false" title="Bad Feeling Have I"/>
-    <card blueprintId="5_149" horizontal="false" title="Projective Telepathy"/>
-    <card blueprintId="2_132" horizontal="false" title="Ghhhk"/>
+    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
+    <card blueprintId="5_149o" horizontal="false" title="Projective Telepathy"/>
+    <card blueprintId="2_132o" horizontal="false" title="Ghhhk"/>
     <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
     <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
     <card blueprintId="10_34" horizontal="false" title="Control &amp; Set For Stun"/>
@@ -59,4 +51,13 @@
     <card blueprintId="7_255" horizontal="false" title="Jabba's Through With You"/>
     <card blueprintId="7_255" horizontal="false" title="Jabba's Through With You"/>
     <card blueprintId="8_142" horizontal="false" title="Endor Occupation"/>
+    <card blueprintId="112_20" horizontal="true" title="Tatooine: Desert Heart"/>
+    <card blueprintId="6_171" horizontal="true" title="Tatooine: Jabba's Palace"/>
+    <card blueprintId="6_162" horizontal="true" title="Jabba's Palace: Audience Chamber"/>
+    <card blueprintId="112_12" horizontal="true" title="Jabba's Palace: Lower Passages"/>
+    <card blueprintId="6_167" horizontal="true" title="Jabba's Sail Barge: Passenger Deck"/>
+    <card blueprintId="10_49" horizontal="false" title="Stinger"/>
+    <card blueprintId="110_12o" horizontal="false" title="Zuckuss In Mist Hunter"/>
+    <card blueprintId="7_301" horizontal="false" title="Bossk In Hound's Tooth"/>
+    <card blueprintId="6_172" horizontal="false" title="Jabba's Sail Barge"/>
 </deck>

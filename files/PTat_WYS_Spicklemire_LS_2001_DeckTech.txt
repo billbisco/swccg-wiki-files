@@ -1,14 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="10_26" horizontal="false" title="Watch Your Step"/>
-    <card blueprintId="1_128" horizontal="true" title="Tatooine: Cantina"/>
-    <card blueprintId="1_129" horizontal="true" title="Tatooine: Docking Bay 94"/>
-    <card blueprintId="1_127" horizontal="false" title="Tatooine"/>
-    <card blueprintId="11_39" horizontal="false" title="Podrace Prep"/>
-    <card blueprintId="11_44" horizontal="true" title="Tatooine: Podrace Arena"/>
-    <card blueprintId="11_47" horizontal="false" title="Anakin's Podracer"/>
-    <card blueprintId="11_24" horizontal="false" title="Boonta Eve Podrace"/>
-    <card blueprintId="9_39" horizontal="false" title="Squadron Assignments"/>
+    <!-- Old Ben (Decipher Errata 1998) played: GEMP has no card with its text; 1_100 (Old Ben) stands in -->
+    <!-- Millennium Falcon played: GEMP has no card with its text; 1_143 (Millennium Falcon) stands in -->
+    <card blueprintId="10_26o" horizontal="false" title="Watch Your Step"/>
     <card blueprintId="9_24" horizontal="false" title="Luke Skywalker, Jedi Knight"/>
     <card blueprintId="9_24" horizontal="false" title="Luke Skywalker, Jedi Knight"/>
     <card blueprintId="108_3" horizontal="false" title="Luke With Lightsaber"/>
@@ -26,11 +20,15 @@
     <card blueprintId="7_38" horizontal="false" title="Ralltiir Freighter Captain"/>
     <card blueprintId="7_38" horizontal="false" title="Ralltiir Freighter Captain"/>
     <card blueprintId="7_38" horizontal="false" title="Ralltiir Freighter Captain"/>
+    <card blueprintId="9_39" horizontal="false" title="Squadron Assignments"/>
     <card blueprintId="7_77" horizontal="false" title="Tatooine Celebration"/>
     <card blueprintId="1_44" horizontal="false" title="Beggar"/>
     <card blueprintId="9_38" horizontal="false" title="Menace Fades"/>
     <card blueprintId="8_34" horizontal="false" title="Aim High"/>
     <card blueprintId="10_7" horizontal="false" title="Do, Or Do Not &amp; Wise Advice"/>
+    <card blueprintId="11_24" horizontal="false" title="Boonta Eve Podrace"/>
+    <card blueprintId="11_25o" horizontal="false" title="I Did It!"/>
+    <card blueprintId="11_39" horizontal="false" title="Podrace Prep"/>
     <card blueprintId="11_30" horizontal="false" title="A Step Backward"/>
     <card blueprintId="11_30" horizontal="false" title="A Step Backward"/>
     <card blueprintId="11_37" horizontal="false" title="Losing Track"/>
@@ -43,22 +41,26 @@
     <card blueprintId="1_73" horizontal="false" title="Cantina Brawl"/>
     <card blueprintId="1_100" horizontal="false" title="Old Ben"/>
     <card blueprintId="1_100" horizontal="false" title="Old Ben"/>
-    <card blueprintId="10_16" horizontal="false" title="Out Of Commission &amp; Transmission Terminated"/>
-    <card blueprintId="10_16" horizontal="false" title="Out Of Commission &amp; Transmission Terminated"/>
+    <card blueprintId="10_16" horizontal="false" title="Out of Commission &amp; Transmission Terminated"/>
+    <card blueprintId="10_16" horizontal="false" title="Out of Commission &amp; Transmission Terminated"/>
     <card blueprintId="11_32" horizontal="false" title="Either Way, You Win"/>
     <card blueprintId="11_32" horizontal="false" title="Either Way, You Win"/>
     <card blueprintId="6_77" horizontal="false" title="The Signal"/>
     <card blueprintId="6_77" horizontal="false" title="The Signal"/>
     <card blueprintId="1_76" horizontal="false" title="Don't Get Cocky"/>
-    <card blueprintId="5_64" horizontal="false" title="Punch It!"/>
+    <card blueprintId="5_64o" horizontal="false" title="Punch It!"/>
     <card blueprintId="11_34" horizontal="false" title="Entering The Arena"/>
+    <card blueprintId="1_128" horizontal="true" title="Tatooine: Cantina"/>
+    <card blueprintId="1_129" horizontal="true" title="Tatooine: Docking Bay 94"/>
+    <card blueprintId="1_127" horizontal="false" title="Tatooine"/>
+    <card blueprintId="11_44" horizontal="true" title="Tatooine: Podrace Arena"/>
+    <card blueprintId="11_45" horizontal="true" title="Tatooine: Podracer Bay"/>
+    <card blueprintId="11_42" horizontal="true" title="Tatooine: City Outskirts"/>
+    <card blueprintId="11_47" horizontal="false" title="Anakin's Podracer"/>
     <card blueprintId="1_143" horizontal="false" title="Millennium Falcon"/>
     <card blueprintId="1_143" horizontal="false" title="Millennium Falcon"/>
     <card blueprintId="9_81" horizontal="false" title="Red Squadron 1"/>
     <card blueprintId="10_17" horizontal="false" title="Outrider"/>
     <card blueprintId="111_2" horizontal="false" title="Artoo-Detoo In Red 5"/>
     <card blueprintId="111_2" horizontal="false" title="Artoo-Detoo In Red 5"/>
-    <card blueprintId="11_45" horizontal="true" title="Tatooine: Podracer Bay"/>
-    <card blueprintId="11_42" horizontal="true" title="Tatooine: City Outskirts"/>
-    <card blueprintId="11_25" horizontal="false" title="I Did It!"/>
 </deck>

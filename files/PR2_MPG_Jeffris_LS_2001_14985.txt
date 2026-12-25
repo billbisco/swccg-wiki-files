@@ -1,22 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="3_61" horizontal="true" title="Hoth: Main Power Generators (1st Marker)"/>
-    <card blueprintId="3_62" horizontal="true" title="Hoth: North Ridge (4th Marker)"/>
-    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
-    <card blueprintId="111_1" horizontal="false" title="A New Secret Base"/>
-    <card blueprintId="4_84" horizontal="false" title="Dagobah"/>
-    <card blueprintId="4_89" horizontal="true" title="Dagobah: Yoda's Hut"/>
-    <card blueprintId="4_85" horizontal="true" title="Dagobah: Bog Clearing"/>
-    <card blueprintId="3_59" horizontal="true" title="Hoth: Echo Docking Bay"/>
-    <card blueprintId="3_57" horizontal="true" title="Hoth: Echo Command Center (War Room)"/>
-    <card blueprintId="3_58" horizontal="true" title="Hoth: Echo Corridor"/>
-    <card blueprintId="9_74" horizontal="false" title="Home One"/>
-    <card blueprintId="10_17" horizontal="false" title="Outrider"/>
-    <card blueprintId="9_72" horizontal="false" title="Green Squadron 3"/>
-    <card blueprintId="9_84" horizontal="false" title="Tala 1"/>
-    <card blueprintId="9_85" horizontal="false" title="Tala 2"/>
-    <card blueprintId="1_143" horizontal="false" title="Millennium Falcon"/>
-    <card blueprintId="9_81" horizontal="false" title="Red Squadron 1"/>
+    <!-- Kal'Falnl C'ndros (Decipher Errata 1998) played: GEMP has no card with its text; 1_15 (Kal'Falnl C'ndros) stands in -->
+    <!-- Millennium Falcon played: GEMP has no card with its text; 1_143 (Millennium Falcon) stands in -->
+    <card blueprintId="9_4" horizontal="false" title="I'll Take The Leader"/>
     <card blueprintId="5_1" horizontal="false" title="Captain Han Solo"/>
     <card blueprintId="10_6" horizontal="false" title="Dash Rendar"/>
     <card blueprintId="8_19" horizontal="false" title="Lieutenant Page"/>
@@ -38,17 +24,18 @@
     <card blueprintId="108_4" horizontal="false" title="Obi-Wan With Lightsaber"/>
     <card blueprintId="108_4" horizontal="false" title="Obi-Wan With Lightsaber"/>
     <card blueprintId="10_5" horizontal="false" title="Corran Horn"/>
+    <card blueprintId="111_1" horizontal="false" title="A New Secret Base"/>
     <card blueprintId="9_39" horizontal="false" title="Squadron Assignments"/>
-    <card blueprintId="3_32" horizontal="false" title="Bacta Tank"/>
+    <card blueprintId="3_32o" horizontal="false" title="Bacta Tank"/>
     <card blueprintId="9_33" horizontal="false" title="Honor Of The Jedi"/>
     <card blueprintId="7_58" horizontal="false" title="Docking And Repair Facilities"/>
     <card blueprintId="4_25" horizontal="false" title="Hiding In The Garbage"/>
-    <card blueprintId="9_4" horizontal="false" title="I'll Take The Leader"/>
-    <card blueprintId="1_90" horizontal="false" title="It Could Be Worse"/>
-    <card blueprintId="1_90" horizontal="false" title="It Could Be Worse"/>
-    <card blueprintId="1_90" horizontal="false" title="It Could Be Worse"/>
     <card blueprintId="6_77" horizontal="false" title="The Signal"/>
     <card blueprintId="6_77" horizontal="false" title="The Signal"/>
+    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
+    <card blueprintId="1_90" horizontal="false" title="It Could Be Worse"/>
+    <card blueprintId="1_90" horizontal="false" title="It Could Be Worse"/>
+    <card blueprintId="1_90" horizontal="false" title="It Could Be Worse"/>
     <card blueprintId="1_97" horizontal="false" title="Nabrun Leids"/>
     <card blueprintId="1_97" horizontal="false" title="Nabrun Leids"/>
     <card blueprintId="1_105" horizontal="false" title="Rebel Barrier"/>
@@ -57,7 +44,22 @@
     <card blueprintId="10_25" horizontal="false" title="The Bith Shuffle &amp; Desperate Reach"/>
     <card blueprintId="10_25" horizontal="false" title="The Bith Shuffle &amp; Desperate Reach"/>
     <card blueprintId="8_52" horizontal="false" title="Free Ride"/>
-    <card blueprintId="6_66" horizontal="false" title="Fallen Portal"/>
+    <card blueprintId="6_66o" horizontal="false" title="Fallen Portal"/>
     <card blueprintId="4_68" horizontal="false" title="Visored Vision"/>
     <card blueprintId="8_44" horizontal="false" title="Careful Planning"/>
+    <card blueprintId="3_61" horizontal="true" title="Hoth: Main Power Generators (1st Marker)"/>
+    <card blueprintId="3_62" horizontal="true" title="Hoth: North Ridge (4th Marker)"/>
+    <card blueprintId="4_84o" horizontal="false" title="Dagobah"/>
+    <card blueprintId="4_89" horizontal="true" title="Dagobah: Yoda's Hut"/>
+    <card blueprintId="4_85" horizontal="true" title="Dagobah: Bog Clearing"/>
+    <card blueprintId="3_59" horizontal="true" title="Hoth: Echo Docking Bay"/>
+    <card blueprintId="3_57" horizontal="true" title="Hoth: Echo Command Center (War Room)"/>
+    <card blueprintId="3_58" horizontal="true" title="Hoth: Echo Corridor"/>
+    <card blueprintId="9_74" horizontal="false" title="Home One"/>
+    <card blueprintId="10_17" horizontal="false" title="Outrider"/>
+    <card blueprintId="9_72" horizontal="false" title="Green Squadron 3"/>
+    <card blueprintId="9_84" horizontal="false" title="Tala 1"/>
+    <card blueprintId="9_85" horizontal="false" title="Tala 2"/>
+    <card blueprintId="1_143" horizontal="false" title="Millennium Falcon"/>
+    <card blueprintId="9_81" horizontal="false" title="Red Squadron 1"/>
 </deck>

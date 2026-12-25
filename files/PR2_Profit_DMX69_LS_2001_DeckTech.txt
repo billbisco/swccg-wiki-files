@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Chewbacca (Decipher Errata 1998) played: GEMP has no card with its text; 2_3 (Chewbacca) stands in -->
+    <!-- Seeking An Audience played: GEMP has no card with its text; 112_7 (Seeking An Audience) stands in -->
     <card blueprintId="110_4" horizontal="false" title="You Can Either Profit By This..."/>
     <card blueprintId="102_2" horizontal="false" title="Han"/>
     <card blueprintId="1_11" horizontal="false" title="Han Solo"/>
@@ -18,13 +20,22 @@
     <card blueprintId="6_42" horizontal="false" title="Tamtel Skreej"/>
     <card blueprintId="7_20" horizontal="false" title="Harc Seff"/>
     <card blueprintId="106_1" horizontal="false" title="Arleil Schous"/>
-    <card blueprintId="6_12" horizontal="false" title="Elom"/>
-    <card blueprintId="6_12" horizontal="false" title="Elom"/>
-    <card blueprintId="6_12" horizontal="false" title="Elom"/>
-    <card blueprintId="6_12" horizontal="false" title="Elom"/>
-    <card blueprintId="6_12" horizontal="false" title="Elom"/>
-    <card blueprintId="6_12" horizontal="false" title="Elom"/>
-    <card blueprintId="6_12" horizontal="false" title="Elom"/>
+    <card blueprintId="6_12o" horizontal="false" title="Elom"/>
+    <card blueprintId="6_12o" horizontal="false" title="Elom"/>
+    <card blueprintId="6_12o" horizontal="false" title="Elom"/>
+    <card blueprintId="6_12o" horizontal="false" title="Elom"/>
+    <card blueprintId="6_12o" horizontal="false" title="Elom"/>
+    <card blueprintId="6_12o" horizontal="false" title="Elom"/>
+    <card blueprintId="6_12o" horizontal="false" title="Elom"/>
+    <card blueprintId="6_49" horizontal="false" title="Arc Welder"/>
+    <card blueprintId="6_54" horizontal="false" title="Bo Shuda"/>
+    <card blueprintId="5_25" horizontal="false" title="Hero Of A Thousand Devices"/>
+    <card blueprintId="112_10" horizontal="false" title="Underworld Contacts"/>
+    <card blueprintId="6_55" horizontal="false" title="I Must Be Allowed To Speak"/>
+    <card blueprintId="6_53" horizontal="false" title="Bargaining Table"/>
+    <card blueprintId="1_66" horizontal="false" title="Traffic Control"/>
+    <card blueprintId="112_7" horizontal="false" title="Seeking An Audience"/>
+    <card blueprintId="7_79" horizontal="false" title="Uh-oh!"/>
     <card blueprintId="6_77" horizontal="false" title="The Signal"/>
     <card blueprintId="6_77" horizontal="false" title="The Signal"/>
     <card blueprintId="6_77" horizontal="false" title="The Signal"/>
@@ -43,15 +54,6 @@
     <card blueprintId="1_90" horizontal="false" title="It Could Be Worse"/>
     <card blueprintId="1_90" horizontal="false" title="It Could Be Worse"/>
     <card blueprintId="1_90" horizontal="false" title="It Could Be Worse"/>
-    <card blueprintId="6_54" horizontal="false" title="Bo Shuda"/>
-    <card blueprintId="5_25" horizontal="false" title="Hero Of A Thousand Devices"/>
-    <card blueprintId="112_10" horizontal="false" title="Underworld Contacts"/>
-    <card blueprintId="6_55" horizontal="false" title="I Must Be Allowed To Speak"/>
-    <card blueprintId="6_53" horizontal="false" title="Bargaining Table"/>
-    <card blueprintId="1_66" horizontal="false" title="Traffic Control"/>
-    <card blueprintId="112_7" horizontal="false" title="Seeking An Audience"/>
-    <card blueprintId="7_79" horizontal="false" title="Uh-oh!"/>
-    <card blueprintId="6_49" horizontal="false" title="Arc Welder"/>
     <card blueprintId="6_81" horizontal="true" title="Jabba's Palace: Audience Chamber"/>
     <card blueprintId="7_131" horizontal="true" title="Tatooine: Jabba's Palace"/>
     <card blueprintId="1_132" horizontal="true" title="Tatooine: Lars' Moisture Farm"/>

@@ -1,13 +1,11 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Trample (Decipher Errata 1998) played: GEMP has no card with its text; 3_138 (Trample) stands in -->
+    <!-- Blizzard 1 (Decipher Errata 1998) played: GEMP has no card with its text; 3_154 (Blizzard 1) stands in -->
+    <!-- Blizzard 2 (Decipher Errata 1998) played: GEMP has no card with its text; 3_155 (Blizzard 2) stands in -->
     <card blueprintId="8_167" horizontal="false" title="Endor Operations"/>
-    <card blueprintId="8_157" horizontal="false" title="Endor"/>
-    <card blueprintId="8_159" horizontal="true" title="Endor: Back Door"/>
-    <card blueprintId="8_160" horizontal="true" title="Endor: Bunker"/>
-    <card blueprintId="8_164" horizontal="true" title="Endor: Forest Clearing"/>
-    <card blueprintId="8_166" horizontal="true" title="Endor: Landing Platform (Docking Bay)"/>
-    <card blueprintId="2_146" horizontal="false" title="Kashyyyk"/>
-    <card blueprintId="9_150" horizontal="false" title="Sullust"/>
+    <card blueprintId="9_92" horizontal="false" title="Battle Deployment"/>
+    <card blueprintId="9_96" horizontal="false" title="We're In Attack Position Now"/>
     <card blueprintId="109_6" horizontal="false" title="4-LOM With Concussion Rifle"/>
     <card blueprintId="9_97" horizontal="false" title="Admiral Chiraneau"/>
     <card blueprintId="3_82" horizontal="false" title="Admiral Ozzel"/>
@@ -24,20 +22,6 @@
     <card blueprintId="1_179" horizontal="false" title="Grand Moff Tarkin"/>
     <card blueprintId="110_10" horizontal="false" title="Mara Jade, The Emperor's Hand"/>
     <card blueprintId="10_45" horizontal="false" title="Prince Xizor"/>
-    <card blueprintId="4_166" horizontal="false" title="Avenger"/>
-    <card blueprintId="109_8" horizontal="false" title="Boba Fett In Slave I"/>
-    <card blueprintId="7_301" horizontal="false" title="Bossk In Hound's Tooth"/>
-    <card blueprintId="9_154" horizontal="false" title="Chimaera"/>
-    <card blueprintId="109_10" horizontal="false" title="Dengar In Punishing One"/>
-    <card blueprintId="1_301" horizontal="false" title="Devastator"/>
-    <card blueprintId="9_155" horizontal="false" title="Dominator"/>
-    <card blueprintId="4_167" horizontal="false" title="Executor"/>
-    <card blueprintId="9_172" horizontal="false" title="The Emperor's Shield"/>
-    <card blueprintId="110_12" horizontal="false" title="Zuckuss In Mist Hunter"/>
-    <card blueprintId="3_154" horizontal="false" title="Blizzard 1"/>
-    <card blueprintId="3_155" horizontal="false" title="Blizzard 2"/>
-    <card blueprintId="8_170" horizontal="false" title="Tempest 1"/>
-    <card blueprintId="8_174" horizontal="false" title="Tempest Scout 3"/>
     <card blueprintId="8_118" horizontal="false" title="Battle Order"/>
     <card blueprintId="1_222" horizontal="false" title="Lateral Damage"/>
     <card blueprintId="9_129" horizontal="false" title="Mobilization Points"/>
@@ -58,6 +42,25 @@
     <card blueprintId="3_138" horizontal="false" title="Trample"/>
     <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
     <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
-    <card blueprintId="9_92" horizontal="false" title="Battle Deployment"/>
-    <card blueprintId="9_96" horizontal="false" title="We're In Attack Position Now"/>
+    <card blueprintId="8_157" horizontal="false" title="Endor"/>
+    <card blueprintId="8_159" horizontal="true" title="Endor: Back Door"/>
+    <card blueprintId="8_160" horizontal="true" title="Endor: Bunker"/>
+    <card blueprintId="8_164" horizontal="true" title="Endor: Forest Clearing"/>
+    <card blueprintId="8_166" horizontal="true" title="Endor: Landing Platform (Docking Bay)"/>
+    <card blueprintId="2_146" horizontal="false" title="Kashyyyk"/>
+    <card blueprintId="9_150" horizontal="false" title="Sullust"/>
+    <card blueprintId="4_166" horizontal="false" title="Avenger"/>
+    <card blueprintId="109_8" horizontal="false" title="Boba Fett In Slave I"/>
+    <card blueprintId="7_301" horizontal="false" title="Bossk In Hound's Tooth"/>
+    <card blueprintId="9_154" horizontal="false" title="Chimaera"/>
+    <card blueprintId="109_10" horizontal="false" title="Dengar In Punishing One"/>
+    <card blueprintId="1_301" horizontal="false" title="Devastator"/>
+    <card blueprintId="9_155" horizontal="false" title="Dominator"/>
+    <card blueprintId="4_167" horizontal="false" title="Executor"/>
+    <card blueprintId="9_172" horizontal="false" title="The Emperor's Shield"/>
+    <card blueprintId="110_12o" horizontal="false" title="Zuckuss In Mist Hunter"/>
+    <card blueprintId="3_154" horizontal="false" title="Blizzard 1"/>
+    <card blueprintId="3_155" horizontal="false" title="Blizzard 2"/>
+    <card blueprintId="8_170" horizontal="false" title="Tempest 1"/>
+    <card blueprintId="8_174" horizontal="false" title="Tempest Scout 3"/>
 </deck>

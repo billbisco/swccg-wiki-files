@@ -1,11 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="4_89" horizontal="true" title="Dagobah: Yoda's Hut"/>
-    <card blueprintId="9_58" horizontal="true" title="Home One: War Room"/>
-    <card blueprintId="3_57" horizontal="true" title="Hoth: Echo Command Center (War Room)"/>
-    <card blueprintId="7_123" horizontal="false" title="Rendezvous Point"/>
-    <card blueprintId="11_44" horizontal="true" title="Tatooine: Podrace Arena"/>
-    <card blueprintId="6_1" horizontal="false" title="8D8"/>
+    <!-- Seeking An Audience played: GEMP has no card with its text; 112_7 (Seeking An Audience) stands in -->
+    <card blueprintId="6_1o" horizontal="false" title="8D8"/>
     <card blueprintId="6_3" horizontal="false" title="Artoo"/>
     <card blueprintId="10_5" horizontal="false" title="Corran Horn"/>
     <card blueprintId="108_3" horizontal="false" title="Luke With Lightsaber"/>
@@ -15,6 +11,23 @@
     <card blueprintId="1_25" horizontal="false" title="R4-E1 (Arfour-Eeone)"/>
     <card blueprintId="11_13" horizontal="false" title="Threepio With His Parts Showing"/>
     <card blueprintId="110_1" horizontal="false" title="Boushh"/>
+    <card blueprintId="4_16" horizontal="false" title="Anger, Fear, Aggression"/>
+    <card blueprintId="4_16" horizontal="false" title="Anger, Fear, Aggression"/>
+    <card blueprintId="4_16" horizontal="false" title="Anger, Fear, Aggression"/>
+    <card blueprintId="4_16" horizontal="false" title="Anger, Fear, Aggression"/>
+    <card blueprintId="3_32o" horizontal="false" title="Bacta Tank"/>
+    <card blueprintId="12_41" horizontal="false" title="Battle Plan &amp; Draw Their Fire"/>
+    <card blueprintId="10_7" horizontal="false" title="Do, Or Do Not &amp; Wise Advice"/>
+    <card blueprintId="9_33" horizontal="false" title="Honor Of The Jedi"/>
+    <card blueprintId="4_27" horizontal="false" title="Never Tell Me The Odds"/>
+    <card blueprintId="4_27" horizontal="false" title="Never Tell Me The Odds"/>
+    <card blueprintId="112_4" horizontal="false" title="Ounee Ta"/>
+    <card blueprintId="112_7" horizontal="false" title="Seeking An Audience"/>
+    <card blueprintId="5_29" horizontal="false" title="Uncontrollable Fury"/>
+    <card blueprintId="2_41o" horizontal="false" title="What're You Tryin' To Push On Us?"/>
+    <card blueprintId="2_41o" horizontal="false" title="What're You Tryin' To Push On Us?"/>
+    <card blueprintId="11_24" horizontal="false" title="Boonta Eve Podrace"/>
+    <card blueprintId="11_25o" horizontal="false" title="I Did It!"/>
     <card blueprintId="11_29" horizontal="false" title="A Jedi's Resilience"/>
     <card blueprintId="11_29" horizontal="false" title="A Jedi's Resilience"/>
     <card blueprintId="11_29" horizontal="false" title="A Jedi's Resilience"/>
@@ -42,22 +55,10 @@
     <card blueprintId="6_77" horizontal="false" title="The Signal"/>
     <card blueprintId="11_40" horizontal="false" title="Too Close For Comfort"/>
     <card blueprintId="11_40" horizontal="false" title="Too Close For Comfort"/>
+    <card blueprintId="4_89" horizontal="true" title="Dagobah: Yoda's Hut"/>
+    <card blueprintId="9_58" horizontal="true" title="Home One: War Room"/>
+    <card blueprintId="3_57" horizontal="true" title="Hoth: Echo Command Center (War Room)"/>
+    <card blueprintId="7_123o" horizontal="false" title="Rendezvous Point"/>
+    <card blueprintId="11_44" horizontal="true" title="Tatooine: Podrace Arena"/>
     <card blueprintId="11_47" horizontal="false" title="Anakin's Podracer"/>
-    <card blueprintId="4_16" horizontal="false" title="Anger, Fear, Aggression"/>
-    <card blueprintId="4_16" horizontal="false" title="Anger, Fear, Aggression"/>
-    <card blueprintId="4_16" horizontal="false" title="Anger, Fear, Aggression"/>
-    <card blueprintId="4_16" horizontal="false" title="Anger, Fear, Aggression"/>
-    <card blueprintId="3_32" horizontal="false" title="Bacta Tank"/>
-    <card blueprintId="12_41" horizontal="false" title="Battle Plan &amp; Draw Their Fire"/>
-    <card blueprintId="10_7" horizontal="false" title="Do, Or Do Not &amp; Wise Advice"/>
-    <card blueprintId="9_33" horizontal="false" title="Honor Of The Jedi"/>
-    <card blueprintId="4_27" horizontal="false" title="Never Tell Me The Odds"/>
-    <card blueprintId="4_27" horizontal="false" title="Never Tell Me The Odds"/>
-    <card blueprintId="112_4" horizontal="false" title="Ounee Ta"/>
-    <card blueprintId="112_7" horizontal="false" title="Seeking An Audience"/>
-    <card blueprintId="5_29" horizontal="false" title="Uncontrollable Fury"/>
-    <card blueprintId="2_41" horizontal="false" title="What're You Tryin' To Push On Us?"/>
-    <card blueprintId="2_41" horizontal="false" title="What're You Tryin' To Push On Us?"/>
-    <card blueprintId="11_24" horizontal="false" title="Boonta Eve Podrace"/>
-    <card blueprintId="11_25" horizontal="false" title="I Did It!"/>
 </deck>

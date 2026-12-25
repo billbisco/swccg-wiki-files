@@ -24,25 +24,12 @@
     <card blueprintId="8_21" horizontal="false" title="Lumat"/>
     <card blueprintId="6_44" horizontal="false" title="Tessek"/>
     <card blueprintId="6_44" horizontal="false" title="Tessek"/>
-    <card blueprintId="8_8" horizontal="false" title="Daughter Of Skywalker"/>
+    <card blueprintId="8_8o" horizontal="false" title="Daughter Of Skywalker"/>
     <card blueprintId="8_2" horizontal="false" title="Chewbacca Of Kashyyyk"/>
     <card blueprintId="11_6" horizontal="false" title="Obi-Wan Kenobi, Padawan Learner"/>
     <card blueprintId="11_8" horizontal="false" title="Padme Naberrie"/>
     <card blueprintId="1_5" horizontal="false" title="C-3PO (See-Threepio)"/>
     <card blueprintId="8_9" horizontal="false" title="Dresselian Commando"/>
-    <card blueprintId="8_89" horizontal="false" title="Ewok Spear"/>
-    <card blueprintId="8_89" horizontal="false" title="Ewok Spear"/>
-    <card blueprintId="8_89" horizontal="false" title="Ewok Spear"/>
-    <card blueprintId="1_157" horizontal="false" title="Obi-Wan's Lightsaber"/>
-    <card blueprintId="6_81" horizontal="true" title="Jabba's Palace: Audience Chamber"/>
-    <card blueprintId="112_9" horizontal="true" title="Tatooine: Hutt Trade Route (Desert)"/>
-    <card blueprintId="8_69" horizontal="true" title="Endor: Back Door"/>
-    <card blueprintId="8_72" horizontal="true" title="Endor: Dense Forest"/>
-    <card blueprintId="8_72" horizontal="true" title="Endor: Dense Forest"/>
-    <card blueprintId="8_73" horizontal="true" title="Endor: Ewok Village"/>
-    <card blueprintId="8_74" horizontal="true" title="Endor: Great Forest"/>
-    <card blueprintId="8_75" horizontal="true" title="Endor: Hidden Forest Trail"/>
-    <card blueprintId="8_77" horizontal="true" title="Endor: Rebel Landing Site (Forest)"/>
     <card blueprintId="6_59" horizontal="false" title="Yarna d'al' Gargan"/>
     <card blueprintId="7_79" horizontal="false" title="Uh-oh!"/>
     <card blueprintId="9_33" horizontal="false" title="Honor Of The Jedi"/>
@@ -60,4 +47,17 @@
     <card blueprintId="6_77" horizontal="false" title="The Signal"/>
     <card blueprintId="6_80" horizontal="false" title="You Will Take Me To Jabba Now"/>
     <card blueprintId="6_80" horizontal="false" title="You Will Take Me To Jabba Now"/>
+    <card blueprintId="6_81" horizontal="true" title="Jabba's Palace: Audience Chamber"/>
+    <card blueprintId="112_9" horizontal="true" title="Tatooine: Hutt Trade Route (Desert)"/>
+    <card blueprintId="8_69" horizontal="true" title="Endor: Back Door"/>
+    <card blueprintId="8_72" horizontal="true" title="Endor: Dense Forest"/>
+    <card blueprintId="8_72" horizontal="true" title="Endor: Dense Forest"/>
+    <card blueprintId="8_73" horizontal="true" title="Endor: Ewok Village"/>
+    <card blueprintId="8_74" horizontal="true" title="Endor: Great Forest"/>
+    <card blueprintId="8_75" horizontal="true" title="Endor: Hidden Forest Trail"/>
+    <card blueprintId="8_77" horizontal="true" title="Endor: Rebel Landing Site (Forest)"/>
+    <card blueprintId="8_89" horizontal="false" title="Ewok Spear"/>
+    <card blueprintId="8_89" horizontal="false" title="Ewok Spear"/>
+    <card blueprintId="8_89" horizontal="false" title="Ewok Spear"/>
+    <card blueprintId="1_157" horizontal="false" title="Obi-Wan's Lightsaber"/>
 </deck>

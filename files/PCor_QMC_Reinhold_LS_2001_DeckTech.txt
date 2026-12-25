@@ -1,17 +1,15 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Kal'Falnl C'ndros (Decipher Errata 1998) played: GEMP has no card with its text; 1_15 (Kal'Falnl C'ndros) stands in -->
+    <!-- Run Luke, Run! played: GEMP has no card with its text; 101_3 (Run Luke, Run!) stands in -->
+    <!-- Millennium Falcon played: GEMP has no card with its text; 1_143 (Millennium Falcon) stands in -->
     <card blueprintId="109_4" horizontal="false" title="Quiet Mining Colony"/>
-    <card blueprintId="5_76" horizontal="false" title="Bespin"/>
-    <card blueprintId="5_80" horizontal="true" title="Cloud City: Guest Quarters"/>
-    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
-    <card blueprintId="9_39" horizontal="false" title="Squadron Assignments"/>
-    <card blueprintId="11_20" horizontal="false" title="Keeping The Empire Out Forever"/>
     <card blueprintId="12_24" horizontal="false" title="Ric Olie"/>
     <card blueprintId="12_20" horizontal="false" title="Phylo Gandish"/>
     <card blueprintId="11_3" horizontal="false" title="Grugnak"/>
     <card blueprintId="11_10" horizontal="false" title="Qui-Gon Jinn"/>
     <card blueprintId="9_24" horizontal="false" title="Luke Skywalker, Jedi Knight"/>
-    <card blueprintId="7_4" horizontal="false" title="Ben Kenobi"/>
+    <card blueprintId="7_4o" horizontal="false" title="Ben Kenobi"/>
     <card blueprintId="10_3" horizontal="false" title="Chewbacca, Protector"/>
     <card blueprintId="5_1" horizontal="false" title="Captain Han Solo"/>
     <card blueprintId="108_2" horizontal="false" title="Leia With Blaster Rifle"/>
@@ -26,19 +24,18 @@
     <card blueprintId="12_1" horizontal="false" title="Captain Madakor"/>
     <card blueprintId="12_12" horizontal="false" title="Lieutenant Williams"/>
     <card blueprintId="1_15" horizontal="false" title="Kal'Falnl C'ndros"/>
-    <card blueprintId="9_76" horizontal="false" title="Liberty"/>
-    <card blueprintId="1_143" horizontal="false" title="Millennium Falcon"/>
-    <card blueprintId="12_91" horizontal="false" title="Queen's Royal Starship"/>
-    <card blueprintId="12_92" horizontal="false" title="Radiant VII"/>
-    <card blueprintId="10_17" horizontal="false" title="Outrider"/>
-    <card blueprintId="10_15" horizontal="false" title="Obi-Wan's Journal"/>
-    <card blueprintId="1_157" horizontal="false" title="Obi-Wan's Lightsaber"/>
-    <card blueprintId="11_49" horizontal="false" title="Qui-Gon Jinn's Lightsaber"/>
-    <card blueprintId="9_90" horizontal="false" title="Luke's Lightsaber"/>
-    <card blueprintId="12_96" horizontal="false" title="Panaka's Blaster"/>
-    <card blueprintId="7_113" horizontal="true" title="Cloud City: Downtown Plaza"/>
-    <card blueprintId="1_129" horizontal="true" title="Tatooine: Docking Bay 94"/>
-    <card blueprintId="6_87" horizontal="false" title="Tibrin"/>
+    <card blueprintId="10_15o" horizontal="false" title="Obi-Wan's Journal"/>
+    <card blueprintId="9_39" horizontal="false" title="Squadron Assignments"/>
+    <card blueprintId="11_20" horizontal="false" title="Keeping The Empire Out Forever"/>
+    <card blueprintId="12_46" horizontal="false" title="Secure Route"/>
+    <card blueprintId="10_7" horizontal="false" title="Do, Or Do Not &amp; Wise Advice"/>
+    <card blueprintId="9_33" horizontal="false" title="Honor Of The Jedi"/>
+    <card blueprintId="9_47" horizontal="false" title="Your Insight Serves You Well"/>
+    <card blueprintId="9_38" horizontal="false" title="Menace Fades"/>
+    <card blueprintId="1_44" horizontal="false" title="Beggar"/>
+    <card blueprintId="7_55" horizontal="false" title="Cloud City Celebration"/>
+    <card blueprintId="12_41" horizontal="false" title="Battle Plan &amp; Draw Their Fire"/>
+    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
     <card blueprintId="6_70" horizontal="false" title="Life Debt"/>
     <card blueprintId="5_63" horizontal="false" title="Protector"/>
     <card blueprintId="1_76" horizontal="false" title="Don't Get Cocky"/>
@@ -51,12 +48,18 @@
     <card blueprintId="11_29" horizontal="false" title="A Jedi's Resilience"/>
     <card blueprintId="5_62" horizontal="false" title="Path Of Least Resistance"/>
     <card blueprintId="5_62" horizontal="false" title="Path Of Least Resistance"/>
-    <card blueprintId="12_46" horizontal="false" title="Secure Route"/>
-    <card blueprintId="10_7" horizontal="false" title="Do, Or Do Not &amp; Wise Advice"/>
-    <card blueprintId="9_33" horizontal="false" title="Honor Of The Jedi"/>
-    <card blueprintId="9_47" horizontal="false" title="Your Insight Serves You Well"/>
-    <card blueprintId="9_38" horizontal="false" title="Menace Fades"/>
-    <card blueprintId="1_44" horizontal="false" title="Beggar"/>
-    <card blueprintId="7_55" horizontal="false" title="Cloud City Celebration"/>
-    <card blueprintId="12_41" horizontal="false" title="Battle Plan &amp; Draw Their Fire"/>
+    <card blueprintId="5_76" horizontal="false" title="Bespin"/>
+    <card blueprintId="5_80" horizontal="true" title="Cloud City: Guest Quarters"/>
+    <card blueprintId="7_113" horizontal="true" title="Cloud City: Downtown Plaza"/>
+    <card blueprintId="1_129" horizontal="true" title="Tatooine: Docking Bay 94"/>
+    <card blueprintId="6_87" horizontal="false" title="Tibrin"/>
+    <card blueprintId="9_76" horizontal="false" title="Liberty"/>
+    <card blueprintId="1_143" horizontal="false" title="Millennium Falcon"/>
+    <card blueprintId="12_91" horizontal="false" title="Queen's Royal Starship"/>
+    <card blueprintId="12_92" horizontal="false" title="Radiant VII"/>
+    <card blueprintId="10_17" horizontal="false" title="Outrider"/>
+    <card blueprintId="1_157" horizontal="false" title="Obi-Wan's Lightsaber"/>
+    <card blueprintId="11_49" horizontal="false" title="Qui-Gon Jinn's Lightsaber"/>
+    <card blueprintId="9_90" horizontal="false" title="Luke's Lightsaber"/>
+    <card blueprintId="12_96" horizontal="false" title="Panaka's Blaster"/>
 </deck>

@@ -23,20 +23,6 @@
     <card blueprintId="109_11" horizontal="false" title="IG-88 With Riot Gun"/>
     <card blueprintId="5_104" horizontal="false" title="Ugloste"/>
     <card blueprintId="1_201" horizontal="false" title="Comlink"/>
-    <card blueprintId="1_312" horizontal="false" title="Blaster Rifle"/>
-    <card blueprintId="1_312" horizontal="false" title="Blaster Rifle"/>
-    <card blueprintId="5_179" horizontal="false" title="Boba Fett's Blaster Rifle"/>
-    <card blueprintId="4_167" horizontal="false" title="Executor"/>
-    <card blueprintId="7_305" horizontal="false" title="OS-72-1 In Obsidian 1"/>
-    <card blueprintId="7_306" horizontal="false" title="OS-72-2 In Obsidian 2"/>
-    <card blueprintId="5_175" horizontal="false" title="Obsidian 7"/>
-    <card blueprintId="5_176" horizontal="false" title="Obsidian 8"/>
-    <card blueprintId="5_167" horizontal="true" title="Cloud City: Chasm Walkway"/>
-    <card blueprintId="5_166" horizontal="true" title="Cloud City: Carbonite Chamber"/>
-    <card blueprintId="7_274" horizontal="true" title="Cloud City: West Gallery"/>
-    <card blueprintId="5_169" horizontal="true" title="Cloud City: East Platform (Docking Bay)"/>
-    <card blueprintId="5_165" horizontal="false" title="Bespin: Cloud City"/>
-    <card blueprintId="5_164" horizontal="false" title="Bespin"/>
     <card blueprintId="12_135" horizontal="false" title="Imperial Arrest Order &amp; Secret Plans"/>
     <card blueprintId="8_116" horizontal="false" title="An Entire Legion Of My Best Troops"/>
     <card blueprintId="11_72" horizontal="false" title="I'm Sorry"/>
@@ -60,4 +46,18 @@
     <card blueprintId="5_159" horizontal="false" title="Trooper Assault"/>
     <card blueprintId="5_159" horizontal="false" title="Trooper Assault"/>
     <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
+    <card blueprintId="5_167o" horizontal="false" title="Cloud City: Chasm Walkway"/>
+    <card blueprintId="5_166" horizontal="true" title="Cloud City: Carbonite Chamber"/>
+    <card blueprintId="7_274" horizontal="true" title="Cloud City: West Gallery"/>
+    <card blueprintId="5_169" horizontal="true" title="Cloud City: East Platform (Docking Bay)"/>
+    <card blueprintId="5_165" horizontal="false" title="Bespin: Cloud City"/>
+    <card blueprintId="5_164" horizontal="false" title="Bespin"/>
+    <card blueprintId="4_167" horizontal="false" title="Executor"/>
+    <card blueprintId="7_305" horizontal="false" title="OS-72-1 In Obsidian 1"/>
+    <card blueprintId="7_306" horizontal="false" title="OS-72-2 In Obsidian 2"/>
+    <card blueprintId="5_175" horizontal="false" title="Obsidian 7"/>
+    <card blueprintId="5_176" horizontal="false" title="Obsidian 8"/>
+    <card blueprintId="1_312" horizontal="false" title="Blaster Rifle"/>
+    <card blueprintId="1_312" horizontal="false" title="Blaster Rifle"/>
+    <card blueprintId="5_179" horizontal="false" title="Boba Fett's Blaster Rifle"/>
 </deck>

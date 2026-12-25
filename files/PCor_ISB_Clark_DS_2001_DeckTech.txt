@@ -1,16 +1,11 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Arica played: GEMP has no card with its text; 10_31 (Arica) stands in -->
+    <!-- Trample (Decipher Errata 1998) played: GEMP has no card with its text; 3_138 (Trample) stands in -->
+    <!-- Blizzard 1 (Decipher Errata 1998) played: GEMP has no card with its text; 3_154 (Blizzard 1) stands in -->
     <card blueprintId="7_299" horizontal="false" title="ISB Operations"/>
-    <card blueprintId="12_167" horizontal="true" title="Coruscant: Galactic Senate"/>
-    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
-    <card blueprintId="12_135" horizontal="false" title="Imperial Arrest Order &amp; Secret Plans"/>
-    <card blueprintId="12_144" horizontal="false" title="You Cannot Hide Forever &amp; Mobilization Points"/>
-    <card blueprintId="10_52" horizontal="false" title="There Is No Try &amp; Oppressive Enforcement"/>
-    <card blueprintId="7_275" horizontal="false" title="Coruscant"/>
-    <card blueprintId="12_175" horizontal="false" title="Tatooine"/>
-    <card blueprintId="12_177" horizontal="true" title="Tatooine: Mos Espa Docking Bay"/>
-    <card blueprintId="1_291" horizontal="true" title="Tatooine: Docking Bay 94"/>
-    <card blueprintId="7_282" horizontal="true" title="Executor: Docking Bay"/>
+    <card blueprintId="9_96" horizontal="false" title="We're In Attack Position Now"/>
+    <card blueprintId="9_92" horizontal="false" title="Battle Deployment"/>
     <card blueprintId="12_110" horizontal="false" title="Lott Dod"/>
     <card blueprintId="12_110" horizontal="false" title="Lott Dod"/>
     <card blueprintId="12_97" horizontal="false" title="Aks Moe"/>
@@ -24,7 +19,7 @@
     <card blueprintId="7_195" horizontal="false" title="Outer Rim Scout"/>
     <card blueprintId="7_195" horizontal="false" title="Outer Rim Scout"/>
     <card blueprintId="7_195" horizontal="false" title="Outer Rim Scout"/>
-    <card blueprintId="1_163" horizontal="false" title="5D6-RA-7 (Fivedesix)"/>
+    <card blueprintId="1_163o" horizontal="false" title="5D6-RA-7 (Fivedesix)"/>
     <card blueprintId="9_106" horizontal="false" title="Commander Merrejk"/>
     <card blueprintId="3_82" horizontal="false" title="Admiral Ozzel"/>
     <card blueprintId="9_98" horizontal="false" title="Admiral Piett"/>
@@ -37,21 +32,17 @@
     <card blueprintId="108_6" horizontal="false" title="Darth Vader With Lightsaber"/>
     <card blueprintId="10_31" horizontal="false" title="Arica"/>
     <card blueprintId="12_109" horizontal="false" title="Keder The Black"/>
-    <card blueprintId="9_96" horizontal="false" title="We're In Attack Position Now"/>
-    <card blueprintId="9_92" horizontal="false" title="Battle Deployment"/>
-    <card blueprintId="9_154" horizontal="false" title="Chimaera"/>
-    <card blueprintId="4_167" horizontal="false" title="Executor"/>
-    <card blueprintId="110_12" horizontal="false" title="Zuckuss In Mist Hunter"/>
-    <card blueprintId="109_8" horizontal="false" title="Boba Fett In Slave I"/>
-    <card blueprintId="3_154" horizontal="false" title="Blizzard 1"/>
-    <card blueprintId="8_170" horizontal="false" title="Tempest 1"/>
-    <card blueprintId="2_128" horizontal="false" title="There'll Be Hell To Pay"/>
-    <card blueprintId="2_128" horizontal="false" title="There'll Be Hell To Pay"/>
-    <card blueprintId="12_131" horizontal="false" title="Do They Have A Code Clearance?"/>
-    <card blueprintId="5_110" horizontal="false" title="Ability, Ability, Ability"/>
+    <card blueprintId="12_135" horizontal="false" title="Imperial Arrest Order &amp; Secret Plans"/>
+    <card blueprintId="12_144" horizontal="false" title="You Cannot Hide Forever &amp; Mobilization Points"/>
+    <card blueprintId="10_52" horizontal="false" title="There Is No Try &amp; Oppressive Enforcement"/>
+    <card blueprintId="2_128o" horizontal="false" title="There'll Be Hell To Pay"/>
+    <card blueprintId="2_128o" horizontal="false" title="There'll Be Hell To Pay"/>
+    <card blueprintId="12_131o" horizontal="false" title="Do They Have A Code Clearance?"/>
+    <card blueprintId="5_110o" horizontal="false" title="Ability, Ability, Ability"/>
     <card blueprintId="8_131" horizontal="false" title="Search And Destroy"/>
     <card blueprintId="7_244" horizontal="false" title="Tatooine Occupation"/>
     <card blueprintId="6_143" horizontal="false" title="Den Of Thieves"/>
+    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
     <card blueprintId="12_159" horizontal="false" title="Squabbling Delegates"/>
     <card blueprintId="12_159" horizontal="false" title="Squabbling Delegates"/>
     <card blueprintId="12_156" horizontal="false" title="On The Payroll Of The Trade Federation"/>
@@ -60,4 +51,16 @@
     <card blueprintId="9_137" horizontal="false" title="Imperial Command"/>
     <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
     <card blueprintId="6_151" horizontal="false" title="Abyssin Ornament"/>
+    <card blueprintId="12_167" horizontal="true" title="Coruscant: Galactic Senate"/>
+    <card blueprintId="7_275" horizontal="false" title="Coruscant"/>
+    <card blueprintId="12_175" horizontal="false" title="Tatooine"/>
+    <card blueprintId="12_177" horizontal="true" title="Tatooine: Mos Espa Docking Bay"/>
+    <card blueprintId="1_291" horizontal="true" title="Tatooine: Docking Bay 94"/>
+    <card blueprintId="7_282" horizontal="true" title="Executor: Docking Bay"/>
+    <card blueprintId="9_154" horizontal="false" title="Chimaera"/>
+    <card blueprintId="4_167" horizontal="false" title="Executor"/>
+    <card blueprintId="110_12o" horizontal="false" title="Zuckuss In Mist Hunter"/>
+    <card blueprintId="109_8" horizontal="false" title="Boba Fett In Slave I"/>
+    <card blueprintId="3_154" horizontal="false" title="Blizzard 1"/>
+    <card blueprintId="8_170" horizontal="false" title="Tempest 1"/>
 </deck>

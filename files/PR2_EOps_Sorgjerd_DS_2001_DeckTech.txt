@@ -1,13 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="9_145" horizontal="true" title="Death Star II: Docking Bay"/>
-    <card blueprintId="8_157" horizontal="false" title="Endor"/>
-    <card blueprintId="8_159" horizontal="true" title="Endor: Back Door"/>
-    <card blueprintId="8_160" horizontal="true" title="Endor: Bunker"/>
-    <card blueprintId="8_161" horizontal="true" title="Endor: Dark Forest"/>
-    <card blueprintId="8_164" horizontal="true" title="Endor: Forest Clearing"/>
-    <card blueprintId="8_166" horizontal="true" title="Endor: Landing Platform (Docking Bay)"/>
-    <card blueprintId="7_282" horizontal="true" title="Executor: Docking Bay"/>
+    <card blueprintId="8_167" horizontal="false" title="Endor Operations"/>
+    <card blueprintId="9_96" horizontal="false" title="We're In Attack Position Now"/>
     <card blueprintId="109_6" horizontal="false" title="4-LOM With Concussion Rifle"/>
     <card blueprintId="3_82" horizontal="false" title="Admiral Ozzel"/>
     <card blueprintId="9_98" horizontal="false" title="Admiral Piett"/>
@@ -28,20 +22,6 @@
     <card blueprintId="8_113" horizontal="false" title="Sergeant Irol"/>
     <card blueprintId="9_120" horizontal="false" title="Sim Aloo"/>
     <card blueprintId="10_51" horizontal="false" title="The Emperor"/>
-    <card blueprintId="109_8" horizontal="false" title="Boba Fett In Slave I"/>
-    <card blueprintId="7_301" horizontal="false" title="Bossk In Hound's Tooth"/>
-    <card blueprintId="9_154" horizontal="false" title="Chimaera"/>
-    <card blueprintId="7_302" horizontal="false" title="Death Squadron Star Destroyer"/>
-    <card blueprintId="7_302" horizontal="false" title="Death Squadron Star Destroyer"/>
-    <card blueprintId="109_10" horizontal="false" title="Dengar In Punishing One"/>
-    <card blueprintId="4_167" horizontal="false" title="Executor"/>
-    <card blueprintId="110_12" horizontal="false" title="Zuckuss In Mist Hunter"/>
-    <card blueprintId="8_169" horizontal="false" title="Speeder Bike"/>
-    <card blueprintId="8_169" horizontal="false" title="Speeder Bike"/>
-    <card blueprintId="8_169" horizontal="false" title="Speeder Bike"/>
-    <card blueprintId="8_170" horizontal="false" title="Tempest 1"/>
-    <card blueprintId="110_11" horizontal="false" title="Mara Jade's Lightsaber"/>
-    <card blueprintId="1_324" horizontal="false" title="Vader's Lightsaber"/>
     <card blueprintId="8_118" horizontal="false" title="Battle Order"/>
     <card blueprintId="8_124" horizontal="false" title="Establish Secret Base"/>
     <card blueprintId="8_126" horizontal="false" title="Imperial Arrest Order"/>
@@ -58,6 +38,26 @@
     <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
     <card blueprintId="3_136" horizontal="false" title="Tactical Support"/>
     <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
-    <card blueprintId="9_96" horizontal="false" title="We're In Attack Position Now"/>
-    <card blueprintId="8_167" horizontal="false" title="Endor Operations"/>
+    <card blueprintId="9_145" horizontal="true" title="Death Star II: Docking Bay"/>
+    <card blueprintId="8_157" horizontal="false" title="Endor"/>
+    <card blueprintId="8_159" horizontal="true" title="Endor: Back Door"/>
+    <card blueprintId="8_160" horizontal="true" title="Endor: Bunker"/>
+    <card blueprintId="8_161" horizontal="true" title="Endor: Dark Forest"/>
+    <card blueprintId="8_164" horizontal="true" title="Endor: Forest Clearing"/>
+    <card blueprintId="8_166" horizontal="true" title="Endor: Landing Platform (Docking Bay)"/>
+    <card blueprintId="7_282" horizontal="true" title="Executor: Docking Bay"/>
+    <card blueprintId="109_8" horizontal="false" title="Boba Fett In Slave I"/>
+    <card blueprintId="7_301" horizontal="false" title="Bossk In Hound's Tooth"/>
+    <card blueprintId="9_154" horizontal="false" title="Chimaera"/>
+    <card blueprintId="7_302" horizontal="false" title="Death Squadron Star Destroyer"/>
+    <card blueprintId="7_302" horizontal="false" title="Death Squadron Star Destroyer"/>
+    <card blueprintId="109_10" horizontal="false" title="Dengar In Punishing One"/>
+    <card blueprintId="4_167" horizontal="false" title="Executor"/>
+    <card blueprintId="110_12o" horizontal="false" title="Zuckuss In Mist Hunter"/>
+    <card blueprintId="8_169" horizontal="false" title="Speeder Bike"/>
+    <card blueprintId="8_169" horizontal="false" title="Speeder Bike"/>
+    <card blueprintId="8_169" horizontal="false" title="Speeder Bike"/>
+    <card blueprintId="8_170" horizontal="false" title="Tempest 1"/>
+    <card blueprintId="110_11" horizontal="false" title="Mara Jade's Lightsaber"/>
+    <card blueprintId="1_324" horizontal="false" title="Vader's Lightsaber"/>
 </deck>

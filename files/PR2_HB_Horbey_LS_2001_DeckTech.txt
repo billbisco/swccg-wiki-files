@@ -1,12 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="7_123" horizontal="false" title="Rendezvous Point"/>
-    <card blueprintId="8_68" horizontal="false" title="Endor"/>
-    <card blueprintId="1_126" horizontal="false" title="Kessel"/>
-    <card blueprintId="1_135" horizontal="false" title="Yavin 4"/>
-    <card blueprintId="6_83" horizontal="false" title="Kiffex"/>
-    <card blueprintId="7_110" horizontal="false" title="Bothawui"/>
-    <card blueprintId="7_121" horizontal="true" title="Forest"/>
+    <!-- Forest played: GEMP has no card with its text; 7_121 (Forest) stands in -->
+    <card blueprintId="7_136o" horizontal="false" title="Hidden Base"/>
     <card blueprintId="108_4" horizontal="false" title="Obi-Wan With Lightsaber"/>
     <card blueprintId="108_3" horizontal="false" title="Luke With Lightsaber"/>
     <card blueprintId="7_20" horizontal="false" title="Harc Seff"/>
@@ -23,8 +18,8 @@
     <card blueprintId="8_34" horizontal="false" title="Aim High"/>
     <card blueprintId="9_47" horizontal="false" title="Your Insight Serves You Well"/>
     <card blueprintId="9_33" horizontal="false" title="Honor Of The Jedi"/>
-    <card blueprintId="7_68" horizontal="false" title="Legendary Starfighter"/>
-    <card blueprintId="5_20" horizontal="false" title="Civil Disorder"/>
+    <card blueprintId="7_68o" horizontal="false" title="Legendary Starfighter"/>
+    <card blueprintId="5_20o" horizontal="false" title="Civil Disorder"/>
     <card blueprintId="4_30" horizontal="false" title="Order To Engage"/>
     <card blueprintId="6_77" horizontal="false" title="The Signal"/>
     <card blueprintId="6_77" horizontal="false" title="The Signal"/>
@@ -41,8 +36,13 @@
     <card blueprintId="7_98" horizontal="false" title="Power Pivot"/>
     <card blueprintId="4_66" horizontal="false" title="Transmission Terminated"/>
     <card blueprintId="4_66" horizontal="false" title="Transmission Terminated"/>
-    <card blueprintId="7_162" horizontal="false" title="X-wing Laser Cannon"/>
-    <card blueprintId="7_136" horizontal="false" title="Hidden Base"/>
+    <card blueprintId="7_123o" horizontal="false" title="Rendezvous Point"/>
+    <card blueprintId="8_68" horizontal="false" title="Endor"/>
+    <card blueprintId="1_126" horizontal="false" title="Kessel"/>
+    <card blueprintId="1_135" horizontal="false" title="Yavin 4"/>
+    <card blueprintId="6_83" horizontal="false" title="Kiffex"/>
+    <card blueprintId="7_110o" horizontal="false" title="Bothawui"/>
+    <card blueprintId="7_121" horizontal="true" title="Forest"/>
     <card blueprintId="1_146" horizontal="false" title="X-wing"/>
     <card blueprintId="1_146" horizontal="false" title="X-wing"/>
     <card blueprintId="1_146" horizontal="false" title="X-wing"/>
@@ -58,4 +58,5 @@
     <card blueprintId="1_146" horizontal="false" title="X-wing"/>
     <card blueprintId="1_146" horizontal="false" title="X-wing"/>
     <card blueprintId="109_2" horizontal="false" title="Lando In Millennium Falcon"/>
+    <card blueprintId="7_162" horizontal="false" title="X-wing Laser Cannon"/>
 </deck>

@@ -1,18 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="7_136" horizontal="false" title="Hidden Base"/>
-    <card blueprintId="3_55" horizontal="false" title="Hoth"/>
-    <card blueprintId="7_123" horizontal="false" title="Rendezvous Point"/>
-    <card blueprintId="11_44" horizontal="true" title="Tatooine: Podrace Arena"/>
-    <card blueprintId="1_127" horizontal="false" title="Tatooine"/>
-    <card blueprintId="1_128" horizontal="true" title="Tatooine: Cantina"/>
-    <card blueprintId="1_133" horizontal="true" title="Tatooine: Mos Eisley"/>
-    <card blueprintId="11_45" horizontal="true" title="Tatooine: Podracer Bay"/>
-    <card blueprintId="4_84" horizontal="false" title="Dagobah"/>
-    <card blueprintId="4_89" horizontal="true" title="Dagobah: Yoda's Hut"/>
-    <card blueprintId="11_47" horizontal="false" title="Anakin's Podracer"/>
-    <card blueprintId="11_24" horizontal="false" title="Boonta Eve Podrace"/>
-    <card blueprintId="11_25" horizontal="false" title="I Did It!"/>
+    <!-- Fall Of The Legend played: GEMP has no card with its text; 5_47 (Fall Of The Legend) stands in -->
+    <!-- Millennium Falcon played: GEMP has no card with its text; 1_143 (Millennium Falcon) stands in -->
+    <card blueprintId="7_136o" horizontal="false" title="Hidden Base"/>
     <card blueprintId="10_3" horizontal="false" title="Chewbacca, Protector"/>
     <card blueprintId="11_8" horizontal="false" title="Padme Naberrie"/>
     <card blueprintId="10_5" horizontal="false" title="Corran Horn"/>
@@ -30,14 +20,11 @@
     <card blueprintId="11_12" horizontal="false" title="Shmi Skywalker"/>
     <card blueprintId="112_3" horizontal="false" title="Lando With Vibro-Ax"/>
     <card blueprintId="112_3" horizontal="false" title="Lando With Vibro-Ax"/>
-    <card blueprintId="1_157" horizontal="false" title="Obi-Wan's Lightsaber"/>
-    <card blueprintId="1_157" horizontal="false" title="Obi-Wan's Lightsaber"/>
-    <card blueprintId="11_49" horizontal="false" title="Qui-Gon Jinn's Lightsaber"/>
-    <card blueprintId="1_143" horizontal="false" title="Millennium Falcon"/>
-    <card blueprintId="10_17" horizontal="false" title="Outrider"/>
     <card blueprintId="7_77" horizontal="false" title="Tatooine Celebration"/>
     <card blueprintId="7_78" horizontal="false" title="The Planet That It's Farthest From"/>
     <card blueprintId="9_39" horizontal="false" title="Squadron Assignments"/>
+    <card blueprintId="11_24" horizontal="false" title="Boonta Eve Podrace"/>
+    <card blueprintId="11_25o" horizontal="false" title="I Did It!"/>
     <card blueprintId="11_39" horizontal="false" title="Podrace Prep"/>
     <card blueprintId="1_82" horizontal="false" title="Gift Of The Mentor"/>
     <card blueprintId="1_82" horizontal="false" title="Gift Of The Mentor"/>
@@ -60,4 +47,19 @@
     <card blueprintId="5_38" horizontal="false" title="Clash Of Sabers"/>
     <card blueprintId="11_30" horizontal="false" title="A Step Backward"/>
     <card blueprintId="11_30" horizontal="false" title="A Step Backward"/>
+    <card blueprintId="3_55" horizontal="false" title="Hoth"/>
+    <card blueprintId="7_123o" horizontal="false" title="Rendezvous Point"/>
+    <card blueprintId="11_44" horizontal="true" title="Tatooine: Podrace Arena"/>
+    <card blueprintId="1_127" horizontal="false" title="Tatooine"/>
+    <card blueprintId="1_128" horizontal="true" title="Tatooine: Cantina"/>
+    <card blueprintId="1_133" horizontal="true" title="Tatooine: Mos Eisley"/>
+    <card blueprintId="11_45" horizontal="true" title="Tatooine: Podracer Bay"/>
+    <card blueprintId="4_84o" horizontal="false" title="Dagobah"/>
+    <card blueprintId="4_89" horizontal="true" title="Dagobah: Yoda's Hut"/>
+    <card blueprintId="11_47" horizontal="false" title="Anakin's Podracer"/>
+    <card blueprintId="1_143" horizontal="false" title="Millennium Falcon"/>
+    <card blueprintId="10_17" horizontal="false" title="Outrider"/>
+    <card blueprintId="1_157" horizontal="false" title="Obi-Wan's Lightsaber"/>
+    <card blueprintId="1_157" horizontal="false" title="Obi-Wan's Lightsaber"/>
+    <card blueprintId="11_49" horizontal="false" title="Qui-Gon Jinn's Lightsaber"/>
 </deck>

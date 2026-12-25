@@ -1,10 +1,45 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Arica played: GEMP has no card with its text; 10_31 (Arica) stands in -->
     <card blueprintId="7_299" horizontal="false" title="ISB Operations"/>
-    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
+    <card blueprintId="3_90" horizontal="false" title="Probe Droid"/>
+    <card blueprintId="3_90" horizontal="false" title="Probe Droid"/>
+    <card blueprintId="3_90" horizontal="false" title="Probe Droid"/>
+    <card blueprintId="3_90" horizontal="false" title="Probe Droid"/>
+    <card blueprintId="3_90" horizontal="false" title="Probe Droid"/>
+    <card blueprintId="3_90" horizontal="false" title="Probe Droid"/>
+    <card blueprintId="3_90" horizontal="false" title="Probe Droid"/>
+    <card blueprintId="3_90" horizontal="false" title="Probe Droid"/>
+    <card blueprintId="3_90" horizontal="false" title="Probe Droid"/>
+    <card blueprintId="3_90" horizontal="false" title="Probe Droid"/>
+    <card blueprintId="3_82" horizontal="false" title="Admiral Ozzel"/>
+    <card blueprintId="9_106" horizontal="false" title="Commander Merrejk"/>
+    <card blueprintId="10_31" horizontal="false" title="Arica"/>
+    <card blueprintId="1_163o" horizontal="false" title="5D6-RA-7 (Fivedesix)"/>
+    <card blueprintId="106_11" horizontal="false" title="Chall Bekan"/>
+    <card blueprintId="2_98" horizontal="false" title="Officer Evax"/>
+    <card blueprintId="9_101o" horizontal="false" title="Captain Jonus"/>
+    <card blueprintId="8_110" horizontal="false" title="Navy Trooper Vesden"/>
+    <card blueprintId="2_95" horizontal="false" title="Lt. Pol Treidum"/>
+    <card blueprintId="8_99" horizontal="false" title="Corporal Oberk"/>
+    <card blueprintId="11_53" horizontal="false" title="Daroe"/>
     <card blueprintId="12_135" horizontal="false" title="Imperial Arrest Order &amp; Secret Plans"/>
     <card blueprintId="10_52" horizontal="false" title="There Is No Try &amp; Oppressive Enforcement"/>
     <card blueprintId="12_143" horizontal="false" title="Wipe Them Out, All Of Them"/>
+    <card blueprintId="1_230" horizontal="false" title="Sunsdown"/>
+    <card blueprintId="1_230" horizontal="false" title="Sunsdown"/>
+    <card blueprintId="1_230" horizontal="false" title="Sunsdown"/>
+    <card blueprintId="2_128o" horizontal="false" title="There'll Be Hell To Pay"/>
+    <card blueprintId="7_244" horizontal="false" title="Tatooine Occupation"/>
+    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
+    <card blueprintId="7_257" horizontal="false" title="Masterful Move"/>
+    <card blueprintId="7_257" horizontal="false" title="Masterful Move"/>
+    <card blueprintId="7_257" horizontal="false" title="Masterful Move"/>
+    <card blueprintId="2_132o" horizontal="false" title="Ghhhk"/>
+    <card blueprintId="2_132o" horizontal="false" title="Ghhhk"/>
+    <card blueprintId="2_132o" horizontal="false" title="Ghhhk"/>
+    <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
+    <card blueprintId="6_151" horizontal="false" title="Abyssin Ornament"/>
     <card blueprintId="7_275" horizontal="false" title="Coruscant"/>
     <card blueprintId="1_289" horizontal="false" title="Tatooine"/>
     <card blueprintId="1_289" horizontal="false" title="Tatooine"/>
@@ -26,38 +61,4 @@
     <card blueprintId="7_302" horizontal="false" title="Death Squadron Star Destroyer"/>
     <card blueprintId="7_302" horizontal="false" title="Death Squadron Star Destroyer"/>
     <card blueprintId="7_302" horizontal="false" title="Death Squadron Star Destroyer"/>
-    <card blueprintId="3_90" horizontal="false" title="Probe Droid"/>
-    <card blueprintId="3_90" horizontal="false" title="Probe Droid"/>
-    <card blueprintId="3_90" horizontal="false" title="Probe Droid"/>
-    <card blueprintId="3_90" horizontal="false" title="Probe Droid"/>
-    <card blueprintId="3_90" horizontal="false" title="Probe Droid"/>
-    <card blueprintId="3_90" horizontal="false" title="Probe Droid"/>
-    <card blueprintId="3_90" horizontal="false" title="Probe Droid"/>
-    <card blueprintId="3_90" horizontal="false" title="Probe Droid"/>
-    <card blueprintId="3_90" horizontal="false" title="Probe Droid"/>
-    <card blueprintId="3_90" horizontal="false" title="Probe Droid"/>
-    <card blueprintId="3_82" horizontal="false" title="Admiral Ozzel"/>
-    <card blueprintId="9_106" horizontal="false" title="Commander Merrejk"/>
-    <card blueprintId="10_31" horizontal="false" title="Arica"/>
-    <card blueprintId="1_163" horizontal="false" title="5D6-RA-7 (Fivedesix)"/>
-    <card blueprintId="106_11" horizontal="false" title="Chall Bekan"/>
-    <card blueprintId="2_98" horizontal="false" title="Officer Evax"/>
-    <card blueprintId="9_101" horizontal="false" title="Captain Jonus"/>
-    <card blueprintId="8_110" horizontal="false" title="Navy Trooper Vesden"/>
-    <card blueprintId="2_95" horizontal="false" title="Lt. Pol Treidum"/>
-    <card blueprintId="8_99" horizontal="false" title="Corporal Oberk"/>
-    <card blueprintId="11_53" horizontal="false" title="Daroe"/>
-    <card blueprintId="7_257" horizontal="false" title="Masterful Move"/>
-    <card blueprintId="7_257" horizontal="false" title="Masterful Move"/>
-    <card blueprintId="7_257" horizontal="false" title="Masterful Move"/>
-    <card blueprintId="2_132" horizontal="false" title="Ghhhk"/>
-    <card blueprintId="2_132" horizontal="false" title="Ghhhk"/>
-    <card blueprintId="2_132" horizontal="false" title="Ghhhk"/>
-    <card blueprintId="1_230" horizontal="false" title="Sunsdown"/>
-    <card blueprintId="1_230" horizontal="false" title="Sunsdown"/>
-    <card blueprintId="1_230" horizontal="false" title="Sunsdown"/>
-    <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
-    <card blueprintId="2_128" horizontal="false" title="There'll Be Hell To Pay"/>
-    <card blueprintId="7_244" horizontal="false" title="Tatooine Occupation"/>
-    <card blueprintId="6_151" horizontal="false" title="Abyssin Ornament"/>
 </deck>
