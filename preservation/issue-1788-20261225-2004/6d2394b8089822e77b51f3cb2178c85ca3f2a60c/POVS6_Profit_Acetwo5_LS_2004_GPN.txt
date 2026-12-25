@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- Chewbacca (V) (Virtual Set 3: Revolution) (Original) played: GEMP has no card with its text; 1103_4 (Chewbacca) stands in -->
+    <!-- Bionic Hand (V) (Virtual Set 6: City In The Clouds) (Original) played: GEMP has no card with its text; 1106_4 (Bionic Hand) stands in -->
+    <!-- Seeking An Audience (V) (Virtual Set 6: City In The Clouds) (Revised 2004) played: GEMP has no card with its text; 1106_20 (Seeking An Audience) stands in -->
+    <!-- Sai'torr Kal Fas (V) (Virtual Set 1: Legacy) (Numbered) played: GEMP has no card with its text; 1101_6 (Sai'torr Kal Fas) stands in -->
+    <!-- Old Ben (Decipher Errata 1998) played: GEMP has no card with its text; 1_100 (Old Ben) stands in -->
+    <!-- Redemption (V) (Virtual Set 6: City In The Clouds) (Revised 2004) played: GEMP has no card with its text; 1106_19 (Redemption) stands in -->
+    <!-- Leia's Sporting Blaster (V) (Virtual Set 3: Revolution) (Original) played: GEMP has no card with its text; 1103_13 (Leia's Sporting Blaster) stands in -->
+    <card blueprintId="110_4" horizontal="false" title="You Can Either Profit By This..."/>
+    <card blueprintId="110_2" horizontal="false" title="Master Luke"/>
+    <card blueprintId="110_2" horizontal="false" title="Master Luke"/>
+    <card blueprintId="110_2" horizontal="false" title="Master Luke"/>
+    <card blueprintId="108_3" horizontal="false" title="Luke With Lightsaber"/>
+    <card blueprintId="5_7" horizontal="false" title="Princess Leia"/>
+    <card blueprintId="108_2" horizontal="false" title="Leia With Blaster Rifle"/>
+    <card blueprintId="8_15" horizontal="false" title="General Solo"/>
+    <card blueprintId="8_2" horizontal="false" title="Chewbacca Of Kashyyyk"/>
+    <card blueprintId="1103_4" horizontal="false" title="Chewbacca"/>
+    <card blueprintId="112_3" horizontal="false" title="Lando With Vibro-Ax"/>
+    <card blueprintId="112_3" horizontal="false" title="Lando With Vibro-Ax"/>
+    <card blueprintId="11_8" horizontal="false" title="Padme Naberrie"/>
+    <card blueprintId="10_18" horizontal="false" title="Owen Lars &amp; Beru Lars"/>
+    <card blueprintId="7_4d" horizontal="false" title="Ben Kenobi"/>
+    <card blueprintId="7_4d" horizontal="false" title="Ben Kenobi"/>
+    <card blueprintId="11_10" horizontal="false" title="Qui-Gon Jinn"/>
+    <card blueprintId="2_14" horizontal="false" title="R2-D2 (Artoo-Detoo)"/>
+    <card blueprintId="1_5" horizontal="false" title="C-3PO (See-Threepio)"/>
+    <card blueprintId="1106_4" horizontal="false" title="Bionic Hand"/>
+    <card blueprintId="1_40" horizontal="false" title="Tatooine Utility Belt"/>
+    <card blueprintId="5_28" horizontal="false" title="Leia Of Alderaan"/>
+    <card blueprintId="8_35" horizontal="false" title="Battle Plan"/>
+    <card blueprintId="1106_6o" horizontal="false" title="Civil Disorder"/>
+    <card blueprintId="1106_20" horizontal="false" title="Seeking An Audience"/>
+    <card blueprintId="11_21" horizontal="false" title="The Camp"/>
+    <card blueprintId="1_61" horizontal="false" title="Restricted Deployment"/>
+    <card blueprintId="1_54o" horizontal="false" title="Lightsaber Proficiency"/>
+    <card blueprintId="1101_6" horizontal="false" title="Sai'torr Kal Fas"/>
+    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
+    <card blueprintId="1_110" horizontal="false" title="Skywalkers"/>
+    <card blueprintId="1_92" horizontal="false" title="Jedi Presence"/>
+    <card blueprintId="5_63" horizontal="false" title="Protector"/>
+    <card blueprintId="1_100" horizontal="false" title="Old Ben"/>
+    <card blueprintId="1_100" horizontal="false" title="Old Ben"/>
+    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
+    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
+    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
+    <card blueprintId="1_90" horizontal="false" title="It Could Be Worse"/>
+    <card blueprintId="1_90" horizontal="false" title="It Could Be Worse"/>
+    <card blueprintId="1_91" horizontal="false" title="I've Got A Bad Feeling About This"/>
+    <card blueprintId="6_70" horizontal="false" title="Life Debt"/>
+    <card blueprintId="7_102" horizontal="false" title="Slight Weapons Malfunction"/>
+    <card blueprintId="6_62" horizontal="false" title="Choke"/>
+    <card blueprintId="6_62" horizontal="false" title="Choke"/>
+    <card blueprintId="112_9" horizontal="true" title="Tatooine: Hutt Trade Route (Desert)"/>
+    <card blueprintId="11_46" horizontal="true" title="Tatooine: Slave Quarters"/>
+    <card blueprintId="7_126" horizontal="true" title="Spaceport Docking Bay"/>
+    <card blueprintId="7_131" horizontal="true" title="Tatooine: Jabba's Palace"/>
+    <card blueprintId="6_81" horizontal="true" title="Jabba's Palace: Audience Chamber"/>
+    <card blueprintId="6_83" horizontal="false" title="Kiffex"/>
+    <card blueprintId="1106_19" horizontal="false" title="Redemption"/>
+    <card blueprintId="7_149" horizontal="false" title="Spiral"/>
+    <card blueprintId="1106_5o" horizontal="false" title="Bright Hope"/>
+    <card blueprintId="1103_13" horizontal="false" title="Leia's Sporting Blaster"/>
+    <card blueprintId="3_71" horizontal="false" title="Anakin's Lightsaber"/>
+    <card blueprintId="1_157" horizontal="false" title="Obi-Wan's Lightsaber"/>
+    <card blueprintId="1_157" horizontal="false" title="Obi-Wan's Lightsaber"/>
+    <card blueprintId="11_49" horizontal="false" title="Qui-Gon Jinn's Lightsaber"/>
+</deck>

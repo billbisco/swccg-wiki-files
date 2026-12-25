@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- Han (V) (Virtual Set 3: Revolution) (Original) played: GEMP has no card with its text; 1103_11 (Han) stands in -->
+    <!-- 2-1B (Too-Onebee) (V) (Virtual Set 4: Battle Of Hoth) (Original) played: GEMP has no card with its text; 1104_1 (2-1B (Too-Onebee)) stands in -->
+    <!-- Mercenary Armor (V) (Virtual Set 7: Shadows Of The Empire) (Original) played: GEMP has no card with its text; 1107_7 (Mercenary Armor) stands in -->
+    <!-- Bionic Hand (V) (Virtual Set 6: City In The Clouds) (Original) played: GEMP has no card with its text; 1106_4 (Bionic Hand) stands in -->
+    <!-- Sai'torr Kal Fas (V) (Virtual Set 1: Legacy) (Numbered) played: GEMP has no card with its text; 1101_6 (Sai'torr Kal Fas) stands in -->
+    <!-- Rycar Ryjerd (V) (Virtual Set 2: Our Most Desperate Hour) (Original) played: GEMP has no card with its text; 1102_21 (Rycar Ryjerd) stands in -->
+    <!-- Impressive, Most Impressive (V) (Virtual Set 7: Shadows Of The Empire) (Original) played: GEMP has no card with its text; 1107_4 (Impressive, Most Impressive) stands in -->
+    <!-- Escape Pod (V) (Virtual Set 2: Our Most Desperate Hour) (Original) played: GEMP has no card with its text; 1102_6 (Escape Pod) stands in -->
+    <!-- Redemption (V) (Virtual Set 6: City In The Clouds) (Revised 2004) played: GEMP has no card with its text; 1106_19 (Redemption) stands in -->
+    <card blueprintId="9_61" horizontal="false" title="There Is Good In Him"/>
+    <card blueprintId="9_24" horizontal="false" title="Luke Skywalker, Jedi Knight"/>
+    <card blueprintId="108_4" horizontal="false" title="Obi-Wan With Lightsaber"/>
+    <card blueprintId="108_4" horizontal="false" title="Obi-Wan With Lightsaber"/>
+    <card blueprintId="1103_11" horizontal="false" title="Han"/>
+    <card blueprintId="1106_17o" horizontal="false" title="Princess Leia"/>
+    <card blueprintId="10_24" horizontal="false" title="Talon Karrde"/>
+    <card blueprintId="1104_1" horizontal="false" title="2-1B (Too-Onebee)"/>
+    <card blueprintId="10_5" horizontal="false" title="Corran Horn"/>
+    <card blueprintId="10_5" horizontal="false" title="Corran Horn"/>
+    <card blueprintId="1105_25o" horizontal="false" title="Yoda"/>
+    <card blueprintId="9_31" horizontal="false" title="Wedge Antilles, Red Squadron Leader"/>
+    <card blueprintId="8_23" horizontal="false" title="Orrimaarko"/>
+    <card blueprintId="1107_1o" horizontal="false" title="Chewbacca, Protector"/>
+    <card blueprintId="10_12" horizontal="false" title="Mirax Terrik"/>
+    <card blueprintId="1107_6o" horizontal="false" title="LE-BO2D9 (Leebo)"/>
+    <card blueprintId="4_7d" horizontal="false" title="Vine Snake"/>
+    <card blueprintId="4_7d" horizontal="false" title="Vine Snake"/>
+    <card blueprintId="1107_7" horizontal="false" title="Mercenary Armor"/>
+    <card blueprintId="1106_4" horizontal="false" title="Bionic Hand"/>
+    <card blueprintId="9_34" horizontal="false" title="I Feel The Conflict"/>
+    <card blueprintId="1101_6" horizontal="false" title="Sai'torr Kal Fas"/>
+    <card blueprintId="1102_21" horizontal="false" title="Rycar Ryjerd"/>
+    <card blueprintId="13_11o" horizontal="false" title="Colo Claw Fish"/>
+    <card blueprintId="1_54o" horizontal="false" title="Lightsaber Proficiency"/>
+    <card blueprintId="1106_6o" horizontal="false" title="Civil Disorder"/>
+    <card blueprintId="11_19" horizontal="false" title="I Can't Believe He's Gone"/>
+    <card blueprintId="3_32o" horizontal="false" title="Bacta Tank"/>
+    <card blueprintId="1105_6o" horizontal="false" title="Flash Of Insight"/>
+    <card blueprintId="1105_6o" horizontal="false" title="Flash Of Insight"/>
+    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
+    <card blueprintId="1107_4" horizontal="false" title="Impressive, Most Impressive"/>
+    <card blueprintId="1107_4" horizontal="false" title="Impressive, Most Impressive"/>
+    <card blueprintId="6_74" horizontal="false" title="Skull"/>
+    <card blueprintId="6_74" horizontal="false" title="Skull"/>
+    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
+    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
+    <card blueprintId="5_50" horizontal="false" title="Higher Ground"/>
+    <card blueprintId="5_50" horizontal="false" title="Higher Ground"/>
+    <card blueprintId="1_97" horizontal="false" title="Nabrun Leids"/>
+    <card blueprintId="1_97" horizontal="false" title="Nabrun Leids"/>
+    <card blueprintId="1102_6" horizontal="false" title="Escape Pod"/>
+    <card blueprintId="1102_6" horizontal="false" title="Escape Pod"/>
+    <card blueprintId="11_29" horizontal="false" title="A Jedi's Resilience"/>
+    <card blueprintId="10_4" horizontal="false" title="Control &amp; Tunnel Vision"/>
+    <card blueprintId="10_4" horizontal="false" title="Control &amp; Tunnel Vision"/>
+    <card blueprintId="4_70" horizontal="false" title="We Don't Need Their Scum"/>
+    <card blueprintId="8_76" horizontal="true" title="Endor: Landing Platform (Docking Bay)"/>
+    <card blueprintId="8_71" horizontal="true" title="Endor: Chief Chirpa's Hut"/>
+    <card blueprintId="4_89" horizontal="true" title="Dagobah: Yoda's Hut"/>
+    <card blueprintId="2_63" horizontal="true" title="Dejarik Hologameboard"/>
+    <card blueprintId="1106_19" horizontal="false" title="Redemption"/>
+    <card blueprintId="1106_5o" horizontal="false" title="Bright Hope"/>
+    <card blueprintId="1106_5o" horizontal="false" title="Bright Hope"/>
+    <card blueprintId="7_149" horizontal="false" title="Spiral"/>
+    <card blueprintId="1107_9o" horizontal="false" title="Tantive IV"/>
+    <card blueprintId="9_90" horizontal="false" title="Luke's Lightsaber"/>
+    <card blueprintId="7_161" horizontal="false" title="Leia's Blaster Rifle"/>
+    <card blueprintId="6_90o" horizontal="false" title="Vibro-Ax"/>
+    <card blueprintId="3_71" horizontal="false" title="Anakin's Lightsaber"/>
+    <card blueprintId="1101_4o" horizontal="false" title="Han's Heavy Blaster Pistol"/>
+</deck>

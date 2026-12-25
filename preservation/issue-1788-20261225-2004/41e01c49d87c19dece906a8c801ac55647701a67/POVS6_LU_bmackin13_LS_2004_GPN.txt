@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- Bionic Hand (V) (Virtual Set 6: City In The Clouds) (Original) played: GEMP has no card with its text; 1106_4 (Bionic Hand) stands in -->
+    <!-- Corellia (Decipher Errata 1998) played: GEMP has no card with its text; 2_61 (Corellia) stands in -->
+    <!-- Farm played: GEMP has no card with its text; 7_120 (Farm) stands in -->
+    <!-- Forest played: GEMP has no card with its text; 7_121 (Forest) stands in -->
+    <!-- Jungle played: GEMP has no card with its text; 7_122 (Jungle) stands in -->
+    <!-- Spaceport Street played: GEMP has no card with its text; 7_127 (Spaceport Street) stands in -->
+    <!-- Affect Mind (V) (Virtual Set 2: Our Most Desperate Hour) (Original) played: GEMP has no card with its text; 1102_1 (Affect Mind) stands in -->
+    <card blueprintId="7_137" horizontal="false" title="Local Uprising"/>
+    <card blueprintId="9_5" horizontal="false" title="Taking Them With Us"/>
+    <card blueprintId="10_6" horizontal="false" title="Dash Rendar"/>
+    <card blueprintId="11_4" horizontal="false" title="Jar Jar Binks"/>
+    <card blueprintId="7_32" horizontal="false" title="Melas"/>
+    <card blueprintId="10_24" horizontal="false" title="Talon Karrde"/>
+    <card blueprintId="7_44" horizontal="false" title="Tawss Khaa"/>
+    <card blueprintId="12_16" horizontal="false" title="Master Qui-Gon"/>
+    <card blueprintId="9_6" horizontal="false" title="Admiral Ackbar"/>
+    <card blueprintId="10_3" horizontal="false" title="Chewbacca, Protector"/>
+    <card blueprintId="7_13" horizontal="false" title="Corellia Operative"/>
+    <card blueprintId="7_13" horizontal="false" title="Corellia Operative"/>
+    <card blueprintId="7_13" horizontal="false" title="Corellia Operative"/>
+    <card blueprintId="7_13" horizontal="false" title="Corellia Operative"/>
+    <card blueprintId="7_13" horizontal="false" title="Corellia Operative"/>
+    <card blueprintId="7_13" horizontal="false" title="Corellia Operative"/>
+    <card blueprintId="7_13" horizontal="false" title="Corellia Operative"/>
+    <card blueprintId="7_13" horizontal="false" title="Corellia Operative"/>
+    <card blueprintId="7_13" horizontal="false" title="Corellia Operative"/>
+    <card blueprintId="10_5" horizontal="false" title="Corran Horn"/>
+    <card blueprintId="9_12o" horizontal="false" title="First Officer Thaneespi"/>
+    <card blueprintId="8_15" horizontal="false" title="General Solo"/>
+    <card blueprintId="13_29o" horizontal="false" title="Leia, Rebel Princess"/>
+    <card blueprintId="10_10" horizontal="false" title="Luke Skywalker, Rebel Scout"/>
+    <card blueprintId="10_18" horizontal="false" title="Owen Lars &amp; Beru Lars"/>
+    <card blueprintId="13_33" horizontal="false" title="Obi-Wan Kenobi, Jedi Knight"/>
+    <card blueprintId="11_8" horizontal="false" title="Padme Naberrie"/>
+    <card blueprintId="12_24" horizontal="false" title="Ric Olie"/>
+    <card blueprintId="1106_4" horizontal="false" title="Bionic Hand"/>
+    <card blueprintId="13_5" horizontal="false" title="An Unusual Amount Of Fear"/>
+    <card blueprintId="9_38" horizontal="false" title="Menace Fades"/>
+    <card blueprintId="1_54o" horizontal="false" title="Lightsaber Proficiency"/>
+    <card blueprintId="14_37" horizontal="false" title="They Win This Round"/>
+    <card blueprintId="11_24" horizontal="false" title="Boonta Eve Podrace"/>
+    <card blueprintId="11_25o" horizontal="false" title="I Did It!"/>
+    <card blueprintId="11_39" horizontal="false" title="Podrace Prep"/>
+    <card blueprintId="10_1" horizontal="false" title="Alter &amp; Friendly Fire"/>
+    <card blueprintId="1_82" horizontal="false" title="Gift Of The Mentor"/>
+    <card blueprintId="10_8o" horizontal="false" title="Houjix &amp; Out Of Nowhere"/>
+    <card blueprintId="1_97" horizontal="false" title="Nabrun Leids"/>
+    <card blueprintId="6_72" horizontal="false" title="Nar Shaddaa Wind Chimes"/>
+    <card blueprintId="10_16" horizontal="false" title="Out of Commission &amp; Transmission Terminated"/>
+    <card blueprintId="2_61" horizontal="false" title="Corellia"/>
+    <card blueprintId="7_120" horizontal="true" title="Farm"/>
+    <card blueprintId="11_44" horizontal="true" title="Tatooine: Podrace Arena"/>
+    <card blueprintId="7_119" horizontal="true" title="Desert"/>
+    <card blueprintId="7_121" horizontal="true" title="Forest"/>
+    <card blueprintId="7_122" horizontal="true" title="Jungle"/>
+    <card blueprintId="7_126" horizontal="true" title="Spaceport Docking Bay"/>
+    <card blueprintId="7_127" horizontal="true" title="Spaceport Street"/>
+    <card blueprintId="11_47" horizontal="false" title="Anakin's Podracer"/>
+    <card blueprintId="1106_5o" horizontal="false" title="Bright Hope"/>
+    <card blueprintId="9_74" horizontal="false" title="Home One"/>
+    <card blueprintId="9_76" horizontal="false" title="Liberty"/>
+    <card blueprintId="103_2" horizontal="false" title="Red Leader In Red 1"/>
+    <card blueprintId="7_149" horizontal="false" title="Spiral"/>
+    <card blueprintId="3_71" horizontal="false" title="Anakin's Lightsaber"/>
+    <card blueprintId="9_90" horizontal="false" title="Luke's Lightsaber"/>
+    <card blueprintId="1_157" horizontal="false" title="Obi-Wan's Lightsaber"/>
+    <card blueprintId="11_49" horizontal="false" title="Qui-Gon Jinn's Lightsaber"/>
+    <cardOutsideDeck blueprintId="13_4" horizontal="false" title="Aim High"/>
+    <cardOutsideDeck blueprintId="1102_1" horizontal="false" title="Affect Mind"/>
+</deck>

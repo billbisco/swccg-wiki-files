@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- Luke Skywalker (Decipher Errata 1998) played: GEMP has no card with its text; 1_19o (Luke Skywalker) stands in -->
+    <!-- Han (V) (Virtual Set 3: Revolution) (Original) played: GEMP has no card with its text; 1103_11 (Han) stands in -->
+    <!-- Tigran Jamiro (V) (Virtual Set 4: Battle Of Hoth) (Original) played: GEMP has no card with its text; 1104_21 (Tigran Jamiro) stands in -->
+    <!-- Lobot (V) (Virtual Set 6: City In The Clouds) (Revised 2004) played: GEMP has no card with its text; 1106_15 (Lobot) stands in -->
+    <!-- Kal'Falnl C'ndros (Decipher Errata 1998) played: GEMP has no card with its text; 1_15 (Kal'Falnl C'ndros) stands in -->
+    <!-- Wokling (V) (Virtual Set 3: Revolution) (Original) played: GEMP has no card with its text; 1103_25 (Wokling) stands in -->
+    <!-- Mantellian Savrip (Decipher Errata 1996) played: GEMP has no card with its text; 1_55 (Mantellian Savrip) stands in -->
+    <!-- Luke's Blaster Pistol (V) (Virtual Set 6: City In The Clouds) (Original) played: GEMP has no card with its text; 1106_16 (Luke's Blaster Pistol) stands in -->
+    <card blueprintId="1_19o" horizontal="false" title="Luke Skywalker"/>
+    <card blueprintId="1_19o" horizontal="false" title="Luke Skywalker"/>
+    <card blueprintId="1_17" horizontal="false" title="Leia Organa"/>
+    <card blueprintId="1_17" horizontal="false" title="Leia Organa"/>
+    <card blueprintId="1103_11" horizontal="false" title="Han"/>
+    <card blueprintId="2_14" horizontal="false" title="R2-D2 (Artoo-Detoo)"/>
+    <card blueprintId="2_14" horizontal="false" title="R2-D2 (Artoo-Detoo)"/>
+    <card blueprintId="1105_25o" horizontal="false" title="Yoda"/>
+    <card blueprintId="12_20" horizontal="false" title="Phylo Gandish"/>
+    <card blueprintId="1104_21" horizontal="false" title="Tigran Jamiro"/>
+    <card blueprintId="1106_15" horizontal="false" title="Lobot"/>
+    <card blueprintId="1_15" horizontal="false" title="Kal'Falnl C'ndros"/>
+    <card blueprintId="10_5" horizontal="false" title="Corran Horn"/>
+    <card blueprintId="108_4" horizontal="false" title="Obi-Wan With Lightsaber"/>
+    <card blueprintId="14_12" horizontal="false" title="Gungan General"/>
+    <card blueprintId="14_12" horizontal="false" title="Gungan General"/>
+    <card blueprintId="14_12" horizontal="false" title="Gungan General"/>
+    <card blueprintId="10_11" horizontal="false" title="Mercenary Armor"/>
+    <card blueprintId="1103_25" horizontal="false" title="Wokling"/>
+    <card blueprintId="1103_3o" horizontal="false" title="Cell 2187"/>
+    <card blueprintId="12_44" horizontal="false" title="Insurrection &amp; Aim High"/>
+    <card blueprintId="12_49" horizontal="false" title="Thrown Back"/>
+    <card blueprintId="1_55" horizontal="false" title="Mantellian Savrip"/>
+    <card blueprintId="3_32o" horizontal="false" title="Bacta Tank"/>
+    <card blueprintId="1105_6o" horizontal="false" title="Flash Of Insight"/>
+    <card blueprintId="1105_6o" horizontal="false" title="Flash Of Insight"/>
+    <card blueprintId="1105_6o" horizontal="false" title="Flash Of Insight"/>
+    <card blueprintId="1_46" horizontal="false" title="Death Star Plans"/>
+    <card blueprintId="1_46" horizontal="false" title="Death Star Plans"/>
+    <card blueprintId="1_46" horizontal="false" title="Death Star Plans"/>
+    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
+    <card blueprintId="10_4" horizontal="false" title="Control &amp; Tunnel Vision"/>
+    <card blueprintId="10_4" horizontal="false" title="Control &amp; Tunnel Vision"/>
+    <card blueprintId="10_4" horizontal="false" title="Control &amp; Tunnel Vision"/>
+    <card blueprintId="10_4" horizontal="false" title="Control &amp; Tunnel Vision"/>
+    <card blueprintId="1_87" horizontal="false" title="How Did We Get Into This Mess?"/>
+    <card blueprintId="1_87" horizontal="false" title="How Did We Get Into This Mess?"/>
+    <card blueprintId="1_87" horizontal="false" title="How Did We Get Into This Mess?"/>
+    <card blueprintId="10_8o" horizontal="false" title="Houjix &amp; Out Of Nowhere"/>
+    <card blueprintId="5_45" horizontal="false" title="Dodge"/>
+    <card blueprintId="5_62" horizontal="false" title="Path Of Least Resistance"/>
+    <card blueprintId="5_62" horizontal="false" title="Path Of Least Resistance"/>
+    <card blueprintId="5_57" horizontal="false" title="Lift Tube Escape"/>
+    <card blueprintId="5_57" horizontal="false" title="Lift Tube Escape"/>
+    <card blueprintId="1_89" horizontal="false" title="Into The Garbage Chute, Flyboy"/>
+    <card blueprintId="1_89" horizontal="false" title="Into The Garbage Chute, Flyboy"/>
+    <card blueprintId="1_138" horizontal="true" title="Yavin 4: Massassi Throne Room"/>
+    <card blueprintId="1_136" horizontal="true" title="Yavin 4: Docking Bay"/>
+    <card blueprintId="1_124" horizontal="true" title="Death Star: Docking Bay 327"/>
+    <card blueprintId="101_1" horizontal="true" title="Death Star: Level 6 Core Shaft Corridor"/>
+    <card blueprintId="1_123" horizontal="true" title="Death Star: Detention Block Control Room"/>
+    <card blueprintId="7_118" horizontal="true" title="Death Star: Detention Block Corridor"/>
+    <card blueprintId="1_125" horizontal="true" title="Death Star: Trash Compactor"/>
+    <card blueprintId="1_148" horizontal="false" title="Lift Tube"/>
+    <card blueprintId="1_148" horizontal="false" title="Lift Tube"/>
+    <card blueprintId="1_148" horizontal="false" title="Lift Tube"/>
+    <card blueprintId="1_148" horizontal="false" title="Lift Tube"/>
+    <card blueprintId="1101_4o" horizontal="false" title="Han's Heavy Blaster Pistol"/>
+    <card blueprintId="7_161" horizontal="false" title="Leia's Blaster Rifle"/>
+    <card blueprintId="1106_16" horizontal="false" title="Luke's Blaster Pistol"/>
+</deck>

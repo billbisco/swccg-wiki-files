@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- Boba Fett (V) (Virtual Set 6: City In The Clouds) (Revised 2004) played: GEMP has no card with its text; 1106_29 (Boba Fett) stands in -->
+    <!-- Bossk With Mortar Gun played: GEMP has no card with its text; 110_5 (Bossk With Mortar Gun) stands in -->
+    <!-- Dengar (Decipher Errata 1998) played: GEMP has no card with its text; 4_100 (Dengar) stands in -->
+    <!-- Djas Puhr (V) (Virtual Set 2: Our Most Desperate Hour) (Original) played: GEMP has no card with its text; 1102_30 (Djas Puhr) stands in -->
+    <!-- Jabba The Hutt played: GEMP has no card with its text; 6_109 (Jabba The Hutt) stands in -->
+    <!-- Snoova played: GEMP has no card with its text; 10_48 (Snoova) stands in -->
+    <!-- Arica played: GEMP has no card with its text; 10_31 (Arica) stands in -->
+    <!-- He's All Yours, Bounty Hunter (V) (Virtual Set 6: City In The Clouds) (Original) played: GEMP has no card with its text; 1106_35 (He's All Yours, Bounty Hunter) stands in -->
+    <card blueprintId="7_296" horizontal="false" title="Carbon Chamber Testing"/>
+    <card blueprintId="9_93" horizontal="false" title="Fighter Cover"/>
+    <card blueprintId="10_42" horizontal="false" title="Jabba's Prize"/>
+    <card blueprintId="1106_29" horizontal="false" title="Boba Fett"/>
+    <card blueprintId="11_51" horizontal="false" title="Aurra Sing"/>
+    <card blueprintId="1107_12o" horizontal="false" title="Bane Malar"/>
+    <card blueprintId="110_5" horizontal="false" title="Bossk With Mortar Gun"/>
+    <card blueprintId="2_84" horizontal="false" title="Dannik Jerriko"/>
+    <card blueprintId="4_100" horizontal="false" title="Dengar"/>
+    <card blueprintId="1102_30" horizontal="false" title="Djas Puhr"/>
+    <card blueprintId="10_37" horizontal="false" title="Dr. Evazan &amp; Ponda Baba"/>
+    <card blueprintId="6_109" horizontal="false" title="Jabba The Hutt"/>
+    <card blueprintId="110_9" horizontal="false" title="Jodo Kast"/>
+    <card blueprintId="1_187" horizontal="false" title="M'iiyoom Onith"/>
+    <card blueprintId="1107_18o" horizontal="false" title="Prince Xizor"/>
+    <card blueprintId="6_121" horizontal="false" title="Ree-Yees"/>
+    <card blueprintId="10_48" horizontal="false" title="Snoova"/>
+    <card blueprintId="4_107" horizontal="false" title="Zuckuss"/>
+    <card blueprintId="10_31" horizontal="false" title="Arica"/>
+    <card blueprintId="4_91" horizontal="false" title="4-LOM"/>
+    <card blueprintId="10_41" horizontal="false" title="Guri"/>
+    <card blueprintId="109_11" horizontal="false" title="IG-88 With Riot Gun"/>
+    <card blueprintId="12_114" horizontal="false" title="P-59"/>
+    <card blueprintId="9_109" horizontal="false" title="Emperor Palpatine"/>
+    <card blueprintId="6_138" horizontal="false" title="Bubo"/>
+    <card blueprintId="5_107" horizontal="false" title="Carbonite Chamber Console"/>
+    <card blueprintId="1106_27o" horizontal="false" title="Ability, Ability, Ability"/>
+    <card blueprintId="6_141o" horizontal="false" title="All Wrapped Up"/>
+    <card blueprintId="5_113o" horizontal="false" title="Bounty"/>
+    <card blueprintId="5_113o" horizontal="false" title="Bounty"/>
+    <card blueprintId="5_113o" horizontal="false" title="Bounty"/>
+    <card blueprintId="1_210" horizontal="false" title="Blast Door Controls"/>
+    <card blueprintId="1105_35o" horizontal="false" title="Desilijic Tattoo"/>
+    <card blueprintId="1106_32o" horizontal="false" title="Despair"/>
+    <card blueprintId="1106_40o" horizontal="false" title="Jabba's Influence"/>
+    <card blueprintId="6_149" horizontal="false" title="Scum And Villainy"/>
+    <card blueprintId="109_7" horizontal="false" title="Any Methods Necessary"/>
+    <card blueprintId="1_243" horizontal="false" title="Elis Helrot"/>
+    <card blueprintId="1106_35" horizontal="false" title="He's All Yours, Bounty Hunter"/>
+    <card blueprintId="6_154" horizontal="false" title="Hidden Weapons"/>
+    <card blueprintId="6_154" horizontal="false" title="Hidden Weapons"/>
+    <card blueprintId="5_166" horizontal="true" title="Cloud City: Carbonite Chamber"/>
+    <card blueprintId="5_172" horizontal="true" title="Cloud City: Security Tower"/>
+    <card blueprintId="6_164" horizontal="true" title="Jabba's Palace: Dungeon"/>
+    <card blueprintId="5_169" horizontal="true" title="Cloud City: East Platform (Docking Bay)"/>
+    <card blueprintId="6_162" horizontal="true" title="Jabba's Palace: Audience Chamber"/>
+    <card blueprintId="1_291" horizontal="true" title="Tatooine: Docking Bay 94"/>
+    <card blueprintId="6_171" horizontal="true" title="Tatooine: Jabba's Palace"/>
+    <card blueprintId="1_295" horizontal="true" title="Tatooine: Mos Eisley"/>
+    <card blueprintId="1_289" horizontal="false" title="Tatooine"/>
+    <card blueprintId="1105_46o" horizontal="false" title="Punishing One"/>
+    <card blueprintId="1107_19o" horizontal="false" title="Slave I"/>
+    <card blueprintId="10_49" horizontal="false" title="Stinger"/>
+    <card blueprintId="10_54" horizontal="false" title="Virago"/>
+    <card blueprintId="1106_30o" horizontal="false" title="Boba Fett's Blaster Rifle"/>
+    <card blueprintId="13_53" horizontal="false" title="Aurra Sing's Blaster Rifle"/>
+    <card blueprintId="1_312" horizontal="false" title="Blaster Rifle"/>
+    <card blueprintId="1_312" horizontal="false" title="Blaster Rifle"/>
+    <card blueprintId="110_11" horizontal="false" title="Mara Jade's Lightsaber"/>
+    <card blueprintId="6_180o" horizontal="false" title="Vibro-Ax"/>
+</deck>

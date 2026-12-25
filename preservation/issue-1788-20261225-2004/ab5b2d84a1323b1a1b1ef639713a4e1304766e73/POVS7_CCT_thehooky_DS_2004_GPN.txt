@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- Boba Fett (V) (Virtual Set 6: City In The Clouds) (Revised 2004) played: GEMP has no card with its text; 1106_29 (Boba Fett) stands in -->
+    <!-- Bossk (V) (Virtual Set 5: A Dark Time) (Original) played: GEMP has no card with its text; 1105_29 (Bossk) stands in -->
+    <!-- Greedo (V) (Virtual Set 3: Revolution) (Original) played: GEMP has no card with its text; 1103_32 (Greedo) stands in -->
+    <!-- Snoova played: GEMP has no card with its text; 10_48 (Snoova) stands in -->
+    <!-- Zuckuss (V) (Virtual Set 7: Shadows Of The Empire) (Original) played: GEMP has no card with its text; 1107_22 (Zuckuss) stands in -->
+    <!-- IT-0 (V) (Virtual Set 3: Revolution) (Original) played: GEMP has no card with its text; 1103_37 (IT-O (Eyetee-Oh)) stands in -->
+    <!-- Ket Maliss (V) (Virtual Set 3: Revolution) (Original) played: GEMP has no card with its text; 1103_38 (Ket Maliss) stands in -->
+    <!-- Levitation Attack (V) (Virtual Set 6: City In The Clouds) (Original) played: GEMP has no card with its text; 1106_43 (Levitation Attack) stands in -->
+    <!-- He's All Yours, Bounty Hunter (V) (Virtual Set 6: City In The Clouds) (Original) played: GEMP has no card with its text; 1106_35 (He's All Yours, Bounty Hunter) stands in -->
+    <card blueprintId="7_296" horizontal="false" title="Carbon Chamber Testing"/>
+    <card blueprintId="10_42" horizontal="false" title="Jabba's Prize"/>
+    <card blueprintId="1106_29" horizontal="false" title="Boba Fett"/>
+    <card blueprintId="9_109" horizontal="false" title="Emperor Palpatine"/>
+    <card blueprintId="9_109" horizontal="false" title="Emperor Palpatine"/>
+    <card blueprintId="1105_40o" horizontal="false" title="IG-88"/>
+    <card blueprintId="11_59" horizontal="false" title="Lathe"/>
+    <card blueprintId="1105_29" horizontal="false" title="Bossk"/>
+    <card blueprintId="6_101" horizontal="false" title="Ephant Mon"/>
+    <card blueprintId="1102_39o" horizontal="false" title="Kitik Keed'kak"/>
+    <card blueprintId="1107_18o" horizontal="false" title="Prince Xizor"/>
+    <card blueprintId="1106_42o" horizontal="false" title="Lando Calrissian"/>
+    <card blueprintId="11_61" horizontal="false" title="Rachalt Hyst"/>
+    <card blueprintId="110_7" horizontal="false" title="Dengar With Blaster Carbine"/>
+    <card blueprintId="11_56" horizontal="false" title="Gamall Wironicc"/>
+    <card blueprintId="10_37" horizontal="false" title="Dr. Evazan &amp; Ponda Baba"/>
+    <card blueprintId="112_14" horizontal="false" title="Mighty Jabba"/>
+    <card blueprintId="1103_32" horizontal="false" title="Greedo"/>
+    <card blueprintId="109_6" horizontal="false" title="4-LOM With Concussion Rifle"/>
+    <card blueprintId="10_48" horizontal="false" title="Snoova"/>
+    <card blueprintId="1107_22" horizontal="false" title="Zuckuss"/>
+    <card blueprintId="1103_37" horizontal="false" title="IT-O (Eyetee-Oh)"/>
+    <card blueprintId="5_107" horizontal="false" title="Carbonite Chamber Console"/>
+    <card blueprintId="1105_47o" horizontal="false" title="Sudden Impact"/>
+    <card blueprintId="5_114" horizontal="false" title="Carbon-Freezing"/>
+    <card blueprintId="5_113o" horizontal="false" title="Bounty"/>
+    <card blueprintId="5_113o" horizontal="false" title="Bounty"/>
+    <card blueprintId="5_115" horizontal="false" title="Dark Deal"/>
+    <card blueprintId="9_121" horizontal="false" title="Combat Response"/>
+    <card blueprintId="1106_40o" horizontal="false" title="Jabba's Influence"/>
+    <card blueprintId="1106_32o" horizontal="false" title="Despair"/>
+    <card blueprintId="1106_45o" horizontal="false" title="Special Delivery"/>
+    <card blueprintId="1105_35o" horizontal="false" title="Desilijic Tattoo"/>
+    <card blueprintId="6_141o" horizontal="false" title="All Wrapped Up"/>
+    <card blueprintId="1103_38" horizontal="false" title="Ket Maliss"/>
+    <card blueprintId="6_149" horizontal="false" title="Scum And Villainy"/>
+    <card blueprintId="109_7" horizontal="false" title="Any Methods Necessary"/>
+    <card blueprintId="1103_41o" horizontal="false" title="Oo-ta Goo-ta, Solo?"/>
+    <card blueprintId="1106_43" horizontal="false" title="Levitation Attack"/>
+    <card blueprintId="1106_43" horizontal="false" title="Levitation Attack"/>
+    <card blueprintId="7_245" horizontal="false" title="A Real Hero"/>
+    <card blueprintId="3_125" horizontal="false" title="Furry Fury"/>
+    <card blueprintId="1106_35" horizontal="false" title="He's All Yours, Bounty Hunter"/>
+    <card blueprintId="5_172" horizontal="true" title="Cloud City: Security Tower"/>
+    <card blueprintId="5_166" horizontal="true" title="Cloud City: Carbonite Chamber"/>
+    <card blueprintId="6_164" horizontal="true" title="Jabba's Palace: Dungeon"/>
+    <card blueprintId="5_165" horizontal="false" title="Bespin: Cloud City"/>
+    <card blueprintId="1_291" horizontal="true" title="Tatooine: Docking Bay 94"/>
+    <card blueprintId="5_169" horizontal="true" title="Cloud City: East Platform (Docking Bay)"/>
+    <card blueprintId="6_162" horizontal="true" title="Jabba's Palace: Audience Chamber"/>
+    <card blueprintId="1105_39o" horizontal="false" title="Hound's Tooth"/>
+    <card blueprintId="7_304" horizontal="false" title="Jabba's Space Cruiser"/>
+    <card blueprintId="4_169" horizontal="false" title="IG-2000"/>
+    <card blueprintId="1105_46o" horizontal="false" title="Punishing One"/>
+    <card blueprintId="1107_19o" horizontal="false" title="Slave I"/>
+    <card blueprintId="1105_44o" horizontal="false" title="Mist Hunter"/>
+    <card blueprintId="1106_30o" horizontal="false" title="Boba Fett's Blaster Rifle"/>
+    <card blueprintId="4_177" horizontal="false" title="IG-88's Neural Inhibitor"/>
+    <card blueprintId="6_180o" horizontal="false" title="Vibro-Ax"/>
+    <card blueprintId="112_19" horizontal="false" title="Stun Blaster"/>
+</deck>
