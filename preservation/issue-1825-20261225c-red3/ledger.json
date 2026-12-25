@@ -1,0 +1,35 @@
+{
+ "checked": "Each public File version was fetched from its own swccg.com original URL; its MediaWiki SHA-1 and size match the fetched bytes; SHA-256 recorded. role: replaced = the version an upload on this ticket replaced; new = the version uploaded.",
+ "checked_at": "2026-12-25T20:58:01.329260+00:00",
+ "files": [
+  {
+   "bytes": 4716,
+   "fetched_at": "2026-12-25T20:57:42.558471+00:00",
+   "file": "PANH The Destiny Deck Moghadam LS 1996.txt",
+   "mime": "application/xml",
+   "path": "preservation/issue-1825-20261225c-red3/93b2fe072d5f093ea57fbad14d9956f021d01bd8/PANH_The_Destiny_Deck_Moghadam_LS_1996.txt",
+   "role": "new",
+   "sha1": "93b2fe072d5f093ea57fbad14d9956f021d01bd8",
+   "sha256": "88c07dda7d077b7811c521a03e4eda8f596c40c867061370999691fcf961b24f",
+   "size": 4716,
+   "timestamp": "2026-12-25T16:23:58Z",
+   "title": "File:PANH The Destiny Deck Moghadam LS 1996.txt",
+   "url": "https://swccg.com/wiki/images/archive/d/de/20261225181748%21PANH_The_Destiny_Deck_Moghadam_LS_1996.txt"
+  },
+  {
+   "bytes": 4715,
+   "fetched_at": "2026-12-25T20:57:43.239689+00:00",
+   "file": "PANH The Destiny Deck Moghadam LS 1996.txt",
+   "mime": "application/xml",
+   "path": "preservation/issue-1825-20261225c-red3/aa2e70c0fe578cae576e28ecbb33c8453727bbfe/PANH_The_Destiny_Deck_Moghadam_LS_1996.txt",
+   "role": "replaced",
+   "sha1": "aa2e70c0fe578cae576e28ecbb33c8453727bbfe",
+   "sha256": "7eee99fd82324f9b58cdf38bbf1698aedc4c33336040bbe11d35be0ca493b585",
+   "size": 4715,
+   "timestamp": "2026-12-25T18:17:48Z",
+   "title": "File:PANH The Destiny Deck Moghadam LS 1996.txt",
+   "url": "https://swccg.com/wiki/images/archive/d/de/20261225205733%21PANH_The_Destiny_Deck_Moghadam_LS_1996.txt"
+  }
+ ],
+ "ticket": "https://github.com/swccg-guild/work/issues/1825"
+}
