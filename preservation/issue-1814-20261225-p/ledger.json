@@ -1,0 +1,33 @@
+{
+ "checked": "Each File version was read from its public swccg.com URL (the new version after its upload, the replaced one before it); the SHA-1 MediaWiki records matches the bytes; SHA-256 recorded. role: replaced = the version an upload on this ticket replaced; new = the version uploaded.",
+ "checked_at": "2026-12-25T09:44:34.043219+00:00",
+ "files": [
+  {
+   "bytes": 6436,
+   "file": "POVS3 QMC Solusar LS 2003 GPN.txt",
+   "mime": "application/xml",
+   "path": "preservation/issue-1814-20261225-p/95fb4fce39680ff0895a443a5b93727c2ec11e6e/POVS3_QMC_Solusar_LS_2003_GPN.txt",
+   "role": "replaced",
+   "sha1": "95fb4fce39680ff0895a443a5b93727c2ec11e6e",
+   "sha256": "8a5a7c76a623d6e7a786aac7e3026e3c5b5d2cc9ed057e662473a79f64389d15",
+   "size": 6436,
+   "timestamp": "2026-12-25T06:49:13Z",
+   "title": "File:POVS3 QMC Solusar LS 2003 GPN.txt",
+   "url": "https://swccg.com/wiki/images/archive/6/65/20261225094428%21POVS3_QMC_Solusar_LS_2003_GPN.txt"
+  },
+  {
+   "bytes": 6440,
+   "file": "POVS3 QMC Solusar LS 2003 GPN.txt",
+   "mime": "application/xml",
+   "path": "preservation/issue-1814-20261225-p/a9f0ab4824523ee5376ad5c6b9245a9df8787ab4/POVS3_QMC_Solusar_LS_2003_GPN.txt",
+   "role": "new",
+   "sha1": "a9f0ab4824523ee5376ad5c6b9245a9df8787ab4",
+   "sha256": "4772feadb12a195c93c12bab74084ab1fa7ec6b60ee9616469055db36f610ed3",
+   "size": 6440,
+   "timestamp": "2026-12-25T09:44:28Z",
+   "title": "File:POVS3 QMC Solusar LS 2003 GPN.txt",
+   "url": "https://swccg.com/wiki/images/6/65/POVS3_QMC_Solusar_LS_2003_GPN.txt"
+  }
+ ],
+ "ticket": "https://github.com/swccg-guild/work/issues/1814"
+}
