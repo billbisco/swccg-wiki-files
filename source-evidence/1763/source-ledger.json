@@ -1,0 +1,12 @@
+{
+ "fetched_at": "2026-12-25T03:53:11.112258+00:00",
+ "sources": [
+  {
+   "bytes": 79140,
+   "checked": "HTTP 200; the page names the profile",
+   "sha256": "4645f68202bb5cbc4bf07c0f07bbe139ab4193a9da480893c4bedd14cfeb1945",
+   "url": "https://sketchfab.com/Vadim2020"
+  }
+ ],
+ "ticket": "https://github.com/swccg-guild/work/issues/1763"
+}
