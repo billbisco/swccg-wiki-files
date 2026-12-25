@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- Leia (V) (Virtual Set 3: Revolution) (Original) played: GEMP has no card with its text; 1103_12 (Leia) stands in -->
+    <!-- Bionic Hand (V) (Virtual Set 6: City In The Clouds) (Original) played: GEMP has no card with its text; 1106_4 (Bionic Hand) stands in -->
+    <!-- Sai'torr Kal Fas (V) (Virtual Set 1: Legacy) (Numbered) played: GEMP has no card with its text; 1101_6 (Sai'torr Kal Fas) stands in -->
+    <!-- Flash Of Insight (V) (Virtual Set 5: A Dark Time) (Original) played: GEMP has no card with its text; 1105_6 (Flash Of Insight) stands in -->
+    <!-- Escape Pod (V) (Virtual Set 2: Our Most Desperate Hour) (Original) played: GEMP has no card with its text; 1102_6 (Escape Pod) stands in -->
+    <card blueprintId="13_46" horizontal="false" title="We'll Handle This"/>
+    <card blueprintId="13_39" horizontal="false" title="Qui-Gon Jinn, Jedi Master"/>
+    <card blueprintId="13_39" horizontal="false" title="Qui-Gon Jinn, Jedi Master"/>
+    <card blueprintId="13_33" horizontal="false" title="Obi-Wan Kenobi, Jedi Knight"/>
+    <card blueprintId="13_33" horizontal="false" title="Obi-Wan Kenobi, Jedi Knight"/>
+    <card blueprintId="9_24" horizontal="false" title="Luke Skywalker, Jedi Knight"/>
+    <card blueprintId="9_24" horizontal="false" title="Luke Skywalker, Jedi Knight"/>
+    <card blueprintId="13_48" horizontal="false" title="Yoda, Master Of The Force"/>
+    <card blueprintId="13_48" horizontal="false" title="Yoda, Master Of The Force"/>
+    <card blueprintId="1103_12" horizontal="false" title="Leia"/>
+    <card blueprintId="112_3" horizontal="false" title="Lando With Vibro-Ax"/>
+    <card blueprintId="112_3" horizontal="false" title="Lando With Vibro-Ax"/>
+    <card blueprintId="10_6" horizontal="false" title="Dash Rendar"/>
+    <card blueprintId="10_5" horizontal="false" title="Corran Horn"/>
+    <card blueprintId="9_31" horizontal="false" title="Wedge Antilles, Red Squadron Leader"/>
+    <card blueprintId="11_13" horizontal="false" title="Threepio With His Parts Showing"/>
+    <card blueprintId="12_6" horizontal="false" title="Graxol Kelvyyn"/>
+    <card blueprintId="1106_4" horizontal="false" title="Bionic Hand"/>
+    <card blueprintId="1106_4" horizontal="false" title="Bionic Hand"/>
+    <card blueprintId="13_5" horizontal="false" title="An Unusual Amount Of Fear"/>
+    <card blueprintId="1101_6" horizontal="false" title="Sai'torr Kal Fas"/>
+    <card blueprintId="1105_6" horizontal="false" title="Flash Of Insight"/>
+    <card blueprintId="1105_6" horizontal="false" title="Flash Of Insight"/>
+    <card blueprintId="9_38" horizontal="false" title="Menace Fades"/>
+    <card blueprintId="6_56" horizontal="false" title="Projection Of A Skywalker"/>
+    <card blueprintId="12_38" horizontal="false" title="A Vergence In The Force"/>
+    <card blueprintId="13_24" horizontal="false" title="Inner Strength"/>
+    <card blueprintId="11_24" horizontal="false" title="Boonta Eve Podrace"/>
+    <card blueprintId="11_25o" horizontal="false" title="I Did It!"/>
+    <card blueprintId="11_39" horizontal="false" title="Podrace Prep"/>
+    <card blueprintId="1_109" horizontal="false" title="Sense"/>
+    <card blueprintId="10_21o" horizontal="false" title="Sense &amp; Recoil In Fear"/>
+    <card blueprintId="6_76" horizontal="false" title="Strangle"/>
+    <card blueprintId="2_50d" horizontal="false" title="Houjix"/>
+    <card blueprintId="13_43" horizontal="false" title="Strike Blocked"/>
+    <card blueprintId="13_43" horizontal="false" title="Strike Blocked"/>
+    <card blueprintId="1_71" horizontal="false" title="Alter"/>
+    <card blueprintId="1102_6" horizontal="false" title="Escape Pod"/>
+    <card blueprintId="1102_6" horizontal="false" title="Escape Pod"/>
+    <card blueprintId="1_101" horizontal="false" title="On The Edge"/>
+    <card blueprintId="5_45" horizontal="false" title="Dodge"/>
+    <card blueprintId="5_45" horizontal="false" title="Dodge"/>
+    <card blueprintId="1_105" horizontal="false" title="Rebel Barrier"/>
+    <card blueprintId="1_105" horizontal="false" title="Rebel Barrier"/>
+    <card blueprintId="12_72" horizontal="false" title="We Wish To Board At Once"/>
+    <card blueprintId="12_53" horizontal="false" title="All Wings Report In &amp; Darklighter Spin"/>
+    <card blueprintId="13_31" horizontal="true" title="Naboo: Theed Palace Generator"/>
+    <card blueprintId="13_32o" horizontal="false" title="Naboo: Theed Palace Generator Core"/>
+    <card blueprintId="11_44" horizontal="true" title="Tatooine: Podrace Arena"/>
+    <card blueprintId="12_77" horizontal="false" title="Malastare"/>
+    <card blueprintId="11_47" horizontal="false" title="Anakin's Podracer"/>
+    <card blueprintId="13_21" horizontal="false" title="Han, Chewie, And The Falcon"/>
+    <card blueprintId="9_81" horizontal="false" title="Red Squadron 1"/>
+    <card blueprintId="10_17" horizontal="false" title="Outrider"/>
+    <card blueprintId="111_2" horizontal="false" title="Artoo-Detoo In Red 5"/>
+    <card blueprintId="13_40" horizontal="false" title="Qui-Gon's Lightsaber"/>
+    <card blueprintId="13_40" horizontal="false" title="Qui-Gon's Lightsaber"/>
+    <card blueprintId="1_157" horizontal="false" title="Obi-Wan's Lightsaber"/>
+    <card blueprintId="9_90" horizontal="false" title="Luke's Lightsaber"/>
+    <card blueprintId="7_159o" horizontal="false" title="Intruder Missile"/>
+</deck>

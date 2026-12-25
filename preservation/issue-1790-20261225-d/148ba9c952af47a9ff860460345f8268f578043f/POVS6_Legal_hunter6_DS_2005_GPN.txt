@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- Captain Bewil (V) (Virtual Set 6: City In The Clouds) (Original) played: GEMP has no card with its text; 1106_31 (Captain Bewil) stands in -->
+    <!-- The Circle Is Now Complete played: GEMP has no card with its text; 1_271 (The Circle Is Now Complete) stands in -->
+    <!-- Black 2 (V) (Virtual Set 1: Legacy) (Numbered black-on-white) played: GEMP has no card with its text; 1101_8 (Black 2) stands in -->
+    <!-- Mist Hunter (V) (Virtual Set 5: A Dark Time) (Original) played: GEMP has no card with its text; 1105_44 (Mist Hunter) stands in -->
+    <card blueprintId="12_179" horizontal="false" title="My Lord, Is That Legal?"/>
+    <card blueprintId="1_173o" horizontal="false" title="DS-61-2"/>
+    <card blueprintId="9_99" horizontal="false" title="Baron Soontir Fel"/>
+    <card blueprintId="4_107o" horizontal="false" title="Zuckuss"/>
+    <card blueprintId="7_175" horizontal="false" title="Darth Vader, Dark Lord Of The Sith"/>
+    <card blueprintId="7_175" horizontal="false" title="Darth Vader, Dark Lord Of The Sith"/>
+    <card blueprintId="1106_31" horizontal="false" title="Captain Bewil"/>
+    <card blueprintId="1_179o" horizontal="false" title="Grand Moff Tarkin"/>
+    <card blueprintId="14_77" horizontal="false" title="Darth Maul With Lightsaber"/>
+    <card blueprintId="14_77" horizontal="false" title="Darth Maul With Lightsaber"/>
+    <card blueprintId="1106_42" horizontal="false" title="Lando Calrissian"/>
+    <card blueprintId="10_51" horizontal="false" title="The Emperor"/>
+    <card blueprintId="12_97" horizontal="false" title="Aks Moe"/>
+    <card blueprintId="12_98" horizontal="false" title="Baskol Yeesrim"/>
+    <card blueprintId="12_110" horizontal="false" title="Lott Dod"/>
+    <card blueprintId="12_110" horizontal="false" title="Lott Dod"/>
+    <card blueprintId="12_122" horizontal="false" title="Tikkes"/>
+    <card blueprintId="12_113" horizontal="false" title="Orn Free Taa"/>
+    <card blueprintId="12_126" horizontal="false" title="Yeb Yeb Adem'thorn"/>
+    <card blueprintId="12_130" horizontal="false" title="Begin Landing Your Troops"/>
+    <card blueprintId="12_139" horizontal="false" title="The Phantom Menace"/>
+    <card blueprintId="109_9" horizontal="false" title="Crush The Rebellion"/>
+    <card blueprintId="14_100" horizontal="false" title="Senate Hovercam"/>
+    <card blueprintId="1_227" horizontal="false" title="Presence Of The Force"/>
+    <card blueprintId="12_142" horizontal="false" title="This Is Outrageous!"/>
+    <card blueprintId="12_127" horizontal="false" title="Accepting Trade Federation Control"/>
+    <card blueprintId="12_137" horizontal="false" title="Motion Supported"/>
+    <card blueprintId="4_123o" horizontal="false" title="He Is Not Ready"/>
+    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
+    <card blueprintId="4_140" horizontal="false" title="Defensive Fire"/>
+    <card blueprintId="4_140" horizontal="false" title="Defensive Fire"/>
+    <card blueprintId="4_144" horizontal="false" title="Imbalance"/>
+    <card blueprintId="1_266" horizontal="false" title="Scanning Crew"/>
+    <card blueprintId="1_266" horizontal="false" title="Scanning Crew"/>
+    <card blueprintId="4_141" horizontal="false" title="Fear"/>
+    <card blueprintId="4_141" horizontal="false" title="Fear"/>
+    <card blueprintId="1_255" horizontal="false" title="Limited Resources"/>
+    <card blueprintId="1_255" horizontal="false" title="Limited Resources"/>
+    <card blueprintId="10_34" horizontal="false" title="Control &amp; Set For Stun"/>
+    <card blueprintId="10_38" horizontal="false" title="Evader &amp; Monnok"/>
+    <card blueprintId="10_38" horizontal="false" title="Evader &amp; Monnok"/>
+    <card blueprintId="1_271" horizontal="false" title="The Circle Is Now Complete"/>
+    <card blueprintId="101_6" horizontal="false" title="Vader's Obsession"/>
+    <card blueprintId="12_162" horizontal="false" title="Vote Now!"/>
+    <card blueprintId="1_248" horizontal="false" title="I Have You Now"/>
+    <card blueprintId="12_159" horizontal="false" title="Squabbling Delegates"/>
+    <card blueprintId="12_159" horizontal="false" title="Squabbling Delegates"/>
+    <card blueprintId="10_46o" horizontal="false" title="Sense &amp; Uncertain Is The Future"/>
+    <card blueprintId="10_46o" horizontal="false" title="Sense &amp; Uncertain Is The Future"/>
+    <card blueprintId="1_234" horizontal="false" title="Alter"/>
+    <card blueprintId="12_167" horizontal="true" title="Coruscant: Galactic Senate"/>
+    <card blueprintId="12_169" horizontal="false" title="Naboo"/>
+    <card blueprintId="12_173" horizontal="true" title="Naboo: Theed Palace Docking Bay"/>
+    <card blueprintId="7_284" horizontal="true" title="Forest"/>
+    <card blueprintId="13_77o" horizontal="false" title="Naboo: Theed Palace Generator Core"/>
+    <card blueprintId="9_162" horizontal="false" title="Saber 1"/>
+    <card blueprintId="1101_8" horizontal="false" title="Black 2"/>
+    <card blueprintId="1105_44" horizontal="false" title="Mist Hunter"/>
+    <card blueprintId="13_56" horizontal="false" title="Blizzard 4"/>
+</deck>
