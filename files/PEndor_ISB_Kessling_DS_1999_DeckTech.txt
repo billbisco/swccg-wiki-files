@@ -1,13 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Abyssin Ornament played: GEMP has no card with its text; 6_151 (Abyssin Ornament) stands in -->
     <card blueprintId="7_299" horizontal="false" title="ISB Operations"/>
-    <card blueprintId="7_275" horizontal="false" title="Coruscant"/>
-    <card blueprintId="6_171" horizontal="true" title="Tatooine: Jabba's Palace"/>
-    <card blueprintId="6_171" horizontal="true" title="Tatooine: Jabba's Palace"/>
-    <card blueprintId="6_171" horizontal="true" title="Tatooine: Jabba's Palace"/>
-    <card blueprintId="6_162" horizontal="true" title="Jabba's Palace: Audience Chamber"/>
-    <card blueprintId="1_290" horizontal="true" title="Tatooine: Cantina"/>
-    <card blueprintId="1_293" horizontal="true" title="Tatooine: Jundland Wastes"/>
     <card blueprintId="7_182" horizontal="false" title="Jabba"/>
     <card blueprintId="7_182" horizontal="false" title="Jabba"/>
     <card blueprintId="7_182" horizontal="false" title="Jabba"/>
@@ -38,6 +32,12 @@
     <card blueprintId="7_195" horizontal="false" title="Outer Rim Scout"/>
     <card blueprintId="7_195" horizontal="false" title="Outer Rim Scout"/>
     <card blueprintId="7_195" horizontal="false" title="Outer Rim Scout"/>
+    <card blueprintId="6_149" horizontal="false" title="Scum And Villainy"/>
+    <card blueprintId="6_149" horizontal="false" title="Scum And Villainy"/>
+    <card blueprintId="7_218" horizontal="false" title="A Bright Center To The Universe"/>
+    <card blueprintId="6_147" horizontal="false" title="Resistance"/>
+    <card blueprintId="7_229" horizontal="false" title="First Strike"/>
+    <card blueprintId="8_132" horizontal="false" title="Security Precautions"/>
     <card blueprintId="1_243" horizontal="false" title="Elis Helrot"/>
     <card blueprintId="1_243" horizontal="false" title="Elis Helrot"/>
     <card blueprintId="1_243" horizontal="false" title="Elis Helrot"/>
@@ -48,14 +48,15 @@
     <card blueprintId="2_135" horizontal="false" title="Monnok"/>
     <card blueprintId="106_17" horizontal="false" title="Tarkin's Orders"/>
     <card blueprintId="106_17" horizontal="false" title="Tarkin's Orders"/>
-    <card blueprintId="2_132" horizontal="false" title="Ghhhk"/>
-    <card blueprintId="2_132" horizontal="false" title="Ghhhk"/>
-    <card blueprintId="6_149" horizontal="false" title="Scum And Villainy"/>
-    <card blueprintId="6_149" horizontal="false" title="Scum And Villainy"/>
-    <card blueprintId="7_218" horizontal="false" title="A Bright Center To The Universe"/>
-    <card blueprintId="6_147" horizontal="false" title="Resistance"/>
-    <card blueprintId="7_229" horizontal="false" title="First Strike"/>
-    <card blueprintId="8_132" horizontal="false" title="Security Precautions"/>
+    <card blueprintId="2_132o" horizontal="false" title="Ghhhk"/>
+    <card blueprintId="2_132o" horizontal="false" title="Ghhhk"/>
+    <card blueprintId="7_275" horizontal="false" title="Coruscant"/>
+    <card blueprintId="6_171" horizontal="true" title="Tatooine: Jabba's Palace"/>
+    <card blueprintId="6_171" horizontal="true" title="Tatooine: Jabba's Palace"/>
+    <card blueprintId="6_171" horizontal="true" title="Tatooine: Jabba's Palace"/>
+    <card blueprintId="6_162" horizontal="true" title="Jabba's Palace: Audience Chamber"/>
+    <card blueprintId="1_290" horizontal="true" title="Tatooine: Cantina"/>
+    <card blueprintId="1_293" horizontal="true" title="Tatooine: Jundland Wastes"/>
     <card blueprintId="4_169" horizontal="false" title="IG-2000"/>
     <card blueprintId="4_170" horizontal="false" title="Mist Hunter"/>
     <card blueprintId="7_304" horizontal="false" title="Jabba's Space Cruiser"/>

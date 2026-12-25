@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- Sniper (PC Errata 2019 disc card) played: GEMP has no card with its text; 2_139 (Sniper) stands in -->
+    <card blueprintId="213_31o" horizontal="false" title="Hunt Down And Destroy The Jedi"/>
+    <card blueprintId="10_32" horizontal="false" title="Black Sun Fleet"/>
+    <card blueprintId="14_95" horizontal="false" title="At Last We Are Getting Results"/>
+    <card blueprintId="14_95" horizontal="false" title="At Last We Are Getting Results"/>
+    <card blueprintId="12_133" horizontal="false" title="Enter The Bureaucrat"/>
+    <card blueprintId="200_110" horizontal="false" title="Knowledge And Defense"/>
+    <card blueprintId="200_111" horizontal="false" title="Kuat Drive Yards"/>
+    <card blueprintId="112_16" horizontal="false" title="No Escape"/>
+    <card blueprintId="213_16" horizontal="false" title="Visage Of The Emperor"/>
+    <card blueprintId="11_79" horizontal="false" title="Boonta Eve Podrace"/>
+    <card blueprintId="10_34" horizontal="false" title="Control &amp; Set For Stun"/>
+    <card blueprintId="200_118" horizontal="false" title="Defensive Fire"/>
+    <card blueprintId="7_250" horizontal="false" title="Flawless Marksmanship"/>
+    <card blueprintId="7_250" horizontal="false" title="Flawless Marksmanship"/>
+    <card blueprintId="7_250" horizontal="false" title="Flawless Marksmanship"/>
+    <card blueprintId="7_250" horizontal="false" title="Flawless Marksmanship"/>
+    <card blueprintId="7_250" horizontal="false" title="Flawless Marksmanship"/>
+    <card blueprintId="601_80" horizontal="false" title="Force Push"/>
+    <card blueprintId="10_39" horizontal="false" title="Ghhhk &amp; Those Rebels Won't Escape Us"/>
+    <card blueprintId="200_121" horizontal="false" title="I Can't Shake Him!"/>
+    <card blueprintId="1_249" horizontal="false" title="Imperial Barrier"/>
+    <card blueprintId="1_249" horizontal="false" title="Imperial Barrier"/>
+    <card blueprintId="205_20" horizontal="false" title="Point Man"/>
+    <card blueprintId="7_260" horizontal="false" title="Relentless Pursuit"/>
+    <card blueprintId="7_260" horizontal="false" title="Relentless Pursuit"/>
+    <card blueprintId="7_260" horizontal="false" title="Relentless Pursuit"/>
+    <card blueprintId="7_260" horizontal="false" title="Relentless Pursuit"/>
+    <card blueprintId="7_260" horizontal="false" title="Relentless Pursuit"/>
+    <card blueprintId="2_139" horizontal="false" title="Sniper"/>
+    <card blueprintId="2_139" horizontal="false" title="Sniper"/>
+    <card blueprintId="2_139" horizontal="false" title="Sniper"/>
+    <card blueprintId="11_87" horizontal="false" title="Start Your Engines!"/>
+    <card blueprintId="12_163" horizontal="false" title="We Must Accelerate Our Plans"/>
+    <card blueprintId="12_163" horizontal="false" title="We Must Accelerate Our Plans"/>
+    <card blueprintId="12_164" horizontal="true" title="Blockade Flagship: Bridge"/>
+    <card blueprintId="8_157" horizontal="false" title="Endor"/>
+    <card blueprintId="4_161" horizontal="true" title="Executor: Holotheatre"/>
+    <card blueprintId="4_163" horizontal="true" title="Executor: Meditation Chamber"/>
+    <card blueprintId="2_146" horizontal="false" title="Kashyyyk"/>
+    <card blueprintId="216_10" horizontal="false" title="Naboo"/>
+    <card blueprintId="11_94" horizontal="true" title="Tatooine: Podrace Arena"/>
+    <card blueprintId="11_97" horizontal="false" title="Sebulba's Podracer"/>
+    <card blueprintId="200_129" horizontal="false" title="Blockade Support Ship"/>
+    <card blueprintId="200_129" horizontal="false" title="Blockade Support Ship"/>
+    <card blueprintId="200_131" horizontal="false" title="Bossk In Hound's Tooth"/>
+    <card blueprintId="200_131" horizontal="false" title="Bossk In Hound's Tooth"/>
+    <card blueprintId="200_132" horizontal="false" title="Colonel Jendon In Onyx 1"/>
+    <card blueprintId="200_132" horizontal="false" title="Colonel Jendon In Onyx 1"/>
+    <card blueprintId="210_34o" horizontal="false" title="Jabba's Space Cruiser"/>
+    <card blueprintId="14_119" horizontal="false" title="Trade Federation Landing Craft"/>
+    <card blueprintId="14_119" horizontal="false" title="Trade Federation Landing Craft"/>
+    <card blueprintId="14_119" horizontal="false" title="Trade Federation Landing Craft"/>
+    <card blueprintId="14_119" horizontal="false" title="Trade Federation Landing Craft"/>
+    <card blueprintId="14_119" horizontal="false" title="Trade Federation Landing Craft"/>
+    <card blueprintId="12_187" horizontal="false" title="Laser Cannon Battery"/>
+    <card blueprintId="12_187" horizontal="false" title="Laser Cannon Battery"/>
+    <card blueprintId="12_187" horizontal="false" title="Laser Cannon Battery"/>
+    <card blueprintId="12_187" horizontal="false" title="Laser Cannon Battery"/>
+    <card blueprintId="7_324" horizontal="false" title="SFS L-s9.3 Laser Cannons"/>
+    <card blueprintId="7_324" horizontal="false" title="SFS L-s9.3 Laser Cannons"/>
+</deck>

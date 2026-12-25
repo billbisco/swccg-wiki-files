@@ -1,16 +1,10 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Jabba The Hutt played: GEMP has no card with its text; 6_109 (Jabba The Hutt) stands in -->
+    <!-- We Have A Prisoner played: GEMP has no card with its text; 2_142 (We Have A Prisoner) stands in -->
+    <!-- Death Star played: GEMP has no card with its text; 2_143 (Death Star) stands in -->
+    <!-- Blizzard 2 (Decipher Errata 1998) played: GEMP has no card with its text; 3_155 (Blizzard 2) stands in -->
     <card blueprintId="7_296" horizontal="false" title="Carbon Chamber Testing"/>
-    <card blueprintId="5_166" horizontal="true" title="Cloud City: Carbonite Chamber"/>
-    <card blueprintId="5_169" horizontal="true" title="Cloud City: East Platform (Docking Bay)"/>
-    <card blueprintId="7_270" horizontal="true" title="Cloud City: Downtown Plaza"/>
-    <card blueprintId="7_272" horizontal="true" title="Cloud City: Port Town District"/>
-    <card blueprintId="5_172" horizontal="true" title="Cloud City: Security Tower"/>
-    <card blueprintId="5_164" horizontal="false" title="Bespin"/>
-    <card blueprintId="5_164" horizontal="false" title="Bespin"/>
-    <card blueprintId="2_143" horizontal="false" title="Death Star"/>
-    <card blueprintId="7_275" horizontal="false" title="Coruscant"/>
-    <card blueprintId="6_162" horizontal="true" title="Jabba's Palace: Audience Chamber"/>
     <card blueprintId="108_6" horizontal="false" title="Darth Vader With Lightsaber"/>
     <card blueprintId="108_6" horizontal="false" title="Darth Vader With Lightsaber"/>
     <card blueprintId="8_96" horizontal="false" title="Corporal Drazin"/>
@@ -28,15 +22,7 @@
     <card blueprintId="3_82" horizontal="false" title="Admiral Ozzel"/>
     <card blueprintId="1_179" horizontal="false" title="Grand Moff Tarkin"/>
     <card blueprintId="6_101" horizontal="false" title="Ephant Mon"/>
-    <card blueprintId="3_155" horizontal="false" title="Blizzard 2"/>
-    <card blueprintId="8_170" horizontal="false" title="Tempest 1"/>
-    <card blueprintId="1_308" horizontal="false" title="Lift Tube"/>
-    <card blueprintId="4_167" horizontal="false" title="Executor"/>
-    <card blueprintId="4_167" horizontal="false" title="Executor"/>
-    <card blueprintId="7_301" horizontal="false" title="Bossk In Hound's Tooth"/>
-    <card blueprintId="106_13" horizontal="false" title="Dreadnaught-Class Heavy Cruiser"/>
-    <card blueprintId="106_13" horizontal="false" title="Dreadnaught-Class Heavy Cruiser"/>
-    <card blueprintId="6_141" horizontal="false" title="All Wrapped Up"/>
+    <card blueprintId="6_141o" horizontal="false" title="All Wrapped Up"/>
     <card blueprintId="6_147" horizontal="false" title="Resistance"/>
     <card blueprintId="7_218" horizontal="false" title="A Bright Center To The Universe"/>
     <card blueprintId="4_116" horizontal="false" title="Bad Feeling Have I"/>
@@ -45,10 +31,10 @@
     <card blueprintId="8_126" horizontal="false" title="Imperial Arrest Order"/>
     <card blueprintId="7_234" horizontal="false" title="Oppressive Enforcement"/>
     <card blueprintId="8_132" horizontal="false" title="Security Precautions"/>
-    <card blueprintId="5_123" horizontal="false" title="Special Delivery"/>
-    <card blueprintId="5_123" horizontal="false" title="Special Delivery"/>
-    <card blueprintId="5_123" horizontal="false" title="Special Delivery"/>
-    <card blueprintId="2_128" horizontal="false" title="There'll Be Hell To Pay"/>
+    <card blueprintId="5_123o" horizontal="false" title="Special Delivery"/>
+    <card blueprintId="5_123o" horizontal="false" title="Special Delivery"/>
+    <card blueprintId="5_123o" horizontal="false" title="Special Delivery"/>
+    <card blueprintId="2_128o" horizontal="false" title="There'll Be Hell To Pay"/>
     <card blueprintId="1_267" horizontal="false" title="Sense"/>
     <card blueprintId="1_267" horizontal="false" title="Sense"/>
     <card blueprintId="1_267" horizontal="false" title="Sense"/>
@@ -59,4 +45,22 @@
     <card blueprintId="4_139" horizontal="false" title="Control"/>
     <card blueprintId="2_142" horizontal="false" title="We Have A Prisoner"/>
     <card blueprintId="2_142" horizontal="false" title="We Have A Prisoner"/>
+    <card blueprintId="5_166" horizontal="true" title="Cloud City: Carbonite Chamber"/>
+    <card blueprintId="5_169" horizontal="true" title="Cloud City: East Platform (Docking Bay)"/>
+    <card blueprintId="7_270" horizontal="true" title="Cloud City: Downtown Plaza"/>
+    <card blueprintId="7_272" horizontal="true" title="Cloud City: Port Town District"/>
+    <card blueprintId="5_172" horizontal="true" title="Cloud City: Security Tower"/>
+    <card blueprintId="5_164" horizontal="false" title="Bespin"/>
+    <card blueprintId="5_164" horizontal="false" title="Bespin"/>
+    <card blueprintId="2_143" horizontal="false" title="Death Star"/>
+    <card blueprintId="7_275" horizontal="false" title="Coruscant"/>
+    <card blueprintId="6_162" horizontal="true" title="Jabba's Palace: Audience Chamber"/>
+    <card blueprintId="4_167" horizontal="false" title="Executor"/>
+    <card blueprintId="4_167" horizontal="false" title="Executor"/>
+    <card blueprintId="7_301" horizontal="false" title="Bossk In Hound's Tooth"/>
+    <card blueprintId="106_13" horizontal="false" title="Dreadnaught-Class Heavy Cruiser"/>
+    <card blueprintId="106_13" horizontal="false" title="Dreadnaught-Class Heavy Cruiser"/>
+    <card blueprintId="3_155" horizontal="false" title="Blizzard 2"/>
+    <card blueprintId="8_170" horizontal="false" title="Tempest 1"/>
+    <card blueprintId="1_308" horizontal="false" title="Lift Tube"/>
 </deck>

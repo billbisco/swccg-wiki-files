@@ -1,12 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="7_123" horizontal="false" title="Rendezvous Point"/>
-    <card blueprintId="5_76" horizontal="false" title="Bespin"/>
-    <card blueprintId="4_84" horizontal="false" title="Dagobah"/>
-    <card blueprintId="4_89" horizontal="true" title="Dagobah: Yoda's Hut"/>
-    <card blueprintId="7_113" horizontal="true" title="Cloud City: Downtown Plaza"/>
-    <card blueprintId="5_78" horizontal="true" title="Cloud City: Carbonite Chamber"/>
-    <card blueprintId="5_82" horizontal="true" title="Cloud City: Lower Corridor"/>
+    <card blueprintId="7_136o" horizontal="false" title="Hidden Base"/>
     <card blueprintId="108_3" horizontal="false" title="Luke With Lightsaber"/>
     <card blueprintId="108_3" horizontal="false" title="Luke With Lightsaber"/>
     <card blueprintId="108_4" horizontal="false" title="Obi-Wan With Lightsaber"/>
@@ -23,8 +17,6 @@
     <card blueprintId="3_11" horizontal="false" title="Jeroen Webb"/>
     <card blueprintId="2_23" horizontal="false" title="Wedge Antilles"/>
     <card blueprintId="2_3" horizontal="false" title="Chewbacca"/>
-    <card blueprintId="103_2" horizontal="false" title="Red Leader In Red 1"/>
-    <card blueprintId="103_1" horizontal="false" title="Gold Leader In Gold 1"/>
     <card blueprintId="4_11" horizontal="false" title="Landing Claw"/>
     <card blueprintId="4_11" horizontal="false" title="Landing Claw"/>
     <card blueprintId="8_40" horizontal="false" title="Insurrection"/>
@@ -56,5 +48,13 @@
     <card blueprintId="5_49" horizontal="false" title="Glancing Blow"/>
     <card blueprintId="2_57" horizontal="false" title="Sorry About The Mess"/>
     <card blueprintId="2_57" horizontal="false" title="Sorry About The Mess"/>
-    <card blueprintId="7_136" horizontal="false" title="Hidden Base"/>
+    <card blueprintId="7_123o" horizontal="false" title="Rendezvous Point"/>
+    <card blueprintId="5_76" horizontal="false" title="Bespin"/>
+    <card blueprintId="4_84o" horizontal="false" title="Dagobah"/>
+    <card blueprintId="4_89" horizontal="true" title="Dagobah: Yoda's Hut"/>
+    <card blueprintId="7_113" horizontal="true" title="Cloud City: Downtown Plaza"/>
+    <card blueprintId="5_78" horizontal="true" title="Cloud City: Carbonite Chamber"/>
+    <card blueprintId="5_82" horizontal="true" title="Cloud City: Lower Corridor"/>
+    <card blueprintId="103_2" horizontal="false" title="Red Leader In Red 1"/>
+    <card blueprintId="103_1" horizontal="false" title="Gold Leader In Gold 1"/>
 </deck>

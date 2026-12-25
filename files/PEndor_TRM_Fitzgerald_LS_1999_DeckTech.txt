@@ -1,15 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="1_138" horizontal="true" title="Yavin 4: Massassi Throne Room"/>
-    <card blueprintId="8_44" horizontal="false" title="Careful Planning"/>
-    <card blueprintId="7_120" horizontal="true" title="Farm"/>
-    <card blueprintId="7_128" horizontal="true" title="Swamp"/>
-    <card blueprintId="7_123" horizontal="false" title="Rendezvous Point"/>
-    <card blueprintId="1_134" horizontal="true" title="Tatooine: Obi-Wan's Hut"/>
-    <card blueprintId="8_71" horizontal="true" title="Endor: Chief Chirpa's Hut"/>
-    <card blueprintId="4_89" horizontal="true" title="Dagobah: Yoda's Hut"/>
-    <card blueprintId="4_5" horizontal="false" title="Nudj"/>
-    <card blueprintId="4_5" horizontal="false" title="Nudj"/>
+    <!-- Farm played: GEMP has no card with its text; 7_120 (Farm) stands in -->
+    <!-- Swamp played: GEMP has no card with its text; 7_128 (Swamp) stands in -->
+    <!-- Millennium Falcon played: GEMP has no card with its text; 1_143 (Millennium Falcon) stands in -->
     <card blueprintId="1_21" horizontal="false" title="Obi-Wan Kenobi"/>
     <card blueprintId="1_21" horizontal="false" title="Obi-Wan Kenobi"/>
     <card blueprintId="1_21" horizontal="false" title="Obi-Wan Kenobi"/>
@@ -23,10 +16,9 @@
     <card blueprintId="2_23" horizontal="false" title="Wedge Antilles"/>
     <card blueprintId="7_44" horizontal="false" title="Tawss Khaa"/>
     <card blueprintId="7_20" horizontal="false" title="Harc Seff"/>
-    <card blueprintId="1_157" horizontal="false" title="Obi-Wan's Lightsaber"/>
-    <card blueprintId="1_143" horizontal="false" title="Millennium Falcon"/>
-    <card blueprintId="1_143" horizontal="false" title="Millennium Falcon"/>
-    <card blueprintId="5_20" horizontal="false" title="Civil Disorder"/>
+    <card blueprintId="4_5" horizontal="false" title="Nudj"/>
+    <card blueprintId="4_5" horizontal="false" title="Nudj"/>
+    <card blueprintId="5_20o" horizontal="false" title="Civil Disorder"/>
     <card blueprintId="1_55" horizontal="false" title="Mantellian Savrip"/>
     <card blueprintId="1_66" horizontal="false" title="Traffic Control"/>
     <card blueprintId="8_35" horizontal="false" title="Battle Plan"/>
@@ -34,6 +26,7 @@
     <card blueprintId="5_23" horizontal="false" title="Frozen Assets"/>
     <card blueprintId="5_23" horizontal="false" title="Frozen Assets"/>
     <card blueprintId="4_30" horizontal="false" title="Order To Engage"/>
+    <card blueprintId="8_44" horizontal="false" title="Careful Planning"/>
     <card blueprintId="2_49" horizontal="false" title="Grimtaash"/>
     <card blueprintId="2_49" horizontal="false" title="Grimtaash"/>
     <card blueprintId="1_109" horizontal="false" title="Sense"/>
@@ -60,4 +53,14 @@
     <card blueprintId="6_77" horizontal="false" title="The Signal"/>
     <card blueprintId="5_69" horizontal="false" title="Smoke Screen"/>
     <card blueprintId="4_67" horizontal="false" title="Tunnel Vision"/>
+    <card blueprintId="1_138" horizontal="true" title="Yavin 4: Massassi Throne Room"/>
+    <card blueprintId="7_120" horizontal="true" title="Farm"/>
+    <card blueprintId="7_128" horizontal="true" title="Swamp"/>
+    <card blueprintId="7_123o" horizontal="false" title="Rendezvous Point"/>
+    <card blueprintId="1_134" horizontal="true" title="Tatooine: Obi-Wan's Hut"/>
+    <card blueprintId="8_71" horizontal="true" title="Endor: Chief Chirpa's Hut"/>
+    <card blueprintId="4_89" horizontal="true" title="Dagobah: Yoda's Hut"/>
+    <card blueprintId="1_143" horizontal="false" title="Millennium Falcon"/>
+    <card blueprintId="1_143" horizontal="false" title="Millennium Falcon"/>
+    <card blueprintId="1_157" horizontal="false" title="Obi-Wan's Lightsaber"/>
 </deck>

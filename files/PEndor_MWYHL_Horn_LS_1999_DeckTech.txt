@@ -1,13 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="4_84" horizontal="false" title="Dagobah"/>
-    <card blueprintId="4_85" horizontal="true" title="Dagobah: Bog Clearing"/>
-    <card blueprintId="4_87" horizontal="true" title="Dagobah: Swamp"/>
-    <card blueprintId="4_89" horizontal="true" title="Dagobah: Yoda's Hut"/>
-    <card blueprintId="1_128" horizontal="true" title="Tatooine: Cantina"/>
-    <card blueprintId="7_131" horizontal="true" title="Tatooine: Jabba's Palace"/>
-    <card blueprintId="1_133" horizontal="true" title="Tatooine: Mos Eisley"/>
-    <card blueprintId="1_134" horizontal="true" title="Tatooine: Obi-Wan's Hut"/>
+    <!-- Millennium Falcon played: GEMP has no card with its text; 1_143 (Millennium Falcon) stands in -->
+    <card blueprintId="7_138" horizontal="false" title="Mind What You Have Learned"/>
     <card blueprintId="2_3" horizontal="false" title="Chewbacca"/>
     <card blueprintId="108_1" horizontal="false" title="Han With Heavy Blaster Pistol"/>
     <card blueprintId="108_1" horizontal="false" title="Han With Heavy Blaster Pistol"/>
@@ -22,10 +16,19 @@
     <card blueprintId="8_23" horizontal="false" title="Orrimaarko"/>
     <card blueprintId="4_2" horizontal="false" title="Yoda"/>
     <card blueprintId="6_47" horizontal="false" title="Yoxgit"/>
-    <card blueprintId="103_1" horizontal="false" title="Gold Leader In Gold 1"/>
-    <card blueprintId="1_143" horizontal="false" title="Millennium Falcon"/>
-    <card blueprintId="103_2" horizontal="false" title="Red Leader In Red 1"/>
-    <card blueprintId="7_149" horizontal="false" title="Spiral"/>
+    <card blueprintId="4_11" horizontal="false" title="Landing Claw"/>
+    <card blueprintId="4_11" horizontal="false" title="Landing Claw"/>
+    <card blueprintId="8_35" horizontal="false" title="Battle Plan"/>
+    <card blueprintId="1_44" horizontal="false" title="Beggar"/>
+    <card blueprintId="1_44" horizontal="false" title="Beggar"/>
+    <card blueprintId="1_44" horizontal="false" title="Beggar"/>
+    <card blueprintId="4_20o" horizontal="false" title="Descent Into The Dark"/>
+    <card blueprintId="7_60" horizontal="false" title="Draw Their Fire"/>
+    <card blueprintId="7_60" horizontal="false" title="Draw Their Fire"/>
+    <card blueprintId="4_30" horizontal="false" title="Order To Engage"/>
+    <card blueprintId="7_78" horizontal="false" title="The Planet That It's Farthest From"/>
+    <card blueprintId="1_66" horizontal="false" title="Traffic Control"/>
+    <card blueprintId="4_41" horizontal="false" title="Wars Not Make One Great"/>
     <card blueprintId="5_41" horizontal="false" title="Courage Of A Skywalker"/>
     <card blueprintId="6_64" horizontal="false" title="Don't Forget The Droids"/>
     <card blueprintId="6_64" horizontal="false" title="Don't Forget The Droids"/>
@@ -46,18 +49,16 @@
     <card blueprintId="4_67" horizontal="false" title="Tunnel Vision"/>
     <card blueprintId="4_67" horizontal="false" title="Tunnel Vision"/>
     <card blueprintId="4_67" horizontal="false" title="Tunnel Vision"/>
-    <card blueprintId="8_35" horizontal="false" title="Battle Plan"/>
-    <card blueprintId="1_44" horizontal="false" title="Beggar"/>
-    <card blueprintId="1_44" horizontal="false" title="Beggar"/>
-    <card blueprintId="1_44" horizontal="false" title="Beggar"/>
-    <card blueprintId="4_20" horizontal="false" title="Descent Into The Dark"/>
-    <card blueprintId="7_60" horizontal="false" title="Draw Their Fire"/>
-    <card blueprintId="7_60" horizontal="false" title="Draw Their Fire"/>
-    <card blueprintId="4_30" horizontal="false" title="Order To Engage"/>
-    <card blueprintId="7_78" horizontal="false" title="The Planet That It's Farthest From"/>
-    <card blueprintId="1_66" horizontal="false" title="Traffic Control"/>
-    <card blueprintId="4_41" horizontal="false" title="Wars Not Make One Great"/>
-    <card blueprintId="4_11" horizontal="false" title="Landing Claw"/>
-    <card blueprintId="4_11" horizontal="false" title="Landing Claw"/>
-    <card blueprintId="7_138" horizontal="false" title="Mind What You Have Learned"/>
+    <card blueprintId="4_84o" horizontal="false" title="Dagobah"/>
+    <card blueprintId="4_85" horizontal="true" title="Dagobah: Bog Clearing"/>
+    <card blueprintId="4_87" horizontal="true" title="Dagobah: Swamp"/>
+    <card blueprintId="4_89" horizontal="true" title="Dagobah: Yoda's Hut"/>
+    <card blueprintId="1_128" horizontal="true" title="Tatooine: Cantina"/>
+    <card blueprintId="7_131" horizontal="true" title="Tatooine: Jabba's Palace"/>
+    <card blueprintId="1_133" horizontal="true" title="Tatooine: Mos Eisley"/>
+    <card blueprintId="1_134" horizontal="true" title="Tatooine: Obi-Wan's Hut"/>
+    <card blueprintId="103_1" horizontal="false" title="Gold Leader In Gold 1"/>
+    <card blueprintId="1_143" horizontal="false" title="Millennium Falcon"/>
+    <card blueprintId="103_2" horizontal="false" title="Red Leader In Red 1"/>
+    <card blueprintId="7_149" horizontal="false" title="Spiral"/>
 </deck>

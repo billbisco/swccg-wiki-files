@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- Millennium Falcon played: GEMP has no card with its text; 1_143 (Millennium Falcon) stands in -->
+    <card blueprintId="7_136" horizontal="false" title="Hidden Base"/>
+    <card blueprintId="9_4" horizontal="false" title="I'll Take The Leader"/>
+    <card blueprintId="5_1" horizontal="false" title="Captain Han Solo"/>
+    <card blueprintId="204_3" horizontal="false" title="Captain Hera Syndulla"/>
+    <card blueprintId="213_35o" horizontal="false" title="Captain Lando Calrissian"/>
+    <card blueprintId="213_36" horizontal="false" title="Chewbacca"/>
+    <card blueprintId="10_6" horizontal="false" title="Dash Rendar"/>
+    <card blueprintId="203_4" horizontal="false" title="Ellorrs Madak, Pilot Instructor"/>
+    <card blueprintId="1_9" horizontal="false" title="Figrin D'an"/>
+    <card blueprintId="213_38" horizontal="false" title="L3-37 (Elthree-Threeseven)"/>
+    <card blueprintId="10_9" horizontal="false" title="LE-BO2D9 (Leebo)"/>
+    <card blueprintId="203_7" horizontal="false" title="Leslomy Tacema"/>
+    <card blueprintId="208_8" horizontal="false" title="Luke Skywalker, The Rebellion's Hope"/>
+    <card blueprintId="10_12" horizontal="false" title="Mirax Terrik"/>
+    <card blueprintId="204_8" horizontal="false" title="Poe Dameron"/>
+    <card blueprintId="213_39" horizontal="false" title="Qi'ra"/>
+    <card blueprintId="213_41" horizontal="false" title="Rio Durant"/>
+    <card blueprintId="202_3" horizontal="false" title="Wedge Antilles"/>
+    <card blueprintId="201_8" horizontal="false" title="A New Secret Base"/>
+    <card blueprintId="200_35" horizontal="false" title="Anger, Fear, Aggression"/>
+    <card blueprintId="213_46" horizontal="false" title="Kessel Run"/>
+    <card blueprintId="213_46" horizontal="false" title="Kessel Run"/>
+    <card blueprintId="7_68" horizontal="false" title="Legendary Starfighter"/>
+    <card blueprintId="211_52" horizontal="false" title="Squadron Assignments"/>
+    <card blueprintId="9_43" horizontal="false" title="Superficial Damage"/>
+    <card blueprintId="12_53" horizontal="false" title="All Wings Report In &amp; Darklighter Spin"/>
+    <card blueprintId="12_53" horizontal="false" title="All Wings Report In &amp; Darklighter Spin"/>
+    <card blueprintId="209_19o" horizontal="false" title="Effective Repairs &amp; Starship Levitation"/>
+    <card blueprintId="209_19o" horizontal="false" title="Effective Repairs &amp; Starship Levitation"/>
+    <card blueprintId="213_51" horizontal="false" title="He's The Best Smuggler Around"/>
+    <card blueprintId="213_51" horizontal="false" title="He's The Best Smuggler Around"/>
+    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
+    <card blueprintId="200_54o" horizontal="false" title="Jedi Levitation"/>
+    <card blueprintId="4_57" horizontal="false" title="Moving To Attack Position"/>
+    <card blueprintId="4_57" horizontal="false" title="Moving To Attack Position"/>
+    <card blueprintId="7_98" horizontal="false" title="Power Pivot"/>
+    <card blueprintId="5_64" horizontal="false" title="Punch It!"/>
+    <card blueprintId="7_100" horizontal="false" title="Rapid Fire"/>
+    <card blueprintId="7_100" horizontal="false" title="Rapid Fire"/>
+    <card blueprintId="12_66" horizontal="false" title="Rebel Artillery"/>
+    <card blueprintId="12_66" horizontal="false" title="Rebel Artillery"/>
+    <card blueprintId="1_105" horizontal="false" title="Rebel Barrier"/>
+    <card blueprintId="1_105" horizontal="false" title="Rebel Barrier"/>
+    <card blueprintId="7_102" horizontal="false" title="Slight Weapons Malfunction"/>
+    <card blueprintId="213_55" horizontal="false" title="Corellia"/>
+    <card blueprintId="211_43" horizontal="false" title="Kamino"/>
+    <card blueprintId="211_42" horizontal="true" title="Kamino: Clone Birthing Center"/>
+    <card blueprintId="213_57o" horizontal="false" title="Kessel"/>
+    <card blueprintId="200_58" horizontal="false" title="Nar Shaddaa"/>
+    <card blueprintId="7_123" horizontal="false" title="Rendezvous Point"/>
+    <card blueprintId="9_60" horizontal="false" title="Sullust"/>
+    <card blueprintId="200_60" horizontal="false" title="Booster In Pulsar Skate"/>
+    <card blueprintId="207_17o" horizontal="false" title="Ghost"/>
+    <card blueprintId="200_62" horizontal="false" title="Gold Leader In Gold 1"/>
+    <card blueprintId="1_143" horizontal="false" title="Millennium Falcon"/>
+    <card blueprintId="10_17" horizontal="false" title="Outrider"/>
+    <card blueprintId="209_31" horizontal="false" title="Red 5"/>
+    <card blueprintId="203_21o" horizontal="false" title="Wild Karrde"/>
+    <card blueprintId="9_87" horizontal="false" title="Concussion Missiles"/>
+    <card blueprintId="9_87" horizontal="false" title="Concussion Missiles"/>
+</deck>

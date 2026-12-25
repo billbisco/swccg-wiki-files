@@ -1,70 +1,64 @@
-John Veasey - Worlds Day 1 - DS Ral Ops
-
-STARTING
-Knowledge And Defense (V)
-Ralltiir Operations (V)
-Ralltiir
-Prepared Defenses
-Imperial Arrest Order
-Insignificant Rebellion (V)
-You Cannot Hide Forever & Mobilization Points
-
-CHARACTERS
-Admiral Ozzel
-Admiral Piett
-Captain Khurgee (V)
-Colonel Davod Jon
-Commander Desanne
-Darth Vader, Emperor's Enforcer
-Death Trooper
-Director Orson Krennic
-2x Emperor Palpatine
-Grand Admiral Thrawn (V)
-Grand Moff Tarkin (V)
-Kir Kanos (V)
-Maarek Stele, The Emperor's Reach
-Moff Gideon
-Myn Kyneugh (V)
-Ninth Sister
-Officer Evax
-Stormtrooper Garrison
-The Grand Inquisitor
-
-EFFECTS
-2x Expand The Empire
-Imperial Decree (V)
-Imperial Enforcement
-Imperial Justice (V)
-Security Precautions (V)
-Tarkin's Bounty (V)
-
-INTERRUPTS
-Alter (V)
-Cold Feet (V)
-Force Push (V)
-2x Ghhhk
-2x Imperial Command
-Lana Dobreed & Sacrifice
-Masterful Move & Endor Occupation
-Monnok
-2x Sneak Attack (V)
-TIE Sentry Ships (V)
-
-LOCATIONS
-Carida
-Death Star II: Docking Bay
-Executor: Docking Bay
-Spaceport City
-Spaceport Docking Bay
-Spaceport Prefect's Office
-Spaceport Street
-
-STARSHIPS
-Binder
-Emperor's Personal Shuttle
-Mara Jade In VT-49 Decimator
-Vader's Personal Shuttle
-Vengeance (V)
-
-VEHICLES
-Blizzard 4
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- Ralltiir Operations / In The Hands Of The Empire (V) (PC Errata 2021 E card) played: GEMP has no card with its text; 702_210042o1 (Ralltiir Operations / In The Hands Of The Empire (V)) stands in -->
+    <card blueprintId="702_210042o1" horizontal="false" title="Ralltiir Operations"/>
+    <card blueprintId="3_82" horizontal="false" title="Admiral Ozzel"/>
+    <card blueprintId="9_98" horizontal="false" title="Admiral Piett"/>
+    <card blueprintId="301_6" horizontal="false" title="Captain Khurgee"/>
+    <card blueprintId="9_104" horizontal="false" title="Colonel Davod Jon"/>
+    <card blueprintId="5_96" horizontal="false" title="Commander Desanne"/>
+    <card blueprintId="208_30" horizontal="false" title="Darth Vader, Emperor's Enforcer"/>
+    <card blueprintId="206_10" horizontal="false" title="Death Trooper"/>
+    <card blueprintId="207_20" horizontal="false" title="Director Orson Krennic"/>
+    <card blueprintId="9_109" horizontal="false" title="Emperor Palpatine"/>
+    <card blueprintId="9_109" horizontal="false" title="Emperor Palpatine"/>
+    <card blueprintId="207_21" horizontal="false" title="Grand Admiral Thrawn"/>
+    <card blueprintId="200_82" horizontal="false" title="Grand Moff Tarkin"/>
+    <card blueprintId="208_32o" horizontal="false" title="Kir Kanos"/>
+    <card blueprintId="200_85" horizontal="false" title="Maarek Stele, The Emperor's Reach"/>
+    <card blueprintId="212_2o" horizontal="false" title="Moff Gideon"/>
+    <card blueprintId="208_36" horizontal="false" title="Myn Kyneugh"/>
+    <card blueprintId="213_11" horizontal="false" title="Ninth Sister"/>
+    <card blueprintId="2_98" horizontal="false" title="Officer Evax"/>
+    <card blueprintId="13_87" horizontal="false" title="Stormtrooper Garrison"/>
+    <card blueprintId="210_46" horizontal="false" title="The Grand Inquisitor"/>
+    <card blueprintId="1_215" horizontal="false" title="Expand The Empire"/>
+    <card blueprintId="1_215" horizontal="false" title="Expand The Empire"/>
+    <card blueprintId="8_126" horizontal="false" title="Imperial Arrest Order"/>
+    <card blueprintId="200_108" horizontal="false" title="Imperial Decree"/>
+    <card blueprintId="201_30o" horizontal="false" title="Imperial Enforcement"/>
+    <card blueprintId="701_109" horizontal="false" title="Imperial Justice"/>
+    <card blueprintId="210_47o" horizontal="false" title="Insignificant Rebellion"/>
+    <card blueprintId="200_110" horizontal="false" title="Knowledge And Defense"/>
+    <card blueprintId="207_26" horizontal="false" title="Security Precautions"/>
+    <card blueprintId="208_41" horizontal="false" title="Tarkin's Bounty"/>
+    <card blueprintId="12_144" horizontal="false" title="You Cannot Hide Forever &amp; Mobilization Points"/>
+    <card blueprintId="601_196" horizontal="false" title="Alter"/>
+    <card blueprintId="201_35" horizontal="false" title="Cold Feet"/>
+    <card blueprintId="601_80" horizontal="false" title="Force Push"/>
+    <card blueprintId="2_132" horizontal="false" title="Ghhhk"/>
+    <card blueprintId="2_132" horizontal="false" title="Ghhhk"/>
+    <card blueprintId="9_137" horizontal="false" title="Imperial Command"/>
+    <card blueprintId="9_137" horizontal="false" title="Imperial Command"/>
+    <card blueprintId="209_48o" horizontal="false" title="Lana Dobreed &amp; Sacrifice"/>
+    <card blueprintId="12_152" horizontal="false" title="Masterful Move &amp; Endor Occupation"/>
+    <card blueprintId="2_135" horizontal="false" title="Monnok"/>
+    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
+    <card blueprintId="200_124" horizontal="false" title="Sneak Attack"/>
+    <card blueprintId="200_124" horizontal="false" title="Sneak Attack"/>
+    <card blueprintId="201_36" horizontal="false" title="TIE Sentry Ships"/>
+    <card blueprintId="8_156" horizontal="false" title="Carida"/>
+    <card blueprintId="9_145" horizontal="true" title="Death Star II: Docking Bay"/>
+    <card blueprintId="7_282" horizontal="true" title="Executor: Docking Bay"/>
+    <card blueprintId="2_148" horizontal="false" title="Ralltiir"/>
+    <card blueprintId="7_288" horizontal="true" title="Spaceport City"/>
+    <card blueprintId="7_289" horizontal="true" title="Spaceport Docking Bay"/>
+    <card blueprintId="7_290" horizontal="true" title="Spaceport Prefect's Office"/>
+    <card blueprintId="7_291" horizontal="true" title="Spaceport Street"/>
+    <card blueprintId="202_13" horizontal="false" title="Binder"/>
+    <card blueprintId="9_156" horizontal="false" title="Emperor's Personal Shuttle"/>
+    <card blueprintId="208_58" horizontal="false" title="Mara Jade In VT-49 Decimator"/>
+    <card blueprintId="7_309" horizontal="false" title="Vader's Personal Shuttle"/>
+    <card blueprintId="211_24" horizontal="false" title="Vengeance"/>
+    <card blueprintId="13_56" horizontal="false" title="Blizzard 4"/>
+</deck>

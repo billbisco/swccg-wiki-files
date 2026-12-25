@@ -1,52 +1,64 @@
-2021 WORLDS MATTHEW CARULLI DS ASM
-
-CHARACTER
-1x Darth Maul, Lone Hunter
-5x Destroyer Droid
-7x Droideka
-2x Nute Gunray (V)
-2x P-59
-2x P-60
-
-EFFECT
-1x After Her!
-1x Crossfire
-1x First Strike
-1x Knowledge And Defense (V)
-1x Search And Destroy
-1x Something Special Planned For Them (V)
-1x Where Are Those Droidekas?! (V)
-1x You Cannot Hide Forever
-
-EPIC EVENT
-1x Insidious Prisoner
-
-INTERRUPT
-1x Cold Feet (V)
-1x Ghhhk
-2x Master, Destroyers!
-1x Masterful Move & Endor Occupation
-2x Oh, Switch Off
-2x Point Man (V)
-1x Prepared Defenses
-2x Rolling, Rolling, Rolling
-2x Self-Destruct Mechanism
-1x Sith Fury (V)
-2x Sniper & Dark Strike
-1x They're Still Coming Through!
-3x We Must Accelerate Our Plans
-2x Wounded Warrior
-
-LOCATION
-1x Blockade Flagship: Bridge
-1x Coruscant: 500 Republica
-1x Coruscant: Private Platform (Docking Bay)
-1x Invisible Hand: Bridge
-1x Invisible Hand: Docking Bay
-1x Invisible Hand: Observatory Entrance
-
-OBJECTIVE
-1x A Stunning Move
-
-STARSHIP
-2x Maul's Sith Infiltrator
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- Coruscant: 500 Republica played: GEMP has no card with its text; 211_17 (Coruscant: 500 Republica) stands in -->
+    <card blueprintId="211_26" horizontal="false" title="A Stunning Move"/>
+    <card blueprintId="203_26o" horizontal="false" title="Darth Maul, Lone Hunter"/>
+    <card blueprintId="12_104" horizontal="false" title="Destroyer Droid"/>
+    <card blueprintId="12_104" horizontal="false" title="Destroyer Droid"/>
+    <card blueprintId="12_104" horizontal="false" title="Destroyer Droid"/>
+    <card blueprintId="12_104" horizontal="false" title="Destroyer Droid"/>
+    <card blueprintId="12_104" horizontal="false" title="Destroyer Droid"/>
+    <card blueprintId="200_80" horizontal="false" title="Droideka"/>
+    <card blueprintId="200_80" horizontal="false" title="Droideka"/>
+    <card blueprintId="200_80" horizontal="false" title="Droideka"/>
+    <card blueprintId="200_80" horizontal="false" title="Droideka"/>
+    <card blueprintId="200_80" horizontal="false" title="Droideka"/>
+    <card blueprintId="200_80" horizontal="false" title="Droideka"/>
+    <card blueprintId="200_80" horizontal="false" title="Droideka"/>
+    <card blueprintId="210_40" horizontal="false" title="Nute Gunray"/>
+    <card blueprintId="210_40" horizontal="false" title="Nute Gunray"/>
+    <card blueprintId="12_114" horizontal="false" title="P-59"/>
+    <card blueprintId="12_114" horizontal="false" title="P-59"/>
+    <card blueprintId="12_115" horizontal="false" title="P-60"/>
+    <card blueprintId="12_115" horizontal="false" title="P-60"/>
+    <card blueprintId="14_94" horizontal="false" title="After Her!"/>
+    <card blueprintId="8_121" horizontal="false" title="Crossfire"/>
+    <card blueprintId="7_229" horizontal="false" title="First Strike"/>
+    <card blueprintId="200_110" horizontal="false" title="Knowledge And Defense"/>
+    <card blueprintId="8_131" horizontal="false" title="Search And Destroy"/>
+    <card blueprintId="200_112" horizontal="false" title="Something Special Planned For Them"/>
+    <card blueprintId="208_42" horizontal="false" title="Where Are Those Droidekas?!"/>
+    <card blueprintId="9_133" horizontal="false" title="You Cannot Hide Forever"/>
+    <card blueprintId="211_11" horizontal="false" title="Insidious Prisoner"/>
+    <card blueprintId="201_35" horizontal="false" title="Cold Feet"/>
+    <card blueprintId="2_132" horizontal="false" title="Ghhhk"/>
+    <card blueprintId="14_104" horizontal="false" title="Master, Destroyers!"/>
+    <card blueprintId="14_104" horizontal="false" title="Master, Destroyers!"/>
+    <card blueprintId="12_152" horizontal="false" title="Masterful Move &amp; Endor Occupation"/>
+    <card blueprintId="3_130" horizontal="false" title="Oh, Switch Off"/>
+    <card blueprintId="3_130" horizontal="false" title="Oh, Switch Off"/>
+    <card blueprintId="205_20" horizontal="false" title="Point Man"/>
+    <card blueprintId="205_20" horizontal="false" title="Point Man"/>
+    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
+    <card blueprintId="14_105" horizontal="false" title="Rolling, Rolling, Rolling"/>
+    <card blueprintId="14_105" horizontal="false" title="Rolling, Rolling, Rolling"/>
+    <card blueprintId="3_134" horizontal="false" title="Self-Destruct Mechanism"/>
+    <card blueprintId="3_134" horizontal="false" title="Self-Destruct Mechanism"/>
+    <card blueprintId="200_123o" horizontal="false" title="Sith Fury"/>
+    <card blueprintId="10_47" horizontal="false" title="Sniper &amp; Dark Strike"/>
+    <card blueprintId="10_47" horizontal="false" title="Sniper &amp; Dark Strike"/>
+    <card blueprintId="12_161" horizontal="false" title="They're Still Coming Through!"/>
+    <card blueprintId="12_163" horizontal="false" title="We Must Accelerate Our Plans"/>
+    <card blueprintId="12_163" horizontal="false" title="We Must Accelerate Our Plans"/>
+    <card blueprintId="12_163" horizontal="false" title="We Must Accelerate Our Plans"/>
+    <card blueprintId="8_154" horizontal="false" title="Wounded Warrior"/>
+    <card blueprintId="8_154" horizontal="false" title="Wounded Warrior"/>
+    <card blueprintId="12_164" horizontal="true" title="Blockade Flagship: Bridge"/>
+    <card blueprintId="211_17" horizontal="true" title="Coruscant: 500 Republica"/>
+    <card blueprintId="211_18" horizontal="true" title="Coruscant: Private Platform (Docking Bay)"/>
+    <card blueprintId="211_20" horizontal="true" title="Invisible Hand: Bridge"/>
+    <card blueprintId="211_21" horizontal="true" title="Invisible Hand: Docking Bay"/>
+    <card blueprintId="211_27" horizontal="true" title="Invisible Hand: Observatory Entrance"/>
+    <card blueprintId="12_182" horizontal="false" title="Maul's Sith Infiltrator"/>
+    <card blueprintId="12_182" horizontal="false" title="Maul's Sith Infiltrator"/>
+</deck>

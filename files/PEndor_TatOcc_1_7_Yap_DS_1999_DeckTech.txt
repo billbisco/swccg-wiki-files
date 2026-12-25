@@ -1,14 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="6_162" horizontal="true" title="Jabba's Palace: Audience Chamber"/>
-    <card blueprintId="6_167" horizontal="true" title="Jabba's Sail Barge: Passenger Deck"/>
-    <card blueprintId="7_290" horizontal="true" title="Spaceport Prefect's Office"/>
-    <card blueprintId="1_289" horizontal="false" title="Tatooine"/>
-    <card blueprintId="1_290" horizontal="true" title="Tatooine: Cantina"/>
-    <card blueprintId="6_171" horizontal="true" title="Tatooine: Jabba's Palace"/>
-    <card blueprintId="1_293" horizontal="true" title="Tatooine: Jundland Wastes"/>
-    <card blueprintId="7_294" horizontal="true" title="Tatooine: Krayt Dragon Pass"/>
-    <card blueprintId="1_294" horizontal="true" title="Tatooine: Lars' Moisture Farm"/>
+    <!-- Darth Vader (Decipher Errata 1998) played: GEMP has no card with its text; 1_168 (Darth Vader) stands in -->
+    <!-- Trample (Decipher Errata 1998) played: GEMP has no card with its text; 3_138 (Trample) stands in -->
+    <!-- Blizzard 1 (Decipher Errata 1998) played: GEMP has no card with its text; 3_154 (Blizzard 1) stands in -->
     <card blueprintId="3_82" horizontal="false" title="Admiral Ozzel"/>
     <card blueprintId="5_91" horizontal="false" title="Boba Fett"/>
     <card blueprintId="7_168" horizontal="false" title="Boelo"/>
@@ -32,15 +26,12 @@
     <card blueprintId="6_121" horizontal="false" title="Ree-Yees"/>
     <card blueprintId="4_107" horizontal="false" title="Zuckuss"/>
     <card blueprintId="6_138" horizontal="false" title="Bubo"/>
-    <card blueprintId="3_154" horizontal="false" title="Blizzard 1"/>
-    <card blueprintId="6_172" horizontal="false" title="Jabba's Sail Barge"/>
-    <card blueprintId="8_170" horizontal="false" title="Tempest 1"/>
-    <card blueprintId="8_172" horizontal="false" title="Tempest Scout 1"/>
-    <card blueprintId="8_177" horizontal="false" title="Tempest Scout 6"/>
-    <card blueprintId="7_301" horizontal="false" title="Bossk In Hound's Tooth"/>
-    <card blueprintId="7_302" horizontal="false" title="Death Squadron Star Destroyer"/>
-    <card blueprintId="7_302" horizontal="false" title="Death Squadron Star Destroyer"/>
-    <card blueprintId="4_167" horizontal="false" title="Executor"/>
+    <card blueprintId="4_118" horizontal="false" title="Broken Concentration"/>
+    <card blueprintId="1_228" horizontal="false" title="Reactor Terminal"/>
+    <card blueprintId="7_240" horizontal="false" title="Secret Plans"/>
+    <card blueprintId="7_244" horizontal="false" title="Tatooine Occupation"/>
+    <card blueprintId="7_244" horizontal="false" title="Tatooine Occupation"/>
+    <card blueprintId="7_244" horizontal="false" title="Tatooine Occupation"/>
     <card blueprintId="1_234" horizontal="false" title="Alter"/>
     <card blueprintId="1_234" horizontal="false" title="Alter"/>
     <card blueprintId="1_234" horizontal="false" title="Alter"/>
@@ -51,12 +42,24 @@
     <card blueprintId="3_138" horizontal="false" title="Trample"/>
     <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
     <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
-    <card blueprintId="4_118" horizontal="false" title="Broken Concentration"/>
-    <card blueprintId="1_228" horizontal="false" title="Reactor Terminal"/>
-    <card blueprintId="7_240" horizontal="false" title="Secret Plans"/>
-    <card blueprintId="7_244" horizontal="false" title="Tatooine Occupation"/>
-    <card blueprintId="7_244" horizontal="false" title="Tatooine Occupation"/>
-    <card blueprintId="7_244" horizontal="false" title="Tatooine Occupation"/>
+    <card blueprintId="6_162" horizontal="true" title="Jabba's Palace: Audience Chamber"/>
+    <card blueprintId="6_167" horizontal="true" title="Jabba's Sail Barge: Passenger Deck"/>
+    <card blueprintId="7_290" horizontal="true" title="Spaceport Prefect's Office"/>
+    <card blueprintId="1_289" horizontal="false" title="Tatooine"/>
+    <card blueprintId="1_290" horizontal="true" title="Tatooine: Cantina"/>
+    <card blueprintId="6_171" horizontal="true" title="Tatooine: Jabba's Palace"/>
+    <card blueprintId="1_293" horizontal="true" title="Tatooine: Jundland Wastes"/>
+    <card blueprintId="7_294" horizontal="true" title="Tatooine: Krayt Dragon Pass"/>
+    <card blueprintId="1_294" horizontal="true" title="Tatooine: Lars' Moisture Farm"/>
+    <card blueprintId="7_301" horizontal="false" title="Bossk In Hound's Tooth"/>
+    <card blueprintId="7_302" horizontal="false" title="Death Squadron Star Destroyer"/>
+    <card blueprintId="7_302" horizontal="false" title="Death Squadron Star Destroyer"/>
+    <card blueprintId="4_167" horizontal="false" title="Executor"/>
+    <card blueprintId="3_154" horizontal="false" title="Blizzard 1"/>
+    <card blueprintId="6_172" horizontal="false" title="Jabba's Sail Barge"/>
+    <card blueprintId="8_170" horizontal="false" title="Tempest 1"/>
+    <card blueprintId="8_172o" horizontal="false" title="Tempest Scout 1"/>
+    <card blueprintId="8_177" horizontal="false" title="Tempest Scout 6"/>
     <card blueprintId="1_314" horizontal="false" title="Dark Jedi Lightsaber"/>
     <card blueprintId="1_314" horizontal="false" title="Dark Jedi Lightsaber"/>
     <card blueprintId="6_175" horizontal="false" title="Dengar's Modified Riot Gun"/>

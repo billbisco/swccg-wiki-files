@@ -4502,7 +4502,7 @@
 2020-worlds-d1-ArlandsonDS-ISB.txt	2020-worlds-d1-ArlandsonDS-ISB.txt	text/plain	1070
 2020-worlds-d1-ArlandsonLS-WYS.txt	2020-worlds-d1-ArlandsonLS-WYS.txt	text/plain	1204
 2020-worlds-d1-BTerwilligerDS-SC.txt	2020-worlds-d1-BTerwilligerDS-SC.txt	text/plain	1095
-2020-worlds-d1-BTerwilligerLS-Legend.txt	2020-worlds-d1-BTerwilligerLS-Legend.txt	text/plain	952
+2020-worlds-d1-BTerwilligerLS-Legend.txt	2020-worlds-d1-BTerwilligerLS-Legend.txt	application/xml	4627
 2020-worlds-d1-BaityDS-Map.txt	2020-worlds-d1-BaityDS-Map.txt	text/plain	1249
 2020-worlds-d1-BaityLS-Legend.txt	2020-worlds-d1-BaityLS-Legend.txt	text/plain	1378
 2020-worlds-d1-BaliDS-ISB.txt	2020-worlds-d1-BaliDS-ISB.txt	text/plain	1120
@@ -4531,7 +4531,7 @@
 2020-worlds-d1-CastañónLS-Legend.txt	2020-worlds-d1-CastañónLS-Legend.txt	text/plain	1344
 2020-worlds-d1-ChienDS-Watto.txt	2020-worlds-d1-ChienDS-Watto.txt	text/plain	1249
 2020-worlds-d1-ChienLS-HITCO.txt	2020-worlds-d1-ChienLS-HITCO.txt	text/plain	1253
-2020-worlds-d1-CogginsDS-SC.txt	2020-worlds-d1-CogginsDS-SC.txt	text/plain	1215
+2020-worlds-d1-CogginsDS-SC.txt	2020-worlds-d1-CogginsDS-SC.txt	application/xml	4841
 2020-worlds-d1-CogginsLS-WYS.txt	2020-worlds-d1-CogginsLS-WYS.txt	text/plain	1302
 2020-worlds-d1-CullenDS-HDv.txt	2020-worlds-d1-CullenDS-HDv.txt	text/plain	1264
 2020-worlds-d1-CullenLS-HITCO.txt	2020-worlds-d1-CullenLS-HITCO.txt	text/plain	1235
@@ -4556,14 +4556,14 @@
 2020-worlds-d1-FürgutDS-HDv.txt	2020-worlds-d1-FürgutDS-HDv.txt	text/plain	1261
 2020-worlds-d1-FürgutLS-HITCO.txt	2020-worlds-d1-FürgutLS-HITCO.txt	text/plain	1325
 2020-worlds-d1-GianettiDS-SC.txt	2020-worlds-d1-GianettiDS-SC.txt	text/plain	1059
-2020-worlds-d1-GianettiLS-Legend.txt	2020-worlds-d1-GianettiLS-Legend.txt	text/plain	939
+2020-worlds-d1-GianettiLS-Legend.txt	2020-worlds-d1-GianettiLS-Legend.txt	application/xml	4648
 2020-worlds-d1-GilliganDS-CCT.txt	2020-worlds-d1-GilliganDS-CCT.txt	text/plain	1235
 2020-worlds-d1-GilliganLS-HITCO.txt	2020-worlds-d1-GilliganLS-HITCO.txt	text/plain	1210
 2020-worlds-d1-GogolenDS-TTO.txt	2020-worlds-d1-GogolenDS-TTO.txt	text/plain	1373
 2020-worlds-d1-GogolenLS-EBO.txt	2020-worlds-d1-GogolenLS-EBO.txt	text/plain	1286
 2020-worlds-d1-HalmanDS-COVG.txt	2020-worlds-d1-HalmanDS-COVG.txt	text/plain	1231
 2020-worlds-d1-HalmanLS-TRM.txt	2020-worlds-d1-HalmanLS-TRM.txt	text/plain	1193
-2020-worlds-d1-Harrison-TrainorDS-ROps.txt	2020-worlds-d1-Harrison-TrainorDS-ROps.txt	text/plain	1331
+2020-worlds-d1-Harrison-TrainorDS-ROps.txt	2020-worlds-d1-Harrison-TrainorDS-ROps.txt	application/xml	5052
 2020-worlds-d1-Harrison-TrainorLS-QMC.txt	2020-worlds-d1-Harrison-TrainorLS-QMC.txt	text/plain	1236
 2020-worlds-d1-HatoumDS-HDv.txt	2020-worlds-d1-HatoumDS-HDv.txt	text/plain	1220
 2020-worlds-d1-HatoumLS-HITCO.txt	2020-worlds-d1-HatoumLS-HITCO.txt	text/plain	1285
@@ -4593,7 +4593,7 @@
 2020-worlds-d1-KallinLS-Legend.txt	2020-worlds-d1-KallinLS-Legend.txt	text/plain	1353
 2020-worlds-d1-KesslingDS-ISB.txt	2020-worlds-d1-KesslingDS-ISB.txt	text/plain	1126
 2020-worlds-d1-KesslingLS-WYS.txt	2020-worlds-d1-KesslingLS-WYS.txt	text/plain	1200
-2020-worlds-d1-KingeryDS-SC.txt	2020-worlds-d1-KingeryDS-SC.txt	text/plain	1096
+2020-worlds-d1-KingeryDS-SC.txt	2020-worlds-d1-KingeryDS-SC.txt	application/xml	4903
 2020-worlds-d1-KingeryLS-Legend.txt	2020-worlds-d1-KingeryLS-Legend.txt	text/plain	1232
 2020-worlds-d1-KippelDS-BHBM.txt	2020-worlds-d1-KippelDS-BHBM.txt	text/plain	1141
 2020-worlds-d1-KippelLS-TRM.txt	2020-worlds-d1-KippelLS-TRM.txt	text/plain	1338
@@ -4669,7 +4669,7 @@
 2020-worlds-d1-SquirlockLS-Legend.txt	2020-worlds-d1-SquirlockLS-Legend.txt	text/plain	1304
 2020-worlds-d1-StearnsDS-HDv.txt	2020-worlds-d1-StearnsDS-HDv.txt	text/plain	1211
 2020-worlds-d1-StearnsLS-HITCO.txt	2020-worlds-d1-StearnsLS-HITCO.txt	text/plain	1304
-2020-worlds-d1-StenersonDS-SC.txt	2020-worlds-d1-StenersonDS-SC.txt	text/plain	1146
+2020-worlds-d1-StenersonDS-SC.txt	2020-worlds-d1-StenersonDS-SC.txt	application/xml	5183
 2020-worlds-d1-StenersonLS-EBO.txt	2020-worlds-d1-StenersonLS-EBO.txt	text/plain	1199
 2020-worlds-d1-TKellyDS-IE.txt	2020-worlds-d1-TKellyDS-IE.txt	text/plain	1267
 2020-worlds-d1-TKellyLS-WYS.txt	2020-worlds-d1-TKellyLS-WYS.txt	text/plain	1205
@@ -4681,7 +4681,7 @@
 2020-worlds-d1-TrunzoLS-HITCO.txt	2020-worlds-d1-TrunzoLS-HITCO.txt	text/plain	1209
 2020-worlds-d1-TurnerDS-SC.txt	2020-worlds-d1-TurnerDS-SC.txt	text/plain	1239
 2020-worlds-d1-TurnerLS-WYS.txt	2020-worlds-d1-TurnerLS-WYS.txt	text/plain	1218
-2020-worlds-d1-VeaseyDS-ROps.txt	2020-worlds-d1-VeaseyDS-ROps.txt	text/plain	1277
+2020-worlds-d1-VeaseyDS-ROps.txt	2020-worlds-d1-VeaseyDS-ROps.txt	application/xml	4944
 2020-worlds-d1-VeaseyLS-Legend.txt	2020-worlds-d1-VeaseyLS-Legend.txt	text/plain	1270
 2020-worlds-d1-WinkelhausDS-CCT.txt	2020-worlds-d1-WinkelhausDS-CCT.txt	text/plain	1187
 2020-worlds-d1-WinkelhausLS-Legend.txt	2020-worlds-d1-WinkelhausLS-Legend.txt	text/plain	1389
@@ -5145,7 +5145,7 @@
 2021-worlds-Day 1 HHunterLS-QuiCommuning.txt	2021-worlds-Day_1_HHunterLS-QuiCommuning.txt	text/plain	1362
 2021-worlds-Day 1 HaidDS-CCT.txt	2021-worlds-Day_1_HaidDS-CCT.txt	text/plain	1319
 2021-worlds-Day 1 HaidLS-Y4O.txt	2021-worlds-Day_1_HaidLS-Y4O.txt	text/plain	1167
-2021-worlds-Day 1 HalmanDS-ASM.txt	2021-worlds-Day_1_HalmanDS-ASM.txt	text/plain	1005
+2021-worlds-Day 1 HalmanDS-ASM.txt	2021-worlds-Day_1_HalmanDS-ASM.txt	application/xml	4923
 2021-worlds-Day 1 HalmanLS-OA.txt	2021-worlds-Day_1_HalmanLS-OA.txt	text/plain	1242
 2021-worlds-Day 1 HarpsterDS-CCT.txt	2021-worlds-Day_1_HarpsterDS-CCT.txt	text/plain	1468
 2021-worlds-Day 1 HarpsterLS-YodaCommuning.txt	2021-worlds-Day_1_HarpsterLS-YodaCommuning.txt	text/plain	1273
@@ -5160,10 +5160,10 @@
 2021-worlds-Day 1 HowardDS-MaulsChambersSSaV.txt	2021-worlds-Day_1_HowardDS-MaulsChambersSSaV.txt	text/plain	1312
 2021-worlds-Day 1 HowardLS-QMC.txt	2021-worlds-Day_1_HowardLS-QMC.txt	text/plain	1522
 2021-worlds-Day 1 JCarulliDS-AOBS.txt	2021-worlds-Day_1_JCarulliDS-AOBS.txt	text/plain	1144
-2021-worlds-Day 1 JCarulliLS-QuiCommuning.txt	2021-worlds-Day_1_JCarulliLS-QuiCommuning.txt	text/plain	1341
+2021-worlds-Day 1 JCarulliLS-QuiCommuning.txt	2021-worlds-Day_1_JCarulliLS-QuiCommuning.txt	application/xml	4977
 2021-worlds-Day 1 JellisonDS-ISB.txt	2021-worlds-Day_1_JellisonDS-ISB.txt	text/plain	1162
 2021-worlds-Day 1 JellisonLS-AiTC.txt	2021-worlds-Day_1_JellisonLS-AiTC.txt	text/plain	1374
-2021-worlds-Day 1 JohnsDS-ASM.txt	2021-worlds-Day_1_JohnsDS-ASM.txt	text/plain	1042
+2021-worlds-Day 1 JohnsDS-ASM.txt	2021-worlds-Day_1_JohnsDS-ASM.txt	application/xml	4908
 2021-worlds-Day 1 JohnsLS-YodaCommuning.txt	2021-worlds-Day_1_JohnsLS-YodaCommuning.txt	text/plain	1480
 2021-worlds-Day 1 JohnsonDS-AOBS.txt	2021-worlds-Day_1_JohnsonDS-AOBS.txt	text/plain	1146
 2021-worlds-Day 1 JohnsonLS-OA.txt	2021-worlds-Day_1_JohnsonLS-OA.txt	text/plain	1203
@@ -5179,7 +5179,7 @@
 2021-worlds-Day 1 LingrellLs-YodaCommuning.txt	2021-worlds-Day_1_LingrellLs-YodaCommuning.txt	text/plain	1335
 2021-worlds-Day 1 LutzDS-CCT.txt	2021-worlds-Day_1_LutzDS-CCT.txt	text/plain	1342
 2021-worlds-Day 1 LutzLS-Profit.txt	2021-worlds-Day_1_LutzLS-Profit.txt	text/plain	1567
-2021-worlds-Day 1 MCarulliDS-ASM.txt	2021-worlds-Day_1_MCarulliDS-ASM.txt	text/plain	1041
+2021-worlds-Day 1 MCarulliDS-ASM.txt	2021-worlds-Day_1_MCarulliDS-ASM.txt	application/xml	4884
 2021-worlds-Day 1 MCarulliLS-QuiCommuning.txt	2021-worlds-Day_1_MCarulliLS-QuiCommuning.txt	text/plain	1391
 2021-worlds-Day 1 MackDS-HothCRV.txt	2021-worlds-Day_1_MackDS-HothCRV.txt	text/plain	1294
 2021-worlds-Day 1 MackLS-WYS.txt	2021-worlds-Day_1_MackLS-WYS.txt	text/plain	1251
@@ -5202,7 +5202,7 @@
 2021-worlds-Day 1 ReinhardtDS-ISB.txt	2021-worlds-Day_1_ReinhardtDS-ISB.txt	text/plain	1187
 2021-worlds-Day 1 ReinhardtLS-ChiefChirpasHutLTWW.txt	2021-worlds-Day_1_ReinhardtLS-ChiefChirpasHutLTWW.txt	text/plain	1308
 2021-worlds-Day 1 ReinholdDS-HD.txt	2021-worlds-Day_1_ReinholdDS-HD.txt	text/plain	1300
-2021-worlds-Day 1 ReinholdLS-Y4O.txt	2021-worlds-Day_1_ReinholdLS-Y4O.txt	text/plain	1496
+2021-worlds-Day 1 ReinholdLS-Y4O.txt	2021-worlds-Day_1_ReinholdLS-Y4O.txt	application/xml	5074
 2021-worlds-Day 1 RossiDS-DSIIThroneRoomSSaV.txt	2021-worlds-Day_1_RossiDS-DSIIThroneRoomSSaV.txt	text/plain	1373
 2021-worlds-Day 1 RossiLS-QuiCommuning.txt	2021-worlds-Day_1_RossiLS-QuiCommuning.txt	text/plain	1263
 2021-worlds-Day 1 RubinDS-MustafarCRV.txt	2021-worlds-Day_1_RubinDS-MustafarCRV.txt	text/plain	1123
@@ -5226,7 +5226,7 @@
 2021-worlds-Day 1 WaddenDS-Map.txt	2021-worlds-Day_1_WaddenDS-Map.txt	text/plain	1357
 2021-worlds-Day 1 WaddenLS-NoIdea.txt	2021-worlds-Day_1_WaddenLS-NoIdea.txt	text/plain	1279
 2021-worlds-Day 1 WalsethDS-HothCRV.txt	2021-worlds-Day_1_WalsethDS-HothCRV.txt	text/plain	1138
-2021-worlds-Day 1 WalsethLS-Y4O.txt	2021-worlds-Day_1_WalsethLS-Y4O.txt	text/plain	1072
+2021-worlds-Day 1 WalsethLS-Y4O.txt	2021-worlds-Day_1_WalsethLS-Y4O.txt	application/xml	5004
 2021-worlds-Day 1 WestergardDS-CCT.txt	2021-worlds-Day_1_WestergardDS-CCT.txt	text/plain	1352
 2021-worlds-Day 1 WestergardLS-WYS.txt	2021-worlds-Day_1_WestergardLS-WYS.txt	text/plain	1200
 2021-worlds-Day 1 WirfsDS-CCT.txt	2021-worlds-Day_1_WirfsDS-CCT.txt	text/plain	1443
@@ -13953,7 +13953,7 @@ Feldman LS EBO Twist Torch.txt	Feldman_LS_EBO_Twist_Torch.txt	application/xml	45
 Feldman LS Force Deck Torch.txt	Feldman_LS_Force_Deck_Torch.txt	application/xml	4378
 Feldman LS Hiding Clouds Torch.txt	Feldman_LS_Hiding_Clouds_Torch.txt	application/xml	4382
 Feldman LS MWYHL Torch.txt	Feldman_LS_MWYHL_Torch.txt	application/xml	4364
-Feldman LS Sanctuary 1999 Torch.txt	Feldman_LS_Sanctuary_1999_Torch.txt	application/xml	4723
+Feldman LS Sanctuary 1999 Torch.txt	Feldman_LS_Sanctuary_1999_Torch.txt	application/xml	4959
 Feldman LS Sanctuary 2000 Torch.txt	Feldman_LS_Sanctuary_2000_Torch.txt	application/xml	4578
 FeldmanDS-HD.txt	FeldmanDS-HD.txt	text/plain	1354
 FeldmanDarkHD.txt	FeldmanDarkHD.txt	application/xml	3593
@@ -18059,54 +18059,86 @@ One_With_The_Force_teaser_tournament_hall.jpg	One_With_The_Force_teaser_tourname
 One_With_The_Force_title_card.jpg	One_With_The_Force_title_card.jpg	image/jpeg	20052
 Open A Stunning Move Damen DS 2019.txt	Open_A_Stunning_Move_Damen_DS_2019.txt	application/xml	4910
 Open AOBS Amor DS 2022 Regional.txt	Open_AOBS_Amor_DS_2022_Regional.txt	application/xml	5093
-Open AOBS Baroni DS 2020 Texas.txt	Open_AOBS_Baroni_DS_2020_Texas.txt	application/xml	4763
+Open AOBS Baroni DS 2020 Texas.txt	Open_AOBS_Baroni_DS_2020_Texas.txt	application/xml	4771
 Open AOBS Boef DS 2015 EC.txt	Open_AOBS_Boef_DS_2015_EC.txt.a48482f8b83a	application/xml	6325
 Open AOBS Eier DS 2016 MPC.txt	Open_AOBS_Eier_DS_2016_MPC.txt.f26de117070d	application/xml	6447
 Open AOBS Faelens DS 2015 EC.txt	Open_AOBS_Faelens_DS_2015_EC.txt.8110c486feff	application/xml	6404
 Open AOBS Faelens DS 2016 EC.txt	Open_AOBS_Faelens_DS_2016_EC.txt	application/xml	5522
 Open AOBS Furgut DS 2022 Regional.txt	Open_AOBS_Furgut_DS_2022_Regional.txt	application/xml	5153
 Open AOBS Garcia DS 2016 Worlds.txt	Open_AOBS_Garcia_DS_2016_Worlds.txt	application/xml	6243
+Open AOBS JCarulli DS 2021 Worlds D1.txt	Open_AOBS_JCarulli_DS_2021_Worlds_D1.txt	application/xml	4912
 Open AOBS Jakubowski DS 2016 EC.txt	Open_AOBS_Jakubowski_DS_2016_EC.txt	application/xml	5746
+Open AOBS Johnson DS 2021 Worlds D1.txt	Open_AOBS_Johnson_DS_2021_Worlds_D1.txt	application/xml	4929
 Open AOBS Kelly DS 2016 EGP.txt	Open_AOBS_Kelly_DS_2016_EGP.txt.1a2a933aecc1	application/xml	6329
 Open AOBS Kelly DS 2016 MPC.txt	Open_AOBS_Kelly_DS_2016_MPC.txt.c26f1d138eb1	application/xml	6338
 Open AOBS Kelly DS 2016 Worlds.txt	Open_AOBS_Kelly_DS_2016_Worlds.txt.f5d4366b32af	application/xml	6313
 Open AOBS Konsker DS 2016 MPC.txt	Open_AOBS_Konsker_DS_2016_MPC.txt.7645ccb8e4e5	application/xml	6365
 Open AOBS Mears DS 2016 TMW.txt	Open_AOBS_Mears_DS_2016_TMW.txt.3fa4f32eaaeb	application/xml	6269
+Open AOBS Napolitano DS 2020 Worlds D1.txt	Open_AOBS_Napolitano_DS_2020_Worlds_D1.txt	application/xml	4799
+Open AOBS Napolitano DS 2020 Worlds D2.txt	Open_AOBS_Napolitano_DS_2020_Worlds_D2.txt	application/xml	4792
+Open AOBS Napolitano DS 2020 Worlds D3.txt	Open_AOBS_Napolitano_DS_2020_Worlds_D3.txt	application/xml	4800
+Open AOBS Napolitano DS 2021 Worlds D1.txt	Open_AOBS_Napolitano_DS_2021_Worlds_D1.txt	application/xml	4776
+Open AOBS Napolitano DS 2021 Worlds D2.txt	Open_AOBS_Napolitano_DS_2021_Worlds_D2.txt	application/xml	4820
 Open AOBS Olson DS 2016 Worlds.txt	Open_AOBS_Olson_DS_2016_Worlds.txt.5ba32e25cab1	application/xml	6271
+Open AOBS Olson DS 2021 Worlds D2.txt	Open_AOBS_Olson_DS_2021_Worlds_D2.txt	application/xml	4968
 Open AOBS Phillips DS 2016 EGP.txt	Open_AOBS_Phillips_DS_2016_EGP.txt.60199baa1395	application/xml	6509
 Open AOBS Pinto DS 2016 Worlds.txt	Open_AOBS_Pinto_DS_2016_Worlds.txt.db72555149f2	application/xml	6240
 Open AOBS Smith DS 2016 EGP.txt	Open_AOBS_Smith_DS_2016_EGP.txt.e605fef76eae	application/xml	6370
 Open AOBS Tartaglione DS 2016 Worlds.txt	Open_AOBS_Tartaglione_DS_2016_Worlds.txt.6483e793bfe2	application/xml	6237
 Open AOBS Veasey DS 2016 MPC.txt	Open_AOBS_Veasey_DS_2016_MPC.txt.56ec3413ec6d	application/xml	6238
 Open AOBS Yanaga DS 2016 EGP.txt	Open_AOBS_Yanaga_DS_2016_EGP.txt.a63c11e9fb71	application/xml	6278
+Open ASM Jaap DS 2020 Worlds D1.txt	Open_ASM_Jaap_DS_2020_Worlds_D1.txt	application/xml	4944
+Open ASM Jellison DS 2020 Worlds D2.txt	Open_ASM_Jellison_DS_2020_Worlds_D2.txt	application/xml	5136
+Open ASM Plunkett DS 2021 Worlds D1.txt	Open_ASM_Plunkett_DS_2021_Worlds_D1.txt	application/xml	4968
+Open Agents Of Black Sun Desai DS 2020 TMW R16.txt	Open_Agents_Of_Black_Sun_Desai_DS_2020_TMW_R16.txt	application/xml	4800
+Open AiTC Jellison LS 2021 Worlds D1.txt	Open_AiTC_Jellison_LS_2021_Worlds_D1.txt	application/xml	4957
+Open BHBM Aldred DS 2021 Worlds D1.txt	Open_BHBM_Aldred_DS_2021_Worlds_D1.txt	application/xml	4914
 Open BHBM Aldred DS 2022 MPC.txt	Open_BHBM_Aldred_DS_2022_MPC.txt	application/xml	4961
 Open BHBM Alperstein DS 2016 EGP.txt	Open_BHBM_Alperstein_DS_2016_EGP.txt	application/xml	6209
 Open BHBM Anis DS 2016 MPC.txt	Open_BHBM_Anis_DS_2016_MPC.txt.2d1a60c649d9	application/xml	6232
 Open BHBM Bisz DS 2016 MPC.txt	Open_BHBM_Bisz_DS_2016_MPC.txt.431dfb615364	application/xml	6426
 Open BHBM Bukkehave DS 2016 EC.txt	Open_BHBM_Bukkehave_DS_2016_EC.txt	application/xml	5548
+Open BHBM Cassidy DS 2020 Worlds D1.txt	Open_BHBM_Cassidy_DS_2020_Worlds_D1.txt	application/xml	4859
 Open BHBM Chien DS 2022 MPC.txt	Open_BHBM_Chien_DS_2022_MPC.txt	application/xml	4870
+Open BHBM HHunter DS 2021 Worlds D1.txt	Open_BHBM_HHunter_DS_2021_Worlds_D1.txt	application/xml	4919
 Open BHBM Haid DS 2016 Worlds.txt	Open_BHBM_Haid_DS_2016_Worlds.txt	application/xml	6256
+Open BHBM Haid DS 2021 Worlds D2.txt	Open_BHBM_Haid_DS_2021_Worlds_D2.txt	application/xml	4817
 Open BHBM Kessling DS 2015 Worlds.txt	Open_BHBM_Kessling_DS_2015_Worlds.txt.bbdc26fae317	application/xml	6204
 Open BHBM Kessling DS 2016 MPC.txt	Open_BHBM_Kessling_DS_2016_MPC.txt.e58712760f8f	application/xml	6313
 Open BHBM Kessling DS 2016 TMW.txt	Open_BHBM_Kessling_DS_2016_TMW.txt.055d2a513d01	application/xml	6451
 Open BHBM Kingery DS 2016 Worlds.txt	Open_BHBM_Kingery_DS_2016_Worlds.txt	application/xml	6174
+Open BHBM Kippel DS 2020 Worlds D1.txt	Open_BHBM_Kippel_DS_2020_Worlds_D1.txt	application/xml	4801
+Open BHBM Kippel DS 2020 Worlds D2.txt	Open_BHBM_Kippel_DS_2020_Worlds_D2.txt	application/xml	4794
 Open BHBM Krueger DS 2020 Texas.txt	Open_BHBM_Krueger_DS_2020_Texas.txt	application/xml	4772
+Open BHBM Larson DS 2020 Worlds D1.txt	Open_BHBM_Larson_DS_2020_Worlds_D1.txt	application/xml	5030
+Open BHBM Lavigne DS 2021 Worlds D1.txt	Open_BHBM_Lavigne_DS_2021_Worlds_D1.txt	application/xml	4930
+Open BHBM Menzel DS 2021 Worlds D1.txt	Open_BHBM_Menzel_DS_2021_Worlds_D1.txt	application/xml	4912
 Open BHBM Miyashiro DS 2022 MPC 2.txt	Open_BHBM_Miyashiro_DS_2022_MPC_2.txt	application/xml	4815
 Open BHBM Miyashiro DS 2022 MPC.txt	Open_BHBM_Miyashiro_DS_2022_MPC.txt	application/xml	4879
 Open BHBM Nickels DS 2015 EC.txt	Open_BHBM_Nickels_DS_2015_EC.txt.4f811c468eab	application/xml	6385
 Open BHBM Norregaard DS 2015 EC.txt	Open_BHBM_Norregaard_DS_2015_EC.txt.e4eeddab574f	application/xml	6069
+Open BHBM Pietig DS 2021 Worlds D1.txt	Open_BHBM_Pietig_DS_2021_Worlds_D1.txt	application/xml	4874
+Open BHBM Pittman DS 2021 Worlds D1.txt	Open_BHBM_Pittman_DS_2021_Worlds_D1.txt	application/xml	4906
 Open BHBM Smolarek DS 2015 EC.txt	Open_BHBM_Smolarek_DS_2015_EC.txt.0024195ebc43	application/xml	6374
 Open BHBM Terwilliger DS 2016 Worlds.txt	Open_BHBM_Terwilliger_DS_2016_Worlds.txt.6c07a70eeaa7	application/xml	6206
 Open BHBM Wallin DS 2015 Worlds.txt	Open_BHBM_Wallin_DS_2015_Worlds.txt.1bb44d989d50	application/xml	6430
 Open BHBM Walseth DS 2015 Worlds.txt	Open_BHBM_Walseth_DS_2015_Worlds.txt.f8aea3246a5f	application/xml	6261
+Open BesCRv Amor DS 2020 Worlds D1.txt	Open_BesCRv_Amor_DS_2020_Worlds_D1.txt	application/xml	4921
+Open BesCRv Hull DS 2020 Worlds D1.txt	Open_BesCRv_Hull_DS_2020_Worlds_D1.txt	application/xml	4840
+Open BesCRv Spijksma DS 2020 Worlds D1.txt	Open_BesCRv_Spijksma_DS_2020_Worlds_D1.txt	application/xml	4819
+Open BesCRv Winkelhaus DS 2020 Worlds D3.txt	Open_BesCRv_Winkelhaus_DS_2020_Worlds_D3.txt	application/xml	4755
 Open CCT Alperstein DS 2015 SDGP.txt	Open_CCT_Alperstein_DS_2015_SDGP.txt.e376f7f78fb6	application/xml	6135
 Open CCT Alperstein DS 2016 Worlds.txt	Open_CCT_Alperstein_DS_2016_Worlds.txt	application/xml	6111
+Open CCT Anis DS 2021 Worlds D1.txt	Open_CCT_Anis_DS_2021_Worlds_D1.txt	application/xml	4668
+Open CCT Anis DS 2021 Worlds D2.txt	Open_CCT_Anis_DS_2021_Worlds_D2.txt	application/xml	4668
+Open CCT Arlandson DS 2021 Worlds D1.txt	Open_CCT_Arlandson_DS_2021_Worlds_D1.txt	application/xml	4830
 Open CCT Bansal DS 2015 MPC.txt	Open_CCT_Bansal_DS_2015_MPC.txt.85d5d2b2a365	application/xml	6161
 Open CCT Brentson DS 2015 MPC.txt	Open_CCT_Brentson_DS_2015_MPC.txt.7fadfa1ce1ec	application/xml	6186
 Open CCT Brentson DS 2015 SDGP.txt	Open_CCT_Brentson_DS_2015_SDGP.txt.2e556164dcd1	application/xml	6465
 Open CCT Brentson DS 2015 TMW.txt	Open_CCT_Brentson_DS_2015_TMW.txt.b8ae949762b3	application/xml	6171
 Open CCT Carulli DS 2016 Worlds.txt	Open_CCT_Carulli_DS_2016_Worlds.txt	application/xml	6179
 Open CCT Carulli DS 2020 Texas.txt	Open_CCT_Carulli_DS_2020_Texas.txt	application/xml	4723
+Open CCT Chong DS 2021 Worlds D1.txt	Open_CCT_Chong_DS_2021_Worlds_D1.txt	application/xml	4849
 Open CCT Chu DS 2016 EGP.txt	Open_CCT_Chu_DS_2016_EGP.txt.34ba1a773e51	application/xml	6179
 Open CCT Chu DS 2016 MPC.txt	Open_CCT_Chu_DS_2016_MPC.txt.0c01369ecba3	application/xml	6174
 Open CCT Consoli DS 2016 MPC 2.txt	Open_CCT_Consoli_DS_2016_MPC_2.txt.9d06272320e4	application/xml	6215
@@ -18116,33 +18148,70 @@ Open CCT Egan DS 2016 EGP.txt	Open_CCT_Egan_DS_2016_EGP.txt.06fe8bba2a89	applica
 Open CCT Fred DS 2015 SDGP 2.txt	Open_CCT_Fred_DS_2015_SDGP_2.txt.b53fdc959c16	application/xml	6135
 Open CCT Fred DS 2015 SDGP.txt	Open_CCT_Fred_DS_2015_SDGP.txt.d7653c6795da	application/xml	6465
 Open CCT Fred DS 2015 TMW.txt	Open_CCT_Fred_DS_2015_TMW.txt.480388d3d548	application/xml	6185
+Open CCT Fred DS 2021 Worlds D1.txt	Open_CCT_Fred_DS_2021_Worlds_D1.txt	application/xml	4849
 Open CCT Freeman DS 2016 EGP 2.txt	Open_CCT_Freeman_DS_2016_EGP_2.txt.93616b4c0552	application/xml	6205
 Open CCT Freeman DS 2016 EGP.txt	Open_CCT_Freeman_DS_2016_EGP.txt.4dca30a38992	application/xml	6027
 Open CCT Freeman DS 2016 Worlds.txt	Open_CCT_Freeman_DS_2016_Worlds.txt.2b714fe96074	application/xml	6080
+Open CCT Gilligan DS 2020 Worlds D1.txt	Open_CCT_Gilligan_DS_2020_Worlds_D1.txt	application/xml	4852
+Open CCT Gogolen DS 2021 Worlds D1.txt	Open_CCT_Gogolen_DS_2021_Worlds_D1.txt	application/xml	4905
+Open CCT Haid DS 2021 Worlds D1.txt	Open_CCT_Haid_DS_2021_Worlds_D1.txt	application/xml	4788
 Open CCT Harpster DS 2016 EGP.txt	Open_CCT_Harpster_DS_2016_EGP.txt.ec2c0dd99d53	application/xml	6181
+Open CCT Harpster DS 2021 Worlds D1.txt	Open_CCT_Harpster_DS_2021_Worlds_D1.txt	application/xml	4696
 Open CCT Harpster DS 2022 MPC.txt	Open_CCT_Harpster_DS_2022_MPC.txt	application/xml	4848
 Open CCT Howard DS 2020 Texas.txt	Open_CCT_Howard_DS_2020_Texas.txt	application/xml	4721
 Open CCT Hutchins DS 2016 Worlds.txt	Open_CCT_Hutchins_DS_2016_Worlds.txt.0628b7dd43a6	application/xml	6176
 Open CCT Johnson DS 2015 MPC.txt	Open_CCT_Johnson_DS_2015_MPC.txt.d4571a1a6570	application/xml	6680
 Open CCT Johnson DS 2016 Worlds.txt	Open_CCT_Johnson_DS_2016_Worlds.txt	application/xml	6372
+Open CCT Kafer DS 2021 Worlds D1.txt	Open_CCT_Kafer_DS_2021_Worlds_D1.txt	application/xml	4859
+Open CCT Kallin DS 2020 Worlds D1.txt	Open_CCT_Kallin_DS_2020_Worlds_D1.txt	application/xml	4684
 Open CCT Krueger DS 2016 EGP.txt	Open_CCT_Krueger_DS_2016_EGP.txt	application/xml	6149
 Open CCT Lepine DS 2015 MPC.txt	Open_CCT_Lepine_DS_2015_MPC.txt.17eadbc2d8a4	application/xml	6192
+Open CCT Lichtenstein DS 2020 Worlds D2.txt	Open_CCT_Lichtenstein_DS_2020_Worlds_D2.txt	application/xml	4873
 Open CCT Lichtenstein DS 2022 MPC.txt	Open_CCT_Lichtenstein_DS_2022_MPC.txt	application/xml	4841
+Open CCT Lingrell DS 2021 Worlds D1.txt	Open_CCT_Lingrell_DS_2021_Worlds_D1.txt	application/xml	4623
 Open CCT Lingrell DS 2022 MPC.txt	Open_CCT_Lingrell_DS_2022_MPC.txt	application/xml	4659
+Open CCT Lutz DS 2021 Worlds D1.txt	Open_CCT_Lutz_DS_2021_Worlds_D1.txt	application/xml	4698
+Open CCT Martin DS 2020 Worlds D1.txt	Open_CCT_Martin_DS_2020_Worlds_D1.txt	application/xml	5040
+Open CCT Martin DS 2020 Worlds D2.txt	Open_CCT_Martin_DS_2020_Worlds_D2.txt	application/xml	4848
 Open CCT Nitschke DS 2015 EC.txt	Open_CCT_Nitschke_DS_2015_EC.txt.b08b869eed92	application/xml	6196
 Open CCT Partridge DS 2016 Worlds.txt	Open_CCT_Partridge_DS_2016_Worlds.txt.7f07113f7dec	application/xml	6139
 Open CCT Reinhold DS 2020 Texas.txt	Open_CCT_Reinhold_DS_2020_Texas.txt	application/xml	4721
 Open CCT Reisch DS 2016 TMW.txt	Open_CCT_Reisch_DS_2016_TMW.txt.40817558f898	application/xml	6198
 Open CCT Riendeau DS 2022 MPC.txt	Open_CCT_Riendeau_DS_2022_MPC.txt	application/xml	4963
+Open CCT Scott DS 2021 Worlds D1.txt	Open_CCT_Scott_DS_2021_Worlds_D1.txt	application/xml	4849
+Open CCT Scott DS 2021 Worlds D2.txt	Open_CCT_Scott_DS_2021_Worlds_D2.txt	application/xml	4847
 Open CCT Shannon DS 2015 SDGP.txt	Open_CCT_Shannon_DS_2015_SDGP.txt.823f6c4aed33	application/xml	6159
+Open CCT Shaw DS 2021 Worlds D1.txt	Open_CCT_Shaw_DS_2021_Worlds_D1.txt	application/xml	4830
+Open CCT Smith DS 2021 Worlds D1.txt	Open_CCT_Smith_DS_2021_Worlds_D1.txt	application/xml	4763
 Open CCT Sokol DS 2016 Worlds.txt	Open_CCT_Sokol_DS_2016_Worlds.txt.6f8afacb7d28	application/xml	6084
+Open CCT TKelly DS 2020 Worlds D2.txt	Open_CCT_TKelly_DS_2020_Worlds_D2.txt	application/xml	4822
 Open CCT Tartaglione DS 2015 MPC.txt	Open_CCT_Tartaglione_DS_2015_MPC.txt.0200534226ed	application/xml	6181
 Open CCT Tartaglione DS 2020 Texas.txt	Open_CCT_Tartaglione_DS_2020_Texas.txt	application/xml	4707
+Open CCT Tashima DS 2021 Worlds D1.txt	Open_CCT_Tashima_DS_2021_Worlds_D1.txt	application/xml	4830
 Open CCT Tegeler DS 2015 EC.txt	Open_CCT_Tegeler_DS_2015_EC.txt.e985ca91de81	application/xml	6184
+Open CCT Turner DS 2021 Worlds D1.txt	Open_CCT_Turner_DS_2021_Worlds_D1.txt	application/xml	4678
+Open CCT Westergard DS 2021 Worlds D1.txt	Open_CCT_Westergard_DS_2021_Worlds_D1.txt	application/xml	4720
 Open CCT Winkelhaus DS 2020 Texas.txt	Open_CCT_Winkelhaus_DS_2020_Texas.txt	application/xml	4876
+Open CCT Winkelhaus DS 2020 Worlds D1.txt	Open_CCT_Winkelhaus_DS_2020_Worlds_D1.txt	application/xml	4822
+Open CCT Winkelhaus DS 2020 Worlds D2.txt	Open_CCT_Winkelhaus_DS_2020_Worlds_D2.txt	application/xml	4829
 Open CCT Wirfs DS 2020 Texas.txt	Open_CCT_Wirfs_DS_2020_Texas.txt	application/xml	4704
-Open CCT Wirfs DS 2022 MPC.txt	Open_CCT_Wirfs_DS_2022_MPC.txt	application/xml	4845
+Open CCT Wirfs DS 2020 Worlds D2.txt	Open_CCT_Wirfs_DS_2020_Worlds_D2.txt	application/xml	4755
+Open CCT Wirfs DS 2021 Worlds D1.txt	Open_CCT_Wirfs_DS_2021_Worlds_D1.txt	application/xml	4678
+Open CCT Wirfs DS 2022 MPC.txt	Open_CCT_Wirfs_DS_2022_MPC.txt	application/xml	4848
+Open COVG Halman DS 2020 Worlds D1.txt	Open_COVG_Halman_DS_2020_Worlds_D1.txt	application/xml	5169
+Open COVG Sersen DS 2020 Worlds D1.txt	Open_COVG_Sersen_DS_2020_Worlds_D1.txt	application/xml	5025
 Open CP Consoli LS 2015 Worlds.txt	Open_CP_Consoli_LS_2015_Worlds.txt	application/xml	6257
+Open Carbon Chamber Testing Harrison-Trainor DS 2020 TMW T8.txt	Open_Carbon_Chamber_Testing_Harrison-Trainor_DS_2020_TMW_T8.txt	application/xml	5053
+Open Carbon Chamber Testing Lutz DS 2020 TMW T8.txt	Open_Carbon_Chamber_Testing_Lutz_DS_2020_TMW_T8.txt	application/xml	4819
+Open Carbon Chamber Testing Shaw DS 2020 TMW T8.txt	Open_Carbon_Chamber_Testing_Shaw_DS_2020_TMW_T8.txt	application/xml	4738
+Open Chirpa Reinhardt LS 2021 Worlds D1.txt	Open_Chirpa_Reinhardt_LS_2021_Worlds_D1.txt	application/xml	4951
+Open Chirpa Tashima LS 2021 Worlds D1.txt	Open_Chirpa_Tashima_LS_2021_Worlds_D1.txt	application/xml	4951
+Open ChirpaLTWW Baity LS 2021 Worlds D1.txt	Open_ChirpaLTWW_Baity_LS_2021_Worlds_D1.txt	application/xml	4929
+Open ChirpaLTWW Kafer LS 2021 Worlds D1.txt	Open_ChirpaLTWW_Kafer_LS_2021_Worlds_D1.txt	application/xml	5015
+Open ChirpaLTWW Menzel LS 2021 Worlds D1.txt	Open_ChirpaLTWW_Menzel_LS_2021_Worlds_D1.txt	application/xml	4980
+Open ChirpaLTWW Pietig LS 2021 Worlds D1.txt	Open_ChirpaLTWW_Pietig_LS_2021_Worlds_D1.txt	application/xml	4929
+Open Combat Engelking DS 2020 Worlds D1.txt	Open_Combat_Engelking_DS_2020_Worlds_D1.txt	application/xml	5065
+Open Combat Peterson DS 2020 Worlds D1.txt	Open_Combat_Peterson_DS_2020_Worlds_D1.txt	application/xml	5027
 Open Combat Preparedness (V) Bauer LS.txt	Open_Combat_Preparedness_(V)_Bauer_LS.txt	application/xml	6510
 Open Combat Preparedness (V) Jelliso 2.txt	Open_Combat_Preparedness_(V)_Jelliso_2.txt	application/xml	6299
 Open Combat Preparedness (V) Johns LS.txt	Open_Combat_Preparedness_(V)_Johns_LS.txt.4c00c0e83616	application/xml	6356
@@ -18192,7 +18261,7 @@ Open Combat Readiness (V) Brentson DS.txt	Open_Combat_Readiness_(V)_Brentson_DS.
 Open Combat Readiness (V) Cellucci D 2.txt	Open_Combat_Readiness_(V)_Cellucci_D_2.txt.2c29c9534d68	application/xml	6169
 Open Combat Readiness (V) Cellucci D 3.txt	Open_Combat_Readiness_(V)_Cellucci_D_3.txt	application/xml	6169
 Open Combat Readiness (V) Cellucci DS.txt	Open_Combat_Readiness_(V)_Cellucci_DS.txt.ee91f15baafa	application/xml	6169
-Open Combat Readiness (V) Coggins DS.txt	Open_Combat_Readiness_(V)_Coggins_DS.txt	application/xml	4919
+Open Combat Readiness (V) Coggins DS.txt	Open_Combat_Readiness_(V)_Coggins_DS.txt	application/xml	5171
 Open Combat Readiness (V) Cullen DS 2016.txt	Open_Combat_Readiness_(V)_Cullen_DS_2016.txt	application/xml	6242
 Open Combat Readiness (V) Desai DS 2015.txt	Open_Combat_Readiness_(V)_Desai_DS_2015.txt.efdc50c42eef	application/xml	6347
 Open Combat Readiness (V) DiPaolo DS.txt	Open_Combat_Readiness_(V)_DiPaolo_DS.txt	application/xml	6184
@@ -18209,7 +18278,7 @@ Open Combat Readiness (V) Heine DS 2016.txt	Open_Combat_Readiness_(V)_Heine_DS_2
 Open Combat Readiness (V) Jellison DS.txt	Open_Combat_Readiness_(V)_Jellison_DS.txt.58b2c18fcb96	application/xml	6400
 Open Combat Readiness (V) Johns DS 2016.txt	Open_Combat_Readiness_(V)_Johns_DS_2016.txt.d40e3b4aca5f	application/xml	6371
 Open Combat Readiness (V) Johnson DS.txt	Open_Combat_Readiness_(V)_Johnson_DS.txt.1105c5006b29	application/xml	6140
-Open Combat Readiness (V) Jones DS 2022.txt	Open_Combat_Readiness_(V)_Jones_DS_2022.txt	application/xml	4704
+Open Combat Readiness (V) Jones DS 2022.txt	Open_Combat_Readiness_(V)_Jones_DS_2022.txt	application/xml	4841
 Open Combat Readiness (V) Kafer DS 2015.txt	Open_Combat_Readiness_(V)_Kafer_DS_2015.txt.8956a212dd6e	application/xml	6327
 Open Combat Readiness (V) Kafer DS 2016.txt	Open_Combat_Readiness_(V)_Kafer_DS_2016.txt	application/xml	6158
 Open Combat Readiness (V) Karge DS 2015.txt	Open_Combat_Readiness_(V)_Karge_DS_2015.txt.5d26c01eb5e7	application/xml	6293
@@ -18260,11 +18329,20 @@ Open Combat Readiness Wisniewski DS 2016.txt	Open_Combat_Readiness_Wisniewski_DS
 Open Communing Kessling LS 2022 MPC.txt	Open_Communing_Kessling_LS_2022_MPC.txt	application/xml	5014
 Open Communing Rossi LS 2022 MPC.txt	Open_Communing_Rossi_LS_2022_MPC.txt	application/xml	4852
 Open Communing Sokol LS 2022 MPC.txt	Open_Communing_Sokol_LS_2022_MPC.txt	application/xml	4926
-Open Communing Wadden LS 2022 EGP.txt	Open_Communing_Wadden_LS_2022_EGP.txt	application/xml	4841
+Open Communing Wadden LS 2022 EGP.txt	Open_Communing_Wadden_LS_2022_EGP.txt	application/xml	4856
 Open Coruscant Jedi Council Chamber Kaf.txt	Open_Coruscant_Jedi_Council_Chamber_Kaf.txt.dabeb7a99d2b	application/xml	6377
 Open Coruscant Jedi Council Chamber Pta.txt	Open_Coruscant_Jedi_Council_Chamber_Pta.txt	application/xml	5409
+Open Court Of The Vile Gangst Desai DS 2020 TMW T8.txt	Open_Court_Of_The_Vile_Gangst_Desai_DS_2020_TMW_T8.txt	application/xml	5108
+Open Court Of The Vile Gangst Shaw DS 2020 TMW R16.txt	Open_Court_Of_The_Vile_Gangst_Shaw_DS_2020_TMW_R16.txt	application/xml	5062
 Open DS2TR Claßen DS 2017 European.txt	Open_DS2TR_Claßen_DS_2017_European.txt	application/xml	5015
+Open DS2TRSSAv Rossi DS 2021 Worlds D1.txt	Open_DS2TRSSAv_Rossi_DS_2021_Worlds_D1.txt	application/xml	4942
 Open Dagobah Cave Sersen DS 2020 Texas.txt	Open_Dagobah_Cave_Sersen_DS_2020_Texas.txt	application/xml	4897
+Open DathSSA Hawbaker DS 2020 Worlds D1.txt	Open_DathSSA_Hawbaker_DS_2020_Worlds_D1.txt	application/xml	4778
+Open DathSSA Jellison DS 2020 Worlds D1.txt	Open_DathSSA_Jellison_DS_2020_Worlds_D1.txt	application/xml	4890
+Open DathSSA Kafer DS 2020 Worlds D2.txt	Open_DathSSA_Kafer_DS_2020_Worlds_D2.txt	application/xml	4927
+Open DathSSA Lingrell DS 2020 Worlds D1.txt	Open_DathSSA_Lingrell_DS_2020_Worlds_D1.txt	application/xml	4803
+Open DathSSA Trunzo DS 2020 Worlds D1.txt	Open_DathSSA_Trunzo_DS_2020_Worlds_D1.txt	application/xml	4864
+Open DathSSA Woods DS 2020 Worlds D1.txt	Open_DathSSA_Woods_DS_2020_Worlds_D1.txt	application/xml	4846
 Open Deal Anis DS 2015 Worlds.txt	Open_Deal_Anis_DS_2015_Worlds.txt.d5bdb716dfbb	application/xml	6573
 Open Deal Csapi DS 2016 EC.txt	Open_Deal_Csapi_DS_2016_EC.txt	application/xml	5758
 Open Deal Harpster DS 2015 Worlds.txt	Open_Deal_Harpster_DS_2015_Worlds.txt.5b2264c3d8ac	application/xml	6660
@@ -18278,6 +18356,14 @@ Open Deal Terwilliger DS 2015 Worlds.txt	Open_Deal_Terwilliger_DS_2015_Worlds.tx
 Open Deal Trothing DS 2015 SDGP.txt	Open_Deal_Trothing_DS_2015_SDGP.txt.9902562861be	application/xml	6451
 Open Deal Wirfs DS 2015 Worlds.txt	Open_Deal_Wirfs_DS_2015_Worlds.txt.ee0a263adf57	application/xml	6695
 Open Deal d'Amboise DS 2015 Worlds.txt	Open_Deal_d'Amboise_DS_2015_Worlds.txt.876cd548e9fa	application/xml	5082
+Open Diplo Baroni LS 2020 Worlds D2.txt	Open_Diplo_Baroni_LS_2020_Worlds_D2.txt	application/xml	4841
+Open Diplo Dusel LS 2020 Worlds D1.txt	Open_Diplo_Dusel_LS_2020_Worlds_D1.txt	application/xml	4818
+Open Diplo Lavinge LS 2021 Worlds D1.txt	Open_Diplo_Lavinge_LS_2021_Worlds_D1.txt	application/xml	4672
+Open Diplo Myers LS 2020 Worlds D1.txt	Open_Diplo_Myers_LS_2020_Worlds_D1.txt	application/xml	4828
+Open Diplo Myers LS 2020 Worlds D2.txt	Open_Diplo_Myers_LS_2020_Worlds_D2.txt	application/xml	4829
+Open Diplo Myers LS 2020 Worlds D3.txt	Open_Diplo_Myers_LS_2020_Worlds_D3.txt	application/xml	4874
+Open Diplo Pittman LS 2021 Worlds D1.txt	Open_Diplo_Pittman_LS_2021_Worlds_D1.txt	application/xml	4702
+Open Diplo Rubin LS 2021 Worlds D1.txt	Open_Diplo_Rubin_LS_2021_Worlds_D1.txt	application/xml	4788
 Open Diplomatic Mission To Al Carulli LS 2020 TMW Pods.txt	Open_Diplomatic_Mission_To_Al_Carulli_LS_2020_TMW_Pods.txt	application/xml	4791
 Open Diplomatic Mission To Al Coggins LS 2020 TMW Pods.txt	Open_Diplomatic_Mission_To_Al_Coggins_LS_2020_TMW_Pods.txt	application/xml	4714
 Open Diplomatic Mission To Aldera Rubin.txt	Open_Diplomatic_Mission_To_Aldera_Rubin.txt	application/xml	4775
@@ -18296,9 +18382,18 @@ Open Diplomatic Mission To Alderaan Menz.txt	Open_Diplomatic_Mission_To_Alderaan
 Open Diplomatic Mission To Alderaan Smit.txt	Open_Diplomatic_Mission_To_Alderaan_Smit.txt.efad5a0c23bd	application/xml	6099
 Open Diplomatic Mission To Alderaan Wall.txt	Open_Diplomatic_Mission_To_Alderaan_Wall.txt	application/xml	5477
 Open Diplomatic Mission To Alderaan Wirf.txt	Open_Diplomatic_Mission_To_Alderaan_Wirf.txt.59af9aab645e	application/xml	6490
+Open EBO Anis LS 2021 Worlds D1.txt	Open_EBO_Anis_LS_2021_Worlds_D1.txt	application/xml	4938
+Open EBO Anis LS 2021 Worlds D2.txt	Open_EBO_Anis_LS_2021_Worlds_D2.txt	application/xml	4938
 Open EBO Arlandson LS 2016 Worlds.txt	Open_EBO_Arlandson_LS_2016_Worlds.txt	application/xml	6218
+Open EBO Chong LS 2021 Worlds D1.txt	Open_EBO_Chong_LS_2021_Worlds_D1.txt	application/xml	4853
 Open EBO Destefanis LS 2015 EC.txt	Open_EBO_Destefanis_LS_2015_EC.txt.385a39b059b2	application/xml	6109
+Open EBO Destefanis LS 2020 Worlds D1.txt	Open_EBO_Destefanis_LS_2020_Worlds_D1.txt	application/xml	4804
+Open EBO Gogolen LS 2020 Worlds D1.txt	Open_EBO_Gogolen_LS_2020_Worlds_D1.txt	application/xml	4779
+Open EBO Palmqvist LS 2020 Worlds D1.txt	Open_EBO_Palmqvist_LS_2020_Worlds_D1.txt	application/xml	4750
+Open EBO Radic LS 2020 Worlds D1.txt	Open_EBO_Radic_LS_2020_Worlds_D1.txt	application/xml	4726
+Open EBO Stenerson LS 2020 Worlds D1.txt	Open_EBO_Stenerson_LS_2020_Worlds_D1.txt	application/xml	4792
 Open EBO Veasey LS 2015 Worlds.txt	Open_EBO_Veasey_LS_2015_Worlds.txt.1e1f77fee9e5	application/xml	6249
+Open EBO d'Amboise LS 2020 Worlds D1.txt	Open_EBO_d'Amboise_LS_2020_Worlds_D1.txt	application/xml	4839
 Open EOps Aasen DS 2016 EGP.txt	Open_EOps_Aasen_DS_2016_EGP.txt.c32f34e1d84f	application/xml	6156
 Open EOps Anderson DS 2015 SDGP.txt	Open_EOps_Anderson_DS_2015_SDGP.txt.c60dc3886bd5	application/xml	6208
 Open EOps Anderson DS 2016 EGP.txt	Open_EOps_Anderson_DS_2016_EGP.txt.b0b79f944b56	application/xml	6199
@@ -18342,6 +18437,7 @@ Open EOps Krueger DS 2016 MPC.txt	Open_EOps_Krueger_DS_2016_MPC.txt.0b77fdb303ab
 Open EOps Li DS 2016 Worlds.txt	Open_EOps_Li_DS_2016_Worlds.txt.a74c259936c3	application/xml	6107
 Open EOps Littauer DS 2016 MPC.txt	Open_EOps_Littauer_DS_2016_MPC.txt.b4060539ca03	application/xml	6214
 Open EOps Lund DS 2016 Worlds.txt	Open_EOps_Lund_DS_2016_Worlds.txt.8b9dcdd13034	application/xml	6157
+Open EOps Main DS 2020 Worlds D1.txt	Open_EOps_Main_DS_2020_Worlds_D1.txt	application/xml	4776
 Open EOps Miller DS 2015 Worlds.txt	Open_EOps_Miller_DS_2015_Worlds.txt.37b34bbac452	application/xml	6362
 Open EOps Mischke DS 2016 Worlds.txt	Open_EOps_Mischke_DS_2016_Worlds.txt	application/xml	6134
 Open EOps Nelson DS 2015 Worlds.txt	Open_EOps_Nelson_DS_2015_Worlds.txt.54b145b3745b	application/xml	6073
@@ -18389,10 +18485,13 @@ Open EOps Wexstten DS 2015 TMW.txt	Open_EOps_Wexstten_DS_2015_TMW.txt.c2543c6bf9
 Open EOps Wexstten DS 2016 TMW.txt	Open_EOps_Wexstten_DS_2016_TMW.txt.0ad04469eac1	application/xml	6303
 Open EOps Wirfs DS 2015 SDGP.txt	Open_EOps_Wirfs_DS_2015_SDGP.txt.257b6b1c3778	application/xml	6297
 Open EOps Wirfs DS 2025 Las.txt	Open_EOps_Wirfs_DS_2025_Las.txt	application/xml	4866
-Open Endor Anakin’s Funeral Pyre Aldred.txt	Open_Endor_Anakin’s_Funeral_Pyre_Aldred.txt	application/xml	4926
+Open Echo Base Operations Konsker LS 2020 TMW R16.txt	Open_Echo_Base_Operations_Konsker_LS_2020_TMW_R16.txt	application/xml	4840
+Open Endor Anakin’s Funeral Pyre Aldred.txt	Open_Endor_Anakin’s_Funeral_Pyre_Aldred.txt	application/xml	4941
+Open Endor Operations Lutz DS 2020 TMW R16.txt	Open_Endor_Operations_Lutz_DS_2020_TMW_R16.txt	application/xml	4900
 Open Endor Operations Tartaglione DS 2020 TMW R16.txt	Open_Endor_Operations_Tartaglione_DS_2020_TMW_R16.txt	application/xml	4903
 Open FirstMove Erisman DS 2017 Endor.txt	Open_FirstMove_Erisman_DS_2017_Endor.txt	application/xml	4832
 Open FirstMove Wisniewski DS 2016.txt	Open_FirstMove_Wisniewski_DS_2016.txt	application/xml	2714
+Open HB Aldred LS 2021 Worlds D1.txt	Open_HB_Aldred_LS_2021_Worlds_D1.txt	application/xml	4711
 Open HB Bali LS 2015 MPC.txt	Open_HB_Bali_LS_2015_MPC.txt.fa76ac6c4dde	application/xml	6417
 Open HB Bali LS 2015 Worlds.txt	Open_HB_Bali_LS_2015_Worlds.txt.5936b5b25bd1	application/xml	6277
 Open HB Banger LS 2015 MPC.txt	Open_HB_Banger_LS_2015_MPC.txt.3a6847ba2e51	application/xml	6256
@@ -18400,11 +18499,13 @@ Open HB Banger LS 2015 Worlds.txt	Open_HB_Banger_LS_2015_Worlds.txt.bf11b2dcfea9
 Open HB Chng LS 2015 SDGP.txt	Open_HB_Chng_LS_2015_SDGP.txt.2c9a815c179f	application/xml	6504
 Open HB Culver LS 2016 Worlds.txt	Open_HB_Culver_LS_2016_Worlds.txt	application/xml	5711
 Open HB Erisman LS 2017 EGP.txt	Open_HB_Erisman_LS_2017_EGP.txt	application/xml	4731
+Open HB Feldman LS 2020 Worlds D1.txt	Open_HB_Feldman_LS_2020_Worlds_D1.txt	application/xml	4752
 Open HB Gagliardi LS 2015 MPC.txt	Open_HB_Gagliardi_LS_2015_MPC.txt.9fc7338be41f	application/xml	5883
 Open HB Gagliardi LS 2015 Worlds.txt	Open_HB_Gagliardi_LS_2015_Worlds.txt.8492b3a6f71d	application/xml	6029
 Open HB Giannetti LS 2015 Worlds.txt	Open_HB_Giannetti_LS_2015_Worlds.txt.322e33dbdd57	application/xml	6150
 Open HB Giannetti LS 2016 MPC.txt	Open_HB_Giannetti_LS_2016_MPC.txt.a5147189021d	application/xml	6153
 Open HB Giannetti LS 2016 Worlds.txt	Open_HB_Giannetti_LS_2016_Worlds.txt	application/xml	6164
+Open HB Hawbaker LS 2020 Worlds D1.txt	Open_HB_Hawbaker_LS_2020_Worlds_D1.txt	application/xml	4863
 Open HB Jellison LS 2015 Worlds.txt	Open_HB_Jellison_LS_2015_Worlds.txt.1391f7000ef5	application/xml	6194
 Open HB Jellison LS 2020 EGP.txt	Open_HB_Jellison_LS_2020_EGP.txt.747d62616a49	application/xml	4969
 Open HB Rubin LS 2015 Worlds.txt	Open_HB_Rubin_LS_2015_Worlds.txt.5686e0abae11	application/xml	6116
@@ -18419,11 +18520,15 @@ Open HB d'Amboise LS 2016 Worlds.txt	Open_HB_d'Amboise_LS_2016_Worlds.txt	applic
 Open HD Anderson DS 2015 Worlds.txt	Open_HD_Anderson_DS_2015_Worlds.txt.9438ae4aeac5	application/xml	6501
 Open HD Anderson DS 2016 MPC.txt	Open_HD_Anderson_DS_2016_MPC.txt.83653ad5612a	application/xml	6587
 Open HD Baroni DS 2016 TMW.txt	Open_HD_Baroni_DS_2016_TMW.txt.85d6ca05977e	application/xml	6549
+Open HD Baroni DS 2020 Worlds D2.txt	Open_HD_Baroni_DS_2020_Worlds_D2.txt	application/xml	4911
 Open HD Bollentino DS 2015 MPC.txt	Open_HD_Bollentino_DS_2015_MPC.txt.9b9ca0e2f606	application/xml	6476
+Open HD CJohnson DS 2020 Worlds D1.txt	Open_HD_CJohnson_DS_2020_Worlds_D1.txt	application/xml	4817
 Open HD Chng DS 2015 SDGP.txt	Open_HD_Chng_DS_2015_SDGP.txt.d5e8dea427e2	application/xml	6243
+Open HD Desai DS 2020 Worlds D3.txt	Open_HD_Desai_DS_2020_Worlds_D3.txt	application/xml	4891
 Open HD Destefanis DS 2015 EC.txt	Open_HD_Destefanis_DS_2015_EC.txt.24ea07cbc00a	application/xml	6169
 Open HD Destefanis DS 2016 EC.txt	Open_HD_Destefanis_DS_2016_EC.txt	application/xml	6354
 Open HD Dufreney DS 2015 EC.txt	Open_HD_Dufreney_DS_2015_EC.txt.0c73547b87ad	application/xml	6580
+Open HD Feldman DS 2020 Worlds D1.txt	Open_HD_Feldman_DS_2020_Worlds_D1.txt	application/xml	4910
 Open HD Gagliardi DS 2015 MPC.txt	Open_HD_Gagliardi_DS_2015_MPC.txt.8346ac746f6a	application/xml	6184
 Open HD Gagliardi DS 2015 Worlds.txt	Open_HD_Gagliardi_DS_2015_Worlds.txt.b5caf6cb56cf	application/xml	6387
 Open HD Gogolen DS 2015 Worlds.txt	Open_HD_Gogolen_DS_2015_Worlds.txt.3894206e9c08	application/xml	6457
@@ -18441,7 +18546,9 @@ Open HD Lush DS 2016 Worlds.txt	Open_HD_Lush_DS_2016_Worlds.txt.cee9b67f6d5a	app
 Open HD Mack DS 2015 MPC.txt	Open_HD_Mack_DS_2015_MPC.txt.9096523e0d26	application/xml	6264
 Open HD Mack DS 2015 Worlds.txt	Open_HD_Mack_DS_2015_Worlds.txt.3bbf739069e2	application/xml	6421
 Open HD Menzel DS 2015 Worlds.txt	Open_HD_Menzel_DS_2015_Worlds.txt.43eaf321991b	application/xml	6589
+Open HD Miyashiro DS 2021 Worlds D1.txt	Open_HD_Miyashiro_DS_2021_Worlds_D1.txt	application/xml	4854
 Open HD Moorley DS 2015 EC.txt	Open_HD_Moorley_DS_2015_EC.txt.b07c3d9662d2	application/xml	6500
+Open HD Reinhold DS 2021 Worlds D1.txt	Open_HD_Reinhold_DS_2021_Worlds_D1.txt	application/xml	4910
 Open HD Reisch DS 2016 Worlds.txt	Open_HD_Reisch_DS_2016_Worlds.txt.a77474a85cff	application/xml	6544
 Open HD Richards DS 2015 TMW 2.txt	Open_HD_Richards_DS_2015_TMW_2.txt.82bc1907f579	application/xml	6631
 Open HD Richards DS 2015 TMW.txt	Open_HD_Richards_DS_2015_TMW.txt.75d269844346	application/xml	6647
@@ -18453,15 +18560,58 @@ Open HD Shaw DS 2015 Worlds.txt	Open_HD_Shaw_DS_2015_Worlds.txt.84106b07cc5b	app
 Open HD Skilton DS 2015 TMW 2.txt	Open_HD_Skilton_DS_2015_TMW_2.txt.3ae384678cfc	application/xml	6275
 Open HD Skilton DS 2015 TMW.txt	Open_HD_Skilton_DS_2015_TMW.txt.39de9dd4b1dc	application/xml	6185
 Open HD Skilton DS 2015 Worlds.txt	Open_HD_Skilton_DS_2015_Worlds.txt.ac0119908ec3	application/xml	6444
+Open HD Smith DS 2020 Worlds D1.txt	Open_HD_Smith_DS_2020_Worlds_D1.txt	application/xml	4838
 Open HD Sokol DS 2015 Worlds.txt	Open_HD_Sokol_DS_2015_Worlds.txt.bcada4bdb821	application/xml	6255
+Open HD Sokol DS 2020 Worlds D1.txt	Open_HD_Sokol_DS_2020_Worlds_D1.txt	application/xml	4915
 Open HD Terwilliger DS 2016 MPC 2.txt	Open_HD_Terwilliger_DS_2016_MPC_2.txt.12c7105f4d46	application/xml	6490
 Open HD Terwilliger DS 2016 MPC.txt	Open_HD_Terwilliger_DS_2016_MPC.txt.6daf66a3a22d	application/xml	6473
 Open HD Thornton DS 2015 SDGP.txt	Open_HD_Thornton_DS_2015_SDGP.txt.d5b7360a32f8	application/xml	6253
 Open HD Tomashewski DS 2015 MPC.txt	Open_HD_Tomashewski_DS_2015_MPC.txt.f3259179ea16	application/xml	6215
+Open HD Trainor DS 2020 Worlds D2.txt	Open_HD_Trainor_DS_2020_Worlds_D2.txt	application/xml	4926
 Open HD Wachowiak DS 2015 EC.txt	Open_HD_Wachowiak_DS_2015_EC.txt.e0a8ce8a2049	application/xml	6263
 Open HD Walsh DS 2015 MPC.txt	Open_HD_Walsh_DS_2015_MPC.txt.a71ed19606d5	application/xml	6371
+Open HD Yaeger DS 2021 Worlds D1.txt	Open_HD_Yaeger_DS_2021_Worlds_D1.txt	application/xml	5033
 Open HD d'Amboise DS 2016 MPC.txt	Open_HD_d'Amboise_DS_2016_MPC.txt.831c6f781665	application/xml	6458
+Open HDv Aasen DS 2020 Worlds D1.txt	Open_HDv_Aasen_DS_2020_Worlds_D1.txt	application/xml	4994
+Open HDv Birrer DS 2020 Worlds D1.txt	Open_HDv_Birrer_DS_2020_Worlds_D1.txt	application/xml	4919
+Open HDv CKelly DS 2020 Worlds D1.txt	Open_HDv_CKelly_DS_2020_Worlds_D1.txt	application/xml	4980
+Open HDv CKelly DS 2020 Worlds D2.txt	Open_HDv_CKelly_DS_2020_Worlds_D2.txt	application/xml	4957
+Open HDv CKelly DS 2020 Worlds D3.txt	Open_HDv_CKelly_DS_2020_Worlds_D3.txt	application/xml	5016
 Open HDv CTerwilliger DS 2020 Worlds D1.txt	Open_HDv_CTerwilliger_DS_2020_Worlds_D1.txt	application/xml	4958
+Open HDv Carlson DS 2020 Worlds D1.txt	Open_HDv_Carlson_DS_2020_Worlds_D1.txt	application/xml	4855
+Open HDv Castanon DS 2020 Worlds D1.txt	Open_HDv_Castanon_DS_2020_Worlds_D1.txt	application/xml	4922
+Open HDv Castanon DS 2020 Worlds D2.txt	Open_HDv_Castanon_DS_2020_Worlds_D2.txt	application/xml	4956
+Open HDv Castanon DS 2020 Worlds D3.txt	Open_HDv_Castanon_DS_2020_Worlds_D3.txt	application/xml	4956
+Open HDv Cullen DS 2020 Worlds D1.txt	Open_HDv_Cullen_DS_2020_Worlds_D1.txt	application/xml	4947
+Open HDv Desai DS 2020 Worlds D1.txt	Open_HDv_Desai_DS_2020_Worlds_D1.txt	application/xml	4968
+Open HDv Desai DS 2020 Worlds D2.txt	Open_HDv_Desai_DS_2020_Worlds_D2.txt	application/xml	4957
+Open HDv Eriksen DS 2020 Worlds D2.txt	Open_HDv_Eriksen_DS_2020_Worlds_D2.txt	application/xml	4966
+Open HDv Furgut DS 2020 Worlds D1.txt	Open_HDv_Furgut_DS_2020_Worlds_D1.txt	application/xml	4983
+Open HDv Furgut DS 2020 Worlds D2.txt	Open_HDv_Furgut_DS_2020_Worlds_D2.txt	application/xml	4968
+Open HDv Furgut DS 2020 Worlds D3.txt	Open_HDv_Furgut_DS_2020_Worlds_D3.txt	application/xml	4968
+Open HDv Hatoum DS 2020 Worlds D1.txt	Open_HDv_Hatoum_DS_2020_Worlds_D1.txt	application/xml	4977
+Open HDv Hayes DS 2020 Worlds D1.txt	Open_HDv_Hayes_DS_2020_Worlds_D1.txt	application/xml	4994
+Open HDv Hutchins DS 2020 Worlds D1.txt	Open_HDv_Hutchins_DS_2020_Worlds_D1.txt	application/xml	4932
+Open HDv Konsker DS 2020 Worlds D1.txt	Open_HDv_Konsker_DS_2020_Worlds_D1.txt	application/xml	4930
+Open HDv Konsker DS 2020 Worlds D2.txt	Open_HDv_Konsker_DS_2020_Worlds_D2.txt	application/xml	4918
+Open HDv Kopsen DS 2020 Worlds D1.txt	Open_HDv_Kopsen_DS_2020_Worlds_D1.txt	application/xml	4854
+Open HDv Lawrence DS 2020 Worlds D1.txt	Open_HDv_Lawrence_DS_2020_Worlds_D1.txt	application/xml	4894
+Open HDv Lutz DS 2020 Worlds D1.txt	Open_HDv_Lutz_DS_2020_Worlds_D1.txt	application/xml	4978
+Open HDv Lutz DS 2020 Worlds D2.txt	Open_HDv_Lutz_DS_2020_Worlds_D2.txt	application/xml	4969
+Open HDv Malins DS 2020 Worlds D1.txt	Open_HDv_Malins_DS_2020_Worlds_D1.txt	application/xml	4911
+Open HDv McFarland DS 2020 Worlds D1.txt	Open_HDv_McFarland_DS_2020_Worlds_D1.txt	application/xml	4966
+Open HDv Miyashiro DS 2020 Worlds D1.txt	Open_HDv_Miyashiro_DS_2020_Worlds_D1.txt	application/xml	4900
+Open HDv Olson DS 2020 Worlds D1.txt	Open_HDv_Olson_DS_2020_Worlds_D1.txt	application/xml	4982
+Open HDv Olson DS 2020 Worlds D3.txt	Open_HDv_Olson_DS_2020_Worlds_D3.txt	application/xml	4953
+Open HDv Pietig DS 2020 Worlds D1.txt	Open_HDv_Pietig_DS_2020_Worlds_D1.txt	application/xml	4967
+Open HDv Pipitone DS 2020 Worlds D1.txt	Open_HDv_Pipitone_DS_2020_Worlds_D1.txt	application/xml	4884
+Open HDv Reinhold DS 2020 Worlds D1.txt	Open_HDv_Reinhold_DS_2020_Worlds_D1.txt	application/xml	4951
+Open HDv Scott DS 2020 Worlds D1.txt	Open_HDv_Scott_DS_2020_Worlds_D1.txt	application/xml	4874
+Open HDv Shaw DS 2020 Worlds D1.txt	Open_HDv_Shaw_DS_2020_Worlds_D1.txt	application/xml	4953
+Open HDv Stearns DS 2020 Worlds D1.txt	Open_HDv_Stearns_DS_2020_Worlds_D1.txt	application/xml	4893
+Open HDv Tarin DS 2020 Worlds D1.txt	Open_HDv_Tarin_DS_2020_Worlds_D1.txt	application/xml	4917
+Open HDv Trunzo DS 2020 Worlds D2.txt	Open_HDv_Trunzo_DS_2020_Worlds_D2.txt	application/xml	4933
+Open HDv Wirfs DS 2020 Worlds D1.txt	Open_HDv_Wirfs_DS_2020_Worlds_D1.txt	application/xml	4927
 Open HITC CTerwilliger LS 2020 Worlds D1.txt	Open_HITC_CTerwilliger_LS_2020_Worlds_D1.txt	application/xml	5025
 Open HITCO Aasen LS 2020 Worlds D1.txt	Open_HITCO_Aasen_LS_2020_Worlds_D1.txt	application/xml	5093
 Open HITCO Bali LS 2020 Worlds D1.txt	Open_HITCO_Bali_LS_2020_Worlds_D1.txt	application/xml	5029
@@ -18472,8 +18622,13 @@ Open HITCO CKelly LS 2020 Worlds D3.txt	Open_HITCO_CKelly_LS_2020_Worlds_D3.txt	
 Open HITCO Cassidy LS 2020 Worlds D1.txt	Open_HITCO_Cassidy_LS_2020_Worlds_D1.txt	application/xml	5039
 Open HITCO Chien LS 2020 Worlds D1.txt	Open_HITCO_Chien_LS_2020_Worlds_D1.txt	application/xml	5070
 Open HITCO Cullen LS 2020 Worlds D1.txt	Open_HITCO_Cullen_LS_2020_Worlds_D1.txt	application/xml	5051
+Open HITCO Erisman LS 2020 Worlds D1.txt	Open_HITCO_Erisman_LS_2020_Worlds_D1.txt	application/xml	5133
+Open HITCO Furgut LS 2020 Worlds D1.txt	Open_HITCO_Furgut_LS_2020_Worlds_D1.txt	application/xml	5062
 Open HITCO Furgut LS 2020 Worlds D2.txt	Open_HITCO_Furgut_LS_2020_Worlds_D2.txt	application/xml	5030
 Open HITCO Furgut LS 2020 Worlds D3.txt	Open_HITCO_Furgut_LS_2020_Worlds_D3.txt	application/xml	5045
+Open HITCO Gilligan LS 2020 Worlds D1.txt	Open_HITCO_Gilligan_LS_2020_Worlds_D1.txt	application/xml	5077
+Open HITCO Hatoum LS 2020 Worlds D1.txt	Open_HITCO_Hatoum_LS_2020_Worlds_D1.txt	application/xml	5030
+Open HITCO Hutchins LS 2020 Worlds D1.txt	Open_HITCO_Hutchins_LS_2020_Worlds_D1.txt	application/xml	5050
 Open HITCO Konsker LS 2020 Worlds D1.txt	Open_HITCO_Konsker_LS_2020_Worlds_D1.txt	application/xml	5256
 Open HITCO Konsker LS 2020 Worlds D2.txt	Open_HITCO_Konsker_LS_2020_Worlds_D2.txt	application/xml	5239
 Open HITCO Kopsen LS 2020 Worlds D1.txt	Open_HITCO_Kopsen_LS_2020_Worlds_D1.txt	application/xml	5135
@@ -18485,6 +18640,8 @@ Open HITCO Malins LS 2020 Worlds D1.txt	Open_HITCO_Malins_LS_2020_Worlds_D1.txt	
 Open HITCO Miyashiro LS 2020 Worlds D1.txt	Open_HITCO_Miyashiro_LS_2020_Worlds_D1.txt	application/xml	5071
 Open HITCO Olson LS 2020 Worlds D1.txt	Open_HITCO_Olson_LS_2020_Worlds_D1.txt	application/xml	5085
 Open HITCO Olson LS 2020 Worlds D3.txt	Open_HITCO_Olson_LS_2020_Worlds_D3.txt	application/xml	5111
+Open HITCO Ortlund LS 2020 Worlds D1.txt	Open_HITCO_Ortlund_LS_2020_Worlds_D1.txt	application/xml	5029
+Open HITCO Ortlund LS 2020 Worlds D2.txt	Open_HITCO_Ortlund_LS_2020_Worlds_D2.txt	application/xml	5047
 Open HITCO Peterson LS 2020 Worlds D1.txt	Open_HITCO_Peterson_LS_2020_Worlds_D1.txt	application/xml	5101
 Open HITCO Pietig LS 2020 Worlds D1.txt	Open_HITCO_Pietig_LS_2020_Worlds_D1.txt	application/xml	5059
 Open HITCO Sarachan LS 2020 Worlds D1.txt	Open_HITCO_Sarachan_LS_2020_Worlds_D1.txt	application/xml	5052
@@ -18499,6 +18656,11 @@ Open He Is The Chosen One Ortlund LS.txt	Open_He_Is_The_Chosen_One_Ortlund_LS.tx
 Open Home One War Room LTWWv Chu LS.txt	Open_Home_One_War_Room_LTWWv_Chu_LS.txt	application/xml	4874
 Open Hoth (Dark) Phillips DS 2017 Endor.txt	Open_Hoth_(Dark)_Phillips_DS_2017_Endor.txt	application/xml	4626
 Open HothCPv Main LS 2020 Worlds D1.txt	Open_HothCPv_Main_LS_2020_Worlds_D1.txt	application/xml	4845
+Open HothCRV Mack DS 2021 Worlds D1.txt	Open_HothCRV_Mack_DS_2021_Worlds_D1.txt	application/xml	4833
+Open HothCRV Walseth DS 2021 Worlds D1.txt	Open_HothCRV_Walseth_DS_2021_Worlds_D1.txt	application/xml	4918
+Open HothPD McLean DS 2020 Worlds D1.txt	Open_HothPD_McLean_DS_2020_Worlds_D1.txt	application/xml	4852
+Open Hunt Down And Destroy Th Chien DS 2020 TMW R16.txt	Open_Hunt_Down_And_Destroy_Th_Chien_DS_2020_TMW_R16.txt	application/xml	4983
+Open Hunt Down And Destroy Th Harrison-Trainor DS 2020 TMW R16.txt	Open_Hunt_Down_And_Destroy_Th_Harrison-Trainor_DS_2020_TMW_R16.txt	application/xml	4879
 Open Hunt Down And Destroy The Je Anis D.txt	Open_Hunt_Down_And_Destroy_The_Je_Anis_D.txt	application/xml	3275
 Open Hunt Down And Destroy The Je Bali D.txt	Open_Hunt_Down_And_Destroy_The_Je_Bali_D.txt	application/xml	4850
 Open Hunt Down And Destroy The Je Hu 2.txt	Open_Hunt_Down_And_Destroy_The_Je_Hu_2.txt	application/xml	4889
@@ -18511,24 +18673,55 @@ Open Hyperdrive Martin LS 2020 Worlds D1.txt	Open_Hyperdrive_Martin_LS_2020_Worl
 Open Hyperdrive Martin LS 2020 Worlds D2.txt	Open_Hyperdrive_Martin_LS_2020_Worlds_D2.txt	application/xml	4929
 Open I Want That Map Baity DS 2020 Texas.txt	Open_I_Want_That_Map_Baity_DS_2020_Texas.txt	application/xml	4819
 Open I Want That Map Kessling DS 2022.txt	Open_I_Want_That_Map_Kessling_DS_2022.txt	application/xml	4828
-Open I Want That Map Terwilliger DS 2022.txt	Open_I_Want_That_Map_Terwilliger_DS_2022.txt	application/xml	4785
+Open I Want That Map Terwilliger DS 2022.txt	Open_I_Want_That_Map_Terwilliger_DS_2022.txt	application/xml	4797
 Open I Want That Map Trunzo DS 2020.txt	Open_I_Want_That_Map_Trunzo_DS_2020.txt	application/xml	4783
+Open IE Dusel DS 2020 Worlds D1.txt	Open_IE_Dusel_DS_2020_Worlds_D1.txt	application/xml	4736
+Open IE Dusel DS 2020 Worlds D2.txt	Open_IE_Dusel_DS_2020_Worlds_D2.txt	application/xml	4696
+Open IE Myers DS 2020 Worlds D1.txt	Open_IE_Myers_DS_2020_Worlds_D1.txt	application/xml	4678
+Open IE Myers DS 2020 Worlds D2.txt	Open_IE_Myers_DS_2020_Worlds_D2.txt	application/xml	4660
+Open IE Myers DS 2020 Worlds D3.txt	Open_IE_Myers_DS_2020_Worlds_D3.txt	application/xml	4653
+Open IE Ortlund DS 2020 Worlds D1.txt	Open_IE_Ortlund_DS_2020_Worlds_D1.txt	application/xml	4694
+Open IE TKelly DS 2020 Worlds D1.txt	Open_IE_TKelly_DS_2020_Worlds_D1.txt	application/xml	4754
 Open ISB Anis DS 2020 Texas.txt	Open_ISB_Anis_DS_2020_Texas.txt	application/xml	4781
 Open ISB Arlandson DS 2016 Worlds.txt	Open_ISB_Arlandson_DS_2016_Worlds.txt	application/xml	6137
+Open ISB Arlandson DS 2020 Worlds D1.txt	Open_ISB_Arlandson_DS_2020_Worlds_D1.txt	application/xml	4724
+Open ISB Arlandson DS 2020 Worlds D2.txt	Open_ISB_Arlandson_DS_2020_Worlds_D2.txt	application/xml	4742
+Open ISB Atkin DS 2021 Worlds D1.txt	Open_ISB_Atkin_DS_2021_Worlds_D1.txt	application/xml	4858
+Open ISB Bali DS 2020 Worlds D1.txt	Open_ISB_Bali_DS_2020_Worlds_D1.txt	application/xml	4850
 Open ISB Baroni DS 2020 Texas.txt	Open_ISB_Baroni_DS_2020_Texas.txt	application/xml	4759
+Open ISB Britain DS 2020 Worlds D2.txt	Open_ISB_Britain_DS_2020_Worlds_D2.txt	application/xml	4878
 Open ISB Carulli DS 2020 Texas.txt	Open_ISB_Carulli_DS_2020_Texas.txt	application/xml	4642
+Open ISB Culpepper DS 2020 Worlds D1.txt	Open_ISB_Culpepper_DS_2020_Worlds_D1.txt	application/xml	4870
 Open ISB Desai DS 2020 Texas.txt	Open_ISB_Desai_DS_2020_Texas.txt	application/xml	4712
+Open ISB Eriksen DS 2020 Worlds D1.txt	Open_ISB_Eriksen_DS_2020_Worlds_D1.txt	application/xml	5054
+Open ISB Fletcher DS 2020 Worlds D1.txt	Open_ISB_Fletcher_DS_2020_Worlds_D1.txt	application/xml	4876
 Open ISB Fred DS 2020 Texas.txt	Open_ISB_Fred_DS_2020_Texas.txt	application/xml	4712
 Open ISB Harrison-Trainor DS 2020 Te 2.txt	Open_ISB_Harrison-Trainor_DS_2020_Te_2.txt	application/xml	4691
 Open ISB Harrison-Trainor DS 2020 Texas.txt	Open_ISB_Harrison-Trainor_DS_2020_Texas.txt	application/xml	4695
+Open ISB Herren DS 2020 Worlds D1.txt	Open_ISB_Herren_DS_2020_Worlds_D1.txt	application/xml	4855
 Open ISB Jellison DS 2016 EGP.txt	Open_ISB_Jellison_DS_2016_EGP.txt.d57056f53013	application/xml	6147
+Open ISB Jellison DS 2021 Worlds D1.txt	Open_ISB_Jellison_DS_2021_Worlds_D1.txt	application/xml	4747
 Open ISB Johnson DS 2020 Texas.txt	Open_ISB_Johnson_DS_2020_Texas.txt	application/xml	4642
+Open ISB Kafer DS 2020 Worlds D1.txt	Open_ISB_Kafer_DS_2020_Worlds_D1.txt	application/xml	4886
+Open ISB Kessling DS 2020 TMW.txt	Open_ISB_Kessling_DS_2020_TMW.txt.371a78f6531d	application/xml	4770
+Open ISB Kessling DS 2020 Worlds D1.txt	Open_ISB_Kessling_DS_2020_Worlds_D1.txt	application/xml	4855
 Open ISB Kippel DS 2020 Texas.txt	Open_ISB_Kippel_DS_2020_Texas.txt	application/xml	4755
+Open ISB Lichtenstein DS 2020 Worlds D1.txt	Open_ISB_Lichtenstein_DS_2020_Worlds_D1.txt	application/xml	4845
 Open ISB Mackin DS 2020 Texas.txt	Open_ISB_Mackin_DS_2020_Texas.txt	application/xml	4683
+Open ISB Operations Kafer DS 2020 TMW T8.txt	Open_ISB_Operations_Kafer_DS_2020_TMW_T8.txt	application/xml	4708
+Open ISB Operations Kessling DS 2020 TMW R16.txt	Open_ISB_Operations_Kessling_DS_2020_TMW_R16.txt	application/xml	4710
+Open ISB Operations Konsker DS 2020 TMW R16.txt	Open_ISB_Operations_Konsker_DS_2020_TMW_R16.txt	application/xml	4769
+Open ISB Operations Olson DS 2020 TMW R16.txt	Open_ISB_Operations_Olson_DS_2020_TMW_R16.txt	application/xml	4747
+Open ISB Operations Olson DS 2020 TMW T8.txt	Open_ISB_Operations_Olson_DS_2020_TMW_T8.txt	application/xml	4713
+Open ISB Reinhardt DS 2021 Worlds D1.txt	Open_ISB_Reinhardt_DS_2021_Worlds_D1.txt	application/xml	4866
 Open ISB Reisch DS 2020 Texas.txt	Open_ISB_Reisch_DS_2020_Texas.txt	application/xml	4782
+Open ISB Schellberg DS 2021 Worlds D1.txt	Open_ISB_Schellberg_DS_2021_Worlds_D1.txt	application/xml	4859
 Open ISB Scott DS 2020 Texas.txt	Open_ISB_Scott_DS_2020_Texas.txt	application/xml	4712
+Open ISB Shaw DS 2020 Worlds D2.txt	Open_ISB_Shaw_DS_2020_Worlds_D2.txt	application/xml	4742
+Open ISB Skwara DS 2020 Worlds D1.txt	Open_ISB_Skwara_DS_2020_Worlds_D1.txt	application/xml	4706
 Open ISB Sperling DS 2020 Texas.txt	Open_ISB_Sperling_DS_2020_Texas.txt	application/xml	4723
 Open ISB Spijksma DS 2020 Texas.txt	Open_ISB_Spijksma_DS_2020_Texas.txt	application/xml	4822
+Open ISB Tashima DS 2020 Worlds D1.txt	Open_ISB_Tashima_DS_2020_Worlds_D1.txt	application/xml	4916
 Open Imperial Entanglements Aasen DS 2.txt	Open_Imperial_Entanglements_Aasen_DS_2.txt	application/xml	4475
 Open Imperial Entanglements Aasen DS 3.txt	Open_Imperial_Entanglements_Aasen_DS_3.txt	application/xml	1227
 Open Imperial Entanglements Aasen DS 4.txt	Open_Imperial_Entanglements_Aasen_DS_4.txt	application/xml	4707
@@ -18553,6 +18746,7 @@ Open Imperial Entanglements Holtet DS.txt	Open_Imperial_Entanglements_Holtet_DS.
 Open Imperial Entanglements Hunter DS.txt	Open_Imperial_Entanglements_Hunter_DS.txt	application/xml	6201
 Open Imperial Entanglements Kelly DS 3.txt	Open_Imperial_Entanglements_Kelly_DS_3.txt.7415330586ad	application/xml	6128
 Open Imperial Entanglements Kelly DS.txt	Open_Imperial_Entanglements_Kelly_DS.txt.55a2fcff69b8	application/xml	6129
+Open Imperial Entanglements Kippel DS 2020 TMW T8.txt	Open_Imperial_Entanglements_Kippel_DS_2020_TMW_T8.txt	application/xml	4740
 Open Imperial Entanglements Konsker DS.txt	Open_Imperial_Entanglements_Konsker_DS.txt.f6baf31f0372	application/xml	6288
 Open Imperial Entanglements Lingrell 2.txt	Open_Imperial_Entanglements_Lingrell_2.txt.a5d0a6b8cfa4	application/xml	6156
 Open Imperial Entanglements Lingrell DS.txt	Open_Imperial_Entanglements_Lingrell_DS.txt.683d32bd0a26	application/xml	6179
@@ -18565,6 +18759,8 @@ Open Imperial Entanglements Reisch DS.txt	Open_Imperial_Entanglements_Reisch_DS.
 Open Imperial Entanglements Skwara DS.txt	Open_Imperial_Entanglements_Skwara_DS.txt.6c8de01e4350	application/xml	6156
 Open Imperial Entanglements Turner DS.txt	Open_Imperial_Entanglements_Turner_DS.txt.c1868e5c388e	application/xml	6147
 Open Imperial Entanglements Yanaga DS.txt	Open_Imperial_Entanglements_Yanaga_DS.txt.b0fe0dfd4601	application/xml	6102
+Open Inv Destefanis DS 2020 Worlds D1.txt	Open_Inv_Destefanis_DS_2020_Worlds_D1.txt	application/xml	5043
+Open Invasion Banger DS 2021 Worlds D1.txt	Open_Invasion_Banger_DS_2021_Worlds_D1.txt	application/xml	4941
 Open Invasion Baroni DS 2022 MPC.txt	Open_Invasion_Baroni_DS_2022_MPC.txt	application/xml	4849
 Open Invasion Carulli DS 2015 MPC.txt	Open_Invasion_Carulli_DS_2015_MPC.txt.abdf5421532a	application/xml	6218
 Open Invasion Johnson DS 2015 SDGP.txt	Open_Invasion_Johnson_DS_2015_SDGP.txt.0b002d8eae14	application/xml	6333
@@ -18577,18 +18773,24 @@ Open Legal Boef DS 2020 Texas.txt	Open_Legal_Boef_DS_2020_Texas.txt	application/
 Open Legal Gogolen DS 2020 Texas.txt	Open_Legal_Gogolen_DS_2020_Texas.txt	application/xml	4771
 Open Legend Amor LS 2020 Worlds D1.txt	Open_Legend_Amor_LS_2020_Worlds_D1.txt	application/xml	4928
 Open Legend Baity LS 2020 Worlds D1.txt	Open_Legend_Baity_LS_2020_Worlds_D1.txt	application/xml	4908
+Open Legend Baroni LS 2020 Worlds D1.txt	Open_Legend_Baroni_LS_2020_Worlds_D1.txt	application/xml	4885
 Open Legend Castanon LS 2020 Worlds D1.txt	Open_Legend_Castanon_LS_2020_Worlds_D1.txt	application/xml	4929
 Open Legend Castanon LS 2020 Worlds D2.txt	Open_Legend_Castanon_LS_2020_Worlds_D2.txt	application/xml	4955
 Open Legend Castanon LS 2020 Worlds D3.txt	Open_Legend_Castanon_LS_2020_Worlds_D3.txt	application/xml	4937
+Open Legend Desai LS 2020 Worlds D1.txt	Open_Legend_Desai_LS_2020_Worlds_D1.txt	application/xml	4881
 Open Legend Desai LS 2020 Worlds D2.txt	Open_Legend_Desai_LS_2020_Worlds_D2.txt	application/xml	4920
 Open Legend Desai LS 2020 Worlds D3.txt	Open_Legend_Desai_LS_2020_Worlds_D3.txt	application/xml	4934
+Open Legend Eriksen LS 2020 Worlds D1.txt	Open_Legend_Eriksen_LS_2020_Worlds_D1.txt	application/xml	4901
 Open Legend Eriksen LS 2020 Worlds D2.txt	Open_Legend_Eriksen_LS_2020_Worlds_D2.txt	application/xml	4904
 Open Legend Kallin LS 2020 Worlds D1.txt	Open_Legend_Kallin_LS_2020_Worlds_D1.txt	application/xml	4837
+Open Legend Kingery LS 2020 Worlds D1.txt	Open_Legend_Kingery_LS_2020_Worlds_D1.txt	application/xml	4864
+Open Legend Kingery LS 2020 Worlds D2.txt	Open_Legend_Kingery_LS_2020_Worlds_D2.txt	application/xml	4898
 Open Legend Lutz LS 2020 Worlds D1.txt	Open_Legend_Lutz_LS_2020_Worlds_D1.txt	application/xml	4840
 Open Legend Napolitano LS 2020 Worlds D3.txt	Open_Legend_Napolitano_LS_2020_Worlds_D3.txt	application/xml	4883
 Open Legend PJohnson LS 2020 Worlds D1.txt	Open_Legend_PJohnson_LS_2020_Worlds_D1.txt	application/xml	4937
 Open Legend Sersen LS 2020 Worlds D1.txt	Open_Legend_Sersen_LS_2020_Worlds_D1.txt	application/xml	4899
 Open Legend Shaw LS 2020 Worlds D1.txt	Open_Legend_Shaw_LS_2020_Worlds_D1.txt	application/xml	4826
+Open Legend Shaw LS 2020 Worlds D2.txt	Open_Legend_Shaw_LS_2020_Worlds_D2.txt	application/xml	4838
 Open Legend Squirlock LS 2020 Worlds D1.txt	Open_Legend_Squirlock_LS_2020_Worlds_D1.txt	application/xml	4885
 Open Legend Tarin LS 2020 Worlds D1.txt	Open_Legend_Tarin_LS_2020_Worlds_D1.txt	application/xml	4926
 Open Legend Trainor LS 2020 Worlds D2.txt	Open_Legend_Trainor_LS_2020_Worlds_D2.txt	application/xml	4962
@@ -18598,13 +18800,15 @@ Open Legend Winkelhaus LS 2020 Worlds D2.txt	Open_Legend_Winkelhaus_LS_2020_Worl
 Open Legend Winkelhaus LS 2020 Worlds D3.txt	Open_Legend_Winkelhaus_LS_2020_Worlds_D3.txt	application/xml	4879
 Open Legend Woods LS 2020 Worlds D1.txt	Open_Legend_Woods_LS_2020_Worlds_D1.txt	application/xml	4942
 Open Let The Wookiee Win (V) Bali LS.txt	Open_Let_The_Wookiee_Win_(V)_Bali_LS.txt	application/xml	4908
-Open Let The Wookiee Win (V) Coggins LS.txt	Open_Let_The_Wookiee_Win_(V)_Coggins_LS.txt	application/xml	4953
+Open Let The Wookiee Win (V) Coggins LS.txt	Open_Let_The_Wookiee_Win_(V)_Coggins_LS.txt	application/xml	4970
 Open Let The Wookiee Win (V) Harpster LS.txt	Open_Let_The_Wookiee_Win_(V)_Harpster_LS.txt	application/xml	4876
 Open Let The Wookiee Win (V) Johns LS.txt	Open_Let_The_Wookiee_Win_(V)_Johns_LS.txt	application/xml	4832
-Open Let The Wookiee Win (V) Wirfs LS.txt	Open_Let_The_Wookiee_Win_(V)_Wirfs_LS.txt	application/xml	4782
+Open Let The Wookiee Win (V) Wirfs LS.txt	Open_Let_The_Wookiee_Win_(V)_Wirfs_LS.txt	application/xml	4876
 Open MKOS Aasen DS 2015 SDGP.txt	Open_MKOS_Aasen_DS_2015_SDGP.txt.cdb46cd9c465	application/xml	6212
 Open MKOS Atkin DS 2015 SDGP.txt	Open_MKOS_Atkin_DS_2015_SDGP.txt.e7291fef709e	application/xml	6345
 Open MKOS Krueger DS 2015 MPC.txt	Open_MKOS_Krueger_DS_2015_MPC.txt.816ce98f95db	application/xml	6157
+Open MPGLTWW Atkin LS 2021 Worlds D1.txt	Open_MPGLTWW_Atkin_LS_2021_Worlds_D1.txt	application/xml	4819
+Open MWYHL Bott LS 2020 Worlds D1.txt	Open_MWYHL_Bott_LS_2020_Worlds_D1.txt	application/xml	4581
 Open MWYHL Holland LS 2015 TMW.txt	Open_MWYHL_Holland_LS_2015_TMW.txt.d08a57805347	application/xml	4712
 Open MWYHL Lingrell LS 2022 MPC.txt	Open_MWYHL_Lingrell_LS_2022_MPC.txt	application/xml	4928
 Open MWYHL Murray LS 2015 SDGP.txt	Open_MWYHL_Murray_LS_2015_SDGP.txt.00987919fb7a	application/xml	5659
@@ -18612,6 +18816,23 @@ Open MWYHL Winings LS 2016 MPC.txt	Open_MWYHL_Winings_LS_2016_MPC.txt.70b9bc73de
 Open Mains Rosenberger DS 2017 EC.txt	Open_Mains_Rosenberger_DS_2017_EC.txt	application/xml	4693
 Open Mains Rosenberger LS 2017 EC.txt	Open_Mains_Rosenberger_LS_2017_EC.txt	application/xml	4761
 Open Mains T. DS 2018 EC.txt	Open_Mains_T._DS_2018_EC.txt	application/xml	4784
+Open Map Baity DS 2020 Worlds D1.txt	Open_Map_Baity_DS_2020_Worlds_D1.txt	application/xml	5028
+Open Map Baity DS 2021 Worlds D1.txt	Open_Map_Baity_DS_2021_Worlds_D1.txt	application/xml	4846
+Open Map Branch DS 2020 Worlds D1.txt	Open_Map_Branch_DS_2020_Worlds_D1.txt	application/xml	4917
+Open Map Britain DS 2020 Worlds D1.txt	Open_Map_Britain_DS_2020_Worlds_D1.txt	application/xml	4999
+Open Map Britain DS 2021 Worlds D1.txt	Open_Map_Britain_DS_2021_Worlds_D1.txt	application/xml	4831
+Open Map Desai DS 2021 Worlds D1.txt	Open_Map_Desai_DS_2021_Worlds_D1.txt	application/xml	4818
+Open Map Edwards DS 2021 Worlds D1.txt	Open_Map_Edwards_DS_2021_Worlds_D1.txt	application/xml	4796
+Open Map Hatoum DS 2021 Worlds D1.txt	Open_Map_Hatoum_DS_2021_Worlds_D1.txt	application/xml	4783
+Open Map Hendon DS 2021 Worlds D1.txt	Open_Map_Hendon_DS_2021_Worlds_D1.txt	application/xml	4807
+Open Map Konsker DS 2021 Worlds D1.txt	Open_Map_Konsker_DS_2021_Worlds_D1.txt	application/xml	4995
+Open Map Sersen DS 2021 Worlds D1.txt	Open_Map_Sersen_DS_2021_Worlds_D1.txt	application/xml	4825
+Open Map Sobieszczyk DS 2021 Worlds D1.txt	Open_Map_Sobieszczyk_DS_2021_Worlds_D1.txt	application/xml	5014
+Open Map Trainor DS 2021 Worlds D1.txt	Open_Map_Trainor_DS_2021_Worlds_D1.txt	application/xml	4813
+Open Map Wadden DS 2021 Worlds D1.txt	Open_Map_Wadden_DS_2021_Worlds_D1.txt	application/xml	4820
+Open MaulSSAv Hawbaker DS 2021 Worlds D1.txt	Open_MaulSSAv_Hawbaker_DS_2021_Worlds_D1.txt	application/xml	4807
+Open MaulSSAv Howard DS 2021 Worlds D1.txt	Open_MaulSSAv_Howard_DS_2021_Worlds_D1.txt	application/xml	4867
+Open MustafarCRV Rubin DS 2021 Worlds D1.txt	Open_MustafarCRV_Rubin_DS_2021_Worlds_D1.txt	application/xml	4777
 Open NMNPND Anis DS 2015 MPC.txt	Open_NMNPND_Anis_DS_2015_MPC.txt.af9c96436023	application/xml	6121
 Open NMNPND Brentson DS 2015 Worlds.txt	Open_NMNPND_Brentson_DS_2015_Worlds.txt.cf9bf9a2093d	application/xml	6352
 Open NMNPND Chien DS 2020 Texas.txt	Open_NMNPND_Chien_DS_2020_Texas.txt	application/xml	4760
@@ -18632,13 +18853,24 @@ Open NMNPND Squirlock DS 2020 Texas.txt	Open_NMNPND_Squirlock_DS_2020_Texas.txt	
 Open NMNPND Winkelhaus DS 2020 Texas.txt	Open_NMNPND_Winkelhaus_DS_2020_Texas.txt	application/xml	4718
 Open NMNPND Yanaga DS 2015 SDGP.txt	Open_NMNPND_Yanaga_DS_2015_SDGP.txt.41ea0ba85f2a	application/xml	6125
 Open NoIdea Britain LS 2020 Worlds D1.txt	Open_NoIdea_Britain_LS_2020_Worlds_D1.txt	application/xml	4751
+Open NoIdea Britain LS 2020 Worlds D2.txt	Open_NoIdea_Britain_LS_2020_Worlds_D2.txt	application/xml	4750
+Open NoIdea Britain LS 2021 Worlds D1.txt	Open_NoIdea_Britain_LS_2021_Worlds_D1.txt	application/xml	4761
+Open NoIdea Carlson LS 2020 Worlds D2.txt	Open_NoIdea_Carlson_LS_2020_Worlds_D2.txt	application/xml	4714
 Open NoIdea Dusel LS 2020 Worlds D2.txt	Open_NoIdea_Dusel_LS_2020_Worlds_D2.txt	application/xml	4769
+Open NoIdea Hayes LS 2020 Worlds D1.txt	Open_NoIdea_Hayes_LS_2020_Worlds_D1.txt	application/xml	4833
 Open NoIdea Jellison LS 2020 Worlds D2.txt	Open_NoIdea_Jellison_LS_2020_Worlds_D2.txt	application/xml	4749
 Open NoIdea Napolitano LS 2020 Worlds D2.txt	Open_NoIdea_Napolitano_LS_2020_Worlds_D2.txt	application/xml	4747
+Open NoIdea Scott LS 2020 Worlds D1.txt	Open_NoIdea_Scott_LS_2020_Worlds_D1.txt	application/xml	4706
+Open NoIdea Tashima LS 2020 Worlds D1.txt	Open_NoIdea_Tashima_LS_2020_Worlds_D1.txt	application/xml	4694
+Open NoIdea Wadden LS 2021 Worlds D1.txt	Open_NoIdea_Wadden_LS_2021_Worlds_D1.txt	application/xml	4741
 Open OA Branch LS 2020 Worlds D1.txt	Open_OA_Branch_LS_2020_Worlds_D1.txt	application/xml	4909
+Open OA Halman LS 2021 Worlds D1.txt	Open_OA_Halman_LS_2021_Worlds_D1.txt	application/xml	4968
+Open OA Hatoum LS 2021 Worlds D1.txt	Open_OA_Hatoum_LS_2021_Worlds_D1.txt	application/xml	4920
+Open OA Johnson LS 2021 Worlds D1.txt	Open_OA_Johnson_LS_2021_Worlds_D1.txt	application/xml	5086
+Open OA Scott LS 2021 Worlds D2.txt	Open_OA_Scott_LS_2021_Worlds_D2.txt	application/xml	4870
 Open Obi Wan Communing Petersson LS 2023.txt	Open_Obi_Wan_Communing_Petersson_LS_2023.txt	application/xml	4946
 Open Old Allies Barnes LS 2016 TMW.txt	Open_Old_Allies_Barnes_LS_2016_TMW.txt.7fbe47903c75	application/xml	6333
-Open Old Allies Brentson LS 2022 EGP.txt	Open_Old_Allies_Brentson_LS_2022_EGP.txt	application/xml	4712
+Open Old Allies Brentson LS 2022 EGP.txt	Open_Old_Allies_Brentson_LS_2022_EGP.txt	application/xml	4967
 Open Old Allies Desai LS 2022 MPC.txt	Open_Old_Allies_Desai_LS_2022_MPC.txt	application/xml	5071
 Open Old Allies Harrison-Trainor LS 2016.txt	Open_Old_Allies_Harrison-Trainor_LS_2016.txt	application/xml	6232
 Open Old Allies Kingery LS 2016 Worlds.txt	Open_Old_Allies_Kingery_LS_2016_Worlds.txt	application/xml	5883
@@ -18648,6 +18880,10 @@ Open Old Allies Skilton LS 2016 EC.txt	Open_Old_Allies_Skilton_LS_2016_EC.txt	ap
 Open Old Allies Skwara LS 2016 EC.txt	Open_Old_Allies_Skwara_LS_2016_EC.txt	application/xml	5524
 Open Old Allies Wisniewski LS 2016 EC.txt	Open_Old_Allies_Wisniewski_LS_2016_EC.txt	application/xml	5432
 Open Profit Lingrell LS 2020 Worlds D1.txt	Open_Profit_Lingrell_LS_2020_Worlds_D1.txt	application/xml	4795
+Open Profit Lutz LS 2021 Worlds D1.txt	Open_Profit_Lutz_LS_2021_Worlds_D1.txt	application/xml	4938
+Open Profit Napolitano LS 2021 Worlds D1.txt	Open_Profit_Napolitano_LS_2021_Worlds_D1.txt	application/xml	5094
+Open Profit Napolitano LS 2021 Worlds D2.txt	Open_Profit_Napolitano_LS_2021_Worlds_D2.txt	application/xml	5105
+Open QComm Schellberg LS 2021 Worlds D1.txt	Open_QComm_Schellberg_LS_2021_Worlds_D1.txt	application/xml	4933
 Open QMC Anis LS 2015 MPC.txt	Open_QMC_Anis_LS_2015_MPC.txt.fa5814c500fd	application/xml	6439
 Open QMC Arlandson LS 2022 Match.txt	Open_QMC_Arlandson_LS_2022_Match.txt	application/xml	4712
 Open QMC Atkin LS 2016 EGP.txt	Open_QMC_Atkin_LS_2016_EGP.txt.8190a3b8235f	application/xml	6428
@@ -18675,21 +18911,28 @@ Open QMC Hendon LS 2016 MPC.txt	Open_QMC_Hendon_LS_2016_MPC.txt.5b5f54ca63d8	app
 Open QMC Hendon LS 2016 TMW.txt	Open_QMC_Hendon_LS_2016_TMW.txt	application/xml	6469
 Open QMC Hollingworth LS 2015 Worlds.txt	Open_QMC_Hollingworth_LS_2015_Worlds.txt.9f70f725eb2b	application/xml	6396
 Open QMC Holtet LS 2016 EC 2.txt	Open_QMC_Holtet_LS_2016_EC_2.txt	application/xml	5409
+Open QMC Howard LS 2020 Worlds D1.txt	Open_QMC_Howard_LS_2020_Worlds_D1.txt	application/xml	4804
+Open QMC Howard LS 2021 Worlds D1.txt	Open_QMC_Howard_LS_2021_Worlds_D1.txt	application/xml	4921
 Open QMC Hunter LS 2015 MPC.txt	Open_QMC_Hunter_LS_2015_MPC.txt.86fd4b76d917	application/xml	6377
 Open QMC Jaap LS 2020 Worlds D1.txt	Open_QMC_Jaap_LS_2020_Worlds_D1.txt	application/xml	4919
 Open QMC Kelly LS 2016 MPC.txt	Open_QMC_Kelly_LS_2016_MPC.txt.2a2d1230f4c4	application/xml	6221
 Open QMC Kelly LS 2016 Worlds.txt	Open_QMC_Kelly_LS_2016_Worlds.txt	application/xml	6284
+Open QMC Larson LS 2020 Worlds D1.txt	Open_QMC_Larson_LS_2020_Worlds_D1.txt	application/xml	4798
+Open QMC Larson LS 2021 Worlds D1.txt	Open_QMC_Larson_LS_2021_Worlds_D1.txt	application/xml	4795
 Open QMC Littauer LS 2015 MPC.txt	Open_QMC_Littauer_LS_2015_MPC.txt.910b4b6e6f60	application/xml	6338
 Open QMC McFarland LS 2020 Worlds D1.txt	Open_QMC_McFarland_LS_2020_Worlds_D1.txt	application/xml	4841
 Open QMC Napolitano LS 2020 Worlds D1.txt	Open_QMC_Napolitano_LS_2020_Worlds_D1.txt	application/xml	4866
 Open QMC Norregaard LS 2015 EC.txt	Open_QMC_Norregaard_LS_2015_EC.txt.3cfacb262407	application/xml	6296
 Open QMC Phillips LS 2016 EGP.txt	Open_QMC_Phillips_LS_2016_EGP.txt.2b8db9b86dcd	application/xml	6527
 Open QMC Phillips LS 2017 EGP.txt	Open_QMC_Phillips_LS_2017_EGP.txt	application/xml	4821
+Open QMC Reinhold LS 2020 Worlds D1.txt	Open_QMC_Reinhold_LS_2020_Worlds_D1.txt	application/xml	4804
 Open QMC Richards LS 2015 SDGP.txt	Open_QMC_Richards_LS_2015_SDGP.txt.476bbcd263db	application/xml	6547
 Open QMC Santosuosso LS 2023 San.txt	Open_QMC_Santosuosso_LS_2023_San.txt	application/xml	4773
 Open QMC Skilton LS 2015 Worlds.txt	Open_QMC_Skilton_LS_2015_Worlds.txt.53df6ca87678	application/xml	6428
 Open QMC Skwara LS 2015 EC.txt	Open_QMC_Skwara_LS_2015_EC.txt.f41577bb0109	application/xml	6525
 Open QMC Skwara LS 2016 EC.txt	Open_QMC_Skwara_LS_2016_EC.txt	application/xml	5426
+Open QMC Skwara LS 2020 Worlds D1.txt	Open_QMC_Skwara_LS_2020_Worlds_D1.txt	application/xml	4916
+Open QMC Skwara LS 2020 Worlds D2.txt	Open_QMC_Skwara_LS_2020_Worlds_D2.txt	application/xml	4774
 Open QMC Smith LS 2016 EGP.txt	Open_QMC_Smith_LS_2016_EGP.txt.4b3e2a10dca2	application/xml	6386
 Open QMC Smith LS 2020 Worlds D1.txt	Open_QMC_Smith_LS_2020_Worlds_D1.txt	application/xml	4896
 Open QMC Tartaglione LS 2016 EGP.txt	Open_QMC_Tartaglione_LS_2016_EGP.txt.cc9335e8ae82	application/xml	6390
@@ -18697,31 +18940,54 @@ Open QMC Thornton LS 2016 EGP.txt	Open_QMC_Thornton_LS_2016_EGP.txt.7bbdc037b2dd
 Open QMC Trainor LS 2020 Worlds D1.txt	Open_QMC_Trainor_LS_2020_Worlds_D1.txt	application/xml	4904
 Open QMC Wallin LS 2015 Worlds.txt	Open_QMC_Wallin_LS_2015_Worlds.txt.9de4c4a0967e	application/xml	6549
 Open QMC Yanaga LS 2016 EGP.txt	Open_QMC_Yanaga_LS_2016_EGP.txt.49f1d71ebd6a	application/xml	6544
+Open QMCtxt McLean LS 2020 Worlds D1.txt	Open_QMCtxt_McLean_LS_2020_Worlds_D1.txt	application/xml	4969
+Open QuiComm Aasen LS 2021 Worlds D1.txt	Open_QuiComm_Aasen_LS_2021_Worlds_D1.txt	application/xml	4961
+Open QuiComm Desai LS 2021 Worlds D1.txt	Open_QuiComm_Desai_LS_2021_Worlds_D1.txt	application/xml	4963
+Open QuiComm Edwards LS 2021 Worlds D1.txt	Open_QuiComm_Edwards_LS_2021_Worlds_D1.txt	application/xml	4937
+Open QuiComm HHunter LS 2021 Worlds D1.txt	Open_QuiComm_HHunter_LS_2021_Worlds_D1.txt	application/xml	4961
+Open QuiComm MCarulli LS 2021 Worlds D1.txt	Open_QuiComm_MCarulli_LS_2021_Worlds_D1.txt	application/xml	4945
+Open QuiComm McFarland LS 2021 Worlds D1.txt	Open_QuiComm_McFarland_LS_2021_Worlds_D1.txt	application/xml	4903
+Open QuiComm Olson LS 2021 Worlds D1.txt	Open_QuiComm_Olson_LS_2021_Worlds_D1.txt	application/xml	4961
+Open QuiComm Olson LS 2021 Worlds D2.txt	Open_QuiComm_Olson_LS_2021_Worlds_D2.txt	application/xml	4978
+Open QuiComm Plunkett LS 2021 Worlds D1.txt	Open_QuiComm_Plunkett_LS_2021_Worlds_D1.txt	application/xml	5031
+Open QuiComm Rossi LS 2021 Worlds D1.txt	Open_QuiComm_Rossi_LS_2021_Worlds_D1.txt	application/xml	4852
+Open QuiComm Trainor LS 2021 Worlds D1.txt	Open_QuiComm_Trainor_LS_2021_Worlds_D1.txt	application/xml	4922
 Open Quiet Mining Colony Harrison-Trainor LS 2020 TMW Pods.txt	Open_Quiet_Mining_Colony_Harrison-Trainor_LS_2020_TMW_Pods.txt	application/xml	4918
 Open ROTS Vader Koenig DS 2023 Regional.txt	Open_ROTS_Vader_Koenig_DS_2023_Regional.txt	application/xml	4915
 Open ROTS Vader Morgan DS 2025 Regional.txt	Open_ROTS_Vader_Morgan_DS_2025_Regional.txt	application/xml	4847
 Open ROpsv Billings DS 2022 Tatooine.txt	Open_ROpsv_Billings_DS_2022_Tatooine.txt	application/xml	4853
 Open RST Barnes LS 2016 TMW.txt	Open_RST_Barnes_LS_2016_TMW.txt	application/xml	6345
-Open RST Baroni LS 2020 Texas.txt	Open_RST_Baroni_LS_2020_Texas.txt	application/xml	4801
+Open RST Baroni LS 2020 Texas.txt	Open_RST_Baroni_LS_2020_Texas.txt	application/xml	4808
 Open RST Colussi LS 2015 EC.txt	Open_RST_Colussi_LS_2015_EC.txt.3c18d4925e32	application/xml	5992
 Open RST Colussi LS 2016 EC.txt	Open_RST_Colussi_LS_2016_EC.txt	application/xml	5321
 Open RST Menzel LS 2020 Texas.txt	Open_RST_Menzel_LS_2020_Texas.txt	application/xml	4688
 Open RST Rubin LS 2017 Worlds.txt	Open_RST_Rubin_LS_2017_Worlds.txt.2d980ee384a3	application/xml	4784
 Open RTP Hunter LS 2025 US.txt	Open_RTP_Hunter_LS_2025_US.txt	application/xml	4877
-Open RTP Johnson LS 2021 Regional.txt	Open_RTP_Johnson_LS_2021_Regional.txt	application/xml	4806
-Open RTP Twigg LS 2021 TALeague.txt	Open_RTP_Twigg_LS_2021_TALeague.txt	application/xml	4729
+Open RTP Johnson LS 2021 Regional.txt	Open_RTP_Johnson_LS_2021_Regional.txt	application/xml	4820
+Open RTP Twigg LS 2021 TALeague.txt	Open_RTP_Twigg_LS_2021_TALeague.txt	application/xml	4864
 Open Ralltiir Operations (V) Desai DS.txt	Open_Ralltiir_Operations_(V)_Desai_DS.txt	application/xml	4981
 Open Ralltiir Operations (V) Eier DS.txt	Open_Ralltiir_Operations_(V)_Eier_DS.txt	application/xml	4924
-Open Ralltiir Operations (V) Wadden DS.txt	Open_Ralltiir_Operations_(V)_Wadden_DS.txt	application/xml	4689
+Open Ralltiir Operations (V) Wadden DS.txt	Open_Ralltiir_Operations_(V)_Wadden_DS.txt	application/xml	4908
 Open Ralltiir Operations (V) d'Amboi 2.txt	Open_Ralltiir_Operations_(V)_d'Amboi_2.txt	application/xml	4986
 Open Ralltiir Operations (V) d'Amboise D.txt	Open_Ralltiir_Operations_(V)_d'Amboise_D.txt	application/xml	4989
+Open RendLTWW Banger LS 2021 Worlds D1.txt	Open_RendLTWW_Banger_LS_2021_Worlds_D1.txt	application/xml	4916
 Open Rendezvous Point Giannetti LS 2015.txt	Open_Rendezvous_Point_Giannetti_LS_2015.txt	application/xml	6406
 Open Rendezvous Point Pinto LS 2015.txt	Open_Rendezvous_Point_Pinto_LS_2015.txt	application/xml	2149
 Open SC BTerwilliger DS 2020 Worlds D1.txt	Open_SC_BTerwilliger_DS_2020_Worlds_D1.txt	application/xml	4913
+Open SC Gianetti DS 2020 Worlds D1.txt	Open_SC_Gianetti_DS_2020_Worlds_D1.txt	application/xml	4864
+Open SC Hendon DS 2021 Worlds D2.txt	Open_SC_Hendon_DS_2021_Worlds_D2.txt	application/xml	4850
+Open SC Howard DS 2020 Worlds D1.txt	Open_SC_Howard_DS_2020_Worlds_D1.txt	application/xml	4907
+Open SC Kingery DS 2020 Worlds D2.txt	Open_SC_Kingery_DS_2020_Worlds_D2.txt	application/xml	4807
+Open SC Larson DS 2021 Worlds D1.txt	Open_SC_Larson_DS_2021_Worlds_D1.txt	application/xml	4902
+Open SC PJohnson DS 2020 Worlds D1.txt	Open_SC_PJohnson_DS_2020_Worlds_D1.txt	application/xml	4859
+Open SC Sarachan DS 2020 Worlds D1.txt	Open_SC_Sarachan_DS_2020_Worlds_D1.txt	application/xml	4888
+Open SC Shaw DS 2021 Worlds D2.txt	Open_SC_Shaw_DS_2021_Worlds_D2.txt	application/xml	4766
+Open SC Turner DS 2020 Worlds D1.txt	Open_SC_Turner_DS_2020_Worlds_D1.txt	application/xml	4837
 Open SYCFA Aldred DS 2015 Worlds.txt	Open_SYCFA_Aldred_DS_2015_Worlds.txt.6250fea6736a	application/xml	5426
 Open SYCFA Alperstein DS 2015 MPC.txt	Open_SYCFA_Alperstein_DS_2015_MPC.txt.b1460ca740b5	application/xml	6337
 Open SYCFA Barnes DS 2016 TMW.txt	Open_SYCFA_Barnes_DS_2016_TMW.txt.8e6d591cca1f	application/xml	6342
 Open SYCFA Benthin DS 2015 SDGP.txt	Open_SYCFA_Benthin_DS_2015_SDGP.txt.824d2e7902da	application/xml	4867
+Open SYCFA Bott DS 2020 Worlds D1.txt	Open_SYCFA_Bott_DS_2020_Worlds_D1.txt	application/xml	4870
 Open SYCFA Brentson DS 2015 TMW.txt	Open_SYCFA_Brentson_DS_2015_TMW.txt.2396fa69f77b	application/xml	6266
 Open SYCFA Chu DS 2024 North.txt	Open_SYCFA_Chu_DS_2024_North.txt	application/xml	4829
 Open SYCFA Claßen DS 2015 EC.txt	Open_SYCFA_Claßen_DS_2015_EC.txt.b06350c3e0fc	application/xml	6401
@@ -18733,11 +18999,16 @@ Open SYCFA Haid DS 2015 MPC.txt	Open_SYCFA_Haid_DS_2015_MPC.txt.d33c92b35095	app
 Open SYCFA Harpster DS 2015 SDGP.txt	Open_SYCFA_Harpster_DS_2015_SDGP.txt.9d6db69637ef	application/xml	6332
 Open SYCFA Howard DS 2015 SDGP.txt	Open_SYCFA_Howard_DS_2015_SDGP.txt.a3fc9d71c899	application/xml	6490
 Open SYCFA Jellison DS 2015 SDGP.txt	Open_SYCFA_Jellison_DS_2015_SDGP.txt.9230218f725d	application/xml	6270
+Open SYCFA Jensen DS 2020 Worlds D1.txt	Open_SYCFA_Jensen_DS_2020_Worlds_D1.txt	application/xml	4906
 Open SYCFA Johns DS 2015 MPC.txt	Open_SYCFA_Johns_DS_2015_MPC.txt.ead0743c5eda	application/xml	6379
 Open SYCFA Konsker DS 2022 MPC.txt	Open_SYCFA_Konsker_DS_2022_MPC.txt	application/xml	5015
 Open SYCFA Kotson DS 2016 EGP.txt	Open_SYCFA_Kotson_DS_2016_EGP.txt.15f3e404ef6c	application/xml	4778
+Open SYCFA Krueger DS 2020 Worlds D1.txt	Open_SYCFA_Krueger_DS_2020_Worlds_D1.txt	application/xml	4886
+Open SYCFA Krueger DS 2020 Worlds D2.txt	Open_SYCFA_Krueger_DS_2020_Worlds_D2.txt	application/xml	4894
 Open SYCFA Lavigne DS 2020 Texas.txt	Open_SYCFA_Lavigne_DS_2020_Texas.txt	application/xml	4833
+Open SYCFA Miyashiro DS 2020 Worlds D2.txt	Open_SYCFA_Miyashiro_DS_2020_Worlds_D2.txt	application/xml	4912
 Open SYCFA P DS 2015 Worlds.txt	Open_SYCFA_P_DS_2015_Worlds.txt.86394bcfd327	application/xml	6276
+Open SYCFA Palmqvist DS 2020 Worlds D1.txt	Open_SYCFA_Palmqvist_DS_2020_Worlds_D1.txt	application/xml	4986
 Open SYCFA Rubin DS 2022 MPC 2.txt	Open_SYCFA_Rubin_DS_2022_MPC_2.txt	application/xml	4795
 Open SYCFA Rubin DS 2022 MPC.txt	Open_SYCFA_Rubin_DS_2022_MPC.txt	application/xml	4795
 Open SYCFA Scott DS 2015 Worlds.txt	Open_SYCFA_Scott_DS_2015_Worlds.txt.6a4cce599959	application/xml	6436
@@ -18748,6 +19019,8 @@ Open SYCFA Westergard DS 2015 SDGP.txt	Open_SYCFA_Westergard_DS_2015_SDGP.txt.07
 Open SYCFA Westergard DS 2015 Worlds.txt	Open_SYCFA_Westergard_DS_2015_Worlds.txt.f6536f6792e6	application/xml	6541
 Open Senate Anis LS 2016 Worlds.txt	Open_Senate_Anis_LS_2016_Worlds.txt	application/xml	6334
 Open Senate Desai LS 2016 Worlds.txt	Open_Senate_Desai_LS_2016_Worlds.txt	application/xml	6184
+Open Senate Erisman DS 2020 Worlds D1.txt	Open_Senate_Erisman_DS_2020_Worlds_D1.txt	application/xml	4933
+Open Senate Hendon DS 2020 Worlds D1.txt	Open_Senate_Hendon_DS_2020_Worlds_D1.txt	application/xml	4823
 Open Senate Occupied Alperstein DS 2016.txt	Open_Senate_Occupied_Alperstein_DS_2016.txt.5e4e6317de17	application/xml	6368
 Open Senate Occupied Anis DS 2016 Worlds.txt	Open_Senate_Occupied_Anis_DS_2016_Worlds.txt.e3718615d49d	application/xml	6185
 Open Senate Occupied Atkin DS 2015 MPC.txt	Open_Senate_Occupied_Atkin_DS_2015_MPC.txt.1477f9cfaeeb	application/xml	6277
@@ -18767,13 +19040,18 @@ Open Senate Occupied Whaley DS 2016 TMW.txt	Open_Senate_Occupied_Whaley_DS_2016_
 Open Senate Westergard LS 2016 EGP.txt	Open_Senate_Westergard_LS_2016_EGP.txt.24f54b663124	application/xml	6146
 Open Set Your Course For Alde Morgan DS 2020 TMW Pods.txt	Open_Set_Your_Course_For_Alde_Morgan_DS_2020_TMW_Pods.txt	application/xml	4947
 Open Shadow Collective Arlandson DS 2022.txt	Open_Shadow_Collective_Arlandson_DS_2022.txt	application/xml	4733
+Open TDIGWATT Aasen DS 2021 Worlds D1.txt	Open_TDIGWATT_Aasen_DS_2021_Worlds_D1.txt	application/xml	4985
+Open TDIGWATT Olson DS 2021 Worlds D1.txt	Open_TDIGWATT_Olson_DS_2021_Worlds_D1.txt	application/xml	4985
 Open TIGIH Baroni LS 2022 MPC.txt	Open_TIGIH_Baroni_LS_2022_MPC.txt	application/xml	5026
+Open TIGIH Engelking LS 2020 Worlds D1.txt	Open_TIGIH_Engelking_LS_2020_Worlds_D1.txt	application/xml	4949
 Open TIGIH Eriksen LS 2020 Texas.txt	Open_TIGIH_Eriksen_LS_2020_Texas.txt	application/xml	4987
 Open TIGIH Halman LS 2020 Texas.txt	Open_TIGIH_Halman_LS_2020_Texas.txt	application/xml	4991
 Open TIGIH Jensen LS 2020 Worlds D1.txt	Open_TIGIH_Jensen_LS_2020_Worlds_D1.txt	application/xml	4962
 Open TIGIH McLean LS 2020 Texas.txt	Open_TIGIH_McLean_LS_2020_Texas.txt	application/xml	4963
-Open TIGIH Smith LS 2020 Texas 2.txt	Open_TIGIH_Smith_LS_2020_Texas_2.txt	application/xml	4892
+Open TIGIH Smith LS 2020 Texas 2.txt	Open_TIGIH_Smith_LS_2020_Texas_2.txt	application/xml	4900
 Open TIGIH Smith LS 2020 Texas.txt	Open_TIGIH_Smith_LS_2020_Texas.txt	application/xml	4881
+Open TIGIH Sobieszczyk LS 2021 Worlds D1.txt	Open_TIGIH_Sobieszczyk_LS_2021_Worlds_D1.txt	application/xml	5065
+Open TIGIH Yaeger LS 2021 Worlds D1.txt	Open_TIGIH_Yaeger_LS_2021_Worlds_D1.txt	application/xml	5036
 Open TRM Aasen LS 2017 EGP.txt	Open_TRM_Aasen_LS_2017_EGP.txt	application/xml	4778
 Open TRM Alperstein LS 2015 Worlds.txt	Open_TRM_Alperstein_LS_2015_Worlds.txt.e326751b318a	application/xml	6400
 Open TRM Alperstein LS 2016 EGP.txt	Open_TRM_Alperstein_LS_2016_EGP.txt.3eab98672dcf	application/xml	6334
@@ -18789,6 +19067,7 @@ Open TRM Freeman LS 2016 Worlds.txt	Open_TRM_Freeman_LS_2016_Worlds.txt	applicat
 Open TRM French LS 2015 SDGP.txt	Open_TRM_French_LS_2015_SDGP.txt.2ede96f23e43	application/xml	6322
 Open TRM Garcia LS 2016 Worlds.txt	Open_TRM_Garcia_LS_2016_Worlds.txt	application/xml	6725
 Open TRM Haid LS 2015 Worlds.txt	Open_TRM_Haid_LS_2015_Worlds.txt.0e1ad6f1b60a	application/xml	6400
+Open TRM Halman LS 2020 Worlds D1.txt	Open_TRM_Halman_LS_2020_Worlds_D1.txt	application/xml	4989
 Open TRM Harpster LS 2016 MPC.txt	Open_TRM_Harpster_LS_2016_MPC.txt.b5bda90833a4	application/xml	6607
 Open TRM Heine LS 2015 SDGP.txt	Open_TRM_Heine_LS_2015_SDGP.txt.85cd923689bf	application/xml	6308
 Open TRM Heine LS 2016 EGP.txt	Open_TRM_Heine_LS_2016_EGP.txt.5ed873d2290b	application/xml	6355
@@ -18800,6 +19079,7 @@ Open TRM Kelly LS 2016 TMW 2.txt	Open_TRM_Kelly_LS_2016_TMW_2.txt	application/xm
 Open TRM Kelly LS 2016 TMW.txt	Open_TRM_Kelly_LS_2016_TMW.txt.9848ed9e58fe	application/xml	6360
 Open TRM Kelly LS 2016 Worlds.txt	Open_TRM_Kelly_LS_2016_Worlds.txt.a7cd7aefcdc7	application/xml	6390
 Open TRM Kippel LS 2020 Worlds D1.txt	Open_TRM_Kippel_LS_2020_Worlds_D1.txt	application/xml	5129
+Open TRM Kippel LS 2020 Worlds D2.txt	Open_TRM_Kippel_LS_2020_Worlds_D2.txt	application/xml	5095
 Open TRM Konsker LS 2015 Worlds.txt	Open_TRM_Konsker_LS_2015_Worlds.txt.fbdb0dd250b5	application/xml	6218
 Open TRM Konsker LS 2016 MPC.txt	Open_TRM_Konsker_LS_2016_MPC.txt.a037fffccc6f	application/xml	6227
 Open TRM Krueger LS 2015 SDGP.txt	Open_TRM_Krueger_LS_2015_SDGP.txt.b16d2b62abaa	application/xml	6322
@@ -18818,8 +19098,18 @@ Open TRM Westergard LS 2016 EGP.txt	Open_TRM_Westergard_LS_2016_EGP.txt.00a9b29c
 Open TRM Westergard LS 2016 Worlds 2.txt	Open_TRM_Westergard_LS_2016_Worlds_2.txt.c2f411c64308	application/xml	6122
 Open TRM Westergard LS 2016 Worlds.txt	Open_TRM_Westergard_LS_2016_Worlds.txt.2bf3e7e87adb	application/xml	6167
 Open TRM Yanaga LS 2015 TMW.txt	Open_TRM_Yanaga_LS_2015_TMW.txt.8c8397be6157	application/xml	6278
+Open TRSSAv McFarland DS 2021 Worlds D1.txt	Open_TRSSAv_McFarland_DS_2021_Worlds_D1.txt	application/xml	4942
+Open TTO Alperstein DS 2021 Worlds D1.txt	Open_TTO_Alperstein_DS_2021_Worlds_D1.txt	application/xml	4934
+Open TTO Alperstein DS 2021 Worlds D2.txt	Open_TTO_Alperstein_DS_2021_Worlds_D2.txt	application/xml	4935
+Open TTO Gogolen DS 2020 Worlds D1.txt	Open_TTO_Gogolen_DS_2020_Worlds_D1.txt	application/xml	4868
+Open TTO Mackin DS 2020 Worlds D1.txt	Open_TTO_Mackin_DS_2020_Worlds_D1.txt	application/xml	4915
+Open TTO Sokol DS 2020 Worlds D2.txt	Open_TTO_Sokol_DS_2020_Worlds_D2.txt	application/xml	4774
+Open TTO d'Amboise DS 2020 Worlds D1.txt	Open_TTO_d'Amboise_DS_2020_Worlds_D1.txt	application/xml	4743
 Open Tatooine (Dark) (Premiere) Phillips.txt	Open_Tatooine_(Dark)_(Premiere)_Phillips.txt	application/xml	4606
 Open Tatooine Desert Landing Sit Baity.txt	Open_Tatooine_Desert_Landing_Sit_Baity.txt	application/xml	5365
+Open The Galaxy May Need A Le Desai LS 2020 TMW R16.txt	Open_The_Galaxy_May_Need_A_Le_Desai_LS_2020_TMW_R16.txt	application/xml	4856
+Open The Galaxy May Need A Le Desai LS 2020 TMW T8.txt	Open_The_Galaxy_May_Need_A_Le_Desai_LS_2020_TMW_T8.txt	application/xml	4871
+Open The Galaxy May Need A Le Harrison-Trainor LS 2020 TMW T8.txt	Open_The_Galaxy_May_Need_A_Le_Harrison-Trainor_LS_2020_TMW_T8.txt	application/xml	4873
 Open The Galaxy May Need A Legend Baroni.txt	Open_The_Galaxy_May_Need_A_Legend_Baroni.txt	application/xml	4788
 Open The Galaxy May Need A Legend Chien.txt	Open_The_Galaxy_May_Need_A_Legend_Chien.txt	application/xml	4887
 Open The Galaxy May Need A Legend Fletch.txt	Open_The_Galaxy_May_Need_A_Legend_Fletch.txt	application/xml	4864
@@ -18844,6 +19134,13 @@ Open They Have No Idea We're Comi Scott.txt	Open_They_Have_No_Idea_We're_Comi_Sc
 Open They Have No Idea We're Comi Squirl.txt	Open_They_Have_No_Idea_We're_Comi_Squirl.txt	application/xml	4765
 Open They Have No Idea We're Comi Winkel.txt	Open_They_Have_No_Idea_We're_Comi_Winkel.txt	application/xml	4709
 Open They Have No Idea We're Comi Wirfs.txt	Open_They_Have_No_Idea_We're_Comi_Wirfs.txt	application/xml	4761
+Open They Have No Idea Were C Harrison-Trainor LS 2020 TMW R16.txt	Open_They_Have_No_Idea_Were_C_Harrison-Trainor_LS_2020_TMW_R16.txt	application/xml	4765
+Open They Have No Idea Were C Kafer LS 2020 TMW T8.txt	Open_They_Have_No_Idea_Were_C_Kafer_LS_2020_TMW_T8.txt	application/xml	4723
+Open They Have No Idea Were C Kessling LS 2020 TMW R16.txt	Open_They_Have_No_Idea_Were_C_Kessling_LS_2020_TMW_R16.txt	application/xml	4724
+Open They Have No Idea Were C Kessling LS 2020 TMW T8.txt	Open_They_Have_No_Idea_Were_C_Kessling_LS_2020_TMW_T8.txt	application/xml	4690
+Open They Have No Idea Were C Kippel LS 2020 TMW T8.txt	Open_They_Have_No_Idea_Were_C_Kippel_LS_2020_TMW_T8.txt	application/xml	4705
+Open They Have No Idea Were C Lutz LS 2020 TMW R16.txt	Open_They_Have_No_Idea_Were_C_Lutz_LS_2020_TMW_R16.txt	application/xml	4688
+Open They Have No Idea Were C Shaw LS 2020 TMW R16.txt	Open_They_Have_No_Idea_Were_C_Shaw_LS_2020_TMW_R16.txt	application/xml	4727
 Open This Deal Is Getting Worse A Erikse.txt	Open_This_Deal_Is_Getting_Worse_A_Erikse.txt	application/xml	4901
 Open This Deal Is Getting Worse A Hutchi.txt	Open_This_Deal_Is_Getting_Worse_A_Hutchi.txt	application/xml	4883
 Open This Deal Is Getting Worse A Johns.txt	Open_This_Deal_Is_Getting_Worse_A_Johns.txt	application/xml	4940
@@ -18917,9 +19214,14 @@ Open Vile Yaeger DS 2016 Worlds.txt	Open_Vile_Yaeger_DS_2016_Worlds.txt.9ae5d13c
 Open Vile Zeilstra DS 2016 TMW.txt	Open_Vile_Zeilstra_DS_2016_TMW.txt.3902c003d81e	application/xml	6255
 Open WHAP Birrer LS 2020 Worlds D1.txt	Open_WHAP_Birrer_LS_2020_Worlds_D1.txt	application/xml	5050
 Open WHAP Fletcher LS 2020 Worlds D1.txt	Open_WHAP_Fletcher_LS_2020_Worlds_D1.txt	application/xml	4960
+Open WHAP Hendon LS 2020 Worlds D1.txt	Open_WHAP_Hendon_LS_2020_Worlds_D1.txt	application/xml	4902
+Open WHAP Hendon LS 2021 Worlds D1.txt	Open_WHAP_Hendon_LS_2021_Worlds_D1.txt	application/xml	4929
+Open WHAP Hendon LS 2021 Worlds D2.txt	Open_WHAP_Hendon_LS_2021_Worlds_D2.txt	application/xml	4914
 Open WHAP Miyashiro LS 2020 Worlds D2.txt	Open_WHAP_Miyashiro_LS_2020_Worlds_D2.txt	application/xml	4948
 Open WYS Anis LS 2015 Worlds.txt	Open_WYS_Anis_LS_2015_Worlds.txt.6ef91425c4ae	application/xml	6455
 Open WYS Arlandson LS 2018 Worlds.txt	Open_WYS_Arlandson_LS_2018_Worlds.txt.cbfb94b8f1bd	application/xml	4965
+Open WYS Arlandson LS 2020 Worlds D1.txt	Open_WYS_Arlandson_LS_2020_Worlds_D1.txt	application/xml	4912
+Open WYS Arlandson LS 2020 Worlds D2.txt	Open_WYS_Arlandson_LS_2020_Worlds_D2.txt	application/xml	5003
 Open WYS Bollentino LS 2015 MPC.txt	Open_WYS_Bollentino_LS_2015_MPC.txt.cd123eb9ab8e	application/xml	6078
 Open WYS Bollentino LS 2016 Worlds.txt	Open_WYS_Bollentino_LS_2016_Worlds.txt	application/xml	6083
 Open WYS Brentson LS 2015 TMW 2.txt	Open_WYS_Brentson_LS_2015_TMW_2.txt.1f8fc375be17	application/xml	6465
@@ -18929,6 +19231,7 @@ Open WYS Brentson LS 2016 EGP.txt	Open_WYS_Brentson_LS_2016_EGP.txt.b7fcf7664b90
 Open WYS Brentson LS 2016 MPC.txt	Open_WYS_Brentson_LS_2016_MPC.txt.2096d2d59c35	application/xml	6459
 Open WYS Brentson LS 2016 Worlds.txt	Open_WYS_Brentson_LS_2016_Worlds.txt	application/xml	6431
 Open WYS Brentson LS 2018 Worlds.txt	Open_WYS_Brentson_LS_2018_Worlds.txt.1277d4ab8962	application/xml	4942
+Open WYS Carlson LS 2020 Worlds D1.txt	Open_WYS_Carlson_LS_2020_Worlds_D1.txt	application/xml	4898
 Open WYS Carulli LS 2016 Worlds.txt	Open_WYS_Carulli_LS_2016_Worlds.txt	application/xml	6481
 Open WYS Coggins LS 2020 Worlds D1.txt	Open_WYS_Coggins_LS_2020_Worlds_D1.txt	application/xml	4912
 Open WYS Cullen LS 2015 Worlds.txt	Open_WYS_Cullen_LS_2015_Worlds.txt.dbfda21d69a2	application/xml	6519
@@ -18944,9 +19247,13 @@ Open WYS Gogolen LS 2015 Worlds.txt	Open_WYS_Gogolen_LS_2015_Worlds.txt.98142b6d
 Open WYS Gogolen LS 2018 Worlds.txt	Open_WYS_Gogolen_LS_2018_Worlds.txt.360f6da90715	application/xml	4942
 Open WYS Heine LS 2015 TMW.txt	Open_WYS_Heine_LS_2015_TMW.txt.e9d1a5bc71db	application/xml	6585
 Open WYS Heine LS 2018 EGP.txt	Open_WYS_Heine_LS_2018_EGP.txt.4bcf006a37fc	application/xml	4971
+Open WYS Herren LS 2020 Worlds D1.txt	Open_WYS_Herren_LS_2020_Worlds_D1.txt	application/xml	4912
 Open WYS Jakubowski LS 2015 EC.txt	Open_WYS_Jakubowski_LS_2015_EC.txt.4b3f13344b76	application/xml	6515
+Open WYS Jellison LS 2020 Worlds D1.txt	Open_WYS_Jellison_LS_2020_Worlds_D1.txt	application/xml	4886
 Open WYS Juul LS 2015 EC.txt	Open_WYS_Juul_LS_2015_EC.txt.49fd071a2a96	application/xml	6153
 Open WYS Juul LS 2016 EC.txt	Open_WYS_Juul_LS_2016_EC.txt	application/xml	4945
+Open WYS Kafer LS 2020 Worlds D1.txt	Open_WYS_Kafer_LS_2020_Worlds_D1.txt	application/xml	4942
+Open WYS Kafer LS 2020 Worlds D2.txt	Open_WYS_Kafer_LS_2020_Worlds_D2.txt	application/xml	4984
 Open WYS Kallin LS 2020 Texas.txt	Open_WYS_Kallin_LS_2020_Texas.txt	application/xml	4835
 Open WYS Kelly LS 2016 EC 2.txt	Open_WYS_Kelly_LS_2016_EC_2.txt	application/xml	5416
 Open WYS Kelly LS 2016 EGP 2.txt	Open_WYS_Kelly_LS_2016_EGP_2.txt.90ceed17bbc2	application/xml	6484
@@ -18954,10 +19261,13 @@ Open WYS Kelly LS 2016 EGP.txt	Open_WYS_Kelly_LS_2016_EGP.txt.7103c7c350f7	appli
 Open WYS Kelly LS 2016 MPC.txt	Open_WYS_Kelly_LS_2016_MPC.txt.4d56cc08a1e6	application/xml	6489
 Open WYS Kessling LS 2016 TMW.txt	Open_WYS_Kessling_LS_2016_TMW.txt.bd558159d9e1	application/xml	6434
 Open WYS Kessling LS 2016 Worlds.txt	Open_WYS_Kessling_LS_2016_Worlds.txt.fad547bd00ab	application/xml	6612
+Open WYS Kessling LS 2020 Worlds D1.txt	Open_WYS_Kessling_LS_2020_Worlds_D1.txt	application/xml	4912
 Open WYS Krueger LS 2015 Worlds.txt	Open_WYS_Krueger_LS_2015_Worlds.txt.cd88299f3d9d	application/xml	6610
 Open WYS Krueger LS 2016 EGP.txt	Open_WYS_Krueger_LS_2016_EGP.txt.60e45821bfa3	application/xml	6453
 Open WYS Krueger LS 2016 MPC.txt	Open_WYS_Krueger_LS_2016_MPC.txt.275b31e6e8e7	application/xml	6484
+Open WYS Lutz LS 2020 Worlds D2.txt	Open_WYS_Lutz_LS_2020_Worlds_D2.txt	application/xml	4944
 Open WYS Mack LS 2015 Worlds.txt	Open_WYS_Mack_LS_2015_Worlds.txt.053458a5338c	application/xml	6354
+Open WYS Mack LS 2021 Worlds D1.txt	Open_WYS_Mack_LS_2021_Worlds_D1.txt	application/xml	5087
 Open WYS Mears LS 2016 TMW.txt	Open_WYS_Mears_LS_2016_TMW.txt.3f2a58cccec4	application/xml	6399
 Open WYS Mischke LS 2017 Worlds.txt	Open_WYS_Mischke_LS_2017_Worlds.txt.b6c0db2d4b5a	application/xml	5057
 Open WYS Mischke LS 2018 Nats.txt	Open_WYS_Mischke_LS_2018_Nats.txt.0c097490ca96	application/xml	4957
@@ -18967,8 +19277,10 @@ Open WYS Nitschke LS 2015 EC.txt	Open_WYS_Nitschke_LS_2015_EC.txt.73b605cfef4a	a
 Open WYS Olson LS 2015 EC.txt	Open_WYS_Olson_LS_2015_EC.txt.9d28f4702883	application/xml	6474
 Open WYS Olson LS 2015 Worlds.txt	Open_WYS_Olson_LS_2015_Worlds.txt.a2409b86d2fc	application/xml	6288
 Open WYS Olson LS 2018 EGP.txt	Open_WYS_Olson_LS_2018_EGP.txt.586677b72303	application/xml	5075
+Open WYS Olson LS 2020 Worlds D2.txt	Open_WYS_Olson_LS_2020_Worlds_D2.txt	application/xml	4843
 Open WYS Partridge LS 2016 Worlds.txt	Open_WYS_Partridge_LS_2016_Worlds.txt.b52811919f5a	application/xml	6333
 Open WYS Paul LS 2015 EC.txt	Open_WYS_Paul_LS_2015_EC.txt.1633f234bca5	application/xml	6382
+Open WYS Pipitone LS 2020 Worlds D1.txt	Open_WYS_Pipitone_LS_2020_Worlds_D1.txt	application/xml	4822
 Open WYS Richards LS 2016 TMW.txt	Open_WYS_Richards_LS_2016_TMW.txt.cc36df3f5de0	application/xml	6480
 Open WYS Scales LS 2018 Worlds.txt	Open_WYS_Scales_LS_2018_Worlds.txt.5506e70faa59	application/xml	5086
 Open WYS Schmaltz LS 2016 MPC.txt	Open_WYS_Schmaltz_LS_2016_MPC.txt.3182df91da57	application/xml	6093
@@ -18978,6 +19290,8 @@ Open WYS Shaw LS 2016 TMW.txt	Open_WYS_Shaw_LS_2016_TMW.txt.550d2f5677a4	applica
 Open WYS Shaw LS 2016 Worlds.txt	Open_WYS_Shaw_LS_2016_Worlds.txt.8f2ee06c6750	application/xml	6503
 Open WYS Speight LS 2018 Nats.txt	Open_WYS_Speight_LS_2018_Nats.txt.6604db556b56	application/xml	4868
 Open WYS Spijksma LS 2020 Worlds D1.txt	Open_WYS_Spijksma_LS_2020_Worlds_D1.txt	application/xml	4906
+Open WYS TKelly LS 2020 Worlds D1.txt	Open_WYS_TKelly_LS_2020_Worlds_D1.txt	application/xml	4895
+Open WYS TKelly LS 2020 Worlds D2.txt	Open_WYS_TKelly_LS_2020_Worlds_D2.txt	application/xml	4895
 Open WYS Tartaglione LS 2016 Worlds.txt	Open_WYS_Tartaglione_LS_2016_Worlds.txt.020ce62aae7f	application/xml	6343
 Open WYS Terwilliger LS 2016 MPC.txt	Open_WYS_Terwilliger_LS_2016_MPC.txt.a79ffedea7b0	application/xml	6773
 Open WYS Turner LS 2020 Worlds D1.txt	Open_WYS_Turner_LS_2020_Worlds_D1.txt	application/xml	4819
@@ -18990,6 +19304,7 @@ Open WYS Westergard LS 2016 MPC.txt	Open_WYS_Westergard_LS_2016_MPC.txt.96516a49
 Open WYS Westergard LS 2017 EGP.txt	Open_WYS_Westergard_LS_2017_EGP.txt	application/xml	4916
 Open WYS Westergard LS 2018 EGP.txt	Open_WYS_Westergard_LS_2018_EGP.txt.5b4a11e2579f	application/xml	5105
 Open WYS Westergard LS 2018 Nats.txt	Open_WYS_Westergard_LS_2018_Nats.txt.7fde0d7d3ade	application/xml	4859
+Open WYS Westergard LS 2021 Worlds D1.txt	Open_WYS_Westergard_LS_2021_Worlds_D1.txt	application/xml	4949
 Open WYS Wexstten LS 2015 TMW.txt	Open_WYS_Wexstten_LS_2015_TMW.txt.77469454a545	application/xml	6294
 Open WYS Whaley LS 2016 TMW.txt	Open_WYS_Whaley_LS_2016_TMW.txt.a4d52bf4d80d	application/xml	5869
 Open WYS Wirfs LS 2015 SDGP.txt	Open_WYS_Wirfs_LS_2015_SDGP.txt.1238f64f225e	application/xml	6082
@@ -18999,6 +19314,10 @@ Open WYS Wirfs LS 2020 Worlds D2.txt	Open_WYS_Wirfs_LS_2020_Worlds_D2.txt	applic
 Open WYS Wisniewski LS 2015 EC.txt	Open_WYS_Wisniewski_LS_2015_EC.txt.b83cb20c5df3	application/xml	6128
 Open WYS Zeilstra LS 2016 TMW.txt	Open_WYS_Zeilstra_LS_2016_TMW.txt	application/xml	6440
 Open WYS Zhang LS 2015 Worlds.txt	Open_WYS_Zhang_LS_2015_Worlds.txt.79e109def062	application/xml	6147
+Open Watto Chien DS 2020 Worlds D1.txt	Open_Watto_Chien_DS_2020_Worlds_D1.txt	application/xml	4871
+Open Watto Olson DS 2020 Worlds D2.txt	Open_Watto_Olson_DS_2020_Worlds_D2.txt	application/xml	4859
+Open Watto Skwara DS 2020 Worlds D2.txt	Open_Watto_Skwara_DS_2020_Worlds_D2.txt	application/xml	4795
+Open Watto Squirlock DS 2020 Worlds D1.txt	Open_Watto_Squirlock_DS_2020_Worlds_D1.txt	application/xml	4880
 Open We Have A Plan Aldred LS 2015.txt	Open_We_Have_A_Plan_Aldred_LS_2015.txt.70c42092409d	application/xml	5783
 Open We Have A Plan Baity LS 2020 Texas.txt	Open_We_Have_A_Plan_Baity_LS_2020_Texas.txt	application/xml	4836
 Open We Have A Plan Bansal LS 2015 MPC.txt	Open_We_Have_A_Plan_Bansal_LS_2015_MPC.txt.b687abd28a74	application/xml	6366
@@ -19027,13 +19346,22 @@ Open We Have A Plan Skilton LS 2015 TMW.txt	Open_We_Have_A_Plan_Skilton_LS_2015_
 Open We Have A Plan Skilton LS 2016.txt	Open_We_Have_A_Plan_Skilton_LS_2016.txt.7796ed1a7920	application/xml	6433
 Open We Have A Plan Sokol LS 2016 Worlds.txt	Open_We_Have_A_Plan_Sokol_LS_2016_Worlds.txt.1640a0a5ee8b	application/xml	6453
 Open We Have A Plan Tegeler LS 2015 EC.txt	Open_We_Have_A_Plan_Tegeler_LS_2015_EC.txt.e1d785b7d66d	application/xml	6393
-Open We Have A Plan Terwilliger LS 2022.txt	Open_We_Have_A_Plan_Terwilliger_LS_2022.txt	application/xml	4759
+Open We Have A Plan Terwilliger LS 2022.txt	Open_We_Have_A_Plan_Terwilliger_LS_2022.txt	application/xml	5036
 Open We'll Handle This Gravener LS 2016 MPC.txt	Open_We'll_Handle_This_Gravener_LS_2016_MPC.txt	application/xml	6354
+Open Y4O Alperstein LS 2021 Worlds D1.txt	Open_Y4O_Alperstein_LS_2021_Worlds_D1.txt	application/xml	5005
+Open Y4O Alperstein LS 2021 Worlds D2.txt	Open_Y4O_Alperstein_LS_2021_Worlds_D2.txt	application/xml	5005
+Open Y4O Fred LS 2021 Worlds D1.txt	Open_Y4O_Fred_LS_2021_Worlds_D1.txt	application/xml	5052
+Open Y4O Haid LS 2021 Worlds D1.txt	Open_Y4O_Haid_LS_2021_Worlds_D1.txt	application/xml	4851
+Open Y4O Scott LS 2021 Worlds D1.txt	Open_Y4O_Scott_LS_2021_Worlds_D1.txt	application/xml	5052
+Open Y4O Sersen LS 2021 Worlds D1.txt	Open_Y4O_Sersen_LS_2021_Worlds_D1.txt	application/xml	5004
+Open YComm Arlandson LS 2021 Worlds D1.txt	Open_YComm_Arlandson_LS_2021_Worlds_D1.txt	application/xml	4900
+Open YComm Miyashiro LS 2021 Worlds D1.txt	Open_YComm_Miyashiro_LS_2021_Worlds_D1.txt	application/xml	4913
 Open Yavin 4 Base Operations Cullen LS.txt	Open_Yavin_4_Base_Operations_Cullen_LS.txt	application/xml	4912
 Open Yavin 4 Base Operations Huo LS 2020.txt	Open_Yavin_4_Base_Operations_Huo_LS_2020.txt	application/xml	4889
 Open Yavin 4 Base Operations Kelly LS.txt	Open_Yavin_4_Base_Operations_Kelly_LS.txt	application/xml	4920
 Open Yavin 4 Base Operations Sarachan LS.txt	Open_Yavin_4_Base_Operations_Sarachan_LS.txt	application/xml	4918
 Open Yavin 4 Base Operations Sersen LS.txt	Open_Yavin_4_Base_Operations_Sersen_LS.txt	application/xml	4890
+Open Yavin 4 Massassi Throne Lutz LS 2020 TMW T8.txt	Open_Yavin_4_Massassi_Throne_Lutz_LS_2020_TMW_T8.txt	application/xml	4992
 Open Yavin 4 Massassi Throne Mack LS 2016 MPC D1.txt	Open_Yavin_4_Massassi_Throne_Mack_LS_2016_MPC_D1.txt	application/xml	6539
 Open Yavin 4 Massassi Throne Mischke LS 2019 Outrider R1.txt	Open_Yavin_4_Massassi_Throne_Mischke_LS_2019_Outrider_R1.txt	application/xml	4872
 Open Yavin 4 Massassi Throne Roo Anis L.txt	Open_Yavin_4_Massassi_Throne_Roo_Anis_L.txt	application/xml	4808
@@ -19051,6 +19379,18 @@ Open Yavin 4 Massassi Throne Roo Scott.txt	Open_Yavin_4_Massassi_Throne_Roo_Scot
 Open Yavin 4 Massassi Throne Roo Sperli.txt	Open_Yavin_4_Massassi_Throne_Roo_Sperli.txt	application/xml	4831
 Open Yavin 4 Massassi Throne Roo Tartag.txt	Open_Yavin_4_Massassi_Throne_Roo_Tartag.txt	application/xml	4937
 Open Yavin 4 Massassi Throne Roo Winkel.txt	Open_Yavin_4_Massassi_Throne_Roo_Winkel.txt	application/xml	4849
+Open Yavin 4 Massassi Throne Shaw LS 2020 TMW T8.txt	Open_Yavin_4_Massassi_Throne_Shaw_LS_2020_TMW_T8.txt	application/xml	5081
+Open YodaComm Gogolen LS 2021 Worlds D1.txt	Open_YodaComm_Gogolen_LS_2021_Worlds_D1.txt	application/xml	4857
+Open YodaComm Harpster LS 2021 Worlds D1.txt	Open_YodaComm_Harpster_LS_2021_Worlds_D1.txt	application/xml	4917
+Open YodaComm Hawbaker LS 2021 Worlds D1.txt	Open_YodaComm_Hawbaker_LS_2021_Worlds_D1.txt	application/xml	4863
+Open YodaComm Johns LS 2021 Worlds D1.txt	Open_YodaComm_Johns_LS_2021_Worlds_D1.txt	application/xml	4764
+Open YodaComm Konsker LS 2021 Worlds D1.txt	Open_YodaComm_Konsker_LS_2021_Worlds_D1.txt	application/xml	4986
+Open YodaComm Lingrell LS 2021 Worlds D1.txt	Open_YodaComm_Lingrell_LS_2021_Worlds_D1.txt	application/xml	5004
+Open YodaComm Shaw LS 2021 Worlds D1.txt	Open_YodaComm_Shaw_LS_2021_Worlds_D1.txt	application/xml	4900
+Open YodaComm Shaw LS 2021 Worlds D2.txt	Open_YodaComm_Shaw_LS_2021_Worlds_D2.txt	application/xml	4897
+Open YodaComm Smith LS 2021 Worlds D1.txt	Open_YodaComm_Smith_LS_2021_Worlds_D1.txt	application/xml	5009
+Open YodaComm Turner LS 2021 Worlds D1.txt	Open_YodaComm_Turner_LS_2021_Worlds_D1.txt	application/xml	4910
+Open YodaComm Wirfs LS 2021 Worlds D1.txt	Open_YodaComm_Wirfs_LS_2021_Worlds_D1.txt	application/xml	4910
 Open You Can Either Profit By Thi Johnso.txt	Open_You_Can_Either_Profit_By_Thi_Johnso.txt	application/xml	4840
 Open You Can Either Profit By This B 3.txt	Open_You_Can_Either_Profit_By_This_B_3.txt	application/xml	6310
 Open You Can Either Profit By This Baron.txt	Open_You_Can_Either_Profit_By_This_Baron.txt.2a33ffd9c70b	application/xml	6304
@@ -21611,11 +21951,11 @@ PDS2 Death Star Docking Bay 327 yodaind.txt	PDS2_Death_Star_Docking_Bay_327_yoda
 PDS2 Death Star War Room Defel-nator DS.txt	PDS2_Death_Star_War_Room_Defel-nator_DS.txt	application/xml	4174
 PDS2 DeathStar Allen DS 2000 7483.txt	PDS2_DeathStar_Allen_DS_2000_7483.txt	application/xml	4695
 PDS2 DeathStar Allen DS 2000 DeckTech.txt	PDS2_DeathStar_Allen_DS_2000_DeckTech.txt	application/xml	4712
-PDS2 DeathStar Bautista DS 1999 DeckTech.txt	PDS2_DeathStar_Bautista_DS_1999_DeckTech.txt	application/xml	4553
+PDS2 DeathStar Bautista DS 1999 DeckTech.txt	PDS2_DeathStar_Bautista_DS_1999_DeckTech.txt	application/xml	4882
 PDS2 DeathStar Clemens DS 1999 DeckTech.txt	PDS2_DeathStar_Clemens_DS_1999_DeckTech.txt	application/xml	4520
 PDS2 DeathStar Dong DS 2000 DeckTech.txt	PDS2_DeathStar_Dong_DS_2000_DeckTech.txt	application/xml	4787
-PDS2 DeathStar Josem DS 1999 DeckTech.txt	PDS2_DeathStar_Josem_DS_1999_DeckTech.txt	application/xml	4518
-PDS2 DeathStar Kessling DS 1999 DeckTech.txt	PDS2_DeathStar_Kessling_DS_1999_DeckTech.txt	application/xml	4683
+PDS2 DeathStar Josem DS 1999 DeckTech.txt	PDS2_DeathStar_Josem_DS_1999_DeckTech.txt	application/xml	4708
+PDS2 DeathStar Kessling DS 1999 DeckTech.txt	PDS2_DeathStar_Kessling_DS_1999_DeckTech.txt	application/xml	4989
 PDS2 DeathStar Noda DS 2000 DeckTech.txt	PDS2_DeathStar_Noda_DS_2000_DeckTech.txt	application/xml	4898
 PDS2 DeathStar Parise DS 2000 11413.txt	PDS2_DeathStar_Parise_DS_2000_11413.txt	application/xml	4871
 PDS2 DeathStar Parise DS 2000 11439.txt	PDS2_DeathStar_Parise_DS_2000_11439.txt	application/xml	4746
@@ -21881,12 +22221,12 @@ PDS2 HOWR Berta LS 2000 DeckTech.txt	PDS2_HOWR_Berta_LS_2000_DeckTech.txt	applic
 PDS2 HOWR Fanchi LS 2000 DeckTech.txt	PDS2_HOWR_Fanchi_LS_2000_DeckTech.txt	application/xml	4763
 PDS2 Hoth Defensive Perimeter (3rd Mark.txt	PDS2_Hoth_Defensive_Perimeter_(3rd_Mark.txt	application/xml	4854
 PDS2 IATED Hanson LS 2000 DeckTech.txt	PDS2_IATED_Hanson_LS_2000_DeckTech.txt	application/xml	4683
-PDS2 IBBR Bautista DS 1999 DeckTech.txt	PDS2_IBBR_Bautista_DS_1999_DeckTech.txt	application/xml	4587
+PDS2 IBBR Bautista DS 1999 DeckTech.txt	PDS2_IBBR_Bautista_DS_1999_DeckTech.txt	application/xml	5034
 PDS2 IBTHOOGC Hays LS 2000 DeckTech.txt	PDS2_IBTHOOGC_Hays_LS_2000_DeckTech.txt	application/xml	4855
 PDS2 IOcc Akesson DS 2000 DeckTech.txt	PDS2_IOcc_Akesson_DS_2000_DeckTech.txt	application/xml	4814
 PDS2 IOcc Andersen DS 2000 DeckTech.txt	PDS2_IOcc_Andersen_DS_2000_DeckTech.txt	application/xml	4930
 PDS2 IOcc Diniega DS 2000 DeckTech.txt	PDS2_IOcc_Diniega_DS_2000_DeckTech.txt	application/xml	4750
-PDS2 IOcc Fojtik DS 1999 DeckTech.txt	PDS2_IOcc_Fojtik_DS_1999_DeckTech.txt	application/xml	4495
+PDS2 IOcc Fojtik DS 1999 DeckTech.txt	PDS2_IOcc_Fojtik_DS_1999_DeckTech.txt	application/xml	4927
 PDS2 IOcc Foss DS 2000 DeckTech.txt	PDS2_IOcc_Foss_DS_2000_DeckTech.txt	application/xml	4850
 PDS2 IOcc Lewis DS 2000 DeckTech.txt	PDS2_IOcc_Lewis_DS_2000_DeckTech.txt	application/xml	4787
 PDS2 IOcc Visage DS 2002 GPN.txt	PDS2_IOcc_Visage_DS_2002_GPN.txt	application/xml	8747
@@ -22461,16 +22801,16 @@ PDag Vaderless Probe Droid Deck Olson DS.txt	PDag_Vaderless_Probe_Droid_Deck_Ols
 PDag Whos the Bossk Herndon DS.txt	PDag_Whos_the_Bossk_Herndon_DS.txt	application/xml	4400
 PDag Winning Palace Deck Wible LS 1997.txt	PDag_Winning_Palace_Deck_Wible_LS_1997.txt	application/xml	4694
 PEndor ADCB Davidson LS 2000 DeckTech.txt	PEndor_ADCB_Davidson_LS_2000_DeckTech.txt	application/xml	4816
-PEndor Almost Clint's Local Uprising B.txt	PEndor_Almost_Clint's_Local_Uprising_B.txt	application/xml	3411
+PEndor Almost Clint's Local Uprising B.txt	PEndor_Almost_Clint's_Local_Uprising_B.txt	application/xml	4877
 PEndor BSBB Prong LS 1999 DeckTech.txt	PEndor_BSBB_Prong_LS_1999_DeckTech.txt	application/xml	4497
 PEndor BSV11 Wust LS 2000 DeckTech.txt	PEndor_BSV11_Wust_LS_2000_DeckTech.txt	application/xml	4743
 PEndor Bespin Blake LS 2000 DeckTech.txt	PEndor_Bespin_Blake_LS_2000_DeckTech.txt	application/xml	4646
-PEndor Bespin Fitzgerald LS 1999.txt	PEndor_Bespin_Fitzgerald_LS_1999.txt	application/xml	4417
+PEndor Bespin Fitzgerald LS 1999.txt	PEndor_Bespin_Fitzgerald_LS_1999.txt	application/xml	4647
 PEndor Bespin McClure LS 2000 DeckTech.txt	PEndor_Bespin_McClure_LS_2000_DeckTech.txt	application/xml	4740
 PEndor CCC Gemme LS 2000 DeckTech.txt	PEndor_CCC_Gemme_LS_2000_DeckTech.txt	application/xml	4779
 PEndor CCDPD Morse DS 1999 DeckTech.txt	PEndor_CCDPD_Morse_DS_1999_DeckTech.txt	application/xml	4545
 PEndor CCGQ Bernia LS 2000 DeckTech.txt	PEndor_CCGQ_Bernia_LS_2000_DeckTech.txt	application/xml	4779
-PEndor CCI Girard LS 1999 DeckTech.txt	PEndor_CCI_Girard_LS_1999_DeckTech.txt	application/xml	4641
+PEndor CCI Girard LS 1999 DeckTech.txt	PEndor_CCI_Girard_LS_1999_DeckTech.txt	application/xml	4869
 PEndor CCNC Michels LS 2000 DeckTech.txt	PEndor_CCNC_Michels_LS_2000_DeckTech.txt	application/xml	4569
 PEndor CCT Atkin DS 2000 DeckTech.txt	PEndor_CCT_Atkin_DS_2000_DeckTech.txt	application/xml	4779
 PEndor CCT Atkin DS 2000 Red32.txt	PEndor_CCT_Atkin_DS_2000_Red32.txt	application/xml	4674
@@ -22478,19 +22818,19 @@ PEndor CCT Desai DS 2000 6273.txt	PEndor_CCT_Desai_DS_2000_6273.txt	application/
 PEndor CCT Desai DS 2000 DeckTech.txt	PEndor_CCT_Desai_DS_2000_DeckTech.txt	application/xml	4710
 PEndor CCT F. DS 2000 DeckTech.txt	PEndor_CCT_F._DS_2000_DeckTech.txt	application/xml	4889
 PEndor CCT Feldman DS DecipherCon 1999 Team.txt	PEndor_CCT_Feldman_DS_DecipherCon_1999_Team.txt	application/xml	4705
-PEndor CCT Fitzgerald DS 1999 DeckTech.txt	PEndor_CCT_Fitzgerald_DS_1999_DeckTech.txt	application/xml	4605
-PEndor CCT Girard DS 1999 839.txt	PEndor_CCT_Girard_DS_1999_839.txt	application/xml	4713
-PEndor CCT Girard DS 1999 DeckTech.txt	PEndor_CCT_Girard_DS_1999_DeckTech.txt	application/xml	4571
+PEndor CCT Fitzgerald DS 1999 DeckTech.txt	PEndor_CCT_Fitzgerald_DS_1999_DeckTech.txt	application/xml	4711
+PEndor CCT Girard DS 1999 839.txt	PEndor_CCT_Girard_DS_1999_839.txt	application/xml	4820
+PEndor CCT Girard DS 1999 DeckTech.txt	PEndor_CCT_Girard_DS_1999_DeckTech.txt	application/xml	4995
 PEndor CCT Girard DS 2000 DeckTech.txt	PEndor_CCT_Girard_DS_2000_DeckTech.txt	application/xml	4837
 PEndor CCT Hunter DS 2000 DeckTech.txt	PEndor_CCT_Hunter_DS_2000_DeckTech.txt	application/xml	5311
 PEndor CCT Jones DS 2000 DeckTech.txt	PEndor_CCT_Jones_DS_2000_DeckTech.txt	application/xml	5030
 PEndor CCT Josem DS 2000 3407.txt	PEndor_CCT_Josem_DS_2000_3407.txt	application/xml	4932
 PEndor CCT Josem DS 2000 DeckTech.txt	PEndor_CCT_Josem_DS_2000_DeckTech.txt	application/xml	4909
-PEndor CCT Kessling DS 1999 DeckTech.txt	PEndor_CCT_Kessling_DS_1999_DeckTech.txt	application/xml	4664
+PEndor CCT Kessling DS 1999 DeckTech.txt	PEndor_CCT_Kessling_DS_1999_DeckTech.txt	application/xml	5001
 PEndor CCT Meer DS 1999 DeckTech.txt	PEndor_CCT_Meer_DS_1999_DeckTech.txt	application/xml	4593
 PEndor CCT Meer DS 2000 DeckTech.txt	PEndor_CCT_Meer_DS_2000_DeckTech.txt	application/xml	4622
 PEndor CCT Nelson DS 2000 DeckTech.txt	PEndor_CCT_Nelson_DS_2000_DeckTech.txt	application/xml	5118
-PEndor CCT Patton DS 1999 DeckTech.txt	PEndor_CCT_Patton_DS_1999_DeckTech.txt	application/xml	4690
+PEndor CCT Patton DS 1999 DeckTech.txt	PEndor_CCT_Patton_DS_1999_DeckTech.txt	application/xml	4693
 PEndor CCT SockMan DS 2000 DeckTech.txt	PEndor_CCT_SockMan_DS_2000_DeckTech.txt	application/xml	5266
 PEndor CCT Sonnenburg DS 2000 DeckTech.txt	PEndor_CCT_Sonnenburg_DS_2000_DeckTech.txt	application/xml	4837
 PEndor CDSE Jern DS 1999 DeckTech.txt	PEndor_CDSE_Jern_DS_1999_DeckTech.txt	application/xml	4532
@@ -22529,7 +22869,7 @@ PEndor Deal Ceder DS 2000 DeckTech.txt	PEndor_Deal_Ceder_DS_2000_DeckTech.txt	ap
 PEndor Deal Chong DS 2000 DeckTech.txt	PEndor_Deal_Chong_DS_2000_DeckTech.txt	application/xml	4932
 PEndor Deal Clemens DS 2000 DeckTech.txt	PEndor_Deal_Clemens_DS_2000_DeckTech.txt	application/xml	4735
 PEndor Deal Costanzo DS 2000 DeckTech.txt	PEndor_Deal_Costanzo_DS_2000_DeckTech.txt	application/xml	4889
-PEndor Deal Cowart DS 1999 DeckTech.txt	PEndor_Deal_Cowart_DS_1999_DeckTech.txt	application/xml	4696
+PEndor Deal Cowart DS 1999 DeckTech.txt	PEndor_Deal_Cowart_DS_1999_DeckTech.txt	application/xml	4799
 PEndor Deal Eier DS 2000 DeckTech.txt	PEndor_Deal_Eier_DS_2000_DeckTech.txt	application/xml	4959
 PEndor Deal Falke DS 2000 DeckTech.txt	PEndor_Deal_Falke_DS_2000_DeckTech.txt	application/xml	4923
 PEndor Deal Gaudreault DS 2000 DeckTech.txt	PEndor_Deal_Gaudreault_DS_2000_DeckTech.txt	application/xml	4699
@@ -22538,7 +22878,7 @@ PEndor Deal Hansson DS 2000 DeckTech.txt	PEndor_Deal_Hansson_DS_2000_DeckTech.tx
 PEndor Deal Heisler DS 1999 DeckTech.txt	PEndor_Deal_Heisler_DS_1999_DeckTech.txt	application/xml	4715
 PEndor Deal Jacques DS 2000 DeckTech.txt	PEndor_Deal_Jacques_DS_2000_DeckTech.txt	application/xml	5057
 PEndor Deal Kast17 DS 2000 DeckTech.txt	PEndor_Deal_Kast17_DS_2000_DeckTech.txt	application/xml	4705
-PEndor Deal Kessling DS 1999 DeckTech.txt	PEndor_Deal_Kessling_DS_1999_DeckTech.txt	application/xml	4807
+PEndor Deal Kessling DS 1999 DeckTech.txt	PEndor_Deal_Kessling_DS_1999_DeckTech.txt	application/xml	5120
 PEndor Deal Losee DS 2000 DeckTech.txt	PEndor_Deal_Losee_DS_2000_DeckTech.txt	application/xml	4891
 PEndor Deal Marshall DS 2000 DeckTech.txt	PEndor_Deal_Marshall_DS_2000_DeckTech.txt	application/xml	4904
 PEndor Deal Mathison DS 2000 DeckTech.txt	PEndor_Deal_Mathison_DS_2000_DeckTech.txt	application/xml	4712
@@ -22558,11 +22898,11 @@ PEndor Deal Tessier DS 2000 DeckTech.txt	PEndor_Deal_Tessier_DS_2000_DeckTech.tx
 PEndor Deal Winkelhaus DS 1999 DeckTech.txt	PEndor_Deal_Winkelhaus_DS_1999_DeckTech.txt	application/xml	4673
 PEndor DeathStar Beavers DS 2000.txt	PEndor_DeathStar_Beavers_DS_2000.txt	application/xml	4739
 PEndor DeathStar Blackford DS 1999.txt	PEndor_DeathStar_Blackford_DS_1999.txt	application/xml	4672
-PEndor DeathStar Brown DS 1999 DeckTech.txt	PEndor_DeathStar_Brown_DS_1999_DeckTech.txt	application/xml	4595
+PEndor DeathStar Brown DS 1999 DeckTech.txt	PEndor_DeathStar_Brown_DS_1999_DeckTech.txt	application/xml	4694
 PEndor DeathStar Dong DS 2000 DeckTech.txt	PEndor_DeathStar_Dong_DS_2000_DeckTech.txt	application/xml	4884
-PEndor DeathStar Fitzgerald DS 1999 310.txt	PEndor_DeathStar_Fitzgerald_DS_1999_310.txt	application/xml	4740
-PEndor DeathStar Fitzgerald DS 1999 408.txt	PEndor_DeathStar_Fitzgerald_DS_1999_408.txt	application/xml	4630
-PEndor DeathStar Fitzgerald DS 1999.txt	PEndor_DeathStar_Fitzgerald_DS_1999.txt	application/xml	4668
+PEndor DeathStar Fitzgerald DS 1999 310.txt	PEndor_DeathStar_Fitzgerald_DS_1999_310.txt	application/xml	5072
+PEndor DeathStar Fitzgerald DS 1999 408.txt	PEndor_DeathStar_Fitzgerald_DS_1999_408.txt	application/xml	4962
+PEndor DeathStar Fitzgerald DS 1999.txt	PEndor_DeathStar_Fitzgerald_DS_1999.txt	application/xml	5094
 PEndor DeathStar Giberti DS 2000.txt	PEndor_DeathStar_Giberti_DS_2000.txt	application/xml	4712
 PEndor DeathStar Gravo DS 2000 3055.txt	PEndor_DeathStar_Gravo_DS_2000_3055.txt	application/xml	5153
 PEndor DeathStar Gravo DS 2000 DeckTech.txt	PEndor_DeathStar_Gravo_DS_2000_DeckTech.txt	application/xml	5161
@@ -22576,23 +22916,23 @@ PEndor DeathStar Josem DS 2000 DeckTech.txt	PEndor_DeathStar_Josem_DS_2000_DeckT
 PEndor DeathStar Lapointe DS 2000.txt	PEndor_DeathStar_Lapointe_DS_2000.txt	application/xml	4875
 PEndor DeathStar Ledwith DS 1999.txt	PEndor_DeathStar_Ledwith_DS_1999.txt	application/xml	4667
 PEndor DeathStar Ledwith DS 2000.txt	PEndor_DeathStar_Ledwith_DS_2000.txt	application/xml	5041
-PEndor DeathStar Maholick DS 1999.txt	PEndor_DeathStar_Maholick_DS_1999.txt	application/xml	4545
+PEndor DeathStar Maholick DS 1999.txt	PEndor_DeathStar_Maholick_DS_1999.txt	application/xml	4878
 PEndor DeathStar Prosak DS 1999 DeckTech.txt	PEndor_DeathStar_Prosak_DS_1999_DeckTech.txt	application/xml	4476
 PEndor DeathStar Prosak DS 2000 DeckTech.txt	PEndor_DeathStar_Prosak_DS_2000_DeckTech.txt	application/xml	4756
 PEndor DeathStar Robertson DS 1999.txt	PEndor_DeathStar_Robertson_DS_1999.txt	application/xml	4542
-PEndor DeathStar Vaillancourt DS 1999.txt	PEndor_DeathStar_Vaillancourt_DS_1999.txt	application/xml	4577
+PEndor DeathStar Vaillancourt DS 1999.txt	PEndor_DeathStar_Vaillancourt_DS_1999.txt	application/xml	5002
 PEndor DeathStar Vandewalker DS 2000.txt	PEndor_DeathStar_Vandewalker_DS_2000.txt	application/xml	5006
 PEndor DeathStar Vogel DS 2000 DeckTech.txt	PEndor_DeathStar_Vogel_DS_2000_DeckTech.txt	application/xml	5245
 PEndor DeathStar Winkelhaus DS 2000.txt	PEndor_DeathStar_Winkelhaus_DS_2000.txt	application/xml	5264
 PEndor EB Akers LS 2000 DeckTech.txt	PEndor_EB_Akers_LS_2000_DeckTech.txt	application/xml	4886
 PEndor EBBDT McClure LS 2000 DeckTech.txt	PEndor_EBBDT_McClure_LS_2000_DeckTech.txt	application/xml	4581
 PEndor EBD Nelson LS 2000 DeckTech.txt	PEndor_EBD_Nelson_LS_2000_DeckTech.txt	application/xml	4659
-PEndor ECC Girard LS 1999 DeckTech.txt	PEndor_ECC_Girard_LS_1999_DeckTech.txt	application/xml	4645
+PEndor ECC Girard LS 1999 DeckTech.txt	PEndor_ECC_Girard_LS_1999_DeckTech.txt	application/xml	4656
 PEndor ECC Liu LS 2000 DeckTech.txt	PEndor_ECC_Liu_LS_2000_DeckTech.txt	application/xml	4927
 PEndor EDF Sakowski DS 2000 DeckTech.txt	PEndor_EDF_Sakowski_DS_2000_DeckTech.txt	application/xml	4749
 PEndor EDF Stefanko LS 2000 DeckTech.txt	PEndor_EDF_Stefanko_LS_2000_DeckTech.txt	application/xml	4973
 PEndor EFC Catalino DS 2000 DeckTech.txt	PEndor_EFC_Catalino_DS_2000_DeckTech.txt	application/xml	5012
-PEndor EFC Regina DS 1999 DeckTech.txt	PEndor_EFC_Regina_DS_1999_DeckTech.txt	application/xml	4598
+PEndor EFC Regina DS 1999 DeckTech.txt	PEndor_EFC_Regina_DS_1999_DeckTech.txt	application/xml	4946
 PEndor EFC Sakowski DS 2000 DeckTech.txt	PEndor_EFC_Sakowski_DS_2000_DeckTech.txt	application/xml	4628
 PEndor EOps Aubry DS 2000 DeckTech.txt	PEndor_EOps_Aubry_DS_2000_DeckTech.txt	application/xml	4831
 PEndor EOps Austin DS 2000 DeckTech.txt	PEndor_EOps_Austin_DS_2000_DeckTech.txt	application/xml	4938
@@ -22605,7 +22945,7 @@ PEndor EOps Cadenhead DS 2000 DeckTech.txt	PEndor_EOps_Cadenhead_DS_2000_DeckTec
 PEndor EOps Dong DS 2000 DeckTech.txt	PEndor_EOps_Dong_DS_2000_DeckTech.txt	application/xml	4740
 PEndor EOps Eier DS 2000 3383.txt	PEndor_EOps_Eier_DS_2000_3383.txt	application/xml	4884
 PEndor EOps Eier DS 2000 DeckTech.txt	PEndor_EOps_Eier_DS_2000_DeckTech.txt	application/xml	4873
-PEndor EOps Fitzgerald DS 1999 DeckTech.txt	PEndor_EOps_Fitzgerald_DS_1999_DeckTech.txt	application/xml	4602
+PEndor EOps Fitzgerald DS 1999 DeckTech.txt	PEndor_EOps_Fitzgerald_DS_1999_DeckTech.txt	application/xml	5127
 PEndor EOps Hanudel DS 2000 DeckTech.txt	PEndor_EOps_Hanudel_DS_2000_DeckTech.txt	application/xml	4955
 PEndor EOps Huerta DS 2000 DeckTech.txt	PEndor_EOps_Huerta_DS_2000_DeckTech.txt	application/xml	4876
 PEndor EOps Hunter DS 2000 DeckTech.txt	PEndor_EOps_Hunter_DS_2000_DeckTech.txt	application/xml	4903
@@ -22621,15 +22961,15 @@ PEndor EOps Lamantia DS 2000 DeckTech.txt	PEndor_EOps_Lamantia_DS_2000_DeckTech.
 PEndor EOps Praskac DS 2000 DeckTech.txt	PEndor_EOps_Praskac_DS_2000_DeckTech.txt	application/xml	4971
 PEndor EOps Prosak DS 1999 731.txt	PEndor_EOps_Prosak_DS_1999_731.txt	application/xml	4491
 PEndor EOps Prosak DS 1999 DeckTech.txt	PEndor_EOps_Prosak_DS_1999_DeckTech.txt	application/xml	4553
-PEndor EOps Razi DS 1999 DeckTech.txt	PEndor_EOps_Razi_DS_1999_DeckTech.txt	application/xml	4422
+PEndor EOps Razi DS 1999 DeckTech.txt	PEndor_EOps_Razi_DS_1999_DeckTech.txt	application/xml	4661
 PEndor EOps Rebman DS 2000 DeckTech.txt	PEndor_EOps_Rebman_DS_2000_DeckTech.txt	application/xml	4781
-PEndor EOps Rossou DS 1999 DeckTech.txt	PEndor_EOps_Rossou_DS_1999_DeckTech.txt	application/xml	4670
+PEndor EOps Rossou DS 1999 DeckTech.txt	PEndor_EOps_Rossou_DS_1999_DeckTech.txt	application/xml	4991
 PEndor EOps Rossou DS 2000 DeckTech.txt	PEndor_EOps_Rossou_DS_2000_DeckTech.txt	application/xml	5001
 PEndor EOps Rumans DS 2000 DeckTech.txt	PEndor_EOps_Rumans_DS_2000_DeckTech.txt	application/xml	4869
 PEndor EOps Shepherd DS 2000 DeckTech.txt	PEndor_EOps_Shepherd_DS_2000_DeckTech.txt	application/xml	4688
 PEndor EOps Sokol DS 2000 DeckTech.txt	PEndor_EOps_Sokol_DS_2000_DeckTech.txt	application/xml	5013
-PEndor EPP MainsBeatdown (Intermediate).txt	PEndor_EPP_MainsBeatdown_(Intermediate).txt	application/xml	3982
-PEndor EV12 Girard LS 1999 DeckTech.txt	PEndor_EV12_Girard_LS_1999_DeckTech.txt	application/xml	4631
+PEndor EPP MainsBeatdown (Intermediate).txt	PEndor_EPP_MainsBeatdown_(Intermediate).txt	application/xml	4940
+PEndor EV12 Girard LS 1999 DeckTech.txt	PEndor_EV12_Girard_LS_1999_DeckTech.txt	application/xml	4864
 PEndor Endor Harvest Horbey LS 2001.txt	PEndor_Endor_Harvest_Horbey_LS_2001.txt	application/xml	4611
 PEndor Executor Meditation Chamber Mark.txt	PEndor_Executor_Meditation_Chamber_Mark.txt	application/xml	4665
 PEndor FLSMNS Lamantia LS 1999 DeckTech.txt	PEndor_FLSMNS_Lamantia_LS_1999_DeckTech.txt	application/xml	4529
@@ -22652,15 +22992,15 @@ PEndor HB Carman LS 1999 Worlds.txt	PEndor_HB_Carman_LS_1999_Worlds.txt	applicat
 PEndor HB Clark LS 2000 DeckTech.txt	PEndor_HB_Clark_LS_2000_DeckTech.txt	application/xml	4662
 PEndor HB Comstock LS 2000 DeckTech.txt	PEndor_HB_Comstock_LS_2000_DeckTech.txt	application/xml	4371
 PEndor HB Costanzo LS 2000 DeckTech.txt	PEndor_HB_Costanzo_LS_2000_DeckTech.txt	application/xml	4508
-PEndor HB Cowart LS 1999 DeckTech.txt	PEndor_HB_Cowart_LS_1999_DeckTech.txt	application/xml	4384
+PEndor HB Cowart LS 1999 DeckTech.txt	PEndor_HB_Cowart_LS_1999_DeckTech.txt	application/xml	4387
 PEndor HB Culpepper LS 2000 DeckTech.txt	PEndor_HB_Culpepper_LS_2000_DeckTech.txt	application/xml	4545
 PEndor HB Drake LS 2000 DeckTech.txt	PEndor_HB_Drake_LS_2000_DeckTech.txt	application/xml	4443
 PEndor HB Dunn LS 2000 DeckTech.txt	PEndor_HB_Dunn_LS_2000_DeckTech.txt	application/xml	4510
 PEndor HB Eier LS 2000 DeckTech.txt	PEndor_HB_Eier_LS_2000_DeckTech.txt	application/xml	4701
-PEndor HB Falke LS 1999 DeckTech.txt	PEndor_HB_Falke_LS_1999_DeckTech.txt	application/xml	4591
-PEndor HB Fitzgerald LS 1999 DeckTech.txt	PEndor_HB_Fitzgerald_LS_1999_DeckTech.txt	application/xml	4533
+PEndor HB Falke LS 1999 DeckTech.txt	PEndor_HB_Falke_LS_1999_DeckTech.txt	application/xml	4704
+PEndor HB Fitzgerald LS 1999 DeckTech.txt	PEndor_HB_Fitzgerald_LS_1999_DeckTech.txt	application/xml	4538
 PEndor HB Fitzgerald LS 2000 DeckTech.txt	PEndor_HB_Fitzgerald_LS_2000_DeckTech.txt	application/xml	4599
-PEndor HB Fojtik LS 1999 DeckTech.txt	PEndor_HB_Fojtik_LS_1999_DeckTech.txt	application/xml	4524
+PEndor HB Fojtik LS 1999 DeckTech.txt	PEndor_HB_Fojtik_LS_1999_DeckTech.txt	application/xml	4635
 PEndor HB George LS 2000 2279.txt	PEndor_HB_George_LS_2000_2279.txt	application/xml	4580
 PEndor HB George LS 2000 DeckTech.txt	PEndor_HB_George_LS_2000_DeckTech.txt	application/xml	4616
 PEndor HB Guthrie LS 2000 2185.txt	PEndor_HB_Guthrie_LS_2000_2185.txt	application/xml	4716
@@ -22674,7 +23014,7 @@ PEndor HB Hunter LS 2000 3823.txt	PEndor_HB_Hunter_LS_2000_3823.txt	application/
 PEndor HB Hunter LS 2000 DeckTech.txt	PEndor_HB_Hunter_LS_2000_DeckTech.txt	application/xml	4820
 PEndor HB Josem LS 1999 DeckTech.txt	PEndor_HB_Josem_LS_1999_DeckTech.txt	application/xml	4593
 PEndor HB Kast17 LS 2000 DeckTech.txt	PEndor_HB_Kast17_LS_2000_DeckTech.txt	application/xml	4603
-PEndor HB Kessling LS 1999 DeckTech.txt	PEndor_HB_Kessling_LS_1999_DeckTech.txt	application/xml	4379
+PEndor HB Kessling LS 1999 DeckTech.txt	PEndor_HB_Kessling_LS_1999_DeckTech.txt	application/xml	4502
 PEndor HB Kilby LS 1999 EndorReg.txt	PEndor_HB_Kilby_LS_1999_EndorReg.txt	application/xml	4420
 PEndor HB Klema LS 1999 DeckTech.txt	PEndor_HB_Klema_LS_1999_DeckTech.txt	application/xml	4550
 PEndor HB Lamantia LS 2000 2093.txt	PEndor_HB_Lamantia_LS_2000_2093.txt	application/xml	4792
@@ -22683,7 +23023,7 @@ PEndor HB Lapointe LS 2000 DeckTech.txt	PEndor_HB_Lapointe_LS_2000_DeckTech.txt	
 PEndor HB Lavigne LS 2000 DeckTech.txt	PEndor_HB_Lavigne_LS_2000_DeckTech.txt	application/xml	4636
 PEndor HB Long LS 1999 OuterRim.txt	PEndor_HB_Long_LS_1999_OuterRim.txt	application/xml	4353
 PEndor HB Lush LS 2000 DeckTech.txt	PEndor_HB_Lush_LS_2000_DeckTech.txt	application/xml	4592
-PEndor HB Maholick LS 1999 DeckTech.txt	PEndor_HB_Maholick_LS_1999_DeckTech.txt	application/xml	4408
+PEndor HB Maholick LS 1999 DeckTech.txt	PEndor_HB_Maholick_LS_1999_DeckTech.txt	application/xml	4530
 PEndor HB Maholick LS 2000 2460.txt	PEndor_HB_Maholick_LS_2000_2460.txt	application/xml	4522
 PEndor HB Maholick LS 2000 4143.txt	PEndor_HB_Maholick_LS_2000_4143.txt	application/xml	4634
 PEndor HB Maholick LS 2000 DeckTech.txt	PEndor_HB_Maholick_LS_2000_DeckTech.txt	application/xml	4534
@@ -22700,7 +23040,7 @@ PEndor HB Rubin LS 2000 DeckTech.txt	PEndor_HB_Rubin_LS_2000_DeckTech.txt	applic
 PEndor HB Shepherd LS 2000 DeckTech.txt	PEndor_HB_Shepherd_LS_2000_DeckTech.txt	application/xml	4675
 PEndor HB Skali LS 2001 OuterRim.txt	PEndor_HB_Skali_LS_2001_OuterRim.txt	application/xml	4338
 PEndor HB Sonnenburg LS 1999 DeckTech.txt	PEndor_HB_Sonnenburg_LS_1999_DeckTech.txt	application/xml	4539
-PEndor HB Szklenski LS 1999 DeckTech.txt	PEndor_HB_Szklenski_LS_1999_DeckTech.txt	application/xml	4385
+PEndor HB Szklenski LS 1999 DeckTech.txt	PEndor_HB_Szklenski_LS_1999_DeckTech.txt	application/xml	4499
 PEndor HB Szklenski LS 2000 DeckTech.txt	PEndor_HB_Szklenski_LS_2000_DeckTech.txt	application/xml	4543
 PEndor HB Tenneson LS 2000 DeckTech.txt	PEndor_HB_Tenneson_LS_2000_DeckTech.txt	application/xml	4702
 PEndor HB Tennet LS 2000 DeckTech.txt	PEndor_HB_Tennet_LS_2000_DeckTech.txt	application/xml	4558
@@ -22717,13 +23057,13 @@ PEndor HB Wodicka LS 2000 DeckTech.txt	PEndor_HB_Wodicka_LS_2000_DeckTech.txt	ap
 PEndor HB Wright LS 2000 DeckTech.txt	PEndor_HB_Wright_LS_2000_DeckTech.txt	application/xml	4044
 PEndor HB Wust LS 2000 DeckTech.txt	PEndor_HB_Wust_LS_2000_DeckTech.txt	application/xml	4346
 PEndor HB Young LS 1999 DeckTech.txt	PEndor_HB_Young_LS_1999_DeckTech.txt	application/xml	4348
-PEndor HBNJ Melancon LS 1999 DeckTech.txt	PEndor_HBNJ_Melancon_LS_1999_DeckTech.txt	application/xml	4589
+PEndor HBNJ Melancon LS 1999 DeckTech.txt	PEndor_HBNJ_Melancon_LS_1999_DeckTech.txt	application/xml	4829
 PEndor HD Akesson DS 2000 DeckTech.txt	PEndor_HD_Akesson_DS_2000_DeckTech.txt	application/xml	4692
 PEndor HD Alexander DS 2000 DeckTech.txt	PEndor_HD_Alexander_DS_2000_DeckTech.txt	application/xml	4907
 PEndor HD Allen DS 2000 DeckTech.txt	PEndor_HD_Allen_DS_2000_DeckTech.txt	application/xml	4936
 PEndor HD Alonso DS 2000 3960.txt	PEndor_HD_Alonso_DS_2000_3960.txt	application/xml	4805
 PEndor HD Alonso DS 2000 DeckTech.txt	PEndor_HD_Alonso_DS_2000_DeckTech.txt	application/xml	4862
-PEndor HD Anderson DS 1999 DeckTech.txt	PEndor_HD_Anderson_DS_1999_DeckTech.txt	application/xml	4626
+PEndor HD Anderson DS 1999 DeckTech.txt	PEndor_HD_Anderson_DS_1999_DeckTech.txt	application/xml	4748
 PEndor HD Austin DS 2000 DeckTech.txt	PEndor_HD_Austin_DS_2000_DeckTech.txt	application/xml	4880
 PEndor HD Aven DS 2000 DeckTech.txt	PEndor_HD_Aven_DS_2000_DeckTech.txt	application/xml	5119
 PEndor HD Ayre DS 1999 DeckTech.txt	PEndor_HD_Ayre_DS_1999_DeckTech.txt	application/xml	4668
@@ -22734,7 +23074,7 @@ PEndor HD Baroni DS 2000 DeckTech.txt	PEndor_HD_Baroni_DS_2000_DeckTech.txt	appl
 PEndor HD Beauchamp DS 2000 DeckTech.txt	PEndor_HD_Beauchamp_DS_2000_DeckTech.txt	application/xml	5066
 PEndor HD Beavers DS 2000 DeckTech.txt	PEndor_HD_Beavers_DS_2000_DeckTech.txt	application/xml	5173
 PEndor HD Berta DS 2000 DeckTech.txt	PEndor_HD_Berta_DS_2000_DeckTech.txt	application/xml	4948
-PEndor HD Buchkremer DS 1999 DeckTech.txt	PEndor_HD_Buchkremer_DS_1999_DeckTech.txt	application/xml	4748
+PEndor HD Buchkremer DS 1999 DeckTech.txt	PEndor_HD_Buchkremer_DS_1999_DeckTech.txt	application/xml	4963
 PEndor HD Buss DS 1999 DeckTech.txt	PEndor_HD_Buss_DS_1999_DeckTech.txt	application/xml	4556
 PEndor HD Butzlaff DS 2000 DeckTech.txt	PEndor_HD_Butzlaff_DS_2000_DeckTech.txt	application/xml	4894
 PEndor HD COK DS 2000 DeckTech.txt	PEndor_HD_COK_DS_2000_DeckTech.txt	application/xml	5037
@@ -22748,8 +23088,8 @@ PEndor HD Dong DS 2000 3863.txt	PEndor_HD_Dong_DS_2000_3863.txt	application/xml	
 PEndor HD Dong DS 2000 DeckTech.txt	PEndor_HD_Dong_DS_2000_DeckTech.txt	application/xml	5153
 PEndor HD Dunn DS 2000 6110.txt	PEndor_HD_Dunn_DS_2000_6110.txt	application/xml	4937
 PEndor HD Dunn DS 2000 DeckTech.txt	PEndor_HD_Dunn_DS_2000_DeckTech.txt	application/xml	5034
-PEndor HD Fitzgerald DS 1999 221.txt	PEndor_HD_Fitzgerald_DS_1999_221.txt	application/xml	4821
-PEndor HD Fitzgerald DS 1999 DeckTech.txt	PEndor_HD_Fitzgerald_DS_1999_DeckTech.txt	application/xml	4601
+PEndor HD Fitzgerald DS 1999 221.txt	PEndor_HD_Fitzgerald_DS_1999_221.txt	application/xml	4828
+PEndor HD Fitzgerald DS 1999 DeckTech.txt	PEndor_HD_Fitzgerald_DS_1999_DeckTech.txt	application/xml	4825
 PEndor HD Fitzgerald DS 2000 2391.txt	PEndor_HD_Fitzgerald_DS_2000_2391.txt	application/xml	5132
 PEndor HD Fitzgerald DS 2000 DeckTech.txt	PEndor_HD_Fitzgerald_DS_2000_DeckTech.txt	application/xml	4900
 PEndor HD Gemme DS 2000 DeckTech.txt	PEndor_HD_Gemme_DS_2000_DeckTech.txt	application/xml	4905
@@ -22761,7 +23101,7 @@ PEndor HD George DS 2000 3455.txt	PEndor_HD_George_DS_2000_3455.txt	application/
 PEndor HD George DS 2000 DeckTech.txt	PEndor_HD_George_DS_2000_DeckTech.txt	application/xml	5065
 PEndor HD Giberti DS 2000 DeckTech.txt	PEndor_HD_Giberti_DS_2000_DeckTech.txt	application/xml	4736
 PEndor HD Guzman DS 2000 DeckTech.txt	PEndor_HD_Guzman_DS_2000_DeckTech.txt	application/xml	4898
-PEndor HD Hall DS 1999 DeckTech.txt	PEndor_HD_Hall_DS_1999_DeckTech.txt	application/xml	4586
+PEndor HD Hall DS 1999 DeckTech.txt	PEndor_HD_Hall_DS_1999_DeckTech.txt	application/xml	4707
 PEndor HD Hall DS 2000 DeckTech.txt	PEndor_HD_Hall_DS_2000_DeckTech.txt	application/xml	4730
 PEndor HD Hansson DS 1999 DeckTech.txt	PEndor_HD_Hansson_DS_1999_DeckTech.txt	application/xml	4661
 PEndor HD Hansson DS 2000 DeckTech.txt	PEndor_HD_Hansson_DS_2000_DeckTech.txt	application/xml	5107
@@ -22769,8 +23109,8 @@ PEndor HD Harvilla DS 1999 DeckTech.txt	PEndor_HD_Harvilla_DS_1999_DeckTech.txt	
 PEndor HD Harvilla DS 1999 EndorReg.txt	PEndor_HD_Harvilla_DS_1999_EndorReg.txt	application/xml	4644
 PEndor HD Harvilla DS 2000 DeckTech.txt	PEndor_HD_Harvilla_DS_2000_DeckTech.txt	application/xml	4860
 PEndor HD Harvilla DS 2000 Seattle.txt	PEndor_HD_Harvilla_DS_2000_Seattle.txt	application/xml	5022
-PEndor HD Hawley DS 1999 233.txt	PEndor_HD_Hawley_DS_1999_233.txt	application/xml	4767
-PEndor HD Hawley DS 1999 DeckTech.txt	PEndor_HD_Hawley_DS_1999_DeckTech.txt	application/xml	4742
+PEndor HD Hawley DS 1999 233.txt	PEndor_HD_Hawley_DS_1999_233.txt	application/xml	5210
+PEndor HD Hawley DS 1999 DeckTech.txt	PEndor_HD_Hawley_DS_1999_DeckTech.txt	application/xml	5069
 PEndor HD Herren DS 2000 DeckTech.txt	PEndor_HD_Herren_DS_2000_DeckTech.txt	application/xml	4916
 PEndor HD Hickey DS 1999 DeckTech.txt	PEndor_HD_Hickey_DS_1999_DeckTech.txt	application/xml	4732
 PEndor HD Horn DS 2000 DeckTech.txt	PEndor_HD_Horn_DS_2000_DeckTech.txt	application/xml	5083
@@ -22780,7 +23120,7 @@ PEndor HD Jern DS 2000 2503.txt	PEndor_HD_Jern_DS_2000_2503.txt	application/xml	
 PEndor HD Jern DS 2000 3264.txt	PEndor_HD_Jern_DS_2000_3264.txt	application/xml	5101
 PEndor HD Jern DS 2000 DeckTech.txt	PEndor_HD_Jern_DS_2000_DeckTech.txt	application/xml	5313
 PEndor HD Josem DS 2000 DeckTech.txt	PEndor_HD_Josem_DS_2000_DeckTech.txt	application/xml	4925
-PEndor HD Kessling DS 1999 DeckTech.txt	PEndor_HD_Kessling_DS_1999_DeckTech.txt	application/xml	4688
+PEndor HD Kessling DS 1999 DeckTech.txt	PEndor_HD_Kessling_DS_1999_DeckTech.txt	application/xml	4901
 PEndor HD Kessling DS 2000 2342.txt	PEndor_HD_Kessling_DS_2000_2342.txt	application/xml	5052
 PEndor HD Kessling DS 2000 7053.txt	PEndor_HD_Kessling_DS_2000_7053.txt	application/xml	4903
 PEndor HD Kessling DS 2000 DeckTech.txt	PEndor_HD_Kessling_DS_2000_DeckTech.txt	application/xml	4915
@@ -22796,10 +23136,10 @@ PEndor HD Lapointe DS 2000 DeckTech.txt	PEndor_HD_Lapointe_DS_2000_DeckTech.txt	
 PEndor HD Latneau DS 1999 DeckTech.txt	PEndor_HD_Latneau_DS_1999_DeckTech.txt	application/xml	4559
 PEndor HD Lavigne DS 2000 DeckTech.txt	PEndor_HD_Lavigne_DS_2000_DeckTech.txt	application/xml	5020
 PEndor HD Lewis DS 1999 Worlds.txt	PEndor_HD_Lewis_DS_1999_Worlds.txt	application/xml	4630
-PEndor HD Lingrell DS 1999 DeckTech.txt	PEndor_HD_Lingrell_DS_1999_DeckTech.txt	application/xml	4455
+PEndor HD Lingrell DS 1999 DeckTech.txt	PEndor_HD_Lingrell_DS_1999_DeckTech.txt	application/xml	4671
 PEndor HD Lingrell DS 2000 DeckTech.txt	PEndor_HD_Lingrell_DS_2000_DeckTech.txt	application/xml	5302
 PEndor HD Ltkettch DS 2000 DeckTech.txt	PEndor_HD_Ltkettch_DS_2000_DeckTech.txt	application/xml	5113
-PEndor HD Lush DS 1999 DeckTech.txt	PEndor_HD_Lush_DS_1999_DeckTech.txt	application/xml	4636
+PEndor HD Lush DS 1999 DeckTech.txt	PEndor_HD_Lush_DS_1999_DeckTech.txt	application/xml	4863
 PEndor HD Lush DS 2000 DeckTech.txt	PEndor_HD_Lush_DS_2000_DeckTech.txt	application/xml	4826
 PEndor HD Maholick DS 2000 DeckTech.txt	PEndor_HD_Maholick_DS_2000_DeckTech.txt	application/xml	5153
 PEndor HD Marshall DS 2000 DeckTech.txt	PEndor_HD_Marshall_DS_2000_DeckTech.txt	application/xml	4951
@@ -22810,7 +23150,7 @@ PEndor HD Monteiro DS 2000 6387.txt	PEndor_HD_Monteiro_DS_2000_6387.txt	applicat
 PEndor HD Monteiro DS 2000 DeckTech.txt	PEndor_HD_Monteiro_DS_2000_DeckTech.txt	application/xml	5530
 PEndor HD Montgomery DS 2000 DeckTech.txt	PEndor_HD_Montgomery_DS_2000_DeckTech.txt	application/xml	5073
 PEndor HD Morris DS 2000 DeckTech.txt	PEndor_HD_Morris_DS_2000_DeckTech.txt	application/xml	5043
-PEndor HD Motz DS 1999 DeckTech.txt	PEndor_HD_Motz_DS_1999_DeckTech.txt	application/xml	4657
+PEndor HD Motz DS 1999 DeckTech.txt	PEndor_HD_Motz_DS_1999_DeckTech.txt	application/xml	4894
 PEndor HD Pistone DS 2000 DeckTech.txt	PEndor_HD_Pistone_DS_2000_DeckTech.txt	application/xml	5173
 PEndor HD Praskac DS 2000 3158.txt	PEndor_HD_Praskac_DS_2000_3158.txt	application/xml	5011
 PEndor HD Praskac DS 2000 DeckTech.txt	PEndor_HD_Praskac_DS_2000_DeckTech.txt	application/xml	4879
@@ -22828,10 +23168,10 @@ PEndor HD Schultz DS 2000 6405.txt	PEndor_HD_Schultz_DS_2000_6405.txt	applicatio
 PEndor HD Schultz DS 2000 7817.txt	PEndor_HD_Schultz_DS_2000_7817.txt	application/xml	5106
 PEndor HD Schultz DS 2000 8003.txt	PEndor_HD_Schultz_DS_2000_8003.txt	application/xml	5051
 PEndor HD Schultz DS 2000 DeckTech.txt	PEndor_HD_Schultz_DS_2000_DeckTech.txt	application/xml	5001
-PEndor HD Sokol DS 1999 DeckTech.txt	PEndor_HD_Sokol_DS_1999_DeckTech.txt	application/xml	4649
+PEndor HD Sokol DS 1999 DeckTech.txt	PEndor_HD_Sokol_DS_1999_DeckTech.txt	application/xml	5005
 PEndor HD Steinhauser DS 2000 DeckTech.txt	PEndor_HD_Steinhauser_DS_2000_DeckTech.txt	application/xml	5043
 PEndor HD Tennet DS 2000 DeckTech.txt	PEndor_HD_Tennet_DS_2000_DeckTech.txt	application/xml	5271
-PEndor HD Vandewalker DS 1999 DeckTech.txt	PEndor_HD_Vandewalker_DS_1999_DeckTech.txt	application/xml	4614
+PEndor HD Vandewalker DS 1999 DeckTech.txt	PEndor_HD_Vandewalker_DS_1999_DeckTech.txt	application/xml	4839
 PEndor HD Warren DS 2000 5062.txt	PEndor_HD_Warren_DS_2000_5062.txt	application/xml	4877
 PEndor HD Warren DS 2000 5878.txt	PEndor_HD_Warren_DS_2000_5878.txt	application/xml	4890
 PEndor HD Warren DS 2000 DeckTech.txt	PEndor_HD_Warren_DS_2000_DeckTech.txt	application/xml	5036
@@ -22847,7 +23187,7 @@ PEndor HDP3MD Terwilliger DS 2000.txt	PEndor_HDP3MD_Terwilliger_DS_2000.txt	appl
 PEndor HECCWRD Hickey DS 1999 DeckTech.txt	PEndor_HECCWRD_Hickey_DS_1999_DeckTech.txt	application/xml	4715
 PEndor HHMHM Ledwith LS 2000 DeckTech.txt	PEndor_HHMHM_Ledwith_LS_2000_DeckTech.txt	application/xml	4727
 PEndor HIP5M Cowart DS 2000 DeckTech.txt	PEndor_HIP5M_Cowart_DS_2000_DeckTech.txt	application/xml	5098
-PEndor HIP5M Kessling DS 1999 DeckTech.txt	PEndor_HIP5M_Kessling_DS_1999_DeckTech.txt	application/xml	4553
+PEndor HIP5M Kessling DS 1999 DeckTech.txt	PEndor_HIP5M_Kessling_DS_1999_DeckTech.txt	application/xml	4909
 PEndor HIP5M Liu DS 1999 DeckTech.txt	PEndor_HIP5M_Liu_DS_1999_DeckTech.txt	application/xml	4602
 PEndor HIP5M Marshall DS 2000 DeckTech.txt	PEndor_HIP5M_Marshall_DS_2000_DeckTech.txt	application/xml	5006
 PEndor HNR4M Allen LS 2000 DeckTech.txt	PEndor_HNR4M_Allen_LS_2000_DeckTech.txt	application/xml	5063
@@ -22858,18 +23198,18 @@ PEndor Heres Ben Sagan LS 2000 DeckTech.txt	PEndor_Heres_Ben_Sagan_LS_2000_DeckT
 PEndor Hidden Base Mains and Toys Winkel.txt	PEndor_Hidden_Base_Mains_and_Toys_Winkel.txt	application/xml	3654
 PEndor IH Austin DS 2000 DeckTech.txt	PEndor_IH_Austin_DS_2000_DeckTech.txt	application/xml	4746
 PEndor ILBPYBW Tessier LS 2000 DeckTech.txt	PEndor_ILBPYBW_Tessier_LS_2000_DeckTech.txt	application/xml	4626
-PEndor IOWI Nicolas DS 1999 DeckTech.txt	PEndor_IOWI_Nicolas_DS_1999_DeckTech.txt	application/xml	4667
+PEndor IOWI Nicolas DS 1999 DeckTech.txt	PEndor_IOWI_Nicolas_DS_1999_DeckTech.txt	application/xml	4785
 PEndor IOcc Brown DS 2000 DeckTech.txt	PEndor_IOcc_Brown_DS_2000_DeckTech.txt	application/xml	4912
-PEndor IOcc Cowart DS 1999 DeckTech.txt	PEndor_IOcc_Cowart_DS_1999_DeckTech.txt	application/xml	4572
-PEndor IOcc Fitzgerald DS 1999 DeckTech.txt	PEndor_IOcc_Fitzgerald_DS_1999_DeckTech.txt	application/xml	4602
+PEndor IOcc Cowart DS 1999 DeckTech.txt	PEndor_IOcc_Cowart_DS_1999_DeckTech.txt	application/xml	4884
+PEndor IOcc Fitzgerald DS 1999 DeckTech.txt	PEndor_IOcc_Fitzgerald_DS_1999_DeckTech.txt	application/xml	5123
 PEndor IOcc Garrison DS 2000 DeckTech.txt	PEndor_IOcc_Garrison_DS_2000_DeckTech.txt	application/xml	5059
 PEndor IOcc Gemme DS 2000 3654.txt	PEndor_IOcc_Gemme_DS_2000_3654.txt	application/xml	4922
 PEndor IOcc Gemme DS 2000 DeckTech.txt	PEndor_IOcc_Gemme_DS_2000_DeckTech.txt	application/xml	4912
 PEndor IOcc George DS 2000 DeckTech.txt	PEndor_IOcc_George_DS_2000_DeckTech.txt	application/xml	4871
-PEndor IOcc Girard DS 1999 DeckTech.txt	PEndor_IOcc_Girard_DS_1999_DeckTech.txt	application/xml	4621
-PEndor IOcc Hansen DS 1999 DeckTech.txt	PEndor_IOcc_Hansen_DS_1999_DeckTech.txt	application/xml	4643
+PEndor IOcc Girard DS 1999 DeckTech.txt	PEndor_IOcc_Girard_DS_1999_DeckTech.txt	application/xml	4955
+PEndor IOcc Hansen DS 1999 DeckTech.txt	PEndor_IOcc_Hansen_DS_1999_DeckTech.txt	application/xml	4991
 PEndor IOcc Hardy DS 2000 Red32.txt	PEndor_IOcc_Hardy_DS_2000_Red32.txt	application/xml	4701
-PEndor IOcc Hawley DS 1999 DeckTech.txt	PEndor_IOcc_Hawley_DS_1999_DeckTech.txt	application/xml	4591
+PEndor IOcc Hawley DS 1999 DeckTech.txt	PEndor_IOcc_Hawley_DS_1999_DeckTech.txt	application/xml	4923
 PEndor IOcc Holman DS 1999 Origins.txt	PEndor_IOcc_Holman_DS_1999_Origins.txt	application/xml	4701
 PEndor IOcc Holman DS 2000 DeckTech.txt	PEndor_IOcc_Holman_DS_2000_DeckTech.txt	application/xml	4557
 PEndor IOcc Hunter DS 1999 DeckTech.txt	PEndor_IOcc_Hunter_DS_1999_DeckTech.txt	application/xml	4586
@@ -22895,8 +23235,8 @@ PEndor ISB Delisle DS 2000 DeckTech.txt	PEndor_ISB_Delisle_DS_2000_DeckTech.txt	
 PEndor ISB Edwards DS 1999 DeckTech.txt	PEndor_ISB_Edwards_DS_1999_DeckTech.txt	application/xml	4254
 PEndor ISB Edwards DS 2000 DeckTech.txt	PEndor_ISB_Edwards_DS_2000_DeckTech.txt	application/xml	5100
 PEndor ISB F. DS 2000 DeckTech.txt	PEndor_ISB_F._DS_2000_DeckTech.txt	application/xml	4929
-PEndor ISB Fitzgerald DS 1999 DeckTech.txt	PEndor_ISB_Fitzgerald_DS_1999_DeckTech.txt	application/xml	4570
-PEndor ISB Fojtik DS 1999 DeckTech.txt	PEndor_ISB_Fojtik_DS_1999_DeckTech.txt	application/xml	4579
+PEndor ISB Fitzgerald DS 1999 DeckTech.txt	PEndor_ISB_Fitzgerald_DS_1999_DeckTech.txt	application/xml	4683
+PEndor ISB Fojtik DS 1999 DeckTech.txt	PEndor_ISB_Fojtik_DS_1999_DeckTech.txt	application/xml	4792
 PEndor ISB Fox DS 2000 DeckTech.txt	PEndor_ISB_Fox_DS_2000_DeckTech.txt	application/xml	4796
 PEndor ISB Guthrie DS 2000 5097.txt	PEndor_ISB_Guthrie_DS_2000_5097.txt	application/xml	4959
 PEndor ISB Guthrie DS 2000 DeckTech.txt	PEndor_ISB_Guthrie_DS_2000_DeckTech.txt	application/xml	5038
@@ -22904,12 +23244,12 @@ PEndor ISB Hardy DS 2000 Red32.txt	PEndor_ISB_Hardy_DS_2000_Red32.txt	applicatio
 PEndor ISB Harvilla DS 2000 3849.txt	PEndor_ISB_Harvilla_DS_2000_3849.txt	application/xml	4766
 PEndor ISB Harvilla DS 2000 DeckTech.txt	PEndor_ISB_Harvilla_DS_2000_DeckTech.txt	application/xml	4799
 PEndor ISB Hunter DS 2000 DeckTech.txt	PEndor_ISB_Hunter_DS_2000_DeckTech.txt	application/xml	4679
-PEndor ISB Jacobson DS 1999 DeckTech.txt	PEndor_ISB_Jacobson_DS_1999_DeckTech.txt	application/xml	4411
+PEndor ISB Jacobson DS 1999 DeckTech.txt	PEndor_ISB_Jacobson_DS_1999_DeckTech.txt	application/xml	4856
 PEndor ISB Jern DS 1999 466.txt	PEndor_ISB_Jern_DS_1999_466.txt	application/xml	4644
 PEndor ISB Jern DS 1999 DeckTech.txt	PEndor_ISB_Jern_DS_1999_DeckTech.txt	application/xml	4732
 PEndor ISB Jose DS 1999 DeckTech.txt	PEndor_ISB_Jose_DS_1999_DeckTech.txt	application/xml	4625
 PEndor ISB Josem DS 2000 DeckTech.txt	PEndor_ISB_Josem_DS_2000_DeckTech.txt	application/xml	4635
-PEndor ISB Kessling DS 1999 DeckTech.txt	PEndor_ISB_Kessling_DS_1999_DeckTech.txt	application/xml	4463
+PEndor ISB Kessling DS 1999 DeckTech.txt	PEndor_ISB_Kessling_DS_1999_DeckTech.txt	application/xml	4570
 PEndor ISB LaMere DS 2000 DeckTech.txt	PEndor_ISB_LaMere_DS_2000_DeckTech.txt	application/xml	4987
 PEndor ISB Lafferty DS 1999 Worlds.txt	PEndor_ISB_Lafferty_DS_1999_Worlds.txt	application/xml	4642
 PEndor ISB Lapointe DS 2000 DeckTech.txt	PEndor_ISB_Lapointe_DS_2000_DeckTech.txt	application/xml	5062
@@ -22929,22 +23269,22 @@ PEndor ISB Senn DS 1999 533.txt	PEndor_ISB_Senn_DS_1999_533.txt	application/xml	
 PEndor ISB Senn DS 1999 DeckTech.txt	PEndor_ISB_Senn_DS_1999_DeckTech.txt	application/xml	4522
 PEndor ISB Senn DS 2000 2141.txt	PEndor_ISB_Senn_DS_2000_2141.txt	application/xml	4902
 PEndor ISB Senn DS 2000 DeckTech.txt	PEndor_ISB_Senn_DS_2000_DeckTech.txt	application/xml	4917
-PEndor ISB Stefanko DS 1999 DeckTech.txt	PEndor_ISB_Stefanko_DS_1999_DeckTech.txt	application/xml	4576
+PEndor ISB Stefanko DS 1999 DeckTech.txt	PEndor_ISB_Stefanko_DS_1999_DeckTech.txt	application/xml	4691
 PEndor ISB Swanek DS 2000 7093.txt	PEndor_ISB_Swanek_DS_2000_7093.txt	application/xml	5048
 PEndor ISB Swanek DS 2000 DeckTech.txt	PEndor_ISB_Swanek_DS_2000_DeckTech.txt	application/xml	5018
 PEndor ISB Tomayko DS 2000 2017.txt	PEndor_ISB_Tomayko_DS_2000_2017.txt	application/xml	5057
 PEndor ISB Tomayko DS 2000 DeckTech.txt	PEndor_ISB_Tomayko_DS_2000_DeckTech.txt	application/xml	5060
 PEndor ISB Veasey DS 2000 DeckTech.txt	PEndor_ISB_Veasey_DS_2000_DeckTech.txt	application/xml	5010
-PEndor ISB Velasco DS 1999 DeckTech.txt	PEndor_ISB_Velasco_DS_1999_DeckTech.txt	application/xml	4569
+PEndor ISB Velasco DS 1999 DeckTech.txt	PEndor_ISB_Velasco_DS_1999_DeckTech.txt	application/xml	4797
 PEndor ISB Wallin DS 1999 DeckTech.txt	PEndor_ISB_Wallin_DS_1999_DeckTech.txt	application/xml	4516
-PEndor ISB Waygood DS 1999 DeckTech.txt	PEndor_ISB_Waygood_DS_1999_DeckTech.txt	application/xml	4500
+PEndor ISB Waygood DS 1999 DeckTech.txt	PEndor_ISB_Waygood_DS_1999_DeckTech.txt	application/xml	4611
 PEndor ISB Waygood DS 2000 3076.txt	PEndor_ISB_Waygood_DS_2000_3076.txt	application/xml	4813
 PEndor ISB Waygood DS 2000 DeckTech.txt	PEndor_ISB_Waygood_DS_2000_DeckTech.txt	application/xml	4716
 PEndor ISB Wodicka DS 2000 DeckTech.txt	PEndor_ISB_Wodicka_DS_2000_DeckTech.txt	application/xml	4769
 PEndor ISB Wust DS 2000 DeckTech.txt	PEndor_ISB_Wust_DS_2000_DeckTech.txt	application/xml	4951
 PEndor ISB Yap DS 2000 DeckTech.txt	PEndor_ISB_Yap_DS_2000_DeckTech.txt	application/xml	4649
 PEndor ISCTOAGN Lamantia DS 2000.txt	PEndor_ISCTOAGN_Lamantia_DS_2000.txt	application/xml	4709
-PEndor It Came From The Death Star Ehrha.txt	PEndor_It_Came_From_The_Death_Star_Ehrha.txt	application/xml	4582
+PEndor It Came From The Death Star Ehrha.txt	PEndor_It_Came_From_The_Death_Star_Ehrha.txt	application/xml	4901
 PEndor JKWT Veasey DS 2000 DeckTech.txt	PEndor_JKWT_Veasey_DS_2000_DeckTech.txt	application/xml	4829
 PEndor JPAC Blake LS 2000 3977.txt	PEndor_JPAC_Blake_LS_2000_3977.txt	application/xml	4373
 PEndor JPAC Blake LS 2000 DeckTech.txt	PEndor_JPAC_Blake_LS_2000_DeckTech.txt	application/xml	4536
@@ -22959,8 +23299,8 @@ PEndor LTRV30 Mitchell LS 2000 DeckTech.txt	PEndor_LTRV30_Mitchell_LS_2000_DeckT
 PEndor LU Cadenhead LS 2000 DeckTech.txt	PEndor_LU_Cadenhead_LS_2000_DeckTech.txt	application/xml	4830
 PEndor LU Cullen LS 2000 DeckTech.txt	PEndor_LU_Cullen_LS_2000_DeckTech.txt	application/xml	4941
 PEndor LU Davidson LS 2000 DeckTech.txt	PEndor_LU_Davidson_LS_2000_DeckTech.txt	application/xml	5186
-PEndor LU Fitzgerald LS 1999 DeckTech.txt	PEndor_LU_Fitzgerald_LS_1999_DeckTech.txt	application/xml	4456
-PEndor LU Girard LS 1999 DeckTech.txt	PEndor_LU_Girard_LS_1999_DeckTech.txt	application/xml	4603
+PEndor LU Fitzgerald LS 1999 DeckTech.txt	PEndor_LU_Fitzgerald_LS_1999_DeckTech.txt	application/xml	5016
+PEndor LU Girard LS 1999 DeckTech.txt	PEndor_LU_Girard_LS_1999_DeckTech.txt	application/xml	4971
 PEndor LU Hays LS 1999 Origins.txt	PEndor_LU_Hays_LS_1999_Origins.txt	application/xml	4397
 PEndor LU Hays LS 2000 DeckTech.txt	PEndor_LU_Hays_LS_2000_DeckTech.txt	application/xml	5033
 PEndor LU Meer LS 1999 DeckTech.txt	PEndor_LU_Meer_LS_1999_DeckTech.txt	application/xml	4525
@@ -23001,18 +23341,18 @@ PEndor MTOHV0 Clemens LS 1999 DeckTech.txt	PEndor_MTOHV0_Clemens_LS_1999_DeckTec
 PEndor MWYHL Allen LS 2000 DeckTech.txt	PEndor_MWYHL_Allen_LS_2000_DeckTech.txt	application/xml	4622
 PEndor MWYHL Bentley LS 2000 DeckTech.txt	PEndor_MWYHL_Bentley_LS_2000_DeckTech.txt	application/xml	4697
 PEndor MWYHL Blackford LS 1999 DeckTech.txt	PEndor_MWYHL_Blackford_LS_1999_DeckTech.txt	application/xml	4739
-PEndor MWYHL Brandsma LS 1999 DeckTech.txt	PEndor_MWYHL_Brandsma_LS_1999_DeckTech.txt	application/xml	4459
-PEndor MWYHL Cadenhead LS 1999 DeckTech.txt	PEndor_MWYHL_Cadenhead_LS_1999_DeckTech.txt	application/xml	4678
+PEndor MWYHL Brandsma LS 1999 DeckTech.txt	PEndor_MWYHL_Brandsma_LS_1999_DeckTech.txt	application/xml	4921
+PEndor MWYHL Cadenhead LS 1999 DeckTech.txt	PEndor_MWYHL_Cadenhead_LS_1999_DeckTech.txt	application/xml	4683
 PEndor MWYHL Dalton LS 2000 DeckTech.txt	PEndor_MWYHL_Dalton_LS_2000_DeckTech.txt	application/xml	4680
 PEndor MWYHL Daroza LS 2000 DeckTech.txt	PEndor_MWYHL_Daroza_LS_2000_DeckTech.txt	application/xml	4734
 PEndor MWYHL Desai LS 2000 5171.txt	PEndor_MWYHL_Desai_LS_2000_5171.txt	application/xml	4790
 PEndor MWYHL Desai LS 2000 DeckTech.txt	PEndor_MWYHL_Desai_LS_2000_DeckTech.txt	application/xml	4943
-PEndor MWYHL Fitzgerald LS 1999 635.txt	PEndor_MWYHL_Fitzgerald_LS_1999_635.txt	application/xml	4658
-PEndor MWYHL Fitzgerald LS 1999 DeckTech.txt	PEndor_MWYHL_Fitzgerald_LS_1999_DeckTech.txt	application/xml	4582
-PEndor MWYHL Fojtik LS 1999 DeckTech.txt	PEndor_MWYHL_Fojtik_LS_1999_DeckTech.txt	application/xml	4628
+PEndor MWYHL Fitzgerald LS 1999 635.txt	PEndor_MWYHL_Fitzgerald_LS_1999_635.txt	application/xml	4880
+PEndor MWYHL Fitzgerald LS 1999 DeckTech.txt	PEndor_MWYHL_Fitzgerald_LS_1999_DeckTech.txt	application/xml	4800
+PEndor MWYHL Fojtik LS 1999 DeckTech.txt	PEndor_MWYHL_Fojtik_LS_1999_DeckTech.txt	application/xml	4920
 PEndor MWYHL Gallo-Cornell LS 2000.txt	PEndor_MWYHL_Gallo-Cornell_LS_2000.txt	application/xml	4632
 PEndor MWYHL Gemme LS 2000 DeckTech.txt	PEndor_MWYHL_Gemme_LS_2000_DeckTech.txt	application/xml	4522
-PEndor MWYHL Girard LS 1999 DeckTech.txt	PEndor_MWYHL_Girard_LS_1999_DeckTech.txt	application/xml	4575
+PEndor MWYHL Girard LS 1999 DeckTech.txt	PEndor_MWYHL_Girard_LS_1999_DeckTech.txt	application/xml	4671
 PEndor MWYHL Guzman LS 2000 DeckTech.txt	PEndor_MWYHL_Guzman_LS_2000_DeckTech.txt	application/xml	4843
 PEndor MWYHL Hamre LS 2000 DeckTech.txt	PEndor_MWYHL_Hamre_LS_2000_DeckTech.txt	application/xml	4887
 PEndor MWYHL Harvilla LS 1999 EndorReg.txt	PEndor_MWYHL_Harvilla_LS_1999_EndorReg.txt	application/xml	4633
@@ -23021,13 +23361,13 @@ PEndor MWYHL Harvilla LS 2000 3501.txt	PEndor_MWYHL_Harvilla_LS_2000_3501.txt	ap
 PEndor MWYHL Harvilla LS 2000 DeckTech.txt	PEndor_MWYHL_Harvilla_LS_2000_DeckTech.txt	application/xml	4703
 PEndor MWYHL Harvilla LS 2000 Seattle.txt	PEndor_MWYHL_Harvilla_LS_2000_Seattle.txt	application/xml	4579
 PEndor MWYHL Hase LS 2000 DeckTech.txt	PEndor_MWYHL_Hase_LS_2000_DeckTech.txt	application/xml	4639
-PEndor MWYHL Hawley LS 1999 DeckTech.txt	PEndor_MWYHL_Hawley_LS_1999_DeckTech.txt	application/xml	4675
+PEndor MWYHL Hawley LS 1999 DeckTech.txt	PEndor_MWYHL_Hawley_LS_1999_DeckTech.txt	application/xml	4785
 PEndor MWYHL Herren LS 1999 DeckTech.txt	PEndor_MWYHL_Herren_LS_1999_DeckTech.txt	application/xml	4565
 PEndor MWYHL Herren LS 2000 DeckTech.txt	PEndor_MWYHL_Herren_LS_2000_DeckTech.txt	application/xml	4589
 PEndor MWYHL Holcomb LS 1999 DeckTech.txt	PEndor_MWYHL_Holcomb_LS_1999_DeckTech.txt	application/xml	4542
 PEndor MWYHL Horbey LS 1999 DeckTech.txt	PEndor_MWYHL_Horbey_LS_1999_DeckTech.txt	application/xml	4607
-PEndor MWYHL Horn LS 1999 724.txt	PEndor_MWYHL_Horn_LS_1999_724.txt	application/xml	4605
-PEndor MWYHL Horn LS 1999 DeckTech.txt	PEndor_MWYHL_Horn_LS_1999_DeckTech.txt	application/xml	4577
+PEndor MWYHL Horn LS 1999 724.txt	PEndor_MWYHL_Horn_LS_1999_724.txt	application/xml	4815
+PEndor MWYHL Horn LS 1999 DeckTech.txt	PEndor_MWYHL_Horn_LS_1999_DeckTech.txt	application/xml	4686
 PEndor MWYHL Hunter LS 2000 DeckTech.txt	PEndor_MWYHL_Hunter_LS_2000_DeckTech.txt	application/xml	4571
 PEndor MWYHL Jacques LS 2000 DeckTech.txt	PEndor_MWYHL_Jacques_LS_2000_DeckTech.txt	application/xml	4919
 PEndor MWYHL Josem LS 2000 6030.txt	PEndor_MWYHL_Josem_LS_2000_6030.txt	application/xml	4693
@@ -23041,11 +23381,11 @@ PEndor MWYHL Lapointe LS 2000 DeckTech.txt	PEndor_MWYHL_Lapointe_LS_2000_DeckTec
 PEndor MWYHL Losee LS 2000 DeckTech.txt	PEndor_MWYHL_Losee_LS_2000_DeckTech.txt	application/xml	4775
 PEndor MWYHL Lush LS 2000 2304.txt	PEndor_MWYHL_Lush_LS_2000_2304.txt	application/xml	4754
 PEndor MWYHL Lush LS 2000 DeckTech.txt	PEndor_MWYHL_Lush_LS_2000_DeckTech.txt	application/xml	4590
-PEndor MWYHL Maholick LS 1999 DeckTech.txt	PEndor_MWYHL_Maholick_LS_1999_DeckTech.txt	application/xml	4679
+PEndor MWYHL Maholick LS 1999 DeckTech.txt	PEndor_MWYHL_Maholick_LS_1999_DeckTech.txt	application/xml	4810
 PEndor MWYHL Praskac LS 2000 DeckTech.txt	PEndor_MWYHL_Praskac_LS_2000_DeckTech.txt	application/xml	5025
 PEndor MWYHL Prosak LS 1999 DeckTech.txt	PEndor_MWYHL_Prosak_LS_1999_DeckTech.txt	application/xml	4601
-PEndor MWYHL Razi LS 1999 DeckTech.txt	PEndor_MWYHL_Razi_LS_1999_DeckTech.txt	application/xml	4335
-PEndor MWYHL Regina LS 1999 DeckTech.txt	PEndor_MWYHL_Regina_LS_1999_DeckTech.txt	application/xml	4574
+PEndor MWYHL Razi LS 1999 DeckTech.txt	PEndor_MWYHL_Razi_LS_1999_DeckTech.txt	application/xml	4343
+PEndor MWYHL Regina LS 1999 DeckTech.txt	PEndor_MWYHL_Regina_LS_1999_DeckTech.txt	application/xml	4673
 PEndor MWYHL Rio LS 2000 DeckTech.txt	PEndor_MWYHL_Rio_LS_2000_DeckTech.txt	application/xml	4704
 PEndor MWYHL Schultz LS 2000 DeckTech.txt	PEndor_MWYHL_Schultz_LS_2000_DeckTech.txt	application/xml	4425
 PEndor MWYHL Sochalski LS 2000 DeckTech.txt	PEndor_MWYHL_Sochalski_LS_2000_DeckTech.txt	application/xml	4913
@@ -23061,7 +23401,7 @@ PEndor MWYHL Wodicka LS 2000 4514.txt	PEndor_MWYHL_Wodicka_LS_2000_4514.txt	appl
 PEndor MWYHL Wodicka LS 2000 DeckTech.txt	PEndor_MWYHL_Wodicka_LS_2000_DeckTech.txt	application/xml	4874
 PEndor MWYHL Wust LS 2000 DeckTech.txt	PEndor_MWYHL_Wust_LS_2000_DeckTech.txt	application/xml	4655
 PEndor MWYHL menace64 LS 2001 GPN.txt	PEndor_MWYHL_menace64_LS_2001_GPN.txt	application/xml	4959
-PEndor Mains & Toys Revisited (Intermedi.txt	PEndor_Mains_&_Toys_Revisited_(Intermedi.txt	application/xml	3892
+PEndor Mains & Toys Revisited (Intermedi.txt	PEndor_Mains_&_Toys_Revisited_(Intermedi.txt	application/xml	4492
 PEndor My deck Shannon LS 2000 DeckTech.txt	PEndor_My_deck_Shannon_LS_2000_DeckTech.txt	application/xml	4452
 PEndor NRW Vaillancourt LS 2000 DeckTech.txt	PEndor_NRW_Vaillancourt_LS_2000_DeckTech.txt	application/xml	4673
 PEndor NSB30 Koziura LS 2000 DeckTech.txt	PEndor_NSB30_Koziura_LS_2000_DeckTech.txt	application/xml	4667
@@ -23071,19 +23411,19 @@ PEndor OWHut Beauchamp LS 2000 DeckTech.txt	PEndor_OWHut_Beauchamp_LS_2000_DeckT
 PEndor OWHut Blackford LS 2000 DeckTech.txt	PEndor_OWHut_Blackford_LS_2000_DeckTech.txt	application/xml	4538
 PEndor OWHut Dalton LS 2000 DeckTech.txt	PEndor_OWHut_Dalton_LS_2000_DeckTech.txt	application/xml	4549
 PEndor OWHut Eier LS 2000 DeckTech.txt	PEndor_OWHut_Eier_LS_2000_DeckTech.txt	application/xml	4513
-PEndor OWHut Fitzgerald LS 1999 195.txt	PEndor_OWHut_Fitzgerald_LS_1999_195.txt	application/xml	4494
-PEndor OWHut Fitzgerald LS 1999 480.txt	PEndor_OWHut_Fitzgerald_LS_1999_480.txt	application/xml	4481
-PEndor OWHut Fitzgerald LS 1999 DeckTech.txt	PEndor_OWHut_Fitzgerald_LS_1999_DeckTech.txt	application/xml	4246
+PEndor OWHut Fitzgerald LS 1999 195.txt	PEndor_OWHut_Fitzgerald_LS_1999_195.txt	application/xml	4602
+PEndor OWHut Fitzgerald LS 1999 480.txt	PEndor_OWHut_Fitzgerald_LS_1999_480.txt	application/xml	4589
+PEndor OWHut Fitzgerald LS 1999 DeckTech.txt	PEndor_OWHut_Fitzgerald_LS_1999_DeckTech.txt	application/xml	4380
 PEndor OWHut Fitzgerald LS 2000 DeckTech.txt	PEndor_OWHut_Fitzgerald_LS_2000_DeckTech.txt	application/xml	4524
 PEndor OWHut Gemme LS 2000 DeckTech.txt	PEndor_OWHut_Gemme_LS_2000_DeckTech.txt	application/xml	4584
-PEndor OWHut Hawley LS 1999 509.txt	PEndor_OWHut_Hawley_LS_1999_509.txt	application/xml	4532
-PEndor OWHut Hawley LS 1999 DeckTech.txt	PEndor_OWHut_Hawley_LS_1999_DeckTech.txt	application/xml	4508
+PEndor OWHut Hawley LS 1999 509.txt	PEndor_OWHut_Hawley_LS_1999_509.txt	application/xml	4773
+PEndor OWHut Hawley LS 1999 DeckTech.txt	PEndor_OWHut_Hawley_LS_1999_DeckTech.txt	application/xml	4747
 PEndor OWHut Heisler LS 1999 DeckTech.txt	PEndor_OWHut_Heisler_LS_1999_DeckTech.txt	application/xml	4637
 PEndor OWHut Holman LS 2000 DeckTech.txt	PEndor_OWHut_Holman_LS_2000_DeckTech.txt	application/xml	4600
 PEndor OWHut Jacobson LS 2000 DeckTech.txt	PEndor_OWHut_Jacobson_LS_2000_DeckTech.txt	application/xml	4594
 PEndor OWHut Jacques LS 2000 DeckTech.txt	PEndor_OWHut_Jacques_LS_2000_DeckTech.txt	application/xml	4695
 PEndor OWHut Jern LS 2000 DeckTech.txt	PEndor_OWHut_Jern_LS_2000_DeckTech.txt	application/xml	4753
-PEndor OWHut Kessling LS 1999 DeckTech.txt	PEndor_OWHut_Kessling_LS_1999_DeckTech.txt	application/xml	4663
+PEndor OWHut Kessling LS 1999 DeckTech.txt	PEndor_OWHut_Kessling_LS_1999_DeckTech.txt	application/xml	4894
 PEndor OWHut Koziura LS 1999 DeckTech.txt	PEndor_OWHut_Koziura_LS_1999_DeckTech.txt	application/xml	4482
 PEndor OWHut Lamantia LS 1999 DeckTech.txt	PEndor_OWHut_Lamantia_LS_1999_DeckTech.txt	application/xml	4466
 PEndor OWHut Ledwith LS 1999 DeckTech.txt	PEndor_OWHut_Ledwith_LS_1999_DeckTech.txt	application/xml	4534
@@ -23094,12 +23434,12 @@ PEndor OWHut Morse LS 2000 DeckTech.txt	PEndor_OWHut_Morse_LS_2000_DeckTech.txt	
 PEndor OWHut Praskac LS 2000 DeckTech.txt	PEndor_OWHut_Praskac_LS_2000_DeckTech.txt	application/xml	4876
 PEndor OWHut Prosak LS 1999 DeckTech.txt	PEndor_OWHut_Prosak_LS_1999_DeckTech.txt	application/xml	4124
 PEndor OWHut Rider LS 2000 DeckTech.txt	PEndor_OWHut_Rider_LS_2000_DeckTech.txt	application/xml	4702
-PEndor OWHut SockMan LS 1999 DeckTech.txt	PEndor_OWHut_SockMan_LS_1999_DeckTech.txt	application/xml	4616
+PEndor OWHut SockMan LS 1999 DeckTech.txt	PEndor_OWHut_SockMan_LS_1999_DeckTech.txt	application/xml	4622
 PEndor OWHut Tennet LS 2000 DeckTech.txt	PEndor_OWHut_Tennet_LS_2000_DeckTech.txt	application/xml	4681
 PEndor OWHut Watner LS 2000 DeckTech.txt	PEndor_OWHut_Watner_LS_2000_DeckTech.txt	application/xml	4633
 PEndor OWIY Snider LS 2000 DeckTech.txt	PEndor_OWIY_Snider_LS_2000_DeckTech.txt	application/xml	4574
-PEndor Odds Beating Ewoks II LS 1999.txt	PEndor_Odds_Beating_Ewoks_II_LS_1999.txt	application/xml	4133
-PEndor Operative Manipulator Falke DS.txt	PEndor_Operative_Manipulator_Falke_DS.txt	application/xml	4099
+PEndor Odds Beating Ewoks II LS 1999.txt	PEndor_Odds_Beating_Ewoks_II_LS_1999.txt	application/xml	4519
+PEndor Operative Manipulator Falke DS.txt	PEndor_Operative_Manipulator_Falke_DS.txt	application/xml	4839
 PEndor OpsSpd Hays LS 1999 Worlds.txt	PEndor_OpsSpd_Hays_LS_1999_Worlds.txt	application/xml	4541
 PEndor OpsSpd Lewis LS 1999 Worlds.txt	PEndor_OpsSpd_Lewis_LS_1999_Worlds.txt	application/xml	4541
 PEndor PEDDD Comstock DS 2000 DeckTech.txt	PEndor_PEDDD_Comstock_DS_2000_DeckTech.txt	application/xml	4954
@@ -23169,12 +23509,12 @@ PEndor Profit Winkelhaus LS 2000.txt	PEndor_Profit_Winkelhaus_LS_2000.txt	applic
 PEndor Profit Wodicka LS 2000 DeckTech.txt	PEndor_Profit_Wodicka_LS_2000_DeckTech.txt	application/xml	4526
 PEndor Profit Wust LS 2000 3741.txt	PEndor_Profit_Wust_LS_2000_3741.txt	application/xml	4665
 PEndor Profit Wust LS 2000 DeckTech.txt	PEndor_Profit_Wust_LS_2000_DeckTech.txt	application/xml	4602
-PEndor QMC Cowart LS 1999 DeckTech.txt	PEndor_QMC_Cowart_LS_1999_DeckTech.txt	application/xml	4511
+PEndor QMC Cowart LS 1999 DeckTech.txt	PEndor_QMC_Cowart_LS_1999_DeckTech.txt	application/xml	4513
 PEndor QMC Dunn LS 2000 DeckTech.txt	PEndor_QMC_Dunn_LS_2000_DeckTech.txt	application/xml	4835
-PEndor QMC Fitzgerald LS 1999 DeckTech.txt	PEndor_QMC_Fitzgerald_LS_1999_DeckTech.txt	application/xml	4431
+PEndor QMC Fitzgerald LS 1999 DeckTech.txt	PEndor_QMC_Fitzgerald_LS_1999_DeckTech.txt	application/xml	4559
 PEndor QMC Gemme LS 2000 DeckTech.txt	PEndor_QMC_Gemme_LS_2000_DeckTech.txt	application/xml	4826
-PEndor QMC Girard LS 1999 DeckTech.txt	PEndor_QMC_Girard_LS_1999_DeckTech.txt	application/xml	4476
-PEndor QMC Horn LS 1999 DeckTech.txt	PEndor_QMC_Horn_LS_1999_DeckTech.txt	application/xml	4457
+PEndor QMC Girard LS 1999 DeckTech.txt	PEndor_QMC_Girard_LS_1999_DeckTech.txt	application/xml	4602
+PEndor QMC Horn LS 1999 DeckTech.txt	PEndor_QMC_Horn_LS_1999_DeckTech.txt	application/xml	4591
 PEndor QMC Lapointe LS 2000 DeckTech.txt	PEndor_QMC_Lapointe_LS_2000_DeckTech.txt	application/xml	4524
 PEndor QMC Moriarty LS 2000 DeckTech.txt	PEndor_QMC_Moriarty_LS_2000_DeckTech.txt	application/xml	4793
 PEndor QMC Prosak LS 2000 DeckTech.txt	PEndor_QMC_Prosak_LS_2000_DeckTech.txt	application/xml	4794
@@ -23194,19 +23534,19 @@ PEndor ROps Blackford DS 2000 DeckTech.txt	PEndor_ROps_Blackford_DS_2000_DeckTec
 PEndor ROps Bojanowski DS 2000 VAState.txt	PEndor_ROps_Bojanowski_DS_2000_VAState.txt	application/xml	4967
 PEndor ROps Brown DS 2000 DeckTech.txt	PEndor_ROps_Brown_DS_2000_DeckTech.txt	application/xml	4839
 PEndor ROps Costanzo DS 2000 DeckTech.txt	PEndor_ROps_Costanzo_DS_2000_DeckTech.txt	application/xml	4692
-PEndor ROps Cowart DS 1999 DeckTech.txt	PEndor_ROps_Cowart_DS_1999_DeckTech.txt	application/xml	4584
-PEndor ROps Dalton DS 1999 DeckTech.txt	PEndor_ROps_Dalton_DS_1999_DeckTech.txt	application/xml	4516
+PEndor ROps Cowart DS 1999 DeckTech.txt	PEndor_ROps_Cowart_DS_1999_DeckTech.txt	application/xml	4883
+PEndor ROps Dalton DS 1999 DeckTech.txt	PEndor_ROps_Dalton_DS_1999_DeckTech.txt	application/xml	4841
 PEndor ROps Desai DS 2000 DeckTech.txt	PEndor_ROps_Desai_DS_2000_DeckTech.txt	application/xml	4848
 PEndor ROps Dong DS 2000 DeckTech.txt	PEndor_ROps_Dong_DS_2000_DeckTech.txt	application/xml	4799
 PEndor ROps Dow DS 2000 DeckTech.txt	PEndor_ROps_Dow_DS_2000_DeckTech.txt	application/xml	4937
 PEndor ROps Dunn DS 2000 DeckTech.txt	PEndor_ROps_Dunn_DS_2000_DeckTech.txt	application/xml	4730
 PEndor ROps Finch DS 2000 DeckTech.txt	PEndor_ROps_Finch_DS_2000_DeckTech.txt	application/xml	4692
-PEndor ROps Fitzgerald DS 1999 DeckTech.txt	PEndor_ROps_Fitzgerald_DS_1999_DeckTech.txt	application/xml	4574
+PEndor ROps Fitzgerald DS 1999 DeckTech.txt	PEndor_ROps_Fitzgerald_DS_1999_DeckTech.txt	application/xml	4790
 PEndor ROps Fitzgerald DS 2000 DeckTech.txt	PEndor_ROps_Fitzgerald_DS_2000_DeckTech.txt	application/xml	4974
 PEndor ROps Gallo-Cornell DS 2000.txt	PEndor_ROps_Gallo-Cornell_DS_2000.txt	application/xml	4808
 PEndor ROps Garrison DS 2000 DeckTech.txt	PEndor_ROps_Garrison_DS_2000_DeckTech.txt	application/xml	4869
 PEndor ROps George DS 2000 DeckTech.txt	PEndor_ROps_George_DS_2000_DeckTech.txt	application/xml	4905
-PEndor ROps Hall DS 1999 DeckTech.txt	PEndor_ROps_Hall_DS_1999_DeckTech.txt	application/xml	4547
+PEndor ROps Hall DS 1999 DeckTech.txt	PEndor_ROps_Hall_DS_1999_DeckTech.txt	application/xml	4651
 PEndor ROps Hall DS 2000 DeckTech.txt	PEndor_ROps_Hall_DS_2000_DeckTech.txt	application/xml	4721
 PEndor ROps Harvilla DS 2000 DeckTech.txt	PEndor_ROps_Harvilla_DS_2000_DeckTech.txt	application/xml	4768
 PEndor ROps Hase DS 2000 6695.txt	PEndor_ROps_Hase_DS_2000_6695.txt	application/xml	4783
@@ -23249,13 +23589,13 @@ PEndor RP Finch LS 2000 4646.txt	PEndor_RP_Finch_LS_2000_4646.txt	application/xm
 PEndor RP Finch LS 2000 DeckTech.txt	PEndor_RP_Finch_LS_2000_DeckTech.txt	application/xml	4697
 PEndor RP Guzman LS 2000 DeckTech.txt	PEndor_RP_Guzman_LS_2000_DeckTech.txt	application/xml	4616
 PEndor RP Veasey LS 2000 DeckTech.txt	PEndor_RP_Veasey_LS_2000_DeckTech.txt	application/xml	4621
-PEndor RST Hall LS 1999 DeckTech.txt	PEndor_RST_Hall_LS_1999_DeckTech.txt	application/xml	4458
-PEndor RST Kessling LS 1999 DeckTech.txt	PEndor_RST_Kessling_LS_1999_DeckTech.txt	application/xml	4614
+PEndor RST Hall LS 1999 DeckTech.txt	PEndor_RST_Hall_LS_1999_DeckTech.txt	application/xml	4655
+PEndor RST Kessling LS 1999 DeckTech.txt	PEndor_RST_Kessling_LS_1999_DeckTech.txt	application/xml	4616
 PEndor RST Rider LS 2000 DeckTech.txt	PEndor_RST_Rider_LS_2000_DeckTech.txt	application/xml	4653
 PEndor RST Tessier LS 2000 DeckTech.txt	PEndor_RST_Tessier_LS_2000_DeckTech.txt	application/xml	4817
 PEndor RST Watner LS 2000 DeckTech.txt	PEndor_RST_Watner_LS_2000_DeckTech.txt	application/xml	4825
 PEndor RTP Bentley LS 2000 DeckTech.txt	PEndor_RTP_Bentley_LS_2000_DeckTech.txt	application/xml	4688
-PEndor RTP Fojtik LS 1999 DeckTech.txt	PEndor_RTP_Fojtik_LS_1999_DeckTech.txt	application/xml	4475
+PEndor RTP Fojtik LS 1999 DeckTech.txt	PEndor_RTP_Fojtik_LS_1999_DeckTech.txt	application/xml	4716
 PEndor RTP Hermley-Keen LS 2000 DeckTech.txt	PEndor_RTP_Hermley-Keen_LS_2000_DeckTech.txt	application/xml	4596
 PEndor RTP Holcomb LS 2000 DeckTech.txt	PEndor_RTP_Holcomb_LS_2000_DeckTech.txt	application/xml	4844
 PEndor RTP Jacobson LS 2000 DeckTech.txt	PEndor_RTP_Jacobson_LS_2000_DeckTech.txt	application/xml	4575
@@ -23264,11 +23604,11 @@ PEndor RTP Rider LS 2000 DeckTech.txt	PEndor_RTP_Rider_LS_2000_DeckTech.txt	appl
 PEndor RTP Sakowski LS 2000 3774.txt	PEndor_RTP_Sakowski_LS_2000_3774.txt	application/xml	4814
 PEndor RTP Sakowski LS 2000 DeckTech.txt	PEndor_RTP_Sakowski_LS_2000_DeckTech.txt	application/xml	4716
 PEndor RTP Senn LS 1999 DeckTech.txt	PEndor_RTP_Senn_LS_1999_DeckTech.txt	application/xml	4567
-PEndor RTP Vaillancourt LS 1999 DeckTech.txt	PEndor_RTP_Vaillancourt_LS_1999_DeckTech.txt	application/xml	4558
+PEndor RTP Vaillancourt LS 1999 DeckTech.txt	PEndor_RTP_Vaillancourt_LS_1999_DeckTech.txt	application/xml	4863
 PEndor RTP Yaeger LS 2000 DeckTech.txt	PEndor_RTP_Yaeger_LS_2000_DeckTech.txt	application/xml	4562
 PEndor Rendili Eberly DS 1999 DeckTech.txt	PEndor_Rendili_Eberly_DS_1999_DeckTech.txt	application/xml	4546
 PEndor Rendili Patterson DS 2000.txt	PEndor_Rendili_Patterson_DS_2000.txt	application/xml	4548
-PEndor RevoDeck Girard LS 1999 DeckTech.txt	PEndor_RevoDeck_Girard_LS_1999_DeckTech.txt	application/xml	4462
+PEndor RevoDeck Girard LS 1999 DeckTech.txt	PEndor_RevoDeck_Girard_LS_1999_DeckTech.txt	application/xml	4595
 PEndor SOCC Watner LS 2000 DeckTech.txt	PEndor_SOCC_Watner_LS_2000_DeckTech.txt	application/xml	4595
 PEndor SR Warren LS 2000 DeckTech.txt	PEndor_SR_Warren_LS_2000_DeckTech.txt	application/xml	4720
 PEndor SRB Snider DS 2000 DeckTech.txt	PEndor_SRB_Snider_DS_2000_DeckTech.txt	application/xml	4885
@@ -23286,7 +23626,7 @@ PEndor SYCFA Senn DS 2000 DeckTech.txt	PEndor_SYCFA_Senn_DS_2000_DeckTech.txt	ap
 PEndor SYCFA SockMan DS 2000 DeckTech.txt	PEndor_SYCFA_SockMan_DS_2000_DeckTech.txt	application/xml	5026
 PEndor SYCFA Watner DS 2000 DeckTech.txt	PEndor_SYCFA_Watner_DS_2000_DeckTech.txt	application/xml	4961
 PEndor SYCFA Wodicka DS 2000 DeckTech.txt	PEndor_SYCFA_Wodicka_DS_2000_DeckTech.txt	application/xml	5123
-PEndor Search and Attack Deck Reitzel LS.txt	PEndor_Search_and_Attack_Deck_Reitzel_LS.txt	application/xml	4448
+PEndor Search and Attack Deck Reitzel LS.txt	PEndor_Search_and_Attack_Deck_Reitzel_LS.txt	application/xml	4712
 PEndor She Loves Me...She Loves Me Not H.txt	PEndor_She_Loves_Me...She_Loves_Me_Not_H.txt	application/xml	4598
 PEndor Speederz Rulez Skali LS 2001.txt	PEndor_Speederz_Rulez_Skali_LS_2001.txt	application/xml	4457
 PEndor Swamp Hays DS 1999 Origins.txt	PEndor_Swamp_Hays_DS_1999_Origins.txt	application/xml	4491
@@ -23309,7 +23649,7 @@ PEndor TDP Eier DS 2000 DeckTech.txt	PEndor_TDP_Eier_DS_2000_DeckTech.txt	applic
 PEndor TDP Fitzgerald DS 2000 4346.txt	PEndor_TDP_Fitzgerald_DS_2000_4346.txt	application/xml	4933
 PEndor TDP Fitzgerald DS 2000 4985.txt	PEndor_TDP_Fitzgerald_DS_2000_4985.txt	application/xml	4900
 PEndor TDP Fitzgerald DS 2000 DeckTech.txt	PEndor_TDP_Fitzgerald_DS_2000_DeckTech.txt	application/xml	4878
-PEndor TDP Hall DS 1999 DeckTech.txt	PEndor_TDP_Hall_DS_1999_DeckTech.txt	application/xml	4591
+PEndor TDP Hall DS 1999 DeckTech.txt	PEndor_TDP_Hall_DS_1999_DeckTech.txt	application/xml	4699
 PEndor TDP Harpster DS 2000 DeckTech.txt	PEndor_TDP_Harpster_DS_2000_DeckTech.txt	application/xml	4740
 PEndor TDP Horn DS 2000 2712.txt	PEndor_TDP_Horn_DS_2000_2712.txt	application/xml	4917
 PEndor TDP Horn DS 2000 DeckTech.txt	PEndor_TDP_Horn_DS_2000_DeckTech.txt	application/xml	4926
@@ -23326,11 +23666,11 @@ PEndor TJW Gravo DS 2000 DeckTech.txt	PEndor_TJW_Gravo_DS_2000_DeckTech.txt	appl
 PEndor TJW Tennet DS 2000 DeckTech.txt	PEndor_TJW_Tennet_DS_2000_DeckTech.txt	application/xml	5090
 PEndor TLMF Lapointe LS 2000 DeckTech.txt	PEndor_TLMF_Lapointe_LS_2000_DeckTech.txt	application/xml	4676
 PEndor TLMF Sakowski LS 2000 DeckTech.txt	PEndor_TLMF_Sakowski_LS_2000_DeckTech.txt	application/xml	4466
-PEndor TLP Stratton LS 1999 DeckTech.txt	PEndor_TLP_Stratton_LS_1999_DeckTech.txt	application/xml	4526
+PEndor TLP Stratton LS 1999 DeckTech.txt	PEndor_TLP_Stratton_LS_1999_DeckTech.txt	application/xml	4655
 PEndor TME Swanek LS 2000 DeckTech.txt	PEndor_TME_Swanek_LS_2000_DeckTech.txt	application/xml	4678
 PEndor TRE Young LS 2000 DeckTech.txt	PEndor_TRE_Young_LS_2000_DeckTech.txt	application/xml	4819
 PEndor TRM Alonso LS 2000 DeckTech.txt	PEndor_TRM_Alonso_LS_2000_DeckTech.txt	application/xml	4849
-PEndor TRM Anderson LS 1999 DeckTech.txt	PEndor_TRM_Anderson_LS_1999_DeckTech.txt	application/xml	4514
+PEndor TRM Anderson LS 1999 DeckTech.txt	PEndor_TRM_Anderson_LS_1999_DeckTech.txt	application/xml	5046
 PEndor TRM Atkin LS 2000 Red32.txt	PEndor_TRM_Atkin_LS_2000_Red32.txt	application/xml	4992
 PEndor TRM Bojanowski LS 2000 VAState.txt	PEndor_TRM_Bojanowski_LS_2000_VAState.txt	application/xml	4959
 PEndor TRM Cowart LS 2000 DeckTech.txt	PEndor_TRM_Cowart_LS_2000_DeckTech.txt	application/xml	4910
@@ -23338,7 +23678,7 @@ PEndor TRM Davidson LS 2000 4745.txt	PEndor_TRM_Davidson_LS_2000_4745.txt	applic
 PEndor TRM Davidson LS 2000 DeckTech.txt	PEndor_TRM_Davidson_LS_2000_DeckTech.txt	application/xml	4915
 PEndor TRM Dong LS 2000 DeckTech.txt	PEndor_TRM_Dong_LS_2000_DeckTech.txt	application/xml	4666
 PEndor TRM Eier LS 2000 DeckTech.txt	PEndor_TRM_Eier_LS_2000_DeckTech.txt	application/xml	4764
-PEndor TRM Fitzgerald LS 1999 DeckTech.txt	PEndor_TRM_Fitzgerald_LS_1999_DeckTech.txt	application/xml	4438
+PEndor TRM Fitzgerald LS 1999 DeckTech.txt	PEndor_TRM_Fitzgerald_LS_1999_DeckTech.txt	application/xml	4711
 PEndor TRM Fojtik LS 2000 DeckTech.txt	PEndor_TRM_Fojtik_LS_2000_DeckTech.txt	application/xml	4898
 PEndor TRM Giberti LS 2000 DeckTech.txt	PEndor_TRM_Giberti_LS_2000_DeckTech.txt	application/xml	4845
 PEndor TRM Gordon LS 2000 2561.txt	PEndor_TRM_Gordon_LS_2000_2561.txt	application/xml	4820
@@ -23346,7 +23686,7 @@ PEndor TRM Gordon LS 2000 DeckTech.txt	PEndor_TRM_Gordon_LS_2000_DeckTech.txt	ap
 PEndor TRM Henderson LS 2000 DeckTech.txt	PEndor_TRM_Henderson_LS_2000_DeckTech.txt	application/xml	4749
 PEndor TRM Herren LS 2000 DeckTech.txt	PEndor_TRM_Herren_LS_2000_DeckTech.txt	application/xml	4844
 PEndor TRM Hodges LS 2000 DeckTech.txt	PEndor_TRM_Hodges_LS_2000_DeckTech.txt	application/xml	4865
-PEndor TRM Horn LS 1999 DeckTech.txt	PEndor_TRM_Horn_LS_1999_DeckTech.txt	application/xml	4507
+PEndor TRM Horn LS 1999 DeckTech.txt	PEndor_TRM_Horn_LS_1999_DeckTech.txt	application/xml	4675
 PEndor TRM Hunter LS 2000 DeckTech.txt	PEndor_TRM_Hunter_LS_2000_DeckTech.txt	application/xml	4903
 PEndor TRM Kessling LS 2000 5853.txt	PEndor_TRM_Kessling_LS_2000_5853.txt	application/xml	4817
 PEndor TRM Kessling LS 2000 DeckTech.txt	PEndor_TRM_Kessling_LS_2000_DeckTech.txt	application/xml	5018
@@ -23354,7 +23694,7 @@ PEndor TRM LaMere LS 2000 DeckTech.txt	PEndor_TRM_LaMere_LS_2000_DeckTech.txt	ap
 PEndor TRM Lafferty LS 1999 Worlds.txt	PEndor_TRM_Lafferty_LS_1999_Worlds.txt	application/xml	4781
 PEndor TRM Lapointe LS 2000 DeckTech.txt	PEndor_TRM_Lapointe_LS_2000_DeckTech.txt	application/xml	4734
 PEndor TRM Lingrell LS 1999 DeckTech.txt	PEndor_TRM_Lingrell_LS_1999_DeckTech.txt	application/xml	4400
-PEndor TRM Lush LS 1999 DeckTech.txt	PEndor_TRM_Lush_LS_1999_DeckTech.txt	application/xml	4410
+PEndor TRM Lush LS 1999 DeckTech.txt	PEndor_TRM_Lush_LS_1999_DeckTech.txt	application/xml	4688
 PEndor TRM Lush LS 2000 DeckTech.txt	PEndor_TRM_Lush_LS_2000_DeckTech.txt	application/xml	4654
 PEndor TRM Markley LS 1999 Wizards.txt	PEndor_TRM_Markley_LS_1999_Wizards.txt	application/xml	4386
 PEndor TRM McClure LS 2000 DeckTech.txt	PEndor_TRM_McClure_LS_2000_DeckTech.txt	application/xml	4801
@@ -23365,7 +23705,7 @@ PEndor TRM Olson LS 2000 DeckTech.txt	PEndor_TRM_Olson_LS_2000_DeckTech.txt	appl
 PEndor TRM Pistone LS 2000 8052.txt	PEndor_TRM_Pistone_LS_2000_8052.txt	application/xml	4861
 PEndor TRM Pistone LS 2000 DeckTech.txt	PEndor_TRM_Pistone_LS_2000_DeckTech.txt	application/xml	4839
 PEndor TRM Rebman LS 2000 DeckTech.txt	PEndor_TRM_Rebman_LS_2000_DeckTech.txt	application/xml	4745
-PEndor TRM Sokol LS 1999 DeckTech.txt	PEndor_TRM_Sokol_LS_1999_DeckTech.txt	application/xml	4526
+PEndor TRM Sokol LS 1999 DeckTech.txt	PEndor_TRM_Sokol_LS_1999_DeckTech.txt	application/xml	4797
 PEndor TRM Sumrall LS 2000 DeckTech.txt	PEndor_TRM_Sumrall_LS_2000_DeckTech.txt	application/xml	4868
 PEndor TRM Tessier LS 2000 DeckTech.txt	PEndor_TRM_Tessier_LS_2000_DeckTech.txt	application/xml	4790
 PEndor TRM Tomayko LS 2000 DeckTech.txt	PEndor_TRM_Tomayko_LS_2000_DeckTech.txt	application/xml	4742
@@ -23378,7 +23718,7 @@ PEndor TRSS Sagan LS 2000 DeckTech.txt	PEndor_TRSS_Sagan_LS_2000_DeckTech.txt	ap
 PEndor TRV20 Mitchell LS 2000 DeckTech.txt	PEndor_TRV20_Mitchell_LS_2000_DeckTech.txt	application/xml	4685
 PEndor TSMT Wodicka LS 2000 DeckTech.txt	PEndor_TSMT_Wodicka_LS_2000_DeckTech.txt	application/xml	4804
 PEndor TTC Hunter DS 2000 DeckTech.txt	PEndor_TTC_Hunter_DS_2000_DeckTech.txt	application/xml	4760
-PEndor TTS Kessling LS 1999 DeckTech.txt	PEndor_TTS_Kessling_LS_1999_DeckTech.txt	application/xml	4698
+PEndor TTS Kessling LS 1999 DeckTech.txt	PEndor_TTS_Kessling_LS_1999_DeckTech.txt	application/xml	4811
 PEndor TTS Linden LS 2000 DeckTech.txt	PEndor_TTS_Linden_LS_2000_DeckTech.txt	application/xml	4568
 PEndor TTS Wodicka LS 1999 DeckTech.txt	PEndor_TTS_Wodicka_LS_1999_DeckTech.txt	application/xml	4557
 PEndor TWMOTE Linden DS 2000 DeckTech.txt	PEndor_TWMOTE_Linden_DS_2000_DeckTech.txt	application/xml	5098
@@ -23386,9 +23726,9 @@ PEndor TatJP Austin DS 2000 6361.txt	PEndor_TatJP_Austin_DS_2000_6361.txt	applic
 PEndor TatJP Austin DS 2000 7064.txt	PEndor_TatJP_Austin_DS_2000_7064.txt	application/xml	4790
 PEndor TatJP Austin DS 2000 DeckTech.txt	PEndor_TatJP_Austin_DS_2000_DeckTech.txt	application/xml	4639
 PEndor TatJP Blake DS 2000 DeckTech.txt	PEndor_TatJP_Blake_DS_2000_DeckTech.txt	application/xml	4879
-PEndor TatJP Clemans DS 1999 DeckTech.txt	PEndor_TatJP_Clemans_DS_1999_DeckTech.txt	application/xml	4475
-PEndor TatJP Fojtik DS 1999 DeckTech.txt	PEndor_TatJP_Fojtik_DS_1999_DeckTech.txt	application/xml	4591
-PEndor TatJP Hall DS 1999 DeckTech.txt	PEndor_TatJP_Hall_DS_1999_DeckTech.txt	application/xml	4510
+PEndor TatJP Clemans DS 1999 DeckTech.txt	PEndor_TatJP_Clemans_DS_1999_DeckTech.txt	application/xml	4810
+PEndor TatJP Fojtik DS 1999 DeckTech.txt	PEndor_TatJP_Fojtik_DS_1999_DeckTech.txt	application/xml	4928
+PEndor TatJP Hall DS 1999 DeckTech.txt	PEndor_TatJP_Hall_DS_1999_DeckTech.txt	application/xml	4721
 PEndor TatJP Jern DS 1999 DeckTech.txt	PEndor_TatJP_Jern_DS_1999_DeckTech.txt	application/xml	4556
 PEndor TatJP Kim DS 2000 DeckTech.txt	PEndor_TatJP_Kim_DS_2000_DeckTech.txt	application/xml	4896
 PEndor TatJP Matt DS 2000 DeckTech.txt	PEndor_TatJP_Matt_DS_2000_DeckTech.txt	application/xml	4793
@@ -23398,11 +23738,11 @@ PEndor TatJP Prosak DS 1999 DeckTech.txt	PEndor_TatJP_Prosak_DS_1999_DeckTech.tx
 PEndor TatJP Ridder DS 2000 DeckTech.txt	PEndor_TatJP_Ridder_DS_2000_DeckTech.txt	application/xml	4703
 PEndor TatJP Schultz DS 2000 DeckTech.txt	PEndor_TatJP_Schultz_DS_2000_DeckTech.txt	application/xml	4671
 PEndor TatJP Warren DS 2000 DeckTech.txt	PEndor_TatJP_Warren_DS_2000_DeckTech.txt	application/xml	4873
-PEndor TatOcc 1 7 Yap DS 1999 DeckTech.txt	PEndor_TatOcc_1_7_Yap_DS_1999_DeckTech.txt	application/xml	4552
+PEndor TatOcc 1 7 Yap DS 1999 DeckTech.txt	PEndor_TatOcc_1_7_Yap_DS_1999_DeckTech.txt	application/xml	4897
 PEndor Texas-size ISB Operations VanDerM.txt	PEndor_Texas-size_ISB_Operations_VanDerM.txt	application/xml	2415
-PEndor Tie Scout SwarmRetrieval (expert.txt	PEndor_Tie_Scout_SwarmRetrieval_(expert.txt	application/xml	4432
+PEndor Tie Scout SwarmRetrieval (expert.txt	PEndor_Tie_Scout_SwarmRetrieval_(expert.txt	application/xml	4699
 PEndor UIH Hase LS 2000 DeckTech.txt	PEndor_UIH_Hase_LS_2000_DeckTech.txt	application/xml	4450
-PEndor VM Stratton DS 1999 DeckTech.txt	PEndor_VM_Stratton_DS_1999_DeckTech.txt	application/xml	4259
+PEndor VM Stratton DS 1999 DeckTech.txt	PEndor_VM_Stratton_DS_1999_DeckTech.txt	application/xml	4374
 PEndor VMV30 Stratton DS 2000 DeckTech.txt	PEndor_VMV30_Stratton_DS_2000_DeckTech.txt	application/xml	4763
 PEndor Vile Alexander DS 2000 DeckTech.txt	PEndor_Vile_Alexander_DS_2000_DeckTech.txt	application/xml	5115
 PEndor Vile Baker DS 2000 DeckTech.txt	PEndor_Vile_Baker_DS_2000_DeckTech.txt	application/xml	5058
@@ -23477,7 +23817,7 @@ PEndor Wakeelmui Elia DS 2000 DeckTech.txt	PEndor_Wakeelmui_Elia_DS_2000_DeckTec
 PEndor Y4MH Jern LS 2000 DeckTech.txt	PEndor_Y4MH_Jern_LS_2000_DeckTech.txt	application/xml	5051
 PEndor YI Lingrell LS 1999 DeckTech.txt	PEndor_YI_Lingrell_LS_1999_DeckTech.txt	application/xml	4560
 PEndor YNWACT Jacques LS 2000 DeckTech.txt	PEndor_YNWACT_Jacques_LS_2000_DeckTech.txt	application/xml	4765
-PEndor Yavin 4 Occupation Deck Reitzel D.txt	PEndor_Yavin_4_Occupation_Deck_Reitzel_D.txt	application/xml	4370
+PEndor Yavin 4 Occupation Deck Reitzel D.txt	PEndor_Yavin_4_Occupation_Deck_Reitzel_D.txt	application/xml	4727
 PHoth Balanced Smiley Deck Smith DS 1997.txt	PHoth_Balanced_Smiley_Deck_Smith_DS_1997.txt	application/xml	4761
 PHoth Echo Base Operations Deck Terrio L.txt	PHoth_Echo_Base_Operations_Deck_Terrio_L.txt	application/xml	4239
 PHoth Heir To the Empire Sutton DS 1997.txt	PHoth_Heir_To_the_Empire_Sutton_DS_1997.txt	application/xml	4586
@@ -25807,7 +26147,7 @@ PSE CC Troopers SOC DS 2001 OuterRim.txt	PSE_CC_Troopers_SOC_DS_2001_OuterRim.tx
 PSE Cloud City Carbonite Chamber Larry.txt	PSE_Cloud_City_Carbonite_Chamber_Larry.txt	application/xml	4460
 PSE Corvette Summer Hardy LS 1999 Red32.txt	PSE_Corvette_Summer_Hardy_LS_1999_Red32.txt	application/xml	4407
 PSE Court Goodwin DS 1998.txt	PSE_Court_Goodwin_DS_1998.txt	application/xml	4302
-PSE DSDB Thigpen LS 1999 Red32.txt	PSE_DSDB_Thigpen_LS_1999_Red32.txt	application/xml	4397
+PSE DSDB Thigpen LS 1999 Red32.txt	PSE_DSDB_Thigpen_LS_1999_Red32.txt	application/xml	4522
 PSE Deal Meyer DS 2001 OuterRim.txt	PSE_Deal_Meyer_DS_2001_OuterRim.txt	application/xml	4807
 PSE Deal Vanderlaan DS 2001 OuterRim.txt	PSE_Deal_Vanderlaan_DS_2001_OuterRim.txt	application/xml	4843
 PSE EPP & ECC Beatdown DS-61-4 LS 2001.txt	PSE_EPP_&_ECC_Beatdown_DS-61-4_LS_2001.txt	application/xml	4461
@@ -25829,7 +26169,7 @@ PSE RTP Guzman LS 2001 OuterRim.txt	PSE_RTP_Guzman_LS_2001_OuterRim.txt	applicat
 PSE Star Destroyer Launch Bay menace64.txt	PSE_Star_Destroyer_Launch_Bay_menace64.txt	application/xml	5316
 PSE TatJP Hardy DS 1999 PoweredA.txt	PSE_TatJP_Hardy_DS_1999_PoweredA.txt	application/xml	4496
 PSE TatJP Hardy DS 1999 Red32.txt	PSE_TatJP_Hardy_DS_1999_Red32.txt	application/xml	4741
-PSE TatJP Thigpen DS 1999 Red32.txt	PSE_TatJP_Thigpen_DS_1999_Red32.txt	application/xml	4412
+PSE TatJP Thigpen DS 1999 Red32.txt	PSE_TatJP_Thigpen_DS_1999_Red32.txt	application/xml	4726
 PSE Tatooine Jawa Camp Scorcher505 LS UTINNIif.txt	PSE_Tatooine_Jawa_Camp_Scorcher505_LS_UTINNIif.txt	application/xml	4114
 PSE Tiuli's Flawless Victory Anfossi DS.txt	PSE_Tiuli's_Flawless_Victory_Anfossi_DS.txt	application/xml	4719
 PSE Yavin 4 Docking Bay Skywalker LS.txt	PSE_Yavin_4_Docking_Bay_Skywalker_LS.txt	application/xml	4558

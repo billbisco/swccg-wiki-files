@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Imperial Command & •In Range played: GEMP has no card with its text; 218_1 (Imperial Command & In Range) stands in -->
     <card blueprintId="9_96" horizontal="false" title="We're In Attack Position Now"/>
     <card blueprintId="9_97" horizontal="false" title="Admiral Chiraneau"/>
     <card blueprintId="213_1" horizontal="false" title="Admiral Ozzel"/>
@@ -11,20 +12,20 @@
     <card blueprintId="200_77" horizontal="false" title="DS-61-5"/>
     <card blueprintId="200_78" horizontal="false" title="Darth Vader"/>
     <card blueprintId="202_10" horizontal="false" title="General Nevar"/>
-    <card blueprintId="200_81" horizontal="false" title="General Veers"/>
+    <card blueprintId="200_81o" horizontal="false" title="General Veers"/>
     <card blueprintId="10_40" horizontal="false" title="Grand Admiral Thrawn"/>
     <card blueprintId="200_82" horizontal="false" title="Grand Moff Tarkin"/>
     <card blueprintId="200_85" horizontal="false" title="Maarek Stele, The Emperor's Reach"/>
-    <card blueprintId="212_2" horizontal="false" title="Moff Gideon"/>
+    <card blueprintId="212_2o" horizontal="false" title="Moff Gideon"/>
     <card blueprintId="2_98" horizontal="false" title="Officer Evax"/>
     <card blueprintId="7_202" horizontal="false" title="Sergeant Major Bursk"/>
     <card blueprintId="7_205" horizontal="false" title="Sergeant Narthax"/>
-    <card blueprintId="206_11" horizontal="false" title="Veers"/>
+    <card blueprintId="206_11o" horizontal="false" title="Veers"/>
     <card blueprintId="208_38" horizontal="false" title="Alert My Star Destroyer!"/>
     <card blueprintId="200_107" horizontal="false" title="Image Of The Dark Lord"/>
     <card blueprintId="8_126" horizontal="false" title="Imperial Arrest Order"/>
     <card blueprintId="5_120" horizontal="false" title="Imperial Decree"/>
-    <card blueprintId="201_30" horizontal="false" title="Imperial Enforcement"/>
+    <card blueprintId="201_30o" horizontal="false" title="Imperial Enforcement"/>
     <card blueprintId="200_110" horizontal="false" title="Knowledge And Defense"/>
     <card blueprintId="1_227" horizontal="false" title="Presence Of The Force"/>
     <card blueprintId="1_227" horizontal="false" title="Presence Of The Force"/>
@@ -46,9 +47,9 @@
     <card blueprintId="7_282" horizontal="true" title="Executor: Docking Bay"/>
     <card blueprintId="3_143" horizontal="false" title="Hoth"/>
     <card blueprintId="3_144" horizontal="true" title="Hoth: Defensive Perimeter (3rd Marker)"/>
-    <card blueprintId="3_148" horizontal="true" title="Hoth: Ice Plains (5th Marker)"/>
+    <card blueprintId="208_49o" horizontal="true" title="Hoth: Ice Plains (5th Marker)"/>
     <card blueprintId="104_4" horizontal="true" title="Hoth: Mountains (6th Marker)"/>
-    <card blueprintId="3_149" horizontal="true" title="Hoth: North Ridge (4th Marker)"/>
+    <card blueprintId="217_12" horizontal="true" title="Hoth: North Ridge (4th Marker)"/>
     <card blueprintId="216_3" horizontal="false" title="Avenger"/>
     <card blueprintId="9_154" horizontal="false" title="Chimaera"/>
     <card blueprintId="4_167" horizontal="false" title="Executor"/>

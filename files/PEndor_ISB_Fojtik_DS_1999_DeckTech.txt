@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Jabba The Hutt played: GEMP has no card with its text; 6_109 (Jabba The Hutt) stands in -->
+    <!-- Abyssin Ornament played: GEMP has no card with its text; 6_151 (Abyssin Ornament) stands in -->
     <card blueprintId="7_299" horizontal="false" title="ISB Operations"/>
-    <card blueprintId="7_278" horizontal="true" title="Coruscant: Imperial Square"/>
-    <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
     <card blueprintId="7_195" horizontal="false" title="Outer Rim Scout"/>
     <card blueprintId="7_195" horizontal="false" title="Outer Rim Scout"/>
     <card blueprintId="7_195" horizontal="false" title="Outer Rim Scout"/>
@@ -19,6 +19,34 @@
     <card blueprintId="1_191" horizontal="false" title="Prophetess"/>
     <card blueprintId="7_168" horizontal="false" title="Boelo"/>
     <card blueprintId="7_169" horizontal="false" title="Brangus Glee"/>
+    <card blueprintId="6_149" horizontal="false" title="Scum And Villainy"/>
+    <card blueprintId="6_149" horizontal="false" title="Scum And Villainy"/>
+    <card blueprintId="4_134" horizontal="false" title="There Is No Try"/>
+    <card blueprintId="5_110o" horizontal="false" title="Ability, Ability, Ability"/>
+    <card blueprintId="8_131" horizontal="false" title="Search And Destroy"/>
+    <card blueprintId="1_228" horizontal="false" title="Reactor Terminal"/>
+    <card blueprintId="8_126" horizontal="false" title="Imperial Arrest Order"/>
+    <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
+    <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
+    <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
+    <card blueprintId="5_156" horizontal="false" title="Surprise"/>
+    <card blueprintId="2_131" horizontal="false" title="Evader"/>
+    <card blueprintId="2_131" horizontal="false" title="Evader"/>
+    <card blueprintId="7_257" horizontal="false" title="Masterful Move"/>
+    <card blueprintId="7_257" horizontal="false" title="Masterful Move"/>
+    <card blueprintId="7_257" horizontal="false" title="Masterful Move"/>
+    <card blueprintId="2_132o" horizontal="false" title="Ghhhk"/>
+    <card blueprintId="2_132o" horizontal="false" title="Ghhhk"/>
+    <card blueprintId="2_132o" horizontal="false" title="Ghhhk"/>
+    <card blueprintId="2_132o" horizontal="false" title="Ghhhk"/>
+    <card blueprintId="2_135" horizontal="false" title="Monnok"/>
+    <card blueprintId="3_128" horizontal="false" title="Imperial Supply"/>
+    <card blueprintId="3_128" horizontal="false" title="Imperial Supply"/>
+    <card blueprintId="8_149" horizontal="false" title="Main Course"/>
+    <card blueprintId="8_149" horizontal="false" title="Main Course"/>
+    <card blueprintId="6_151" horizontal="false" title="Abyssin Ornament"/>
+    <card blueprintId="6_151" horizontal="false" title="Abyssin Ornament"/>
+    <card blueprintId="7_278o" horizontal="false" title="Coruscant: Imperial Square"/>
     <card blueprintId="3_144" horizontal="true" title="Hoth: Defensive Perimeter (3rd Marker)"/>
     <card blueprintId="8_159" horizontal="true" title="Endor: Back Door"/>
     <card blueprintId="1_290" horizontal="true" title="Tatooine: Cantina"/>
@@ -33,30 +61,4 @@
     <card blueprintId="1_295" horizontal="true" title="Tatooine: Mos Eisley"/>
     <card blueprintId="7_304" horizontal="false" title="Jabba's Space Cruiser"/>
     <card blueprintId="7_301" horizontal="false" title="Bossk In Hound's Tooth"/>
-    <card blueprintId="6_149" horizontal="false" title="Scum And Villainy"/>
-    <card blueprintId="6_149" horizontal="false" title="Scum And Villainy"/>
-    <card blueprintId="5_156" horizontal="false" title="Surprise"/>
-    <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
-    <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
-    <card blueprintId="4_134" horizontal="false" title="There Is No Try"/>
-    <card blueprintId="2_131" horizontal="false" title="Evader"/>
-    <card blueprintId="2_131" horizontal="false" title="Evader"/>
-    <card blueprintId="7_257" horizontal="false" title="Masterful Move"/>
-    <card blueprintId="7_257" horizontal="false" title="Masterful Move"/>
-    <card blueprintId="7_257" horizontal="false" title="Masterful Move"/>
-    <card blueprintId="2_132" horizontal="false" title="Ghhhk"/>
-    <card blueprintId="2_132" horizontal="false" title="Ghhhk"/>
-    <card blueprintId="2_132" horizontal="false" title="Ghhhk"/>
-    <card blueprintId="2_132" horizontal="false" title="Ghhhk"/>
-    <card blueprintId="2_135" horizontal="false" title="Monnok"/>
-    <card blueprintId="5_110" horizontal="false" title="Ability, Ability, Ability"/>
-    <card blueprintId="8_131" horizontal="false" title="Search And Destroy"/>
-    <card blueprintId="3_128" horizontal="false" title="Imperial Supply"/>
-    <card blueprintId="3_128" horizontal="false" title="Imperial Supply"/>
-    <card blueprintId="8_149" horizontal="false" title="Main Course"/>
-    <card blueprintId="8_149" horizontal="false" title="Main Course"/>
-    <card blueprintId="6_151" horizontal="false" title="Abyssin Ornament"/>
-    <card blueprintId="6_151" horizontal="false" title="Abyssin Ornament"/>
-    <card blueprintId="1_228" horizontal="false" title="Reactor Terminal"/>
-    <card blueprintId="8_126" horizontal="false" title="Imperial Arrest Order"/>
 </deck>

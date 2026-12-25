@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- General Jar Jar played: GEMP has no card with its text; 14_10 (General Jar Jar) stands in -->
+    <!-- Fambaa played: GEMP has no card with its text; 14_59 (Fambaa) stands in -->
+    <card blueprintId="200_2" horizontal="false" title="Anakin Skywalker, Padawan Learner"/>
+    <card blueprintId="204_1o" horizontal="false" title="BB-8 (Beebee-Ate)"/>
+    <card blueprintId="214_16" horizontal="false" title="Beaumont Kin"/>
+    <card blueprintId="204_4" horizontal="false" title="Chewie With Bowcaster"/>
+    <card blueprintId="14_9" horizontal="false" title="Dams Denna"/>
+    <card blueprintId="14_9" horizontal="false" title="Dams Denna"/>
+    <card blueprintId="14_10" horizontal="false" title="General Jar Jar"/>
+    <card blueprintId="207_5o" horizontal="false" title="General Leia Organa"/>
+    <card blueprintId="215_15" horizontal="false" title="Larma D'Acy"/>
+    <card blueprintId="200_20" horizontal="false" title="Luke Skywalker"/>
+    <card blueprintId="208_8" horizontal="false" title="Luke Skywalker, The Rebellion's Hope"/>
+    <card blueprintId="216_38o" horizontal="false" title="Master Yoda"/>
+    <card blueprintId="14_20" horizontal="false" title="Officer Dolphe"/>
+    <card blueprintId="203_10" horizontal="false" title="Padme Naberrie"/>
+    <card blueprintId="204_8" horizontal="false" title="Poe Dameron"/>
+    <card blueprintId="213_40o" horizontal="false" title="Qui-Gon Jinn, Serene Jedi"/>
+    <card blueprintId="204_9o" horizontal="false" title="Rey"/>
+    <card blueprintId="209_11o" horizontal="false" title="Rose Tico"/>
+    <card blueprintId="209_11o" horizontal="false" title="Rose Tico"/>
+    <card blueprintId="204_11" horizontal="false" title="Solo"/>
+    <card blueprintId="211_55" horizontal="false" title="Vice Admiral Holdo"/>
+    <card blueprintId="200_35" horizontal="false" title="Anger, Fear, Aggression"/>
+    <card blueprintId="14_32" horizontal="false" title="Gungan Energy Shield"/>
+    <card blueprintId="14_32" horizontal="false" title="Gungan Energy Shield"/>
+    <card blueprintId="4_25" horizontal="false" title="Hiding In The Garbage"/>
+    <card blueprintId="211_52" horizontal="false" title="Squadron Assignments"/>
+    <card blueprintId="9_41" horizontal="false" title="Strike Planning"/>
+    <card blueprintId="200_47o" horizontal="false" title="Wokling"/>
+    <card blueprintId="216_24o" horizontal="false" title="Communing"/>
+    <card blueprintId="12_53" horizontal="false" title="All Wings Report In &amp; Darklighter Spin"/>
+    <card blueprintId="12_53" horizontal="false" title="All Wings Report In &amp; Darklighter Spin"/>
+    <card blueprintId="11_31" horizontal="false" title="Changing The Odds"/>
+    <card blueprintId="10_4" horizontal="false" title="Control &amp; Tunnel Vision"/>
+    <card blueprintId="216_28o" horizontal="false" title="Free Ride &amp; Endor Celebration"/>
+    <card blueprintId="216_28o" horizontal="false" title="Free Ride &amp; Endor Celebration"/>
+    <card blueprintId="10_8" horizontal="false" title="Houjix &amp; Out Of Nowhere"/>
+    <card blueprintId="216_39o" horizontal="false" title="I Am Part Of The Living Force"/>
+    <card blueprintId="4_52" horizontal="false" title="I Have A Bad Feeling About This"/>
+    <card blueprintId="200_54o" horizontal="false" title="Jedi Levitation"/>
+    <card blueprintId="1_105" horizontal="false" title="Rebel Barrier"/>
+    <card blueprintId="203_17" horizontal="false" title="Rebel Leadership"/>
+    <card blueprintId="207_14o" horizontal="false" title="They're Tracking Us"/>
+    <card blueprintId="14_46" horizontal="false" title="Wesa Gotta Grand Army"/>
+    <card blueprintId="14_46" horizontal="false" title="Wesa Gotta Grand Army"/>
+    <card blueprintId="14_46" horizontal="false" title="Wesa Gotta Grand Army"/>
+    <card blueprintId="14_46" horizontal="false" title="Wesa Gotta Grand Army"/>
+    <card blueprintId="14_46" horizontal="false" title="Wesa Gotta Grand Army"/>
+    <card blueprintId="204_23" horizontal="false" title="You Do Have Your Moments"/>
+    <card blueprintId="216_26o" horizontal="true" title="Dagobah: Yoda's Hut"/>
+    <card blueprintId="211_43" horizontal="false" title="Kamino"/>
+    <card blueprintId="211_42" horizontal="true" title="Kamino: Clone Birthing Center"/>
+    <card blueprintId="12_79" horizontal="true" title="Naboo: Battle Plains"/>
+    <card blueprintId="14_49" horizontal="true" title="Naboo: Boss Nass' Chambers"/>
+    <card blueprintId="111_2" horizontal="false" title="Artoo-Detoo In Red 5"/>
+    <card blueprintId="14_54" horizontal="false" title="Bravo 2"/>
+    <card blueprintId="213_58o" horizontal="false" title="Leia's Resistance Transport"/>
+    <card blueprintId="206_8" horizontal="false" title="The Falcon"/>
+    <card blueprintId="14_59" horizontal="false" title="Fambaa"/>
+    <card blueprintId="14_59" horizontal="false" title="Fambaa"/>
+    <card blueprintId="211_33" horizontal="false" title="Jedi Lightsaber"/>
+</deck>

@@ -1,16 +1,10 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Nar Shaddaa Wind Chimes played: GEMP has no card with its text; 6_72 (Nar Shaddaa Wind Chimes) stands in -->
+    <!-- Great Warrior played: GEMP has no card with its text; 4_77 (Great Warrior) stands in -->
     <card blueprintId="7_138" horizontal="false" title="Mind What You Have Learned"/>
-    <card blueprintId="4_84" horizontal="false" title="Dagobah"/>
-    <card blueprintId="4_89" horizontal="true" title="Dagobah: Yoda's Hut"/>
-    <card blueprintId="4_85" horizontal="true" title="Dagobah: Bog Clearing"/>
-    <card blueprintId="4_88" horizontal="true" title="Dagobah: Training Area"/>
-    <card blueprintId="4_87" horizontal="true" title="Dagobah: Swamp"/>
-    <card blueprintId="4_86" horizontal="true" title="Dagobah: Jungle"/>
-    <card blueprintId="4_77" horizontal="false" title="Great Warrior"/>
-    <card blueprintId="4_75" horizontal="false" title="A Jedi's Strength"/>
     <card blueprintId="4_2" horizontal="false" title="Yoda"/>
-    <card blueprintId="8_8" horizontal="false" title="Daughter Of Skywalker"/>
+    <card blueprintId="8_8o" horizontal="false" title="Daughter Of Skywalker"/>
     <card blueprintId="108_3" horizontal="false" title="Luke With Lightsaber"/>
     <card blueprintId="108_3" horizontal="false" title="Luke With Lightsaber"/>
     <card blueprintId="108_1" horizontal="false" title="Han With Heavy Blaster Pistol"/>
@@ -20,8 +14,6 @@
     <card blueprintId="7_5" horizontal="false" title="Bothan Spy"/>
     <card blueprintId="7_5" horizontal="false" title="Bothan Spy"/>
     <card blueprintId="2_23" horizontal="false" title="Wedge Antilles"/>
-    <card blueprintId="2_73" horizontal="false" title="Tantive IV"/>
-    <card blueprintId="7_149" horizontal="false" title="Spiral"/>
     <card blueprintId="1_66" horizontal="false" title="Traffic Control"/>
     <card blueprintId="7_60" horizontal="false" title="Draw Their Fire"/>
     <card blueprintId="7_70" horizontal="false" title="Mechanical Failure"/>
@@ -60,4 +52,14 @@
     <card blueprintId="6_77" horizontal="false" title="The Signal"/>
     <card blueprintId="6_64" horizontal="false" title="Don't Forget The Droids"/>
     <card blueprintId="6_64" horizontal="false" title="Don't Forget The Droids"/>
+    <card blueprintId="4_77" horizontal="false" title="Great Warrior"/>
+    <card blueprintId="4_75" horizontal="false" title="A Jedi's Strength"/>
+    <card blueprintId="4_84o" horizontal="false" title="Dagobah"/>
+    <card blueprintId="4_89" horizontal="true" title="Dagobah: Yoda's Hut"/>
+    <card blueprintId="4_85" horizontal="true" title="Dagobah: Bog Clearing"/>
+    <card blueprintId="4_88" horizontal="true" title="Dagobah: Training Area"/>
+    <card blueprintId="4_87" horizontal="true" title="Dagobah: Swamp"/>
+    <card blueprintId="4_86" horizontal="true" title="Dagobah: Jungle"/>
+    <card blueprintId="2_73" horizontal="false" title="Tantive IV"/>
+    <card blueprintId="7_149" horizontal="false" title="Spiral"/>
 </deck>

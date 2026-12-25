@@ -1,8 +1,10 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="7_4" horizontal="false" title="Ben Kenobi"/>
-    <card blueprintId="7_4" horizontal="false" title="Ben Kenobi"/>
-    <card blueprintId="7_4" horizontal="false" title="Ben Kenobi"/>
+    <!-- Nar Shaddaa Wind Chimes played: GEMP has no card with its text; 6_72 (Nar Shaddaa Wind Chimes) stands in -->
+    <!-- Millennium Falcon played: GEMP has no card with its text; 1_143 (Millennium Falcon) stands in -->
+    <card blueprintId="7_4o" horizontal="false" title="Ben Kenobi"/>
+    <card blueprintId="7_4o" horizontal="false" title="Ben Kenobi"/>
+    <card blueprintId="7_4o" horizontal="false" title="Ben Kenobi"/>
     <card blueprintId="108_4" horizontal="false" title="Obi-Wan With Lightsaber"/>
     <card blueprintId="108_3" horizontal="false" title="Luke With Lightsaber"/>
     <card blueprintId="108_3" horizontal="false" title="Luke With Lightsaber"/>
@@ -15,6 +17,16 @@
     <card blueprintId="7_5" horizontal="false" title="Bothan Spy"/>
     <card blueprintId="2_23" horizontal="false" title="Wedge Antilles"/>
     <card blueprintId="7_20" horizontal="false" title="Harc Seff"/>
+    <card blueprintId="2_41o" horizontal="false" title="What're You Tryin' To Push On Us?"/>
+    <card blueprintId="2_41o" horizontal="false" title="What're You Tryin' To Push On Us?"/>
+    <card blueprintId="1_62" horizontal="false" title="Revolution"/>
+    <card blueprintId="1_62" horizontal="false" title="Revolution"/>
+    <card blueprintId="8_35" horizontal="false" title="Battle Plan"/>
+    <card blueprintId="7_81" horizontal="false" title="Wise Advice"/>
+    <card blueprintId="4_30" horizontal="false" title="Order To Engage"/>
+    <card blueprintId="1_55" horizontal="false" title="Mantellian Savrip"/>
+    <card blueprintId="7_62" horizontal="false" title="Goo Nee Tay"/>
+    <card blueprintId="7_74" horizontal="false" title="Scrambled Transmission"/>
     <card blueprintId="4_67" horizontal="false" title="Tunnel Vision"/>
     <card blueprintId="4_67" horizontal="false" title="Tunnel Vision"/>
     <card blueprintId="4_67" horizontal="false" title="Tunnel Vision"/>
@@ -43,21 +55,11 @@
     <card blueprintId="7_133" horizontal="true" title="Tatooine: Tosche Station"/>
     <card blueprintId="1_139" horizontal="true" title="Yavin 4: Massassi War Room"/>
     <card blueprintId="4_89" horizontal="true" title="Dagobah: Yoda's Hut"/>
-    <card blueprintId="7_123" horizontal="false" title="Rendezvous Point"/>
+    <card blueprintId="7_123o" horizontal="false" title="Rendezvous Point"/>
     <card blueprintId="3_57" horizontal="true" title="Hoth: Echo Command Center (War Room)"/>
     <card blueprintId="1_143" horizontal="false" title="Millennium Falcon"/>
     <card blueprintId="7_149" horizontal="false" title="Spiral"/>
     <card blueprintId="2_73" horizontal="false" title="Tantive IV"/>
     <card blueprintId="103_1" horizontal="false" title="Gold Leader In Gold 1"/>
     <card blueprintId="103_2" horizontal="false" title="Red Leader In Red 1"/>
-    <card blueprintId="2_41" horizontal="false" title="What're You Tryin' To Push On Us?"/>
-    <card blueprintId="2_41" horizontal="false" title="What're You Tryin' To Push On Us?"/>
-    <card blueprintId="1_62" horizontal="false" title="Revolution"/>
-    <card blueprintId="1_62" horizontal="false" title="Revolution"/>
-    <card blueprintId="8_35" horizontal="false" title="Battle Plan"/>
-    <card blueprintId="7_81" horizontal="false" title="Wise Advice"/>
-    <card blueprintId="4_30" horizontal="false" title="Order To Engage"/>
-    <card blueprintId="1_55" horizontal="false" title="Mantellian Savrip"/>
-    <card blueprintId="7_62" horizontal="false" title="Goo Nee Tay"/>
-    <card blueprintId="7_74" horizontal="false" title="Scrambled Transmission"/>
 </deck>

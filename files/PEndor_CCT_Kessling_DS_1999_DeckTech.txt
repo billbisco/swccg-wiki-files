@@ -1,14 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="5_166" horizontal="true" title="Cloud City: Carbonite Chamber"/>
-    <card blueprintId="7_269" horizontal="true" title="Cloud City: Casino"/>
-    <card blueprintId="7_269" horizontal="true" title="Cloud City: Casino"/>
-    <card blueprintId="7_269" horizontal="true" title="Cloud City: Casino"/>
-    <card blueprintId="7_270" horizontal="true" title="Cloud City: Downtown Plaza"/>
-    <card blueprintId="7_271" horizontal="true" title="Cloud City: Interrogation Room"/>
-    <card blueprintId="7_272" horizontal="true" title="Cloud City: Port Town District"/>
-    <card blueprintId="5_172" horizontal="true" title="Cloud City: Security Tower"/>
-    <card blueprintId="6_162" horizontal="true" title="Jabba's Palace: Audience Chamber"/>
+    <!-- Darth Vader (Decipher Errata 1998) played: GEMP has no card with its text; 1_168 (Darth Vader) stands in -->
+    <!-- Jabba The Hutt played: GEMP has no card with its text; 6_109 (Jabba The Hutt) stands in -->
+    <!-- Blizzard 2 (Decipher Errata 1998) played: GEMP has no card with its text; 3_155 (Blizzard 2) stands in -->
+    <card blueprintId="7_296" horizontal="false" title="Carbon Chamber Testing"/>
     <card blueprintId="7_169" horizontal="false" title="Brangus Glee"/>
     <card blueprintId="1_168" horizontal="false" title="Darth Vader"/>
     <card blueprintId="1_168" horizontal="false" title="Darth Vader"/>
@@ -21,13 +16,13 @@
     <card blueprintId="6_101" horizontal="false" title="Ephant Mon"/>
     <card blueprintId="7_187" horizontal="false" title="Lobot"/>
     <card blueprintId="4_107" horizontal="false" title="Zuckuss"/>
-    <card blueprintId="3_155" horizontal="false" title="Blizzard 2"/>
-    <card blueprintId="8_170" horizontal="false" title="Tempest 1"/>
-    <card blueprintId="106_13" horizontal="false" title="Dreadnaught-Class Heavy Cruiser"/>
-    <card blueprintId="106_13" horizontal="false" title="Dreadnaught-Class Heavy Cruiser"/>
-    <card blueprintId="7_301" horizontal="false" title="Bossk In Hound's Tooth"/>
-    <card blueprintId="109_8" horizontal="false" title="Boba Fett In Slave I"/>
-    <card blueprintId="4_167" horizontal="false" title="Executor"/>
+    <card blueprintId="5_107" horizontal="false" title="Carbonite Chamber Console"/>
+    <card blueprintId="6_147" horizontal="false" title="Resistance"/>
+    <card blueprintId="7_240" horizontal="false" title="Secret Plans"/>
+    <card blueprintId="109_9" horizontal="false" title="Crush The Rebellion"/>
+    <card blueprintId="8_132" horizontal="false" title="Security Precautions"/>
+    <card blueprintId="2_128o" horizontal="false" title="There'll Be Hell To Pay"/>
+    <card blueprintId="2_128o" horizontal="false" title="There'll Be Hell To Pay"/>
     <card blueprintId="5_134" horizontal="false" title="Cloud City Sabacc"/>
     <card blueprintId="5_134" horizontal="false" title="Cloud City Sabacc"/>
     <card blueprintId="5_134" horizontal="false" title="Cloud City Sabacc"/>
@@ -52,12 +47,20 @@
     <card blueprintId="7_267" horizontal="false" title="Trooper Sabacc"/>
     <card blueprintId="7_267" horizontal="false" title="Trooper Sabacc"/>
     <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
-    <card blueprintId="6_147" horizontal="false" title="Resistance"/>
-    <card blueprintId="7_240" horizontal="false" title="Secret Plans"/>
-    <card blueprintId="109_9" horizontal="false" title="Crush The Rebellion"/>
-    <card blueprintId="8_132" horizontal="false" title="Security Precautions"/>
-    <card blueprintId="2_128" horizontal="false" title="There'll Be Hell To Pay"/>
-    <card blueprintId="2_128" horizontal="false" title="There'll Be Hell To Pay"/>
-    <card blueprintId="5_107" horizontal="false" title="Carbonite Chamber Console"/>
-    <card blueprintId="7_296" horizontal="false" title="Carbon Chamber Testing"/>
+    <card blueprintId="5_166" horizontal="true" title="Cloud City: Carbonite Chamber"/>
+    <card blueprintId="7_269" horizontal="true" title="Cloud City: Casino"/>
+    <card blueprintId="7_269" horizontal="true" title="Cloud City: Casino"/>
+    <card blueprintId="7_269" horizontal="true" title="Cloud City: Casino"/>
+    <card blueprintId="7_270" horizontal="true" title="Cloud City: Downtown Plaza"/>
+    <card blueprintId="7_271" horizontal="true" title="Cloud City: Interrogation Room"/>
+    <card blueprintId="7_272" horizontal="true" title="Cloud City: Port Town District"/>
+    <card blueprintId="5_172" horizontal="true" title="Cloud City: Security Tower"/>
+    <card blueprintId="6_162" horizontal="true" title="Jabba's Palace: Audience Chamber"/>
+    <card blueprintId="106_13" horizontal="false" title="Dreadnaught-Class Heavy Cruiser"/>
+    <card blueprintId="106_13" horizontal="false" title="Dreadnaught-Class Heavy Cruiser"/>
+    <card blueprintId="7_301" horizontal="false" title="Bossk In Hound's Tooth"/>
+    <card blueprintId="109_8" horizontal="false" title="Boba Fett In Slave I"/>
+    <card blueprintId="4_167" horizontal="false" title="Executor"/>
+    <card blueprintId="3_155" horizontal="false" title="Blizzard 2"/>
+    <card blueprintId="8_170" horizontal="false" title="Tempest 1"/>
 </deck>
