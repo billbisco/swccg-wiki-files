@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- BoShek (V) (Virtual Set 1: Legacy) (Numbered) played: GEMP has no card with its text; 1101_1 (BoShek) stands in -->
+    <!-- Romas "Lock" Navander (V) (Virtual Set 4: Battle Of Hoth) (Original) played: GEMP has no card with its text; 1104_17 (Romas 'Lock' Navander) stands in -->
+    <!-- Bionic Hand (V) (Virtual Set 6: City In The Clouds) (Original) played: GEMP has no card with its text; 1106_4 (Bionic Hand) stands in -->
+    <!-- Mercenary Armor (V) (Virtual Set 7: Shadows Of The Empire) (Original) played: GEMP has no card with its text; 1107_7 (Mercenary Armor) stands in -->
+    <!-- Sai'torr Kal Fas (V) (Virtual Set 1: Legacy) (Numbered) played: GEMP has no card with its text; 1101_6 (Sai'torr Kal Fas) stands in -->
+    <!-- Forest played: GEMP has no card with its text; 7_121 (Forest) stands in -->
+    <!-- Jungle played: GEMP has no card with its text; 7_122 (Jungle) stands in -->
+    <card blueprintId="7_135" horizontal="false" title="Dantooine Base Operations"/>
+    <card blueprintId="9_3" horizontal="false" title="Concentrate All Fire"/>
+    <card blueprintId="1101_1" horizontal="false" title="BoShek"/>
+    <card blueprintId="10_6" horizontal="false" title="Dash Rendar"/>
+    <card blueprintId="7_32" horizontal="false" title="Melas"/>
+    <card blueprintId="1107_10o" horizontal="false" title="Tawss Khaa"/>
+    <card blueprintId="12_16" horizontal="false" title="Master Qui-Gon"/>
+    <card blueprintId="9_6" horizontal="false" title="Admiral Ackbar"/>
+    <card blueprintId="10_3" horizontal="false" title="Chewbacca, Protector"/>
+    <card blueprintId="10_5" horizontal="false" title="Corran Horn"/>
+    <card blueprintId="9_12o" horizontal="false" title="First Officer Thaneespi"/>
+    <card blueprintId="8_15" horizontal="false" title="General Solo"/>
+    <card blueprintId="13_29o" horizontal="false" title="Leia, Rebel Princess"/>
+    <card blueprintId="10_10" horizontal="false" title="Luke Skywalker, Rebel Scout"/>
+    <card blueprintId="10_18" horizontal="false" title="Owen Lars &amp; Beru Lars"/>
+    <card blueprintId="1104_17" horizontal="false" title="Romas 'Lock' Navander"/>
+    <card blueprintId="7_40" horizontal="false" title="Ryle Torsyn"/>
+    <card blueprintId="13_33" horizontal="false" title="Obi-Wan Kenobi, Jedi Knight"/>
+    <card blueprintId="11_8" horizontal="false" title="Padme Naberrie"/>
+    <card blueprintId="14_20" horizontal="false" title="Officer Dolphe"/>
+    <card blueprintId="12_24" horizontal="false" title="Ric Olie"/>
+    <card blueprintId="1106_4" horizontal="false" title="Bionic Hand"/>
+    <card blueprintId="1107_7" horizontal="false" title="Mercenary Armor"/>
+    <card blueprintId="1107_7" horizontal="false" title="Mercenary Armor"/>
+    <card blueprintId="13_5" horizontal="false" title="An Unusual Amount Of Fear"/>
+    <card blueprintId="1101_6" horizontal="false" title="Sai'torr Kal Fas"/>
+    <card blueprintId="9_39" horizontal="false" title="Squadron Assignments"/>
+    <card blueprintId="1103_22o" horizontal="false" title="They're On Dantooine"/>
+    <card blueprintId="1106_6o" horizontal="false" title="Civil Disorder"/>
+    <card blueprintId="1_54o" horizontal="false" title="Lightsaber Proficiency"/>
+    <card blueprintId="9_38" horizontal="false" title="Menace Fades"/>
+    <card blueprintId="14_37" horizontal="false" title="They Win This Round"/>
+    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
+    <card blueprintId="10_1" horizontal="false" title="Alter &amp; Friendly Fire"/>
+    <card blueprintId="1_82" horizontal="false" title="Gift Of The Mentor"/>
+    <card blueprintId="10_8o" horizontal="false" title="Houjix &amp; Out Of Nowhere"/>
+    <card blueprintId="10_16" horizontal="false" title="Out of Commission &amp; Transmission Terminated"/>
+    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
+    <card blueprintId="1_122" horizontal="false" title="Dantooine"/>
+    <card blueprintId="7_119" horizontal="true" title="Desert"/>
+    <card blueprintId="7_121" horizontal="true" title="Forest"/>
+    <card blueprintId="7_122" horizontal="true" title="Jungle"/>
+    <card blueprintId="7_126" horizontal="true" title="Spaceport Docking Bay"/>
+    <card blueprintId="1_126" horizontal="false" title="Kessel"/>
+    <card blueprintId="6_83" horizontal="false" title="Kiffex"/>
+    <card blueprintId="14_54" horizontal="false" title="Bravo 2"/>
+    <card blueprintId="1106_5o" horizontal="false" title="Bright Hope"/>
+    <card blueprintId="7_141" horizontal="false" title="Gold 3"/>
+    <card blueprintId="9_74" horizontal="false" title="Home One"/>
+    <card blueprintId="9_76" horizontal="false" title="Liberty"/>
+    <card blueprintId="10_17" horizontal="false" title="Outrider"/>
+    <card blueprintId="103_2" horizontal="false" title="Red Leader In Red 1"/>
+    <card blueprintId="7_150" horizontal="false" title="X-wing Assault Squadron"/>
+    <card blueprintId="7_150" horizontal="false" title="X-wing Assault Squadron"/>
+    <card blueprintId="7_150" horizontal="false" title="X-wing Assault Squadron"/>
+    <card blueprintId="3_71o" horizontal="false" title="Anakin's Lightsaber"/>
+    <card blueprintId="1101_4o" horizontal="false" title="Han's Heavy Blaster Pistol"/>
+    <card blueprintId="9_90" horizontal="false" title="Luke's Lightsaber"/>
+    <card blueprintId="1_157o" horizontal="false" title="Obi-Wan's Lightsaber"/>
+    <card blueprintId="11_49" horizontal="false" title="Qui-Gon Jinn's Lightsaber"/>
+</deck>
