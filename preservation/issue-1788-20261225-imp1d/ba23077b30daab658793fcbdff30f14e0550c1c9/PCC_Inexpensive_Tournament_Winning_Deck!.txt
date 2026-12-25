@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <card blueprintId="1_164" horizontal="false" title="Admiral Motti"/>
+    <card blueprintId="1_166" horizontal="false" title="Colonel Wullf Yularen"/>
+    <card blueprintId="1_169" horizontal="false" title="Dathcha"/>
+    <card blueprintId="1_173" horizontal="false" title="DS-61-2"/>
+    <card blueprintId="1_174" horizontal="false" title="DS-61-3"/>
+    <card blueprintId="1_176" horizontal="false" title="Feltipern Trevagg"/>
+    <card blueprintId="1_176" horizontal="false" title="Feltipern Trevagg"/>
+    <card blueprintId="1_177" horizontal="false" title="Garindan"/>
+    <card blueprintId="1_178" horizontal="false" title="General Tagge"/>
+    <card blueprintId="1_178" horizontal="false" title="General Tagge"/>
+    <card blueprintId="2_91" horizontal="false" title="Imperial Commander"/>
+    <card blueprintId="2_91" horizontal="false" title="Imperial Commander"/>
+    <card blueprintId="2_92" horizontal="false" title="Imperial Squad Leader"/>
+    <card blueprintId="2_92" horizontal="false" title="Imperial Squad Leader"/>
+    <card blueprintId="1_184" horizontal="false" title="Labria"/>
+    <card blueprintId="1_184" horizontal="false" title="Labria"/>
+    <card blueprintId="1_185" horizontal="false" title="Lieutenant Tanbris"/>
+    <card blueprintId="2_95" horizontal="false" title="Lt. Pol Treidum"/>
+    <card blueprintId="2_97" horizontal="false" title="Mosep"/>
+    <card blueprintId="2_97" horizontal="false" title="Mosep"/>
+    <card blueprintId="2_98" horizontal="false" title="Officer Evax"/>
+    <card blueprintId="1_194" horizontal="false" title="Stormtrooper"/>
+    <card blueprintId="1_194" horizontal="false" title="Stormtrooper"/>
+    <card blueprintId="1_194" horizontal="false" title="Stormtrooper"/>
+    <card blueprintId="1_194" horizontal="false" title="Stormtrooper"/>
+    <card blueprintId="1_194" horizontal="false" title="Stormtrooper"/>
+    <card blueprintId="1_194" horizontal="false" title="Stormtrooper"/>
+    <card blueprintId="1_194" horizontal="false" title="Stormtrooper"/>
+    <card blueprintId="1_195" horizontal="false" title="Tonnika Sisters"/>
+    <card blueprintId="2_106" horizontal="false" title="Trooper Davin Felth"/>
+    <card blueprintId="2_107" horizontal="false" title="U-3PO (Yoo-Threepio)"/>
+    <card blueprintId="1_198" horizontal="false" title="Wuher"/>
+    <card blueprintId="1_215" horizontal="false" title="Expand The Empire"/>
+    <card blueprintId="2_121" horizontal="false" title="Imperial Justice"/>
+    <card blueprintId="2_121" horizontal="false" title="Imperial Justice"/>
+    <card blueprintId="1_228" horizontal="false" title="Reactor Terminal"/>
+    <card blueprintId="2_128" horizontal="false" title="There'll Be Hell To Pay"/>
+    <card blueprintId="2_129" horizontal="false" title="Undercover"/>
+    <card blueprintId="2_129" horizontal="false" title="Undercover"/>
+    <card blueprintId="2_132" horizontal="false" title="Ghhhk"/>
+    <card blueprintId="2_132" horizontal="false" title="Ghhhk"/>
+    <card blueprintId="2_132" horizontal="false" title="Ghhhk"/>
+    <card blueprintId="2_132" horizontal="false" title="Ghhhk"/>
+    <card blueprintId="2_132" horizontal="false" title="Ghhhk"/>
+    <card blueprintId="2_132" horizontal="false" title="Ghhhk"/>
+    <card blueprintId="2_132" horizontal="false" title="Ghhhk"/>
+    <card blueprintId="1_255" horizontal="false" title="Limited Resources"/>
+    <card blueprintId="1_255" horizontal="false" title="Limited Resources"/>
+    <card blueprintId="1_255" horizontal="false" title="Limited Resources"/>
+    <card blueprintId="1_255" horizontal="false" title="Limited Resources"/>
+    <card blueprintId="1_255" horizontal="false" title="Limited Resources"/>
+    <card blueprintId="1_255" horizontal="false" title="Limited Resources"/>
+    <card blueprintId="2_140" horizontal="false" title="Stunning Leader"/>
+    <card blueprintId="1_298" horizontal="true" title="Yavin 4: Jungle"/>
+    <card blueprintId="1_298" horizontal="true" title="Yavin 4: Jungle"/>
+    <card blueprintId="1_290" horizontal="true" title="Tatooine: Cantina"/>
+    <card blueprintId="1_293" horizontal="true" title="Tatooine: Jundland Wastes"/>
+    <card blueprintId="1_294" horizontal="true" title="Tatooine: Lars' Moisture Farm"/>
+    <card blueprintId="2_150" horizontal="true" title="Tatooine: Bluffs"/>
+    <card blueprintId="2_145" horizontal="true" title="Imperial Holotable"/>
+</deck>

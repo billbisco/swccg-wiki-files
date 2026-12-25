@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- Death Star played: GEMP has no card with its text; 2_143 (Death Star) stands in -->
+    <!-- Vader's Custom TIE played: GEMP has no card with its text; 1_306 (Vader's Custom TIE) stands in -->
+    <!-- Black 2 played: GEMP has no card with its text; 1_299 (Black 2) stands in -->
+    <!-- Black 3 played: GEMP has no card with its text; 1_300 (Black 3) stands in -->
+    <card blueprintId="1_168o" horizontal="false" title="Darth Vader"/>
+    <card blueprintId="1_179o" horizontal="false" title="Grand Moff Tarkin"/>
+    <card blueprintId="1_164o" horizontal="false" title="Admiral Motti"/>
+    <card blueprintId="1_178" horizontal="false" title="General Tagge"/>
+    <card blueprintId="1_194" horizontal="false" title="Stormtrooper"/>
+    <card blueprintId="1_194" horizontal="false" title="Stormtrooper"/>
+    <card blueprintId="1_194" horizontal="false" title="Stormtrooper"/>
+    <card blueprintId="1_194" horizontal="false" title="Stormtrooper"/>
+    <card blueprintId="1_194" horizontal="false" title="Stormtrooper"/>
+    <card blueprintId="1_194" horizontal="false" title="Stormtrooper"/>
+    <card blueprintId="1_194" horizontal="false" title="Stormtrooper"/>
+    <card blueprintId="1_194" horizontal="false" title="Stormtrooper"/>
+    <card blueprintId="1_194" horizontal="false" title="Stormtrooper"/>
+    <card blueprintId="1_194" horizontal="false" title="Stormtrooper"/>
+    <card blueprintId="2_86" horizontal="false" title="Death Star Gunner"/>
+    <card blueprintId="1_173o" horizontal="false" title="DS-61-2"/>
+    <card blueprintId="1_174o" horizontal="false" title="DS-61-3"/>
+    <card blueprintId="2_113o" horizontal="false" title="Laser Gate"/>
+    <card blueprintId="2_113o" horizontal="false" title="Laser Gate"/>
+    <card blueprintId="1_228" horizontal="false" title="Reactor Terminal"/>
+    <card blueprintId="2_130" horizontal="false" title="Commence Primary Ignition"/>
+    <card blueprintId="2_130" horizontal="false" title="Commence Primary Ignition"/>
+    <card blueprintId="2_143" horizontal="false" title="Death Star"/>
+    <card blueprintId="1_287" horizontal="true" title="Death Star: War Room"/>
+    <card blueprintId="1_283" horizontal="true" title="Death Star: Central Core"/>
+    <card blueprintId="1_285" horizontal="true" title="Death Star: Docking Bay 327"/>
+    <card blueprintId="101_4o" horizontal="true" title="Death Star: Docking Control Room 327"/>
+    <card blueprintId="2_144" horizontal="true" title="Death Star: Conference Room"/>
+    <card blueprintId="1_284" horizontal="true" title="Death Star: Detention Block Corridor"/>
+    <card blueprintId="4_165" horizontal="true" title="Star Destroyer: Launch Bay"/>
+    <card blueprintId="4_159" horizontal="true" title="Executor: Comm Station"/>
+    <card blueprintId="4_167" horizontal="false" title="Executor"/>
+    <card blueprintId="1_304" horizontal="false" title="TIE Fighter"/>
+    <card blueprintId="1_304" horizontal="false" title="TIE Fighter"/>
+    <card blueprintId="1_304" horizontal="false" title="TIE Fighter"/>
+    <card blueprintId="1_304" horizontal="false" title="TIE Fighter"/>
+    <card blueprintId="1_304" horizontal="false" title="TIE Fighter"/>
+    <card blueprintId="1_304" horizontal="false" title="TIE Fighter"/>
+    <card blueprintId="1_304" horizontal="false" title="TIE Fighter"/>
+    <card blueprintId="1_304" horizontal="false" title="TIE Fighter"/>
+    <card blueprintId="1_304" horizontal="false" title="TIE Fighter"/>
+    <card blueprintId="2_153" horizontal="false" title="TIE Assault Squadron"/>
+    <card blueprintId="2_153" horizontal="false" title="TIE Assault Squadron"/>
+    <card blueprintId="2_153" horizontal="false" title="TIE Assault Squadron"/>
+    <card blueprintId="1_302" horizontal="false" title="Imperial-Class Star Destroyer"/>
+    <card blueprintId="2_155" horizontal="false" title="Victory-Class Star Destroyer"/>
+    <card blueprintId="2_155" horizontal="false" title="Victory-Class Star Destroyer"/>
+    <card blueprintId="1_306" horizontal="false" title="Vader's Custom TIE"/>
+    <card blueprintId="1_299" horizontal="false" title="Black 2"/>
+    <card blueprintId="1_300" horizontal="false" title="Black 3"/>
+    <card blueprintId="3_157o" horizontal="false" title="Blizzard Walker"/>
+    <card blueprintId="1_308" horizontal="false" title="Lift Tube"/>
+    <card blueprintId="1_313o" horizontal="false" title="Boosted TIE Cannon"/>
+    <card blueprintId="2_158o" horizontal="false" title="Enhanced TIE Laser Cannon"/>
+    <card blueprintId="2_158o" horizontal="false" title="Enhanced TIE Laser Cannon"/>
+    <card blueprintId="1_323o" horizontal="false" title="Turbolaser Battery"/>
+    <card blueprintId="1_323o" horizontal="false" title="Turbolaser Battery"/>
+    <card blueprintId="3_158o" horizontal="false" title="AT-AT Cannon"/>
+    <card blueprintId="1_319o" horizontal="false" title="Laser Projector"/>
+    <card blueprintId="2_161o" horizontal="false" title="Superlaser"/>
+</deck>
