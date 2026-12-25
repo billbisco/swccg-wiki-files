@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- Snoova played: GEMP has no card with its text; 10_48 (Snoova) stands in -->
+    <!-- Rodian (V) (Virtual Set 3: Revolution) (Original) played: GEMP has no card with its text; 1103_45 (Rodian) stands in -->
+    <!-- Bossk (V) (Virtual Set 5: A Dark Time) (Original) played: GEMP has no card with its text; 1105_29 (Bossk) stands in -->
+    <!-- Greedo (V) (Virtual Set 3: Revolution) (Original) played: GEMP has no card with its text; 1103_32 (Greedo) stands in -->
+    <!-- Boba Fett (V) (Virtual Set 6: City In The Clouds) (Original) played: GEMP has no card with its text; 1106_29 (Boba Fett) stands in -->
+    <!-- Krayt Dragon Bones (V) (Virtual Set 4: Battle Of Hoth) (Original) played: GEMP has no card with its text; 1104_41 (Krayt Dragon Bones) stands in -->
+    <!-- Levitation Attack (V) (Virtual Set 6: City In The Clouds) (Original) played: GEMP has no card with its text; 1106_43 (Levitation Attack) stands in -->
+    <!-- Defensive Fire (V) (Virtual Set 5: A Dark Time) (Revised 2003) played: GEMP has no card with its text; 1105_33 (Defensive Fire) stands in; 2220_1058 (Defensive Fire, Legacy) has the same text -->
+    <!-- Jabba's Through With You played: GEMP has no card with its text; 7_255 (Jabba's Through With You) stands in -->
+    <!-- Jabba's Sail Barge played: GEMP has no card with its text; 6_172 (Jabba's Sail Barge) stands in -->
+    <!-- IG-88's Neural Inhibitor (V) (Virtual Set 5: A Dark Time) (Original) played: GEMP has no card with its text; 1105_41 (IG-88's Neural Inhibitor) stands in -->
+    <card blueprintId="110_6" horizontal="false" title="Court Of The Vile Gangster"/>
+    <card blueprintId="1106_42o" horizontal="false" title="Lando Calrissian"/>
+    <card blueprintId="10_48" horizontal="false" title="Snoova"/>
+    <card blueprintId="6_111o" horizontal="false" title="Kithaba"/>
+    <card blueprintId="1103_45" horizontal="false" title="Rodian"/>
+    <card blueprintId="7_188" horizontal="false" title="Lyn Me"/>
+    <card blueprintId="6_101" horizontal="false" title="Ephant Mon"/>
+    <card blueprintId="1106_46o" horizontal="false" title="The Emperor"/>
+    <card blueprintId="1105_29" horizontal="false" title="Bossk"/>
+    <card blueprintId="7_168" horizontal="false" title="Boelo"/>
+    <card blueprintId="1103_32" horizontal="false" title="Greedo"/>
+    <card blueprintId="110_7o" horizontal="false" title="Dengar With Blaster Carbine"/>
+    <card blueprintId="6_104o" horizontal="false" title="Gailid"/>
+    <card blueprintId="2_97o" horizontal="false" title="Mosep"/>
+    <card blueprintId="10_37" horizontal="false" title="Dr. Evazan &amp; Ponda Baba"/>
+    <card blueprintId="10_45" horizontal="false" title="Prince Xizor"/>
+    <card blueprintId="11_51" horizontal="false" title="Aurra Sing"/>
+    <card blueprintId="1106_29" horizontal="false" title="Boba Fett"/>
+    <card blueprintId="112_14" horizontal="false" title="Mighty Jabba"/>
+    <card blueprintId="109_6" horizontal="false" title="4-LOM With Concussion Rifle"/>
+    <card blueprintId="10_41" horizontal="false" title="Guri"/>
+    <card blueprintId="1105_40o" horizontal="false" title="IG-88"/>
+    <card blueprintId="13_69" horizontal="false" title="Fear Is My Ally"/>
+    <card blueprintId="1106_27o" horizontal="false" title="Ability, Ability, Ability"/>
+    <card blueprintId="1106_40o" horizontal="false" title="Jabba's Influence"/>
+    <card blueprintId="112_17" horizontal="false" title="Power Of The Hutt"/>
+    <card blueprintId="6_141o" horizontal="false" title="All Wrapped Up"/>
+    <card blueprintId="1104_41" horizontal="false" title="Krayt Dragon Bones"/>
+    <card blueprintId="8_131" horizontal="false" title="Search And Destroy"/>
+    <card blueprintId="6_144o" horizontal="false" title="Hutt Bounty"/>
+    <card blueprintId="5_128" horizontal="false" title="We're The Bait"/>
+    <card blueprintId="6_149" horizontal="false" title="Scum And Villainy"/>
+    <card blueprintId="3_99" horizontal="false" title="Death Mark"/>
+    <card blueprintId="1105_35o" horizontal="false" title="Desilijic Tattoo"/>
+    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
+    <card blueprintId="1103_41o" horizontal="false" title="Oo-ta Goo-ta, Solo?"/>
+    <card blueprintId="1103_41o" horizontal="false" title="Oo-ta Goo-ta, Solo?"/>
+    <card blueprintId="6_154" horizontal="false" title="Hidden Weapons"/>
+    <card blueprintId="5_160" horizontal="false" title="Weapon Levitation"/>
+    <card blueprintId="1106_43" horizontal="false" title="Levitation Attack"/>
+    <card blueprintId="5_150" horizontal="false" title="Release Your Anger"/>
+    <card blueprintId="1105_33" horizontal="false" title="Defensive Fire"/>
+    <card blueprintId="6_157" horizontal="false" title="None Shall Pass"/>
+    <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
+    <card blueprintId="7_255" horizontal="false" title="Jabba's Through With You"/>
+    <card blueprintId="6_162" horizontal="true" title="Jabba's Palace: Audience Chamber"/>
+    <card blueprintId="6_164" horizontal="true" title="Jabba's Palace: Dungeon"/>
+    <card blueprintId="6_170" horizontal="true" title="Tatooine: Great Pit Of Carkoon"/>
+    <card blueprintId="1_291" horizontal="true" title="Tatooine: Docking Bay 94"/>
+    <card blueprintId="7_289" horizontal="true" title="Spaceport Docking Bay"/>
+    <card blueprintId="6_167" horizontal="true" title="Jabba's Sail Barge: Passenger Deck"/>
+    <card blueprintId="110_12o" horizontal="false" title="Zuckuss In Mist Hunter"/>
+    <card blueprintId="1105_39o" horizontal="false" title="Hound's Tooth"/>
+    <card blueprintId="10_54" horizontal="false" title="Virago"/>
+    <card blueprintId="1105_46o" horizontal="false" title="Punishing One"/>
+    <card blueprintId="10_49" horizontal="false" title="Stinger"/>
+    <card blueprintId="6_172" horizontal="false" title="Jabba's Sail Barge"/>
+    <card blueprintId="13_53" horizontal="false" title="Aurra Sing's Blaster Rifle"/>
+    <card blueprintId="6_180o" horizontal="false" title="Vibro-Ax"/>
+    <card blueprintId="1105_41" horizontal="false" title="IG-88's Neural Inhibitor"/>
+    <card blueprintId="1106_30o" horizontal="false" title="Boba Fett's Blaster Rifle"/>
+</deck>

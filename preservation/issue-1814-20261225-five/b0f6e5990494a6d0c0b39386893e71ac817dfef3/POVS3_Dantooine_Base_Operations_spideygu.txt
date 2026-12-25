@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- Rebel Trooper (V) (Virtual Set 2: Our Most Desperate Hour) (Original) played: GEMP has no card with its text; 1102_19 (Rebel Trooper) stands in -->
+    <!-- Forest played: GEMP has no card with its text; 7_121 (Forest) stands in -->
+    <!-- Jungle played: GEMP has no card with its text; 7_122 (Jungle) stands in -->
+    <!-- Spaceport Street played: GEMP has no card with its text; 7_127 (Spaceport Street) stands in -->
+    <!-- Affect Mind (V) (Virtual Set 2: Our Most Desperate Hour) (Original) played: GEMP has no card with its text; 1102_1 (Affect Mind) stands in -->
+    <card blueprintId="7_135" horizontal="false" title="Dantooine Base Operations"/>
+    <card blueprintId="8_9" horizontal="false" title="Dresselian Commando"/>
+    <card blueprintId="8_9" horizontal="false" title="Dresselian Commando"/>
+    <card blueprintId="8_9" horizontal="false" title="Dresselian Commando"/>
+    <card blueprintId="8_9" horizontal="false" title="Dresselian Commando"/>
+    <card blueprintId="8_22" horizontal="false" title="Mon Mothma"/>
+    <card blueprintId="7_50" horizontal="false" title="Wookiee"/>
+    <card blueprintId="7_50" horizontal="false" title="Wookiee"/>
+    <card blueprintId="1102_19" horizontal="false" title="Rebel Trooper"/>
+    <card blueprintId="1102_19" horizontal="false" title="Rebel Trooper"/>
+    <card blueprintId="1102_19" horizontal="false" title="Rebel Trooper"/>
+    <card blueprintId="106_6o" horizontal="false" title="Rebel Trooper Recruit"/>
+    <card blueprintId="106_6o" horizontal="false" title="Rebel Trooper Recruit"/>
+    <card blueprintId="106_6o" horizontal="false" title="Rebel Trooper Recruit"/>
+    <card blueprintId="106_6o" horizontal="false" title="Rebel Trooper Recruit"/>
+    <card blueprintId="108_1" horizontal="false" title="Han With Heavy Blaster Pistol"/>
+    <card blueprintId="108_2" horizontal="false" title="Leia With Blaster Rifle"/>
+    <card blueprintId="108_3" horizontal="false" title="Luke With Lightsaber"/>
+    <card blueprintId="109_1" horizontal="false" title="Chewie With Blaster Rifle"/>
+    <card blueprintId="1103_22o" horizontal="false" title="They're On Dantooine"/>
+    <card blueprintId="9_43" horizontal="false" title="Superficial Damage"/>
+    <card blueprintId="13_5" horizontal="false" title="An Unusual Amount Of Fear"/>
+    <card blueprintId="7_58" horizontal="false" title="Docking And Repair Facilities"/>
+    <card blueprintId="7_61" horizontal="false" title="Entrenchment"/>
+    <card blueprintId="7_75" horizontal="false" title="S-foils"/>
+    <card blueprintId="7_75" horizontal="false" title="S-foils"/>
+    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
+    <card blueprintId="1102_18" horizontal="false" title="Rebel Reinforcements"/>
+    <card blueprintId="6_72" horizontal="false" title="Nar Shaddaa Wind Chimes"/>
+    <card blueprintId="7_102" horizontal="false" title="Slight Weapons Malfunction"/>
+    <card blueprintId="7_102" horizontal="false" title="Slight Weapons Malfunction"/>
+    <card blueprintId="7_84" horizontal="false" title="Balanced Attack"/>
+    <card blueprintId="1_122" horizontal="false" title="Dantooine"/>
+    <card blueprintId="106_2" horizontal="false" title="Corulag"/>
+    <card blueprintId="7_121" horizontal="true" title="Forest"/>
+    <card blueprintId="7_122" horizontal="true" title="Jungle"/>
+    <card blueprintId="7_126" horizontal="true" title="Spaceport Docking Bay"/>
+    <card blueprintId="7_127" horizontal="true" title="Spaceport Street"/>
+    <card blueprintId="9_58" horizontal="true" title="Home One: War Room"/>
+    <card blueprintId="7_150" horizontal="false" title="X-wing Assault Squadron"/>
+    <card blueprintId="7_150" horizontal="false" title="X-wing Assault Squadron"/>
+    <card blueprintId="7_150" horizontal="false" title="X-wing Assault Squadron"/>
+    <card blueprintId="7_150" horizontal="false" title="X-wing Assault Squadron"/>
+    <card blueprintId="2_74" horizontal="false" title="Y-wing Assault Squadron"/>
+    <card blueprintId="2_74" horizontal="false" title="Y-wing Assault Squadron"/>
+    <card blueprintId="2_74" horizontal="false" title="Y-wing Assault Squadron"/>
+    <card blueprintId="2_74" horizontal="false" title="Y-wing Assault Squadron"/>
+    <card blueprintId="9_65" horizontal="false" title="B-wing Attack Squadron"/>
+    <card blueprintId="9_65" horizontal="false" title="B-wing Attack Squadron"/>
+    <card blueprintId="9_65" horizontal="false" title="B-wing Attack Squadron"/>
+    <card blueprintId="109_2" horizontal="false" title="Lando In Millennium Falcon"/>
+    <card blueprintId="7_162" horizontal="false" title="X-wing Laser Cannon"/>
+    <card blueprintId="7_162" horizontal="false" title="X-wing Laser Cannon"/>
+    <card blueprintId="1_153o" horizontal="false" title="Blaster Rifle"/>
+    <card blueprintId="1_153o" horizontal="false" title="Blaster Rifle"/>
+    <card blueprintId="1_153o" horizontal="false" title="Blaster Rifle"/>
+    <card blueprintId="7_157" horizontal="false" title="Disruptor Pistol"/>
+    <card blueprintId="7_157" horizontal="false" title="Disruptor Pistol"/>
+    <card blueprintId="7_157" horizontal="false" title="Disruptor Pistol"/>
+    <card blueprintId="7_159o" horizontal="false" title="Intruder Missile"/>
+    <cardOutsideDeck blueprintId="13_15" horizontal="false" title="Do, Or Do Not"/>
+    <cardOutsideDeck blueprintId="13_4" horizontal="false" title="Aim High"/>
+    <cardOutsideDeck blueprintId="13_6" horizontal="false" title="Another Pathetic Lifeform"/>
+    <cardOutsideDeck blueprintId="13_8" horizontal="false" title="Battle Plan"/>
+    <cardOutsideDeck blueprintId="13_22" horizontal="false" title="He Can Go About His Business"/>
+    <cardOutsideDeck blueprintId="13_35" horizontal="false" title="Only Jedi Carry That Weapon"/>
+    <cardOutsideDeck blueprintId="13_37" horizontal="false" title="Ounee Ta"/>
+    <cardOutsideDeck blueprintId="13_44" horizontal="false" title="Ultimatum"/>
+    <cardOutsideDeck blueprintId="1102_1" horizontal="false" title="Affect Mind"/>
+    <cardOutsideDeck blueprintId="1103_23o" horizontal="false" title="Traffic Control"/>
+</deck>
