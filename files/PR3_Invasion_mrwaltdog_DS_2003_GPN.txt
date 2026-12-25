@@ -1,18 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Naboo: Theed Palace Generator Core (Dark) (PC Errata 2003 rules supplement) played: GEMP has no card with its text; 13_77 (Naboo: Theed Palace Generator Core) stands in -->
+    <!-- Trade Federation Droid Control Ship played: GEMP has no card with its text; 12_185 (Trade Federation Droid Control Ship) stands in -->
     <card blueprintId="14_113" horizontal="false" title="Invasion"/>
-    <card blueprintId="12_169" horizontal="false" title="Naboo"/>
-    <card blueprintId="14_114" horizontal="false" title="Blockade Flagship"/>
-    <card blueprintId="12_171" horizontal="true" title="Naboo: Swamp"/>
-    <card blueprintId="14_96" horizontal="false" title="Droid Racks"/>
-    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
-    <card blueprintId="13_60" horizontal="false" title="Colo Claw Fish"/>
-    <card blueprintId="9_126" horizontal="false" title="Inconsequential Losses"/>
-    <card blueprintId="13_69" horizontal="false" title="Fear Is My Ally"/>
-    <card blueprintId="12_164" horizontal="true" title="Blockade Flagship: Bridge"/>
-    <card blueprintId="12_170" horizontal="true" title="Naboo: Battle Plains"/>
-    <card blueprintId="13_77" horizontal="true" title="Naboo: Theed Palace Generator Core"/>
-    <card blueprintId="12_174" horizontal="true" title="Naboo: Theed Palace Throne Room"/>
+    <card blueprintId="14_67" horizontal="false" title="Nothing Can Get Through Our Shield"/>
     <card blueprintId="14_81" horizontal="false" title="Nute Gunray, Neimoidian Viceroy"/>
     <card blueprintId="14_86" horizontal="false" title="Rune Haako, Legal Counsel"/>
     <card blueprintId="14_86" horizontal="false" title="Rune Haako, Legal Counsel"/>
@@ -36,22 +27,34 @@
     <card blueprintId="12_118" horizontal="false" title="Security Battle Droid"/>
     <card blueprintId="14_89" horizontal="false" title="SSA-1015"/>
     <card blueprintId="14_90" horizontal="false" title="SSA-306"/>
-    <card blueprintId="14_116" horizontal="false" title="DFS-1015"/>
-    <card blueprintId="14_118" horizontal="false" title="DFS-327"/>
-    <card blueprintId="14_115" horizontal="false" title="DFS Squadron Starfighter"/>
-    <card blueprintId="14_115" horizontal="false" title="DFS Squadron Starfighter"/>
-    <card blueprintId="14_115" horizontal="false" title="DFS Squadron Starfighter"/>
-    <card blueprintId="12_185" horizontal="false" title="Trade Federation Droid Control Ship"/>
-    <card blueprintId="14_122" horizontal="false" title="Multi Troop Transport"/>
-    <card blueprintId="14_124" horizontal="false" title="TT-6"/>
-    <card blueprintId="14_125" horizontal="false" title="TT-9"/>
+    <card blueprintId="14_96" horizontal="false" title="Droid Racks"/>
+    <card blueprintId="13_60o" horizontal="false" title="Colo Claw Fish"/>
+    <card blueprintId="9_126" horizontal="false" title="Inconsequential Losses"/>
+    <card blueprintId="13_69" horizontal="false" title="Fear Is My Ally"/>
     <card blueprintId="14_93" horizontal="false" title="Activate The Droids"/>
     <card blueprintId="14_98" horizontal="false" title="Naboo Occupation"/>
     <card blueprintId="1_228" horizontal="false" title="Reactor Terminal"/>
+    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
     <card blueprintId="14_102" horizontal="false" title="Drop Your Weapons"/>
     <card blueprintId="14_102" horizontal="false" title="Drop Your Weapons"/>
     <card blueprintId="14_102" horizontal="false" title="Drop Your Weapons"/>
     <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
+    <card blueprintId="12_169" horizontal="false" title="Naboo"/>
+    <card blueprintId="12_171" horizontal="true" title="Naboo: Swamp"/>
+    <card blueprintId="12_164" horizontal="true" title="Blockade Flagship: Bridge"/>
+    <card blueprintId="12_170o" horizontal="true" title="Naboo: Battle Plains"/>
+    <card blueprintId="13_77" horizontal="true" title="Naboo: Theed Palace Generator Core"/>
+    <card blueprintId="12_174" horizontal="true" title="Naboo: Theed Palace Throne Room"/>
+    <card blueprintId="14_114" horizontal="false" title="Blockade Flagship"/>
+    <card blueprintId="14_116" horizontal="false" title="DFS-1015"/>
+    <card blueprintId="14_118" horizontal="false" title="DFS-327"/>
+    <card blueprintId="14_115o" horizontal="false" title="DFS Squadron Starfighter"/>
+    <card blueprintId="14_115o" horizontal="false" title="DFS Squadron Starfighter"/>
+    <card blueprintId="14_115o" horizontal="false" title="DFS Squadron Starfighter"/>
+    <card blueprintId="12_185" horizontal="false" title="Trade Federation Droid Control Ship"/>
+    <card blueprintId="14_122" horizontal="false" title="Multi Troop Transport"/>
+    <card blueprintId="14_124" horizontal="false" title="TT-6"/>
+    <card blueprintId="14_125" horizontal="false" title="TT-9"/>
     <card blueprintId="12_186" horizontal="false" title="Battle Droid Blaster Rifle"/>
     <card blueprintId="12_186" horizontal="false" title="Battle Droid Blaster Rifle"/>
     <card blueprintId="12_186" horizontal="false" title="Battle Droid Blaster Rifle"/>
@@ -59,5 +62,4 @@
     <card blueprintId="14_127" horizontal="false" title="Droid Starfighter Laser Cannons"/>
     <card blueprintId="14_127" horizontal="false" title="Droid Starfighter Laser Cannons"/>
     <card blueprintId="14_127" horizontal="false" title="Droid Starfighter Laser Cannons"/>
-    <card blueprintId="14_67" horizontal="false" title="Nothing Can Get Through Our Shield"/>
 </deck>
