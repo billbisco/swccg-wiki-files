@@ -1,19 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="7_136" horizontal="false" title="Hidden Base"/>
-    <card blueprintId="7_123" horizontal="false" title="Rendezvous Point"/>
-    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
-    <card blueprintId="9_39" horizontal="false" title="Squadron Assignments"/>
-    <card blueprintId="8_40" horizontal="false" title="Insurrection"/>
-    <card blueprintId="9_41" horizontal="false" title="Strike Planning"/>
-    <card blueprintId="6_83" horizontal="false" title="Kiffex"/>
-    <card blueprintId="106_2" horizontal="false" title="Corulag"/>
-    <card blueprintId="2_64" horizontal="false" title="Kashyyyk"/>
-    <card blueprintId="8_68" horizontal="false" title="Endor"/>
-    <card blueprintId="1_126" horizontal="false" title="Kessel"/>
-    <card blueprintId="4_84" horizontal="false" title="Dagobah"/>
-    <card blueprintId="4_89" horizontal="true" title="Dagobah: Yoda's Hut"/>
-    <card blueprintId="9_57" horizontal="true" title="Home One: Docking Bay"/>
+    <!-- Kal'Falnl C'ndros (Decipher Errata 1998) played: GEMP has no card with its text; 1_15 (Kal'Falnl C'ndros) stands in -->
+    <!-- Red 6 played: GEMP has no card with its text; 2_72 (Red 6) stands in -->
+    <card blueprintId="7_136o" horizontal="false" title="Hidden Base"/>
     <card blueprintId="9_13" horizontal="false" title="General Calrissian"/>
     <card blueprintId="108_1" horizontal="false" title="Han With Heavy Blaster Pistol"/>
     <card blueprintId="108_1" horizontal="false" title="Han With Heavy Blaster Pistol"/>
@@ -21,7 +10,7 @@
     <card blueprintId="108_2" horizontal="false" title="Leia With Blaster Rifle"/>
     <card blueprintId="108_3" horizontal="false" title="Luke With Lightsaber"/>
     <card blueprintId="108_3" horizontal="false" title="Luke With Lightsaber"/>
-    <card blueprintId="9_12" horizontal="false" title="First Officer Thaneespi"/>
+    <card blueprintId="9_12o" horizontal="false" title="First Officer Thaneespi"/>
     <card blueprintId="1_13" horizontal="false" title="Jek Porkins"/>
     <card blueprintId="1_15" horizontal="false" title="Kal'Falnl C'ndros"/>
     <card blueprintId="9_21" horizontal="false" title="Lieutenant Blount"/>
@@ -32,20 +21,17 @@
     <card blueprintId="7_20" horizontal="false" title="Harc Seff"/>
     <card blueprintId="9_25" horizontal="false" title="Major Haash'n"/>
     <card blueprintId="1_32" horizontal="false" title="WED-9-M1 'Bantha' Droid"/>
-    <card blueprintId="9_74" horizontal="false" title="Home One"/>
-    <card blueprintId="2_73" horizontal="false" title="Tantive IV"/>
-    <card blueprintId="9_76" horizontal="false" title="Liberty"/>
-    <card blueprintId="7_149" horizontal="false" title="Spiral"/>
-    <card blueprintId="9_68" horizontal="false" title="Gold Squadron 1"/>
-    <card blueprintId="9_81" horizontal="false" title="Red Squadron 1"/>
-    <card blueprintId="2_72" horizontal="false" title="Red 6"/>
-    <card blueprintId="2_41" horizontal="false" title="What're You Tryin' To Push On Us?"/>
-    <card blueprintId="2_41" horizontal="false" title="What're You Tryin' To Push On Us?"/>
+    <card blueprintId="9_39" horizontal="false" title="Squadron Assignments"/>
+    <card blueprintId="8_40" horizontal="false" title="Insurrection"/>
+    <card blueprintId="9_41" horizontal="false" title="Strike Planning"/>
+    <card blueprintId="2_41o" horizontal="false" title="What're You Tryin' To Push On Us?"/>
+    <card blueprintId="2_41o" horizontal="false" title="What're You Tryin' To Push On Us?"/>
     <card blueprintId="7_60" horizontal="false" title="Draw Their Fire"/>
     <card blueprintId="9_33" horizontal="false" title="Honor Of The Jedi"/>
     <card blueprintId="7_81" horizontal="false" title="Wise Advice"/>
     <card blueprintId="8_35" horizontal="false" title="Battle Plan"/>
     <card blueprintId="9_37" horizontal="false" title="Let's Keep A Little Optimism Here"/>
+    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
     <card blueprintId="2_49" horizontal="false" title="Grimtaash"/>
     <card blueprintId="1_101" horizontal="false" title="On The Edge"/>
     <card blueprintId="1_101" horizontal="false" title="On The Edge"/>
@@ -58,4 +44,20 @@
     <card blueprintId="5_68" horizontal="false" title="Shocking Information"/>
     <card blueprintId="1_70" horizontal="false" title="A Few Maneuvers"/>
     <card blueprintId="1_70" horizontal="false" title="A Few Maneuvers"/>
+    <card blueprintId="7_123o" horizontal="false" title="Rendezvous Point"/>
+    <card blueprintId="6_83" horizontal="false" title="Kiffex"/>
+    <card blueprintId="106_2" horizontal="false" title="Corulag"/>
+    <card blueprintId="2_64" horizontal="false" title="Kashyyyk"/>
+    <card blueprintId="8_68" horizontal="false" title="Endor"/>
+    <card blueprintId="1_126" horizontal="false" title="Kessel"/>
+    <card blueprintId="4_84o" horizontal="false" title="Dagobah"/>
+    <card blueprintId="4_89" horizontal="true" title="Dagobah: Yoda's Hut"/>
+    <card blueprintId="9_57" horizontal="true" title="Home One: Docking Bay"/>
+    <card blueprintId="9_74" horizontal="false" title="Home One"/>
+    <card blueprintId="2_73" horizontal="false" title="Tantive IV"/>
+    <card blueprintId="9_76" horizontal="false" title="Liberty"/>
+    <card blueprintId="7_149" horizontal="false" title="Spiral"/>
+    <card blueprintId="9_68" horizontal="false" title="Gold Squadron 1"/>
+    <card blueprintId="9_81" horizontal="false" title="Red Squadron 1"/>
+    <card blueprintId="2_72" horizontal="false" title="Red 6"/>
 </deck>

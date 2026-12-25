@@ -1,12 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="7_275" horizontal="false" title="Coruscant"/>
-    <card blueprintId="1_290" horizontal="true" title="Tatooine: Cantina"/>
-    <card blueprintId="1_293" horizontal="true" title="Tatooine: Jundland Wastes"/>
-    <card blueprintId="1_294" horizontal="true" title="Tatooine: Lars' Moisture Farm"/>
-    <card blueprintId="6_171" horizontal="true" title="Tatooine: Jabba's Palace"/>
-    <card blueprintId="6_162" horizontal="true" title="Jabba's Palace: Audience Chamber"/>
-    <card blueprintId="6_162" horizontal="true" title="Jabba's Palace: Audience Chamber"/>
+    <!-- Abyssin Ornament played: GEMP has no card with its text; 6_151 (Abyssin Ornament) stands in -->
+    <!-- Jabba's Through With You played: GEMP has no card with its text; 7_255 (Jabba's Through With You) stands in -->
+    <card blueprintId="7_299" horizontal="false" title="ISB Operations"/>
     <card blueprintId="6_95" horizontal="false" title="Bane Malar"/>
     <card blueprintId="110_10" horizontal="false" title="Mara Jade, The Emperor's Hand"/>
     <card blueprintId="110_10" horizontal="false" title="Mara Jade, The Emperor's Hand"/>
@@ -30,25 +26,13 @@
     <card blueprintId="7_195" horizontal="false" title="Outer Rim Scout"/>
     <card blueprintId="7_195" horizontal="false" title="Outer Rim Scout"/>
     <card blueprintId="7_195" horizontal="false" title="Outer Rim Scout"/>
-    <card blueprintId="1_163" horizontal="false" title="5D6-RA-7 (Fivedesix)"/>
-    <card blueprintId="1_163" horizontal="false" title="5D6-RA-7 (Fivedesix)"/>
+    <card blueprintId="1_163o" horizontal="false" title="5D6-RA-7 (Fivedesix)"/>
+    <card blueprintId="1_163o" horizontal="false" title="5D6-RA-7 (Fivedesix)"/>
     <card blueprintId="109_6" horizontal="false" title="4-LOM With Concussion Rifle"/>
     <card blueprintId="109_11" horizontal="false" title="IG-88 With Riot Gun"/>
-    <card blueprintId="2_107" horizontal="false" title="U-3PO (Yoo-Threepio)"/>
+    <card blueprintId="2_107o" horizontal="false" title="U-3PO (Yoo-Threepio)"/>
     <card blueprintId="6_138" horizontal="false" title="Bubo"/>
-    <card blueprintId="109_8" horizontal="false" title="Boba Fett In Slave I"/>
-    <card blueprintId="7_301" horizontal="false" title="Bossk In Hound's Tooth"/>
-    <card blueprintId="109_10" horizontal="false" title="Dengar In Punishing One"/>
-    <card blueprintId="7_304" horizontal="false" title="Jabba's Space Cruiser"/>
-    <card blueprintId="110_12" horizontal="false" title="Zuckuss In Mist Hunter"/>
-    <card blueprintId="110_11" horizontal="false" title="Mara Jade's Lightsaber"/>
-    <card blueprintId="6_151" horizontal="false" title="Abyssin Ornament"/>
-    <card blueprintId="6_151" horizontal="false" title="Abyssin Ornament"/>
-    <card blueprintId="8_135" horizontal="false" title="Always Thinking With Your Stomach"/>
-    <card blueprintId="7_255" horizontal="false" title="Jabba's Through With You"/>
-    <card blueprintId="2_139" horizontal="false" title="Sniper"/>
-    <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
-    <card blueprintId="5_110" horizontal="false" title="Ability, Ability, Ability"/>
+    <card blueprintId="5_110o" horizontal="false" title="Ability, Ability, Ability"/>
     <card blueprintId="7_218" horizontal="false" title="A Bright Center To The Universe"/>
     <card blueprintId="4_116" horizontal="false" title="Bad Feeling Have I"/>
     <card blueprintId="4_118" horizontal="false" title="Broken Concentration"/>
@@ -60,5 +44,23 @@
     <card blueprintId="6_149" horizontal="false" title="Scum And Villainy"/>
     <card blueprintId="6_149" horizontal="false" title="Scum And Villainy"/>
     <card blueprintId="8_132" horizontal="false" title="Security Precautions"/>
-    <card blueprintId="7_299" horizontal="false" title="ISB Operations"/>
+    <card blueprintId="6_151" horizontal="false" title="Abyssin Ornament"/>
+    <card blueprintId="6_151" horizontal="false" title="Abyssin Ornament"/>
+    <card blueprintId="8_135" horizontal="false" title="Always Thinking With Your Stomach"/>
+    <card blueprintId="7_255" horizontal="false" title="Jabba's Through With You"/>
+    <card blueprintId="2_139" horizontal="false" title="Sniper"/>
+    <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
+    <card blueprintId="7_275" horizontal="false" title="Coruscant"/>
+    <card blueprintId="1_290" horizontal="true" title="Tatooine: Cantina"/>
+    <card blueprintId="1_293" horizontal="true" title="Tatooine: Jundland Wastes"/>
+    <card blueprintId="1_294" horizontal="true" title="Tatooine: Lars' Moisture Farm"/>
+    <card blueprintId="6_171" horizontal="true" title="Tatooine: Jabba's Palace"/>
+    <card blueprintId="6_162" horizontal="true" title="Jabba's Palace: Audience Chamber"/>
+    <card blueprintId="6_162" horizontal="true" title="Jabba's Palace: Audience Chamber"/>
+    <card blueprintId="109_8" horizontal="false" title="Boba Fett In Slave I"/>
+    <card blueprintId="7_301" horizontal="false" title="Bossk In Hound's Tooth"/>
+    <card blueprintId="109_10" horizontal="false" title="Dengar In Punishing One"/>
+    <card blueprintId="7_304" horizontal="false" title="Jabba's Space Cruiser"/>
+    <card blueprintId="110_12o" horizontal="false" title="Zuckuss In Mist Hunter"/>
+    <card blueprintId="110_11" horizontal="false" title="Mara Jade's Lightsaber"/>
 </deck>

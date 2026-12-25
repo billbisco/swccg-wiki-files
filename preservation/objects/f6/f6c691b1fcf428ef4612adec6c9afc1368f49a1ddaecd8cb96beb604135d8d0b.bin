@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- Endor Operations / Imperial Outpost played: GEMP has no card with its text; 8_167 (Endor Operations) stands in -->
+    <!-- Admiral Ozzel (PC Errata 2018 E card) played: GEMP has no card with its text; 3_82 (Admiral Ozzel) stands in -->
+    <!-- Darth Maul With Lightsaber played: GEMP has no card with its text; 14_77 (Darth Maul With Lightsaber) stands in -->
+    <!-- Darth Vader (V) played: GEMP has no card with its text; 200_78 (Darth Vader) stands in -->
+    <!-- Dr. Evazan & •Ponda Baba played: GEMP has no card with its text; 10_37 (Dr. Evazan & Ponda Baba) stands in -->
+    <!-- Emperor Palpatine played: GEMP has no card with its text; 9_109 (Emperor Palpatine) stands in -->
+    <!-- General Grievous played: GEMP has no card with its text; 203_27 (General Grievous) stands in -->
+    <!-- Grand Admiral Thrawn (V) played: GEMP has no card with its text; 207_21 (Grand Admiral Thrawn) stands in -->
+    <!-- Grand Moff Tarkin (V) played: GEMP has no card with its text; 200_82 (Grand Moff Tarkin) stands in -->
+    <!-- Kir Kanos (V) played: GEMP has no card with its text; 208_32 (Kir Kanos) stands in -->
+    <!-- Lord Sidious played: GEMP has no card with its text; 208_35 (Lord Sidious) stands in -->
+    <!-- Moff Jerjerrod played: GEMP has no card with its text; 9_117 (Moff Jerjerrod) stands in -->
+    <!-- P-59 played: GEMP has no card with its text; 12_114 (P-59) stands in -->
+    <!-- Endor Shield (V) played: GEMP has no card with its text; 201_29 (Endor Shield) stands in -->
+    <!-- Image Of The Dark Lord (V) played: GEMP has no card with its text; 200_107 (Image Of The Dark Lord) stands in -->
+    <!-- Imperial Arrest Order & •Secret Plans played: GEMP has no card with its text; 12_135 (Imperial Arrest Order & Secret Plans) stands in -->
+    <!-- Imperial Decree (V) played: GEMP has no card with its text; 200_108 (Imperial Decree) stands in -->
+    <!-- Knowledge And Defense (V) (PC Errata 2016 errata post) played: GEMP has no card with its text; 200_110 (Knowledge And Defense) stands in -->
+    <!-- Lateral Damage played: GEMP has no card with its text; 1_222 (Lateral Damage) stands in -->
+    <!-- Much Anger In Him played: GEMP has no card with its text; 4_128 (Much Anger In Him) stands in -->
+    <!-- No Escape played: GEMP has no card with its text; 112_16 (No Escape) stands in -->
+    <!-- Something Special Planned For Them (V) played: GEMP has no card with its text; 200_112 (Something Special Planned For Them) stands in -->
+    <!-- Tarkin's Bounty (V) played: GEMP has no card with its text; 208_41 (Tarkin's Bounty) stands in -->
+    <!-- The Phantom Menace (AI) played: GEMP has no card with its text; 12_140 (The Phantom Menace) stands in -->
+    <!-- We Shall Double Our Efforts! played: GEMP has no card with its text; 11_76 (We Shall Double Our Efforts!) stands in -->
+    <!-- That Thing's Operational played: GEMP has no card with its text; 9_135 (That Thing's Operational) stands in -->
+    <!-- A Dark Time For The Rebellion (V) played: GEMP has no card with its text; 201_33 (A Dark Time For The Rebellion) stands in -->
+    <!-- Control & Set For Stun played: GEMP has no card with its text; 10_34 (Control & Set For Stun) stands in -->
+    <!-- Force Push (V) played: GEMP has no card with its text; 200_120 (Force Push) stands in -->
+    <!-- Ghhhk played: GEMP has no card with its text; 2_132 (Ghhhk) stands in -->
+    <!-- Gravity Shadow played: GEMP has no card with its text; 102_8 (Gravity Shadow) stands in -->
+    <!-- Imperial Command played: GEMP has no card with its text; 9_137 (Imperial Command) stands in -->
+    <!-- Masterful Move played: GEMP has no card with its text; 7_257 (Masterful Move) stands in -->
+    <!-- Overwhelmed played: GEMP has no card with its text; 7_258 (Overwhelmed) stands in -->
+    <!-- Point Man (V) played: GEMP has no card with its text; 205_20 (Point Man) stands in -->
+    <!-- Trade Federation Tactics (V) played: GEMP has no card with its text; 211_14 (Trade Federation Tactics) stands in -->
+    <!-- Death Star II (Dark) played: GEMP has no card with its text; 9_142 (Death Star II) stands in -->
+    <!-- Death Star II: Capacitors played: GEMP has no card with its text; 9_143 (Death Star II: Capacitors) stands in -->
+    <!-- Death Star II: Coolant Shaft played: GEMP has no card with its text; 9_144 (Death Star II: Coolant Shaft) stands in -->
+    <!-- Death Star II: Docking Bay played: GEMP has no card with its text; 9_145 (Death Star II: Docking Bay) stands in -->
+    <!-- Death Star II: Reactor Core played: GEMP has no card with its text; 9_146 (Death Star II: Reactor Core) stands in -->
+    <!-- Endor (Dark) played: GEMP has no card with its text; 8_157 (Endor) stands in -->
+    <!-- Endor: Bunker (Dark) played: GEMP has no card with its text; 8_160 (Endor: Bunker) stands in -->
+    <!-- Endor: Landing Platform (Docking Bay) (Dark) played: GEMP has no card with its text; 8_166 (Endor: Landing Platform (Docking Bay)) stands in -->
+    <!-- Kashyyyk (Dark) played: GEMP has no card with its text; 2_146 (Kashyyyk) stands in -->
+    <!-- Blockade Support Ship played: GEMP has no card with its text; 200_129 (Blockade Support Ship) stands in -->
+    <!-- Invisible Hand played: GEMP has no card with its text; 211_23 (Invisible Hand) stands in -->
+    <!-- Maul's Sith Infiltrator (AI) played: GEMP has no card with its text; 12_183 (Maul's Sith Infiltrator) stands in -->
+    <!-- Zuckuss In Mist Hunter played: GEMP has no card with its text; 110_12 (Zuckuss In Mist Hunter) stands in -->
+    <!-- Superlaser Mark II played: GEMP has no card with its text; 9_182 (Superlaser Mark II) stands in -->
+    <card blueprintId="8_167" horizontal="false" title="Endor Operations"/>
+    <card blueprintId="3_82" horizontal="false" title="Admiral Ozzel"/>
+    <card blueprintId="14_77" horizontal="false" title="Darth Maul With Lightsaber"/>
+    <card blueprintId="14_77" horizontal="false" title="Darth Maul With Lightsaber"/>
+    <card blueprintId="200_78" horizontal="false" title="Darth Vader"/>
+    <card blueprintId="10_37" horizontal="false" title="Dr. Evazan &amp; Ponda Baba"/>
+    <card blueprintId="9_109" horizontal="false" title="Emperor Palpatine"/>
+    <card blueprintId="203_27" horizontal="false" title="General Grievous"/>
+    <card blueprintId="207_21" horizontal="false" title="Grand Admiral Thrawn"/>
+    <card blueprintId="200_82" horizontal="false" title="Grand Moff Tarkin"/>
+    <card blueprintId="200_82" horizontal="false" title="Grand Moff Tarkin"/>
+    <card blueprintId="208_32" horizontal="false" title="Kir Kanos"/>
+    <card blueprintId="208_35" horizontal="false" title="Lord Sidious"/>
+    <card blueprintId="9_117" horizontal="false" title="Moff Jerjerrod"/>
+    <card blueprintId="12_114" horizontal="false" title="P-59"/>
+    <card blueprintId="201_29" horizontal="false" title="Endor Shield"/>
+    <card blueprintId="200_107" horizontal="false" title="Image Of The Dark Lord"/>
+    <card blueprintId="12_135" horizontal="false" title="Imperial Arrest Order &amp; Secret Plans"/>
+    <card blueprintId="200_108" horizontal="false" title="Imperial Decree"/>
+    <card blueprintId="200_110" horizontal="false" title="Knowledge And Defense"/>
+    <card blueprintId="1_222" horizontal="false" title="Lateral Damage"/>
+    <card blueprintId="1_222" horizontal="false" title="Lateral Damage"/>
+    <card blueprintId="4_128" horizontal="false" title="Much Anger In Him"/>
+    <card blueprintId="112_16" horizontal="false" title="No Escape"/>
+    <card blueprintId="200_112" horizontal="false" title="Something Special Planned For Them"/>
+    <card blueprintId="208_41" horizontal="false" title="Tarkin's Bounty"/>
+    <card blueprintId="12_140" horizontal="false" title="The Phantom Menace"/>
+    <card blueprintId="11_76" horizontal="false" title="We Shall Double Our Efforts!"/>
+    <card blueprintId="9_135" horizontal="false" title="That Thing's Operational"/>
+    <card blueprintId="201_33" horizontal="false" title="A Dark Time For The Rebellion"/>
+    <card blueprintId="10_34" horizontal="false" title="Control &amp; Set For Stun"/>
+    <card blueprintId="200_120" horizontal="false" title="Force Push"/>
+    <card blueprintId="200_120" horizontal="false" title="Force Push"/>
+    <card blueprintId="2_132" horizontal="false" title="Ghhhk"/>
+    <card blueprintId="102_8" horizontal="false" title="Gravity Shadow"/>
+    <card blueprintId="9_137" horizontal="false" title="Imperial Command"/>
+    <card blueprintId="9_137" horizontal="false" title="Imperial Command"/>
+    <card blueprintId="9_137" horizontal="false" title="Imperial Command"/>
+    <card blueprintId="7_257" horizontal="false" title="Masterful Move"/>
+    <card blueprintId="7_258" horizontal="false" title="Overwhelmed"/>
+    <card blueprintId="205_20" horizontal="false" title="Point Man"/>
+    <card blueprintId="211_14" horizontal="false" title="Trade Federation Tactics"/>
+    <card blueprintId="211_14" horizontal="false" title="Trade Federation Tactics"/>
+    <card blueprintId="211_14" horizontal="false" title="Trade Federation Tactics"/>
+    <card blueprintId="9_142" horizontal="false" title="Death Star II"/>
+    <card blueprintId="9_143" horizontal="false" title="Death Star II: Capacitors"/>
+    <card blueprintId="9_144" horizontal="false" title="Death Star II: Coolant Shaft"/>
+    <card blueprintId="9_145" horizontal="true" title="Death Star II: Docking Bay"/>
+    <card blueprintId="9_146" horizontal="false" title="Death Star II: Reactor Core"/>
+    <card blueprintId="8_157" horizontal="false" title="Endor"/>
+    <card blueprintId="8_160" horizontal="true" title="Endor: Bunker"/>
+    <card blueprintId="8_166" horizontal="true" title="Endor: Landing Platform (Docking Bay)"/>
+    <card blueprintId="2_146" horizontal="false" title="Kashyyyk"/>
+    <card blueprintId="200_129" horizontal="false" title="Blockade Support Ship"/>
+    <card blueprintId="211_23" horizontal="false" title="Invisible Hand"/>
+    <card blueprintId="12_183" horizontal="false" title="Maul's Sith Infiltrator"/>
+    <card blueprintId="12_183" horizontal="false" title="Maul's Sith Infiltrator"/>
+    <card blueprintId="110_12" horizontal="false" title="Zuckuss In Mist Hunter"/>
+    <card blueprintId="9_182" horizontal="false" title="Superlaser Mark II"/>
+    <card blueprintId="9_138" horizontal="false" title="Operational As Planned"/>
+</deck>

@@ -1,25 +1,13 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Luke Skywalker (Decipher Errata 1998) played: GEMP has no card with its text; 1_19o (Luke Skywalker) stands in -->
+    <!-- Millennium Falcon played: GEMP has no card with its text; 1_143 (Millennium Falcon) stands in -->
     <card blueprintId="7_138" horizontal="false" title="Mind What You Have Learned"/>
-    <card blueprintId="4_84" horizontal="false" title="Dagobah"/>
-    <card blueprintId="4_80" horizontal="false" title="Anoat"/>
-    <card blueprintId="4_80" horizontal="false" title="Anoat"/>
-    <card blueprintId="4_81" horizontal="false" title="Asteroid Field"/>
-    <card blueprintId="4_81" horizontal="false" title="Asteroid Field"/>
-    <card blueprintId="4_81" horizontal="false" title="Asteroid Field"/>
-    <card blueprintId="4_81" horizontal="false" title="Asteroid Field"/>
-    <card blueprintId="4_81" horizontal="false" title="Asteroid Field"/>
-    <card blueprintId="4_81" horizontal="false" title="Asteroid Field"/>
-    <card blueprintId="4_81" horizontal="false" title="Asteroid Field"/>
-    <card blueprintId="4_82" horizontal="false" title="Big One"/>
-    <card blueprintId="4_82" horizontal="false" title="Big One"/>
-    <card blueprintId="4_82" horizontal="false" title="Big One"/>
-    <card blueprintId="4_89" horizontal="true" title="Dagobah: Yoda's Hut"/>
     <card blueprintId="2_3" horizontal="false" title="Chewbacca"/>
     <card blueprintId="5_1" horizontal="false" title="Captain Han Solo"/>
     <card blueprintId="5_1" horizontal="false" title="Captain Han Solo"/>
-    <card blueprintId="1_19" horizontal="false" title="Luke Skywalker"/>
-    <card blueprintId="1_19" horizontal="false" title="Luke Skywalker"/>
+    <card blueprintId="1_19o" horizontal="false" title="Luke Skywalker"/>
+    <card blueprintId="1_19o" horizontal="false" title="Luke Skywalker"/>
     <card blueprintId="2_21" horizontal="false" title="Tiree"/>
     <card blueprintId="2_21" horizontal="false" title="Tiree"/>
     <card blueprintId="2_1" horizontal="false" title="Arcona"/>
@@ -28,12 +16,6 @@
     <card blueprintId="2_1" horizontal="false" title="Arcona"/>
     <card blueprintId="110_1" horizontal="false" title="Boushh"/>
     <card blueprintId="110_1" horizontal="false" title="Boushh"/>
-    <card blueprintId="1_143" horizontal="false" title="Millennium Falcon"/>
-    <card blueprintId="1_143" horizontal="false" title="Millennium Falcon"/>
-    <card blueprintId="111_2" horizontal="false" title="Artoo-Detoo In Red 5"/>
-    <card blueprintId="111_2" horizontal="false" title="Artoo-Detoo In Red 5"/>
-    <card blueprintId="2_69" horizontal="false" title="Gold 2"/>
-    <card blueprintId="2_69" horizontal="false" title="Gold 2"/>
     <card blueprintId="4_17" horizontal="false" title="Asteroid Sanctuary"/>
     <card blueprintId="4_17" horizontal="false" title="Asteroid Sanctuary"/>
     <card blueprintId="4_17" horizontal="false" title="Asteroid Sanctuary"/>
@@ -61,4 +43,24 @@
     <card blueprintId="6_77" horizontal="false" title="The Signal"/>
     <card blueprintId="6_77" horizontal="false" title="The Signal"/>
     <card blueprintId="6_77" horizontal="false" title="The Signal"/>
+    <card blueprintId="4_84o" horizontal="false" title="Dagobah"/>
+    <card blueprintId="4_80" horizontal="false" title="Anoat"/>
+    <card blueprintId="4_80" horizontal="false" title="Anoat"/>
+    <card blueprintId="4_81" horizontal="false" title="Asteroid Field"/>
+    <card blueprintId="4_81" horizontal="false" title="Asteroid Field"/>
+    <card blueprintId="4_81" horizontal="false" title="Asteroid Field"/>
+    <card blueprintId="4_81" horizontal="false" title="Asteroid Field"/>
+    <card blueprintId="4_81" horizontal="false" title="Asteroid Field"/>
+    <card blueprintId="4_81" horizontal="false" title="Asteroid Field"/>
+    <card blueprintId="4_81" horizontal="false" title="Asteroid Field"/>
+    <card blueprintId="4_82" horizontal="false" title="Big One"/>
+    <card blueprintId="4_82" horizontal="false" title="Big One"/>
+    <card blueprintId="4_82" horizontal="false" title="Big One"/>
+    <card blueprintId="4_89" horizontal="true" title="Dagobah: Yoda's Hut"/>
+    <card blueprintId="1_143" horizontal="false" title="Millennium Falcon"/>
+    <card blueprintId="1_143" horizontal="false" title="Millennium Falcon"/>
+    <card blueprintId="111_2" horizontal="false" title="Artoo-Detoo In Red 5"/>
+    <card blueprintId="111_2" horizontal="false" title="Artoo-Detoo In Red 5"/>
+    <card blueprintId="2_69" horizontal="false" title="Gold 2"/>
+    <card blueprintId="2_69" horizontal="false" title="Gold 2"/>
 </deck>

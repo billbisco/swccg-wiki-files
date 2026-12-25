@@ -1,12 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="9_147" horizontal="true" title="Death Star II: Throne Room"/>
-    <card blueprintId="201_34" horizontal="false" title="According To My Design"/>
+    <!-- Presence Of The Force played: GEMP has no card with its text; 1_227 (Presence Of The Force) stands in -->
     <card blueprintId="9_109" horizontal="false" title="Emperor Palpatine"/>
-    <card blueprintId="5_110" horizontal="false" title="Ability, Ability, Ability"/>
-    <card blueprintId="109_9" horizontal="false" title="Crush The Rebellion"/>
-    <card blueprintId="201_29" horizontal="false" title="Endor Shield"/>
-    <card blueprintId="200_110" horizontal="false" title="Knowledge And Defense"/>
     <card blueprintId="200_71" horizontal="false" title="4-LOM With Concussion Rifle"/>
     <card blueprintId="200_71" horizontal="false" title="4-LOM With Concussion Rifle"/>
     <card blueprintId="200_76" horizontal="false" title="Count Dooku"/>
@@ -19,7 +14,11 @@
     <card blueprintId="10_40" horizontal="false" title="Grand Admiral Thrawn"/>
     <card blueprintId="10_40" horizontal="false" title="Grand Admiral Thrawn"/>
     <card blueprintId="200_86" horizontal="false" title="Mara Jade With Lightsaber"/>
-    <card blueprintId="11_64" horizontal="false" title="Sith Probe Droid"/>
+    <card blueprintId="701_90" horizontal="false" title="Sith Probe Droid"/>
+    <card blueprintId="702_200102" horizontal="false" title="Ability, Ability, Ability"/>
+    <card blueprintId="109_9" horizontal="false" title="Crush The Rebellion"/>
+    <card blueprintId="201_29" horizontal="false" title="Endor Shield"/>
+    <card blueprintId="200_110" horizontal="false" title="Knowledge And Defense"/>
     <card blueprintId="14_94" horizontal="false" title="After Her!"/>
     <card blueprintId="9_123" horizontal="false" title="Emperor's Power"/>
     <card blueprintId="12_133" horizontal="false" title="Enter The Bureaucrat"/>
@@ -29,6 +28,7 @@
     <card blueprintId="12_139" horizontal="false" title="The Phantom Menace"/>
     <card blueprintId="12_139" horizontal="false" title="The Phantom Menace"/>
     <card blueprintId="9_133" horizontal="false" title="You Cannot Hide Forever"/>
+    <card blueprintId="201_34" horizontal="false" title="According To My Design"/>
     <card blueprintId="1_243" horizontal="false" title="Elis Helrot"/>
     <card blueprintId="10_38" horizontal="false" title="Evader &amp; Monnok"/>
     <card blueprintId="5_142" horizontal="false" title="Force Field"/>
@@ -47,6 +47,7 @@
     <card blueprintId="10_46" horizontal="false" title="Sense &amp; Uncertain Is The Future"/>
     <card blueprintId="10_46" horizontal="false" title="Sense &amp; Uncertain Is The Future"/>
     <card blueprintId="12_163" horizontal="false" title="We Must Accelerate Our Plans"/>
+    <card blueprintId="9_147" horizontal="true" title="Death Star II: Throne Room"/>
     <card blueprintId="12_164" horizontal="true" title="Blockade Flagship: Bridge"/>
     <card blueprintId="200_126" horizontal="true" title="Cloud City: Security Tower"/>
     <card blueprintId="7_275" horizontal="false" title="Coruscant"/>

@@ -8,7 +8,7 @@
     <card blueprintId="9_21" horizontal="false" title="Lieutenant Blount"/>
     <card blueprintId="9_8" horizontal="false" title="Colonel Cracken"/>
     <card blueprintId="8_33" horizontal="false" title="Wuta"/>
-    <card blueprintId="8_8" horizontal="false" title="Daughter Of Skywalker"/>
+    <card blueprintId="8_8o" horizontal="false" title="Daughter Of Skywalker"/>
     <card blueprintId="9_11" horizontal="false" title="Corporal Midge"/>
     <card blueprintId="9_24" horizontal="false" title="Luke Skywalker, Jedi Knight"/>
     <card blueprintId="108_4" horizontal="false" title="Obi-Wan With Lightsaber"/>
@@ -23,7 +23,30 @@
     <card blueprintId="8_4" horizontal="false" title="Corporal Beezer"/>
     <card blueprintId="108_2" horizontal="false" title="Leia With Blaster Rifle"/>
     <card blueprintId="9_28" horizontal="false" title="Nien Nunb"/>
-    <card blueprintId="7_123" horizontal="false" title="Rendezvous Point"/>
+    <card blueprintId="9_32" horizontal="false" title="Close Air Support"/>
+    <card blueprintId="9_32" horizontal="false" title="Close Air Support"/>
+    <card blueprintId="9_39" horizontal="false" title="Squadron Assignments"/>
+    <card blueprintId="8_40" horizontal="false" title="Insurrection"/>
+    <card blueprintId="9_41" horizontal="false" title="Strike Planning"/>
+    <card blueprintId="6_56" horizontal="false" title="Projection Of A Skywalker"/>
+    <card blueprintId="6_56" horizontal="false" title="Projection Of A Skywalker"/>
+    <card blueprintId="3_32o" horizontal="false" title="Bacta Tank"/>
+    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
+    <card blueprintId="1_105" horizontal="false" title="Rebel Barrier"/>
+    <card blueprintId="4_66" horizontal="false" title="Transmission Terminated"/>
+    <card blueprintId="9_54" horizontal="false" title="Rebel Leadership"/>
+    <card blueprintId="9_52" horizontal="false" title="Insertion Planning"/>
+    <card blueprintId="9_52" horizontal="false" title="Insertion Planning"/>
+    <card blueprintId="9_52" horizontal="false" title="Insertion Planning"/>
+    <card blueprintId="9_52" horizontal="false" title="Insertion Planning"/>
+    <card blueprintId="5_64o" horizontal="false" title="Punch It!"/>
+    <card blueprintId="8_56" horizontal="false" title="I Know"/>
+    <card blueprintId="1_102" horizontal="false" title="Out Of Nowhere"/>
+    <card blueprintId="6_70" horizontal="false" title="Life Debt"/>
+    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
+    <card blueprintId="1_99" horizontal="false" title="Noble Sacrifice"/>
+    <card blueprintId="5_49" horizontal="false" title="Glancing Blow"/>
+    <card blueprintId="7_123o" horizontal="false" title="Rendezvous Point"/>
     <card blueprintId="8_68" horizontal="false" title="Endor"/>
     <card blueprintId="8_75" horizontal="true" title="Endor: Hidden Forest Trail"/>
     <card blueprintId="8_69" horizontal="true" title="Endor: Back Door"/>
@@ -36,28 +59,5 @@
     <card blueprintId="9_84" horizontal="false" title="Tala 1"/>
     <card blueprintId="9_85" horizontal="false" title="Tala 2"/>
     <card blueprintId="9_74" horizontal="false" title="Home One"/>
-    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
-    <card blueprintId="1_105" horizontal="false" title="Rebel Barrier"/>
-    <card blueprintId="4_66" horizontal="false" title="Transmission Terminated"/>
-    <card blueprintId="9_54" horizontal="false" title="Rebel Leadership"/>
-    <card blueprintId="9_52" horizontal="false" title="Insertion Planning"/>
-    <card blueprintId="9_52" horizontal="false" title="Insertion Planning"/>
-    <card blueprintId="9_52" horizontal="false" title="Insertion Planning"/>
-    <card blueprintId="9_52" horizontal="false" title="Insertion Planning"/>
-    <card blueprintId="5_64" horizontal="false" title="Punch It!"/>
-    <card blueprintId="8_56" horizontal="false" title="I Know"/>
-    <card blueprintId="1_102" horizontal="false" title="Out Of Nowhere"/>
-    <card blueprintId="6_70" horizontal="false" title="Life Debt"/>
-    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
-    <card blueprintId="1_99" horizontal="false" title="Noble Sacrifice"/>
-    <card blueprintId="5_49" horizontal="false" title="Glancing Blow"/>
-    <card blueprintId="9_32" horizontal="false" title="Close Air Support"/>
-    <card blueprintId="9_32" horizontal="false" title="Close Air Support"/>
-    <card blueprintId="9_39" horizontal="false" title="Squadron Assignments"/>
-    <card blueprintId="8_40" horizontal="false" title="Insurrection"/>
-    <card blueprintId="9_41" horizontal="false" title="Strike Planning"/>
-    <card blueprintId="6_56" horizontal="false" title="Projection Of A Skywalker"/>
-    <card blueprintId="6_56" horizontal="false" title="Projection Of A Skywalker"/>
-    <card blueprintId="3_32" horizontal="false" title="Bacta Tank"/>
     <card blueprintId="3_71" horizontal="false" title="Anakin's Lightsaber"/>
 </deck>

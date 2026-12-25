@@ -1,11 +1,15 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Death Star played: GEMP has no card with its text; 2_143 (Death Star) stands in -->
+    <!-- Kessel (Dark) played: GEMP has no card with its text; 1_288 (Kessel) stands in -->
+    <!-- Blizzard 1 (Decipher Errata 1998) played: GEMP has no card with its text; 3_154 (Blizzard 1) stands in -->
+    <!-- Blizzard 2 (Decipher Errata 1998) played: GEMP has no card with its text; 3_155 (Blizzard 2) stands in -->
     <card blueprintId="8_167" horizontal="false" title="Endor Operations"/>
     <card blueprintId="9_97" horizontal="false" title="Admiral Chiraneau"/>
     <card blueprintId="1_164" horizontal="false" title="Admiral Motti"/>
     <card blueprintId="3_82" horizontal="false" title="Admiral Ozzel"/>
     <card blueprintId="9_100" horizontal="false" title="Captain Godherdt"/>
-    <card blueprintId="9_101" horizontal="false" title="Captain Jonus"/>
+    <card blueprintId="9_101o" horizontal="false" title="Captain Jonus"/>
     <card blueprintId="9_105" horizontal="false" title="Colonel Jendon"/>
     <card blueprintId="8_94" horizontal="false" title="Commander Igar"/>
     <card blueprintId="9_106" horizontal="false" title="Commander Merrejk"/>
@@ -16,6 +20,26 @@
     <card blueprintId="3_89" horizontal="false" title="Lieutenant Cabbel"/>
     <card blueprintId="9_113" horizontal="false" title="Lord Vader"/>
     <card blueprintId="2_98" horizontal="false" title="Officer Evax"/>
+    <card blueprintId="9_96" horizontal="false" title="We're In Attack Position Now"/>
+    <card blueprintId="9_96" horizontal="false" title="We're In Attack Position Now"/>
+    <card blueprintId="9_96" horizontal="false" title="We're In Attack Position Now"/>
+    <card blueprintId="8_118" horizontal="false" title="Battle Order"/>
+    <card blueprintId="1_210" horizontal="false" title="Blast Door Controls"/>
+    <card blueprintId="4_120o" horizontal="false" title="Failure At The Cave"/>
+    <card blueprintId="8_126" horizontal="false" title="Imperial Arrest Order"/>
+    <card blueprintId="1_222" horizontal="false" title="Lateral Damage"/>
+    <card blueprintId="8_127" horizontal="false" title="Ominous Rumors"/>
+    <card blueprintId="9_132" horizontal="false" title="Something Special Planned For Them"/>
+    <card blueprintId="4_134" horizontal="false" title="There Is No Try"/>
+    <card blueprintId="9_137" horizontal="false" title="Imperial Command"/>
+    <card blueprintId="9_137" horizontal="false" title="Imperial Command"/>
+    <card blueprintId="7_258" horizontal="false" title="Overwhelmed"/>
+    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
+    <card blueprintId="4_147" horizontal="false" title="Shut Him Up Or Shut Him Down"/>
+    <card blueprintId="4_150" horizontal="false" title="Those Rebels Won't Escape Us"/>
+    <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
+    <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
+    <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
     <card blueprintId="7_275" horizontal="false" title="Coruscant"/>
     <card blueprintId="4_158" horizontal="true" title="Dagobah: Cave"/>
     <card blueprintId="4_158" horizontal="true" title="Dagobah: Cave"/>
@@ -35,26 +59,9 @@
     <card blueprintId="9_155" horizontal="false" title="Dominator"/>
     <card blueprintId="106_13" horizontal="false" title="Dreadnaught-Class Heavy Cruiser"/>
     <card blueprintId="9_157" horizontal="false" title="Flagship Executor"/>
-    <card blueprintId="110_12" horizontal="false" title="Zuckuss In Mist Hunter"/>
+    <card blueprintId="110_12o" horizontal="false" title="Zuckuss In Mist Hunter"/>
     <card blueprintId="3_154" horizontal="false" title="Blizzard 1"/>
     <card blueprintId="3_155" horizontal="false" title="Blizzard 2"/>
     <card blueprintId="3_157" horizontal="false" title="Blizzard Walker"/>
     <card blueprintId="8_170" horizontal="false" title="Tempest 1"/>
-    <card blueprintId="8_118" horizontal="false" title="Battle Order"/>
-    <card blueprintId="1_210" horizontal="false" title="Blast Door Controls"/>
-    <card blueprintId="4_120" horizontal="false" title="Failure At The Cave"/>
-    <card blueprintId="8_126" horizontal="false" title="Imperial Arrest Order"/>
-    <card blueprintId="1_222" horizontal="false" title="Lateral Damage"/>
-    <card blueprintId="8_127" horizontal="false" title="Ominous Rumors"/>
-    <card blueprintId="9_132" horizontal="false" title="Something Special Planned For Them"/>
-    <card blueprintId="4_134" horizontal="false" title="There Is No Try"/>
-    <card blueprintId="9_137" horizontal="false" title="Imperial Command"/>
-    <card blueprintId="9_137" horizontal="false" title="Imperial Command"/>
-    <card blueprintId="7_258" horizontal="false" title="Overwhelmed"/>
-    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
-    <card blueprintId="4_147" horizontal="false" title="Shut Him Up Or Shut Him Down"/>
-    <card blueprintId="4_150" horizontal="false" title="Those Rebels Won't Escape Us"/>
-    <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
-    <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
-    <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
 </deck>

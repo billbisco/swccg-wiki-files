@@ -1,11 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Millennium Falcon played: GEMP has no card with its text; 1_143 (Millennium Falcon) stands in -->
     <card blueprintId="109_4" horizontal="false" title="Quiet Mining Colony"/>
-    <card blueprintId="5_76" horizontal="false" title="Bespin"/>
-    <card blueprintId="5_77" horizontal="false" title="Bespin: Cloud City"/>
-    <card blueprintId="7_111" horizontal="true" title="Cloud City: Casino"/>
-    <card blueprintId="5_78" horizontal="true" title="Cloud City: Carbonite Chamber"/>
-    <card blueprintId="7_114" horizontal="true" title="Cloud City: North Corridor"/>
     <card blueprintId="5_5" horizontal="false" title="Lando Calrissian"/>
     <card blueprintId="5_5" horizontal="false" title="Lando Calrissian"/>
     <card blueprintId="5_5" horizontal="false" title="Lando Calrissian"/>
@@ -26,8 +22,15 @@
     <card blueprintId="6_33" horizontal="false" title="Pucumir Thryss"/>
     <card blueprintId="7_41" horizontal="false" title="Sergeant Edian"/>
     <card blueprintId="1_9" horizontal="false" title="Figrin D'an"/>
-    <card blueprintId="1_157" horizontal="false" title="Obi-Wan's Lightsaber"/>
     <card blueprintId="4_11" horizontal="false" title="Landing Claw"/>
+    <card blueprintId="8_40" horizontal="false" title="Insurrection"/>
+    <card blueprintId="3_32o" horizontal="false" title="Bacta Tank"/>
+    <card blueprintId="1_55" horizontal="false" title="Mantellian Savrip"/>
+    <card blueprintId="4_21o" horizontal="false" title="Do, Or Do Not"/>
+    <card blueprintId="7_81" horizontal="false" title="Wise Advice"/>
+    <card blueprintId="7_60" horizontal="false" title="Draw Their Fire"/>
+    <card blueprintId="1_66" horizontal="false" title="Traffic Control"/>
+    <card blueprintId="2_41o" horizontal="false" title="What're You Tryin' To Push On Us?"/>
     <card blueprintId="5_39" horizontal="false" title="Cloud City Sabacc"/>
     <card blueprintId="5_39" horizontal="false" title="Cloud City Sabacc"/>
     <card blueprintId="5_39" horizontal="false" title="Cloud City Sabacc"/>
@@ -47,17 +50,15 @@
     <card blueprintId="5_49" horizontal="false" title="Glancing Blow"/>
     <card blueprintId="1_82" horizontal="false" title="Gift Of The Mentor"/>
     <card blueprintId="2_54" horizontal="false" title="Out Of Commission"/>
-    <card blueprintId="5_65" horizontal="false" title="Put That Down"/>
+    <card blueprintId="5_65o" horizontal="false" title="Put That Down"/>
+    <card blueprintId="5_76" horizontal="false" title="Bespin"/>
+    <card blueprintId="5_77" horizontal="false" title="Bespin: Cloud City"/>
+    <card blueprintId="7_111" horizontal="true" title="Cloud City: Casino"/>
+    <card blueprintId="5_78" horizontal="true" title="Cloud City: Carbonite Chamber"/>
+    <card blueprintId="7_114" horizontal="true" title="Cloud City: North Corridor"/>
     <card blueprintId="1_143" horizontal="false" title="Millennium Falcon"/>
     <card blueprintId="1_143" horizontal="false" title="Millennium Falcon"/>
     <card blueprintId="103_1" horizontal="false" title="Gold Leader In Gold 1"/>
     <card blueprintId="103_2" horizontal="false" title="Red Leader In Red 1"/>
-    <card blueprintId="8_40" horizontal="false" title="Insurrection"/>
-    <card blueprintId="3_32" horizontal="false" title="Bacta Tank"/>
-    <card blueprintId="1_55" horizontal="false" title="Mantellian Savrip"/>
-    <card blueprintId="4_21" horizontal="false" title="Do, Or Do Not"/>
-    <card blueprintId="7_81" horizontal="false" title="Wise Advice"/>
-    <card blueprintId="7_60" horizontal="false" title="Draw Their Fire"/>
-    <card blueprintId="1_66" horizontal="false" title="Traffic Control"/>
-    <card blueprintId="2_41" horizontal="false" title="What're You Tryin' To Push On Us?"/>
+    <card blueprintId="1_157" horizontal="false" title="Obi-Wan's Lightsaber"/>
 </deck>

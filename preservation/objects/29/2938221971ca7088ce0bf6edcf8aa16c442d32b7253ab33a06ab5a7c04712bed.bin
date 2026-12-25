@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- Set Your Course For Alderaan / The Ultimate Power In The Universe played: GEMP has no card with its text; 111_6 (Set Your Course For Alderaan) stands in -->
+    <!-- Admiral Motti (V) played: GEMP has no card with its text; 200_73 (Admiral Motti) stands in -->
+    <!-- Admiral Ozzel (PC Errata 2018 E card) played: GEMP has no card with its text; 3_82 (Admiral Ozzel) stands in -->
+    <!-- Baron Soontir Fel played: GEMP has no card with its text; 9_99 (Baron Soontir Fel) stands in -->
+    <!-- Darth Maul With Lightsaber played: GEMP has no card with its text; 14_77 (Darth Maul With Lightsaber) stands in -->
+    <!-- Darth Sidious played: GEMP has no card with its text; 14_78 (Darth Sidious) stands in -->
+    <!-- Emperor Palpatine played: GEMP has no card with its text; 9_109 (Emperor Palpatine) stands in -->
+    <!-- Grand Admiral Thrawn played: GEMP has no card with its text; 10_40 (Grand Admiral Thrawn) stands in -->
+    <!-- Grand Moff Tarkin (V) played: GEMP has no card with its text; 200_82 (Grand Moff Tarkin) stands in -->
+    <!-- Krennic, Death Star Commandant played: GEMP has no card with its text; 209_36 (Krennic, Death Star Commandant) stands in -->
+    <!-- Maarek Stele, The Emperor's Reach played: GEMP has no card with its text; 200_85 (Maarek Stele, The Emperor's Reach) stands in -->
+    <!-- Mitth'raw'nuruodo played: GEMP has no card with its text; 211_1 (Mitth'raw'nuruodo) stands in -->
+    <!-- U-3PO (Yoo-Threepio) played: GEMP has no card with its text; 2_107 (U-3PO (Yoo-Threepio)) stands in -->
+    <!-- Droid Detector played: GEMP has no card with its text; 1_202 (Droid Detector) stands in -->
+    <!-- Homing Beacon played: GEMP has no card with its text; 7_217 (Homing Beacon) stands in -->
+    <!-- Death Star Reactor Terminal played: GEMP has no card with its text; 210_43 (Death Star Reactor Terminal) stands in -->
+    <!-- Do They Have A Code Clearance? played: GEMP has no card with its text; 12_131 (Do They Have A Code Clearance?) stands in -->
+    <!-- Enter The Bureaucrat played: GEMP has no card with its text; 12_133 (Enter The Bureaucrat) stands in -->
+    <!-- Image Of The Dark Lord (V) played: GEMP has no card with its text; 200_107 (Image Of The Dark Lord) stands in -->
+    <!-- Imperial Decree (V) played: GEMP has no card with its text; 200_108 (Imperial Decree) stands in -->
+    <!-- Knowledge And Defense (V) (PC Errata 2016 errata post) played: GEMP has no card with its text; 200_110 (Knowledge And Defense) stands in -->
+    <!-- Kuat Drive Yards (V) played: GEMP has no card with its text; 200_111 (Kuat Drive Yards) stands in -->
+    <!-- The Phantom Menace (AI) played: GEMP has no card with its text; 12_140 (The Phantom Menace) stands in -->
+    <!-- Death Squadron Assignment played: GEMP has no card with its text; 209_47 (Death Squadron Assignment) stands in -->
+    <!-- Force Field (V) played: GEMP has no card with its text; 200_119 (Force Field) stands in -->
+    <!-- Force Push (V) played: GEMP has no card with its text; 200_120 (Force Push) stands in -->
+    <!-- Imbalance & •Kintan Strider played: GEMP has no card with its text; 200_122 (Imbalance & Kintan Strider) stands in -->
+    <!-- Imperial Command played: GEMP has no card with its text; 9_137 (Imperial Command) stands in -->
+    <!-- Prepared Defenses played: GEMP has no card with its text; 9_139 (Prepared Defenses) stands in -->
+    <!-- Short Range Fighters & •Watch Your Back! played: GEMP has no card with its text; 12_158 (Short Range Fighters & Watch Your Back!) stands in -->
+    <!-- Tarkin's Orders played: GEMP has no card with its text; 106_17 (Tarkin's Orders) stands in -->
+    <!-- They've Shut Down The Main Reactor played: GEMP has no card with its text; 7_266 (They've Shut Down The Main Reactor) stands in -->
+    <!-- Death Star played: GEMP has no card with its text; 2_143 (Death Star) stands in -->
+    <!-- Death Star: Docking Bay 327 (Dark) played: GEMP has no card with its text; 1_285 (Death Star: Docking Bay 327) stands in -->
+    <!-- Death Star: War Room (V) played: GEMP has no card with its text; 208_48 (Death Star: War Room) stands in -->
+    <!-- Jedha: Jedha City played: GEMP has no card with its text; 209_49 (Jedha: Jedha City) stands in -->
+    <!-- Kashyyyk (Dark) played: GEMP has no card with its text; 2_146 (Kashyyyk) stands in -->
+    <!-- Sullust (Dark) played: GEMP has no card with its text; 9_150 (Sullust) stands in -->
+    <!-- Colonel Jendon In Onyx 1 played: GEMP has no card with its text; 200_132 (Colonel Jendon In Onyx 1) stands in -->
+    <!-- Maul's Sith Infiltrator played: GEMP has no card with its text; 12_182 (Maul's Sith Infiltrator) stands in -->
+    <!-- Onyx 2 (V) played: GEMP has no card with its text; 200_136 (Onyx 2) stands in -->
+    <!-- Saber 1 played: GEMP has no card with its text; 9_162 (Saber 1) stands in -->
+    <!-- Stalker (V) played: GEMP has no card with its text; 201_41 (Stalker) stands in -->
+    <!-- Tyrant played: GEMP has no card with its text; 3_153 (Tyrant) stands in -->
+    <!-- Vengeance (V) played: GEMP has no card with its text; 211_24 (Vengeance) stands in -->
+    <!-- Laser Cannon Battery played: GEMP has no card with its text; 12_187 (Laser Cannon Battery) stands in -->
+    <!-- SFS L-s9.3 Laser Cannons played: GEMP has no card with its text; 7_324 (SFS L-s9.3 Laser Cannons) stands in -->
+    <card blueprintId="111_6" horizontal="false" title="Set Your Course For Alderaan"/>
+    <card blueprintId="200_73" horizontal="false" title="Admiral Motti"/>
+    <card blueprintId="3_82" horizontal="false" title="Admiral Ozzel"/>
+    <card blueprintId="9_99" horizontal="false" title="Baron Soontir Fel"/>
+    <card blueprintId="14_77" horizontal="false" title="Darth Maul With Lightsaber"/>
+    <card blueprintId="14_77" horizontal="false" title="Darth Maul With Lightsaber"/>
+    <card blueprintId="14_78" horizontal="false" title="Darth Sidious"/>
+    <card blueprintId="9_109" horizontal="false" title="Emperor Palpatine"/>
+    <card blueprintId="9_109" horizontal="false" title="Emperor Palpatine"/>
+    <card blueprintId="10_40" horizontal="false" title="Grand Admiral Thrawn"/>
+    <card blueprintId="200_82" horizontal="false" title="Grand Moff Tarkin"/>
+    <card blueprintId="209_36" horizontal="false" title="Krennic, Death Star Commandant"/>
+    <card blueprintId="200_85" horizontal="false" title="Maarek Stele, The Emperor's Reach"/>
+    <card blueprintId="211_1" horizontal="false" title="Mitth'raw'nuruodo"/>
+    <card blueprintId="2_107" horizontal="false" title="U-3PO (Yoo-Threepio)"/>
+    <card blueprintId="2_107" horizontal="false" title="U-3PO (Yoo-Threepio)"/>
+    <card blueprintId="1_202" horizontal="false" title="Droid Detector"/>
+    <card blueprintId="7_217" horizontal="false" title="Homing Beacon"/>
+    <card blueprintId="210_43" horizontal="false" title="Death Star Reactor Terminal"/>
+    <card blueprintId="12_131" horizontal="false" title="Do They Have A Code Clearance?"/>
+    <card blueprintId="12_133" horizontal="false" title="Enter The Bureaucrat"/>
+    <card blueprintId="200_107" horizontal="false" title="Image Of The Dark Lord"/>
+    <card blueprintId="200_108" horizontal="false" title="Imperial Decree"/>
+    <card blueprintId="200_110" horizontal="false" title="Knowledge And Defense"/>
+    <card blueprintId="200_111" horizontal="false" title="Kuat Drive Yards"/>
+    <card blueprintId="12_140" horizontal="false" title="The Phantom Menace"/>
+    <card blueprintId="209_47" horizontal="false" title="Death Squadron Assignment"/>
+    <card blueprintId="209_47" horizontal="false" title="Death Squadron Assignment"/>
+    <card blueprintId="209_47" horizontal="false" title="Death Squadron Assignment"/>
+    <card blueprintId="200_119" horizontal="false" title="Force Field"/>
+    <card blueprintId="200_119" horizontal="false" title="Force Field"/>
+    <card blueprintId="200_120" horizontal="false" title="Force Push"/>
+    <card blueprintId="200_122" horizontal="false" title="Imbalance &amp; Kintan Strider"/>
+    <card blueprintId="9_137" horizontal="false" title="Imperial Command"/>
+    <card blueprintId="9_137" horizontal="false" title="Imperial Command"/>
+    <card blueprintId="9_137" horizontal="false" title="Imperial Command"/>
+    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
+    <card blueprintId="12_158" horizontal="false" title="Short Range Fighters &amp; Watch Your Back!"/>
+    <card blueprintId="12_158" horizontal="false" title="Short Range Fighters &amp; Watch Your Back!"/>
+    <card blueprintId="106_17" horizontal="false" title="Tarkin's Orders"/>
+    <card blueprintId="7_266" horizontal="false" title="They've Shut Down The Main Reactor"/>
+    <card blueprintId="2_143" horizontal="false" title="Death Star"/>
+    <card blueprintId="1_285" horizontal="true" title="Death Star: Docking Bay 327"/>
+    <card blueprintId="208_48" horizontal="true" title="Death Star: War Room"/>
+    <card blueprintId="209_49" horizontal="true" title="Jedha: Jedha City"/>
+    <card blueprintId="2_146" horizontal="false" title="Kashyyyk"/>
+    <card blueprintId="9_150" horizontal="false" title="Sullust"/>
+    <card blueprintId="200_132" horizontal="false" title="Colonel Jendon In Onyx 1"/>
+    <card blueprintId="12_182" horizontal="false" title="Maul's Sith Infiltrator"/>
+    <card blueprintId="200_136" horizontal="false" title="Onyx 2"/>
+    <card blueprintId="9_162" horizontal="false" title="Saber 1"/>
+    <card blueprintId="201_41" horizontal="false" title="Stalker"/>
+    <card blueprintId="3_153" horizontal="false" title="Tyrant"/>
+    <card blueprintId="211_24" horizontal="false" title="Vengeance"/>
+    <card blueprintId="12_187" horizontal="false" title="Laser Cannon Battery"/>
+    <card blueprintId="12_187" horizontal="false" title="Laser Cannon Battery"/>
+    <card blueprintId="7_324" horizontal="false" title="SFS L-s9.3 Laser Cannons"/>
+    <card blueprintId="7_324" horizontal="false" title="SFS L-s9.3 Laser Cannons"/>
+    <card blueprintId="1_289" horizontal="false" title="Tatooine"/>
+</deck>
