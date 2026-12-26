@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Death Star played: GEMP has no card with its text; 2_143 (Death Star) stands in -->
+    <card blueprintId="111_6" horizontal="false" title="Set Your Course For Alderaan"/>
     <card blueprintId="109_6" horizontal="false" title="4-LOM With Concussion Rifle"/>
     <card blueprintId="109_6" horizontal="false" title="4-LOM With Concussion Rifle"/>
     <card blueprintId="6_95" horizontal="false" title="Bane Malar"/>
@@ -56,7 +58,6 @@
     <card blueprintId="6_171" horizontal="true" title="Tatooine: Jabba's Palace"/>
     <card blueprintId="6_171" horizontal="true" title="Tatooine: Jabba's Palace"/>
     <card blueprintId="6_171" horizontal="true" title="Tatooine: Jabba's Palace"/>
-    <card blueprintId="111_6" horizontal="false" title="Set Your Course For Alderaan"/>
     <card blueprintId="109_8" horizontal="false" title="Boba Fett In Slave I"/>
     <card blueprintId="7_301" horizontal="false" title="Bossk In Hound's Tooth"/>
     <card blueprintId="110_12" horizontal="false" title="Zuckuss In Mist Hunter"/>

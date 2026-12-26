@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Presence Of The Force played: GEMP has no card with its text; 1_227 (Presence Of The Force) stands in -->
+    <card blueprintId="7_297" horizontal="false" title="Hunt Down And Destroy The Jedi"/>
     <card blueprintId="9_99" horizontal="false" title="Baron Soontir Fel"/>
     <card blueprintId="108_5" horizontal="false" title="Boba Fett With Blaster Rifle"/>
     <card blueprintId="7_175" horizontal="false" title="Darth Vader, Dark Lord Of The Sith"/>
@@ -52,7 +54,6 @@
     <card blueprintId="4_161" horizontal="true" title="Executor: Holotheatre"/>
     <card blueprintId="4_163" horizontal="true" title="Executor: Meditation Chamber"/>
     <card blueprintId="7_287" horizontal="false" title="Rendili"/>
-    <card blueprintId="7_297" horizontal="false" title="Hunt Down And Destroy The Jedi"/>
     <card blueprintId="9_154" horizontal="false" title="Chimaera"/>
     <card blueprintId="9_162" horizontal="false" title="Saber 1"/>
     <card blueprintId="9_163" horizontal="false" title="Saber 2"/>
