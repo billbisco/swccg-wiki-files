@@ -58,6 +58,8 @@
     <card blueprintId="13_75" horizontal="true" title="Maul's Double-Bladed Lightsaber"/>
     <card blueprintId="13_75" horizontal="true" title="Maul's Double-Bladed Lightsaber"/>
     <card blueprintId="1_324" horizontal="false" title="Vader's Lightsaber"/>
+    <card blueprintId="13_88" horizontal="false" title="The Ebb Of Battle"/>
+    <card blueprintId="13_88" horizontal="false" title="The Ebb Of Battle"/>
     <cardOutsideDeck blueprintId="13_51" horizontal="false" title="A Useless Gesture"/>
     <cardOutsideDeck blueprintId="223_7" horizontal="false" title="A Useless Gesture &amp; Death Star Sentry"/>
     <cardOutsideDeck blueprintId="13_52" horizontal="false" title="Allegations Of Corruption"/>

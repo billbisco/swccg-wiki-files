@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
     <!-- Velken Tezeri (V) (PC Errata 2023 card) played: GEMP has no card with its text; 205_16 (Velken Tezeri) stands in -->
+    <!-- Stunning Leader (PC Errata 2019 disc card) played: GEMP has no card with its text; 2_140 (Stunning Leader) stands in -->
     <!-- Jabba's Sail Barge: Passenger Deck (PC 2024 D-E1 card) played: GEMP has no card with its text; 6_167 (Jabba's Sail Barge: Passenger Deck) stands in -->
     <card blueprintId="110_6" horizontal="false" title="Court Of The Vile Gangster"/>
     <card blueprintId="109_6" horizontal="false" title="4-LOM With Concussion Rifle"/>
@@ -45,8 +46,8 @@
     <card blueprintId="6_157" horizontal="false" title="None Shall Pass"/>
     <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
     <card blueprintId="5_149" horizontal="false" title="Projective Telepathy"/>
-    <card blueprintId="2_140d" horizontal="false" title="Stunning Leader"/>
-    <card blueprintId="2_140d" horizontal="false" title="Stunning Leader"/>
+    <card blueprintId="2_140" horizontal="false" title="Stunning Leader"/>
+    <card blueprintId="2_140" horizontal="false" title="Stunning Leader"/>
     <card blueprintId="211_15" horizontal="false" title="Twi'lek Advisor"/>
     <card blueprintId="211_15" horizontal="false" title="Twi'lek Advisor"/>
     <card blueprintId="211_15" horizontal="false" title="Twi'lek Advisor"/>

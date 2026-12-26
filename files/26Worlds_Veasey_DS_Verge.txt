@@ -2,6 +2,7 @@
 <deck>
     <!-- Baron Soontir Fel (V) played: GEMP has no card with its text; 224_2 (Baron Soontir Fel) stands in -->
     <!-- Knowledge And Defense (V) (ALT) played: GEMP has no card with its text; 200_110 (Knowledge And Defense) stands in -->
+    <!-- Stunning Leader (PC Errata 2019 disc card) played: GEMP has no card with its text; 2_140 (Stunning Leader) stands in -->
     <card blueprintId="216_11" horizontal="false" title="On The Verge Of Greatness"/>
     <card blueprintId="3_82" horizontal="false" title="Admiral Ozzel"/>
     <card blueprintId="224_2" horizontal="false" title="Baron Soontir Fel"/>
@@ -47,8 +48,8 @@
     <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
     <card blueprintId="200_123" horizontal="false" title="Sith Fury"/>
     <card blueprintId="200_124" horizontal="false" title="Sneak Attack"/>
-    <card blueprintId="2_140d" horizontal="false" title="Stunning Leader"/>
-    <card blueprintId="2_140d" horizontal="false" title="Stunning Leader"/>
+    <card blueprintId="2_140" horizontal="false" title="Stunning Leader"/>
+    <card blueprintId="2_140" horizontal="false" title="Stunning Leader"/>
     <card blueprintId="7_276" horizontal="true" title="Coruscant: Docking Bay"/>
     <card blueprintId="216_7" horizontal="false" title="Death Star"/>
     <card blueprintId="7_282" horizontal="true" title="Executor: Docking Bay"/>

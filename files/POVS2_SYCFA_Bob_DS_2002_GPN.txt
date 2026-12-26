@@ -1,20 +1,13 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Molator (V) (Virtual Set 2: Our Most Desperate Hour) (Original) played: GEMP has no card with its text; 1102_42 (Molator) stands in -->
+    <!-- Come With Me (V) (Virtual Set 3: Revolution) (Original) played: GEMP has no card with its text; 1103_29 (Come With Me) stands in -->
+    <!-- Death Star played: GEMP has no card with its text; 2_143 (Death Star) stands in -->
+    <!-- Thunderflare played: GEMP has no card with its text; 9_174 (Thunderflare) stands in -->
+    <!-- Imperial-Class Star Destroyer (V) (Virtual Set 2: Our Most Desperate Hour) (Original) played: GEMP has no card with its text; 1102_36 (Imperial-Class Star Destroyer) stands in -->
+    <!-- I Find Your Lack Of Faith Disturbing (V) (Virtual Set 2: Our Most Desperate Hour) (Original) played: GEMP has no card with its text; 1102_35 (I Find Your Lack Of Faith Disturbing) stands in -->
     <card blueprintId="111_6" horizontal="false" title="Set Your Course For Alderaan"/>
-    <card blueprintId="2_143" horizontal="false" title="Death Star"/>
-    <card blueprintId="1_281" horizontal="false" title="Alderaan"/>
-    <card blueprintId="1_285" horizontal="true" title="Death Star: Docking Bay 327"/>
-    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
-    <card blueprintId="12_144" horizontal="false" title="You Cannot Hide Forever &amp; Mobilization Points"/>
-    <card blueprintId="13_62" horizontal="false" title="Conduct Your Search"/>
-    <card blueprintId="13_69" horizontal="false" title="Fear Is My Ally"/>
-    <card blueprintId="7_240" horizontal="false" title="Secret Plans"/>
-    <card blueprintId="7_224" horizontal="false" title="Come Here You Big Coward"/>
-    <card blueprintId="7_234" horizontal="false" title="Oppressive Enforcement"/>
-    <card blueprintId="8_118" horizontal="false" title="Battle Order"/>
-    <card blueprintId="4_134" horizontal="false" title="There Is No Try"/>
-    <card blueprintId="9_133" horizontal="false" title="You Cannot Hide Forever"/>
-    <card blueprintId="9_128" horizontal="false" title="Leave Them To Me"/>
+    <card blueprintId="9_96" horizontal="false" title="We're In Attack Position Now"/>
     <card blueprintId="7_175" horizontal="false" title="Darth Vader, Dark Lord Of The Sith"/>
     <card blueprintId="1_179" horizontal="false" title="Grand Moff Tarkin"/>
     <card blueprintId="10_40" horizontal="false" title="Grand Admiral Thrawn"/>
@@ -29,19 +22,16 @@
     <card blueprintId="112_14" horizontal="false" title="Mighty Jabba"/>
     <card blueprintId="13_59" horizontal="false" title="Boba Fett, Bounty Hunter"/>
     <card blueprintId="109_6" horizontal="false" title="4-LOM With Concussion Rifle"/>
-    <card blueprintId="8_172" horizontal="false" title="Tempest Scout 1"/>
-    <card blueprintId="7_313" horizontal="false" title="Dune Walker"/>
-    <card blueprintId="9_154" horizontal="false" title="Chimaera"/>
-    <card blueprintId="1_301" horizontal="false" title="Devastator"/>
-    <card blueprintId="9_174" horizontal="false" title="Thunderflare"/>
-    <card blueprintId="7_301" horizontal="false" title="Bossk In Hound's Tooth"/>
-    <card blueprintId="110_12" horizontal="false" title="Zuckuss In Mist Hunter"/>
+    <card blueprintId="12_144" horizontal="false" title="You Cannot Hide Forever &amp; Mobilization Points"/>
+    <card blueprintId="13_62" horizontal="false" title="Conduct Your Search"/>
+    <card blueprintId="1102_42o" horizontal="false" title="Molator"/>
+    <card blueprintId="13_69" horizontal="false" title="Fear Is My Ally"/>
     <card blueprintId="8_126" horizontal="false" title="Imperial Arrest Order"/>
     <card blueprintId="8_132" horizontal="false" title="Security Precautions"/>
-    <card blueprintId="2_118" horizontal="false" title="Come With Me"/>
-    <card blueprintId="1_216" horizontal="false" title="Fear Will Keep Them In Line"/>
+    <card blueprintId="1103_29" horizontal="false" title="Come With Me"/>
+    <card blueprintId="1102_32o" horizontal="false" title="Fear Will Keep Them In Line"/>
     <card blueprintId="1_228" horizontal="false" title="Reactor Terminal"/>
-    <card blueprintId="9_96" horizontal="false" title="We're In Attack Position Now"/>
+    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
     <card blueprintId="4_147" horizontal="false" title="Shut Him Up Or Shut Him Down"/>
     <card blueprintId="3_125" horizontal="false" title="Furry Fury"/>
     <card blueprintId="3_133" horizontal="false" title="Scruffy-Looking Nerf Herder"/>
@@ -56,6 +46,9 @@
     <card blueprintId="9_137" horizontal="false" title="Imperial Command"/>
     <card blueprintId="9_137" horizontal="false" title="Imperial Command"/>
     <card blueprintId="9_137" horizontal="false" title="Imperial Command"/>
+    <card blueprintId="2_143" horizontal="false" title="Death Star"/>
+    <card blueprintId="1_281" horizontal="false" title="Alderaan"/>
+    <card blueprintId="1_285" horizontal="true" title="Death Star: Docking Bay 327"/>
     <card blueprintId="7_287" horizontal="false" title="Rendili"/>
     <card blueprintId="2_147" horizontal="false" title="Kiffex"/>
     <card blueprintId="1_286" horizontal="true" title="Death Star: Level 4 Military Corridor"/>
@@ -64,4 +57,23 @@
     <card blueprintId="8_159" horizontal="true" title="Endor: Back Door"/>
     <card blueprintId="7_282" horizontal="true" title="Executor: Docking Bay"/>
     <card blueprintId="7_276" horizontal="true" title="Coruscant: Docking Bay"/>
+    <card blueprintId="9_154" horizontal="false" title="Chimaera"/>
+    <card blueprintId="1_301" horizontal="false" title="Devastator"/>
+    <card blueprintId="9_174" horizontal="false" title="Thunderflare"/>
+    <card blueprintId="1102_36" horizontal="false" title="Imperial-Class Star Destroyer"/>
+    <card blueprintId="1102_36" horizontal="false" title="Imperial-Class Star Destroyer"/>
+    <card blueprintId="7_301" horizontal="false" title="Bossk In Hound's Tooth"/>
+    <card blueprintId="110_12o" horizontal="false" title="Zuckuss In Mist Hunter"/>
+    <card blueprintId="8_170" horizontal="false" title="Tempest 1"/>
+    <card blueprintId="7_313" horizontal="false" title="Dune Walker"/>
+    <cardOutsideDeck blueprintId="13_96" horizontal="false" title="We'll Let Fate-a Decide, Huh?"/>
+    <cardOutsideDeck blueprintId="13_86" horizontal="false" title="Secret Plans"/>
+    <cardOutsideDeck blueprintId="13_61" horizontal="false" title="Come Here You Big Coward"/>
+    <cardOutsideDeck blueprintId="13_81" horizontal="false" title="Oppressive Enforcement"/>
+    <cardOutsideDeck blueprintId="13_54" horizontal="false" title="Battle Order"/>
+    <cardOutsideDeck blueprintId="1102_35" horizontal="false" title="I Find Your Lack Of Faith Disturbing"/>
+    <cardOutsideDeck blueprintId="13_90" horizontal="false" title="There Is No Try"/>
+    <cardOutsideDeck blueprintId="13_99" horizontal="false" title="You Cannot Hide Forever"/>
+    <cardOutsideDeck blueprintId="13_72" horizontal="false" title="Leave Them To Me"/>
+    <cardOutsideDeck blueprintId="13_52o" horizontal="false" title="Allegations Of Corruption"/>
 </deck>

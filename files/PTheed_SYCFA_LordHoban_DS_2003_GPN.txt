@@ -32,9 +32,9 @@
     <card blueprintId="1104_39o" horizontal="false" title="Imperial Domination"/>
     <card blueprintId="7_218" horizontal="false" title="A Bright Center To The Universe"/>
     <card blueprintId="2_118d" horizontal="false" title="Come With Me"/>
-    <card blueprintId="1102_32o" horizontal="false" title="Fear Will Keep Them In Line"/>
-    <card blueprintId="1102_32o" horizontal="false" title="Fear Will Keep Them In Line"/>
-    <card blueprintId="1103_34" horizontal="false" title="Hyperwave Scan"/>
+    <card blueprintId="1102_32o1" horizontal="false" title="Fear Will Keep Them In Line"/>
+    <card blueprintId="1102_32o1" horizontal="false" title="Fear Will Keep Them In Line"/>
+    <card blueprintId="1103_34o" horizontal="false" title="Hyperwave Scan"/>
     <card blueprintId="8_126" horizontal="false" title="Imperial Arrest Order"/>
     <card blueprintId="1_222" horizontal="false" title="Lateral Damage"/>
     <card blueprintId="3_108" horizontal="false" title="Mournful Roar"/>

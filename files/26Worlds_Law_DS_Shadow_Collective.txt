@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Stunning Leader (PC Errata 2019 disc card) played: GEMP has no card with its text; 2_140 (Stunning Leader) stands in -->
     <card blueprintId="213_32" horizontal="false" title="Shadow Collective"/>
     <card blueprintId="200_71" horizontal="false" title="4-LOM With Concussion Rifle"/>
     <card blueprintId="301_3" horizontal="false" title="Asajj Ventress With Lightsabers"/>
@@ -43,8 +44,8 @@
     <card blueprintId="7_257" horizontal="false" title="Masterful Move"/>
     <card blueprintId="7_257" horizontal="false" title="Masterful Move"/>
     <card blueprintId="212_4" horizontal="false" title="Slip Sliding Away"/>
-    <card blueprintId="2_140d" horizontal="false" title="Stunning Leader"/>
-    <card blueprintId="2_140d" horizontal="false" title="Stunning Leader"/>
+    <card blueprintId="2_140" horizontal="false" title="Stunning Leader"/>
+    <card blueprintId="2_140" horizontal="false" title="Stunning Leader"/>
     <card blueprintId="8_154" horizontal="false" title="Wounded Warrior"/>
     <card blueprintId="7_274" horizontal="true" title="Cloud City: West Gallery"/>
     <card blueprintId="213_23" horizontal="true" title="Dathomir: Maul's Chambers"/>

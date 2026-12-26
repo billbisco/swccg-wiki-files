@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Stunning Leader (PC Errata 2019 disc card) played: GEMP has no card with its text; 2_140 (Stunning Leader) stands in -->
     <!-- Supremacy: Bridge played: GEMP has no card with its text; 225_28 (Supremacy: Bridge) stands in -->
     <card blueprintId="225_32" horizontal="false" title="The First Order Reigns"/>
     <card blueprintId="212_6" horizontal="false" title="Allegiant General Pryde"/>
@@ -45,8 +46,8 @@
     <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
     <card blueprintId="1_267" horizontal="false" title="Sense"/>
     <card blueprintId="1_267" horizontal="false" title="Sense"/>
-    <card blueprintId="2_140d" horizontal="false" title="Stunning Leader"/>
-    <card blueprintId="2_140d" horizontal="false" title="Stunning Leader"/>
+    <card blueprintId="2_140" horizontal="false" title="Stunning Leader"/>
+    <card blueprintId="2_140" horizontal="false" title="Stunning Leader"/>
     <card blueprintId="5_159" horizontal="false" title="Trooper Assault"/>
     <card blueprintId="5_159" horizontal="false" title="Trooper Assault"/>
     <card blueprintId="225_15" horizontal="false" title="Crait"/>
