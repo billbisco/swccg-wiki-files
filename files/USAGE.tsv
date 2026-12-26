@@ -8265,6 +8265,7 @@
 2026 EC Japp DS EOps.txt	2026 European Championship Kevin Jaap DS EOps
 2026 EC Jorgensen T8 DS Walkers.txt	2026 European Championship Top 8 Casper Jørgensen DS Walkers
 2026 EC Kessling DS SC.txt	2026 European Championship Mike Kessling DS SC
+2026 EC Kriedl LS Diplo.txt	2026 European Championship Nico Kreidl LS Diplo
 2026 EC Olson LS Chewies Hut.txt	2026 European Championship Joe Olson LS Chewie's Hut
 2026 EC Smolarek DS TDIGWATT.txt	2026 European Championship Julian Smolarek DS TDIGWATT
 2026 EC T8 Csapi DS HDv.txt	2026 European Championship Top 8 Patrik Csapi DS HD(V)
@@ -11096,6 +11097,8 @@ ANH-L-jawaiongun.gif	PC-only
 ANH-L-jawaiongun.gif	Promoted
 ANH-L-kashyyyk-decipher-archive.gif	A New Hope Limited
 ANH-L-kashyyyk-decipher-archive.gif	Kashyyyk
+ANH-L-kashyyyk-decipher-card.png	A New Hope Limited
+ANH-L-kashyyyk-decipher-card.png	Kashyyyk
 ANH-L-kashyyyk.gif	A New Hope Limited
 ANH-L-kashyyyk.gif	Kashyyyk
 ANH-L-letthewookieewin-Glossary-1998-entry.png	Let The Wookiee Win (Glossary 1998)
@@ -12025,6 +12028,7 @@ Aboutratings-20020808.png	Tournaments
 Achievement A Bet Against Watto silver.png	Achievements
 Achievement A Bet Against Watto silver.png	File:Achievement A Bet Against Watto black.png
 Achievement A Bet Against Watto silver.png	File:Achievement A Bet Against Watto gold.png
+Achievement A Close Race gold.png	Achievements
 Achievement A Close Race silver.png	Achievements
 Achievement A Close Race silver.png	File:Achievement A Close Race black.png
 Achievement A Close Race silver.png	File:Achievement A Close Race gold.png
@@ -12156,6 +12160,7 @@ Achievement Begin The Evacuation black.png	Achievements
 Achievement Begin The Evacuation gold.png	Achievements
 Achievement Ben's Journal black.png	Achievements
 Achievement Better Together black.png	Achievements
+Achievement Beware Of The Dark Side black.png	Achievements
 Achievement Beware Of The Dark Side silver.png	Achievements
 Achievement Beware Of The Dark Side silver.png	File:Achievement Beware Of The Dark Side black.png
 Achievement Beware Of The Dark Side silver.png	File:Achievement Beware Of The Dark Side gold.png
@@ -12609,6 +12614,7 @@ Achievement Imperial Purity silver.png	File:Achievement Imperial Purity black.pn
 Achievement Imperial Purity silver.png	File:Achievement Imperial Purity gold.png
 Achievement Imperial Walkers Are Coming In gold.png	Achievements
 Achievement In Greater Numbers black.png	Achievements
+Achievement Interceptor Strike black.png	Achievements
 Achievement Interrogated gold.png	Achievements
 Achievement Interrogated silver.png	Achievements
 Achievement Interrogated silver.png	File:Achievement Interrogated black.png
@@ -13275,6 +13281,9 @@ Achievement Tortured Artist silver.png	File:Achievement Tortured Artist gold.png
 Achievement Tosche Station gold.png	Achievements
 Achievement Trade Federation Blockade black.png	Achievements
 Achievement Trade Federation Blockade gold.png	Achievements
+Achievement Trade Federation Blockade silver.png	Achievements
+Achievement Trade Federation Blockade silver.png	File:Achievement Trade Federation Blockade black.png
+Achievement Trade Federation Blockade silver.png	File:Achievement Trade Federation Blockade gold.png
 Achievement Trade Federation silver.png	Achievements
 Achievement Trade Federation silver.png	File:Achievement Trade Federation black.png
 Achievement Trade Federation silver.png	File:Achievement Trade Federation gold.png
@@ -13316,6 +13325,7 @@ Achievement We Don't Serve Their Kind Here silver.png	File:Achievement We Don't 
 Achievement We Don't Serve Their Kind Here silver.png	File:Achievement We Don't Serve Their Kind Here gold.png
 Achievement We Have A Visual gold.png	Achievements
 Achievement We Have No Weapons black.png	Achievements
+Achievement We Have No Weapons gold.png	Achievements
 Achievement We Have Thousands Of Probe Droids black.png	Achievements
 Achievement We Must Be Cautious gold.png	Achievements
 Achievement We Must Be Cautious silver.png	Achievements
@@ -22958,6 +22968,8 @@ Hoth-R-D-highanxietywb.gif	High Anxiety (Revised)
 Hoth-R-D-highanxietywb.gif	Revised Hoth
 Hoth-R-D-hothdefensiveperimeterwb.gif	Hoth: Defensive Perimeter (3rd Marker) (Dark) (Revised)
 Hoth-R-D-hothdefensiveperimeterwb.gif	Revised Hoth
+Hoth-R-D-hothechocommandcenterwarwb-card.png	Hoth: Echo Command Center (War Room) (Dark) (Revised)
+Hoth-R-D-hothechocommandcenterwarwb-card.png	Revised Hoth
 Hoth-R-D-hothechocommandcenterwarwb.gif	Hoth: Echo Command Center (War Room) (Dark) (Revised)
 Hoth-R-D-hothechocommandcenterwarwb.gif	Revised Hoth
 Hoth-R-D-hothechocorridorwb.gif	Hoth: Echo Corridor (Dark) (Revised)
@@ -23130,6 +23142,8 @@ Hoth-R-L-derekhobbieklivianwb-card.png	Derek 'Hobbie' Klivian (Revised)
 Hoth-R-L-derekhobbieklivianwb-card.png	Revised Hoth
 Hoth-R-L-derekhobbieklivianwb.gif	Derek 'Hobbie' Klivian (Revised)
 Hoth-R-L-derekhobbieklivianwb.gif	Revised Hoth
+Hoth-R-L-disarmingcreaturewb-card.png	Disarming Creature (Revised)
+Hoth-R-L-disarmingcreaturewb-card.png	Revised Hoth
 Hoth-R-L-disarmingcreaturewb.gif	Disarming Creature (Revised)
 Hoth-R-L-disarmingcreaturewb.gif	Revised Hoth
 Hoth-R-L-duallasercannonwb.gif	Dual Laser Cannon (Revised)
@@ -23282,6 +23296,8 @@ Hoth-R-L-tauntaunwb-card.png	Revised Hoth
 Hoth-R-L-tauntaunwb-card.png	Tauntaun (Revised)
 Hoth-R-L-tauntaunwb.gif	Revised Hoth
 Hoth-R-L-tauntaunwb.gif	Tauntaun (Revised)
+Hoth-R-L-thefirsttransportisawaywb-card.png	Revised Hoth
+Hoth-R-L-thefirsttransportisawaywb-card.png	The First Transport Is Away! (Revised)
 Hoth-R-L-thefirsttransportisawaywb.gif	Revised Hoth
 Hoth-R-L-thefirsttransportisawaywb.gif	The First Transport Is Away! (Revised)
 Hoth-R-L-tigranjanirowb.gif	Revised Hoth
@@ -24461,6 +24477,9 @@ JP-L-ultimatum-decipher-archive.gif	Ultimatum
 JP-L-ultimatum.gif	Jabba's Palace Limited
 JP-L-ultimatum.gif	Ultimatum
 JP-L-unfriendlyfire-decipher-archive.gif	Jokes
+JP-L-unfriendlyfire-decipher-card.png	Jabba's Palace Limited
+JP-L-unfriendlyfire-decipher-card.png	Jokes
+JP-L-unfriendlyfire-decipher-card.png	Unfriendly Fire
 JP-L-unfriendlyfire.gif	Jabba's Palace Limited
 JP-L-unfriendlyfire.gif	Unfriendly Fire
 JP-L-vibroax-PC-Errata-2017-slip.png	Vibro-Ax (PC Errata 2017 slip)
@@ -28017,6 +28036,7 @@ OVS17-18-If The Trace Was Correct-remaster.webp	Virtual Set 17: The Force Unleas
 OVS17-19-Imperial Stormtrooper-remaster.webp	Imperial Stormtrooper (V) (Virtual Set 17: The Force Unleashed)
 OVS17-19-Imperial Stormtrooper-remaster.webp	Virtual Set 17: The Force Unleashed
 OVS17-20-The Force Unleashed-remaster.webp	The Force Unleashed (V) (Virtual Set 17: The Force Unleashed)
+OVS17-20-The Force Unleashed-remaster.webp	The Force Unleashed (V) (Virtual Set 17: The Force Unleashed) (Original)
 OVS17-20-The Force Unleashed-remaster.webp	Virtual Set 17: The Force Unleashed
 OVS17-21-TIE Fighter Construction Facility-remaster.webp	TIE Fighter Construction Facility (V) (Virtual Set 17: The Force Unleashed)
 OVS17-21-TIE Fighter Construction Facility-remaster.webp	Virtual Set 17: The Force Unleashed
@@ -29346,6 +29366,7 @@ Open CCT Hutchins DS 2016 Worlds.txt	2016 Worlds Day 2 Grady Hutchins DS Carbon 
 Open CCT Jarnot DS 2017 EC.txt	2017 European Championship Day 2 Piotr Jarnot DS Carbon Chamber Testing
 Open CCT Johnson DS 2015 MPC.txt	2015 MPC Patrick Johnson DS Carbon Chamber Testing
 Open CCT Johnson DS 2016 Worlds.txt	2016 Worlds Day 2 Patrick Johnson DS Carbon Chamber Testing
+Open CCT Kafer DS 2021 Worlds D1.txt	2021 Worlds Bill Kafer DS Carbon Chamber Testing
 Open CCT Kallin DS 2020 Worlds D1.txt	2020 Worlds Kyle Kallin DS Carbon Chamber Testing
 Open CCT Krueger DS 2016 EGP.txt	2016 EGP Kyle Krueger DS Carbon Chamber Testing
 Open CCT Krueger DS 2017 EGP.txt	2017 EGP Kyle Krueger DS Carbon Chamber Testing
@@ -30239,6 +30260,7 @@ Open HITCO Konsker LS 2020 Worlds D2.txt	2020 Worlds Day 2 Jarad Konsker LS He I
 Open HITCO Kopsen LS 2020 Worlds D1.txt	2020 Worlds Hugh Kopsen LS He Is The Chosen One
 Open HITCO Krueger LS 2020 Worlds D1.txt	2020 Worlds Kyle Krueger LS He Is The Chosen One
 Open HITCO Krueger LS 2020 Worlds D2.txt	2020 Worlds Day 2 Kyle Krueger LS He Is The Chosen One
+Open HITCO Lawrence LS 2020 Worlds D1.txt	2020 Worlds Chad Lawrence LS He Is The Chosen One
 Open HITCO Mackin LS 2020 Worlds D1.txt	2020 Worlds Sean Mackin LS He Is The Chosen One
 Open HITCO Malins LS 2020 Worlds D1.txt	2020 Worlds Darren Malins LS He Is The Chosen One
 Open HITCO Miyashiro LS 2020 Worlds D1.txt	2020 Worlds Justin Miyashiro LS He Is The Chosen One
@@ -30417,6 +30439,7 @@ Open ISB Arlandson DS 2016 Worlds.txt	2016 Worlds Day 3 Charlie Arlandson DS ISB
 Open ISB Arlandson DS 2017 MPC.txt	2017 MPC Charlie Arlandson DS ISB Operations
 Open ISB Arlandson DS 2018 MPC.txt	2018 MPC Charlie Arlandson DS ISB Operations
 Open ISB Atkin DS 2021 Worlds D1.txt	2021 Worlds Clayton Atkin DS ISB Operations
+Open ISB Bali DS 2020 Worlds D1.txt	2020 Worlds Vikram Bali DS ISB Operations
 Open ISB Baroni DS 2017 TMW.txt	2017 Texas Mini Worlds Day 2 Steve Baroni DS ISB Operations
 Open ISB Baroni DS 2018 Worlds.txt	2018 Worlds Day 2 Steve Baroni DS ISB Operations
 Open ISB Baroni DS 2020 MPC.txt	2020 MPC Steve Baroni DS ISB Operations
@@ -30690,6 +30713,7 @@ Open MKOS Krueger DS 2015 MPC.txt	2015 MPC Kyle Krueger DS My Kind Of Scum
 Open MKOS Lingrell DS 2018 MPC.txt	2018 MPC Scott Lingrell DS My Kind Of Scum
 Open MKOS Lingrell DS 2018 Nats.txt	2018 US Nationals Scott Lingrell DS My Kind Of Scum
 Open MKOS McPherson DS 2018 MPC.txt	2018 European MPC Results Paul McPherson DS My Kind Of Scum
+Open MWYHL Bott LS 2020 Worlds D1.txt	2020 Worlds Adam Bott LS Mind What You Have Learned
 Open MWYHL Holland LS 2015 TMW.txt	2015 Texas Mini Worlds James Holland LS Mind What You Have Learned
 Open MWYHL Lingrell LS 2017 Worlds.txt	2017 Worlds Day 2 Scott Lingrell LS Mind What You Have Learned
 Open MWYHL Lingrell LS 2018 MPC.txt	2018 MPC Scott Lingrell LS Mind What You Have Learned
@@ -31650,6 +31674,7 @@ Open WYS Westergard LS 2017 TMW.txt	2017 Texas Mini Worlds Jan Westergard LS Wat
 Open WYS Westergard LS 2018 EGP.txt	2018 EGP Jan Westergard LS Watch Your Step
 Open WYS Westergard LS 2018 Nats.txt	2018 US Nationals Jan Westergard LS Watch Your Step
 Open WYS Westergard LS 2019 MPC.txt	2019 MPC Jan Westergard LS Watch Your Step
+Open WYS Westergard LS 2021 Worlds D1.txt	2021 Worlds Chris Westergard LS Watch Your Step
 Open WYS Wexstten LS 2015 TMW.txt	2015 Texas Mini Worlds Andy Wexstten LS Watch Your Step
 Open WYS Whaley LS 2016 TMW.txt	2016 Texas Mini Worlds Thomas Whaley LS Watch Your Step
 Open WYS Wirfs LS 2015 SDGP.txt	2015 San Diego Grand Prix Results Chris Wirfs LS Watch Your Step
@@ -31663,6 +31688,7 @@ Open WYS Zeilstra LS 2016 EC.txt	2016 European Championship Day 2 Gosse Zeilstra
 Open WYS Zeilstra LS 2016 TMW.txt	2016 Texas Mini Worlds Gosse Zeilstra LS Watch Your Step
 Open WYS Zhang LS 2015 Worlds.txt	2015 Worlds Day 2 Phil Zhang LS Watch Your Step
 Open Watto Chien DS 2020 Worlds D1.txt	2020 Worlds Edward Chien DS No Money, No Parts, No Deal!
+Open Watto Olson DS 2020 Worlds D2.txt	2020 Worlds Day 2 Joe Olson DS No Money, No Parts, No Deal!
 Open Watto Squirlock DS 2020 Worlds D1.txt	2020 Worlds Stephen Squirlock DS No Money, No Parts, No Deal!
 Open We Have A Plan Aldred LS 2015.txt	2015 Worlds Day 2 Cal Aldred LS We Have A Plan
 Open We Have A Plan Baity LS 2020 Texas.txt	2020 TMW Pods Brandon Baity LS We Have A Plan
@@ -37147,6 +37173,7 @@ PTat MPG Schlagheck LS 2001 DeckTech.txt	Joe Schlagheck EBO Podrace Beatdown
 PTat MPG Trevethan LS 2001 DeckTech.txt	Chris Trevethan Ebo racing extreme
 PTat MPG Woods LS 2001 DeckTech.txt	Lowell Woods EBO Racing Revo the Base
 PTat MWYHL 6 LS 2001 DeckTech.txt	Ghetto 6 Vul Tazaene- Super Pimp
+PTat MWYHL 6 LS 2001 DeckTech.txt	Ghost Face LS
 PTat MWYHL Anger LS 2001 DeckTech.txt	Chris Anger Podrace react and attrition subtraction
 PTat MWYHL Cardamone LS 2001 DeckTech.txt	Nathan Cardamone Driver's Education Jedi Style
 PTat MWYHL Cicconi LS 2001 17580.txt	Chris Cicconi MWYHL Mains
@@ -47223,6 +47250,8 @@ Tat-D-sithfury.gif	Sith Fury
 Tat-D-sithfury.gif	Tatooine
 Tat-D-sithprobedroid-decipher-archive.jpg	Sith Probe Droid
 Tat-D-sithprobedroid-decipher-archive.jpg	Tatooine (expansion)
+Tat-D-sithprobedroid-decipher-card.png	Sith Probe Droid
+Tat-D-sithprobedroid-decipher-card.png	Tatooine (expansion)
 Tat-D-sithprobedroid.gif	Sith Probe Droid
 Tat-D-sithprobedroid.gif	Tatooine
 Tat-D-startyourengines-decipher-archive.jpg	Start Your Engines!
@@ -47522,6 +47551,8 @@ Tat-L-thecamp.gif	Tatooine
 Tat-L-thecamp.gif	The Camp
 Tat-L-theshieldisdown-decipher-archive.jpg	Tatooine (expansion)
 Tat-L-theshieldisdown-decipher-archive.jpg	The Shield Is Down!
+Tat-L-theshieldisdown-decipher-card.png	Tatooine (expansion)
+Tat-L-theshieldisdown-decipher-card.png	The Shield Is Down!
 Tat-L-theshieldisdown.gif	Tatooine
 Tat-L-theshieldisdown.gif	The Shield Is Down!
 Tat-L-threepiowithhispartsshowing ai-decipher-archive.jpg	Tatooine (expansion)
@@ -53899,6 +53930,7 @@ VB2-93-Kebyc-PC-E3-master-list.png	Virtual Block 2
 VB2-93-Kebyc.png	Virtual Block 2
 VB2-94-Lando Calrissian.png	Virtual Block 2
 VB2-95-Lobot-PC-E1-cardmaker.png	Lobot (V) (Virtual Block 2) (Errata)
+VB2-95-Lobot-PC-E1-cardmaker.png	Lobot (V) (Virtual Block 2) (PC Errata 2012 card list)
 VB2-95-Lobot-PC-E1-cardmaker.png	Virtual Block 2
 VB2-95-Lobot.png	Virtual Block 2
 VB2-96-Neb Dulo.png	Virtual Block 2
@@ -55611,6 +55643,7 @@ VB5-65-Ambush-PC-E1-cardmaker.png	Virtual Block 5
 VB5-65-Ambush.png	Virtual Block 5
 VB5-66-Changing The Odds.png	Virtual Block 5
 VB5-67E-Krayt Dragon Howl-PC-E1-cardmaker.png	Krayt Dragon Howl (V) (Errata)
+VB5-67E-Krayt Dragon Howl-PC-E1-cardmaker.png	Krayt Dragon Howl (V) (PC Errata 2012 card list)
 VB5-67E-Krayt Dragon Howl.png	Virtual Block 5
 VB5-68-Wookiee Guide-PC-E1-cardmaker.png	Wookiee Guide (V) (Virtual Block 5) (Errata)
 VB5-68-Wookiee Guide.png	Virtual Block 5
@@ -55987,6 +56020,7 @@ VB6-100-Protector.png	Virtual Block 6
 VB6-101-Scomp Link Access-PC-E1-cardmaker.png	Scomp Link Access (V) (Virtual Block 6) (Errata)
 VB6-101-Scomp Link Access.png	Virtual Block 6
 VB6-102-Solo Han-PC-E1-cardmaker.png	Solo Han (V) (Errata)
+VB6-102-Solo Han-PC-E1-cardmaker.png	Solo Han (V) (PC Errata 2012 card list)
 VB6-102-Solo Han-PC-E1-cardmaker.png	Virtual Block 6
 VB6-102-Solo Han-PC-E3-master-list.png	Solo Han (V) (Errata 3)
 VB6-102-Solo Han-PC-E3-master-list.png	Virtual Block 6
