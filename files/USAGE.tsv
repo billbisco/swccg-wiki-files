@@ -8225,6 +8225,7 @@
 2026 EC T8 Meijssen DS SC.txt	2026 European Championship Top 8 Koen Meijssen DS MKOS
 2026 EC T8 Meijssen LS ZH.txt	2026 European Championship Top 8 Koen Meijssen LS Zero Hour
 2026 EC T8 Vanderhaegen LS WYS.txt	2026 European Championship Top 8 Cedrik Vanderhaegen LS WYS
+2026 EC T8 Wadden DS COTVG.txt	2026 European Championship Top 8 Matt Wadden DS Court
 2026 EC Tegeler DS ROTS Vader.txt	2026 European Championship Marvin Tegeler DS ROTS Vader
 2026 EC Tegeler LS HITCO.txt	2026 European Championship Marvin Tegeler LS HITCO
 2026 EC Vanderhaegen LS WYS.txt	2026 European Championship Cedrik Vanderhaegen LS WYS
@@ -9860,6 +9861,7 @@
 26Worlds JOlson LS LTWW(v).txt	Talk:2026 Worlds Joe Olson LS LTWWv
 26Worlds Jellison DS AOBS.txt	2026 Worlds Ryan Jellison DS AOBS
 26Worlds Jellison LS WYS.txt	2026 Worlds Ryan Jellison LS WYS
+26Worlds Jellison LS WYS.txt	Talk:2026 Worlds Ryan Jellison LS WYS
 26Worlds Johnson DS Court.txt	2026 Worlds Patrick Johnson DS Court
 26Worlds Johnson LS WYS.txt	2026 Worlds Patrick Johnson LS WYS
 26Worlds Kafer DS SC.txt	2026 Worlds Bill Kafer DS SC
@@ -9892,6 +9894,7 @@
 26Worlds Lutz DS HD.txt	2026 Worlds Matt Lutz DS HD
 26Worlds Lutz LS Hyperdrive(v).txt	2026 Worlds Matt Lutz LS Hyperdrivev
 26Worlds Marlin DS ASM.txt	2026 Worlds Tom Marlin DS ASM
+26Worlds Marlin DS ASM.txt	Talk:2026 Worlds Tom Marlin DS ASM
 26Worlds Marlin LS Hidden Path.txt	2026 Worlds Tom Marlin LS Hidden Path
 26Worlds Marlin LS Hidden Path.txt	Talk:2026 Worlds Tom Marlin LS Hidden Path
 26Worlds Miller DS Walkers.txt	2026 Worlds Sean Miller DS Walkers
@@ -11422,6 +11425,8 @@ ANH-R-D-leiaseekerwb.gif	Leia Seeker (Revised)
 ANH-R-D-leiaseekerwb.gif	Revised A New Hope
 ANH-R-D-lirincarnwb.gif	Lirin Car'n (Revised)
 ANH-R-D-lirincarnwb.gif	Revised A New Hope
+ANH-R-D-ltpoltreidumwb-card.png	Lt. Pol Treidum (Revised)
+ANH-R-D-ltpoltreidumwb-card.png	Revised A New Hope
 ANH-R-D-ltpoltreidumwb.gif	Lt. Pol Treidum (Revised)
 ANH-R-D-ltpoltreidumwb.gif	Revised A New Hope
 ANH-R-D-ltshannchildsenwb.gif	Lt. Shann Childsen (Revised)
@@ -11878,6 +11883,9 @@ Achievement A Prize For The Emperor silver.png	Achievements
 Achievement A Prize For The Emperor silver.png	File:Achievement A Prize For The Emperor black.png
 Achievement A Prize For The Emperor silver.png	File:Achievement A Prize For The Emperor gold.png
 Achievement A Warrior After All black.png	Achievements
+Achievement Abandon Ship silver.png	Achievements
+Achievement Abandon Ship silver.png	File:Achievement Abandon Ship black.png
+Achievement Abandon Ship silver.png	File:Achievement Abandon Ship gold.png
 Achievement According To My Design silver.png	Achievements
 Achievement According To My Design silver.png	File:Achievement According To My Design black.png
 Achievement According To My Design silver.png	File:Achievement According To My Design gold.png
@@ -11960,6 +11968,7 @@ Achievement Blast It! silver.png	Achievements
 Achievement Blast It! silver.png	File:Achievement Blast It! black.png
 Achievement Blast It! silver.png	File:Achievement Blast It! gold.png
 Achievement Blockade Runner gold.png	Achievements
+Achievement Blow The Bunker black.png	Achievements
 Achievement Booma black.png	Achievements
 Achievement Booma gold.png	Achievements
 Achievement Bothawui gold.png	Achievements
@@ -11970,6 +11979,7 @@ Achievement Bring Me Solo And The Wookiee gold.png	Achievements
 Achievement Bring Me Solo And The Wookiee silver.png	Achievements
 Achievement Bring Me Solo And The Wookiee silver.png	File:Achievement Bring Me Solo And The Wookiee black.png
 Achievement Bring Me Solo And The Wookiee silver.png	File:Achievement Bring Me Solo And The Wookiee gold.png
+Achievement Cantina Band gold.png	Achievements
 Achievement Cantina Band silver.png	Achievements
 Achievement Cantina Band silver.png	File:Achievement Cantina Band black.png
 Achievement Cantina Band silver.png	File:Achievement Cantina Band gold.png
@@ -12158,6 +12168,9 @@ Achievement Gungans No Die'n Without A Fight gold.png	Achievements
 Achievement Hammerhead black.png	Achievements
 Achievement Hanging In The Wampa Cave gold.png	Achievements
 Achievement Hates Her Job black.png	Achievements
+Achievement Hates Her Job silver.png	Achievements
+Achievement Hates Her Job silver.png	File:Achievement Hates Her Job black.png
+Achievement Hates Her Job silver.png	File:Achievement Hates Her Job gold.png
 Achievement He Doesn't Like You silver.png	Achievements
 Achievement He Doesn't Like You silver.png	File:Achievement He Doesn't Like You black.png
 Achievement He Doesn't Like You silver.png	File:Achievement He Doesn't Like You gold.png
@@ -12238,6 +12251,7 @@ Achievement Into The Dungeon silver.png	File:Achievement Into The Dungeon black.
 Achievement Into The Dungeon silver.png	File:Achievement Into The Dungeon gold.png
 Achievement Into The Pit black.png	Achievements
 Achievement Into The Pit gold.png	Achievements
+Achievement Into The Sandcrawler gold.png	Achievements
 Achievement Into The Trenches black.png	Achievements
 Achievement Into The Trenches gold.png	Achievements
 Achievement Intruder black.png	Achievements
@@ -12304,6 +12318,9 @@ Achievement Loaded Cube silver.png	Achievements
 Achievement Loaded Cube silver.png	File:Achievement Loaded Cube black.png
 Achievement Loaded Cube silver.png	File:Achievement Loaded Cube gold.png
 Achievement Local Suppliers gold.png	Achievements
+Achievement Lock S-foils In Attack Position silver.png	Achievements
+Achievement Lock S-foils In Attack Position silver.png	File:Achievement Lock S-foils In Attack Position black.png
+Achievement Lock S-foils In Attack Position silver.png	File:Achievement Lock S-foils In Attack Position gold.png
 Achievement Lord Vader's Flagship black.png	Achievements
 Achievement Lord Vader's Flagship gold.png	Achievements
 Achievement Lord Vader's Flagship silver.png	Achievements
@@ -12462,6 +12479,7 @@ Achievement Repeating Fire black.png	Achievements
 Achievement Return Of The Jedi silver.png	Achievements
 Achievement Return Of The Jedi silver.png	File:Achievement Return Of The Jedi black.png
 Achievement Return Of The Jedi silver.png	File:Achievement Return Of The Jedi gold.png
+Achievement Rigged To Blow black.png	Achievements
 Achievement Roger, Roger gold.png	Achievements
 Achievement Rolling Out silver.png	Achievements
 Achievement Rolling Out silver.png	File:Achievement Rolling Out black.png
@@ -12541,6 +12559,9 @@ Achievement Smashed Into Who-Knows-What gold.png	Achievements
 Achievement Snaggletooth black.png	Achievements
 Achievement Snaggletooth gold.png	Achievements
 Achievement Somebody Has To Save Our Skins gold.png	Achievements
+Achievement Somehow Palpatine Returned silver.png	Achievements
+Achievement Somehow Palpatine Returned silver.png	File:Achievement Somehow Palpatine Returned black.png
+Achievement Somehow Palpatine Returned silver.png	File:Achievement Somehow Palpatine Returned gold.png
 Achievement Soon You Will Learn To Appreciate Me black.png	Achievements
 Achievement Soon You Will Learn To Appreciate Me gold.png	Achievements
 Achievement Soon You Will Learn To Appreciate Me silver.png	Achievements
@@ -14239,6 +14260,9 @@ CloudCity-L-punchit-decipher-archive.gif	PC-only
 CloudCity-L-punchit-decipher-archive.gif	Promoted
 CloudCity-L-punchit-decipher-archive.gif	Punch It!
 CloudCity-L-punchit-decipher-archive.gif	Punch It! (Original)
+CloudCity-L-punchit-decipher-card.png	Cloud City Limited
+CloudCity-L-punchit-decipher-card.png	Errata
+CloudCity-L-punchit-decipher-card.png	Punch It!
 CloudCity-L-putthatdown-decipher-archive.gif	Errata
 CloudCity-L-putthatdown-decipher-archive.gif	PC-only
 CloudCity-L-putthatdown-decipher-archive.gif	Promoted
@@ -14497,6 +14521,8 @@ Cor-D-killthemimmediately.gif	Coruscant
 Cor-D-killthemimmediately.gif	Kill Them Immediately
 Cor-D-lanadobreed-decipher-archive.jpg	Coruscant (expansion)
 Cor-D-lanadobreed-decipher-archive.jpg	Lana Dobreed
+Cor-D-lanadobreed-decipher-card.png	Coruscant (expansion)
+Cor-D-lanadobreed-decipher-card.png	Lana Dobreed
 Cor-D-lanadobreed.gif	Coruscant
 Cor-D-lanadobreed.gif	Lana Dobreed
 Cor-D-lasercannonbattery-decipher-archive.jpg	Coruscant (expansion)
@@ -14803,6 +14829,8 @@ Cor-L-battleplan&drawtheirfire.gif	Battle Plan & •Draw Their Fire
 Cor-L-battleplan&drawtheirfire.gif	Coruscant
 Cor-L-captainmadakor-decipher-archive.jpg	Captain Madakor
 Cor-L-captainmadakor-decipher-archive.jpg	Coruscant (expansion)
+Cor-L-captainmadakor-decipher-card.png	Captain Madakor
+Cor-L-captainmadakor-decipher-card.png	Coruscant (expansion)
 Cor-L-captainmadakor.gif	Captain Madakor
 Cor-L-captainmadakor.gif	Coruscant
 Cor-L-captainpanaka-decipher-archive.jpg	Captain Panaka
@@ -16035,6 +16063,8 @@ DS2-L-moncalamari.gif	Death Star II
 DS2-L-moncalamari.gif	Mon Calamari
 DS2-L-moncalamaristarcruiser-decipher-archive.gif	Death Star II (expansion)
 DS2-L-moncalamaristarcruiser-decipher-archive.gif	Mon Calamari Star Cruiser
+DS2-L-moncalamaristarcruiser-decipher-card.png	Death Star II (expansion)
+DS2-L-moncalamaristarcruiser-decipher-card.png	Mon Calamari Star Cruiser
 DS2-L-moncalamaristarcruiser-hires.webp	Mon Calamari Star Cruiser
 DS2-L-moncalamaristarcruiser.gif	Death Star II
 DS2-L-moncalamaristarcruiser.gif	Mon Calamari Star Cruiser
@@ -16695,6 +16725,8 @@ Dagobah-D-corporalvandolay.gif	Corporal Vandolay
 Dagobah-D-corporalvandolay.gif	Dagobah Limited
 Dagobah-D-corrosivedamage-decipher-archive.gif	Corrosive Damage
 Dagobah-D-corrosivedamage-decipher-archive.gif	Dagobah Limited
+Dagobah-D-corrosivedamage-decipher-card.png	Corrosive Damage
+Dagobah-D-corrosivedamage-decipher-card.png	Dagobah Limited
 Dagobah-D-corrosivedamage.gif	Corrosive Damage
 Dagobah-D-corrosivedamage.gif	Dagobah Limited
 Dagobah-D-dagobahcave-decipher-archive.gif	Dagobah Limited
@@ -21491,6 +21523,8 @@ Hoth-L-ordmantell.gif	PC-only
 Hoth-L-ordmantell.gif	Promoted
 Hoth-L-perimeterscan-decipher-archive.gif	Hoth Limited
 Hoth-L-perimeterscan-decipher-archive.gif	Perimeter Scan
+Hoth-L-perimeterscan-decipher-card.png	Hoth Limited
+Hoth-L-perimeterscan-decipher-card.png	Perimeter Scan
 Hoth-L-perimeterscan.gif	Hoth Limited
 Hoth-L-perimeterscan.gif	Perimeter Scan
 Hoth-L-planetdefenderioncannon-decipher-archive.gif	Errata
@@ -22892,6 +22926,9 @@ JP-L-artoo-decipher-archive.gif	Artoo (Jabba's Palace) (Original)
 JP-L-artoo-decipher-archive.gif	Errata
 JP-L-artoo-decipher-archive.gif	PC-only
 JP-L-artoo-decipher-archive.gif	Promoted
+JP-L-artoo-decipher-card.png	Errata
+JP-L-artoo-decipher-card.png	Jabba's Palace Limited
+JP-L-artoo-decipher-card.png	R2-D2 (persona)
 JP-L-artoo.gif	Artoo (Jabba's Palace)
 JP-L-artoo.gif	Artoo (Jabba's Palace) (Errata)
 JP-L-artoo.gif	Errata
@@ -25190,6 +25227,9 @@ Jedi-D-hyperoutenavigationchart-hires.webp	Hyperoute Navigation Chart
 Jedi-D-hyperoutenavigationchart.gif	-
 Jedi-D-hyperoutenavigationchart.gif	Jedi Pack
 Jedi-D-motti-decipher-archive.gif	Jokes
+Jedi-D-motti-decipher-card.png	Jedi Pack
+Jedi-D-motti-decipher-card.png	Jokes
+Jedi-D-motti-decipher-card.png	Motti
 Jedi-D-motti.gif	Jedi Pack
 Jedi-D-motti.gif	Motti
 Jedi-D-tarkin-decipher-card.png	Jedi Pack
@@ -27705,6 +27745,7 @@ OVS9-17-Quick Draw-remaster.webp	Virtual Set 9: Sanctuary Moon
 OVS9-18-Rapid Deployment-remaster.webp	Rapid Deployment (V) (Virtual Set 9: Sanctuary Moon)
 OVS9-18-Rapid Deployment-remaster.webp	Virtual Set 9: Sanctuary Moon
 OVS9-19-Superficial Damage-remaster.webp	Superficial Damage (V) (Virtual Set 9: Sanctuary Moon)
+OVS9-19-Superficial Damage-remaster.webp	Superficial Damage (V) (Virtual Set 9: Sanctuary Moon) (Remastered 2006)
 OVS9-19-Superficial Damage-remaster.webp	Virtual Set 9: Sanctuary Moon
 OVS9-20-That s One-remaster.webp	That's One (V) (Virtual Set 9: Sanctuary Moon)
 OVS9-20-That s One-remaster.webp	That's One (V) (Virtual Set 9: Sanctuary Moon) (Remastered 2006)
@@ -27904,6 +27945,7 @@ Open BHBM Fred DS 2017 Worlds.txt	2017 Worlds Day 2 Brian Fred DS Bring Him Befo
 Open BHBM Giannetti DS 2017 MPC.txt	2017 MPC Joe Giannetti DS Bring Him Before Me
 Open BHBM HHunter DS 2021 Worlds D1.txt	2021 Worlds Hayes Hunter DS Bring Him Before Me
 Open BHBM Haid DS 2016 Worlds.txt	2016 Worlds Day 3 Tom Haid DS Bring Him Before Me
+Open BHBM Haid DS 2021 Worlds D2.txt	2021 Worlds Day 2 Tom Haid DS Bring Him Before Me
 Open BHBM Jaap DS 2016 EC.txt	2016 European Championship Day 2 Kevin Jaap DS Bring Him Before Me
 Open BHBM Johnson DS 2017 Nats.txt	2017 US Nationals Patrick Johnson DS Bring Him Before Me
 Open BHBM Karge DS 2019 EC.txt	2019 European Championship Day 2 Moritz Karge DS Bring Him Before Me
@@ -28814,6 +28856,7 @@ Open HITCO Cullen LS 2020 Worlds D1.txt	2020 Worlds Wayne Cullen LS He Is The Ch
 Open HITCO Erisman LS 2020 Worlds D1.txt	2020 Worlds Michael Erisman LS He Is The Chosen One
 Open HITCO Furgut LS 2020 Worlds D1.txt	2020 Worlds Quirin Fürgut LS He Is The Chosen One
 Open HITCO Furgut LS 2020 Worlds D2.txt	2020 Worlds Day 2 Quirin Fürgut LS He Is The Chosen One
+Open HITCO Gilligan LS 2020 Worlds D1.txt	2020 Worlds Mason Gilligan LS He Is The Chosen One
 Open HITCO Konsker LS 2020 Worlds D1.txt	2020 Worlds Jarad Konsker LS He Is The Chosen One
 Open HITCO Konsker LS 2020 Worlds D2.txt	2020 Worlds Day 2 Jarad Konsker LS He Is The Chosen One
 Open HITCO Kopsen LS 2020 Worlds D1.txt	2020 Worlds Hugh Kopsen LS He Is The Chosen One
@@ -29302,6 +29345,7 @@ Open NoIdea Britain LS 2020 Worlds D1.txt	2020 Worlds Conor Britain LS They Have
 Open NoIdea Britain LS 2020 Worlds D2.txt	2020 Worlds Day 2 Conor Britain LS They Have No Idea We're Coming
 Open NoIdea Britain LS 2021 Worlds D1.txt	2021 Worlds Conor Britain LS They Have No Idea We're Coming
 Open NoIdea Dusel LS 2020 Worlds D2.txt	2020 Worlds Day 2 Timo Dusel LS They Have No Idea We're Coming
+Open NoIdea Jellison LS 2020 Worlds D2.txt	2020 Worlds Day 2 Ryan Jellison LS They Have No Idea We're Coming
 Open NoIdea Scott LS 2020 Worlds D1.txt	2020 Worlds Matt Scott LS They Have No Idea We're Coming
 Open NoIdea Wadden LS 2021 Worlds D1.txt	2021 Worlds Matt Wadden LS They Have No Idea We're Coming
 Open OA Haid LS 2021 Worlds D2.txt	2021 Worlds Day 2 Tom Haid LS Old Allies
@@ -29451,6 +29495,7 @@ Open Ralltiir Operations (V) Smith DS.txt	2019 MPC Reid Smith DS Ralltiir Operat
 Open Ralltiir Operations (V) Wadden DS.txt	2022 EGP Matt Wadden DS ROpsv
 Open Ralltiir Operations (V) d'Amboi 2.txt	2022 MPC Top 8 Mike d'Amboise DS ROps
 Open Ralltiir Operations (V) d'Amboise D.txt	2022 MPC Mike d'Amboise DS ROps
+Open Rendezvous Point Giannetti LS 2015.txt	2015 MPC Joe Giannetti LS Rendezvous Point
 Open Rendezvous Point On Tato Reisch LS 2020 TMW Pods.txt	2020 TMW Pods Nick Reisch LS Rendezvous Point On Tatooine (V)
 Open SC Gianetti DS 2020 Worlds D1.txt	2020 Worlds Joe Giannetti DS Shadow Collective
 Open SC Hendon DS 2021 Worlds D2.txt	2021 Worlds Day 2 Robbie Hendon DS Shadow Collective
@@ -29541,6 +29586,7 @@ Open Senate Occupied Berueda DS 2019 EGP.txt	2019 EGP Jan Berueda DS Senate Occu
 Open Senate Occupied Carulli DS 2020 MPC.txt	2020 MPC Justin Carulli DS Senate Occupied
 Open Senate Occupied Cellucci DS 2015.txt	2015 Worlds Day 2 Stephen Cellucci DS My Lord, Is That Legal?
 Open Senate Occupied Cellucci DS 2015.txt	2015 Worlds Day 2 Stephen Cellucci DS Senate Occupied
+Open Senate Occupied Chu DS 2017 TMW 2.txt	2017 Texas Mini Worlds Day 2 Jonny Chu DS My Lord, Is That Legal?
 Open Senate Occupied Chu DS 2017 TMW 2.txt	2017 Texas Mini Worlds Day 2 Jonny Chu DS Senate Occupied
 Open Senate Occupied Chu DS 2017 TMW.txt	2017 Texas Mini Worlds Jonny Chu DS My Lord, Is That Legal?
 Open Senate Occupied Chu DS 2017 TMW.txt	2017 Texas Mini Worlds Jonny Chu DS Senate Occupied
@@ -30074,6 +30120,7 @@ Open WYS Kelly LS 2017 Worlds.txt	2017 Worlds Day 2 Tom Kelly LS Watch Your Step
 Open WYS Kessling LS 2016 TMW.txt	2016 Texas Mini Worlds Mike Kessling LS Watch Your Step
 Open WYS Kessling LS 2016 Worlds.txt	2016 Worlds Day 2 Mike Kessling LS Watch Your Step
 Open WYS Kessling LS 2017 Nats.txt	2017 US Nationals Mike Kessling LS Watch Your Step
+Open WYS Kessling LS 2020 Worlds D1.txt	2020 Worlds Mike Kessling LS Watch Your Step
 Open WYS Krueger LS 2015 Worlds.txt	2015 Worlds Day 2 Kyle Krueger LS Watch Your Step
 Open WYS Krueger LS 2016 EGP.txt	2016 EGP Kyle Krueger LS Watch Your Step
 Open WYS Krueger LS 2016 MPC.txt	2016 MPC Kyle Krueger LS Watch Your Step
@@ -30191,6 +30238,7 @@ Open Y4O Alperstein LS 2021 Worlds D2.txt	2021 Worlds Day 2 Barry Alperstein LS 
 Open Y4O Fred LS 2021 Worlds D1.txt	2021 Worlds Brian Fred LS Yavin 4 Base Operations
 Open Y4O Haid LS 2021 Worlds D1.txt	2021 Worlds Tom Haid LS Yavin 4 Base Operations
 Open Y4O Scott LS 2021 Worlds D1.txt	2021 Worlds Matt Scott LS Yavin 4 Base Operations
+Open Y4O Sersen LS 2021 Worlds D1.txt	2021 Worlds Ryan Sersen LS Yavin 4 Base Operations
 Open YComm Arlandson LS 2021 Worlds D1.txt	2021 Worlds Charlie Arlandson LS Communing
 Open YComm Miyashiro LS 2021 Worlds D1.txt	2021 Worlds Justin Miyashiro LS Communing
 Open Yavin 4 Base Operations Cullen LS.txt	2020 TMW Pods Wayne Cullen LS Yavin 4 Base Operations
@@ -30200,6 +30248,7 @@ Open Yavin 4 Base Operations Sarachan LS.txt	2020 TMW Pods Tom Sarachan LS Yavin
 Open Yavin 4 Base Operations Sersen LS.txt	2020 TMW Pods Ryan Sersen LS Yavin 4 Base Operations
 Open Yavin 4 Massassi Throne Chien LS 2020 TMW R16.txt	2020 TMW Round of 16 Edward Chien LS Yavin 4: Massassi Throne Room
 Open Yavin 4 Massassi Throne Kippel LS 2020 TMW R16.txt	2020 TMW Round of 16 Brad Kippel LS Yavin 4: Massassi Throne Room
+Open Yavin 4 Massassi Throne Konsker LS 2020 TMW Pods 2.txt	2020 TMW Pods Jarad Konsker LS Yavin 4: Massassi Throne Room (2)
 Open Yavin 4 Massassi Throne Konsker LS 2020 TMW Pods.txt	2020 TMW Pods Jarad Konsker LS Yavin 4: Massassi Throne Room
 Open Yavin 4 Massassi Throne Lutz LS 2020 TMW T8.txt	2020 TMW Top 8 Matt Lutz LS Yavin 4: Massassi Throne Room
 Open Yavin 4 Massassi Throne Mack LS 2016 MPC D1.txt	2016 MPC Josh Mack LS Yavin 4: Massassi Throne Room
@@ -31098,6 +31147,7 @@ PDS2 Deal sniper222 DS 2004 GPN.txt	Sniper222 Very classic version of ttigwatt
 PDS2 Death Star Docking Bay 327 yodaind.txt	Yodaindahouze call it ULTIMATE ANNIHILATION with help from vader
 PDS2 Death Star War Room Defel-nator DS.txt	Defel-nator Dark Side 1995 Overkill (MISC)
 PDS2 DeathStar Allen DS 2000 7483.txt	Brandon Allen Why Brandon Allen is
+PDS2 DeathStar Allen DS 2000 7483.txt	Brandon Allen Why Brandon Allen is No. 817 in the world
 PDS2 DeathStar Allen DS 2000 DeckTech.txt	Brandon Allen DS
 PDS2 DeathStar Bautista DS 1999 DeckTech.txt	Randy Bautista Imperial Black & Blue
 PDS2 DeathStar Clemens DS 1999 DeckTech.txt	Evan Clemens The Stereotype Beatdown
@@ -37234,6 +37284,8 @@ Premiere-D-ubrikkian9000z001.gif	Ubrikkian 9000 Z001
 Premiere-D-ubrikkian9000z001.gif	Ubrikkian 9000 Z001 (Errata)
 Premiere-D-utinni-decipher-archive.gif	Premiere Limited
 Premiere-D-utinni-decipher-archive.gif	Utinni! (Dark)
+Premiere-D-utinni-decipher-card.png	Premiere Limited
+Premiere-D-utinni-decipher-card.png	Utinni! (Dark)
 Premiere-D-utinni.gif	Premiere Limited
 Premiere-D-utinni.gif	Utinni! (Dark)
 Premiere-D-vaderscustomtie-decipher-archive.gif	Premiere Limited
@@ -38293,6 +38345,8 @@ Premiere-L-specialmodifications.gif	Premiere Limited
 Premiere-L-specialmodifications.gif	Special Modifications
 Premiere-L-surpriseassault-decipher-archive.gif	Premiere Limited
 Premiere-L-surpriseassault-decipher-archive.gif	Surprise Assault
+Premiere-L-surpriseassault-decipher-card.png	Premiere Limited
+Premiere-L-surpriseassault-decipher-card.png	Surprise Assault
 Premiere-L-surpriseassault.gif	Premiere Limited
 Premiere-L-surpriseassault.gif	Surprise Assault
 Premiere-L-taggeseeker-decipher-archive.gif	Errata
@@ -43911,6 +43965,8 @@ SE-L-maneuveringflaps.gif	Maneuvering Flaps
 SE-L-maneuveringflaps.gif	Special Edition
 SE-L-mechanicalfailure-decipher-archive.gif	Mechanical Failure
 SE-L-mechanicalfailure-decipher-archive.gif	Special Edition
+SE-L-mechanicalfailure-decipher-card.png	Mechanical Failure
+SE-L-mechanicalfailure-decipher-card.png	Special Edition
 SE-L-mechanicalfailure.gif	Mechanical Failure
 SE-L-mechanicalfailure.gif	Special Edition
 SE-L-meditation-decipher-archive.gif	Meditation
@@ -45406,6 +45462,8 @@ Tat-D-sebulba ai.gif	Sebulba (AI)
 Tat-D-sebulba ai.gif	Tatooine
 Tat-D-sebulba-decipher-archive.jpg	Sebulba
 Tat-D-sebulba-decipher-archive.jpg	Tatooine (expansion)
+Tat-D-sebulba-decipher-card.png	Sebulba
+Tat-D-sebulba-decipher-card.png	Tatooine (expansion)
 Tat-D-sebulba.gif	Alternate Image
 Tat-D-sebulba.gif	Sebulba
 Tat-D-sebulba.gif	Tatooine
@@ -54342,6 +54400,7 @@ VB6-91-Armed And Dangerous Krayt Dragon Howl.png	Virtual Block 6
 VB6-92-Ascension Guns.png	Virtual Block 6
 VB6-93-Desperate Reach.png	Virtual Block 6
 VB6-94-Dont Underestimate Our Chances-PC-E1-cardmaker.png	Don't Underestimate Our Chances (V) (Errata)
+VB6-94-Dont Underestimate Our Chances-PC-E1-cardmaker.png	Don't Underestimate Our Chances (V) (PC Errata 2012 card list)
 VB6-94-Dont Underestimate Our Chances-PC-E1-cardmaker.png	Virtual Block 6
 VB6-94-Dont Underestimate Our Chances.png	Virtual Block 6
 VB6-95-Odin Nesloor First Aid-PC-E1-cardmaker.png	Odin Nesloor & •First Aid (Virtual Block 6) (Errata)
