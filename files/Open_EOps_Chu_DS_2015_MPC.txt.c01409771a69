@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Imperial Decree (V) (Virtual Set 0, Original) played: GEMP has no card with its text; 200_108 (Imperial Decree) stands in; 1220_38 (Imperial Decree, Legacy) has the same text -->
     <card blueprintId="8_167" horizontal="false" title="Endor Operations"/>
     <card blueprintId="9_92" horizontal="false" title="Battle Deployment"/>
     <card blueprintId="9_94" horizontal="false" title="Fighters Coming In"/>
@@ -12,18 +13,19 @@
     <card blueprintId="1_173" horizontal="false" title="DS-61-2"/>
     <card blueprintId="200_77" horizontal="false" title="DS-61-5"/>
     <card blueprintId="9_109" horizontal="false" title="Emperor Palpatine"/>
-    <card blueprintId="200_81" horizontal="false" title="General Veers"/>
+    <card blueprintId="200_81o" horizontal="false" title="General Veers"/>
     <card blueprintId="200_82" horizontal="false" title="Grand Moff Tarkin"/>
     <card blueprintId="200_82" horizontal="false" title="Grand Moff Tarkin"/>
     <card blueprintId="200_86" horizontal="false" title="Mara Jade With Lightsaber"/>
     <card blueprintId="200_105" horizontal="false" title="Combat Response"/>
+    <card blueprintId="12_131" horizontal="false" title="Do They Have A Code Clearance?"/>
     <card blueprintId="201_29" horizontal="false" title="Endor Shield"/>
     <card blueprintId="200_106" horizontal="false" title="Establish Control"/>
     <card blueprintId="200_107" horizontal="false" title="Image Of The Dark Lord"/>
     <card blueprintId="200_108" horizontal="false" title="Imperial Decree"/>
+    <card blueprintId="4_125" horizontal="false" title="Knowledge And Defense"/>
     <card blueprintId="4_128" horizontal="false" title="Much Anger In Him"/>
     <card blueprintId="8_127" horizontal="false" title="Ominous Rumors"/>
-    <card blueprintId="4_125" horizontal="false" title="Knowledge And Defense"/>
     <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
     <card blueprintId="201_34" horizontal="false" title="According To My Design"/>
     <card blueprintId="7_246" horizontal="false" title="All Power To Weapons"/>
@@ -52,27 +54,26 @@
     <card blueprintId="200_128" horizontal="false" title="Black 5"/>
     <card blueprintId="12_182" horizontal="false" title="Maul's Sith Infiltrator"/>
     <card blueprintId="9_162" horizontal="false" title="Saber 1"/>
-    <card blueprintId="9_165" horizontal="false" title="Saber 4"/>
+    <card blueprintId="9_165o" horizontal="false" title="Saber 4"/>
     <card blueprintId="200_138" horizontal="false" title="Vader's Personal Shuttle"/>
     <card blueprintId="110_12" horizontal="false" title="Zuckuss In Mist Hunter"/>
     <card blueprintId="200_139" horizontal="false" title="Blizzard 2"/>
     <card blueprintId="13_56" horizontal="false" title="Blizzard 4"/>
     <card blueprintId="8_170" horizontal="false" title="Tempest 1"/>
     <card blueprintId="7_324" horizontal="false" title="SFS L-s9.3 Laser Cannons"/>
-    <cardOutsideDeck blueprintId="13_66" horizontal="false" title="Do They Have A Code Clearance?"/>
-    <cardOutsideDeck blueprintId="1261_20" horizontal="false" title="A Useless Gesture"/>
+    <cardOutsideDeck blueprintId="702_200093" horizontal="false" title="A Useless Gesture"/>
     <cardOutsideDeck blueprintId="13_52" horizontal="false" title="Allegations Of Corruption"/>
     <cardOutsideDeck blueprintId="13_54" horizontal="false" title="Battle Order"/>
-    <cardOutsideDeck blueprintId="225_3" horizontal="false" title="Come Here You Big Coward"/>
-    <cardOutsideDeck blueprintId="1200_17" horizontal="false" title="Death Star Sentry"/>
-    <cardOutsideDeck blueprintId="1200_5" horizontal="false" title="Fanfare"/>
-    <cardOutsideDeck blueprintId="1200_1" horizontal="false" title="Firepower"/>
-    <cardOutsideDeck blueprintId="1200_3" horizontal="false" title="Imperial Detention"/>
+    <cardOutsideDeck blueprintId="13_61" horizontal="false" title="Come Here You Big Coward"/>
+    <cardOutsideDeck blueprintId="702_200094" horizontal="false" title="Death Star Sentry"/>
+    <cardOutsideDeck blueprintId="200_95o" horizontal="false" title="Fanfare"/>
+    <cardOutsideDeck blueprintId="702_200096o" horizontal="false" title="Firepower"/>
+    <cardOutsideDeck blueprintId="702_200098o" horizontal="false" title="Imperial Detention"/>
     <cardOutsideDeck blueprintId="13_81" horizontal="false" title="Oppressive Enforcement"/>
     <cardOutsideDeck blueprintId="13_84" horizontal="false" title="Resistance"/>
     <cardOutsideDeck blueprintId="13_86" horizontal="false" title="Secret Plans"/>
     <cardOutsideDeck blueprintId="13_90" horizontal="false" title="There Is No Try"/>
-    <cardOutsideDeck blueprintId="200_99" horizontal="false" title="Vote Of No Confidence"/>
-    <cardOutsideDeck blueprintId="1261_30" horizontal="false" title="We'll Let Fate-a Decide, Huh?"/>
-    <cardOutsideDeck blueprintId="1261_27" horizontal="false" title="You Cannot Hide Forever"/>
+    <cardOutsideDeck blueprintId="200_99o" horizontal="false" title="Vote Of No Confidence"/>
+    <cardOutsideDeck blueprintId="13_96" horizontal="false" title="We'll Let Fate-a Decide, Huh?"/>
+    <cardOutsideDeck blueprintId="200_100o" horizontal="false" title="You Cannot Hide Forever"/>
 </deck>
