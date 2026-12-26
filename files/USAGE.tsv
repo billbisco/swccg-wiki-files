@@ -8225,6 +8225,7 @@
 2026 EC Hatoum LS WYS.txt	2026 European Championship AJ Hatoum LS WYS
 2026 EC Holtet DS Senate.txt	2026 European Championship Jon Benkert Holtet DS Senate
 2026 EC Japp DS EOps.txt	2026 European Championship Kevin Jaap DS EOps
+2026 EC Kessling DS SC.txt	2026 European Championship Mike Kessling DS SC
 2026 EC Olson LS Chewies Hut.txt	2026 European Championship Joe Olson LS Chewie's Hut
 2026 EC Smolarek DS TDIGWATT.txt	2026 European Championship Julian Smolarek DS TDIGWATT
 2026 EC T8 Meijssen DS SC.txt	2026 European Championship Top 8 Koen Meijssen DS MKOS
@@ -11599,6 +11600,8 @@ ANH-R-L-attackrunwb.gif	Attack Run (Revised)
 ANH-R-L-attackrunwb.gif	Revised A New Hope
 ANH-R-L-blastthedoorkidwb.gif	Blast The Door, Kid! (Revised)
 ANH-R-L-blastthedoorkidwb.gif	Revised A New Hope
+ANH-R-L-bluemilkwb-card.png	Blue Milk (Revised)
+ANH-R-L-bluemilkwb-card.png	Revised A New Hope
 ANH-R-L-bluemilkwb.gif	Blue Milk (Revised)
 ANH-R-L-bluemilkwb.gif	Revised A New Hope
 ANH-R-L-bowcasterwb.gif	Bowcaster (Revised)
@@ -12038,6 +12041,7 @@ Achievement Blast It! silver.png	File:Achievement Blast It! gold.png
 Achievement Blizzard Force black.png	Achievements
 Achievement Blockade Runner gold.png	Achievements
 Achievement Blow The Bunker black.png	Achievements
+Achievement Blow The Bunker gold.png	Achievements
 Achievement Bomber Destiny black.png	Achievements
 Achievement Bomber Destiny gold.png	Achievements
 Achievement Booby-Trapped silver.png	Achievements
@@ -12229,6 +12233,7 @@ Achievement Forward Scouts silver.png	File:Achievement Forward Scouts black.png
 Achievement Forward Scouts silver.png	File:Achievement Forward Scouts gold.png
 Achievement Fresh From The Mon Calamari Yards black.png	Achievements
 Achievement Fresh From The Mon Calamari Yards gold.png	Achievements
+Achievement Fresh Supplies black.png	Achievements
 Achievement Fresh Supplies silver.png	Achievements
 Achievement Fresh Supplies silver.png	File:Achievement Fresh Supplies black.png
 Achievement Fresh Supplies silver.png	File:Achievement Fresh Supplies gold.png
@@ -12497,6 +12502,9 @@ Achievement Modified For Battle silver.png	File:Achievement Modified For Battle 
 Achievement Modified For Battle silver.png	File:Achievement Modified For Battle gold.png
 Achievement Mon Calamari Refugees gold.png	Achievements
 Achievement Money Well Spent gold.png	Achievements
+Achievement Monoc silver.png	Achievements
+Achievement Monoc silver.png	File:Achievement Monoc black.png
+Achievement Monoc silver.png	File:Achievement Monoc gold.png
 Achievement Mos Eisley Alien Community black.png	Achievements
 Achievement Mosep's Assistant silver.png	Achievements
 Achievement Mosep's Assistant silver.png	File:Achievement Mosep's Assistant black.png
@@ -12875,6 +12883,9 @@ Achievement Too Close To The System silver.png	File:Achievement Too Close To The
 Achievement Too Close To The System silver.png	File:Achievement Too Close To The System gold.png
 Achievement Too Late! black.png	Achievements
 Achievement Too Late! gold.png	Achievements
+Achievement Too Late! silver.png	Achievements
+Achievement Too Late! silver.png	File:Achievement Too Late! black.png
+Achievement Too Late! silver.png	File:Achievement Too Late! gold.png
 Achievement Too Many Of Them black.png	Achievements
 Achievement Too Many Of Them silver.png	Achievements
 Achievement Too Many Of Them silver.png	File:Achievement Too Many Of Them black.png
@@ -12910,7 +12921,11 @@ Achievement Utinni! silver.png	Achievements
 Achievement Utinni! silver.png	File:Achievement Utinni! black.png
 Achievement Utinni! silver.png	File:Achievement Utinni! gold.png
 Achievement Walker Garrison gold.png	Achievements
+Achievement Wall Of Fire gold.png	Achievements
 Achievement Wars Not Make One Great black.png	Achievements
+Achievement We Don't Serve Their Kind Here silver.png	Achievements
+Achievement We Don't Serve Their Kind Here silver.png	File:Achievement We Don't Serve Their Kind Here black.png
+Achievement We Don't Serve Their Kind Here silver.png	File:Achievement We Don't Serve Their Kind Here gold.png
 Achievement We Have A Visual gold.png	Achievements
 Achievement We Have No Weapons black.png	Achievements
 Achievement We Must Be Cautious gold.png	Achievements
@@ -12929,6 +12944,7 @@ Achievement We've Got To Give Them More Time silver.png	File:Achievement We've G
 Achievement We've Got To Give Them More Time silver.png	File:Achievement We've Got To Give Them More Time gold.png
 Achievement We've Lost Our Bridge Deflector Shields silver.png	Achievements
 Achievement We've Spotted Imperial Walkers gold.png	Achievements
+Achievement Well-earned Command gold.png	Achievements
 Achievement Well-earned Command silver.png	Achievements
 Achievement Well-earned Command silver.png	File:Achievement Well-earned Command black.png
 Achievement Well-earned Command silver.png	File:Achievement Well-earned Command gold.png
@@ -14399,6 +14415,7 @@ CloudCity-D-projectivetelepathy-decipher-archive.gif	PC-only
 CloudCity-D-projectivetelepathy-decipher-archive.gif	Projective Telepathy
 CloudCity-D-projectivetelepathy-decipher-archive.gif	Projective Telepathy (Original)
 CloudCity-D-projectivetelepathy-decipher-archive.gif	Promoted
+CloudCity-D-projectivetelepathy-decipher-card.png	Errata
 CloudCity-D-restrictedaccess-decipher-archive.gif	Errata
 CloudCity-D-restrictedaccess-decipher-archive.gif	PC-only
 CloudCity-D-restrictedaccess-decipher-archive.gif	Promoted
@@ -17884,6 +17901,8 @@ Dagobah-L-visoredvision.gif	Dagobah Limited
 Dagobah-L-visoredvision.gif	Visored Vision
 Dagobah-L-warsnotmakeonegreat-decipher-archive.gif	Dagobah Limited
 Dagobah-L-warsnotmakeonegreat-decipher-archive.gif	Wars Not Make One Great
+Dagobah-L-warsnotmakeonegreat-decipher-card.png	Dagobah Limited
+Dagobah-L-warsnotmakeonegreat-decipher-card.png	Wars Not Make One Great
 Dagobah-L-warsnotmakeonegreat.gif	Dagobah Limited
 Dagobah-L-warsnotmakeonegreat.gif	Wars Not Make One Great
 Dagobah-L-wecanstilloutmaneuverthem-decipher-archive.gif	Dagobah Limited
@@ -21483,6 +21502,9 @@ Hoth-D-walloffire-decipher-archive.gif	Errata
 Hoth-D-walloffire-decipher-archive.gif	PC-only
 Hoth-D-walloffire-decipher-archive.gif	Promoted
 Hoth-D-walloffire-decipher-archive.gif	Wall Of Fire (Original)
+Hoth-D-walloffire-decipher-card.png	Errata
+Hoth-D-walloffire-decipher-card.png	Hoth Limited
+Hoth-D-walloffire-decipher-card.png	Wall Of Fire
 Hoth-D-walloffire.gif	Errata
 Hoth-D-walloffire.gif	File:Hoth-D-walloffire-decipher-archive.gif
 Hoth-D-walloffire.gif	Hoth Limited
@@ -22250,6 +22272,8 @@ Hoth-R-D-hehasntcomebackyetwb-card.png	He Hasn't Come Back Yet (Revised)
 Hoth-R-D-hehasntcomebackyetwb-card.png	Revised Hoth
 Hoth-R-D-hehasntcomebackyetwb.gif	He Hasn't Come Back Yet (Revised)
 Hoth-R-D-hehasntcomebackyetwb.gif	Revised Hoth
+Hoth-R-D-highanxietywb-card.png	High Anxiety (Revised)
+Hoth-R-D-highanxietywb-card.png	Revised Hoth
 Hoth-R-D-highanxietywb.gif	High Anxiety (Revised)
 Hoth-R-D-highanxietywb.gif	Revised Hoth
 Hoth-R-D-hothdefensiveperimeterwb.gif	Hoth: Defensive Perimeter (3rd Marker) (Dark) (Revised)
@@ -22330,6 +22354,8 @@ Hoth-R-D-selfdestructmechanismwb-card.png	Revised Hoth
 Hoth-R-D-selfdestructmechanismwb-card.png	Self-Destruct Mechanism (Revised)
 Hoth-R-D-selfdestructmechanismwb.gif	Revised Hoth
 Hoth-R-D-selfdestructmechanismwb.gif	Self-Destruct Mechanism (Revised)
+Hoth-R-D-silenceisgoldenwb-card.png	Revised Hoth
+Hoth-R-D-silenceisgoldenwb-card.png	Silence Is Golden (Revised)
 Hoth-R-D-silenceisgoldenwb.gif	Revised Hoth
 Hoth-R-D-silenceisgoldenwb.gif	Silence Is Golden (Revised)
 Hoth-R-D-snowtrooperofficerwb-card.png	Revised Hoth
@@ -23507,6 +23533,8 @@ JP-L-klatooinianrevolutionary.gif	Jabba's Palace Limited
 JP-L-klatooinianrevolutionary.gif	Klatooinian Revolutionary
 JP-L-laudica-decipher-archive.gif	Jabba's Palace Limited
 JP-L-laudica-decipher-archive.gif	Laudica
+JP-L-laudica-decipher-card.png	Jabba's Palace Limited
+JP-L-laudica-decipher-card.png	Laudica
 JP-L-laudica.gif	Jabba's Palace Limited
 JP-L-laudica.gif	Laudica
 JP-L-leslomytacema.gif	Errata
@@ -23596,6 +23624,8 @@ JP-L-raycryjerd.gif	Rayc Ryjerd
 JP-L-raycryjerd.gif	Rayc Ryjerd (Errata)
 JP-L-rennek-decipher-archive.gif	Jabba's Palace Limited
 JP-L-rennek-decipher-archive.gif	Rennek
+JP-L-rennek-decipher-card.png	Jabba's Palace Limited
+JP-L-rennek-decipher-card.png	Rennek
 JP-L-rennek.gif	Jabba's Palace Limited
 JP-L-rennek.gif	Rennek
 JP-L-revealed-decipher-archive.gif	Jabba's Palace Limited
@@ -26686,6 +26716,7 @@ OVS13-14-AT AT Deployment Platform-remaster.webp	AT-AT: Deployment Platform (V) 
 OVS13-14-AT AT Deployment Platform-remaster.webp	Executor: Comm Station (V) (Virtual Set 13: Remote Outpost)
 OVS13-14-AT AT Deployment Platform-remaster.webp	Virtual Set 13: Remote Outpost
 OVS13-15-Carida ISB Training Academy-remaster.webp	Carida: ISB Training Academy (V) (Virtual Set 13: Remote Outpost)
+OVS13-15-Carida ISB Training Academy-remaster.webp	Carida: ISB Training Academy (V) (Virtual Set 13: Remote Outpost) (Original)
 OVS13-15-Carida ISB Training Academy-remaster.webp	Spaceport Street (Dark) (V) (Virtual Set 13: Remote Outpost)
 OVS13-15-Carida ISB Training Academy-remaster.webp	Virtual Set 13: Remote Outpost
 OVS13-16-ComScan Detection-remaster.webp	ComScan Detection (V) (Virtual Set 13: Remote Outpost)
@@ -27616,6 +27647,7 @@ OVS5-05-Encampment-remaster.webp	Encampment (V) (Virtual Set 5: A Dark Time)
 OVS5-05-Encampment-remaster.webp	Encampment (V) (Virtual Set 5: A Dark Time) (Remastered 2006)
 OVS5-05-Encampment-remaster.webp	Virtual Set 5: A Dark Time
 OVS5-06-Flash Of Insight-remaster.webp	Flash Of Insight (V) (Virtual Set 5: A Dark Time)
+OVS5-06-Flash Of Insight-remaster.webp	Flash Of Insight (V) (Virtual Set 5: A Dark Time) (Remastered 2006)
 OVS5-06-Flash Of Insight-remaster.webp	Virtual Set 5: A Dark Time
 OVS5-07-Found Someone You Have-remaster.webp	Found Someone You Have (V) (Virtual Set 5: A Dark Time)
 OVS5-07-Found Someone You Have-remaster.webp	Virtual Set 5: A Dark Time
@@ -27779,6 +27811,7 @@ OVS5-40-IG 88-original-slip-2003-06-11.png	IG-88 (V) (Virtual Set 5)
 OVS5-40-IG 88-remaster.webp	IG-88 (V) (Virtual Set 5: A Dark Time)
 OVS5-40-IG 88-remaster.webp	Virtual Set 5: A Dark Time
 OVS5-41-IG 88 s Neural Inhibitor-remaster.webp	IG-88's Neural Inhibitor (V) (Virtual Set 5: A Dark Time)
+OVS5-41-IG 88 s Neural Inhibitor-remaster.webp	IG-88's Neural Inhibitor (V) (Virtual Set 5: A Dark Time) (Remastered 2006)
 OVS5-41-IG 88 s Neural Inhibitor-remaster.webp	Virtual Set 5: A Dark Time
 OVS5-41-IG 88s Neural Inhibitor-original-slip-2003-05-30.png	IG-88's Neural Inhibitor (V) (Virtual Set 5)
 OVS5-41-IG 88s Neural Inhibitor-original-slip-2003-05-30.png	Virtual Set 5: A Dark Time
@@ -28455,6 +28488,7 @@ Open CCT Freeman DS 2016 EGP 2.txt	2016 EGP Ryan Freeman DS Carbon Chamber Testi
 Open CCT Freeman DS 2016 EGP.txt	2016 EGP Luke Freeman DS Carbon Chamber Testing
 Open CCT Freeman DS 2016 Worlds.txt	2016 Worlds Day 2 Ryan Freeman DS Carbon Chamber Testing
 Open CCT Furgut DS 2018 MPC.txt	2018 European MPC Results Quirin Fürgut DS Carbon Chamber Testing
+Open CCT Gilligan DS 2020 Worlds D1.txt	2020 Worlds Mason Gilligan DS Carbon Chamber Testing
 Open CCT Harpster DS 2016 EGP.txt	2016 EGP Steve Harpster DS Carbon Chamber Testing
 Open CCT Harpster DS 2021 Worlds D1.txt	2021 Worlds Steve Harpster DS Carbon Chamber Testing
 Open CCT Harpster DS 2022 MPC.txt	2022 MPC Steve Harpster DS CCT
@@ -28572,6 +28606,7 @@ Open Combat Preparedness (V) Nickels LS.txt	2016 European Championship Day 2 Mar
 Open Combat Preparedness (V) Nickels LS.txt	2016 European Championship Day 2 Marc Nickels LS Combat Preparedness (V)
 Open Combat Preparedness (V) Olson LS.txt	2017 Worlds Day 3 Joe Olson LS Combat Preparedness (V)
 Open Combat Preparedness (V) Rubin L 2.txt	2017 US Nationals Day 2 Lenny Rubin LS Combat Preparedness (V)
+Open Combat Preparedness (V) Rubin LS.txt	2017 US Nationals Lenny Rubin LS Careful Planning (V)
 Open Combat Preparedness (V) Rubin LS.txt	2017 US Nationals Lenny Rubin LS Combat Preparedness (V)
 Open Combat Preparedness (V) Shaw LS 2.txt	2017 EGP Day 2 Greg Shaw LS Combat Preparedness (V)
 Open Combat Preparedness (V) Shaw LS.txt	2017 US Nationals Greg Shaw LS Combat Preparedness (V)
@@ -28600,6 +28635,7 @@ Open Combat Preparedness Anis LS 2017.txt	2017 MPC Casey Anis LS Combat Prepared
 Open Combat Preparedness Arlandson LS.txt	2015 Worlds Day 2 Charles Arlandson LS Combat Preparedness
 Open Combat Preparedness Arlandson LS.txt	2015 Worlds Day 2 Charles Arlandson LS We'll Handle This
 Open Combat Preparedness Barnes LS 2015.txt	2015 San Diego Grand Prix Results James Barnes LS Combat Preparedness
+Open Combat Preparedness Barnes LS 2015.txt	2015 San Diego Grand Prix Results James Barnes LS We'll Handle This
 Open Combat Preparedness Bukkehave LS.txt	2016 European Championship Day 2 Tobias Bukkehave LS Combat Preparedness
 Open Combat Preparedness Bukkehave LS.txt	2016 European Championship Day 2 Tobias Bukkehave LS We'll Handle This
 Open Combat Preparedness Cellucci LS 2.txt	2015 Worlds Day 2 Stephen Cellucci LS Combat Preparedness
@@ -29306,6 +29342,7 @@ Open HITC CTerwilliger LS 2020 Worlds D1.txt	2020 Worlds Chris Terwilliger LS He
 Open HITCO Bali LS 2020 Worlds D1.txt	2020 Worlds Vikram Bali LS He Is The Chosen One
 Open HITCO CJohnson LS 2020 Worlds D1.txt	2020 Worlds Casey Johnson LS He Is The Chosen One
 Open HITCO CKelly LS 2020 Worlds D1.txt	2020 Worlds Chris Kelly LS He Is The Chosen One
+Open HITCO CKelly LS 2020 Worlds D2.txt	2020 Worlds Day 2 Chris Kelly LS He Is The Chosen One
 Open HITCO CKelly LS 2020 Worlds D3.txt	2020 Worlds Day 3 Chris Kelly LS He Is The Chosen One
 Open HITCO Cullen LS 2020 Worlds D1.txt	2020 Worlds Wayne Cullen LS He Is The Chosen One
 Open HITCO Erisman LS 2020 Worlds D1.txt	2020 Worlds Michael Erisman LS He Is The Chosen One
@@ -29970,6 +30007,7 @@ Open Ralltiir Operations (V) d'Amboi 2.txt	2022 MPC Top 8 Mike d'Amboise DS ROps
 Open Ralltiir Operations (V) d'Amboise D.txt	2022 MPC Mike d'Amboise DS ROps
 Open Rendezvous Point Giannetti LS 2015.txt	2015 MPC Joe Giannetti LS Rendezvous Point
 Open Rendezvous Point On Tato Reisch LS 2020 TMW Pods.txt	2020 TMW Pods Nick Reisch LS Rendezvous Point On Tatooine (V)
+Open SC BTerwilliger DS 2020 Worlds D1.txt	2020 Worlds Brian Terwilliger DS Shadow Collective
 Open SC Gianetti DS 2020 Worlds D1.txt	2020 Worlds Joe Giannetti DS Shadow Collective
 Open SC Hendon DS 2021 Worlds D2.txt	2021 Worlds Day 2 Robbie Hendon DS Shadow Collective
 Open SC Howard DS 2020 Worlds D1.txt	2020 Worlds Anthony Howard DS Shadow Collective
@@ -30111,6 +30149,7 @@ Open Shadow Collective Arlandson DS 2022.txt	2022 MPC Kessling + Arlandson DS Sh
 Open Slip Sliding Away (V) Kelly DS 2020 TMW Pods.txt	2020 TMW Pods Chris Kelly DS Slip Sliding Away (V)
 Open Slip Sliding Away (V) Smith DS 2020 TMW Pods.txt	2020 TMW Pods Jacy Smith DS Slip Sliding Away (V)
 Open Surface Defense (V) Halman DS 2020 TMW Pods.txt	2020 TMW Pods Kendall Halman DS Surface Defense (V)
+Open TDIGWATT Olson DS 2021 Worlds D1.txt	2021 Worlds Joe Olson DS This Deal Is Getting Worse All The Time
 Open TIGIH Baroni LS 2022 MPC.txt	2022 MPC Steve Baroni LS TIGIH
 Open TIGIH Eriksen LS 2020 Texas.txt	2020 TMW Pods Rikard Eriksen LS There Is Good In Him
 Open TIGIH Halman LS 2020 Texas.txt	2020 TMW Pods Kendall Halman LS There Is Good In Him
@@ -30452,6 +30491,7 @@ Open This Is Getting Out Of Hand Wir 2.txt	2018 MPC Chris Wirfs LS This Is Getti
 Open This Is Getting Out Of Hand Wir 3.txt	2018 US Nationals Chris Wirfs LS There Is Good In Him
 Open This Is Getting Out Of Hand Wir 3.txt	2018 US Nationals Chris Wirfs LS This Is Getting Out Of Hand
 Open This Is Getting Out Of Hand Wir 4.txt	2018 Worlds Day 2 Chris Wirfs LS This Is Getting Out Of Hand
+Open This Is Getting Out Of Hand Wirfs L.txt	2018 EGP Chris Wirfs LS There Is Good In Him
 Open This Is Getting Out Of Hand Wirfs L.txt	2018 EGP Chris Wirfs LS This Is Getting Out Of Hand
 Open This Is Getting Out Of Hand d'Amboi.txt	2015 Worlds Day 2 Mike d'Amboise LS This Is Getting Out Of Hand
 Open Twin Suns Of Tatooine Klarenbeek DS.txt	2017 European Championship Day 2 Mike Klarenbeek DS Twin Suns Of Tatooine
@@ -35537,6 +35577,7 @@ PR2 WYS Schiemer LS 2001 DeckTech.txt	Michael Schiemer Mike Schiemers WYS
 PR2 WYS Scott LS 2001 DeckTech.txt	Drew Scott The APOCALYPSE
 PR2 WYS Taylor LS 2001 DeckTech.txt	Jacob Taylor Variations On A Familiar Theme
 PR2 WYS Vogel LS 2001 DeckTech.txt	Brad Vogel I'm In It Only for the Spankin' V 2 0
+PR2 WYS Vogel LS 2001 DeckTech.txt	Brad Vogel LS
 PR2 WYS Watabayashi LS 2001 12895.txt	Keith Watabayashi Y2K Bird-Of-Prey
 PR2 WYS Watabayashi LS 2001 13138.txt	Keith Watabayashi Y2K Bird-Of-Prey V1 5
 PR2 WYS Watabayashi LS 2001 DeckTech.txt	Keith Watabayashi Y2K Bird-Of-Prey V 2 0
@@ -38944,6 +38985,7 @@ Premiere-L-tatooinejawacamp.gif	Tatooine: Jawa Camp
 Premiere-L-tatooinelarsmoisturefarm-PC-Errata-2013-slip.png	Tatooine: Lars' Moisture Farm (PC Errata 2013 slip)
 Premiere-L-tatooinelarsmoisturefarm-decipher-archive.gif	Premiere Limited
 Premiere-L-tatooinelarsmoisturefarm-decipher-archive.gif	Tatooine: Lars' Moisture Farm
+Premiere-L-tatooinelarsmoisturefarm-decipher-card.png	Premiere Limited
 Premiere-L-tatooinelarsmoisturefarm.gif	Premiere Limited
 Premiere-L-tatooinelarsmoisturefarm.gif	Tatooine: Lars' Moisture Farm
 Premiere-L-tatooinemoseisley-decipher-archive.gif	Premiere Limited
@@ -46590,6 +46632,8 @@ Theed-D-fightersstraightahead.gif	Fighters Straight Ahead
 Theed-D-fightersstraightahead.gif	Theed Palace
 Theed-D-halt-decipher-archive.jpg	Halt!
 Theed-D-halt-decipher-archive.jpg	Theed Palace
+Theed-D-halt-decipher-card.png	Halt!
+Theed-D-halt-decipher-card.png	Theed Palace
 Theed-D-halt.gif	Halt!
 Theed-D-halt.gif	Theed Palace
 Theed-D-incompletecontrol-decipher-archive.jpg	Invasion / In Complete Control
@@ -51774,6 +51818,7 @@ VB1-152-Escape Pod.png	Virtual Block 1
 VB1-153-Han s Back.png	Virtual Block 1
 VB1-154-Han s Dice.png	Virtual Block 1
 VB1-155E-Harvest-PC-E1-cardmaker.png	Harvest (V) (Errata)
+VB1-155E-Harvest-PC-E1-cardmaker.png	Harvest (V) (PC Errata 2012 card list)
 VB1-155E-Harvest.png	Virtual Block 1
 VB1-156-Into The Garbage Chute Flyboy.png	Virtual Block 1
 VB1-157-Leia s Back.png	Virtual Block 1
@@ -54345,6 +54390,7 @@ VB5-21-Strategic Reserves.png	Virtual Block 5
 VB5-22-Trained In The Jedi Arts.png	Virtual Block 5
 VB5-23-Where Are Those Droidekas.png	Virtual Block 5
 VB5-24-Wipe Them Out All Of Them-PC-E1-cardmaker.png	Wipe Them Out, All Of Them (V) (Errata)
+VB5-24-Wipe Them Out All Of Them-PC-E1-cardmaker.png	Wipe Them Out, All Of Them (V) (PC Errata 2012 card list)
 VB5-24-Wipe Them Out All Of Them.png	Virtual Block 5
 VB5-25-With Thunderous Applause-PC-E1-cardmaker.png	With Thunderous Applause (Virtual Block 5) (Errata)
 VB5-25-With Thunderous Applause-PC-E2-cardmaker.png	Virtual Block 5
@@ -54903,6 +54949,8 @@ VB6-32-Spaceport Scoundrels Guild.png	Virtual Block 6
 VB6-33-Droid Racks.png	Virtual Block 6
 VB6-33-Republic Starfighter.png	Virtual Block 6
 VB6-34-Fleet Security Protocols-PC-E2-cardmaker.png	Fleet Security Protocols (Errata 2)
+VB6-34-Fleet Security Protocols-PC-E2-cardmaker.png	Fleet Security Protocols (PC Errata 2012 card list)
+VB6-34-Fleet Security Protocols-PC-E2-cardmaker.png	PC Legacy Virtual Transcription Error History
 VB6-34-Fleet Security Protocols-PC-E2-cardmaker.png	Virtual Block 6
 VB6-34-Fleet Security Protocols-PC-E4-master-list.png	Fleet Security Protocols (Errata 4)
 VB6-34-Fleet Security Protocols-PC-E4-master-list.png	PC Legacy Virtual Transcription Error History
