@@ -8048,6 +8048,7 @@
 2024-worlds-24Worlds Olson DS ROTS Maul.txt	2024 Worlds Joe Olson DS ROTS Maul
 2024-worlds-24Worlds Olson LS HITCO.txt	2024 Worlds Joe Olson LS HITCO
 2024-worlds-24Worlds Pater DS BHBM.txt	2024 Worlds L. Pater DS BHBM
+2024-worlds-24Worlds Pater DS BHBM.txt	2024 Worlds Lynden Pater DS BHBM
 2024-worlds-24Worlds Pater LS WHAP.txt	2024 Worlds L. Pater LS WHAP
 2024-worlds-24Worlds Petersson DS Walkers.txt	2024 Worlds Petersson DS Walkers
 2024-worlds-24Worlds Petersson LS HITCO.txt	2024 Worlds Petersson LS HITCO
@@ -8318,6 +8319,7 @@
 2026 EC Japp DS EOps.txt	2026 European Championship Kevin Jaap DS EOps
 2026 EC John Moorley LS Profit.txt	2026 European Championship John Moorley LS Profit
 2026 EC Jorgensen T8 DS Walkers.txt	2026 European Championship Top 8 Casper Jørgensen DS Walkers
+2026 EC Jorgensen T8 LS WHAP.txt	2026 European Championship Top 8 Casper Jørgensen LS WHAP
 2026 EC Kafer LS MWYHLv.txt	2026 European Championship Bill Kafer LS MWYHL(V)
 2026 EC Kessling DS SC.txt	2026 European Championship Mike Kessling DS SC
 2026 EC Kriedl LS Diplo.txt	2026 European Championship Nico Kreidl LS Diplo
@@ -12732,6 +12734,7 @@ Achievement Docking Bay Drain silver.png	File:Achievement Docking Bay Drain blac
 Achievement Docking Bay Drain silver.png	File:Achievement Docking Bay Drain gold.png
 Achievement Don't Act So Surprised black.png	Achievements
 Achievement Don't Act So Surprised gold.png	Achievements
+Achievement Double Agents black.png	Achievements
 Achievement Double Agents gold.png	Achievements
 Achievement Dragon Bones black.png	Achievements
 Achievement Dragon Bones gold.png	Achievements
@@ -12852,6 +12855,7 @@ Achievement Fire At Will, Commander gold.png	Achievements
 Achievement Fire At Will, Commander silver.png	Achievements
 Achievement Fire At Will, Commander silver.png	File:Achievement Fire At Will, Commander black.png
 Achievement Fire At Will, Commander silver.png	File:Achievement Fire At Will, Commander gold.png
+Achievement Fire Everything black.png	Achievements
 Achievement Fire Everything gold.png	Achievements
 Achievement Fire Everything silver.png	Achievements
 Achievement Fire Everything silver.png	File:Achievement Fire Everything black.png
@@ -12874,6 +12878,9 @@ Achievement Fleet And Fighters silver.png	Achievements
 Achievement Fleet And Fighters silver.png	File:Achievement Fleet And Fighters black.png
 Achievement Fleet And Fighters silver.png	File:Achievement Fleet And Fighters gold.png
 Achievement Fleet Orders black.png	Achievements
+Achievement Fleet Orders silver.png	Achievements
+Achievement Fleet Orders silver.png	File:Achievement Fleet Orders black.png
+Achievement Fleet Orders silver.png	File:Achievement Fleet Orders gold.png
 Achievement Flows From The Force black.png	Achievements
 Achievement Flows From The Force gold.png	Achievements
 Achievement Flows From The Force silver.png	Achievements
@@ -12953,6 +12960,7 @@ Achievement Good As New silver.png	Achievements
 Achievement Good As New silver.png	File:Achievement Good As New black.png
 Achievement Good As New silver.png	File:Achievement Good As New gold.png
 Achievement Good At Finding Missing Items black.png	Achievements
+Achievement Good At Finding Missing Items gold.png	Achievements
 Achievement Good At Finding Missing Items silver.png	Achievements
 Achievement Good At Finding Missing Items silver.png	File:Achievement Good At Finding Missing Items black.png
 Achievement Good At Finding Missing Items silver.png	File:Achievement Good At Finding Missing Items gold.png
@@ -12988,6 +12996,9 @@ Achievement Gun Runners silver.png	Achievements
 Achievement Gun Runners silver.png	File:Achievement Gun Runners black.png
 Achievement Gun Runners silver.png	File:Achievement Gun Runners gold.png
 Achievement Gungans No Die'n Without A Fight gold.png	Achievements
+Achievement Gungans No Die'n Without A Fight silver.png	Achievements
+Achievement Gungans No Die'n Without A Fight silver.png	File:Achievement Gungans No Die'n Without A Fight black.png
+Achievement Gungans No Die'n Without A Fight silver.png	File:Achievement Gungans No Die'n Without A Fight gold.png
 Achievement Hammerhead black.png	Achievements
 Achievement Hanging In The Wampa Cave gold.png	Achievements
 Achievement Hates Her Job black.png	Achievements
@@ -13614,6 +13625,7 @@ Achievement Prepare For A Surface Attack silver.png	File:Achievement Prepare For
 Achievement Prepare For A Surface Attack silver.png	File:Achievement Prepare For A Surface Attack gold.png
 Achievement Prepare For Ground Assault black.png	Achievements
 Achievement Prepare For Ground Assault gold.png	Achievements
+Achievement Prepare For My Arrival black.png	Achievements
 Achievement Prepare For My Arrival gold.png	Achievements
 Achievement Prepare For My Arrival silver.png	Achievements
 Achievement Prepare For My Arrival silver.png	File:Achievement Prepare For My Arrival black.png
@@ -13703,6 +13715,7 @@ Achievement Saber Throw gold.png	Achievements
 Achievement Saber Throw silver.png	Achievements
 Achievement Saber Throw silver.png	File:Achievement Saber Throw black.png
 Achievement Saber Throw silver.png	File:Achievement Saber Throw gold.png
+Achievement Sacrifice black.png	Achievements
 Achievement Sacrifice gold.png	Achievements
 Achievement Sacrifice silver.png	Achievements
 Achievement Sacrifice silver.png	File:Achievement Sacrifice black.png
@@ -13848,6 +13861,7 @@ Achievement Spun Out silver.png	Achievements
 Achievement Spun Out silver.png	File:Achievement Spun Out black.png
 Achievement Spun Out silver.png	File:Achievement Spun Out gold.png
 Achievement Squid Heads black.png	Achievements
+Achievement Squid Heads gold.png	Achievements
 Achievement Squid Heads silver.png	Achievements
 Achievement Squid Heads silver.png	File:Achievement Squid Heads black.png
 Achievement Squid Heads silver.png	File:Achievement Squid Heads gold.png
@@ -14081,6 +14095,7 @@ Achievement Tibanna Gas silver.png	Achievements
 Achievement Tibanna Gas silver.png	File:Achievement Tibanna Gas black.png
 Achievement Tibanna Gas silver.png	File:Achievement Tibanna Gas gold.png
 Achievement Tibrin Trade gold.png	Achievements
+Achievement Too Accurate For Sand People black.png	Achievements
 Achievement Too Accurate For Sand People gold.png	Achievements
 Achievement Too Close To The System silver.png	Achievements
 Achievement Too Close To The System silver.png	File:Achievement Too Close To The System black.png
@@ -15496,6 +15511,8 @@ CC-L-kebyc.gif	PC-only
 CC-L-kebyc.gif	Promoted
 CC-L-keepyoureyesopen-decipher-archive.gif	Cloud City Limited
 CC-L-keepyoureyesopen-decipher-archive.gif	Keep Your Eyes Open
+CC-L-keepyoureyesopen-decipher-card.png	Cloud City Limited
+CC-L-keepyoureyesopen-decipher-card.png	Keep Your Eyes Open
 CC-L-keepyoureyesopen.gif	Cloud City Limited
 CC-L-keepyoureyesopen.gif	Keep Your Eyes Open
 CC-L-landocalrissian.gif	Cloud City Limited
@@ -16884,6 +16901,8 @@ Cor-L-pleatothecourt.gif	Coruscant
 Cor-L-pleatothecourt.gif	Plea To The Court
 Cor-L-plokoon-decipher-archive.jpg	Coruscant (expansion)
 Cor-L-plokoon-decipher-archive.jpg	Plo Koon
+Cor-L-plokoon-decipher-card.png	Coruscant (expansion)
+Cor-L-plokoon-decipher-card.png	Plo Koon
 Cor-L-plokoon.gif	Coruscant
 Cor-L-plokoon.gif	Plo Koon
 Cor-L-queenamidalarulerofnaboo ai-decipher-archive.jpg	Coruscant (expansion)
@@ -19187,6 +19206,9 @@ Dagobah-D-tieavenger-decipher-archive.gif	Errata
 Dagobah-D-tieavenger-decipher-archive.gif	PC-only
 Dagobah-D-tieavenger-decipher-archive.gif	Promoted
 Dagobah-D-tieavenger-decipher-archive.gif	TIE Avenger (Original)
+Dagobah-D-tieavenger-decipher-card.png	Dagobah Limited
+Dagobah-D-tieavenger-decipher-card.png	Errata
+Dagobah-D-tieavenger-decipher-card.png	TIE Avenger
 Dagobah-D-tieavenger.gif	Dagobah Limited
 Dagobah-D-tieavenger.gif	Errata
 Dagobah-D-tieavenger.gif	File:Dagobah-D-tieavenger-decipher-archive.gif
@@ -21880,6 +21902,9 @@ Endor-D-lieutenantwatts-decipher-archive.gif	Jokes
 Endor-D-lieutenantwatts.gif	Endor
 Endor-D-lieutenantwatts.gif	Lieutenant Watts
 Endor-D-maincourse-decipher-archive.gif	Jokes
+Endor-D-maincourse-decipher-card.png	Endor (expansion)
+Endor-D-maincourse-decipher-card.png	Jokes
+Endor-D-maincourse-decipher-card.png	Main Course
 Endor-D-maincourse.gif	Endor
 Endor-D-maincourse.gif	Main Course
 Endor-D-majorhewex-decipher-archive.gif	Endor (expansion)
@@ -24429,6 +24454,8 @@ Hoth-R-D-highanxietywb-card.png	High Anxiety (Revised)
 Hoth-R-D-highanxietywb-card.png	Revised Hoth
 Hoth-R-D-highanxietywb.gif	High Anxiety (Revised)
 Hoth-R-D-highanxietywb.gif	Revised Hoth
+Hoth-R-D-hothdefensiveperimeterwb-card.png	Hoth: Defensive Perimeter (3rd Marker) (Dark) (Revised)
+Hoth-R-D-hothdefensiveperimeterwb-card.png	Revised Hoth
 Hoth-R-D-hothdefensiveperimeterwb.gif	Hoth: Defensive Perimeter (3rd Marker) (Dark) (Revised)
 Hoth-R-D-hothdefensiveperimeterwb.gif	Revised Hoth
 Hoth-R-D-hothechocommandcenterwarwb-card.png	Hoth: Echo Command Center (War Room) (Dark) (Revised)
@@ -24683,6 +24710,8 @@ Hoth-R-L-hothechomedlabwb-card.png	Hoth: Echo Med Lab (Revised)
 Hoth-R-L-hothechomedlabwb-card.png	Revised Hoth
 Hoth-R-L-hothechomedlabwb.gif	Hoth: Echo Med Lab (Revised)
 Hoth-R-L-hothechomedlabwb.gif	Revised Hoth
+Hoth-R-L-hothmainpowergeneratorswb-card.png	Hoth: Main Power Generators (1st Marker) (Revised)
+Hoth-R-L-hothmainpowergeneratorswb-card.png	Revised Hoth
 Hoth-R-L-hothmainpowergeneratorswb.gif	Hoth: Main Power Generators (1st Marker) (Revised)
 Hoth-R-L-hothmainpowergeneratorswb.gif	Revised Hoth
 Hoth-R-L-hothnorthridgewb.gif	Hoth: North Ridge (4th Marker) (Revised)
@@ -26292,6 +26321,9 @@ JabbasPalace-L-imustbeallowedtospeak-decipher-card.png	I Must Be Allowed To Spea
 JabbasPalace-L-imustbeallowedtospeak-decipher-card.png	Jabba's Palace Limited
 JabbasPalace-L-imustbeallowedtospeak-decipher-card.png	Jokes
 JabbasPalace-L-kechukekukuta-decipher-archive.gif	Jokes
+JabbasPalace-L-kechukekukuta-decipher-card.png	Jabba's Palace Limited
+JabbasPalace-L-kechukekukuta-decipher-card.png	Jokes
+JabbasPalace-L-kechukekukuta-decipher-card.png	Ke Chu Ke Kukuta?
 JabbasPalace-L-leslomytacema-decipher-archive.gif	Errata
 JabbasPalace-L-leslomytacema-decipher-archive.gif	Leslomy Tacema (Original)
 JabbasPalace-L-leslomytacema-decipher-archive.gif	PC-only
@@ -28041,6 +28073,8 @@ Jedi-L-forluck.gif	For Luck
 Jedi-L-forluck.gif	Jedi Pack
 Jedi-L-han.gif	Han (Jedi Pack)
 Jedi-L-han.gif	Jedi Pack
+Jedi-L-leia-decipher-card.png	Jedi Pack
+Jedi-L-leia-decipher-card.png	Leia (Jedi Pack)
 Jedi-L-leia.gif	Jedi Pack
 Jedi-L-leia.gif	Leia (Jedi Pack)
 Jedi-L-lukest16skyhopper-decipher-card.png	Jedi Pack
@@ -28827,6 +28861,8 @@ OVS1-08-Black 2-remaster.webp	Black 2 (V) (Virtual Set 1: Legacy) (Remastered 20
 OVS1-08-Black 2-remaster.webp	Black 2 (persona)
 OVS1-08-Black 2-remaster.webp	Virtual Set 1: Legacy
 OVS1-09-Blaster Rack-remaster.webp	Blaster Rack (V) (Virtual Set 1: Legacy)
+OVS1-09-Blaster Rack-remaster.webp	Blaster Rack (V) (Virtual Set 1: Legacy) (Remastered 2006)
+OVS1-09-Blaster Rack-remaster.webp	SWCCG Wiki:Samples/Original Virtual Blaster Rack card images
 OVS1-09-Blaster Rack-remaster.webp	Virtual Set 1: Legacy
 OVS1-10-Darth Vader-remaster.webp	Darth Vader (V) (Virtual Set 1: Legacy)
 OVS1-10-Darth Vader-remaster.webp	Darth Vader (V) (Virtual Set 1: Legacy) (Remastered 2006)
@@ -29560,6 +29596,7 @@ OVS16-33-Jedi Survivor-remaster.webp	Jedi Survivor (V) (Virtual Set 16: Revenge 
 OVS16-33-Jedi Survivor-remaster.webp	Jedi Survivor (V) (Virtual Set 16: Revenge Of The Sith) (Original)
 OVS16-33-Jedi Survivor-remaster.webp	Virtual Set 16: Revenge Of The Sith
 OVS16-34-Lars Protocol Droid-remaster.webp	Lars' Protocol Droid (V) (Virtual Set 16: Revenge Of The Sith)
+OVS16-34-Lars Protocol Droid-remaster.webp	Lars' Protocol Droid (V) (Virtual Set 16: Revenge Of The Sith) (Original)
 OVS16-34-Lars Protocol Droid-remaster.webp	Virtual Set 16: Revenge Of The Sith
 OVS16-35-Plo Koon-remaster.webp	Plo Koon (V) (Virtual Set 16: Revenge Of The Sith)
 OVS16-35-Plo Koon-remaster.webp	Plo Koon (V) (Virtual Set 16: Revenge Of The Sith) (Original)
@@ -30081,6 +30118,7 @@ OVS4-13-Nice Of You Guys To Drop By-remaster.webp	Virtual Set 4: Battle Of Hoth
 OVS4-14-Nick Of Time-remaster.webp	Nick Of Time (V) (Virtual Set 4: Battle Of Hoth)
 OVS4-14-Nick Of Time-remaster.webp	Virtual Set 4: Battle Of Hoth
 OVS4-15-R5 M2 Arfive Emmtoo-remaster.webp	R5-M2 (Arfive-Emmtoo) (V) (Virtual Set 4: Battle Of Hoth)
+OVS4-15-R5 M2 Arfive Emmtoo-remaster.webp	R5-M2 (Arfive-Emmtoo) (V) (Virtual Set 4: Battle Of Hoth) (Remastered 2006)
 OVS4-15-R5 M2 Arfive Emmtoo-remaster.webp	Virtual Set 4: Battle Of Hoth
 OVS4-16-Rebel Scout-remaster.webp	Rebel Scout (V) (Virtual Set 4: Battle Of Hoth)
 OVS4-16-Rebel Scout-remaster.webp	Rebel Scout (V) (Virtual Set 4: Battle Of Hoth) (Remastered 2006)
@@ -31348,6 +31386,7 @@ Open Combat Preparedness Kirkpatrick LS.txt	2015 San Diego Grand Prix Results Ev
 Open Combat Preparedness Louderback LS.txt	2019 NAC Nate Louderback LS Combat Preparedness
 Open Combat Preparedness Louderback LS.txt	2019 NAC Nate Louderback LS We'll Handle This
 Open Combat Preparedness Malins LS 2018.txt	2018 European Championship Day 2 Darren Malins LS Combat Preparedness
+Open Combat Preparedness Malins LS 2018.txt	2018 European Championship Day 2 Darren Malins LS We'll Handle This
 Open Combat Preparedness Meijssen LS.txt	2015 European Championship Day 2 Koen Meijssen LS Combat Preparedness
 Open Combat Preparedness Meijssen LS.txt	2015 European Championship Day 2 Koen Meijssen LS We'll Handle This
 Open Combat Preparedness Miller LS 2 2.txt	2015 Worlds Day 2 Steve Miller LS Combat Preparedness
@@ -32952,6 +32991,7 @@ Open Senate Walseth LS 2017 Worlds.txt	2017 Worlds Day 2 Mark Walseth LS Plead M
 Open Senate Westergard LS 2016 EGP.txt	2016 EGP Chris Westergard LS Plead My Case To The Senate
 Open Senate Wirfs LS 2019 MPC.txt	2019 MPC Chris Wirfs LS Plead My Case To The Senate
 Open Senate Yanaga LS 2019 EGP.txt	2019 EGP Camden Yanaga LS Plead My Case To The Senate
+Open Set Your Course For Alde Morgan DS 2020 TMW Pods.txt	2020 TMW Pods Stephen Morgan DS Set Your Course For Alderaan
 Open Shadow Collective Arlandson DS 2022.txt	2022 MPC Kessling + Arlandson DS Shadow Collective
 Open Shadow Collective Arlandson DS 2022.txt	2022 MPC Top 8 Charlie Arlandson DS Shadow Collective
 Open Slip Sliding Away (V) Kelly DS 2020 TMW Pods.txt	2020 TMW Pods Chris Kelly DS Slip Sliding Away (V)
@@ -36280,6 +36320,7 @@ PEndor TCD Gravo DS 2000 DeckTech.txt	Brandon Gravo DS
 PEndor TCD Lamantia DS 2000 2782.txt	Frank Lamantia Frank s Palace
 PEndor TCD Lamantia DS 2000 2950.txt	Frank Lamantia Franks Palace v2
 PEndor TCD Lamantia DS 2000 DeckTech.txt	Frank Lamantia Franks Palace v2 00000000000000000000001
+PEndor TCD Marchand DS 1999 DeckTech.txt	Andrew Marchand DS
 PEndor TCD Marchand DS 1999 DeckTech.txt	Andrew Marchand Screw You
 PEndor TCL Hsu LS 2000 DeckTech.txt	James Hsu Guns Blazing
 PEndor TDFHV1 Olson LS 2000 DeckTech.txt	Joe Olson The Deck From Heck v2 1
@@ -40810,6 +40851,9 @@ Premiere-D-turbolaserbattery-decipher-archive.gif	Errata
 Premiere-D-turbolaserbattery-decipher-archive.gif	PC-only
 Premiere-D-turbolaserbattery-decipher-archive.gif	Promoted
 Premiere-D-turbolaserbattery-decipher-archive.gif	Turbolaser Battery (Original)
+Premiere-D-turbolaserbattery-decipher-card.png	Errata
+Premiere-D-turbolaserbattery-decipher-card.png	Premiere Limited
+Premiere-D-turbolaserbattery-decipher-card.png	Turbolaser Battery
 Premiere-D-turbolaserbattery.gif	Errata
 Premiere-D-turbolaserbattery.gif	File:Premiere-D-turbolaserbattery-decipher-archive.gif
 Premiere-D-turbolaserbattery.gif	PC-only
@@ -41868,6 +41912,9 @@ Premiere-L-rebelplanners-decipher-archive.gif	Errata
 Premiere-L-rebelplanners-decipher-archive.gif	PC-only
 Premiere-L-rebelplanners-decipher-archive.gif	Promoted
 Premiere-L-rebelplanners-decipher-archive.gif	Rebel Planners (Original)
+Premiere-L-rebelplanners-decipher-card.png	Errata
+Premiere-L-rebelplanners-decipher-card.png	Premiere Limited
+Premiere-L-rebelplanners-decipher-card.png	Rebel Planners
 Premiere-L-rebelplanners.gif	Errata
 Premiere-L-rebelplanners.gif	File:Premiere-L-rebelplanners-decipher-archive.gif
 Premiere-L-rebelplanners.gif	PC-only
@@ -46014,6 +46061,8 @@ Ref3-D-resistance.gif	Reflections III: A Collector's Bounty
 Ref3-D-resistance.gif	Resistance (Dark)
 Ref3-D-sandoaquamonster-decipher-archive.jpg	Reflections III
 Ref3-D-sandoaquamonster-decipher-archive.jpg	Sando Aqua Monster (Dark)
+Ref3-D-sandoaquamonster-decipher-card.png	Reflections III
+Ref3-D-sandoaquamonster-decipher-card.png	Sando Aqua Monster (Dark)
 Ref3-D-sandoaquamonster.gif	Reflections III: A Collector's Bounty
 Ref3-D-sandoaquamonster.gif	Sando Aqua Monster (Dark)
 Ref3-D-secretplans-decipher-archive.jpg	Reflections III
@@ -46665,6 +46714,8 @@ SE-D-cloudcitydowntownplaza.gif	Cloud City: Downtown Plaza (Dark)
 SE-D-cloudcitydowntownplaza.gif	Special Edition
 SE-D-cloudcityinterrogationroom-decipher-archive.gif	Cloud City: Interrogation Room
 SE-D-cloudcityinterrogationroom-decipher-archive.gif	Special Edition
+SE-D-cloudcityinterrogationroom-decipher-card.png	Cloud City: Interrogation Room
+SE-D-cloudcityinterrogationroom-decipher-card.png	Special Edition
 SE-D-cloudcityinterrogationroom.gif	Cloud City: Interrogation Room
 SE-D-cloudcityinterrogationroom.gif	Special Edition
 SE-D-cloudcityoccupation-decipher-archive.gif	Cloud City Occupation
@@ -47422,6 +47473,10 @@ SE-D-theyveshutdownthemainreactor.gif	Special Edition
 SE-D-theyveshutdownthemainreactor.gif	They've Shut Down The Main Reactor
 SE-D-tiedefendermarki-decipher-archive.gif	Special Edition
 SE-D-tiedefendermarki-decipher-archive.gif	TIE Defender Mark I
+SE-D-tiedefendermarki-decipher-card.png	Special Edition
+SE-D-tiedefendermarki-decipher-card.png	Special Edition Dark Side Starter Deck
+SE-D-tiedefendermarki-decipher-card.png	TIE Defender Mark I
+SE-D-tiedefendermarki-decipher-card.png	TIE Defender Mark I (Death Star II Starter)
 SE-D-tiedefendermarki.gif	Death Star II Starter Decks
 SE-D-tiedefendermarki.gif	Special Edition
 SE-D-tiedefendermarki.gif	TIE Defender Mark I
@@ -47591,6 +47646,8 @@ SE-L-cloudcitycoretunnel.gif	Cloud City: Core Tunnel
 SE-L-cloudcitycoretunnel.gif	Special Edition
 SE-L-cloudcitydowntownplaza-decipher-archive.gif	Cloud City: Downtown Plaza
 SE-L-cloudcitydowntownplaza-decipher-archive.gif	Special Edition
+SE-L-cloudcitydowntownplaza-decipher-card.png	Cloud City: Downtown Plaza
+SE-L-cloudcitydowntownplaza-decipher-card.png	Special Edition
 SE-L-cloudcitydowntownplaza.gif	Cloud City: Downtown Plaza
 SE-L-cloudcitydowntownplaza.gif	Special Edition
 SE-L-cloudcitynorthcorridor-decipher-archive.gif	Cloud City: North Corridor
@@ -50338,6 +50395,8 @@ Theed-D-werehitartoo.gif	Theed Palace
 Theed-D-werehitartoo.gif	We're Hit, Artoo
 Theed-L-amidalasblaster-decipher-archive.jpg	Amidala's Blaster
 Theed-L-amidalasblaster-decipher-archive.jpg	Theed Palace
+Theed-L-amidalasblaster-decipher-card.png	Amidala's Blaster
+Theed-L-amidalasblaster-decipher-card.png	Theed Palace
 Theed-L-amidalasblaster.gif	Amidala's Blaster
 Theed-L-amidalasblaster.gif	Theed Palace
 Theed-L-artoobravelittledroid ai-decipher-archive.jpg	Artoo, Brave Little Droid (AI)
@@ -56905,6 +56964,7 @@ VB3-105-Endor Celebration-PC-E1-cardmaker.png	Endor Celebration (V) (Errata)
 VB3-105-Endor Celebration-PC-E1-cardmaker.png	Virtual Block 3
 VB3-105-Endor Celebration.png	Virtual Block 3
 VB3-106-Ke Chu Ke Kukuta-PC-E1-cardmaker.png	Ke Chu Ke Kukuta? (V) (Errata)
+VB3-106-Ke Chu Ke Kukuta-PC-E1-cardmaker.png	Ke Chu Ke Kukuta? (V) (PC Errata 2012 card list)
 VB3-106-Ke Chu Ke Kukuta.png	Virtual Block 3
 VB3-107-Mandalorian Mishap.png	Virtual Block 3
 VB3-108-Our Only Hope.png	Virtual Block 3
