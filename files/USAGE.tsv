@@ -6245,6 +6245,7 @@
 2022-mpc-Winston Plunkett DARK.txt	2022 MPC Winston Plunkett DS list
 2022-mpc-Winston Plunkett LIGHT.txt	2022 MPC Winston Plunkett LS list
 2022-mpc-Woods CPv Mother Generals.txt	2022 MPC David Woods DS CPv Mother Generals
+2022-mpc-Woods CPv Mother Generals.txt	2022 MPC David Woods LS CPv Mother Generals
 2022-nats-d1-AldredDS BHBM.txt	2022 US Nationals Cal Aldred DS BHBM
 2022-nats-d1-AldredLS QMC.txt	2022 US Nationals Cal Aldred LS QMC
 2022-nats-d1-Anis DS CCT.txt	2022 US Nationals Casey Anis DS CCT
@@ -10396,6 +10397,9 @@ ANH-D-black4-decipher-archive.gif	Black 4 (Original)
 ANH-D-black4-decipher-archive.gif	Errata
 ANH-D-black4-decipher-archive.gif	PC-only
 ANH-D-black4-decipher-archive.gif	Promoted
+ANH-D-black4-decipher-card.png	A New Hope Limited
+ANH-D-black4-decipher-card.png	Black 4
+ANH-D-black4-decipher-card.png	Errata
 ANH-D-black4-hires.webp	Black 4
 ANH-D-black4.gif	A New Hope Limited
 ANH-D-black4.gif	Black 4 (PC Errata)
@@ -13102,6 +13106,9 @@ Achievement Caught In The Blast silver.png	File:Achievement Caught In The Blast 
 Achievement Caught In The Blast silver.png	File:Achievement Caught In The Blast gold.png
 Achievement Caught In The Rocks black.png	Achievements
 Achievement Caught In The Rocks gold.png	Achievements
+Achievement Caught In The Rocks silver.png	Achievements
+Achievement Caught In The Rocks silver.png	File:Achievement Caught In The Rocks black.png
+Achievement Caught In The Rocks silver.png	File:Achievement Caught In The Rocks gold.png
 Achievement Cavalry black.png	Achievements
 Achievement Cavalry gold.png	Achievements
 Achievement Cavalry silver.png	Achievements
@@ -13202,6 +13209,7 @@ Achievement Cooking The Books gold.png	Achievements
 Achievement Cooking The Books silver.png	Achievements
 Achievement Cooking The Books silver.png	File:Achievement Cooking The Books black.png
 Achievement Cooking The Books silver.png	File:Achievement Cooking The Books gold.png
+Achievement Corellian Brotherhood black.png	Achievements
 Achievement Corellian Brotherhood gold.png	Achievements
 Achievement Corellian Brotherhood silver.png	Achievements
 Achievement Corellian Brotherhood silver.png	File:Achievement Corellian Brotherhood black.png
@@ -13812,6 +13820,7 @@ Achievement Hold The Line silver.png	File:Achievement Hold The Line black.png
 Achievement Hold The Line silver.png	File:Achievement Hold The Line gold.png
 Achievement Hold The Planet black.png	Achievements
 Achievement Hold The Planet gold.png	Achievements
+Achievement Hold Your Fire, There's No Life Forms black.png	Achievements
 Achievement Hold Your Fire, There's No Life Forms gold.png	Achievements
 Achievement Hold Your Fire, There's No Life Forms silver.png	Achievements
 Achievement Hold Your Fire, There's No Life Forms silver.png	File:Achievement Hold Your Fire, There's No Life Forms black.png
@@ -13851,6 +13860,9 @@ Achievement I Have The Death Sentence On Twelve Systems silver.png	File:Achievem
 Achievement I Have The Death Sentence On Twelve Systems silver.png	File:Achievement I Have The Death Sentence On Twelve Systems gold.png
 Achievement I Have The High Ground black.png	Achievements
 Achievement I Have The High Ground gold.png	Achievements
+Achievement I Have The High Ground silver.png	Achievements
+Achievement I Have The High Ground silver.png	File:Achievement I Have The High Ground black.png
+Achievement I Have The High Ground silver.png	File:Achievement I Have The High Ground gold.png
 Achievement I Take Full Responsibility black.png	Achievements
 Achievement I Take Full Responsibility gold.png	Achievements
 Achievement I Take Full Responsibility silver.png	Achievements
@@ -14108,6 +14120,7 @@ Achievement Kitonak Chorus gold.png	Achievements
 Achievement Kitonak Chorus silver.png	Achievements
 Achievement Kitonak Chorus silver.png	File:Achievement Kitonak Chorus black.png
 Achievement Kitonak Chorus silver.png	File:Achievement Kitonak Chorus gold.png
+Achievement Klaatu Barada Nikto black.png	Achievements
 Achievement Klaatu Barada Nikto gold.png	Achievements
 Achievement Klaatu Barada Nikto silver.png	Achievements
 Achievement Klaatu Barada Nikto silver.png	File:Achievement Klaatu Barada Nikto black.png
@@ -16977,6 +16990,8 @@ CC-L-noooooooooooo.gif	Cloud City Limited
 CC-L-noooooooooooo.gif	NOOOOOOOOOOOO!
 CC-L-offtheedge-decipher-archive.gif	Cloud City Limited
 CC-L-offtheedge-decipher-archive.gif	Off The Edge
+CC-L-offtheedge-decipher-card.png	Cloud City Limited
+CC-L-offtheedge-decipher-card.png	Off The Edge
 CC-L-offtheedge.gif	Cloud City Limited
 CC-L-offtheedge.gif	Off The Edge
 CC-L-oldpirates-decipher-archive.gif	Cloud City Limited
@@ -17684,6 +17699,8 @@ Cor-D-dotheyhaveacodeclearance.gif	Coruscant
 Cor-D-dotheyhaveacodeclearance.gif	Do They Have A Code Clearance?
 Cor-D-droidstarfighter-decipher-archive.jpg	Coruscant (expansion)
 Cor-D-droidstarfighter-decipher-archive.jpg	Droid Starfighter
+Cor-D-droidstarfighter-decipher-card.png	Coruscant (expansion)
+Cor-D-droidstarfighter-decipher-card.png	Droid Starfighter
 Cor-D-droidstarfighter.gif	Coruscant
 Cor-D-droidstarfighter.gif	Droid Starfighter
 Cor-D-drop-decipher-archive.jpg	Coruscant (expansion)
@@ -18860,6 +18877,8 @@ DS2-D-darthvaderslightsaber.gif	Darth Vader's Lightsaber
 DS2-D-darthvaderslightsaber.gif	Death Star II
 DS2-D-deathstarii-decipher-archive.gif	Death Star II (Dark)
 DS2-D-deathstarii-decipher-archive.gif	Death Star II (expansion)
+DS2-D-deathstarii-decipher-card.png	Death Star II (Dark)
+DS2-D-deathstarii-decipher-card.png	Death Star II (expansion)
 DS2-D-deathstarii.gif	Death Star II
 DS2-D-deathstarii.gif	Death Star II (Dark)
 DS2-D-deathstariicapacitors-decipher-archive.gif	Death Star II (expansion)
@@ -20934,6 +20953,8 @@ Dagobah-D-thedarkpath.gif	Dagobah Limited
 Dagobah-D-thedarkpath.gif	The Dark Path
 Dagobah-D-thereisnotry-decipher-archive.gif	Dagobah Limited
 Dagobah-D-thereisnotry-decipher-archive.gif	There Is No Try
+Dagobah-D-thereisnotry-decipher-card.png	Dagobah Limited
+Dagobah-D-thereisnotry-decipher-card.png	There Is No Try
 Dagobah-D-thereisnotry.gif	Dagobah Limited
 Dagobah-D-thereisnotry.gif	There Is No Try
 Dagobah-D-thoserebelswontescapeus-decipher-archive.gif	Dagobah Limited
@@ -25083,6 +25104,9 @@ Hoth-D-crashlanding-decipher-archive.gif	Crash Landing (Original)
 Hoth-D-crashlanding-decipher-archive.gif	Errata
 Hoth-D-crashlanding-decipher-archive.gif	PC-only
 Hoth-D-crashlanding-decipher-archive.gif	Promoted
+Hoth-D-crashlanding-decipher-card.png	Crash Landing
+Hoth-D-crashlanding-decipher-card.png	Errata
+Hoth-D-crashlanding-decipher-card.png	Hoth Limited
 Hoth-D-crashlanding.gif	Crash Landing
 Hoth-D-crashlanding.gif	Crash Landing (Errata)
 Hoth-D-crashlanding.gif	Errata
@@ -26776,6 +26800,8 @@ Hoth-R-L-anakinslightsaberwb.gif	Anakin's Lightsaber (Revised)
 Hoth-R-L-anakinslightsaberwb.gif	Revised Hoth
 Hoth-R-L-artilleryremotewb.gif	Artillery Remote (Revised)
 Hoth-R-L-artilleryremotewb.gif	Revised Hoth
+Hoth-R-L-atgarlasercannonwb-card.png	Atgar Laser Cannon (Revised)
+Hoth-R-L-atgarlasercannonwb-card.png	Revised Hoth
 Hoth-R-L-atgarlasercannonwb.gif	Atgar Laser Cannon (Revised)
 Hoth-R-L-atgarlasercannonwb.gif	Revised Hoth
 Hoth-R-L-attackpatterndeltawb-card.png	Attack Pattern Delta (Revised)
@@ -31405,6 +31431,7 @@ OVS11-29-Sim Aloo-remaster.webp	Sim Aloo (V) (Virtual Set 11: Gathering Storm)
 OVS11-29-Sim Aloo-remaster.webp	Sim Aloo (V) (Virtual Set 11: Gathering Storm) (Remastered 2006)
 OVS11-29-Sim Aloo-remaster.webp	Virtual Set 11: Gathering Storm
 OVS11-30-Something Special Planned For Them-remaster.webp	Something Special Planned For Them (V) (Virtual Set 11: Gathering Storm)
+OVS11-30-Something Special Planned For Them-remaster.webp	Something Special Planned For Them (V) (Virtual Set 11: Gathering Storm) (Remastered 2006)
 OVS11-30-Something Special Planned For Them-remaster.webp	Virtual Set 11: Gathering Storm
 OVS12-01-Anakin s Lightsaber-remaster.webp	Anakin's Lightsaber (V) (Virtual Set 12: Martyrs & Magistrates)
 OVS12-01-Anakin s Lightsaber-remaster.webp	Anakin's Lightsaber (V) (Virtual Set 12: Martyrs & Magistrates) (Original)
@@ -43785,6 +43812,8 @@ Premiere-D-wuher.gif	Premiere Limited
 Premiere-D-wuher.gif	Wuher
 Premiere-D-yavin4-decipher-archive.gif	Premiere Limited
 Premiere-D-yavin4-decipher-archive.gif	Yavin 4 (Dark)
+Premiere-D-yavin4-decipher-card.png	Premiere Limited
+Premiere-D-yavin4-decipher-card.png	Yavin 4 (Dark)
 Premiere-D-yavin4.gif	Premiere Limited
 Premiere-D-yavin4.gif	Yavin 4 (Dark)
 Premiere-D-yavin4dockingbay-decipher-archive.gif	Premiere Limited
@@ -43809,6 +43838,8 @@ Premiere-D-youreyescandeceiveyou.gif	Premiere Limited
 Premiere-D-youreyescandeceiveyou.gif	Your Eyes Can Deceive You
 Premiere-D-yourpowersareweakoldman-decipher-archive.gif	Premiere Limited
 Premiere-D-yourpowersareweakoldman-decipher-archive.gif	Your Powers Are Weak, Old Man
+Premiere-D-yourpowersareweakoldman-decipher-card.png	Premiere Limited
+Premiere-D-yourpowersareweakoldman-decipher-card.png	Your Powers Are Weak, Old Man
 Premiere-D-yourpowersareweakoldman.gif	Premiere Limited
 Premiere-D-yourpowersareweakoldman.gif	Your Powers Are Weak, Old Man
 Premiere-Japanese-Corellian-Corvette-title-mark-v2.png	Corellian Corvette (Japanese)
@@ -51357,6 +51388,8 @@ SE-L-nebdulo.gif	Neb Dulo
 SE-L-nebdulo.gif	Special Edition
 SE-L-nickoftime-decipher-archive.gif	Nick Of Time
 SE-L-nickoftime-decipher-archive.gif	Special Edition
+SE-L-nickoftime-decipher-card.png	Nick Of Time
+SE-L-nickoftime-decipher-card.png	Special Edition
 SE-L-nickoftime.gif	Nick Of Time
 SE-L-nickoftime.gif	Special Edition
 SE-L-oldtimes-decipher-archive.gif	Old Times
@@ -51710,6 +51743,8 @@ SE-L-tibrinoperative.gif	Special Edition
 SE-L-tibrinoperative.gif	Tibrin Operative
 SE-L-tk422-decipher-archive.gif	Special Edition
 SE-L-tk422-decipher-archive.gif	TK-422
+SE-L-tk422-decipher-card.png	Special Edition
+SE-L-tk422-decipher-card.png	TK-422
 SE-L-tk422.gif	Special Edition
 SE-L-tk422.gif	TK-422
 SE-L-troopersabacc-decipher-archive.gif	Special Edition
@@ -53157,6 +53192,8 @@ Tat-L-briskymorningmunchen.gif	Brisky Morning Munchen
 Tat-L-briskymorningmunchen.gif	Tatooine
 Tat-L-calderarighim-decipher-archive.jpg	Caldera Righim
 Tat-L-calderarighim-decipher-archive.jpg	Tatooine (expansion)
+Tat-L-calderarighim-decipher-card.png	Caldera Righim
+Tat-L-calderarighim-decipher-card.png	Tatooine (expansion)
 Tat-L-calderarighim.gif	Caldera Righim
 Tat-L-calderarighim.gif	Tatooine
 Tat-L-changingtheodds-decipher-archive.jpg	Changing The Odds
@@ -62261,6 +62298,7 @@ VB6-78-Commando Training Klorslug-PC-E1-cardmaker.png	Commando Training & •K'l
 VB6-78-Commando Training Klorslug-PC-E1-cardmaker.png	Virtual Block 6
 VB6-78-Commando Training Klorslug.png	Virtual Block 6
 VB6-79-Jabba This Is Your Last Chance-PC-E1-cardmaker.png	Jabba, This Is Your Last Chance! (Errata)
+VB6-79-Jabba This Is Your Last Chance-PC-E1-cardmaker.png	Jabba, This Is Your Last Chance! (PC Errata 2012 card list)
 VB6-79-Jabba This Is Your Last Chance-PC-E1-cardmaker.png	Virtual Block 6
 VB6-79-Jabba This Is Your Last Chance-PC-E3-master-list.png	Jabba, This Is Your Last Chance! (Errata 3)
 VB6-79-Jabba This Is Your Last Chance-PC-E3-master-list.png	Virtual Block 6
