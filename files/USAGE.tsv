@@ -8227,6 +8227,7 @@
 2026 EC Hatoum LS WYS.txt	2026 European Championship AJ Hatoum LS WYS
 2026 EC Holtet DS Senate.txt	2026 European Championship Jon Benkert Holtet DS Senate
 2026 EC Japp DS EOps.txt	2026 European Championship Kevin Jaap DS EOps
+2026 EC Jorgensen T8 DS Walkers.txt	2026 European Championship Top 8 Casper Jørgensen DS Walkers
 2026 EC Kessling DS SC.txt	2026 European Championship Mike Kessling DS SC
 2026 EC Olson LS Chewies Hut.txt	2026 European Championship Joe Olson LS Chewie's Hut
 2026 EC Smolarek DS TDIGWATT.txt	2026 European Championship Julian Smolarek DS TDIGWATT
@@ -11715,6 +11716,8 @@ ANH-R-L-mottiseekerwb.gif	Motti Seeker (Revised)
 ANH-R-L-mottiseekerwb.gif	Revised A New Hope
 ANH-R-L-nalancheelwb.gif	Nalan Cheel (Revised)
 ANH-R-L-nalancheelwb.gif	Revised A New Hope
+ANH-R-L-outofcommissionwb-card.png	Out Of Commission (Revised)
+ANH-R-L-outofcommissionwb-card.png	Revised A New Hope
 ANH-R-L-outofcommissionwb.gif	Out Of Commission (Revised)
 ANH-R-L-outofcommissionwb.gif	Revised A New Hope
 ANH-R-L-quiteamercenarywb.gif	Quite A Mercenary (Revised)
@@ -11978,6 +11981,9 @@ Achievement All Fighters Follow Me gold.png	Achievements
 Achievement All Fighters Follow Me silver.png	Achievements
 Achievement All Fighters Follow Me silver.png	File:Achievement All Fighters Follow Me black.png
 Achievement All Fighters Follow Me silver.png	File:Achievement All Fighters Follow Me gold.png
+Achievement All Terrain Armored Transport silver.png	Achievements
+Achievement All Terrain Armored Transport silver.png	File:Achievement All Terrain Armored Transport black.png
+Achievement All Terrain Armored Transport silver.png	File:Achievement All Terrain Armored Transport gold.png
 Achievement All Troops Will Debark For Ground Assault black.png	Achievements
 Achievement All Troops Will Debark For Ground Assault gold.png	Achievements
 Achievement All Troops Will Debark For Ground Assault silver.png	Achievements
@@ -12225,6 +12231,9 @@ Achievement Express Delivery black.png	Achievements
 Achievement Exsqueeze Me silver.png	Achievements
 Achievement Exsqueeze Me silver.png	File:Achievement Exsqueeze Me black.png
 Achievement Exsqueeze Me silver.png	File:Achievement Exsqueeze Me gold.png
+Achievement Failure At The Cave silver.png	Achievements
+Achievement Failure At The Cave silver.png	File:Achievement Failure At The Cave black.png
+Achievement Failure At The Cave silver.png	File:Achievement Failure At The Cave gold.png
 Achievement Fast On The Draw black.png	Achievements
 Achievement Father, Please! black.png	Achievements
 Achievement Father, Please! gold.png	Achievements
@@ -12642,6 +12651,7 @@ Achievement Patience You Must Have silver.png	File:Achievement Patience You Must
 Achievement Patience You Must Have silver.png	File:Achievement Patience You Must Have gold.png
 Achievement Pieces Of Threepio black.png	Achievements
 Achievement Pieces Of Threepio gold.png	Achievements
+Achievement Pinned Down black.png	Achievements
 Achievement Pinned Down gold.png	Achievements
 Achievement Pinned Down silver.png	Achievements
 Achievement Pinned Down silver.png	File:Achievement Pinned Down black.png
@@ -12683,6 +12693,7 @@ Achievement Raid Instigator silver.png	File:Achievement Raid Instigator gold.png
 Achievement Really Made Jabba's Tail Wiggle black.png	Achievements
 Achievement Really Made Jabba's Tail Wiggle gold.png	Achievements
 Achievement Rebel Courier black.png	Achievements
+Achievement Red Five Standing By gold.png	Achievements
 Achievement Regarded As Whiners black.png	Achievements
 Achievement Repeating Fire black.png	Achievements
 Achievement Repeating Fire gold.png	Achievements
@@ -12968,6 +12979,9 @@ Achievement Utinni! silver.png	File:Achievement Utinni! black.png
 Achievement Utinni! silver.png	File:Achievement Utinni! gold.png
 Achievement Walker Garrison gold.png	Achievements
 Achievement Wall Of Fire gold.png	Achievements
+Achievement Wall Of Fire silver.png	Achievements
+Achievement Wall Of Fire silver.png	File:Achievement Wall Of Fire black.png
+Achievement Wall Of Fire silver.png	File:Achievement Wall Of Fire gold.png
 Achievement Wars Not Make One Great black.png	Achievements
 Achievement We Don't Serve Their Kind Here silver.png	Achievements
 Achievement We Don't Serve Their Kind Here silver.png	File:Achievement We Don't Serve Their Kind Here black.png
@@ -13408,6 +13422,9 @@ CC-D-carbonitechamberconsole-decipher-archive.gif	Carbonite Chamber Console (Ori
 CC-D-carbonitechamberconsole-decipher-archive.gif	Errata
 CC-D-carbonitechamberconsole-decipher-archive.gif	PC-only
 CC-D-carbonitechamberconsole-decipher-archive.gif	Promoted
+CC-D-carbonitechamberconsole-decipher-card.png	Carbonite Chamber Console
+CC-D-carbonitechamberconsole-decipher-card.png	Cloud City Limited
+CC-D-carbonitechamberconsole-decipher-card.png	Errata
 CC-D-carbonitechamberconsole.gif	Carbonite Chamber Console
 CC-D-carbonitechamberconsole.gif	Carbonite Chamber Console (Errata)
 CC-D-carbonitechamberconsole.gif	Cloud City Limited
@@ -14031,6 +14048,9 @@ CC-L-crackshot-decipher-archive.gif	Jokes
 CC-L-crackshot.gif	Cloud City Limited
 CC-L-crackshot.gif	Crack Shot
 CC-L-cyborgconstruct-decipher-archive.gif	Jokes
+CC-L-cyborgconstruct-decipher-card.png	Cloud City Limited
+CC-L-cyborgconstruct-decipher-card.png	Cyborg Construct
+CC-L-cyborgconstruct-decipher-card.png	Jokes
 CC-L-cyborgconstruct.gif	Cloud City Limited
 CC-L-cyborgconstruct.gif	Cyborg Construct
 CC-L-darkapproach-decipher-archive.gif	Cloud City Limited
@@ -17168,6 +17188,9 @@ Dagobah-D-failureatthecave-decipher-archive.gif	Errata
 Dagobah-D-failureatthecave-decipher-archive.gif	Failure At The Cave (Original)
 Dagobah-D-failureatthecave-decipher-archive.gif	PC-only
 Dagobah-D-failureatthecave-decipher-archive.gif	Promoted
+Dagobah-D-failureatthecave-decipher-card.png	Dagobah Limited
+Dagobah-D-failureatthecave-decipher-card.png	Errata
+Dagobah-D-failureatthecave-decipher-card.png	Failure At The Cave
 Dagobah-D-failureatthecave.gif	Dagobah Limited
 Dagobah-D-failureatthecave.gif	Errata
 Dagobah-D-failureatthecave.gif	Failure At The Cave
@@ -17879,6 +17902,8 @@ Dagobah-L-retractablearm.gif	Dagobah Limited
 Dagobah-L-retractablearm.gif	Retractable Arm
 Dagobah-L-rogueasteroid-decipher-archive.gif	Dagobah Limited
 Dagobah-L-rogueasteroid-decipher-archive.gif	Rogue Asteroid
+Dagobah-L-rogueasteroid-decipher-card.png	Dagobah Limited
+Dagobah-L-rogueasteroid-decipher-card.png	Rogue Asteroid
 Dagobah-L-rogueasteroid-hires.webp	Rogue Asteroid
 Dagobah-L-rogueasteroid.gif	Dagobah Limited
 Dagobah-L-rogueasteroid.gif	Rogue Asteroid
@@ -20271,6 +20296,8 @@ Endor-L-chiefchirpa.gif	Chief Chirpa
 Endor-L-chiefchirpa.gif	Endor
 Endor-L-commandotraining-decipher-archive.gif	Commando Training
 Endor-L-commandotraining-decipher-archive.gif	Endor (expansion)
+Endor-L-commandotraining-decipher-card.png	Commando Training
+Endor-L-commandotraining-decipher-card.png	Endor (expansion)
 Endor-L-commandotraining.gif	Commando Training
 Endor-L-commandotraining.gif	Endor
 Endor-L-corporalbeezer-decipher-archive.gif	Jokes
@@ -20442,6 +20469,8 @@ Endor-L-ewokspear.gif	Endor
 Endor-L-ewokspear.gif	Ewok Spear
 Endor-L-ewokspearman-decipher-archive.gif	Endor (expansion)
 Endor-L-ewokspearman-decipher-archive.gif	Ewok Spearman
+Endor-L-ewokspearman-decipher-card.png	Endor (expansion)
+Endor-L-ewokspearman-decipher-card.png	Ewok Spearman
 Endor-L-ewokspearman.gif	Endor
 Endor-L-ewokspearman.gif	Ewok Spearman
 Endor-L-ewoktribesman-decipher-archive.gif	Endor (expansion)
@@ -22056,6 +22085,9 @@ Hoth-L-roguegunner.gif	Rogue Gunner
 Hoth-L-romaslocknavander-decipher-archive.gif	Errata
 Hoth-L-romaslocknavander-decipher-archive.gif	Hoth Limited
 Hoth-L-romaslocknavander-decipher-archive.gif	Romas 'Lock' Navander
+Hoth-L-romaslocknavander-decipher-card.png	Errata
+Hoth-L-romaslocknavander-decipher-card.png	Hoth Limited
+Hoth-L-romaslocknavander-decipher-card.png	Romas 'Lock' Navander
 Hoth-L-romaslocknavander.gif	Hoth Limited
 Hoth-L-romaslocknavander.gif	Romas 'Lock' Navander
 Hoth-L-rughug-decipher-archive.gif	Jokes
@@ -23823,6 +23855,8 @@ JP-L-weaponlevitation.gif	Jabba's Palace Limited
 JP-L-weaponlevitation.gif	Weapon Levitation (Jabba's Palace)
 JP-L-worrt-decipher-archive.gif	Jabba's Palace Limited
 JP-L-worrt-decipher-archive.gif	Worrt
+JP-L-worrt-decipher-card.png	Jabba's Palace Limited
+JP-L-worrt-decipher-card.png	Worrt
 JP-L-worrt.gif	Jabba's Palace Limited
 JP-L-worrt.gif	Worrt
 JP-L-yarkora-decipher-archive.gif	Jabba's Palace Limited
@@ -26938,6 +26972,7 @@ OVS15-04-Artoo-remaster.webp	Virtual Set 15: Galactic Frontier
 OVS15-05-Beru Lars-remaster.webp	Beru Lars (V) (Virtual Set 15: Galactic Frontier)
 OVS15-05-Beru Lars-remaster.webp	Virtual Set 15: Galactic Frontier
 OVS15-06-Beru Stew-remaster.webp	Beru Stew (V) (Virtual Set 15: Galactic Frontier)
+OVS15-06-Beru Stew-remaster.webp	Beru Stew (V) (Virtual Set 15: Galactic Frontier) (Original)
 OVS15-06-Beru Stew-remaster.webp	Virtual Set 15: Galactic Frontier
 OVS15-07-Booster In Pulsar Skate-remaster.webp	Booster In Pulsar Skate (V) (Virtual Set 15: Galactic Frontier)
 OVS15-07-Booster In Pulsar Skate-remaster.webp	Virtual Set 15: Galactic Frontier
@@ -27619,6 +27654,7 @@ OVS4-04-Dark Dissension-remaster.webp	Virtual Set 4: Battle Of Hoth
 OVS4-05-Dual Laser Cannon-remaster.webp	Dual Laser Cannon (V) (Virtual Set 4: Battle Of Hoth)
 OVS4-05-Dual Laser Cannon-remaster.webp	Virtual Set 4: Battle Of Hoth
 OVS4-06-Echo Base Trooper Officer-remaster.webp	Echo Base Trooper Officer (V) (Virtual Set 4: Battle Of Hoth)
+OVS4-06-Echo Base Trooper Officer-remaster.webp	Echo Base Trooper Officer (V) (Virtual Set 4: Battle Of Hoth) (Remastered 2006)
 OVS4-06-Echo Base Trooper Officer-remaster.webp	Virtual Set 4: Battle Of Hoth
 OVS4-07-Frostbite-remaster.webp	Frostbite (V) (Virtual Set 4: Battle Of Hoth)
 OVS4-07-Frostbite-remaster.webp	Virtual Set 4: Battle Of Hoth
@@ -28147,6 +28183,7 @@ OVS8-01-Attark-remaster.webp	Virtual Set 8: Jabba's Court
 OVS8-02-Aved Luun-remaster.webp	Aved Luun (V) (Virtual Set 8: Jabba's Court)
 OVS8-02-Aved Luun-remaster.webp	Virtual Set 8: Jabba's Court
 OVS8-03-BG J38-remaster.webp	BG-J38 (V) (Virtual Set 8: Jabba's Court)
+OVS8-03-BG J38-remaster.webp	BG-J38 (V) (Virtual Set 8: Jabba's Court) (Remastered 2006)
 OVS8-03-BG J38-remaster.webp	Virtual Set 8: Jabba's Court
 OVS8-04-Bargaining Table-remaster.webp	Bargaining Table (V) (Virtual Set 8: Jabba's Court)
 OVS8-04-Bargaining Table-remaster.webp	Virtual Set 8: Jabba's Court
@@ -29637,6 +29674,7 @@ Open ISB Anis DS 2020 Texas.txt	2020 TMW Pods Casey Anis DS ISB Operations
 Open ISB Arlandson DS 2016 Worlds.txt	2016 Worlds Day 3 Charlie Arlandson DS ISB Operations
 Open ISB Arlandson DS 2017 MPC.txt	2017 MPC Charlie Arlandson DS ISB Operations
 Open ISB Arlandson DS 2018 MPC.txt	2018 MPC Charlie Arlandson DS ISB Operations
+Open ISB Atkin DS 2021 Worlds D1.txt	2021 Worlds Clayton Atkin DS ISB Operations
 Open ISB Baroni DS 2017 TMW.txt	2017 Texas Mini Worlds Day 2 Steve Baroni DS ISB Operations
 Open ISB Baroni DS 2018 Worlds.txt	2018 Worlds Day 2 Steve Baroni DS ISB Operations
 Open ISB Baroni DS 2020 MPC.txt	2020 MPC Steve Baroni DS ISB Operations
@@ -30217,6 +30255,7 @@ Open Senate Occupied Chu DS 2017 TMW.txt	2017 Texas Mini Worlds Jonny Chu DS Sen
 Open Senate Occupied Culver DS 2018 MPC.txt	2018 MPC Tim Culver DS Senate Occupied
 Open Senate Occupied DiPaolo DS 2015.txt	2015 Worlds Day 2 Jeremy DiPaolo DS My Lord, Is That Legal?
 Open Senate Occupied DiPaolo DS 2015.txt	2015 Worlds Day 2 Jeremy DiPaolo DS Senate Occupied
+Open Senate Occupied Erisman DS 2016 EGP.txt	2016 EGP Michael Erisman DS My Lord, Is That Legal?
 Open Senate Occupied Erisman DS 2016 EGP.txt	2016 EGP Michael Erisman DS Senate Occupied
 Open Senate Occupied Harpster DS 2018.txt	2018 EGP Steve Harpster DS My Lord, Is That Legal?
 Open Senate Occupied Harpster DS 2018.txt	2018 EGP Steve Harpster DS Senate Occupied
@@ -30241,11 +30280,13 @@ Open Senate Occupied Olson DS 2018 MPC.txt	2018 MPC Sam Olson DS Senate Occupied
 Open Senate Occupied Paul DS 2015 EC.txt	2015 European Championship Day 2 Jordi Paul DS Senate Occupied
 Open Senate Occupied Rubin DS 2015.txt	2015 Worlds Day 2 Lenny Rubin DS Senate Occupied
 Open Senate Occupied Schellberg DS 2018.txt	2018 MPC Adam Schellberg DS Senate Occupied
+Open Senate Occupied Schmaltz DS 2016.txt	2016 MPC Matt Schmaltz DS My Lord, Is That Legal?
 Open Senate Occupied Schmaltz DS 2016.txt	2016 MPC Matt Schmaltz DS Senate Occupied
 Open Senate Occupied Shannon DS 2015 MPC.txt	2015 MPC Kevin Shannon DS My Lord, Is That Legal?
 Open Senate Occupied Shannon DS 2015 MPC.txt	2015 MPC Kevin Shannon DS Senate Occupied
 Open Senate Occupied Smith DS 2020 MPC.txt	2020 MPC Reid Smith DS My Lord, Is That Legal?
 Open Senate Occupied Smith DS 2020 MPC.txt	2020 MPC Reid Smith DS Senate Occupied
+Open Senate Occupied Smolarek DS 2018 EC.txt	2018 European Championship Day 2 Robert Smolarek DS My Lord, Is That Legal?
 Open Senate Occupied Smolarek DS 2018 EC.txt	2018 European Championship Day 2 Robert Smolarek DS Senate Occupied
 Open Senate Occupied Whaley DS 2015 TMW.txt	2015 Texas Mini Worlds Thomas Whaley DS My Lord, Is That Legal?
 Open Senate Occupied Whaley DS 2015 TMW.txt	2015 Texas Mini Worlds Thomas Whaley DS Senate Occupied
@@ -30463,6 +30504,7 @@ Open The Galaxy May Need A Le Desai LS 2020 TMW Pods 2.txt	2020 TMW Pods Justin 
 Open The Galaxy May Need A Le Desai LS 2020 TMW T8.txt	2020 TMW Top 8 Justin Desai LS The Galaxy May Need A Legend
 Open The Galaxy May Need A Le Eriksen LS 2020 TMW Pods.txt	2020 TMW Pods Rikard Eriksen LS The Galaxy May Need A Legend
 Open The Galaxy May Need A Le Harrison-Trainor LS 2020 TMW T8.txt	2020 TMW Top 8 Matthew Harrison-Trainor LS The Galaxy May Need A Legend
+Open The Galaxy May Need A Le Kelly LS 2020 TMW Pods.txt	2020 TMW Pods Chris Kelly LS The Galaxy May Need A Legend
 Open The Galaxy May Need A Le Napolitano LS 2020 TMW Pods.txt	2020 TMW Pods Jared Napolitano LS The Galaxy May Need A Legend
 Open The Galaxy May Need A Le Sersen LS 2020 TMW Pods.txt	2020 TMW Pods Ryan Sersen LS The Galaxy May Need A Legend
 Open The Galaxy May Need A Le Shaw LS 2020 TMW F4.txt	2020 TMW Final Four Greg Shaw LS The Galaxy May Need A Legend
@@ -30512,6 +30554,7 @@ Open They Have No Idea Were C Howard LS 2020 TMW Pods.txt	2020 TMW Pods Anthony 
 Open They Have No Idea Were C Kafer LS 2020 TMW Pods.txt	2020 TMW Pods Bill Kafer LS They Have No Idea We're Coming
 Open They Have No Idea Were C Kessling LS 2020 TMW Pods.txt	2020 TMW Pods Mike Kessling LS They Have No Idea We're Coming
 Open They Have No Idea Were C Kessling LS 2020 TMW R16.txt	2020 TMW Round of 16 Mike Kessling LS They Have No Idea We're Coming
+Open They Have No Idea Were C Kippel LS 2020 TMW Pods.txt	2020 TMW Pods Brad Kippel LS They Have No Idea We're Coming
 Open They Have No Idea Were C Lavigne LS 2020 TMW Pods.txt	2020 TMW Pods Jeff Lavigne LS They Have No Idea We're Coming
 Open They Have No Idea Were C Lichtenstein LS 2020 TMW Pods 2.txt	2020 TMW Pods Drew Lichtenstein LS They Have No Idea We're Coming (2)
 Open They Have No Idea Were C Lutz LS 2020 TMW R16.txt	2020 TMW Round of 16 Matt Lutz LS They Have No Idea We're Coming
@@ -30609,6 +30652,7 @@ Open This Is Getting Out Of Hand Wir 3.txt	2018 US Nationals Chris Wirfs LS This
 Open This Is Getting Out Of Hand Wir 4.txt	2018 Worlds Day 2 Chris Wirfs LS This Is Getting Out Of Hand
 Open This Is Getting Out Of Hand Wirfs L.txt	2018 EGP Chris Wirfs LS There Is Good In Him
 Open This Is Getting Out Of Hand Wirfs L.txt	2018 EGP Chris Wirfs LS This Is Getting Out Of Hand
+Open This Is Getting Out Of Hand d'Amboi.txt	2015 Worlds Day 2 Mike d'Amboise LS There Is Good In Him
 Open This Is Getting Out Of Hand d'Amboi.txt	2015 Worlds Day 2 Mike d'Amboise LS This Is Getting Out Of Hand
 Open Twin Suns Of Tatooine Klarenbeek DS.txt	2017 European Championship Day 2 Mike Klarenbeek DS Twin Suns Of Tatooine
 Open Twin Suns Of Tatooine Visseaux DS.txt	2018 European Championship Day 2 Jeff Visseaux DS Twin Suns Of Tatooine
@@ -38215,6 +38259,8 @@ Premiere-L-deathstardetentionblockcontrolroom.gif	Death Star: Detention Block Co
 Premiere-L-deathstardetentionblockcontrolroom.gif	Premiere Limited
 Premiere-L-deathstardockingbay327-decipher-archive.gif	Death Star: Docking Bay 327
 Premiere-L-deathstardockingbay327-decipher-archive.gif	Premiere Limited
+Premiere-L-deathstardockingbay327-decipher-card.png	Death Star: Docking Bay 327
+Premiere-L-deathstardockingbay327-decipher-card.png	Premiere Limited
 Premiere-L-deathstardockingbay327.gif	Death Star: Docking Bay 327
 Premiere-L-deathstardockingbay327.gif	Premiere Limited
 Premiere-L-deathstarplans-decipher-archive.gif	Death Star Plans
@@ -43485,6 +43531,8 @@ SE-D-akrev.gif	Ak-rev
 SE-D-akrev.gif	Special Edition
 SE-D-alertmystardestroyer-decipher-archive.gif	Alert My Star Destroyer!
 SE-D-alertmystardestroyer-decipher-archive.gif	Special Edition
+SE-D-alertmystardestroyer-decipher-card.png	Alert My Star Destroyer!
+SE-D-alertmystardestroyer-decipher-card.png	Special Edition
 SE-D-alertmystardestroyer.gif	Alert My Star Destroyer!
 SE-D-alertmystardestroyer.gif	Special Edition
 SE-D-allpowertoweapons-decipher-archive.gif	All Power To Weapons
@@ -52833,6 +52881,7 @@ VB2-54-Brief Loss Of Control.png	Virtual Block 2
 VB2-55-Close Call.png	Virtual Block 2
 VB2-56E-ComScan Detection.png	Virtual Block 2
 VB2-57-Debris Zone-PC-E1-cardmaker.png	Debris Zone (V) (Errata)
+VB2-57-Debris Zone-PC-E1-cardmaker.png	Debris Zone (V) (PC Errata 2012 card list)
 VB2-57-Debris Zone.png	Virtual Block 2
 VB2-58-Defensive Fire-PC-E1-cardmaker.png	Defensive Fire (V) (Virtual Block 2) (Errata)
 VB2-58-Defensive Fire-PC-E1-cardmaker.png	Virtual Block 2
