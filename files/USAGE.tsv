@@ -11477,6 +11477,8 @@ ANH-R-D-enhancedtielasercannonwb-card.png	Enhanced TIE Laser Cannon (Revised)
 ANH-R-D-enhancedtielasercannonwb-card.png	Revised A New Hope
 ANH-R-D-enhancedtielasercannonwb.gif	Enhanced TIE Laser Cannon (Revised)
 ANH-R-D-enhancedtielasercannonwb.gif	Revised A New Hope
+ANH-R-D-evaderwb-card.png	Evader (Revised)
+ANH-R-D-evaderwb-card.png	Revised A New Hope
 ANH-R-D-evaderwb.gif	Evader (Revised)
 ANH-R-D-evaderwb.gif	Revised A New Hope
 ANH-R-D-ghhhkwb-card.png	Ghhhk (Revised)
@@ -12346,12 +12348,16 @@ Achievement Fear Will Keep the Local Systems in Line gold.png	Achievements
 Achievement Fear Will Keep the Local Systems in Line silver.png	Achievements
 Achievement Fear Will Keep the Local Systems in Line silver.png	File:Achievement Fear Will Keep the Local Systems in Line black.png
 Achievement Fear Will Keep the Local Systems in Line silver.png	File:Achievement Fear Will Keep the Local Systems in Line gold.png
+Achievement Fearless And Inventive silver.png	Achievements
+Achievement Fearless And Inventive silver.png	File:Achievement Fearless And Inventive black.png
+Achievement Fearless And Inventive silver.png	File:Achievement Fearless And Inventive gold.png
 Achievement Feeding Time gold.png	Achievements
 Achievement Feeding Time silver.png	Achievements
 Achievement Feeding Time silver.png	File:Achievement Feeding Time black.png
 Achievement Feeding Time silver.png	File:Achievement Feeding Time gold.png
 Achievement Feel The Force black.png	Achievements
 Achievement Feel The Force gold.png	Achievements
+Achievement Feint gold.png	Achievements
 Achievement Feint silver.png	Achievements
 Achievement Feint silver.png	File:Achievement Feint black.png
 Achievement Feint silver.png	File:Achievement Feint gold.png
@@ -12390,6 +12396,7 @@ Achievement Fresh Supplies gold.png	Achievements
 Achievement Fresh Supplies silver.png	Achievements
 Achievement Fresh Supplies silver.png	File:Achievement Fresh Supplies black.png
 Achievement Fresh Supplies silver.png	File:Achievement Fresh Supplies gold.png
+Achievement Friend And Protector black.png	Achievements
 Achievement Friend And Protector silver.png	Achievements
 Achievement Friend And Protector silver.png	File:Achievement Friend And Protector black.png
 Achievement Friend And Protector silver.png	File:Achievement Friend And Protector gold.png
@@ -12802,6 +12809,7 @@ Achievement Out Of Control silver.png	File:Achievement Out Of Control gold.png
 Achievement Out Of The Sky black.png	Achievements
 Achievement Outdrawn black.png	Achievements
 Achievement Outdrawn gold.png	Achievements
+Achievement Over Six Million Forms Of Communication black.png	Achievements
 Achievement Over Six Million Forms Of Communication gold.png	Achievements
 Achievement Over Six Million Forms Of Communication silver.png	Achievements
 Achievement Over Six Million Forms Of Communication silver.png	File:Achievement Over Six Million Forms Of Communication black.png
@@ -12897,6 +12905,7 @@ Achievement Return Of The Jedi silver.png	File:Achievement Return Of The Jedi bl
 Achievement Return Of The Jedi silver.png	File:Achievement Return Of The Jedi gold.png
 Achievement Rigged To Blow black.png	Achievements
 Achievement Roger, Roger gold.png	Achievements
+Achievement Rogue Squadron black.png	Achievements
 Achievement Rogue Squadron gold.png	Achievements
 Achievement Rolling Out silver.png	Achievements
 Achievement Rolling Out silver.png	File:Achievement Rolling Out black.png
@@ -13226,6 +13235,7 @@ Achievement We Don't Serve Their Kind Here silver.png	File:Achievement We Don't 
 Achievement We Don't Serve Their Kind Here silver.png	File:Achievement We Don't Serve Their Kind Here gold.png
 Achievement We Have A Visual gold.png	Achievements
 Achievement We Have No Weapons black.png	Achievements
+Achievement We Have Thousands Of Probe Droids black.png	Achievements
 Achievement We Must Be Cautious gold.png	Achievements
 Achievement We Must Be Cautious silver.png	Achievements
 Achievement We Must Be Cautious silver.png	File:Achievement We Must Be Cautious black.png
@@ -13238,6 +13248,7 @@ Achievement We Seem To Be Made To Suffer silver.png	File:Achievement We Seem To 
 Achievement We'll Never Get It Out Now silver.png	Achievements
 Achievement We've Been Ambushed gold.png	Achievements
 Achievement We've Found Them black.png	Achievements
+Achievement We've Got To Give Them More Time gold.png	Achievements
 Achievement We've Got To Give Them More Time silver.png	Achievements
 Achievement We've Got To Give Them More Time silver.png	File:Achievement We've Got To Give Them More Time black.png
 Achievement We've Got To Give Them More Time silver.png	File:Achievement We've Got To Give Them More Time gold.png
@@ -14113,6 +14124,8 @@ CC-D-youarebeaten-decipher-card.png	You Are Beaten
 CC-D-youarebeaten.gif	Cloud City Limited
 CC-D-youarebeaten.gif	You Are Beaten
 CC-L-accessdenied-decipher-archive.gif	Access Denied
+CC-L-accessdenied-decipher-card.png	Access Denied
+CC-L-accessdenied-decipher-card.png	Cloud City Limited
 CC-L-accessdenied.gif	Access Denied
 CC-L-accessdenied.gif	Cloud City Limited
 CC-L-advantage-decipher-archive.gif	Advantage
@@ -14541,6 +14554,9 @@ CC-L-surreptitiousglance-decipher-archive.gif	Surreptitious Glance
 CC-L-surreptitiousglance.gif	Cloud City Limited
 CC-L-surreptitiousglance.gif	Surreptitious Glance
 CC-L-swingandamiss-decipher-archive.gif	Jokes
+CC-L-swingandamiss-decipher-card.png	Cloud City Limited
+CC-L-swingandamiss-decipher-card.png	Jokes
+CC-L-swingandamiss-decipher-card.png	Swing-And-A-Miss
 CC-L-swingandamiss.gif	Cloud City Limited
 CC-L-swingandamiss.gif	Swing-And-A-Miss
 CC-L-thisisevenbetter-decipher-archive.gif	Jokes
@@ -17503,6 +17519,8 @@ Dagobah-D-executorcommstation.gif	Dagobah Limited
 Dagobah-D-executorcommstation.gif	Executor: Comm Station
 Dagobah-D-executorcontrolstation-decipher-archive.gif	Dagobah Limited
 Dagobah-D-executorcontrolstation-decipher-archive.gif	Executor: Control Station
+Dagobah-D-executorcontrolstation-decipher-card.png	Dagobah Limited
+Dagobah-D-executorcontrolstation-decipher-card.png	Executor: Control Station
 Dagobah-D-executorcontrolstation.gif	Dagobah Limited
 Dagobah-D-executorcontrolstation.gif	Executor: Control Station
 Dagobah-D-executorholotheatre-decipher-archive.gif	Errata
@@ -22935,6 +22953,8 @@ Hoth-R-D-wampawb-card.png	Revised Hoth
 Hoth-R-D-wampawb-card.png	Wampa (Revised)
 Hoth-R-D-wampawb.gif	Revised Hoth
 Hoth-R-D-wampawb.gif	Wampa (Revised)
+Hoth-R-D-weaponmalfunctionwb-card.png	Revised Hoth
+Hoth-R-D-weaponmalfunctionwb-card.png	Weapon Malfunction (Revised)
 Hoth-R-D-weaponmalfunctionwb.gif	Revised Hoth
 Hoth-R-D-weaponmalfunctionwb.gif	Weapon Malfunction (Revised)
 Hoth-R-D-yagglegakklewb.gif	Revised Hoth
@@ -23708,6 +23728,8 @@ JP-D-ortugg.gif	Jabba's Palace Limited
 JP-D-ortugg.gif	Ortugg
 JP-D-potesnitkin-decipher-archive.gif	Jabba's Palace Limited
 JP-D-potesnitkin-decipher-archive.gif	Pote Snitkin
+JP-D-potesnitkin-decipher-card.png	Jabba's Palace Limited
+JP-D-potesnitkin-decipher-card.png	Pote Snitkin
 JP-D-potesnitkin.gif	Jabba's Palace Limited
 JP-D-potesnitkin.gif	Pote Snitkin
 JP-D-quarren-decipher-archive.gif	Jabba's Palace Limited
@@ -24407,6 +24429,8 @@ JPSD-L-palaceraider-decipher-card.png	Jabba's Palace Sealed Deck
 JPSD-L-palaceraider-decipher-card.png	Palace Raider
 JPSD-L-palaceraider.gif	Jabba's Palace Sealed Deck
 JPSD-L-palaceraider.gif	Palace Raider
+JPSD-L-racingskiff-decipher-card.png	Jabba's Palace Sealed Deck
+JPSD-L-racingskiff-decipher-card.png	Racing Skiff
 JPSD-L-racingskiff.gif	Jabba's Palace Sealed Deck
 JPSD-L-racingskiff.gif	Racing Skiff
 JPSD-L-seekinganaudience-decipher-card.png	Jabba's Palace Sealed Deck
@@ -27124,6 +27148,8 @@ OVS11-11-Obi Wan Kenobi Jedi Knight-remaster.webp	Virtual Set 11: Gathering Stor
 OVS11-12-Our Most Desperate Hour-remaster.webp	Our Most Desperate Hour (V) (Virtual Set 11: Gathering Storm)
 OVS11-12-Our Most Desperate Hour-remaster.webp	Virtual Set 11: Gathering Storm
 OVS11-13-Padm Naberrie-remaster.webp	Padme Naberrie (V) (Virtual Set 11: Gathering Storm)
+OVS11-13-Padm Naberrie-remaster.webp	Padmé Amidala (persona)
+OVS11-13-Padm Naberrie-remaster.webp	Padmé Naberrie (V) (Virtual Set 11: Gathering Storm) (Remastered 2006)
 OVS11-13-Padm Naberrie-remaster.webp	Virtual Set 11: Gathering Storm
 OVS11-14-Plastoid Armor-remaster.webp	Plastoid Armor (V) (Virtual Set 11: Gathering Storm)
 OVS11-14-Plastoid Armor-remaster.webp	Virtual Set 11: Gathering Storm
@@ -27295,6 +27321,7 @@ OVS13-04-Dantooine Base Docking Bay-remaster.webp	Yavin 4: Docking Bay (Light) (
 OVS13-05-Darklighter Spin-remaster.webp	Darklighter Spin (V) (Virtual Set 13: Remote Outpost)
 OVS13-05-Darklighter Spin-remaster.webp	Virtual Set 13: Remote Outpost
 OVS13-06-Eyes In The Dark-remaster.webp	Eyes In The Dark (V) (Virtual Set 13: Remote Outpost)
+OVS13-06-Eyes In The Dark-remaster.webp	Eyes In The Dark (V) (Virtual Set 13: Remote Outpost) (Original)
 OVS13-06-Eyes In The Dark-remaster.webp	Virtual Set 13: Remote Outpost
 OVS13-07-Jek Porkins-remaster.webp	Jek Porkins (V) (Virtual Set 13: Remote Outpost)
 OVS13-07-Jek Porkins-remaster.webp	Virtual Set 13: Remote Outpost
@@ -27538,6 +27565,8 @@ OVS15-37-Abyssin Ornament Wounded Wookiee-remaster.webp	Virtual Set 15: Galactic
 OVS15-38-Arica-remaster.webp	Arica (V) (Virtual Set 15: Galactic Frontier)
 OVS15-38-Arica-remaster.webp	Virtual Set 15: Galactic Frontier
 OVS15-39-Bib Fortuna-remaster.webp	Bib Fortuna (V) (Virtual Set 15: Galactic Frontier)
+OVS15-39-Bib Fortuna-remaster.webp	Bib Fortuna (V) (Virtual Set 15: Galactic Frontier) (Original)
+OVS15-39-Bib Fortuna-remaster.webp	Bib Fortuna (persona)
 OVS15-39-Bib Fortuna-remaster.webp	Virtual Set 15: Galactic Frontier
 OVS15-40-Chokk-remaster.webp	Chokk (V) (Virtual Set 15: Galactic Frontier)
 OVS15-40-Chokk-remaster.webp	Chokk (V) (Virtual Set 15: Galactic Frontier) (Original)
@@ -28888,6 +28917,7 @@ OVS9-29-Commander Igar-remaster.webp	Commander Igar (V) (Virtual Set 9: Sanctuar
 OVS9-29-Commander Igar-remaster.webp	Commander Igar (V) (Virtual Set 9: Sanctuary Moon) (Remastered 2006)
 OVS9-29-Commander Igar-remaster.webp	Virtual Set 9: Sanctuary Moon
 OVS9-30-Crossfire-remaster.webp	Crossfire (V) (Virtual Set 9: Sanctuary Moon)
+OVS9-30-Crossfire-remaster.webp	Crossfire (V) (Virtual Set 9: Sanctuary Moon) (Remastered 2006)
 OVS9-30-Crossfire-remaster.webp	Virtual Set 9: Sanctuary Moon
 OVS9-31-Dead Ewok-remaster.webp	Dead Ewok (V) (Virtual Set 9: Sanctuary Moon)
 OVS9-31-Dead Ewok-remaster.webp	Virtual Set 9: Sanctuary Moon
@@ -30119,9 +30149,11 @@ Open Hidden Base Wirfs LS 2020 TMW Pods.txt	2020 TMW Pods Chris Wirfs LS Hidden 
 Open Home One War Room LTWWv Chu LS.txt	2024 NAC Jonny Chu LS Home One: War Room LTWWv
 Open Hoth (Dark) Phillips DS 2017 Endor.txt	2017 EGP Day 1 Joe Phillips DS Hoth (Dark)
 Open HothCPv Main LS 2020 Worlds D1.txt	2020 Worlds Alex Main LS Careful Planning (V)
+Open HothCRV Mack DS 2021 Worlds D1.txt	2021 Worlds Josh Mack DS Combat Readiness (V)
 Open Hunt Down And Destroy Th Anis DS 2020 TMW Pods.txt	2020 TMW Pods Casey Anis DS Hunt Down And Destroy The Jedi
 Open Hunt Down And Destroy Th Baity DS 2020 TMW Pods.txt	2020 TMW Pods Brandon Baity DS Hunt Down And Destroy The Jedi
 Open Hunt Down And Destroy Th Gogolen DS 2020 TMW Pods.txt	2020 TMW Pods Chris Gogolen DS Hunt Down And Destroy The Jedi
+Open Hunt Down And Destroy Th Harrison-Trainor DS 2020 TMW R16.txt	2020 TMW Round of 16 Matthew Harrison-Trainor DS Hunt Down And Destroy The Jedi
 Open Hunt Down And Destroy Th Lawrence DS 2020 TMW Pods.txt	2020 TMW Pods Chad Lawrence DS Hunt Down And Destroy The Jedi
 Open Hunt Down And Destroy Th Menzel DS 2020 TMW Pods 2.txt	2020 TMW Pods Chris Menzel DS Hunt Down And Destroy The Jedi (2)
 Open Hunt Down And Destroy Th Menzel DS 2020 TMW Pods.txt	2020 TMW Pods Chris Menzel DS Hunt Down And Destroy The Jedi
@@ -30370,6 +30402,7 @@ Open Imperial Entanglements Kelly DS 9.txt	2018 Worlds Day 3 Tom Kelly DS Imperi
 Open Imperial Entanglements Kelly DS.txt	2016 EGP Tom Kelly DS Imperial Entanglements
 Open Imperial Entanglements Kippel DS 2020 TMW Pods.txt	2020 TMW Pods Brad Kippel DS Imperial Entanglements
 Open Imperial Entanglements Kippel DS 2020 TMW R16.txt	2020 TMW Round of 16 Brad Kippel DS Imperial Entanglements
+Open Imperial Entanglements Kippel DS 2020 TMW T8.txt	2020 TMW Top 8 Brad Kippel DS Imperial Entanglements
 Open Imperial Entanglements Konsker DS.txt	2015 MPC Jarad Konsker DS Imperial Entanglements
 Open Imperial Entanglements Kwart DS.txt	2018 EGP Adam Kwart DS Imperial Entanglements
 Open Imperial Entanglements Lam DS 2018.txt	2018 US Nationals Frank Lam DS Imperial Entanglements
@@ -31069,10 +31102,12 @@ Open The Galaxy May Need A Le Boef LS 2020 TMW Pods.txt	2020 TMW Pods Martin den
 Open The Galaxy May Need A Le Britain LS 2020 TMW Pods.txt	2020 TMW Pods Conor Britain LS The Galaxy May Need A Legend
 Open The Galaxy May Need A Le Carulli LS 2020 TMW Pods.txt	2020 TMW Pods Matt Carulli LS The Galaxy May Need A Legend
 Open The Galaxy May Need A Le Desai LS 2020 TMW Pods 2.txt	2020 TMW Pods Justin Desai LS The Galaxy May Need A Legend (2)
+Open The Galaxy May Need A Le Desai LS 2020 TMW Pods.txt	2020 TMW Pods Justin Desai LS The Galaxy May Need A Legend
 Open The Galaxy May Need A Le Desai LS 2020 TMW T8.txt	2020 TMW Top 8 Justin Desai LS The Galaxy May Need A Legend
 Open The Galaxy May Need A Le Eriksen LS 2020 TMW Pods.txt	2020 TMW Pods Rikard Eriksen LS The Galaxy May Need A Legend
 Open The Galaxy May Need A Le Harrison-Trainor LS 2020 TMW T8.txt	2020 TMW Top 8 Matthew Harrison-Trainor LS The Galaxy May Need A Legend
 Open The Galaxy May Need A Le Kelly LS 2020 TMW Pods.txt	2020 TMW Pods Chris Kelly LS The Galaxy May Need A Legend
+Open The Galaxy May Need A Le Miyashiro LS 2020 TMW Pods.txt	2020 TMW Pods Justin Miyashiro LS The Galaxy May Need A Legend
 Open The Galaxy May Need A Le Napolitano LS 2020 TMW Pods.txt	2020 TMW Pods Jared Napolitano LS The Galaxy May Need A Legend
 Open The Galaxy May Need A Le Sersen LS 2020 TMW Pods.txt	2020 TMW Pods Ryan Sersen LS The Galaxy May Need A Legend
 Open The Galaxy May Need A Le Shaw LS 2020 TMW F4.txt	2020 TMW Final Four Greg Shaw LS The Galaxy May Need A Legend
@@ -45340,6 +45375,9 @@ SE-L-intrudermissile.gif	Intruder Missile
 SE-L-intrudermissile.gif	Special Edition
 SE-L-itsnotmyfault-decipher-archive.gif	It's Not My Fault!
 SE-L-itsnotmyfault-decipher-archive.gif	Special Edition
+SE-L-itsnotmyfault-decipher-card.png	It's Not My Fault!
+SE-L-itsnotmyfault-decipher-card.png	Special Edition
+SE-L-itsnotmyfault-decipher-card.png	Special Edition Light Side Starter Deck
 SE-L-itsnotmyfault.gif	It's Not My Fault!
 SE-L-itsnotmyfault.gif	Special Edition
 SE-L-johyowza-decipher-archive.gif	Jokes
@@ -47077,6 +47115,8 @@ Tat-L-ajedisconcentration.gif	A Jedi's Concentration
 Tat-L-ajedisconcentration.gif	Tatooine
 Tat-L-ajedisfocus-decipher-archive.jpg	A Jedi's Focus
 Tat-L-ajedisfocus-decipher-archive.jpg	Tatooine (expansion)
+Tat-L-ajedisfocus-decipher-card.png	A Jedi's Focus
+Tat-L-ajedisfocus-decipher-card.png	Tatooine (expansion)
 Tat-L-ajedisfocus.gif	A Jedi's Focus
 Tat-L-ajedisfocus.gif	Tatooine
 Tat-L-ajedispatience-decipher-archive.jpg	A Jedi's Patience
@@ -47446,6 +47486,8 @@ Theed-D-bokaskol.gif	Bok Askol
 Theed-D-bokaskol.gif	Theed Palace
 Theed-D-captaindaultaydofine-decipher-archive.jpg	Captain Daultay Dofine
 Theed-D-captaindaultaydofine-decipher-archive.jpg	Theed Palace
+Theed-D-captaindaultaydofine-decipher-card.png	Captain Daultay Dofine
+Theed-D-captaindaultaydofine-decipher-card.png	Theed Palace
 Theed-D-captaindaultaydofine.gif	Captain Daultay Dofine
 Theed-D-captaindaultaydofine.gif	Theed Palace
 Theed-D-ceasefire-decipher-archive.jpg	Cease Fire!
@@ -47969,6 +48011,8 @@ Theed-L-steadysteady.gif	Steady, Steady
 Theed-L-steadysteady.gif	Theed Palace
 Theed-L-takethis-decipher-archive.jpg	Take This!
 Theed-L-takethis-decipher-archive.jpg	Theed Palace
+Theed-L-takethis-decipher-card.png	Take This!
+Theed-L-takethis-decipher-card.png	Theed Palace
 Theed-L-takethis.gif	Take This!
 Theed-L-takethis.gif	Theed Palace
 Theed-L-theywillbelostandconfused-decipher-archive.jpg	Theed Palace
@@ -54209,6 +54253,7 @@ VB3-108-Our Only Hope.png	Virtual Block 3
 VB3-109-Rapid Deployment.png	Virtual Block 3
 VB3-11-Lieutenant Renz.png	Virtual Block 3
 VB3-110-Rebel Leadership-PC-E1-cardmaker.png	Rebel Leadership (V) (Virtual Block 3) (Errata)
+VB3-110-Rebel Leadership-PC-E1-cardmaker.png	Rebel Leadership (V) (Virtual Block 3) (PC Errata 2013 Master List slip)
 VB3-110-Rebel Leadership-PC-E1-cardmaker.png	Virtual Block 3
 VB3-110-Rebel Leadership.png	Virtual Block 3
 VB3-111-The Signal.png	Virtual Block 3
@@ -55756,6 +55801,7 @@ VB6-108-Mind What You Have Learned.png	Virtual Block 6
 VB6-108-Save You It Can.png	Virtual Block 6
 VB6-109-Han Chewie And The Falcon.png	Virtual Block 6
 VB6-10E-Revenge Of The Sith-PC-E1-cardmaker.png	Revenge Of The Sith (Virtual Block 6) (Errata)
+VB6-10E-Revenge Of The Sith-PC-E1-cardmaker.png	Revenge Of The Sith (Virtual Block 6) (PC Errata 2012 card list)
 VB6-10E-Revenge Of The Sith.png	Virtual Block 6
 VB6-11-Kir Kanos With Force Pike.png	Virtual Block 6
 VB6-11-So Be It Jedi-PC-E1-cardmaker.png	So Be It, Jedi (Errata)
@@ -56492,6 +56538,7 @@ VB7-00-Communing-original-cardmaker.png	Communing (Virtual Block 7)
 VB7-00-Communing.png	Virtual Block 7
 VB7-00-Galactic Domination.png	Virtual Block 7
 VB7-00-Insidious Prisoner-PC-E1-cardmaker.png	Insidious Prisoner (Virtual Block 7) (Errata)
+VB7-00-Insidious Prisoner-PC-E1-cardmaker.png	Insidious Prisoner (Virtual Block 7) (PC Errata 2012 card list)
 VB7-00-Insidious Prisoner.png	Virtual Block 7
 VB7-00-Kessel Surveillance System-PC-E1-cardmaker.png	Kessel Surveillance System (Errata)
 VB7-00-Kessel Surveillance System-PC-E1-cardmaker.png	Kessel Surveillance System (V) (Errata)
