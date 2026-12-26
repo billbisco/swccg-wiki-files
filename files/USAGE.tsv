@@ -8454,6 +8454,7 @@
 2026 EC Japp DS EOps.txt	2026 European Championship Kevin Jaap DS EOps
 2026 EC John Moorley LS Profit.txt	2026 European Championship John Moorley LS Profit
 2026 EC Jorgensen DS Walkers.txt	2026 European Championship Casper Jørgensen DS Walkers
+2026 EC Jorgensen LS Speeders.txt	2026 European Championship Casper Jørgensen LS Speeders
 2026 EC Jorgensen T8 DS Walkers.txt	2026 European Championship Top 8 Casper Jørgensen DS Walkers
 2026 EC Jorgensen T8 LS WHAP.txt	2026 European Championship Top 8 Casper Jørgensen LS WHAP
 2026 EC Kafer DS Verge.txt	2026 European Championship Bill Kafer DS Verge
@@ -10128,6 +10129,7 @@
 26Worlds Harrison-Trainor DS ROTS Dooku.txt	2026 Worlds Matthew Harrison-Trainor DS ROTS Dooku
 26Worlds Harrison-Trainor DS ROTS Dooku.txt	Talk:2026 Worlds Matthew Harrison-Trainor DS ROTS Dooku
 26Worlds Harrison-Trainor LS NI.txt	2026 Worlds Matthew Harrison-Trainor LS NI
+26Worlds Harrison-Trainor LS NI.txt	Talk:2026 Worlds Matthew Harrison-Trainor LS NI
 26Worlds Hatoum DS MKOS.txt	2026 Worlds AJ Hatoum DS MKOS
 26Worlds Hatoum DS MKOS.txt	Talk:2026 Worlds AJ Hatoum DS MKOS
 26Worlds Hatoum LS WYS.txt	2026 Worlds AJ Hatoum LS WYS
@@ -12001,6 +12003,8 @@ ANH-R-D-imperialjusticewb.gif	Imperial Justice (Revised)
 ANH-R-D-imperialjusticewb.gif	Revised A New Hope
 ANH-R-D-imperialsquadleaderwb.gif	Imperial Squad Leader (Revised)
 ANH-R-D-imperialsquadleaderwb.gif	Revised A New Hope
+ANH-R-D-informantwb-card.png	Informant (Revised)
+ANH-R-D-informantwb-card.png	Revised A New Hope
 ANH-R-D-informantwb.gif	Informant (Revised)
 ANH-R-D-informantwb.gif	Revised A New Hope
 ANH-R-D-itowb-card.png	IT-O (Eyetee-Oh) (Revised)
@@ -12199,6 +12203,8 @@ ANH-R-L-bluemilkwb-card.png	Blue Milk (Revised)
 ANH-R-L-bluemilkwb-card.png	Revised A New Hope
 ANH-R-L-bluemilkwb.gif	Blue Milk (Revised)
 ANH-R-L-bluemilkwb.gif	Revised A New Hope
+ANH-R-L-bowcasterwb-card.png	Bowcaster (Revised)
+ANH-R-L-bowcasterwb-card.png	Revised A New Hope
 ANH-R-L-bowcasterwb.gif	Bowcaster (Revised)
 ANH-R-L-bowcasterwb.gif	Revised A New Hope
 ANH-R-L-brainiacwb-card.png	Brainiac (Revised)
@@ -12825,6 +12831,7 @@ Achievement Bantha Rider silver.png	Achievements
 Achievement Bantha Rider silver.png	File:Achievement Bantha Rider black.png
 Achievement Bantha Rider silver.png	File:Achievement Bantha Rider gold.png
 Achievement Beggar's Canyon Run black.png	Achievements
+Achievement Beggar's Canyon Run gold.png	Achievements
 Achievement Beggar's Canyon Run silver.png	Achievements
 Achievement Beggar's Canyon Run silver.png	File:Achievement Beggar's Canyon Run black.png
 Achievement Beggar's Canyon Run silver.png	File:Achievement Beggar's Canyon Run gold.png
@@ -12839,6 +12846,7 @@ Achievement Begin The Evacuation silver.png	Achievements
 Achievement Begin The Evacuation silver.png	File:Achievement Begin The Evacuation black.png
 Achievement Begin The Evacuation silver.png	File:Achievement Begin The Evacuation gold.png
 Achievement Behind Enemy Lines black.png	Achievements
+Achievement Behind Enemy Lines gold.png	Achievements
 Achievement Behind Enemy Lines silver.png	Achievements
 Achievement Behind Enemy Lines silver.png	File:Achievement Behind Enemy Lines black.png
 Achievement Behind Enemy Lines silver.png	File:Achievement Behind Enemy Lines gold.png
@@ -12971,6 +12979,7 @@ Achievement Can You Spare A Credit gold.png	Achievements
 Achievement Can You Spare A Credit silver.png	Achievements
 Achievement Can You Spare A Credit silver.png	File:Achievement Can You Spare A Credit black.png
 Achievement Can You Spare A Credit silver.png	File:Achievement Can You Spare A Credit gold.png
+Achievement Cantina Band black.png	Achievements
 Achievement Cantina Band gold.png	Achievements
 Achievement Cantina Band silver.png	Achievements
 Achievement Cantina Band silver.png	File:Achievement Cantina Band black.png
@@ -14379,6 +14388,7 @@ Achievement Poison Stinger silver.png	Achievements
 Achievement Poison Stinger silver.png	File:Achievement Poison Stinger black.png
 Achievement Poison Stinger silver.png	File:Achievement Poison Stinger gold.png
 Achievement Power Converters black.png	Achievements
+Achievement Power Converters gold.png	Achievements
 Achievement Powerless black.png	Achievements
 Achievement Powerless gold.png	Achievements
 Achievement Precise Attack black.png	Achievements
@@ -14456,6 +14466,7 @@ Achievement Reinforcements silver.png	File:Achievement Reinforcements gold.png
 Achievement Repeating Fire black.png	Achievements
 Achievement Repeating Fire gold.png	Achievements
 Achievement Republic Credits Are No Good Out Here black.png	Achievements
+Achievement Republic Credits Are No Good Out Here gold.png	Achievements
 Achievement Republic Credits Are No Good Out Here silver.png	Achievements
 Achievement Republic Credits Are No Good Out Here silver.png	File:Achievement Republic Credits Are No Good Out Here black.png
 Achievement Republic Credits Are No Good Out Here silver.png	File:Achievement Republic Credits Are No Good Out Here gold.png
@@ -14927,6 +14938,9 @@ Achievement Their Council gold.png	Achievements
 Achievement Their Council silver.png	Achievements
 Achievement Their Council silver.png	File:Achievement Their Council black.png
 Achievement Their Council silver.png	File:Achievement Their Council gold.png
+Achievement There Is Another silver.png	Achievements
+Achievement There Is Another silver.png	File:Achievement There Is Another black.png
+Achievement There Is Another silver.png	File:Achievement There Is Another gold.png
 Achievement There Will Be A Substantial Reward gold.png	Achievements
 Achievement There Will Be A Substantial Reward silver.png	Achievements
 Achievement There Will Be A Substantial Reward silver.png	File:Achievement There Will Be A Substantial Reward black.png
@@ -16526,6 +16540,9 @@ CC-L-dodge-decipher-card.png	Jokes
 CC-L-dodge.gif	Cloud City Limited
 CC-L-dodge.gif	Dodge
 CC-L-falloftheempire-decipher-archive.gif	Jokes
+CC-L-falloftheempire-decipher-card.png	Cloud City Limited
+CC-L-falloftheempire-decipher-card.png	Fall Of The Empire
+CC-L-falloftheempire-decipher-card.png	Jokes
 CC-L-falloftheempire.gif	Cloud City Limited
 CC-L-falloftheempire.gif	Fall Of The Empire
 CC-L-fallofthelegend-decipher-archive.gif	Fall Of The Legend
@@ -18546,6 +18563,8 @@ DS2-D-deathstariidockingbay.gif	Death Star II
 DS2-D-deathstariidockingbay.gif	Death Star II: Docking Bay
 DS2-D-deathstariireactorcore-decipher-archive.gif	Death Star II (expansion)
 DS2-D-deathstariireactorcore-decipher-archive.gif	Death Star II: Reactor Core
+DS2-D-deathstariireactorcore-decipher-card.png	Death Star II (expansion)
+DS2-D-deathstariireactorcore-decipher-card.png	Death Star II: Reactor Core
 DS2-D-deathstariireactorcore.gif	Death Star II
 DS2-D-deathstariireactorcore.gif	Death Star II: Reactor Core
 DS2-D-deathstariithroneroom-decipher-archive.gif	Death Star II (expansion)
@@ -19441,6 +19460,8 @@ DS2-L-squadronassignments.gif	Death Star II Starter Decks
 DS2-L-squadronassignments.gif	Squadron Assignments
 DS2-L-stagingareas-decipher-archive.gif	Death Star II (expansion)
 DS2-L-stagingareas-decipher-archive.gif	Staging Areas
+DS2-L-stagingareas-decipher-card.png	Death Star II (expansion)
+DS2-L-stagingareas-decipher-card.png	Staging Areas
 DS2-L-stagingareas.gif	Death Star II
 DS2-L-stagingareas.gif	Staging Areas
 DS2-L-strikeforce-decipher-archive.gif	Death Star II (expansion)
@@ -20325,6 +20346,9 @@ Dagobah-D-ig88spulsecannon-decipher-archive.gif	Errata
 Dagobah-D-ig88spulsecannon-decipher-archive.gif	IG-88's Pulse Cannon (Original)
 Dagobah-D-ig88spulsecannon-decipher-archive.gif	PC-only
 Dagobah-D-ig88spulsecannon-decipher-archive.gif	Promoted
+Dagobah-D-ig88spulsecannon-decipher-card.png	Dagobah Limited
+Dagobah-D-ig88spulsecannon-decipher-card.png	Errata
+Dagobah-D-ig88spulsecannon-decipher-card.png	IG-88's Pulse Cannon
 Dagobah-D-ig88spulsecannon.gif	Dagobah Limited
 Dagobah-D-ig88spulsecannon.gif	Errata
 Dagobah-D-ig88spulsecannon.gif	File:Dagobah-D-ig88spulsecannon-decipher-archive.gif
@@ -20799,6 +20823,8 @@ Dagobah-L-descentintothedark.gif	PC-only
 Dagobah-L-descentintothedark.gif	Promoted
 Dagobah-L-domainofevil-decipher-archive.gif	Dagobah Limited
 Dagobah-L-domainofevil-decipher-archive.gif	Domain Of Evil
+Dagobah-L-domainofevil-decipher-card.png	Dagobah Limited
+Dagobah-L-domainofevil-decipher-card.png	Domain Of Evil
 Dagobah-L-domainofevil.gif	Dagobah Limited
 Dagobah-L-domainofevil.gif	Domain Of Evil
 Dagobah-L-doordonot-decipher-archive.gif	Do, Or Do Not
@@ -23462,6 +23488,8 @@ Endor-D-scoutblaster.gif	Endor
 Endor-D-scoutblaster.gif	Scout Blaster
 Endor-D-scoutrecon-decipher-archive.gif	Endor (expansion)
 Endor-D-scoutrecon-decipher-archive.gif	Scout Recon
+Endor-D-scoutrecon-decipher-card.png	Endor (expansion)
+Endor-D-scoutrecon-decipher-card.png	Scout Recon
 Endor-D-scoutrecon.gif	Endor
 Endor-D-scoutrecon.gif	Scout Recon
 Endor-D-searchanddestroy-decipher-archive.gif	Endor (expansion)
@@ -28015,6 +28043,8 @@ JPSD-L-landowithvibroax.gif	Jabba's Palace Sealed Deck
 JPSD-L-landowithvibroax.gif	Lando With Vibro-Ax
 JPSD-L-nolovefortheempire.gif	Agents In The Court / No Love For The Empire
 JPSD-L-nolovefortheempire.gif	Jabba's Palace Sealed Deck
+JPSD-L-ouneeta-decipher-card.png	Jabba's Palace Sealed Deck
+JPSD-L-ouneeta-decipher-card.png	Ounee Ta
 JPSD-L-ouneeta.gif	Jabba's Palace Sealed Deck
 JPSD-L-ouneeta.gif	Ounee Ta
 JPSD-L-palaceraider-decipher-card.png	Jabba's Palace Sealed Deck
@@ -31251,6 +31281,7 @@ OVS15-08-Brainiac-remaster.webp	Virtual Set 15: Galactic Frontier
 OVS15-09-Dantooine Base Operations Center-remaster.webp	Dantooine: Base - Operations Center (V) (Virtual Set 15: Galactic Frontier)
 OVS15-09-Dantooine Base Operations Center-remaster.webp	Virtual Set 15: Galactic Frontier
 OVS15-10-Fixer-remaster.webp	Fixer (V) (Virtual Set 15: Galactic Frontier)
+OVS15-10-Fixer-remaster.webp	Fixer (V) (Virtual Set 15: Galactic Frontier) (Original)
 OVS15-10-Fixer-remaster.webp	Virtual Set 15: Galactic Frontier
 OVS15-11-Harvest-remaster.webp	Harvest (V) (Virtual Set 15: Galactic Frontier)
 OVS15-11-Harvest-remaster.webp	Harvest (V) (Virtual Set 15: Galactic Frontier) (Original)
@@ -31304,6 +31335,7 @@ OVS15-25-Rebel Cell Situation Room-remaster.webp	Virtual Set 15: Galactic Fronti
 OVS15-26-Republic Corvette-remaster.webp	Republic Corvette (V) (Virtual Set 15: Galactic Frontier)
 OVS15-26-Republic Corvette-remaster.webp	Virtual Set 15: Galactic Frontier
 OVS15-27-Republic Trooper with Blaster Rifle-remaster.webp	Republic Trooper with Blaster Rifle (V) (Virtual Set 15: Galactic Frontier)
+OVS15-27-Republic Trooper with Blaster Rifle-remaster.webp	Republic Trooper with Blaster Rifle (V) (Virtual Set 15: Galactic Frontier) (Original)
 OVS15-27-Republic Trooper with Blaster Rifle-remaster.webp	Virtual Set 15: Galactic Frontier
 OVS15-28-Skull-remaster.webp	Skull (V) (Virtual Set 15: Galactic Frontier)
 OVS15-28-Skull-remaster.webp	Skull (V) (Virtual Set 15: Galactic Frontier) (Original)
@@ -32358,6 +32390,8 @@ OVS5-29-Bossk-original-slip-2003-05-30.png	Bossk (V) (Virtual Set 5)
 OVS5-29-Bossk-original-slip-2003-05-30.png	Virtual Set 5: A Dark Time
 OVS5-29-Bossk-original-slip-2003-06-11.png	Bossk (V) (Virtual Set 5)
 OVS5-29-Bossk-remaster.webp	Bossk (V) (Virtual Set 5: A Dark Time)
+OVS5-29-Bossk-remaster.webp	Bossk (V) (Virtual Set 5: A Dark Time) (Remastered 2006)
+OVS5-29-Bossk-remaster.webp	Bossk (persona)
 OVS5-29-Bossk-remaster.webp	Virtual Set 5: A Dark Time
 OVS5-30-Close Call-remaster.webp	Close Call (V) (Virtual Set 5: A Dark Time)
 OVS5-30-Close Call-remaster.webp	Close Call (V) (Virtual Set 5: A Dark Time) (Remastered 2006)
@@ -33376,6 +33410,7 @@ Open Combat Preparedness (V) Nickels LS.txt	2016 European Championship Day 2 Mar
 Open Combat Preparedness (V) Nickels LS.txt	2016 European Championship Day 2 Marc Nickels LS Combat Preparedness (V)
 Open Combat Preparedness (V) Olson LS.txt	2017 Worlds Day 3 Joe Olson LS Careful Planning (V)
 Open Combat Preparedness (V) Olson LS.txt	2017 Worlds Day 3 Joe Olson LS Combat Preparedness (V)
+Open Combat Preparedness (V) Rubin L 2.txt	2017 US Nationals Day 2 Lenny Rubin LS Careful Planning (V)
 Open Combat Preparedness (V) Rubin L 2.txt	2017 US Nationals Day 2 Lenny Rubin LS Combat Preparedness (V)
 Open Combat Preparedness (V) Rubin LS.txt	2017 US Nationals Lenny Rubin LS Careful Planning (V)
 Open Combat Preparedness (V) Rubin LS.txt	2017 US Nationals Lenny Rubin LS Combat Preparedness (V)
@@ -35049,6 +35084,7 @@ Open Senate Occupied Larsen DS 2016 EC.txt	2016 European Championship Day 2 Kent
 Open Senate Occupied Mischke DS 2018 MPC.txt	2018 MPC Bryan Mischke DS Senate Occupied
 Open Senate Occupied Murray DS 2018 Nats.txt	2018 US Nationals Jonathan Murray DS My Lord, Is That Legal?
 Open Senate Occupied Murray DS 2018 Nats.txt	2018 US Nationals Jonathan Murray DS Senate Occupied
+Open Senate Occupied Murray DS 2018.txt	2018 Worlds Day 2 Jonathan Murray DS My Lord, Is That Legal?
 Open Senate Occupied Murray DS 2018.txt	2018 Worlds Day 2 Jonathan Murray DS Senate Occupied
 Open Senate Occupied Nitschke DS 2017 EC.txt	2017 European Championship Day 2 Jerome Nitschke DS My Lord, Is That Legal?
 Open Senate Occupied Nitschke DS 2017 EC.txt	2017 European Championship Day 2 Jerome Nitschke DS Senate Occupied
@@ -42183,6 +42219,10 @@ Premiere-D-ds613-decipher-archive.gif	DS-61-3 (Original)
 Premiere-D-ds613-decipher-archive.gif	Errata
 Premiere-D-ds613-decipher-archive.gif	PC-only
 Premiere-D-ds613-decipher-archive.gif	Promoted
+Premiere-D-ds613-decipher-card.png	DS-61-3
+Premiere-D-ds613-decipher-card.png	DS-61-3 (persona)
+Premiere-D-ds613-decipher-card.png	Errata
+Premiere-D-ds613-decipher-card.png	Premiere Limited
 Premiere-D-ds613.gif	DS-61-3
 Premiere-D-ds613.gif	DS-61-3 (Errata)
 Premiere-D-ds613.gif	Errata
@@ -44200,6 +44240,9 @@ Premiere-L-rebelguard-decipher-archive.gif	PC-only
 Premiere-L-rebelguard-decipher-archive.gif	Promoted
 Premiere-L-rebelguard-decipher-archive.gif	Rebel Guard
 Premiere-L-rebelguard-decipher-archive.gif	Rebel Guard (Original)
+Premiere-L-rebelguard-decipher-card.png	Errata
+Premiere-L-rebelguard-decipher-card.png	Premiere Limited
+Premiere-L-rebelguard-decipher-card.png	Rebel Guard
 Premiere-L-rebelguard.gif	Errata
 Premiere-L-rebelguard.gif	File:Premiere-L-rebelguard-decipher-archive.gif
 Premiere-L-rebelguard.gif	PC-only
@@ -50735,6 +50778,8 @@ SE-L-rebelambush.gif	Rebel Ambush
 SE-L-rebelambush.gif	Special Edition
 SE-L-rebelfleet-decipher-archive.gif	Rebel Fleet
 SE-L-rebelfleet-decipher-archive.gif	Special Edition
+SE-L-rebelfleet-decipher-card.png	Rebel Fleet
+SE-L-rebelfleet-decipher-card.png	Special Edition
 SE-L-rebelfleet.gif	Rebel Fleet
 SE-L-rebelfleet.gif	Special Edition
 SE-L-red10-decipher-archive.gif	Red 10
@@ -52446,6 +52491,8 @@ Tat-L-dontdothatagain.gif	Don't Do That Again
 Tat-L-dontdothatagain.gif	Tatooine
 Tat-L-eitherwayyouwin-decipher-archive.jpg	Either Way, You Win
 Tat-L-eitherwayyouwin-decipher-archive.jpg	Tatooine (expansion)
+Tat-L-eitherwayyouwin-decipher-card.png	Either Way, You Win
+Tat-L-eitherwayyouwin-decipher-card.png	Tatooine (expansion)
 Tat-L-eitherwayyouwin.gif	Either Way, You Win
 Tat-L-eitherwayyouwin.gif	Tatooine
 Tat-L-endofareign-decipher-archive.jpg	End Of A Reign
@@ -59783,6 +59830,7 @@ VB3-42-Dead Ewok-PC-E1-cardmaker.png	Virtual Block 3
 VB3-42-Dead Ewok.png	Virtual Block 3
 VB3-43-Freeze.png	Virtual Block 3
 VB3-44-Imperial Tyranny-PC-E1-cardmaker.png	Imperial Tyranny (V) (Errata)
+VB3-44-Imperial Tyranny-PC-E1-cardmaker.png	Imperial Tyranny (V) (PC Errata 2012 card list)
 VB3-44-Imperial Tyranny.png	Virtual Block 3
 VB3-45-None Shall Pass.png	Virtual Block 3
 VB3-46-Outflank-PC-E1-cardmaker.png	Outflank (V) (Errata)
