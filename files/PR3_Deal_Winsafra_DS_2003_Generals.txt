@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Presence Of The Force played: GEMP has no card with its text; 1_227 (Presence Of The Force) stands in -->
+    <!-- Gravity Shadow played: GEMP has no card with its text; 102_8 (Gravity Shadow) stands in -->
     <card blueprintId="109_12" horizontal="false" title="This Deal Is Getting Worse All The Time"/>
+    <card blueprintId="9_96" horizontal="false" title="We're In Attack Position Now"/>
     <card blueprintId="110_7" horizontal="false" title="Dengar With Blaster Carbine"/>
     <card blueprintId="1_172" horizontal="false" title="Dr. Evazan"/>
     <card blueprintId="11_56" horizontal="false" title="Gamall Wironicc"/>
@@ -12,7 +15,7 @@
     <card blueprintId="109_6" horizontal="false" title="4-LOM With Concussion Rifle"/>
     <card blueprintId="109_11" horizontal="false" title="IG-88 With Riot Gun"/>
     <card blueprintId="12_114" horizontal="false" title="P-59"/>
-    <card blueprintId="2_107" horizontal="false" title="U-3PO (Yoo-Threepio)"/>
+    <card blueprintId="2_107o" horizontal="false" title="U-3PO (Yoo-Threepio)"/>
     <card blueprintId="10_41" horizontal="false" title="Guri"/>
     <card blueprintId="10_41" horizontal="false" title="Guri"/>
     <card blueprintId="1_178" horizontal="false" title="General Tagge"/>
@@ -22,16 +25,6 @@
     <card blueprintId="9_98" horizontal="false" title="Admiral Piett"/>
     <card blueprintId="9_97" horizontal="false" title="Admiral Chiraneau"/>
     <card blueprintId="10_40" horizontal="false" title="Grand Admiral Thrawn"/>
-    <card blueprintId="110_12" horizontal="false" title="Zuckuss In Mist Hunter"/>
-    <card blueprintId="109_8" horizontal="false" title="Boba Fett In Slave I"/>
-    <card blueprintId="7_301" horizontal="false" title="Bossk In Hound's Tooth"/>
-    <card blueprintId="4_167" horizontal="false" title="Executor"/>
-    <card blueprintId="7_273" horizontal="true" title="Cloud City: Upper Walkway"/>
-    <card blueprintId="5_166" horizontal="true" title="Cloud City: Carbonite Chamber"/>
-    <card blueprintId="5_167" horizontal="true" title="Cloud City: Chasm Walkway"/>
-    <card blueprintId="5_164" horizontal="false" title="Bespin"/>
-    <card blueprintId="5_165" horizontal="false" title="Bespin: Cloud City"/>
-    <card blueprintId="12_164" horizontal="true" title="Blockade Flagship: Bridge"/>
     <card blueprintId="11_72" horizontal="false" title="I'm Sorry"/>
     <card blueprintId="12_144" horizontal="false" title="You Cannot Hide Forever &amp; Mobilization Points"/>
     <card blueprintId="109_9" horizontal="false" title="Crush The Rebellion"/>
@@ -39,7 +32,7 @@
     <card blueprintId="12_132" horizontal="false" title="Drop!"/>
     <card blueprintId="7_223" horizontal="false" title="Cloud City Occupation"/>
     <card blueprintId="5_115" horizontal="false" title="Dark Deal"/>
-    <card blueprintId="5_112" horizontal="false" title="All Too Easy"/>
+    <card blueprintId="5_112o" horizontal="false" title="All Too Easy"/>
     <card blueprintId="1_214" horizontal="false" title="Disarmed"/>
     <card blueprintId="1_227" horizontal="false" title="Presence Of The Force"/>
     <card blueprintId="1_222" horizontal="false" title="Lateral Damage"/>
@@ -59,5 +52,14 @@
     <card blueprintId="12_163" horizontal="false" title="We Must Accelerate Our Plans"/>
     <card blueprintId="12_163" horizontal="false" title="We Must Accelerate Our Plans"/>
     <card blueprintId="12_163" horizontal="false" title="We Must Accelerate Our Plans"/>
-    <card blueprintId="9_96" horizontal="false" title="We're In Attack Position Now"/>
+    <card blueprintId="7_273" horizontal="true" title="Cloud City: Upper Walkway"/>
+    <card blueprintId="5_166" horizontal="true" title="Cloud City: Carbonite Chamber"/>
+    <card blueprintId="5_167o" horizontal="false" title="Cloud City: Chasm Walkway"/>
+    <card blueprintId="5_164" horizontal="false" title="Bespin"/>
+    <card blueprintId="5_165" horizontal="false" title="Bespin: Cloud City"/>
+    <card blueprintId="12_164" horizontal="true" title="Blockade Flagship: Bridge"/>
+    <card blueprintId="110_12o" horizontal="false" title="Zuckuss In Mist Hunter"/>
+    <card blueprintId="109_8" horizontal="false" title="Boba Fett In Slave I"/>
+    <card blueprintId="7_301" horizontal="false" title="Bossk In Hound's Tooth"/>
+    <card blueprintId="4_167" horizontal="false" title="Executor"/>
 </deck>

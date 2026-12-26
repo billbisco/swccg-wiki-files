@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Darth Vader (Decipher Errata 1998) played: GEMP has no card with its text; 1_168 (Darth Vader) stands in -->
     <card blueprintId="10_29" horizontal="false" title="Agents Of Black Sun"/>
+    <card blueprintId="10_32" horizontal="false" title="Black Sun Fleet"/>
+    <card blueprintId="9_92" horizontal="false" title="Battle Deployment"/>
     <card blueprintId="4_101" horizontal="false" title="IG-88"/>
     <card blueprintId="109_11" horizontal="false" title="IG-88 With Riot Gun"/>
     <card blueprintId="5_91" horizontal="false" title="Boba Fett"/>
@@ -14,11 +17,9 @@
     <card blueprintId="1_168" horizontal="false" title="Darth Vader"/>
     <card blueprintId="101_5" horizontal="false" title="Vader"/>
     <card blueprintId="7_175" horizontal="false" title="Darth Vader, Dark Lord Of The Sith"/>
-    <card blueprintId="9_178" horizontal="false" title="Darth Vader's Lightsaber"/>
-    <card blueprintId="1_324" horizontal="false" title="Vader's Lightsaber"/>
-    <card blueprintId="4_178" horizontal="false" title="IG-88's Pulse Cannon"/>
-    <card blueprintId="4_177" horizontal="false" title="IG-88's Neural Inhibitor"/>
-    <card blueprintId="5_179" horizontal="false" title="Boba Fett's Blaster Rifle"/>
+    <card blueprintId="1_221o" horizontal="false" title="Ket Maliss"/>
+    <card blueprintId="1_221o" horizontal="false" title="Ket Maliss"/>
+    <card blueprintId="1_221o" horizontal="false" title="Ket Maliss"/>
     <card blueprintId="4_169" horizontal="false" title="IG-2000"/>
     <card blueprintId="110_8" horizontal="false" title="IG-88 In IG-2000"/>
     <card blueprintId="5_177" horizontal="false" title="Slave I"/>
@@ -45,9 +46,9 @@
     <card blueprintId="7_308" horizontal="false" title="TIE Defender Mark I"/>
     <card blueprintId="7_308" horizontal="false" title="TIE Defender Mark I"/>
     <card blueprintId="7_308" horizontal="false" title="TIE Defender Mark I"/>
-    <card blueprintId="1_221" horizontal="false" title="Ket Maliss"/>
-    <card blueprintId="1_221" horizontal="false" title="Ket Maliss"/>
-    <card blueprintId="1_221" horizontal="false" title="Ket Maliss"/>
-    <card blueprintId="10_32" horizontal="false" title="Black Sun Fleet"/>
-    <card blueprintId="9_92" horizontal="false" title="Battle Deployment"/>
+    <card blueprintId="9_178" horizontal="false" title="Darth Vader's Lightsaber"/>
+    <card blueprintId="1_324" horizontal="false" title="Vader's Lightsaber"/>
+    <card blueprintId="4_178" horizontal="false" title="IG-88's Pulse Cannon"/>
+    <card blueprintId="4_177" horizontal="false" title="IG-88's Neural Inhibitor"/>
+    <card blueprintId="5_179" horizontal="false" title="Boba Fett's Blaster Rifle"/>
 </deck>

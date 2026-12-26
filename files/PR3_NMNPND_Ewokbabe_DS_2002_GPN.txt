@@ -1,14 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="13_69" horizontal="false" title="Fear Is My Ally"/>
     <card blueprintId="12_180" horizontal="false" title="No Money, No Parts, No Deal!"/>
-    <card blueprintId="13_60" horizontal="false" title="Colo Claw Fish"/>
-    <card blueprintId="12_144" horizontal="false" title="You Cannot Hide Forever &amp; Mobilization Points"/>
-    <card blueprintId="12_143" horizontal="false" title="Wipe Them Out, All Of Them"/>
-    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
-    <card blueprintId="11_93" horizontal="true" title="Tatooine: Mos Espa"/>
-    <card blueprintId="12_178" horizontal="true" title="Tatooine: Watto's Junkyard"/>
-    <card blueprintId="7_287" horizontal="false" title="Rendili"/>
     <card blueprintId="9_109" horizontal="false" title="Emperor Palpatine"/>
     <card blueprintId="9_109" horizontal="false" title="Emperor Palpatine"/>
     <card blueprintId="9_109" horizontal="false" title="Emperor Palpatine"/>
@@ -38,9 +30,17 @@
     <card blueprintId="12_120" horizontal="false" title="Televan Koreyy"/>
     <card blueprintId="109_11" horizontal="false" title="IG-88 With Riot Gun"/>
     <card blueprintId="10_41" horizontal="false" title="Guri"/>
-    <card blueprintId="4_167" horizontal="false" title="Executor"/>
-    <card blueprintId="13_56" horizontal="false" title="Blizzard 4"/>
-    <card blueprintId="110_12" horizontal="false" title="Zuckuss In Mist Hunter"/>
+    <card blueprintId="13_69" horizontal="false" title="Fear Is My Ally"/>
+    <card blueprintId="13_60o" horizontal="false" title="Colo Claw Fish"/>
+    <card blueprintId="12_144" horizontal="false" title="You Cannot Hide Forever &amp; Mobilization Points"/>
+    <card blueprintId="12_143" horizontal="false" title="Wipe Them Out, All Of Them"/>
+    <card blueprintId="4_116" horizontal="false" title="Bad Feeling Have I"/>
+    <card blueprintId="4_116" horizontal="false" title="Bad Feeling Have I"/>
+    <card blueprintId="112_16" horizontal="false" title="No Escape"/>
+    <card blueprintId="112_16" horizontal="false" title="No Escape"/>
+    <card blueprintId="11_70" horizontal="false" title="His Name Is Anakin"/>
+    <card blueprintId="12_139" horizontal="false" title="The Phantom Menace"/>
+    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
     <card blueprintId="1_249" horizontal="false" title="Imperial Barrier"/>
     <card blueprintId="1_249" horizontal="false" title="Imperial Barrier"/>
     <card blueprintId="1_249" horizontal="false" title="Imperial Barrier"/>
@@ -54,10 +54,10 @@
     <card blueprintId="9_136" horizontal="false" title="Force Lightning"/>
     <card blueprintId="1_248" horizontal="false" title="I Have You Now"/>
     <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
-    <card blueprintId="4_116" horizontal="false" title="Bad Feeling Have I"/>
-    <card blueprintId="4_116" horizontal="false" title="Bad Feeling Have I"/>
-    <card blueprintId="112_16" horizontal="false" title="No Escape"/>
-    <card blueprintId="112_16" horizontal="false" title="No Escape"/>
-    <card blueprintId="11_70" horizontal="false" title="His Name Is Anakin"/>
-    <card blueprintId="12_139" horizontal="false" title="The Phantom Menace"/>
+    <card blueprintId="11_93" horizontal="true" title="Tatooine: Mos Espa"/>
+    <card blueprintId="12_178" horizontal="true" title="Tatooine: Watto's Junkyard"/>
+    <card blueprintId="7_287" horizontal="false" title="Rendili"/>
+    <card blueprintId="4_167" horizontal="false" title="Executor"/>
+    <card blueprintId="110_12o" horizontal="false" title="Zuckuss In Mist Hunter"/>
+    <card blueprintId="13_56" horizontal="false" title="Blizzard 4"/>
 </deck>

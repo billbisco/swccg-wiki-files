@@ -1,5 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Darth Vader (Decipher Errata 1998) played: GEMP has no card with its text; 1_168 (Darth Vader) stands in -->
+    <!-- Blizzard 1 (Decipher Errata 1998) played: GEMP has no card with its text; 3_154 (Blizzard 1) stands in -->
+    <!-- Antipersonnel Laser Cannon (Decipher Errata 1998) played: GEMP has no card with its text; 6_174 (Antipersonnel Laser Cannon) stands in -->
     <card blueprintId="108_6" horizontal="false" title="Darth Vader With Lightsaber"/>
     <card blueprintId="1_168" horizontal="false" title="Darth Vader"/>
     <card blueprintId="9_98" horizontal="false" title="Admiral Piett"/>
@@ -14,9 +17,25 @@
     <card blueprintId="1_171" horizontal="false" title="Djas Puhr"/>
     <card blueprintId="110_7" horizontal="false" title="Dengar With Blaster Carbine"/>
     <card blueprintId="1_195" horizontal="false" title="Tonnika Sisters"/>
-    <card blueprintId="3_86" horizontal="false" title="FX-10 (Effex-ten)"/>
+    <card blueprintId="3_86o" horizontal="false" title="FX-10 (Effex-ten)"/>
+    <card blueprintId="3_94" horizontal="false" title="Deflector Shield Generators"/>
+    <card blueprintId="3_94" horizontal="false" title="Deflector Shield Generators"/>
+    <card blueprintId="6_146" horizontal="false" title="Quick Reflexes"/>
+    <card blueprintId="14_99" horizontal="false" title="Open Fire!"/>
+    <card blueprintId="5_136" horizontal="false" title="Double Back"/>
+    <card blueprintId="6_154" horizontal="false" title="Hidden Weapons"/>
+    <card blueprintId="1_272" horizontal="false" title="The Empire's Back"/>
+    <card blueprintId="7_251" horizontal="false" title="Heavy Fire Zone"/>
+    <card blueprintId="5_160" horizontal="false" title="Weapon Levitation"/>
+    <card blueprintId="6_162" horizontal="true" title="Jabba's Palace: Audience Chamber"/>
+    <card blueprintId="14_112" horizontal="true" title="Naboo: Theed Palace Hallway"/>
+    <card blueprintId="1_295" horizontal="true" title="Tatooine: Mos Eisley"/>
+    <card blueprintId="7_273" horizontal="true" title="Cloud City: Upper Walkway"/>
+    <card blueprintId="14_111" horizontal="true" title="Blockade Flagship: Docking Bay"/>
+    <card blueprintId="8_157" horizontal="false" title="Endor"/>
+    <card blueprintId="1_288" horizontal="false" title="Kessel"/>
     <card blueprintId="110_8" horizontal="false" title="IG-88 In IG-2000"/>
-    <card blueprintId="110_12" horizontal="false" title="Zuckuss In Mist Hunter"/>
+    <card blueprintId="110_12o" horizontal="false" title="Zuckuss In Mist Hunter"/>
     <card blueprintId="9_161" horizontal="false" title="Onyx 2"/>
     <card blueprintId="9_175" horizontal="false" title="TIE Interceptor"/>
     <card blueprintId="9_171" horizontal="false" title="Scythe Squadron TIE"/>
@@ -44,20 +63,4 @@
     <card blueprintId="3_159" horizontal="false" title="E-web Blaster"/>
     <card blueprintId="9_181" horizontal="false" title="SFS L-s7.2 TIE Cannon"/>
     <card blueprintId="7_324" horizontal="false" title="SFS L-s9.3 Laser Cannons"/>
-    <card blueprintId="3_94" horizontal="false" title="Deflector Shield Generators"/>
-    <card blueprintId="3_94" horizontal="false" title="Deflector Shield Generators"/>
-    <card blueprintId="6_146" horizontal="false" title="Quick Reflexes"/>
-    <card blueprintId="14_99" horizontal="false" title="Open Fire!"/>
-    <card blueprintId="5_136" horizontal="false" title="Double Back"/>
-    <card blueprintId="6_154" horizontal="false" title="Hidden Weapons"/>
-    <card blueprintId="1_272" horizontal="false" title="The Empire's Back"/>
-    <card blueprintId="7_251" horizontal="false" title="Heavy Fire Zone"/>
-    <card blueprintId="5_160" horizontal="false" title="Weapon Levitation"/>
-    <card blueprintId="6_162" horizontal="true" title="Jabba's Palace: Audience Chamber"/>
-    <card blueprintId="14_112" horizontal="true" title="Naboo: Theed Palace Hallway"/>
-    <card blueprintId="1_295" horizontal="true" title="Tatooine: Mos Eisley"/>
-    <card blueprintId="7_273" horizontal="true" title="Cloud City: Upper Walkway"/>
-    <card blueprintId="14_111" horizontal="true" title="Blockade Flagship: Docking Bay"/>
-    <card blueprintId="8_157" horizontal="false" title="Endor"/>
-    <card blueprintId="1_288" horizontal="false" title="Kessel"/>
 </deck>

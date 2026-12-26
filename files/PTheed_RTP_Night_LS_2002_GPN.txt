@@ -1,24 +1,15 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Millennium Falcon played: GEMP has no card with its text; 1_143 (Millennium Falcon) stands in -->
     <card blueprintId="7_139" horizontal="false" title="Rescue The Princess"/>
-    <card blueprintId="7_118" horizontal="true" title="Death Star: Detention Block Corridor"/>
-    <card blueprintId="1_124" horizontal="true" title="Death Star: Docking Bay 327"/>
-    <card blueprintId="1_136" horizontal="true" title="Yavin 4: Docking Bay"/>
-    <card blueprintId="1_139" horizontal="true" title="Yavin 4: Massassi War Room"/>
     <card blueprintId="111_5" horizontal="false" title="Prisoner 2187"/>
-    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
-    <card blueprintId="111_3" horizontal="false" title="Echo Base Garrison"/>
-    <card blueprintId="13_5" horizontal="false" title="An Unusual Amount Of Fear"/>
-    <card blueprintId="1_125" horizontal="true" title="Death Star: Trash Compactor"/>
-    <card blueprintId="1_138" horizontal="true" title="Yavin 4: Massassi Throne Room"/>
-    <card blueprintId="1_135" horizontal="false" title="Yavin 4"/>
+    <card blueprintId="111_5" horizontal="false" title="Prisoner 2187"/>
     <card blueprintId="13_9" horizontal="false" title="Chewie, Enraged"/>
     <card blueprintId="13_9" horizontal="false" title="Chewie, Enraged"/>
     <card blueprintId="13_27" horizontal="false" title="Lando Calrissian, Scoundrel"/>
     <card blueprintId="13_27" horizontal="false" title="Lando Calrissian, Scoundrel"/>
     <card blueprintId="108_1" horizontal="false" title="Han With Heavy Blaster Pistol"/>
     <card blueprintId="108_1" horizontal="false" title="Han With Heavy Blaster Pistol"/>
-    <card blueprintId="111_5" horizontal="false" title="Prisoner 2187"/>
     <card blueprintId="11_10" horizontal="false" title="Qui-Gon Jinn"/>
     <card blueprintId="11_10" horizontal="false" title="Qui-Gon Jinn"/>
     <card blueprintId="1_21" horizontal="false" title="Obi-Wan Kenobi"/>
@@ -28,13 +19,17 @@
     <card blueprintId="10_5" horizontal="false" title="Corran Horn"/>
     <card blueprintId="10_24" horizontal="false" title="Talon Karrde"/>
     <card blueprintId="10_6" horizontal="false" title="Dash Rendar"/>
-    <card blueprintId="6_1" horizontal="false" title="8D8"/>
-    <card blueprintId="1_143" horizontal="false" title="Millennium Falcon"/>
-    <card blueprintId="10_17" horizontal="false" title="Outrider"/>
-    <card blueprintId="9_90" horizontal="false" title="Luke's Lightsaber"/>
-    <card blueprintId="11_49" horizontal="false" title="Qui-Gon Jinn's Lightsaber"/>
-    <card blueprintId="1_157" horizontal="false" title="Obi-Wan's Lightsaber"/>
+    <card blueprintId="6_1o" horizontal="false" title="8D8"/>
     <card blueprintId="10_11" horizontal="false" title="Mercenary Armor"/>
+    <card blueprintId="111_3" horizontal="false" title="Echo Base Garrison"/>
+    <card blueprintId="13_5" horizontal="false" title="An Unusual Amount Of Fear"/>
+    <card blueprintId="3_32o" horizontal="false" title="Bacta Tank"/>
+    <card blueprintId="3_32o" horizontal="false" title="Bacta Tank"/>
+    <card blueprintId="7_62" horizontal="false" title="Goo Nee Tay"/>
+    <card blueprintId="12_44" horizontal="false" title="Insurrection &amp; Aim High"/>
+    <card blueprintId="1_46" horizontal="false" title="Death Star Plans"/>
+    <card blueprintId="1_46" horizontal="false" title="Death Star Plans"/>
+    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
     <card blueprintId="1_76" horizontal="false" title="Don't Get Cocky"/>
     <card blueprintId="1_82" horizontal="false" title="Gift Of The Mentor"/>
     <card blueprintId="1_82" horizontal="false" title="Gift Of The Mentor"/>
@@ -54,10 +49,16 @@
     <card blueprintId="10_22" horizontal="false" title="Shocking Information &amp; Grimtaash"/>
     <card blueprintId="10_23" horizontal="false" title="Sorry About The Mess &amp; Blaster Proficiency"/>
     <card blueprintId="10_23" horizontal="false" title="Sorry About The Mess &amp; Blaster Proficiency"/>
-    <card blueprintId="3_32" horizontal="false" title="Bacta Tank"/>
-    <card blueprintId="3_32" horizontal="false" title="Bacta Tank"/>
-    <card blueprintId="7_62" horizontal="false" title="Goo Nee Tay"/>
-    <card blueprintId="12_44" horizontal="false" title="Insurrection &amp; Aim High"/>
-    <card blueprintId="1_46" horizontal="false" title="Death Star Plans"/>
-    <card blueprintId="1_46" horizontal="false" title="Death Star Plans"/>
+    <card blueprintId="7_118" horizontal="true" title="Death Star: Detention Block Corridor"/>
+    <card blueprintId="1_124" horizontal="true" title="Death Star: Docking Bay 327"/>
+    <card blueprintId="1_136" horizontal="true" title="Yavin 4: Docking Bay"/>
+    <card blueprintId="1_139" horizontal="true" title="Yavin 4: Massassi War Room"/>
+    <card blueprintId="1_125" horizontal="true" title="Death Star: Trash Compactor"/>
+    <card blueprintId="1_138" horizontal="true" title="Yavin 4: Massassi Throne Room"/>
+    <card blueprintId="1_135" horizontal="false" title="Yavin 4"/>
+    <card blueprintId="1_143" horizontal="false" title="Millennium Falcon"/>
+    <card blueprintId="10_17" horizontal="false" title="Outrider"/>
+    <card blueprintId="9_90" horizontal="false" title="Luke's Lightsaber"/>
+    <card blueprintId="11_49" horizontal="false" title="Qui-Gon Jinn's Lightsaber"/>
+    <card blueprintId="1_157" horizontal="false" title="Obi-Wan's Lightsaber"/>
 </deck>

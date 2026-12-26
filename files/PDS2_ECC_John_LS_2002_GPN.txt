@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="2_42" horizontal="false" title="Attack Run"/>
+    <!-- Chewbacca (Decipher Errata 1998) played: GEMP has no card with its text; 2_3 (Chewbacca) stands in -->
+    <!-- Death Star: Trench played: GEMP has no card with its text; 2_62 (Death Star: Trench) stands in -->
+    <!-- Red 1 played: GEMP has no card with its text; 1_144 (Red 1) stands in -->
     <card blueprintId="9_6" horizontal="false" title="Admiral Ackbar"/>
     <card blueprintId="8_2" horizontal="false" title="Chewbacca Of Kashyyyk"/>
     <card blueprintId="2_3" horizontal="false" title="Chewbacca"/>
@@ -15,19 +17,23 @@
     <card blueprintId="1_4" horizontal="false" title="BoShek"/>
     <card blueprintId="2_21" horizontal="false" title="Tiree"/>
     <card blueprintId="1_29" horizontal="false" title="Red Leader"/>
-    <card blueprintId="7_12" horizontal="false" title="Commander Wedge Antilles"/>
-    <card blueprintId="9_75" horizontal="false" title="Independence"/>
-    <card blueprintId="1_144" horizontal="false" title="Red 1"/>
-    <card blueprintId="2_71" horizontal="false" title="Red 5"/>
-    <card blueprintId="2_69" horizontal="false" title="Gold 2"/>
+    <card blueprintId="7_12o" horizontal="false" title="Commander Wedge Antilles"/>
+    <card blueprintId="3_30" horizontal="false" title="Hoth Survival Gear"/>
+    <card blueprintId="3_30" horizontal="false" title="Hoth Survival Gear"/>
+    <card blueprintId="1_39" horizontal="false" title="Targeting Computer"/>
+    <card blueprintId="1_39" horizontal="false" title="Targeting Computer"/>
     <card blueprintId="3_34" horizontal="false" title="Echo Base Operations"/>
     <card blueprintId="3_37" horizontal="false" title="Ice Storm"/>
     <card blueprintId="3_36" horizontal="false" title="Frostbite"/>
-    <card blueprintId="3_32" horizontal="false" title="Bacta Tank"/>
+    <card blueprintId="3_32o" horizontal="false" title="Bacta Tank"/>
     <card blueprintId="9_40" horizontal="false" title="Staging Areas"/>
     <card blueprintId="1_47" horizontal="false" title="Demotion"/>
     <card blueprintId="4_22" horizontal="false" title="Encampment"/>
+    <card blueprintId="2_42d" horizontal="false" title="Attack Run"/>
     <card blueprintId="1_77" horizontal="false" title="Don't Underestimate Our Chances"/>
+    <card blueprintId="4_77" horizontal="false" title="Great Warrior"/>
+    <card blueprintId="4_75" horizontal="false" title="A Jedi's Strength"/>
+    <card blueprintId="4_76" horizontal="false" title="Domain Of Evil"/>
     <card blueprintId="3_55" horizontal="false" title="Hoth"/>
     <card blueprintId="3_57" horizontal="true" title="Hoth: Echo Command Center (War Room)"/>
     <card blueprintId="3_59" horizontal="true" title="Hoth: Echo Docking Bay"/>
@@ -40,13 +46,10 @@
     <card blueprintId="4_87" horizontal="true" title="Dagobah: Swamp"/>
     <card blueprintId="4_81" horizontal="false" title="Asteroid Field"/>
     <card blueprintId="2_62" horizontal="true" title="Death Star: Trench"/>
-    <card blueprintId="4_77" horizontal="false" title="Great Warrior"/>
-    <card blueprintId="4_75" horizontal="false" title="A Jedi's Strength"/>
-    <card blueprintId="4_76" horizontal="false" title="Domain Of Evil"/>
-    <card blueprintId="3_30" horizontal="false" title="Hoth Survival Gear"/>
-    <card blueprintId="3_30" horizontal="false" title="Hoth Survival Gear"/>
-    <card blueprintId="1_39" horizontal="false" title="Targeting Computer"/>
-    <card blueprintId="1_39" horizontal="false" title="Targeting Computer"/>
+    <card blueprintId="9_75" horizontal="false" title="Independence"/>
+    <card blueprintId="1_144" horizontal="false" title="Red 1"/>
+    <card blueprintId="2_71o" horizontal="false" title="Red 5"/>
+    <card blueprintId="2_69" horizontal="false" title="Gold 2"/>
     <card blueprintId="1_152" horizontal="false" title="Blaster"/>
     <card blueprintId="1_152" horizontal="false" title="Blaster"/>
     <card blueprintId="1_152" horizontal="false" title="Blaster"/>

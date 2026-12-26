@@ -1,8 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
-    <card blueprintId="9_126" horizontal="false" title="Inconsequential Losses"/>
-    <card blueprintId="14_97" horizontal="false" title="Fighters Straight Ahead"/>
+    <!-- Thunderflare played: GEMP has no card with its text; 9_174 (Thunderflare) stands in -->
     <card blueprintId="2_85" horizontal="false" title="Danz Borin"/>
     <card blueprintId="9_107" horizontal="false" title="DS-181-3"/>
     <card blueprintId="10_45" horizontal="false" title="Prince Xizor"/>
@@ -12,17 +10,24 @@
     <card blueprintId="110_10" horizontal="false" title="Mara Jade, The Emperor's Hand"/>
     <card blueprintId="10_40" horizontal="false" title="Grand Admiral Thrawn"/>
     <card blueprintId="14_78" horizontal="false" title="Darth Sidious"/>
+    <card blueprintId="14_92" horizontal="false" title="Tank Commander"/>
+    <card blueprintId="14_92" horizontal="false" title="Tank Commander"/>
+    <card blueprintId="14_92" horizontal="false" title="Tank Commander"/>
+    <card blueprintId="14_84" horizontal="false" title="OWO-1 With Backup"/>
+    <card blueprintId="9_126" horizontal="false" title="Inconsequential Losses"/>
+    <card blueprintId="14_97" horizontal="false" title="Fighters Straight Ahead"/>
     <card blueprintId="14_96" horizontal="false" title="Droid Racks"/>
-    <card blueprintId="1_273" horizontal="false" title="Trinto Duaba"/>
     <card blueprintId="1_228" horizontal="false" title="Reactor Terminal"/>
     <card blueprintId="7_228" horizontal="false" title="Firepower"/>
     <card blueprintId="4_132" horizontal="false" title="Sudden Impact"/>
     <card blueprintId="1_222" horizontal="false" title="Lateral Damage"/>
+    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
+    <card blueprintId="1_273" horizontal="false" title="Trinto Duaba"/>
     <card blueprintId="7_266" horizontal="false" title="They've Shut Down The Main Reactor"/>
     <card blueprintId="7_288" horizontal="true" title="Spaceport City"/>
     <card blueprintId="7_284" horizontal="true" title="Forest"/>
     <card blueprintId="7_291" horizontal="true" title="Spaceport Street"/>
-    <card blueprintId="6_169" horizontal="true" title="Tatooine: Desert"/>
+    <card blueprintId="7_281" horizontal="true" title="Desert"/>
     <card blueprintId="1_289" horizontal="false" title="Tatooine"/>
     <card blueprintId="7_286" horizontal="false" title="Kuat"/>
     <card blueprintId="7_295" horizontal="false" title="Wakeelmui"/>
@@ -47,10 +52,6 @@
     <card blueprintId="14_121" horizontal="false" title="Armored Attack Tank"/>
     <card blueprintId="14_121" horizontal="false" title="Armored Attack Tank"/>
     <card blueprintId="14_120" horizontal="false" title="AAT Assault Leader"/>
-    <card blueprintId="14_92" horizontal="false" title="Tank Commander"/>
-    <card blueprintId="14_92" horizontal="false" title="Tank Commander"/>
-    <card blueprintId="14_92" horizontal="false" title="Tank Commander"/>
-    <card blueprintId="14_84" horizontal="false" title="OWO-1 With Backup"/>
     <card blueprintId="9_180" horizontal="false" title="Heavy Turbolaser Battery"/>
     <card blueprintId="9_180" horizontal="false" title="Heavy Turbolaser Battery"/>
     <card blueprintId="9_180" horizontal="false" title="Heavy Turbolaser Battery"/>
