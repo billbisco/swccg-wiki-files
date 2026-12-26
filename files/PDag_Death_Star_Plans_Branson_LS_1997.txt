@@ -6,12 +6,6 @@
     <card blueprintId="2_14" horizontal="false" title="R2-D2 (Artoo-Detoo)"/>
     <card blueprintId="3_15" horizontal="false" title="R5-M2 (Arfive-Emmtoo)"/>
     <card blueprintId="1_21o" horizontal="false" title="Obi-Wan Kenobi"/>
-    <card blueprintId="1_124" horizontal="true" title="Death Star: Docking Bay 327"/>
-    <card blueprintId="1_124" horizontal="true" title="Death Star: Docking Bay 327"/>
-    <card blueprintId="1_124" horizontal="true" title="Death Star: Docking Bay 327"/>
-    <card blueprintId="101_1o" horizontal="false" title="Death Star: Level 6 Core Shaft Corridor"/>
-    <card blueprintId="101_1o" horizontal="false" title="Death Star: Level 6 Core Shaft Corridor"/>
-    <card blueprintId="101_1o" horizontal="false" title="Death Star: Level 6 Core Shaft Corridor"/>
     <card blueprintId="1_66" horizontal="false" title="Traffic Control"/>
     <card blueprintId="1_54o" horizontal="false" title="Lightsaber Proficiency"/>
     <card blueprintId="1_54o" horizontal="false" title="Lightsaber Proficiency"/>
@@ -54,9 +48,15 @@
     <card blueprintId="1_113" horizontal="false" title="Surprise Assault"/>
     <card blueprintId="1_113" horizontal="false" title="Surprise Assault"/>
     <card blueprintId="4_89" horizontal="true" title="Dagobah: Yoda's Hut"/>
-    <card blueprintId="5_83" horizontal="true" title="Cloud City: Platform 327 (Docking Bay)"/>
-    <card blueprintId="5_83" horizontal="true" title="Cloud City: Platform 327 (Docking Bay)"/>
-    <card blueprintId="5_83" horizontal="true" title="Cloud City: Platform 327 (Docking Bay)"/>
+    <card blueprintId="1_136" horizontal="true" title="Yavin 4: Docking Bay"/>
+    <card blueprintId="1_136" horizontal="true" title="Yavin 4: Docking Bay"/>
+    <card blueprintId="1_136" horizontal="true" title="Yavin 4: Docking Bay"/>
+    <card blueprintId="1_124" horizontal="true" title="Death Star: Docking Bay 327"/>
+    <card blueprintId="1_124" horizontal="true" title="Death Star: Docking Bay 327"/>
+    <card blueprintId="1_124" horizontal="true" title="Death Star: Docking Bay 327"/>
+    <card blueprintId="101_1o" horizontal="false" title="Death Star: Level 6 Core Shaft Corridor"/>
+    <card blueprintId="101_1o" horizontal="false" title="Death Star: Level 6 Core Shaft Corridor"/>
+    <card blueprintId="101_1o" horizontal="false" title="Death Star: Level 6 Core Shaft Corridor"/>
     <card blueprintId="1_148" horizontal="false" title="Lift Tube"/>
     <card blueprintId="1_148" horizontal="false" title="Lift Tube"/>
     <card blueprintId="1_148" horizontal="false" title="Lift Tube"/>

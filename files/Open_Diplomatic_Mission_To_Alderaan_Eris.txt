@@ -1,10 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <!-- What Chance Do We Have? played: GEMP has no card with its text; 206_6 (What Chance Do We Have?) stands in -->
-    <card blueprintId="203_19o" horizontal="false" title="Diplomatic Mission To Alderaan"/>
+    <card blueprintId="203_19o1" horizontal="false" title="Diplomatic Mission To Alderaan"/>
     <card blueprintId="9_2" horizontal="false" title="Combined Fleet Action"/>
     <card blueprintId="9_2" horizontal="false" title="Combined Fleet Action"/>
-    <card blueprintId="207_5o" horizontal="false" title="General Leia Organa"/>
+    <card blueprintId="9_13" horizontal="false" title="General Calrissian"/>
     <card blueprintId="205_1" horizontal="false" title="Commander Wedge Antilles"/>
     <card blueprintId="206_4" horizontal="false" title="Jyn Erso"/>
     <card blueprintId="13_29" horizontal="false" title="Leia, Rebel Princess"/>
