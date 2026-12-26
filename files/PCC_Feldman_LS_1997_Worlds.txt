@@ -1,63 +1,65 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="1_21" horizontal="false" title="Obi-Wan Kenobi"/>
-    <card blueprintId="1_21" horizontal="false" title="Obi-Wan Kenobi"/>
-    <card blueprintId="1_19" horizontal="false" title="Luke Skywalker"/>
-    <card blueprintId="1_19" horizontal="false" title="Luke Skywalker"/>
-    <card blueprintId="1_15" horizontal="false" title="Kal'Falnl C'ndros"/>
-    <card blueprintId="2_3" horizontal="false" title="Chewbacca"/>
-    <card blueprintId="1_4" horizontal="false" title="BoShek"/>
-    <card blueprintId="5_5" horizontal="false" title="Lando Calrissian"/>
-    <card blueprintId="5_1" horizontal="false" title="Captain Han Solo"/>
-    <card blueprintId="5_7" horizontal="false" title="Princess Leia"/>
-    <card blueprintId="3_23" horizontal="false" title="Toryn Farr"/>
-    <card blueprintId="2_23" horizontal="false" title="Wedge Antilles"/>
-    <card blueprintId="103_2" horizontal="false" title="Red Leader In Red 1"/>
+    <!-- Grimtaash played: GEMP has no card with its text; 2_49 (Grimtaash) stands in -->
+    <!-- Millennium Falcon played: GEMP has no card with its text; 1_143 (Millennium Falcon) stands in -->
+    <card blueprintId="1_4o" horizontal="false" title="BoShek"/>
+    <card blueprintId="5_1o" horizontal="false" title="Captain Han Solo"/>
+    <card blueprintId="2_3o" horizontal="false" title="Chewbacca"/>
+    <card blueprintId="1_15o" horizontal="false" title="Kal'Falnl C'ndros"/>
+    <card blueprintId="5_5o" horizontal="false" title="Lando Calrissian"/>
+    <card blueprintId="1_19o" horizontal="false" title="Luke Skywalker"/>
+    <card blueprintId="1_19o" horizontal="false" title="Luke Skywalker"/>
+    <card blueprintId="1_21o" horizontal="false" title="Obi-Wan Kenobi"/>
+    <card blueprintId="1_21o" horizontal="false" title="Obi-Wan Kenobi"/>
+    <card blueprintId="5_7o" horizontal="false" title="Princess Leia"/>
+    <card blueprintId="3_23o" horizontal="false" title="Toryn Farr"/>
+    <card blueprintId="2_23o" horizontal="false" title="Wedge Antilles"/>
+    <card blueprintId="1_40" horizontal="false" title="Tatooine Utility Belt"/>
+    <card blueprintId="1_44" horizontal="false" title="Beggar"/>
+    <card blueprintId="1_44" horizontal="false" title="Beggar"/>
+    <card blueprintId="1_44" horizontal="false" title="Beggar"/>
+    <card blueprintId="1_44" horizontal="false" title="Beggar"/>
+    <card blueprintId="1_54o" horizontal="false" title="Lightsaber Proficiency"/>
+    <card blueprintId="1_62" horizontal="false" title="Revolution"/>
+    <card blueprintId="1_62" horizontal="false" title="Revolution"/>
+    <card blueprintId="1_62" horizontal="false" title="Revolution"/>
+    <card blueprintId="1_62" horizontal="false" title="Revolution"/>
+    <card blueprintId="1_62" horizontal="false" title="Revolution"/>
+    <card blueprintId="1_62" horizontal="false" title="Revolution"/>
+    <card blueprintId="1_62" horizontal="false" title="Revolution"/>
+    <card blueprintId="1_66" horizontal="false" title="Traffic Control"/>
+    <card blueprintId="5_29" horizontal="false" title="Uncontrollable Fury"/>
+    <card blueprintId="4_41" horizontal="false" title="Wars Not Make One Great"/>
+    <card blueprintId="4_48" horizontal="false" title="Control"/>
+    <card blueprintId="4_48" horizontal="false" title="Control"/>
+    <card blueprintId="4_48" horizontal="false" title="Control"/>
+    <card blueprintId="4_48" horizontal="false" title="Control"/>
+    <card blueprintId="1_82" horizontal="false" title="Gift Of The Mentor"/>
+    <card blueprintId="1_82" horizontal="false" title="Gift Of The Mentor"/>
+    <card blueprintId="2_49" horizontal="false" title="Grimtaash"/>
+    <card blueprintId="2_49" horizontal="false" title="Grimtaash"/>
+    <card blueprintId="2_49" horizontal="false" title="Grimtaash"/>
+    <card blueprintId="1_97o" horizontal="false" title="Nabrun Leids"/>
+    <card blueprintId="1_97o" horizontal="false" title="Nabrun Leids"/>
+    <card blueprintId="1_109" horizontal="false" title="Sense"/>
+    <card blueprintId="1_109" horizontal="false" title="Sense"/>
+    <card blueprintId="1_109" horizontal="false" title="Sense"/>
+    <card blueprintId="1_109" horizontal="false" title="Sense"/>
+    <card blueprintId="5_68" horizontal="false" title="Shocking Information"/>
+    <card blueprintId="5_68" horizontal="false" title="Shocking Information"/>
+    <card blueprintId="5_68" horizontal="false" title="Shocking Information"/>
+    <card blueprintId="2_57o" horizontal="false" title="Sorry About The Mess"/>
+    <card blueprintId="2_57o" horizontal="false" title="Sorry About The Mess"/>
+    <card blueprintId="4_89" horizontal="true" title="Dagobah: Yoda's Hut"/>
+    <card blueprintId="3_57" horizontal="true" title="Hoth: Echo Command Center (War Room)"/>
+    <card blueprintId="1_134" horizontal="true" title="Tatooine: Obi-Wan's Hut"/>
+    <card blueprintId="2_68" horizontal="true" title="Yavin 4: Massassi Ruins"/>
+    <card blueprintId="1_139" horizontal="true" title="Yavin 4: Massassi War Room"/>
     <card blueprintId="103_1" horizontal="false" title="Gold Leader In Gold 1"/>
     <card blueprintId="1_143" horizontal="false" title="Millennium Falcon"/>
     <card blueprintId="1_143" horizontal="false" title="Millennium Falcon"/>
-    <card blueprintId="2_73" horizontal="false" title="Tantive IV"/>
-    <card blueprintId="3_71" horizontal="false" title="Anakin's Lightsaber"/>
-    <card blueprintId="1_157" horizontal="false" title="Obi-Wan's Lightsaber"/>
-    <card blueprintId="1_40" horizontal="false" title="Tatooine Utility Belt"/>
-    <card blueprintId="1_97" horizontal="false" title="Nabrun Leids"/>
-    <card blueprintId="1_97" horizontal="false" title="Nabrun Leids"/>
-    <card blueprintId="2_57" horizontal="false" title="Sorry About The Mess"/>
-    <card blueprintId="2_57" horizontal="false" title="Sorry About The Mess"/>
-    <card blueprintId="2_49" horizontal="false" title="Grimtaash"/>
-    <card blueprintId="2_49" horizontal="false" title="Grimtaash"/>
-    <card blueprintId="2_49" horizontal="false" title="Grimtaash"/>
-    <card blueprintId="1_82" horizontal="false" title="Gift Of The Mentor"/>
-    <card blueprintId="1_82" horizontal="false" title="Gift Of The Mentor"/>
-    <card blueprintId="5_68" horizontal="false" title="Shocking Information"/>
-    <card blueprintId="5_68" horizontal="false" title="Shocking Information"/>
-    <card blueprintId="5_68" horizontal="false" title="Shocking Information"/>
-    <card blueprintId="1_109" horizontal="false" title="Sense"/>
-    <card blueprintId="1_109" horizontal="false" title="Sense"/>
-    <card blueprintId="1_109" horizontal="false" title="Sense"/>
-    <card blueprintId="1_109" horizontal="false" title="Sense"/>
-    <card blueprintId="4_48" horizontal="false" title="Control"/>
-    <card blueprintId="4_48" horizontal="false" title="Control"/>
-    <card blueprintId="4_48" horizontal="false" title="Control"/>
-    <card blueprintId="4_48" horizontal="false" title="Control"/>
-    <card blueprintId="4_41" horizontal="false" title="Wars Not Make One Great"/>
-    <card blueprintId="1_62" horizontal="false" title="Revolution"/>
-    <card blueprintId="1_62" horizontal="false" title="Revolution"/>
-    <card blueprintId="1_62" horizontal="false" title="Revolution"/>
-    <card blueprintId="1_62" horizontal="false" title="Revolution"/>
-    <card blueprintId="1_62" horizontal="false" title="Revolution"/>
-    <card blueprintId="1_62" horizontal="false" title="Revolution"/>
-    <card blueprintId="1_62" horizontal="false" title="Revolution"/>
-    <card blueprintId="1_44" horizontal="false" title="Beggar"/>
-    <card blueprintId="1_44" horizontal="false" title="Beggar"/>
-    <card blueprintId="1_44" horizontal="false" title="Beggar"/>
-    <card blueprintId="1_44" horizontal="false" title="Beggar"/>
-    <card blueprintId="1_66" horizontal="false" title="Traffic Control"/>
-    <card blueprintId="1_54" horizontal="false" title="Lightsaber Proficiency"/>
-    <card blueprintId="5_29" horizontal="false" title="Uncontrollable Fury"/>
-    <card blueprintId="1_134" horizontal="false" title="Tatooine: Obi-Wan's Hut"/>
-    <card blueprintId="4_89" horizontal="false" title="Dagobah: Yoda's Hut"/>
-    <card blueprintId="3_57" horizontal="false" title="Hoth: Echo Command Center (War Room)"/>
-    <card blueprintId="2_68" horizontal="false" title="Yavin 4: Massassi Ruins"/>
-    <card blueprintId="1_139" horizontal="false" title="Yavin 4: Massassi War Room"/>
+    <card blueprintId="103_2" horizontal="false" title="Red Leader In Red 1"/>
+    <card blueprintId="2_73o" horizontal="false" title="Tantive IV"/>
+    <card blueprintId="3_71o" horizontal="false" title="Anakin's Lightsaber"/>
+    <card blueprintId="1_157o" horizontal="false" title="Obi-Wan's Lightsaber"/>
 </deck>

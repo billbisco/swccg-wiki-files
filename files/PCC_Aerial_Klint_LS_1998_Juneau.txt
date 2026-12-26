@@ -1,33 +1,34 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="1_3" horizontal="false" title="Biggs Darklighter"/>
-    <card blueprintId="1_13" horizontal="false" title="Jek Porkins"/>
-    <card blueprintId="1_15" horizontal="false" title="Kal'Falnl C'ndros"/>
-    <card blueprintId="5_4" horizontal="false" title="Kebyc"/>
-    <card blueprintId="1_19" horizontal="false" title="Luke Skywalker"/>
-    <card blueprintId="1_19" horizontal="false" title="Luke Skywalker"/>
-    <card blueprintId="1_21" horizontal="false" title="Obi-Wan Kenobi"/>
-    <card blueprintId="1_21" horizontal="false" title="Obi-Wan Kenobi"/>
+    <!-- Redemption played: GEMP has no card with its text; 5_87 (Redemption) stands in -->
+    <card blueprintId="1_3o" horizontal="false" title="Biggs Darklighter"/>
+    <card blueprintId="1_13o" horizontal="false" title="Jek Porkins"/>
+    <card blueprintId="1_15o" horizontal="false" title="Kal'Falnl C'ndros"/>
+    <card blueprintId="5_4o" horizontal="false" title="Kebyc"/>
+    <card blueprintId="1_19o" horizontal="false" title="Luke Skywalker"/>
+    <card blueprintId="1_19o" horizontal="false" title="Luke Skywalker"/>
+    <card blueprintId="1_21o" horizontal="false" title="Obi-Wan Kenobi"/>
+    <card blueprintId="1_21o" horizontal="false" title="Obi-Wan Kenobi"/>
     <card blueprintId="2_14" horizontal="false" title="R2-D2 (Artoo-Detoo)"/>
     <card blueprintId="2_14" horizontal="false" title="R2-D2 (Artoo-Detoo)"/>
     <card blueprintId="1_24" horizontal="false" title="R2-X2 (Artoo-Extoo)"/>
     <card blueprintId="5_8" horizontal="false" title="Tibanna Gas Miner"/>
     <card blueprintId="5_8" horizontal="false" title="Tibanna Gas Miner"/>
-    <card blueprintId="2_23" horizontal="false" title="Wedge Antilles"/>
-    <card blueprintId="1_35" horizontal="false" title="Electrobinoculars"/>
-    <card blueprintId="1_35" horizontal="false" title="Electrobinoculars"/>
-    <card blueprintId="3_32" horizontal="false" title="Bacta Tank"/>
-    <card blueprintId="1_45" horizontal="false" title="Crash Site Memorial"/>
+    <card blueprintId="2_23o" horizontal="false" title="Wedge Antilles"/>
+    <card blueprintId="1_35o" horizontal="false" title="Electrobinoculars"/>
+    <card blueprintId="1_35o" horizontal="false" title="Electrobinoculars"/>
+    <card blueprintId="3_32o" horizontal="false" title="Bacta Tank"/>
+    <card blueprintId="1_45o" horizontal="false" title="Crash Site Memorial"/>
     <card blueprintId="3_34" horizontal="false" title="Echo Base Operations"/>
-    <card blueprintId="1_54" horizontal="false" title="Lightsaber Proficiency"/>
-    <card blueprintId="1_54" horizontal="false" title="Lightsaber Proficiency"/>
+    <card blueprintId="1_54o" horizontal="false" title="Lightsaber Proficiency"/>
+    <card blueprintId="1_54o" horizontal="false" title="Lightsaber Proficiency"/>
     <card blueprintId="1_66" horizontal="false" title="Traffic Control"/>
     <card blueprintId="1_66" horizontal="false" title="Traffic Control"/>
-    <card blueprintId="2_40" horizontal="false" title="Undercover"/>
+    <card blueprintId="2_40o" horizontal="false" title="Undercover"/>
     <card blueprintId="1_82" horizontal="false" title="Gift Of The Mentor"/>
     <card blueprintId="1_82" horizontal="false" title="Gift Of The Mentor"/>
-    <card blueprintId="1_97" horizontal="false" title="Nabrun Leids"/>
-    <card blueprintId="1_97" horizontal="false" title="Nabrun Leids"/>
+    <card blueprintId="1_97o" horizontal="false" title="Nabrun Leids"/>
+    <card blueprintId="1_97o" horizontal="false" title="Nabrun Leids"/>
     <card blueprintId="1_101" horizontal="false" title="On The Edge"/>
     <card blueprintId="1_101" horizontal="false" title="On The Edge"/>
     <card blueprintId="1_101" horizontal="false" title="On The Edge"/>
@@ -44,20 +45,20 @@
     <card blueprintId="3_55" horizontal="false" title="Hoth"/>
     <card blueprintId="3_55" horizontal="false" title="Hoth"/>
     <card blueprintId="1_122" horizontal="false" title="Dantooine"/>
-    <card blueprintId="2_60" horizontal="false" title="Clak'dor VII"/>
+    <card blueprintId="2_60o" horizontal="false" title="Clak'dor VII"/>
     <card blueprintId="103_2" horizontal="false" title="Red Leader In Red 1"/>
-    <card blueprintId="2_70" horizontal="false" title="Red 2"/>
-    <card blueprintId="1_145" horizontal="false" title="Red 3"/>
-    <card blueprintId="2_71" horizontal="false" title="Red 5"/>
+    <card blueprintId="2_70o" horizontal="false" title="Red 2"/>
+    <card blueprintId="1_145o" horizontal="false" title="Red 3"/>
+    <card blueprintId="2_71o" horizontal="false" title="Red 5"/>
     <card blueprintId="2_72" horizontal="false" title="Red 6"/>
     <card blueprintId="5_87" horizontal="false" title="Redemption"/>
-    <card blueprintId="2_73" horizontal="false" title="Tantive IV"/>
+    <card blueprintId="2_73o" horizontal="false" title="Tantive IV"/>
     <card blueprintId="2_75" horizontal="false" title="Incom T-16 Skyhopper"/>
     <card blueprintId="2_75" horizontal="false" title="Incom T-16 Skyhopper"/>
     <card blueprintId="2_75" horizontal="false" title="Incom T-16 Skyhopper"/>
     <card blueprintId="102_4" horizontal="false" title="Luke's T-16 Skyhopper"/>
-    <card blueprintId="3_71" horizontal="false" title="Anakin's Lightsaber"/>
-    <card blueprintId="1_157" horizontal="false" title="Obi-Wan's Lightsaber"/>
+    <card blueprintId="3_71o" horizontal="false" title="Anakin's Lightsaber"/>
+    <card blueprintId="1_157o" horizontal="false" title="Obi-Wan's Lightsaber"/>
     <card blueprintId="3_79" horizontal="false" title="Power Harpoon"/>
     <card blueprintId="3_79" horizontal="false" title="Power Harpoon"/>
 </deck>
