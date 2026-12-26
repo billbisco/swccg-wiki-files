@@ -7870,15 +7870,15 @@
 2026-Retro-GEMPC-Logo.png	2026-Retro-GEMPC-Logo.png	image/png	275443
 21WRPR2 Halman DS HD.txt	21WRPR2_Halman_DS_HD.txt	application/xml	4955
 21WRPR2 Halman LS WYS.txt	21WRPR2_Halman_LS_WYS.txt	application/xml	4696
-21WRPR2 Hawbaker DS BHBM.txt	21WRPR2_Hawbaker_DS_BHBM.txt	application/xml	4672
+21WRPR2 Hawbaker DS BHBM.txt	21WRPR2_Hawbaker_DS_BHBM.txt	application/xml	4792
 21WRPR2 Hawbaker LS EBO.txt	21WRPR2_Hawbaker_LS_EBO.txt	application/xml	4501
-21WRPR2 Larson DS BHBM.txt	21WRPR2_Larson_DS_BHBM.txt	application/xml	4574
+21WRPR2 Larson DS BHBM.txt	21WRPR2_Larson_DS_BHBM.txt	application/xml	4693
 21WRPR2 Larson LS Profit.txt	21WRPR2_Larson_LS_Profit.txt	application/xml	4861
-21WRPR2 Manning LS RST.txt	21WRPR2_Manning_LS_RST.txt	application/xml	4669
+21WRPR2 Manning LS RST.txt	21WRPR2_Manning_LS_RST.txt	application/xml	4670
 21WRPR2 Reinhold DS EOps.txt	21WRPR2_Reinhold_DS_EOps.txt	application/xml	4610
 21WRPR2 Reinhold LS EBO.txt	21WRPR2_Reinhold_LS_EBO.txt	application/xml	4584
 21WRPR2 Sersen DS AOBS.txt	21WRPR2_Sersen_DS_AOBS.txt	application/xml	4723
-21WRPR2 Sersen LS HB.txt	21WRPR2_Sersen_LS_HB.txt	application/xml	4553
+21WRPR2 Sersen LS HB.txt	21WRPR2_Sersen_LS_HB.txt	application/xml	4639
 23Euro Tegeler DS Thrawn.txt	23Euro_Tegeler_DS_Thrawn.txt	application/xml	4804
 23Euro Tegeler LS Anakin Saga.txt	23Euro_Tegeler_LS_Anakin_Saga.txt	application/xml	4987
 23GEMPC7 F Kessling DS HD.txt	23GEMPC7_F_Kessling_DS_HD.txt	application/xml	5861
@@ -9095,7 +9095,7 @@
 26RMPC Anderson LS HB.txt	26RMPC_Anderson_LS_HB.txt	application/xml	4502
 26RMPC Behm DS ROps.txt	26RMPC_Behm_DS_ROps.txt	application/xml	4689
 26RMPC Behm LS Profit.txt	26RMPC_Behm_LS_Profit.txt	application/xml	4780
-26RMPC Bethell DS ROps.txt	26RMPC_Bethell_DS_ROps.txt	application/xml	4636
+26RMPC Bethell DS ROps.txt	26RMPC_Bethell_DS_ROps.txt	application/xml	4688
 26RMPC Bethell LS TIGIH.txt	26RMPC_Bethell_LS_TIGIH.txt	application/xml	4661
 26RMPC Bing DS ROps.txt	26RMPC_Bing_DS_ROps.txt	application/xml	4751
 26RMPC Bing LS Profit.txt	26RMPC_Bing_LS_Profit.txt	application/xml	4738
@@ -9104,7 +9104,7 @@
 26RMPC Blackstock DS BHBM.txt	26RMPC_Blackstock_DS_BHBM.txt	application/xml	4735
 26RMPC Blackstock LS QMC.txt	26RMPC_Blackstock_LS_QMC.txt	application/xml	4783
 26RMPC Butler DS BHBM.txt	26RMPC_Butler_DS_BHBM.txt	application/xml	4776
-26RMPC Butler LS TRM.txt	26RMPC_Butler_LS_TRM.txt	application/xml	4851
+26RMPC Butler LS TRM.txt	26RMPC_Butler_LS_TRM.txt	application/xml	4887
 26RMPC CJohnson DS BHBM.txt	26RMPC_CJohnson_DS_BHBM.txt	application/xml	4789
 26RMPC CJohnson LS Profit.txt	26RMPC_CJohnson_LS_Profit.txt	application/xml	4691
 26RMPC Christoffel DS SYCFA.txt	26RMPC_Christoffel_DS_SYCFA.txt	application/xml	4610
@@ -9113,23 +9113,23 @@
 26RMPC Clark LS TRM.txt	26RMPC_Clark_LS_TRM.txt	application/xml	4834
 26RMPC Coupland DS BHBM.txt	26RMPC_Coupland_DS_BHBM.txt	application/xml	4743
 26RMPC Coupland LS HB.txt	26RMPC_Coupland_LS_HB.txt	application/xml	5023
-26RMPC Deibler DS ISB.txt	26RMPC_Deibler_DS_ISB.txt	application/xml	4674
+26RMPC Deibler DS ISB.txt	26RMPC_Deibler_DS_ISB.txt	application/xml	4727
 26RMPC Deibler LS Profit.txt	26RMPC_Deibler_LS_Profit.txt	application/xml	4604
 26RMPC Dusel DS ROps.txt	26RMPC_Dusel_DS_ROps.txt	application/xml	4721
 26RMPC Dusel LS HB.txt	26RMPC_Dusel_LS_HB.txt	application/xml	4851
 26RMPC Ford DS SYCFA.txt	26RMPC_Ford_DS_SYCFA.txt	application/xml	4817
 26RMPC Ford LS HB.txt	26RMPC_Ford_LS_HB.txt	application/xml	4966
-26RMPC Garcia DS HD.txt	26RMPC_Garcia_DS_HD.txt	application/xml	4831
+26RMPC Garcia DS HD.txt	26RMPC_Garcia_DS_HD.txt	application/xml	4879
 26RMPC Garcia LS TRM.txt	26RMPC_Garcia_LS_TRM.txt	application/xml	4600
 26RMPC Gravel DS BHBM.txt	26RMPC_Gravel_DS_BHBM.txt	application/xml	4803
 26RMPC Gravel LS HB.txt	26RMPC_Gravel_LS_HB.txt	application/xml	4806
 26RMPC Halman DS BHBM.txt	26RMPC_Halman_DS_BHBM.txt	application/xml	4716
 26RMPC Halman LS TRM.txt	26RMPC_Halman_LS_TRM.txt	application/xml	4818
-26RMPC Heft DS Court.txt	26RMPC_Heft_DS_Court.txt	application/xml	4805
+26RMPC Heft DS Court.txt	26RMPC_Heft_DS_Court.txt	application/xml	4858
 26RMPC Heft LS EBO.txt	26RMPC_Heft_LS_EBO.txt	application/xml	4606
-26RMPC Hickey DS SYCFA.txt	26RMPC_Hickey_DS_SYCFA.txt	application/xml	4740
+26RMPC Hickey DS SYCFA.txt	26RMPC_Hickey_DS_SYCFA.txt	application/xml	4885
 26RMPC Hickey LS Profit.txt	26RMPC_Hickey_LS_Profit.txt	application/xml	4734
-26RMPC Horbey DS SYCFA.txt	26RMPC_Horbey_DS_SYCFA.txt	application/xml	5367
+26RMPC Horbey DS SYCFA.txt	26RMPC_Horbey_DS_SYCFA.txt	application/xml	5368
 26RMPC Horbey LS TRM.txt	26RMPC_Horbey_LS_TRM.txt	application/xml	4624
 26RMPC JChu DS ROps.txt	26RMPC_JChu_DS_ROps.txt	application/xml	4756
 26RMPC JChu LS TRM.txt	26RMPC_JChu_LS_TRM.txt	application/xml	4779
@@ -9139,8 +9139,8 @@
 26RMPC Jasper LS HB.txt	26RMPC_Jasper_LS_HB.txt	application/xml	4869
 26RMPC Ju McBride DS BHBM.txt	26RMPC_Ju_McBride_DS_BHBM.txt	application/xml	4789
 26RMPC Ju McBride LS TRM.txt	26RMPC_Ju_McBride_LS_TRM.txt	application/xml	4835
-26RMPC Kippel DS ROps.txt	26RMPC_Kippel_DS_ROps.txt	application/xml	4751
-26RMPC Kippel LS TRM.txt	26RMPC_Kippel_LS_TRM.txt	application/xml	4900
+26RMPC Kippel DS ROps.txt	26RMPC_Kippel_DS_ROps.txt	application/xml	4631
+26RMPC Kippel LS TRM.txt	26RMPC_Kippel_LS_TRM.txt	application/xml	4929
 26RMPC Larson DS ROps.txt	26RMPC_Larson_DS_ROps.txt	application/xml	4672
 26RMPC Larson LS TRM.txt	26RMPC_Larson_LS_TRM.txt	application/xml	4708
 26RMPC Lindstrom DS Court.txt	26RMPC_Lindstrom_DS_Court.txt	application/xml	6434
@@ -9151,27 +9151,27 @@
 26RMPC Madaio LS EBO.txt	26RMPC_Madaio_LS_EBO.txt	application/xml	4622
 26RMPC Mikulka DS ISB.txt	26RMPC_Mikulka_DS_ISB.txt	application/xml	4720
 26RMPC Mikulka LS TIGIH.txt	26RMPC_Mikulka_LS_TIGIH.txt	application/xml	4599
-26RMPC Monteith DS ROps.txt	26RMPC_Monteith_DS_ROps.txt	application/xml	4663
+26RMPC Monteith DS ROps.txt	26RMPC_Monteith_DS_ROps.txt	application/xml	4599
 26RMPC Monteith LS Operatives.txt	26RMPC_Monteith_LS_Operatives.txt	application/xml	4659
 26RMPC Nguyen DS ROps.txt	26RMPC_Nguyen_DS_ROps.txt	application/xml	4719
 26RMPC Nguyen LS HB.txt	26RMPC_Nguyen_LS_HB.txt	application/xml	5077
-26RMPC PJohnson DS ROps.txt	26RMPC_PJohnson_DS_ROps.txt	application/xml	4644
+26RMPC PJohnson DS ROps.txt	26RMPC_PJohnson_DS_ROps.txt	application/xml	4580
 26RMPC PJohnson LS HB.txt	26RMPC_PJohnson_LS_HB.txt	application/xml	5114
 26RMPC Parco DS ISB.txt	26RMPC_Parco_DS_ISB.txt	application/xml	4701
 26RMPC Parco LS MWYHL.txt	26RMPC_Parco_LS_MWYHL.txt	application/xml	4757
 26RMPC Perugini DS HD.txt	26RMPC_Perugini_DS_HD.txt	application/xml	4722
 26RMPC Perugini LS TRM.txt	26RMPC_Perugini_LS_TRM.txt	application/xml	4625
-26RMPC Petersson DS HD.txt	26RMPC_Petersson_DS_HD.txt	application/xml	4845
-26RMPC Petersson LS HB.txt	26RMPC_Petersson_LS_HB.txt	application/xml	5048
+26RMPC Petersson DS HD.txt	26RMPC_Petersson_DS_HD.txt	application/xml	4780
+26RMPC Petersson LS HB.txt	26RMPC_Petersson_LS_HB.txt	application/xml	5045
 26RMPC Price DS ISB.txt	26RMPC_Price_DS_ISB.txt	application/xml	4711
 26RMPC Price LS RST.txt	26RMPC_Price_LS_RST.txt	application/xml	4660
 26RMPC Prodoehl DS HD.txt	26RMPC_Prodoehl_DS_HD.txt	application/xml	4752
 26RMPC Prodoehl LS MWYHL.txt	26RMPC_Prodoehl_LS_MWYHL.txt	application/xml	4695
-26RMPC RScott DS BHBM.txt	26RMPC_RScott_DS_BHBM.txt	application/xml	4728
+26RMPC RScott DS BHBM.txt	26RMPC_RScott_DS_BHBM.txt	application/xml	4770
 26RMPC RScott LS TRM.txt	26RMPC_RScott_LS_TRM.txt	application/xml	4602
 26RMPC Radic DS Clouds.txt	26RMPC_Radic_DS_Clouds.txt	application/xml	4692
 26RMPC Radic LS RST.txt	26RMPC_Radic_LS_RST.txt	application/xml	4703
-26RMPC Sanders DS BHBM.txt	26RMPC_Sanders_DS_BHBM.txt	application/xml	4774
+26RMPC Sanders DS BHBM.txt	26RMPC_Sanders_DS_BHBM.txt	application/xml	4939
 26RMPC Sanders LS TIGIH.txt	26RMPC_Sanders_LS_TIGIH.txt	application/xml	4686
 26RMPC Simpson DS Court.txt	26RMPC_Simpson_DS_Court.txt	application/xml	4574
 26RMPC Simpson LS Operatives.txt	26RMPC_Simpson_LS_Operatives.txt	application/xml	4408
@@ -9183,7 +9183,7 @@
 26RMPC Vencill LS HB.txt	26RMPC_Vencill_LS_HB.txt	application/xml	4770
 26RMPC Waldron DS SYCFA.txt	26RMPC_Waldron_DS_SYCFA.txt	application/xml	4762
 26RMPC Waldron LS HB.txt	26RMPC_Waldron_LS_HB.txt	application/xml	4658
-26RMPC Wargo DS BHBM.txt	26RMPC_Wargo_DS_BHBM.txt	application/xml	4790
+26RMPC Wargo DS BHBM.txt	26RMPC_Wargo_DS_BHBM.txt	application/xml	4843
 26RMPC Wargo LS MWYHL.txt	26RMPC_Wargo_LS_MWYHL.txt	application/xml	4666
 26RMPC Winter DS SYCFA.txt	26RMPC_Winter_DS_SYCFA.txt	application/xml	4713
 26RMPC Winter LS Beg Canyon.txt	26RMPC_Winter_LS_Beg_Canyon.txt	application/xml	4685
@@ -9193,7 +9193,7 @@
 26RWC Prodoehl LS Throne Room Mains.txt	26RWC_Prodoehl_LS_Throne_Room_Mains.txt	application/xml	4736
 26RWC Stenerson DS Court.txt	26RWC_Stenerson_DS_Court.txt	application/xml	4813
 26RWC Stenerson LS Rendezvous Point.txt	26RWC_Stenerson_LS_Rendezvous_Point.txt	application/xml	4526
-26RWC Tarbox DS ISB.txt	26RWC_Tarbox_DS_ISB.txt	application/xml	4612
+26RWC Tarbox DS ISB.txt	26RWC_Tarbox_DS_ISB.txt	application/xml	4727
 26RWC Tarbox LS MWYHL.txt	26RWC_Tarbox_LS_MWYHL.txt	application/xml	4662
 26SD D1 Aasen DS TFOR.txt	26SD_D1_Aasen_DS_TFOR.txt	application/xml	7326
 26SD D1 Aasen LS HITCO.txt	26SD_D1_Aasen_LS_HITCO.txt	application/xml	6965
@@ -22259,7 +22259,7 @@ Open BHBM Aldred DS 2021 Worlds D1.txt	Open_BHBM_Aldred_DS_2021_Worlds_D1.txt	ap
 Open BHBM Aldred DS 2022 MPC.txt	Open_BHBM_Aldred_DS_2022_MPC.txt	application/xml	4961
 Open BHBM Alperstein DS 2016 EGP.txt	Open_BHBM_Alperstein_DS_2016_EGP.txt	application/xml	6195
 Open BHBM Anis DS 2016 MPC.txt	Open_BHBM_Anis_DS_2016_MPC.txt.2d1a60c649d9	application/xml	5715
-Open BHBM Bisz DS 2016 MPC.txt	Open_BHBM_Bisz_DS_2016_MPC.txt.431dfb615364	application/xml	5862
+Open BHBM Bisz DS 2016 MPC.txt	Open_BHBM_Bisz_DS_2016_MPC.txt.431dfb615364	application/xml	6426
 Open BHBM Boef DS 2017 EC.txt	Open_BHBM_Boef_DS_2017_EC.txt.e1b132b25223	application/xml	5009
 Open BHBM Bukkehave DS 2016 EC.txt	Open_BHBM_Bukkehave_DS_2016_EC.txt	application/xml	5548
 Open BHBM Carulli DS 2020 TMW.txt	Open_BHBM_Carulli_DS_2020_TMW.txt.2cd60c019a18	application/xml	5009
@@ -22511,7 +22511,7 @@ Open Combat Preparedness DiPaolo LS 2016.txt	Open_Combat_Preparedness_DiPaolo_LS
 Open Combat Preparedness Fred LS 2015.txt	Open_Combat_Preparedness_Fred_LS_2015.txt.dc3010ad98bd	application/xml	5573
 Open Combat Preparedness Gogolen LS 2015.txt	Open_Combat_Preparedness_Gogolen_LS_2015.txt.5c7857a31066	application/xml	5648
 Open Combat Preparedness Kafer LS 2015.txt	Open_Combat_Preparedness_Kafer_LS_2015.txt.37cfea7ff251	application/xml	6210
-Open Combat Preparedness Kingery LS 2016.txt	Open_Combat_Preparedness_Kingery_LS_2016.txt.ff899dd99326	application/xml	6171
+Open Combat Preparedness Kingery LS 2016.txt	Open_Combat_Preparedness_Kingery_LS_2016.txt.ff899dd99326	application/xml	5967
 Open Combat Preparedness Kirkpatrick LS.txt	Open_Combat_Preparedness_Kirkpatrick_LS.txt.a824790d1fd1	application/xml	5532
 Open Combat Preparedness Louderback LS.txt	Open_Combat_Preparedness_Louderback_LS.txt.d8a65aa97e26	application/xml	4820
 Open Combat Preparedness Malins LS 2018.txt	Open_Combat_Preparedness_Malins_LS_2018.txt.9d0db18ad1e3	application/xml	5020
@@ -22640,7 +22640,7 @@ Open Combat Readiness (V) Wirfs DS 2 2.txt	Open_Combat_Readiness_(V)_Wirfs_DS_2_
 Open Combat Readiness (V) Wirfs DS 2 3.txt	Open_Combat_Readiness_(V)_Wirfs_DS_2_3.txt.acc8ec526427	application/xml	6379
 Open Combat Readiness (V) Wirfs DS 2 4.txt	Open_Combat_Readiness_(V)_Wirfs_DS_2_4.txt.f04043e6c237	application/xml	5743
 Open Combat Readiness (V) Wirfs DS 2016.txt	Open_Combat_Readiness_(V)_Wirfs_DS_2016.txt.046fb8153538	application/xml	6508
-Open Combat Readiness (V) Zhang DS 2015.txt	Open_Combat_Readiness_(V)_Zhang_DS_2015.txt.b0516f4f29ea	application/xml	6225
+Open Combat Readiness (V) Zhang DS 2015.txt	Open_Combat_Readiness_(V)_Zhang_DS_2015.txt.b0516f4f29ea	application/xml	6432
 Open Combat Readiness (V) d'Amboise DS.txt	Open_Combat_Readiness_(V)_d'Amboise_DS.txt	application/xml	6019
 Open Combat Readiness Boef DS 2016 EC.txt	Open_Combat_Readiness_Boef_DS_2016_EC.txt	application/xml	5736
 Open Combat Readiness Csapi DS 2018 EC.txt	Open_Combat_Readiness_Csapi_DS_2018_EC.txt.edde2f70a014	application/xml	4903
@@ -22667,7 +22667,7 @@ Open Communing Sokol LS 2022 MPC.txt	Open_Communing_Sokol_LS_2022_MPC.txt	applic
 Open Communing Wadden LS 2022 EGP.txt	Open_Communing_Wadden_LS_2022_EGP.txt	application/xml	4856
 Open Coruscant Jedi Council Chamber Kaf.txt	Open_Coruscant_Jedi_Council_Chamber_Kaf.txt.dabeb7a99d2b	application/xml	6377
 Open Coruscant Jedi Council Chamber Pta.txt	Open_Coruscant_Jedi_Council_Chamber_Pta.txt	application/xml	5409
-Open Coruscant Jedi Council Chamber Row.txt	Open_Coruscant_Jedi_Council_Chamber_Row.txt.a95714c46513	application/xml	7190
+Open Coruscant Jedi Council Chamber Row.txt	Open_Coruscant_Jedi_Council_Chamber_Row.txt.a95714c46513	application/xml	6652
 Open Court Of The Vile Gangst Baroni DS 2020 TMW Pods.txt	Open_Court_Of_The_Vile_Gangst_Baroni_DS_2020_TMW_Pods.txt	application/xml	4950
 Open Court Of The Vile Gangst Boef DS 2020 TMW Pods.txt	Open_Court_Of_The_Vile_Gangst_Boef_DS_2020_TMW_Pods.txt	application/xml	4993
 Open Court Of The Vile Gangst Carulli DS 2020 TMW Pods.txt	Open_Court_Of_The_Vile_Gangst_Carulli_DS_2020_TMW_Pods.txt	application/xml	5094
@@ -22713,7 +22713,7 @@ Open Deal Hunter DS 2015 MPC.txt	Open_Deal_Hunter_DS_2015_MPC.txt.4394128a0676	a
 Open Deal Jarnot DS 2016 EC.txt	Open_Deal_Jarnot_DS_2016_EC.txt.0d811f07fc8c	application/xml	5760
 Open Deal Johns DS 2018 MPC.txt	Open_Deal_Johns_DS_2018_MPC.txt.ff18fe59e473	application/xml	5023
 Open Deal Menzel DS 2016 MPC.txt	Open_Deal_Menzel_DS_2016_MPC.txt.062c05c59954	application/xml	6307
-Open Deal Miller DS 2015 Worlds.txt	Open_Deal_Miller_DS_2015_Worlds.txt.315afefaa410	application/xml	6283
+Open Deal Miller DS 2015 Worlds.txt	Open_Deal_Miller_DS_2015_Worlds.txt.315afefaa410	application/xml	6495
 Open Deal Olson DS 2015 MPC.txt	Open_Deal_Olson_DS_2015_MPC.txt.230269fd747c	application/xml	6285
 Open Deal Pinto DS 2018 Worlds.txt	Open_Deal_Pinto_DS_2018_Worlds.txt.a88306e64642	application/xml	4960
 Open Deal Richards DS 2016 TMW.txt	Open_Deal_Richards_DS_2016_TMW.txt.05148e3d0983	application/xml	5742
@@ -22895,14 +22895,14 @@ Open EOps Jakubowski DS 2015 EC.txt	Open_EOps_Jakubowski_DS_2015_EC.txt.01491604
 Open EOps Jellison DS 2017 Worlds.txt	Open_EOps_Jellison_DS_2017_Worlds.txt.04a803d7e79c	application/xml	4881
 Open EOps Juul DS 2015 EC.txt	Open_EOps_Juul_DS_2015_EC.txt.42ac926a772f	application/xml	6084
 Open EOps Kafer DS 2016 TMW.txt	Open_EOps_Kafer_DS_2016_TMW.txt.f9f6e68fab79	application/xml	6208
-Open EOps Kingery DS 2016 MPC.txt	Open_EOps_Kingery_DS_2016_MPC.txt.f6c227fb147a	application/xml	5768
+Open EOps Kingery DS 2016 MPC.txt	Open_EOps_Kingery_DS_2016_MPC.txt.f6c227fb147a	application/xml	6001
 Open EOps Kingery DS 2018 MPC.txt	Open_EOps_Kingery_DS_2018_MPC.txt.e183ecfcbb6d	application/xml	4691
 Open EOps Konrad DS 2018 EC.txt	Open_EOps_Konrad_DS_2018_EC.txt.ea56e44b3d9c	application/xml	4875
 Open EOps Konrad DS 2018 MPC.txt	Open_EOps_Konrad_DS_2018_MPC.txt.1afc9feb715c	application/xml	4802
 Open EOps Konsker DS 2015 Worlds.txt	Open_EOps_Konsker_DS_2015_Worlds.txt.2efdcdaa58eb	application/xml	6158
 Open EOps Krueger DS 2016 MPC.txt	Open_EOps_Krueger_DS_2016_MPC.txt.0b77fdb303ab	application/xml	5699
 Open EOps Krueger DS 2017 EGP.txt	Open_EOps_Krueger_DS_2017_EGP.txt.ec50740737c1	application/xml	4850
-Open EOps Li DS 2016 Worlds.txt	Open_EOps_Li_DS_2016_Worlds.txt.a74c259936c3	application/xml	6092
+Open EOps Li DS 2016 Worlds.txt	Open_EOps_Li_DS_2016_Worlds.txt.a74c259936c3	application/xml	6107
 Open EOps Li DS 2018 EGP.txt	Open_EOps_Li_DS_2018_EGP.txt.1796b5a2b90d	application/xml	5032
 Open EOps Littauer DS 2016 MPC.txt	Open_EOps_Littauer_DS_2016_MPC.txt.b4060539ca03	application/xml	5785
 Open EOps Lund DS 2016 Worlds.txt	Open_EOps_Lund_DS_2016_Worlds.txt.8b9dcdd13034	application/xml	5637
@@ -22931,7 +22931,7 @@ Open EOps Richards DS 2015 MPC.txt	Open_EOps_Richards_DS_2015_MPC.txt.73cf05e581
 Open EOps Richards DS 2015 SDGP.txt	Open_EOps_Richards_DS_2015_SDGP.txt.c213c06ed932	application/xml	6098
 Open EOps Richards DS 2015 Worlds.txt	Open_EOps_Richards_DS_2015_Worlds.txt.eb4af59d7fea	application/xml	5718
 Open EOps Richards DS 2017 TMW.txt	Open_EOps_Richards_DS_2017_TMW.txt.cd6e52ccb2fb	application/xml	4844
-Open EOps Romano DS 2015 SDGP.txt	Open_EOps_Romano_DS_2015_SDGP.txt.0a175e3cc015	application/xml	6127
+Open EOps Romano DS 2015 SDGP.txt	Open_EOps_Romano_DS_2015_SDGP.txt.0a175e3cc015	application/xml	6153
 Open EOps Rossi DS 2017 Nats.txt	Open_EOps_Rossi_DS_2017_Nats.txt.fb3c0c5b436b	application/xml	4761
 Open EOps Rossi DS 2022 MPC.txt	Open_EOps_Rossi_DS_2022_MPC.txt	application/xml	4832
 Open EOps Rubin DS 2017 Worlds.txt	Open_EOps_Rubin_DS_2017_Worlds.txt.c2e52610f5a1	application/xml	4789
@@ -23011,7 +23011,7 @@ Open HB Banger LS 2015 Worlds.txt	Open_HB_Banger_LS_2015_Worlds.txt.bf11b2dcfea9
 Open HB Chng LS 2015 SDGP.txt	Open_HB_Chng_LS_2015_SDGP.txt.2c9a815c179f	application/xml	6504
 Open HB Chu LS 2019 EGP.txt	Open_HB_Chu_LS_2019_EGP.txt.a75961400c8b	application/xml	4821
 Open HB Culver LS 2016 Worlds.txt	Open_HB_Culver_LS_2016_Worlds.txt	application/xml	5711
-Open HB Destefanis LS 2016 EC.txt	Open_HB_Destefanis_LS_2016_EC.txt.6a752a63bff7	application/xml	5147
+Open HB Destefanis LS 2016 EC.txt	Open_HB_Destefanis_LS_2016_EC.txt.6a752a63bff7	application/xml	5752
 Open HB Eier LS 2017 MPC.txt	Open_HB_Eier_LS_2017_MPC.txt.d75606b0554d	application/xml	4932
 Open HB Erisman LS 2017 EGP.txt	Open_HB_Erisman_LS_2017_EGP.txt	application/xml	4731
 Open HB Feldman LS 2020 Worlds D1.txt	Open_HB_Feldman_LS_2020_Worlds_D1.txt	application/xml	4752
@@ -23077,8 +23077,8 @@ Open HD DiPaolo DS 2017 MPC.txt	Open_HD_DiPaolo_DS_2017_MPC.txt.c82f0d1ff8c2	app
 Open HD Dufreney DS 2015 EC.txt	Open_HD_Dufreney_DS_2015_EC.txt.0c73547b87ad	application/xml	5817
 Open HD Eier DS 2017 MPC.txt	Open_HD_Eier_DS_2017_MPC.txt.0aefd72bc610	application/xml	4806
 Open HD Feldman DS 2020 Worlds D1.txt	Open_HD_Feldman_DS_2020_Worlds_D1.txt	application/xml	4910
-Open HD Gagliardi DS 2015 MPC.txt	Open_HD_Gagliardi_DS_2015_MPC.txt.8346ac746f6a	application/xml	6171
-Open HD Gagliardi DS 2015 Worlds.txt	Open_HD_Gagliardi_DS_2015_Worlds.txt.b5caf6cb56cf	application/xml	6152
+Open HD Gagliardi DS 2015 MPC.txt	Open_HD_Gagliardi_DS_2015_MPC.txt.8346ac746f6a	application/xml	6184
+Open HD Gagliardi DS 2015 Worlds.txt	Open_HD_Gagliardi_DS_2015_Worlds.txt.b5caf6cb56cf	application/xml	6387
 Open HD Gogolen DS 2015 Worlds.txt	Open_HD_Gogolen_DS_2015_Worlds.txt.3894206e9c08	application/xml	6198
 Open HD Gogolen DS 2016 EGP 2.txt	Open_HD_Gogolen_DS_2016_EGP_2.txt	application/xml	6278
 Open HD Gogolen DS 2016 EGP.txt	Open_HD_Gogolen_DS_2016_EGP.txt.96c4fa141763	application/xml	6268
@@ -24366,7 +24366,7 @@ Open This Deal Is Getting Worse A Hutchi.txt	Open_This_Deal_Is_Getting_Worse_A_H
 Open This Deal Is Getting Worse A Johns.txt	Open_This_Deal_Is_Getting_Worse_A_Johns.txt	application/xml	4940
 Open This Deal Is Getting Worse A Sarach.txt	Open_This_Deal_Is_Getting_Worse_A_Sarach.txt	application/xml	4892
 Open This Is Getting Out Of Hand Aas 2.txt	Open_This_Is_Getting_Out_Of_Hand_Aas_2.txt.4f1ead73de74	application/xml	5593
-Open This Is Getting Out Of Hand Aasen L.txt	Open_This_Is_Getting_Out_Of_Hand_Aasen_L.txt.e25bbab10d34	application/xml	5561
+Open This Is Getting Out Of Hand Aasen L.txt	Open_This_Is_Getting_Out_Of_Hand_Aasen_L.txt.e25bbab10d34	application/xml	6251
 Open This Is Getting Out Of Hand Alp 2.txt	Open_This_Is_Getting_Out_Of_Hand_Alp_2.txt	application/xml	6328
 Open This Is Getting Out Of Hand Alperst.txt	Open_This_Is_Getting_Out_Of_Hand_Alperst.txt.a2745a6d57d6	application/xml	6318
 Open This Is Getting Out Of Hand Arlands.txt	Open_This_Is_Getting_Out_Of_Hand_Arlands.txt.1ef8cbd0d35d	application/xml	6495
@@ -26593,9 +26593,9 @@ P2P-L-runlukerun-decipher-card.png	P2P-L-runlukerun-decipher-card.png	image/png	
 P2P-L-runlukerun.gif	P2P-L-runlukerun.gif	image/gif	99883
 P2P-L-tatooinelarsmoisturefarm-2pg.jpg	P2P-L-tatooinelarsmoisturefarm-2pg.jpg	image/jpeg	355400
 PANH All Around Perfect Griswold DS 1996.txt	PANH_All_Around_Perfect_Griswold_DS_1996.txt	application/xml	5461
-PANH Anti-Revolution Kim DS 1996 Designs.txt	PANH_Anti-Revolution_Kim_DS_1996_Designs.txt	application/xml	2918
-PANH Comlink Marshall DS 1996 Designs.txt	PANH_Comlink_Marshall_DS_1996_Designs.txt	application/xml	4172
-PANH Crush The Rebellion Bole DS 1996.txt	PANH_Crush_The_Rebellion_Bole_DS_1996.txt	application/xml	4431
+PANH Anti-Revolution Kim DS 1996 Designs.txt	PANH_Anti-Revolution_Kim_DS_1996_Designs.txt	application/xml	3725
+PANH Comlink Marshall DS 1996 Designs.txt	PANH_Comlink_Marshall_DS_1996_Designs.txt	application/xml	4924
+PANH Crush The Rebellion Bole DS 1996.txt	PANH_Crush_The_Rebellion_Bole_DS_1996.txt	application/xml	4769
 PANH Dark Side Super Control! Witkowski.txt	PANH_Dark_Side_Super_Control!_Witkowski.txt	application/xml	5104
 PANH DarkMan Alread DS 1996 Worlds.txt	PANH_DarkMan_Alread_DS_1996_Worlds.txt	application/xml	4975
 PANH DeathStar Reitzel DS 1996 Worlds.txt	PANH_DeathStar_Reitzel_DS_1996_Worlds.txt	application/xml	4770
@@ -26605,7 +26605,7 @@ PANH Mains Asselin LS 1996 Worlds.txt	PANH_Mains_Asselin_LS_1996_Worlds.txt	appl
 PANH Mains Sorgjerd DS 1996 Worlds.txt	PANH_Mains_Sorgjerd_DS_1996_Worlds.txt	application/xml	4998
 PANH Murder At Night Abyzov LS 1996.txt	PANH_Murder_At_Night_Abyzov_LS_1996.txt	application/xml	5723
 PANH No Power Characters Kalinovich LS.txt	PANH_No_Power_Characters_Kalinovich_LS.txt	application/xml	4884
-PANH Precon Price DS 2026 RetroPrelude.txt	PANH_Precon_Price_DS_2026_RetroPrelude.txt	application/xml	4434
+PANH Precon Price DS 2026 RetroPrelude.txt	PANH_Precon_Price_DS_2026_RetroPrelude.txt	application/xml	4727
 PANH Precon Price LS 2026 RetroPrelude.txt	PANH_Precon_Price_LS_2026_RetroPrelude.txt	application/xml	4463
 PANH Revolut Alread LS 1996 Worlds.txt	PANH_Revolut_Alread_LS_1996_Worlds.txt	application/xml	4598
 PANH TRM Reitzel LS 1996 Worlds.txt	PANH_TRM_Reitzel_LS_1996_Worlds.txt	application/xml	4580
@@ -26911,7 +26911,7 @@ PCor Death Star Docking Bay 327 star532.txt	PCor_Death_Star_Docking_Bay_327_star
 PCor DeathStar Zoran DS 2001 DeckTech.txt	PCor_DeathStar_Zoran_DS_2001_DeckTech.txt	application/xml	4710
 PCor ECC Heritage LS 2003 GPN.txt	PCor_ECC_Heritage_LS_2003_GPN.txt	application/xml	4745
 PCor EFC Silva DS 2001 DeckTech.txt	PCor_EFC_Silva_DS_2001_DeckTech.txt	application/xml	5075
-PCor EMC BobaofFett DS 2004 GPN.txt	PCor_EMC_BobaofFett_DS_2004_GPN.txt	application/xml	4723
+PCor EMC BobaofFett DS 2004 GPN.txt	PCor_EMC_BobaofFett_DS_2004_GPN.txt	application/xml	4844
 PCor EMC Brown DS 2001 DeckTech.txt	PCor_EMC_Brown_DS_2001_DeckTech.txt	application/xml	4822
 PCor EOps Bruner DS 2001 DeckTech.txt	PCor_EOps_Bruner_DS_2001_DeckTech.txt	application/xml	4879
 PCor EOps Eier DS 2001 DeckTech.txt	PCor_EOps_Eier_DS_2001_DeckTech.txt	application/xml	5163
@@ -26929,7 +26929,7 @@ PCor HB Teppert LS 2001 DeckTech.txt	PCor_HB_Teppert_LS_2001_DeckTech.txt	applic
 PCor HB Weights LS 2001 DeckTech.txt	PCor_HB_Weights_LS_2001_DeckTech.txt	application/xml	4638
 PCor HB mrwaltdog LS 2003 GPN.txt	PCor_HB_mrwaltdog_LS_2003_GPN.txt	application/xml	4700
 PCor HB starwarsccgplayer2 LS 2002 GPN.txt	PCor_HB_starwarsccgplayer2_LS_2002_GPN.txt	application/xml	4489
-PCor HB starwarsccgplayer2 LS 2004 GPN.txt	PCor_HB_starwarsccgplayer2_LS_2004_GPN.txt	application/xml	4355
+PCor HB starwarsccgplayer2 LS 2004 GPN.txt	PCor_HB_starwarsccgplayer2_LS_2004_GPN.txt	application/xml	4358
 PCor HB swcironecg LS 2003 GPN.txt	PCor_HB_swcironecg_LS_2003_GPN.txt	application/xml	4351
 PCor HD Aasen DS 2001 DeckTech.txt	PCor_HD_Aasen_DS_2001_DeckTech.txt	application/xml	4995
 PCor HD Cicconi DS 2001 DeckTech.txt	PCor_HD_Cicconi_DS_2001_DeckTech.txt	application/xml	4953
@@ -27060,7 +27060,7 @@ PCor QMC Lewis LS 2001 DeckTech.txt	PCor_QMC_Lewis_LS_2001_DeckTech.txt	applicat
 PCor QMC Reinhold LS 2001 DeckTech.txt	PCor_QMC_Reinhold_LS_2001_DeckTech.txt	application/xml	5000
 PCor QMC Watabayashi LS 2001 DeckTech.txt	PCor_QMC_Watabayashi_LS_2001_DeckTech.txt	application/xml	5118
 PCor ROps Burnett DS 2001 DeckTech.txt	PCor_ROps_Burnett_DS_2001_DeckTech.txt	application/xml	4769
-PCor ROps Frodo DS 2004 GPN.txt	PCor_ROps_Frodo_DS_2004_GPN.txt	application/xml	4684
+PCor ROps Frodo DS 2004 GPN.txt	PCor_ROps_Frodo_DS_2004_GPN.txt	application/xml	4809
 PCor ROps Herrin DS 2001 DeckTech.txt	PCor_ROps_Herrin_DS_2001_DeckTech.txt	application/xml	4965
 PCor ROps Wisniewski DS 2001 DeckTech.txt	PCor_ROps_Wisniewski_DS_2001_DeckTech.txt	application/xml	4874
 PCor ROps icebreath DS 2003 GPN.txt	PCor_ROps_icebreath_DS_2003_GPN.txt	application/xml	4808
@@ -27259,7 +27259,7 @@ PDS2 CC Chapin LS 2000 DeckTech.txt	PDS2_CC_Chapin_LS_2000_DeckTech.txt	applicat
 PDS2 CCT Hanudel DS 2000 DeckTech.txt	PDS2_CCT_Hanudel_DS_2000_DeckTech.txt	application/xml	4950
 PDS2 CCT Jeffery DS 2000 DeckTech.txt	PDS2_CCT_Jeffery_DS_2000_DeckTech.txt	application/xml	4658
 PDS2 CCT Jones DS 2000 DeckTech.txt	PDS2_CCT_Jones_DS_2000_DeckTech.txt	application/xml	5075
-PDS2 CCT bluecow DS 2004 GPN.txt	PDS2_CCT_bluecow_DS_2004_GPN.txt	application/xml	4428
+PDS2 CCT bluecow DS 2004 GPN.txt	PDS2_CCT_bluecow_DS_2004_GPN.txt	application/xml	4538
 PDS2 CCUPC Snider LS 2000 DeckTech.txt	PDS2_CCUPC_Snider_LS_2000_DeckTech.txt	application/xml	4602
 PDS2 CD Gold DS 2000 DeckTech.txt	PDS2_CD_Gold_DS_2000_DeckTech.txt	application/xml	4779
 PDS2 CDSE Smith DS 2000 DeckTech.txt	PDS2_CDSE_Smith_DS_2000_DeckTech.txt	application/xml	4755
@@ -27299,7 +27299,7 @@ PDS2 DBO Luhks LS 2000 DeckTech.txt	PDS2_DBO_Luhks_LS_2000_DeckTech.txt	applicat
 PDS2 DBO McClure LS 2000 DeckTech.txt	PDS2_DBO_McClure_LS_2000_DeckTech.txt	application/xml	4706
 PDS2 DBO Poster LS 2000 DeckTech.txt	PDS2_DBO_Poster_LS_2000_DeckTech.txt	application/xml	4949
 PDS2 DBO Schneuer LS 2000 DeckTech.txt	PDS2_DBO_Schneuer_LS_2000_DeckTech.txt	application/xml	4800
-PDS2 DBO egg LS 2004 GPN.txt	PDS2_DBO_egg_LS_2004_GPN.txt	application/xml	4444
+PDS2 DBO egg LS 2004 GPN.txt	PDS2_DBO_egg_LS_2004_GPN.txt	application/xml	4792
 PDS2 DL Hanson LS 2000 DeckTech.txt	PDS2_DL_Hanson_LS_2000_DeckTech.txt	application/xml	4572
 PDS2 DS2TR Foss DS 2000 DeckTech.txt	PDS2_DS2TR_Foss_DS_2000_DeckTech.txt	application/xml	5438
 PDS2 DS2TR Hardy DS 2000 Red32.txt	PDS2_DS2TR_Hardy_DS_2000_Red32.txt	application/xml	4890
@@ -27342,7 +27342,7 @@ PDS2 Deal Snider DS 2000 DeckTech.txt	PDS2_Deal_Snider_DS_2000_DeckTech.txt	appl
 PDS2 Deal Starling DS 2000 DeckTech.txt	PDS2_Deal_Starling_DS_2000_DeckTech.txt	application/xml	4859
 PDS2 Deal Tennet DS 2000 DeckTech.txt	PDS2_Deal_Tennet_DS_2000_DeckTech.txt	application/xml	4937
 PDS2 Deal Ybarrondo DS 2000 DeckTech.txt	PDS2_Deal_Ybarrondo_DS_2000_DeckTech.txt	application/xml	4798
-PDS2 Deal sniper222 DS 2004 GPN.txt	PDS2_Deal_sniper222_DS_2004_GPN.txt	application/xml	4593
+PDS2 Deal sniper222 DS 2004 GPN.txt	PDS2_Deal_sniper222_DS_2004_GPN.txt	application/xml	4793
 PDS2 Death Star Docking Bay 327 yodaind.txt	PDS2_Death_Star_Docking_Bay_327_yodaind.txt	application/xml	5038
 PDS2 Death Star War Room Defel-nator DS.txt	PDS2_Death_Star_War_Room_Defel-nator_DS.txt	application/xml	4407
 PDS2 DeathStar Allen DS 2000 7483.txt	PDS2_DeathStar_Allen_DS_2000_7483.txt	application/xml	4695
@@ -27358,8 +27358,8 @@ PDS2 DeathStar Parise DS 2000 11439.txt	PDS2_DeathStar_Parise_DS_2000_11439.txt	
 PDS2 DeathStar Parise DS 2000 DeckTech.txt	PDS2_DeathStar_Parise_DS_2000_DeckTech.txt	application/xml	4930
 PDS2 DeathStar Stefanko DS 2000 DeckTech.txt	PDS2_DeathStar_Stefanko_DS_2000_DeckTech.txt	application/xml	5017
 PDS2 DeathStar Wene DS 1999 DeckTech.txt	PDS2_DeathStar_Wene_DS_1999_DeckTech.txt	application/xml	4842
-PDS2 DeathStar sniper222 DS 2004 5832.txt	PDS2_DeathStar_sniper222_DS_2004_5832.txt	application/xml	4491
-PDS2 DeathStar sniper222 DS 2004 GPN.txt	PDS2_DeathStar_sniper222_DS_2004_GPN.txt	application/xml	4559
+PDS2 DeathStar sniper222 DS 2004 5832.txt	PDS2_DeathStar_sniper222_DS_2004_5832.txt	application/xml	4776
+PDS2 DeathStar sniper222 DS 2004 GPN.txt	PDS2_DeathStar_sniper222_DS_2004_GPN.txt	application/xml	4828
 PDS2 E B ghettO Holman LS 2000 DeckTech.txt	PDS2_E_B_ghettO_Holman_LS_2000_DeckTech.txt	application/xml	4571
 PDS2 E7IYLN Ball LS 2000 DeckTech.txt	PDS2_E7IYLN_Ball_LS_2000_DeckTech.txt	application/xml	4022
 PDS2 E7IYLNV2 Ball LS 2000 DeckTech.txt	PDS2_E7IYLNV2_Ball_LS_2000_DeckTech.txt	application/xml	4644
@@ -27438,9 +27438,9 @@ PDS2 Executor Main Corridor Rector DS.txt	PDS2_Executor_Main_Corridor_Rector_DS.
 PDS2 FO Riviere LS 2000 DeckTech.txt	PDS2_FO_Riviere_LS_2000_DeckTech.txt	application/xml	4573
 PDS2 Fondor Cute DS 2000 DeckTech.txt	PDS2_Fondor_Cute_DS_2000_DeckTech.txt	application/xml	4796
 PDS2 Fondor Hall DS 2000 DeckTech.txt	PDS2_Fondor_Hall_DS_2000_DeckTech.txt	application/xml	5015
-PDS2 Fondor bluecow DS 2004 5338.txt	PDS2_Fondor_bluecow_DS_2004_5338.txt	application/xml	4562
-PDS2 Fondor bluecow DS 2004 5362.txt	PDS2_Fondor_bluecow_DS_2004_5362.txt	application/xml	4657
-PDS2 Fondor bluecow DS 2004 GPN.txt	PDS2_Fondor_bluecow_DS_2004_GPN.txt	application/xml	4550
+PDS2 Fondor bluecow DS 2004 5338.txt	PDS2_Fondor_bluecow_DS_2004_5338.txt	application/xml	4655
+PDS2 Fondor bluecow DS 2004 5362.txt	PDS2_Fondor_bluecow_DS_2004_5362.txt	application/xml	4757
+PDS2 Fondor bluecow DS 2004 GPN.txt	PDS2_Fondor_bluecow_DS_2004_GPN.txt	application/xml	4871
 PDS2 HB Aasen LS 2000 11662.txt	PDS2_HB_Aasen_LS_2000_11662.txt	application/xml	4435
 PDS2 HB Aasen LS 2000 DeckTech.txt	PDS2_HB_Aasen_LS_2000_DeckTech.txt	application/xml	4445
 PDS2 HB Allen LS 2000 DeckTech.txt	PDS2_HB_Allen_LS_2000_DeckTech.txt	application/xml	4616
@@ -27699,7 +27699,7 @@ PDS2 LU LordBane LS 2003 GPN.txt	PDS2_LU_LordBane_LS_2003_GPN.txt	application/xm
 PDS2 LU McClure LS 2000 DeckTech.txt	PDS2_LU_McClure_LS_2000_DeckTech.txt	application/xml	4692
 PDS2 LU Myers LS 2000 DeckTech.txt	PDS2_LU_Myers_LS_2000_DeckTech.txt	application/xml	4741
 PDS2 LU Tennet LS 2000 DeckTech.txt	PDS2_LU_Tennet_LS_2000_DeckTech.txt	application/xml	4687
-PDS2 LU bluecow LS 2004 GPN.txt	PDS2_LU_bluecow_LS_2004_GPN.txt	application/xml	4265
+PDS2 LU bluecow LS 2004 GPN.txt	PDS2_LU_bluecow_LS_2004_GPN.txt	application/xml	4455
 PDS2 MBO Ceder LS 2000 DeckTech.txt	PDS2_MBO_Ceder_LS_2000_DeckTech.txt	application/xml	4849
 PDS2 MBO Fitzgerald LS 2000 DeckTech.txt	PDS2_MBO_Fitzgerald_LS_2000_DeckTech.txt	application/xml	4837
 PDS2 MC Dufresne LS 2000 DeckTech.txt	PDS2_MC_Dufresne_LS_2000_DeckTech.txt	application/xml	4498
@@ -27770,7 +27770,7 @@ PDS2 MPG Tomlinson LS 2000 11121.txt	PDS2_MPG_Tomlinson_LS_2000_11121.txt	applic
 PDS2 MPG Tomlinson LS 2000 DeckTech.txt	PDS2_MPG_Tomlinson_LS_2000_DeckTech.txt	application/xml	4635
 PDS2 MPG Wodicka LS 2000 DeckTech.txt	PDS2_MPG_Wodicka_LS_2000_DeckTech.txt	application/xml	4591
 PDS2 MPG Zdarsky LS 2000 DeckTech.txt	PDS2_MPG_Zdarsky_LS_2000_DeckTech.txt	application/xml	4818
-PDS2 MPG dude LS 2004 GPN.txt	PDS2_MPG_dude_LS_2004_GPN.txt	application/xml	4543
+PDS2 MPG dude LS 2004 GPN.txt	PDS2_MPG_dude_LS_2004_GPN.txt	application/xml	4655
 PDS2 MWYHL Arthur LS 2000 DeckTech.txt	PDS2_MWYHL_Arthur_LS_2000_DeckTech.txt	application/xml	4894
 PDS2 MWYHL Asselin LS 2000 Worlds.txt	PDS2_MWYHL_Asselin_LS_2000_Worlds.txt	application/xml	4885
 PDS2 MWYHL Ball LS 2000 DeckTech.txt	PDS2_MWYHL_Ball_LS_2000_DeckTech.txt	application/xml	4248
@@ -27785,7 +27785,7 @@ PDS2 MWYHL Carver LS 2000 DeckTech.txt	PDS2_MWYHL_Carver_LS_2000_DeckTech.txt	ap
 PDS2 MWYHL Clemens LS 2000 DeckTech.txt	PDS2_MWYHL_Clemens_LS_2000_DeckTech.txt	application/xml	4835
 PDS2 MWYHL Digiovanni LS 2000 DeckTech.txt	PDS2_MWYHL_Digiovanni_LS_2000_DeckTech.txt	application/xml	4823
 PDS2 MWYHL Fanchi LS 2000 DeckTech.txt	PDS2_MWYHL_Fanchi_LS_2000_DeckTech.txt	application/xml	4781
-PDS2 MWYHL Frodo LS 2004 GPN.txt	PDS2_MWYHL_Frodo_LS_2004_GPN.txt	application/xml	4359
+PDS2 MWYHL Frodo LS 2004 GPN.txt	PDS2_MWYHL_Frodo_LS_2004_GPN.txt	application/xml	4363
 PDS2 MWYHL Furgut LS 2000 DeckTech.txt	PDS2_MWYHL_Furgut_LS_2000_DeckTech.txt	application/xml	4964
 PDS2 MWYHL Giberti LS 2000 DeckTech.txt	PDS2_MWYHL_Giberti_LS_2000_DeckTech.txt	application/xml	4812
 PDS2 MWYHL Gravo LS 2000 DeckTech.txt	PDS2_MWYHL_Gravo_LS_2000_DeckTech.txt	application/xml	4662
@@ -27830,7 +27830,7 @@ PDS2 PO Snider DS 2000 DeckTech.txt	PDS2_PO_Snider_DS_2000_DeckTech.txt	applicat
 PDS2 PSP Blackford DS 2000 DeckTech.txt	PDS2_PSP_Blackford_DS_2000_DeckTech.txt	application/xml	4773
 PDS2 Profit Beal LS 2000 DeckTech.txt	PDS2_Profit_Beal_LS_2000_DeckTech.txt	application/xml	4890
 PDS2 Profit Bean LS 2000 DeckTech.txt	PDS2_Profit_Bean_LS_2000_DeckTech.txt	application/xml	4798
-PDS2 Profit Bkippel LS 2025 ROCS.txt	PDS2_Profit_Bkippel_LS_2025_ROCS.txt	application/xml	4695
+PDS2 Profit Bkippel LS 2025 ROCS.txt	PDS2_Profit_Bkippel_LS_2025_ROCS.txt	application/xml	4644
 PDS2 Profit Blackford LS 2000 DeckTech.txt	PDS2_Profit_Blackford_LS_2000_DeckTech.txt	application/xml	4516
 PDS2 Profit Brentson LS 2000 10507.txt	PDS2_Profit_Brentson_LS_2000_10507.txt	application/xml	4633
 PDS2 Profit Brentson LS 2000 DeckTech.txt	PDS2_Profit_Brentson_LS_2000_DeckTech.txt	application/xml	4619
@@ -27887,7 +27887,7 @@ PDS2 ROps Baker DS 2000 11187.txt	PDS2_ROps_Baker_DS_2000_11187.txt	application/
 PDS2 ROps Baker DS 2000 DeckTech.txt	PDS2_ROps_Baker_DS_2000_DeckTech.txt	application/xml	4853
 PDS2 ROps Ball DS 2000 DeckTech.txt	PDS2_ROps_Ball_DS_2000_DeckTech.txt	application/xml	4545
 PDS2 ROps Beauchamp DS 2000 DeckTech.txt	PDS2_ROps_Beauchamp_DS_2000_DeckTech.txt	application/xml	4810
-PDS2 ROps Bkippel DS 2025 ROCS.txt	PDS2_ROps_Bkippel_DS_2025_ROCS.txt	application/xml	4672
+PDS2 ROps Bkippel DS 2025 ROCS.txt	PDS2_ROps_Bkippel_DS_2025_ROCS.txt	application/xml	4615
 PDS2 ROps Brinkerhoff DS 2000 DeckTech.txt	PDS2_ROps_Brinkerhoff_DS_2000_DeckTech.txt	application/xml	4966
 PDS2 ROps Brown DS 2000 3153.txt	PDS2_ROps_Brown_DS_2000_3153.txt	application/xml	4891
 PDS2 ROps Brown DS 2000 DeckTech.txt	PDS2_ROps_Brown_DS_2000_DeckTech.txt	application/xml	4714
@@ -28004,7 +28004,7 @@ PDS2 SYCFA Gallo-Cornell DS 2000.txt	PDS2_SYCFA_Gallo-Cornell_DS_2000.txt	applic
 PDS2 SYCFA Giberti DS 2000 DeckTech.txt	PDS2_SYCFA_Giberti_DS_2000_DeckTech.txt	application/xml	4848
 PDS2 SYCFA Gray DS 2000 DeckTech.txt	PDS2_SYCFA_Gray_DS_2000_DeckTech.txt	application/xml	4871
 PDS2 SYCFA Jeffery DS 2000 DeckTech.txt	PDS2_SYCFA_Jeffery_DS_2000_DeckTech.txt	application/xml	4726
-PDS2 SYCFA Johnson DS 2025 ROCS.txt	PDS2_SYCFA_Johnson_DS_2025_ROCS.txt	application/xml	4731
+PDS2 SYCFA Johnson DS 2025 ROCS.txt	PDS2_SYCFA_Johnson_DS_2025_ROCS.txt	application/xml	4876
 PDS2 SYCFA Kawalsky DS 2000 DeckTech.txt	PDS2_SYCFA_Kawalsky_DS_2000_DeckTech.txt	application/xml	4765
 PDS2 SYCFA Ledwith DS 2000 DeckTech.txt	PDS2_SYCFA_Ledwith_DS_2000_DeckTech.txt	application/xml	4858
 PDS2 SYCFA Lewis DS 2000 DeckTech.txt	PDS2_SYCFA_Lewis_DS_2000_DeckTech.txt	application/xml	4738
@@ -28031,7 +28031,7 @@ PDS2 SYCFA Wodicka DS 2000 11005.txt	PDS2_SYCFA_Wodicka_DS_2000_11005.txt	applic
 PDS2 SYCFA Wodicka DS 2000 DeckTech.txt	PDS2_SYCFA_Wodicka_DS_2000_DeckTech.txt	application/xml	4746
 PDS2 SYCFA Woleske DS 2000 DeckTech.txt	PDS2_SYCFA_Woleske_DS_2000_DeckTech.txt	application/xml	5025
 PDS2 SYCFA Yap DS 2000 DeckTech.txt	PDS2_SYCFA_Yap_DS_2000_DeckTech.txt	application/xml	5188
-PDS2 SYCFA hdwgitm DS 2025 ROCS.txt	PDS2_SYCFA_hdwgitm_DS_2025_ROCS.txt	application/xml	4740
+PDS2 SYCFA hdwgitm DS 2025 ROCS.txt	PDS2_SYCFA_hdwgitm_DS_2025_ROCS.txt	application/xml	4885
 PDS2 Space It's Really Big JediPir.txt	PDS2_Space_It's_Really_Big_JediPir.txt	application/xml	4686
 PDS2 Space... It's Really Big... JediPir.txt	PDS2_Space..._It's_Really_Big..._JediPir.txt	application/xml	4576
 PDS2 Sullust McCabe LS 2000 DeckTech.txt	PDS2_Sullust_McCabe_LS_2000_DeckTech.txt	application/xml	4703
@@ -28083,7 +28083,7 @@ PDS2 TIGIH Stefanko LS 2000 DeckTech.txt	PDS2_TIGIH_Stefanko_LS_2000_DeckTech.tx
 PDS2 TIGIH Winkler LS 2000 8607.txt	PDS2_TIGIH_Winkler_LS_2000_8607.txt	application/xml	4800
 PDS2 TIGIH Winkler LS 2000 DeckTech.txt	PDS2_TIGIH_Winkler_LS_2000_DeckTech.txt	application/xml	4779
 PDS2 TIGIH ar2dee2 LS 2001 GPN.txt	PDS2_TIGIH_ar2dee2_LS_2001_GPN.txt	application/xml	4609
-PDS2 TJC bluecow DS 2004 GPN.txt	PDS2_TJC_bluecow_DS_2004_GPN.txt	application/xml	4394
+PDS2 TJC bluecow DS 2004 GPN.txt	PDS2_TJC_bluecow_DS_2004_GPN.txt	application/xml	4723
 PDS2 TRM Akesson LS 2000 DeckTech.txt	PDS2_TRM_Akesson_LS_2000_DeckTech.txt	application/xml	4771
 PDS2 TRM Digiovanni LS 2000 DeckTech.txt	PDS2_TRM_Digiovanni_LS_2000_DeckTech.txt	application/xml	4945
 PDS2 TRM Dong LS 2000 8782.txt	PDS2_TRM_Dong_LS_2000_8782.txt	application/xml	4933
@@ -28096,7 +28096,7 @@ PDS2 TRM Raveling LS 2000 DeckTech.txt	PDS2_TRM_Raveling_LS_2000_DeckTech.txt	ap
 PDS2 TRM Szklenski LS 2000 DeckTech.txt	PDS2_TRM_Szklenski_LS_2000_DeckTech.txt	application/xml	4624
 PDS2 TRM Terkovich LS 2000 DeckTech.txt	PDS2_TRM_Terkovich_LS_2000_DeckTech.txt	application/xml	4948
 PDS2 TRM Wodicka LS 2000 DeckTech.txt	PDS2_TRM_Wodicka_LS_2000_DeckTech.txt	application/xml	4704
-PDS2 TRM mwfendt LS 2025 ROCS.txt	PDS2_TRM_mwfendt_LS_2025_ROCS.txt	application/xml	4811
+PDS2 TRM mwfendt LS 2025 ROCS.txt	PDS2_TRM_mwfendt_LS_2025_ROCS.txt	application/xml	4715
 PDS2 TTS Grover LS 2000 DeckTech.txt	PDS2_TTS_Grover_LS_2000_DeckTech.txt	application/xml	4666
 PDS2 TatJP Bliffert DS 2000 10039.txt	PDS2_TatJP_Bliffert_DS_2000_10039.txt	application/xml	4756
 PDS2 TatJP Bliffert DS 2000 DeckTech.txt	PDS2_TatJP_Bliffert_DS_2000_DeckTech.txt	application/xml	4753
@@ -28105,7 +28105,7 @@ PDS2 TatJP Digiovanni DS 2000 DeckTech.txt	PDS2_TatJP_Digiovanni_DS_2000_DeckTec
 PDS2 TatJP George DS 2000 10243.txt	PDS2_TatJP_George_DS_2000_10243.txt	application/xml	4961
 PDS2 TatJP George DS 2000 DeckTech.txt	PDS2_TatJP_George_DS_2000_DeckTech.txt	application/xml	5000
 PDS2 TatJP Rigsby DS 2000 DeckTech.txt	PDS2_TatJP_Rigsby_DS_2000_DeckTech.txt	application/xml	4636
-PDS2 TatJP bluecow DS 2004 GPN.txt	PDS2_TatJP_bluecow_DS_2004_GPN.txt	application/xml	4560
+PDS2 TatJP bluecow DS 2004 GPN.txt	PDS2_TatJP_bluecow_DS_2004_GPN.txt	application/xml	4785
 PDS2 The Empire's Best Pilots Hardy DS.txt	PDS2_The_Empire's_Best_Pilots_Hardy_DS.txt	application/xml	5148
 PDS2 The Power of the Lightside Visage L.txt	PDS2_The_Power_of_the_Lightside_Visage_L.txt	application/xml	10062
 PDS2 Third Anthology Updated Echo Base O.txt	PDS2_Third_Anthology_Updated_Echo_Base_O.txt	application/xml	4276
@@ -28435,7 +28435,7 @@ PEndor HB Rider LS 2000 4327.txt	PEndor_HB_Rider_LS_2000_4327.txt	application/xm
 PEndor HB Rider LS 2000 DeckTech.txt	PEndor_HB_Rider_LS_2000_DeckTech.txt	application/xml	4611
 PEndor HB Rubin LS 2000 DeckTech.txt	PEndor_HB_Rubin_LS_2000_DeckTech.txt	application/xml	4447
 PEndor HB Shepherd LS 2000 DeckTech.txt	PEndor_HB_Shepherd_LS_2000_DeckTech.txt	application/xml	4675
-PEndor HB Skali LS 2001 OuterRim.txt	PEndor_HB_Skali_LS_2001_OuterRim.txt	application/xml	4338
+PEndor HB Skali LS 2001 OuterRim.txt	PEndor_HB_Skali_LS_2001_OuterRim.txt	application/xml	4413
 PEndor HB Sonnenburg LS 1999 DeckTech.txt	PEndor_HB_Sonnenburg_LS_1999_DeckTech.txt	application/xml	4652
 PEndor HB Szklenski LS 1999 DeckTech.txt	PEndor_HB_Szklenski_LS_1999_DeckTech.txt	application/xml	4499
 PEndor HB Szklenski LS 2000 DeckTech.txt	PEndor_HB_Szklenski_LS_2000_DeckTech.txt	application/xml	4543
@@ -29223,7 +29223,7 @@ PHoth Holo-Assault Woodland DS 1997.txt	PHoth_Holo-Assault_Woodland_DS_1997.txt	
 PHoth No Risk Force Drain Deck Bader LS.txt	PHoth_No_Risk_Force_Drain_Deck_Bader_LS.txt	application/xml	4641
 PHoth Non-Pilots Need Not Apply Crosby D.txt	PHoth_Non-Pilots_Need_Not_Apply_Crosby_D.txt	application/xml	4886
 PHoth The Bith Deck Schlichting LS 1997.txt	PHoth_The_Bith_Deck_Schlichting_LS_1997.txt	application/xml	4551
-PHoth Turning to the Dark Side Pays Off.txt	PHoth_Turning_to_the_Dark_Side_Pays_Off.txt	application/xml	4537
+PHoth Turning to the Dark Side Pays Off.txt	PHoth_Turning_to_the_Dark_Side_Pays_Off.txt	application/xml	4978
 PHoth Vaderless Inexpensive Killer Deck.txt	PHoth_Vaderless_Inexpensive_Killer_Deck.txt	application/xml	4822
 PHoth You Have HOW Many Corvettes Lam L.txt	PHoth_You_Have_HOW_Many_Corvettes_Lam_L.txt	application/xml	4377
 PJP Allen's Deck of Jabba's Madness Dive.txt	PJP_Allen's_Deck_of_Jabba's_Madness_Dive.txt	application/xml	4514
@@ -29276,7 +29276,7 @@ POVS1 Court Hayward LS 2002 DeckTech.txt	POVS1_Court_Hayward_LS_2002_DeckTech.tx
 POVS1 Court Jewell LS 2001 DeckTech.txt	POVS1_Court_Jewell_LS_2001_DeckTech.txt	application/xml	4800
 POVS1 Court Shewski LS 2002 GPN.txt	POVS1_Court_Shewski_LS_2002_GPN.txt	application/xml	5211
 POVS1 Court Wright LS 2002 DeckTech.txt	POVS1_Court_Wright_LS_2002_DeckTech.txt	application/xml	4903
-POVS1 Deal Atkin DS 2002 DeckTech.txt	POVS1_Deal_Atkin_DS_2002_DeckTech.txt	application/xml	4760
+POVS1 Deal Atkin DS 2002 DeckTech.txt	POVS1_Deal_Atkin_DS_2002_DeckTech.txt	application/xml	5185
 POVS1 Deal Bastard DS 2002 ThisDeal.txt	POVS1_Deal_Bastard_DS_2002_ThisDeal.txt	application/xml	4777
 POVS1 Deal Frankino DS 2001 DeckTech.txt	POVS1_Deal_Frankino_DS_2001_DeckTech.txt	application/xml	4759
 POVS1 Deal GPNA DS 2002 ThisDeal.txt	POVS1_Deal_GPNA_DS_2002_ThisDeal.txt	application/xml	5118
@@ -29352,6 +29352,7 @@ POVS1 HB Tino LS 2002 VSCOurMo.txt	POVS1_HB_Tino_LS_2002_VSCOurMo.txt	applicatio
 POVS1 HB Tsung LS 2003 GPN.txt	POVS1_HB_Tsung_LS_2003_GPN.txt	application/xml	4607
 POVS1 HB Walker LS 2002 DeckTech.txt	POVS1_HB_Walker_LS_2002_DeckTech.txt	application/xml	5261
 POVS1 HB Weigold LS 2002 21505.txt	POVS1_HB_Weigold_LS_2002_21505.txt.c7d68a9e6d1a	application/xml	4858
+POVS1 HB Weigold LS 2002 DeckTech.txt	POVS1_HB_Weigold_LS_2002_DeckTech.txt.db967dec984a	application/xml	4691
 POVS1 HB dude LS 2003 GPN.txt	POVS1_HB_dude_LS_2003_GPN.txt	application/xml	5932
 POVS1 HD Aves DS 2003 HuntDown.txt	POVS1_HD_Aves_DS_2003_HuntDown.txt	application/xml	5460
 POVS1 HD F-Funk DS 2003 GPN.txt	POVS1_HD_F-Funk_DS_2003_GPN.txt	application/xml	4999
@@ -29361,7 +29362,7 @@ POVS1 HD Herrin DS 2002 20958.txt	POVS1_HD_Herrin_DS_2002_20958.txt	application/
 POVS1 HD Herrin DS 2002 DeckTech.txt	POVS1_HD_Herrin_DS_2002_DeckTech.txt	application/xml	4811
 POVS1 HD Hoth DS 2003 GPN.txt	POVS1_HD_Hoth_DS_2003_GPN.txt	application/xml	5054
 POVS1 HD Hoth DS 2003 KillThos.txt	POVS1_HD_Hoth_DS_2003_KillThos.txt	application/xml	4982
-POVS1 HD Lusankya DS 2003 GPN.txt	POVS1_HD_Lusankya_DS_2003_GPN.txt	application/xml	4743
+POVS1 HD Lusankya DS 2003 GPN.txt	POVS1_HD_Lusankya_DS_2003_GPN.txt	application/xml	5850
 POVS1 HD Manley DS 2002 DeckTech.txt	POVS1_HD_Manley_DS_2002_DeckTech.txt	application/xml	5146
 POVS1 HD Mathews DS 2002 DeckTech.txt	POVS1_HD_Mathews_DS_2002_DeckTech.txt	application/xml	5279
 POVS1 HD Papp DS 2002 DeckTech.txt	POVS1_HD_Papp_DS_2002_DeckTech.txt	application/xml	5938
@@ -29410,7 +29411,7 @@ POVS1 Legal Kline DS 2002 DeckTech.txt	POVS1_Legal_Kline_DS_2002_DeckTech.txt	ap
 POVS1 Legal Martin DS 2002 DeckTech.txt	POVS1_Legal_Martin_DS_2002_DeckTech.txt	application/xml	4513
 POVS1 Legal Seymour DS 2002 DeckTech.txt	POVS1_Legal_Seymour_DS_2002_DeckTech.txt	application/xml	5180
 POVS1 Legal Taylor DS 2002 DeckTech.txt	POVS1_Legal_Taylor_DS_2002_DeckTech.txt	application/xml	5739
-POVS1 Legal icebreath DS 2003 GPN.txt	POVS1_Legal_icebreath_DS_2003_GPN.txt	application/xml	4489
+POVS1 Legal icebreath DS 2003 GPN.txt	POVS1_Legal_icebreath_DS_2003_GPN.txt	application/xml	5147
 POVS1 Legal icebreath DS 2004 GPN.txt	POVS1_Legal_icebreath_DS_2004_GPN.txt	application/xml	5062
 POVS1 Legal karrde DS 2003 BlueChee.txt	POVS1_Legal_karrde_DS_2003_BlueChee.txt	application/xml	4804
 POVS1 Legal karrde DS 2003 GPN.txt	POVS1_Legal_karrde_DS_2003_GPN.txt	application/xml	5401
@@ -29633,7 +29634,7 @@ POVS2 BHBM Revelation DS 2003 Thanksfo.txt	POVS2_BHBM_Revelation_DS_2003_Thanksf
 POVS2 BHBM spideyguy0 DS 2002 GPN.txt	POVS2_BHBM_spideyguy0_DS_2002_GPN.txt	application/xml	6481
 POVS2 BHBM spideyguy0 DS 2003 GPN.txt	POVS2_BHBM_spideyguy0_DS_2003_GPN.txt	application/xml	5264
 POVS2 BHBM well. DS 2002 GPN.txt	POVS2_BHBM_well._DS_2002_GPN.txt	application/xml	5208
-POVS2 Big One Asteroid Cave Or Space Sl.txt	POVS2_Big_One_Asteroid_Cave_Or_Space_Sl.txt	application/xml	4117
+POVS2 Big One Asteroid Cave Or Space Sl.txt	POVS2_Big_One_Asteroid_Cave_Or_Space_Sl.txt	application/xml	4828
 POVS2 CCT Leezeldafuzz DS 2003 LeesCarb.txt	POVS2_CCT_Leezeldafuzz_DS_2003_LeesCarb.txt	application/xml	5410
 POVS2 CCT Vader1000 DS 2003 GPN.txt	POVS2_CCT_Vader1000_DS_2003_GPN.txt	application/xml	5349
 POVS2 CCT cirone a03 DS 2002 GPN.txt	POVS2_CCT_cirone_a03_DS_2002_GPN.txt	application/xml	5097
@@ -29642,7 +29643,7 @@ POVS2 DLS Krueger DS 2002 24104.txt	POVS2_DLS_Krueger_DS_2002_24104.txt	applicat
 POVS2 DLS Krueger DS 2002 DeckTech.txt	POVS2_DLS_Krueger_DS_2002_DeckTech.txt	application/xml	4799
 POVS2 DS2TR STAR DS 2003 BringHim.txt	POVS2_DS2TR_STAR_DS_2003_BringHim.txt	application/xml	5227
 POVS2 Dagobah Bog Clearing mrwaltdog LS.txt	POVS2_Dagobah_Bog_Clearing_mrwaltdog_LS.txt	application/xml	4957
-POVS2 Dagobah Cave icebreath DS 2003.txt	POVS2_Dagobah_Cave_icebreath_DS_2003.txt	application/xml	4967
+POVS2 Dagobah Cave icebreath DS 2003.txt	POVS2_Dagobah_Cave_icebreath_DS_2003.txt	application/xml	5585
 POVS2 Dantooine Base Operations annakins.txt	POVS2_Dantooine_Base_Operations_annakins.txt	application/xml	5137
 POVS2 Deal Davis DS 2002 DeckTech.txt	POVS2_Deal_Davis_DS_2002_DeckTech.txt	application/xml	5061
 POVS2 Deal Defel-nator DS 2002 GPN.txt	POVS2_Deal_Defel-nator_DS_2002_GPN.txt	application/xml	4625
@@ -29743,7 +29744,7 @@ POVS2 ROps catman421 DS 2003 GPN.txt	POVS2_ROps_catman421_DS_2003_GPN.txt	applic
 POVS2 ROps dude DS 2003 Imperial.txt	POVS2_ROps_dude_DS_2003_Imperial.txt	application/xml	5067
 POVS2 ROps dude DS 2003 RedUnifo.txt	POVS2_ROps_dude_DS_2003_RedUnifo.txt	application/xml	5039
 POVS2 ROps icebreath DS 2003 GPN.txt	POVS2_ROps_icebreath_DS_2003_GPN.txt	application/xml	5291
-POVS2 ROps icebreath DS 2003 Ralltiir.txt	POVS2_ROps_icebreath_DS_2003_Ralltiir.txt	application/xml	4965
+POVS2 ROps icebreath DS 2003 Ralltiir.txt	POVS2_ROps_icebreath_DS_2003_Ralltiir.txt	application/xml	6527
 POVS2 RTP Darkelf2000 LS 2003 Jailbrea.txt	POVS2_RTP_Darkelf2000_LS_2003_Jailbrea.txt	application/xml	5055
 POVS2 RTP Revelation LS 2002 Buttheyl.txt	POVS2_RTP_Revelation_LS_2002_Buttheyl.txt	application/xml	5912
 POVS2 RTP Revelation LS 2002 GPN.txt	POVS2_RTP_Revelation_LS_2002_GPN.txt	application/xml	6123
@@ -29793,29 +29794,29 @@ POVS2 WHT Lusankya LS 2003 LSLSC.txt	POVS2_WHT_Lusankya_LS_2003_LSLSC.txt	applic
 POVS2 WYS Mann LS 2002 DeckTech.txt	POVS2_WYS_Mann_LS_2002_DeckTech.txt	application/xml	4927
 POVS2 WYS Shewski LS 2003 GPN.txt	POVS2_WYS_Shewski_LS_2003_GPN.txt	application/xml	5561
 POVS2 WYS icebreath LS 2003 GPN.txt	POVS2_WYS_icebreath_LS_2003_GPN.txt	application/xml	5275
-POVS3 AOBS 100000101 DS 2003 Shadowso 4800.txt	POVS3_AOBS_100000101_DS_2003_Shadowso_4800.txt	application/xml	4278
-POVS3 AOBS 100000101 DS 2003 Shadowso.txt	POVS3_AOBS_100000101_DS_2003_Shadowso.txt	application/xml	4252
-POVS3 AOBS AdmiralThrawn36 DS 2003 GPN.txt	POVS3_AOBS_AdmiralThrawn36_DS_2003_GPN.txt	application/xml	4046
-POVS3 AOBS AdmiralThrawn36 DS 2003 InfoAgen.txt	POVS3_AOBS_AdmiralThrawn36_DS_2003_InfoAgen.txt	application/xml	4158
+POVS3 AOBS 100000101 DS 2003 Shadowso 4800.txt	POVS3_AOBS_100000101_DS_2003_Shadowso_4800.txt	application/xml	5969
+POVS3 AOBS 100000101 DS 2003 Shadowso.txt	POVS3_AOBS_100000101_DS_2003_Shadowso.txt	application/xml	6208
+POVS3 AOBS AdmiralThrawn36 DS 2003 GPN.txt	POVS3_AOBS_AdmiralThrawn36_DS_2003_GPN.txt	application/xml	5538
+POVS3 AOBS AdmiralThrawn36 DS 2003 InfoAgen.txt	POVS3_AOBS_AdmiralThrawn36_DS_2003_InfoAgen.txt	application/xml	5316
 POVS3 AOBS Assassin DS 2003 GPN.txt	POVS3_AOBS_Assassin_DS_2003_GPN.txt	application/xml	5454
-POVS3 AOBS Darkelf2000 DS 2003 BlackSun 4775.txt	POVS3_AOBS_Darkelf2000_DS_2003_BlackSun_4775.txt	application/xml	4516
-POVS3 AOBS Darkelf2000 DS 2003 BlackSun.txt	POVS3_AOBS_Darkelf2000_DS_2003_BlackSun.txt	application/xml	4365
-POVS3 AOBS Hoth DS 2003 GPN.txt	POVS3_AOBS_Hoth_DS_2003_GPN.txt	application/xml	4190
-POVS3 AOBS Kun DS 2003 Vengence.txt	POVS3_AOBS_Kun_DS_2003_Vengence.txt	application/xml	4451
+POVS3 AOBS Darkelf2000 DS 2003 BlackSun 4775.txt	POVS3_AOBS_Darkelf2000_DS_2003_BlackSun_4775.txt	application/xml	5516
+POVS3 AOBS Darkelf2000 DS 2003 BlackSun.txt	POVS3_AOBS_Darkelf2000_DS_2003_BlackSun.txt	application/xml	5526
+POVS3 AOBS Hoth DS 2003 GPN.txt	POVS3_AOBS_Hoth_DS_2003_GPN.txt	application/xml	6406
+POVS3 AOBS Kun DS 2003 Vengence.txt	POVS3_AOBS_Kun_DS_2003_Vengence.txt	application/xml	5303
 POVS3 AOBS Revelation DS 2003 DarkerNo 4740.txt	POVS3_AOBS_Revelation_DS_2003_DarkerNo_4740.txt	application/xml	7037
 POVS3 AOBS Revelation DS 2003 GPN.txt	POVS3_AOBS_Revelation_DS_2003_GPN.txt	application/xml	5307
 POVS3 AOBS Shewski DS 2003 GPN.txt	POVS3_AOBS_Shewski_DS_2003_GPN.txt	application/xml	5587
 POVS3 AOBS TheOutlawTorn DS 2003 GPN.txt	POVS3_AOBS_TheOutlawTorn_DS_2003_GPN.txt	application/xml	5944
 POVS3 AOBS challenger DS 2003 GPN.txt	POVS3_AOBS_challenger_DS_2003_GPN.txt	application/xml	6573
 POVS3 AOBS dude DS 2003 GPN.txt	POVS3_AOBS_dude_DS_2003_GPN.txt	application/xml	5525
-POVS3 AOBS icebreath DS 2003 BlackSun.txt	POVS3_AOBS_icebreath_DS_2003_BlackSun.txt	application/xml	4950
-POVS3 AOBS icebreath DS 2003 GPN.txt	POVS3_AOBS_icebreath_DS_2003_GPN.txt	application/xml	5234
+POVS3 AOBS icebreath DS 2003 BlackSun.txt	POVS3_AOBS_icebreath_DS_2003_BlackSun.txt	application/xml	6014
+POVS3 AOBS icebreath DS 2003 GPN.txt	POVS3_AOBS_icebreath_DS_2003_GPN.txt	application/xml	5415
 POVS3 BHBM Revelation DS 2003 AtLastWe.txt	POVS3_BHBM_Revelation_DS_2003_AtLastWe.txt	application/xml	6252
 POVS3 BHBM Revelation DS 2003 FromScra.txt	POVS3_BHBM_Revelation_DS_2003_FromScra.txt	application/xml	6774
 POVS3 BHBM Revelation DS 2003 GPN.txt	POVS3_BHBM_Revelation_DS_2003_GPN.txt	application/xml	6568
 POVS3 BHBM challenger DS 2003 GPN.txt	POVS3_BHBM_challenger_DS_2003_GPN.txt	application/xml	6183
 POVS3 BHBM corky jbs DS 2003 GPN.txt	POVS3_BHBM_corky_jbs_DS_2003_GPN.txt	application/xml	5619
-POVS3 CCT LordHoban DS 2003 GPN.txt	POVS3_CCT_LordHoban_DS_2003_GPN.txt	application/xml	4401
+POVS3 CCT LordHoban DS 2003 GPN.txt	POVS3_CCT_LordHoban_DS_2003_GPN.txt	application/xml	5639
 POVS3 CCT Zodus DS 2003 GPN.txt	POVS3_CCT_Zodus_DS_2003_GPN.txt	application/xml	5481
 POVS3 CCT hunter6 DS 2003 CarbonFr.txt	POVS3_CCT_hunter6_DS_2003_CarbonFr.txt	application/xml	6032
 POVS3 CCT hunter6 DS 2003 GPN.txt	POVS3_CCT_hunter6_DS_2003_GPN.txt	application/xml	6134
@@ -29839,7 +29840,7 @@ POVS3 Dantooine Base Operations Bob LS.txt	POVS3_Dantooine_Base_Operations_Bob_L
 POVS3 Dantooine Base Operations Rickynum.txt	POVS3_Dantooine_Base_Operations_Rickynum.txt	application/xml	5692
 POVS3 Dantooine Base Operations Shewski.txt	POVS3_Dantooine_Base_Operations_Shewski.txt	application/xml	5410
 POVS3 Dantooine Base Operations Spooky).txt	POVS3_Dantooine_Base_Operations_Spooky).txt	application/xml	4807
-POVS3 Dantooine Base Operations annakins.txt	POVS3_Dantooine_Base_Operations_annakins.txt	application/xml	4432
+POVS3 Dantooine Base Operations annakins.txt	POVS3_Dantooine_Base_Operations_annakins.txt	application/xml	5350
 POVS3 Dantooine Base Operations slim1256.txt	POVS3_Dantooine_Base_Operations_slim1256.txt	application/xml	5261
 POVS3 Dantooine Base Operations spideygu.txt	POVS3_Dantooine_Base_Operations_spideygu.txt	application/xml	6207
 POVS3 Deal Dengar876 DS 2003 GPN.txt	POVS3_Deal_Dengar876_DS_2003_GPN.txt	application/xml	4934
@@ -29899,7 +29900,7 @@ POVS3 ISB Lusankya DS 2003 ISBOpson.txt	POVS3_ISB_Lusankya_DS_2003_ISBOpson.txt	
 POVS3 ISB Rickynumber24 DS 2003 RumorOps.txt	POVS3_ISB_Rickynumber24_DS_2003_RumorOps.txt	application/xml	6044
 POVS3 ISB Seatbelt DS 2003 ISBwithR.txt	POVS3_ISB_Seatbelt_DS_2003_ISBwithR.txt	application/xml	4759
 POVS3 ISB Shewski DS 2003 BlackOps.txt	POVS3_ISB_Shewski_DS_2003_BlackOps.txt	application/xml	5575
-POVS3 ISB Solusar DS 2003 GPN.txt	POVS3_ISB_Solusar_DS_2003_GPN.txt	application/xml	3885
+POVS3 ISB Solusar DS 2003 GPN.txt	POVS3_ISB_Solusar_DS_2003_GPN.txt	application/xml	5278
 POVS3 ISB Solusar DS 2003 PlayersP.txt	POVS3_ISB_Solusar_DS_2003_PlayersP.txt	application/xml	6180
 POVS3 ISB Wedge231 DS 2003 GPN.txt	POVS3_ISB_Wedge231_DS_2003_GPN.txt	application/xml	4993
 POVS3 ISB cardshark7386 DS 2003 GPN.txt	POVS3_ISB_cardshark7386_DS_2003_GPN.txt	application/xml	5512
@@ -29945,7 +29946,7 @@ POVS3 Massassi Base Operations Taran Wan Revamped.txt	POVS3_Massassi_Base_Operat
 POVS3 Massassi Base Operations Taran Wan.txt	POVS3_Massassi_Base_Operations_Taran_Wan.txt	application/xml	5834
 POVS3 Massassi Base Operations billybobb.txt	POVS3_Massassi_Base_Operations_billybobb.txt	application/xml	5984
 POVS3 Massassi Base Operations catman421.txt	POVS3_Massassi_Base_Operations_catman421.txt	application/xml	5006
-POVS3 NMNPND Consoli DS 2002 DeckTech.txt	POVS3_NMNPND_Consoli_DS_2002_DeckTech.txt	application/xml	4563
+POVS3 NMNPND Consoli DS 2002 DeckTech.txt	POVS3_NMNPND_Consoli_DS_2002_DeckTech.txt	application/xml	6514
 POVS3 NMNPND Desnoy DS 2003 GPN.txt	POVS3_NMNPND_Desnoy_DS_2003_GPN.txt	application/xml	5119
 POVS3 NMNPND Revelation DS 2003 GPN.txt	POVS3_NMNPND_Revelation_DS_2003_GPN.txt	application/xml	6567
 POVS3 NMNPND Revelation DS 2003 Lightnin 4172.txt	POVS3_NMNPND_Revelation_DS_2003_Lightnin_4172.txt	application/xml	6560
@@ -29980,7 +29981,7 @@ POVS3 QMC icebreath LS 2003 GodsAndG.txt	POVS3_QMC_icebreath_LS_2003_GodsAndG.tx
 POVS3 QMC icebreath LS 2003 QMCBeats.txt	POVS3_QMC_icebreath_LS_2003_QMCBeats.txt	application/xml	5157
 POVS3 QMC xcshort LS 2003 GPN.txt	POVS3_QMC_xcshort_LS_2003_GPN.txt	application/xml	5086
 POVS3 QMC xcshort LS 2003 TheCloud.txt	POVS3_QMC_xcshort_LS_2003_TheCloud.txt	application/xml	5671
-POVS3 ROps Tsung DS 2003 GPN.txt	POVS3_ROps_Tsung_DS_2003_GPN.txt	application/xml	4443
+POVS3 ROps Tsung DS 2003 GPN.txt	POVS3_ROps_Tsung_DS_2003_GPN.txt	application/xml	4652
 POVS3 RST snoovabith LS 2002 GPN.txt	POVS3_RST_snoovabith_LS_2002_GPN.txt	application/xml	5502
 POVS3 RTP Blackford LS 2002 DeckTech.txt	POVS3_RTP_Blackford_LS_2002_DeckTech.txt	application/xml	4875
 POVS3 RTP DarthVader,AOE LS 2003 GPN.txt	POVS3_RTP_DarthVader,AOE_LS_2003_GPN.txt	application/xml	5932
@@ -30024,14 +30025,14 @@ POVS3 The Hyperdrive Generator's Gone xc THIGV3.txt	POVS3_The_Hyperdrive_Generat
 POVS3 The Hyperdrive Generator's Gone xc.txt	POVS3_The_Hyperdrive_Generator's_Gone_xc.txt	application/xml	5071
 POVS3 Vile AdmiralThrawn36 DS 2003 CourtEvo.txt	POVS3_Vile_AdmiralThrawn36_DS_2003_CourtEvo.txt	application/xml	5662
 POVS3 Vile Antillies DS 2003 Yetanoth.txt	POVS3_Vile_Antillies_DS_2003_Yetanoth.txt	application/xml	5038
-POVS3 Vile Antillies DS 2003 courtoft.txt	POVS3_Vile_Antillies_DS_2003_courtoft.txt	application/xml	5231
+POVS3 Vile Antillies DS 2003 courtoft.txt	POVS3_Vile_Antillies_DS_2003_courtoft.txt	application/xml	5259
 POVS3 Vile DarthVader,AOE DS 2002 GPN.txt	POVS3_Vile_DarthVader,AOE_DS_2002_GPN.txt	application/xml	4880
-POVS3 Vile Gamgee DS 2003 AnEntire.txt	POVS3_Vile_Gamgee_DS_2003_AnEntire.txt	application/xml	4624
+POVS3 Vile Gamgee DS 2003 AnEntire.txt	POVS3_Vile_Gamgee_DS_2003_AnEntire.txt	application/xml	6324
 POVS3 Vile Gamgee DS 2003 GPN.txt	POVS3_Vile_Gamgee_DS_2003_GPN.txt	application/xml	5464
 POVS3 Vile Gamgee DS 2003 WeDONeed 4463.txt	POVS3_Vile_Gamgee_DS_2003_WeDONeed_4463.txt	application/xml	6595
 POVS3 Vile Gamgee DS 2003 WeDONeed 4515.txt	POVS3_Vile_Gamgee_DS_2003_WeDONeed_4515.txt	application/xml	5864
 POVS3 Vile Gamgee DS 2003 WeDoNeed.txt	POVS3_Vile_Gamgee_DS_2003_WeDoNeed.txt	application/xml	5298
-POVS3 Vile Gamgee DS 2004 GPN.txt	POVS3_Vile_Gamgee_DS_2004_GPN.txt	application/xml	4459
+POVS3 Vile Gamgee DS 2004 GPN.txt	POVS3_Vile_Gamgee_DS_2004_GPN.txt	application/xml	6578
 POVS3 Vile LordHoban DS 2003 GPN.txt	POVS3_Vile_LordHoban_DS_2003_GPN.txt	application/xml	6257
 POVS3 Vile LordHoban DS 2003 JabbasHi 4420.txt	POVS3_Vile_LordHoban_DS_2003_JabbasHi_4420.txt	application/xml	6570
 POVS3 Vile LordHoban DS 2003 JabbasHi.txt	POVS3_Vile_LordHoban_DS_2003_JabbasHi.txt	application/xml	6308
@@ -30095,8 +30096,8 @@ POVS6 Deal icebreath DS 2004 GPN.txt	POVS6_Deal_icebreath_DS_2004_GPN.txt	applic
 POVS6 Deal vader12 DS 2004 GPN.txt	POVS6_Deal_vader12_DS_2004_GPN.txt	application/xml	5101
 POVS6 DeathStar thehooky DS 2004 GPN.txt	POVS6_DeathStar_thehooky_DS_2004_GPN.txt	application/xml	5187
 POVS6 EOps icebreath DS 2004 GPN.txt	POVS6_EOps_icebreath_DS_2004_GPN.txt	application/xml	5312
-POVS6 HB Black wraith LS 2004 5462.txt	POVS6_HB_Black_wraith_LS_2004_5462.txt	application/xml	4641
-POVS6 HB Black wraith LS 2004 GPN.txt	POVS6_HB_Black_wraith_LS_2004_GPN.txt	application/xml	4629
+POVS6 HB Black wraith LS 2004 5462.txt	POVS6_HB_Black_wraith_LS_2004_5462.txt	application/xml	5468
+POVS6 HB Black wraith LS 2004 GPN.txt	POVS6_HB_Black_wraith_LS_2004_GPN.txt	application/xml	5456
 POVS6 HB Quick LS 2004 GPN.txt	POVS6_HB_Quick_LS_2004_GPN.txt	application/xml	5264
 POVS6 HB Shewski LS 2004 GPN.txt	POVS6_HB_Shewski_LS_2004_GPN.txt	application/xml	5421
 POVS6 HB thehooky LS 2004 GPN.txt	POVS6_HB_thehooky_LS_2004_GPN.txt	application/xml	5572
@@ -30488,7 +30489,7 @@ PR2 EOps Wodicka DS 2001 DeckTech.txt	PR2_EOps_Wodicka_DS_2001_DeckTech.txt	appl
 PR2 EOps Wright DS 2001 DeckTech.txt	PR2_EOps_Wright_DS_2001_DeckTech.txt	application/xml	4977
 PR2 ESFPE Hector LS 2001 DeckTech.txt	PR2_ESFPE_Hector_LS_2001_DeckTech.txt	application/xml	4727
 PR2 ESFV2 Hector LS 2001 DeckTech.txt	PR2_ESFV2_Hector_LS_2001_DeckTech.txt	application/xml	4654
-PR2 Endor Back Door Wicket LS 2002 GPN.txt	PR2_Endor_Back_Door_Wicket_LS_2002_GPN.txt	application/xml	4342
+PR2 Endor Back Door Wicket LS 2002 GPN.txt	PR2_Endor_Back_Door_Wicket_LS_2002_GPN.txt	application/xml	4501
 PR2 Executor Control Station TheJungus.txt	PR2_Executor_Control_Station_TheJungus.txt	application/xml	4608
 PR2 FOS Hyde DS 2001 DeckTech.txt	PR2_FOS_Hyde_DS_2001_DeckTech.txt	application/xml	4890
 PR2 Fondor Montgomery DS 2001 DeckTech.txt	PR2_Fondor_Montgomery_DS_2001_DeckTech.txt	application/xml	4863
@@ -31245,7 +31246,7 @@ PR3 AOBS Clark DS 2001 DeckTech.txt	PR3_AOBS_Clark_DS_2001_DeckTech.txt	applicat
 PR3 AOBS Seymour DS 2001 DeckTech.txt	PR3_AOBS_Seymour_DS_2001_DeckTech.txt	application/xml	5788
 PR3 AOBS craiger186 DS 2001 GPN.txt	PR3_AOBS_craiger186_DS_2001_GPN.txt	application/xml	5708
 PR3 BHBM .prototype. DS 2001 DeckTech.txt	PR3_BHBM_.prototype._DS_2001_DeckTech.txt	application/xml	4670
-PR3 BHBM EchoBaseTrooper DS 2003 Royallyb.txt	PR3_BHBM_EchoBaseTrooper_DS_2003_Royallyb.txt	application/xml	4591
+PR3 BHBM EchoBaseTrooper DS 2003 Royallyb.txt	PR3_BHBM_EchoBaseTrooper_DS_2003_Royallyb.txt	application/xml	4511
 PR3 BHBM Fitzgerald DS 2001 DeckTech.txt	PR3_BHBM_Fitzgerald_DS_2001_DeckTech.txt	application/xml	3605
 PR3 BHBM NCWildKarrde DS 2003 GPN.txt	PR3_BHBM_NCWildKarrde_DS_2003_GPN.txt	application/xml	4894
 PR3 BHBM Shewski DS 2003 GPN.txt	PR3_BHBM_Shewski_DS_2003_GPN.txt	application/xml	4975
@@ -31377,7 +31378,7 @@ PR3 Legal JediMaster124 DS 2003 GPN.txt	PR3_Legal_JediMaster124_DS_2003_GPN.txt	
 PR3 Legal Kline DS 2001 DeckTech.txt	PR3_Legal_Kline_DS_2001_DeckTech.txt	application/xml	5810
 PR3 Legal Lynch DS 2001 DeckTech.txt	PR3_Legal_Lynch_DS_2001_DeckTech.txt	application/xml	4698
 PR3 Legal Weights DS 2001 DeckTech.txt	PR3_Legal_Weights_DS_2001_DeckTech.txt	application/xml	5644
-PR3 Legal hunter6 DS 2003 GPN.txt	PR3_Legal_hunter6_DS_2003_GPN.txt	application/xml	4562
+PR3 Legal hunter6 DS 2003 GPN.txt	PR3_Legal_hunter6_DS_2003_GPN.txt	application/xml	4563
 PR3 MKOS YodaKilla DS 2001 GPN.txt	PR3_MKOS_YodaKilla_DS_2001_GPN.txt	application/xml	4949
 PR3 MPG French LS 2001 DeckTech.txt	PR3_MPG_French_LS_2001_DeckTech.txt	application/xml	5314
 PR3 MPG Stoddard LS 2001 DeckTech.txt	PR3_MPG_Stoddard_LS_2001_DeckTech.txt	application/xml	4579
@@ -31403,14 +31404,14 @@ PR3 NMNPND Red DS 2001 GPN.txt	PR3_NMNPND_Red_DS_2001_GPN.txt	application/xml	56
 PR3 NMNPND Shaft DS 2002 GPN.txt	PR3_NMNPND_Shaft_DS_2002_GPN.txt	application/xml	4827
 PR3 NMNPND Silk DS 2002 WattoYou.txt	PR3_NMNPND_Silk_DS_2002_WattoYou.txt	application/xml	5705
 PR3 NMNPND atack-of-the-clones DS 2001.txt	PR3_NMNPND_atack-of-the-clones_DS_2001.txt	application/xml	4721
-PR3 NMNPND exarthesophist DS 2004 GPN.txt	PR3_NMNPND_exarthesophist_DS_2004_GPN.txt	application/xml	4575
+PR3 NMNPND exarthesophist DS 2004 GPN.txt	PR3_NMNPND_exarthesophist_DS_2004_GPN.txt	application/xml	4995
 PR3 NMNPND ltkettch17 DS 2002 GPN.txt	PR3_NMNPND_ltkettch17_DS_2002_GPN.txt	application/xml	4715
 PR3 NMNPND smileytheelf DS 2001 GPN.txt	PR3_NMNPND_smileytheelf_DS_2001_GPN.txt	application/xml	5711
 PR3 NMNPND yavinite DS 2002 GPN.txt	PR3_NMNPND_yavinite_DS_2002_GPN.txt	application/xml	4932
 PR3 Naboo Boss Nass' Chambers Silk LS GungansT.txt	PR3_Naboo_Boss_Nass'_Chambers_Silk_LS_GungansT.txt	application/xml	5766
 PR3 Naboo Theed Palace Throne Room grea.txt	PR3_Naboo_Theed_Palace_Throne_Room_grea.txt	application/xml	4660
 PR3 OWHut Wodicka LS 2001 DeckTech.txt	PR3_OWHut_Wodicka_LS_2001_DeckTech.txt	application/xml	5012
-PR3 PO Sith LS 2004 GPN.txt	PR3_PO_Sith_LS_2004_GPN.txt	application/xml	4894
+PR3 PO Sith LS 2004 GPN.txt	PR3_PO_Sith_LS_2004_GPN.txt	application/xml	5218
 PR3 Profit H LS 2001 DeckTech.txt	PR3_Profit_H_LS_2001_DeckTech.txt	application/xml	5003
 PR3 Profit Marshall LS 2001 DeckTech.txt	PR3_Profit_Marshall_LS_2001_DeckTech.txt	application/xml	4696
 PR3 QMC Ceder LS 2001 DeckTech.txt	PR3_QMC_Ceder_LS_2001_DeckTech.txt	application/xml	5833
@@ -31431,7 +31432,7 @@ PR3 RST Shewski LS 2003 GPN.txt	PR3_RST_Shewski_LS_2003_GPN.txt	application/xml	
 PR3 RST Wicket33 LS 2002 GPN.txt	PR3_RST_Wicket33_LS_2002_GPN.txt	application/xml	5739
 PR3 RST hunter6 LS 2003 GPN.txt	PR3_RST_hunter6_LS_2003_GPN.txt	application/xml	4716
 PR3 RTP Gharbad LS 2002 GPN.txt	PR3_RTP_Gharbad_LS_2002_GPN.txt	application/xml	4596
-PR3 RTP Tsung LS 2004 GPN.txt	PR3_RTP_Tsung_LS_2004_GPN.txt	application/xml	4690
+PR3 RTP Tsung LS 2004 GPN.txt	PR3_RTP_Tsung_LS_2004_GPN.txt	application/xml	4797
 PR3 SYCFA Gogolen DS 2001 DeckTech.txt	PR3_SYCFA_Gogolen_DS_2001_DeckTech.txt	application/xml	5923
 PR3 SYCFA Nystrom DS 2001 DeckTech.txt	PR3_SYCFA_Nystrom_DS_2001_DeckTech.txt	application/xml	5812
 PR3 SYCFA Seymour DS 2001 DeckTech.txt	PR3_SYCFA_Seymour_DS_2001_DeckTech.txt	application/xml	5736
@@ -31440,12 +31441,12 @@ PR3 SYCFA Wedge231 DS 2002 GPN.txt	PR3_SYCFA_Wedge231_DS_2002_GPN.txt	applicatio
 PR3 SYCFA brangus13 DS 2002 GPN.txt	PR3_SYCFA_brangus13_DS_2002_GPN.txt	application/xml	6104
 PR3 Senate Gharbad LS 2002 GPN.txt	PR3_Senate_Gharbad_LS_2002_GPN.txt	application/xml	5186
 PR3 Senate Silk LS 2002 SenateRe.txt	PR3_Senate_Silk_LS_2002_SenateRe.txt	application/xml	4625
-PR3 Senate Winsafra LS 2001 GPN.txt	PR3_Senate_Winsafra_LS_2001_GPN.txt	application/xml	4637
+PR3 Senate Winsafra LS 2001 GPN.txt	PR3_Senate_Winsafra_LS_2001_GPN.txt	application/xml	4854
 PR3 Senate Winsafra LS 2001 JC.txt	PR3_Senate_Winsafra_LS_2001_JC.txt	application/xml	4870
 PR3 Senate Winsafra LS 2001 JediJedi.txt	PR3_Senate_Winsafra_LS_2001_JediJedi.txt	application/xml	4762
 PR3 Senate Winsafra LS 2002 GPN.txt	PR3_Senate_Winsafra_LS_2002_GPN.txt	application/xml	4974
-PR3 Senate icebreath LS 2004 GPN.txt	PR3_Senate_icebreath_LS_2004_GPN.txt	application/xml	4704
-PR3 Senate owen LS 2002 GPN.txt	PR3_Senate_owen_LS_2002_GPN.txt	application/xml	4640
+PR3 Senate icebreath LS 2004 GPN.txt	PR3_Senate_icebreath_LS_2004_GPN.txt	application/xml	4893
+PR3 Senate owen LS 2002 GPN.txt	PR3_Senate_owen_LS_2002_GPN.txt	application/xml	4881
 PR3 Senate silentjames LS 2001 GPN.txt	PR3_Senate_silentjames_LS_2001_GPN.txt	application/xml	5012
 PR3 Senate silentjames LS 2001 Senators.txt	PR3_Senate_silentjames_LS_2001_Senators.txt	application/xml	5042
 PR3 Spaceport City Tsung DS 2003 GPN.txt	PR3_Spaceport_City_Tsung_DS_2003_GPN.txt	application/xml	4447
@@ -31492,7 +31493,7 @@ PR3 WHT Night LS 2001 GPN.txt	PR3_WHT_Night_LS_2001_GPN.txt	application/xml	4893
 PR3 WHT Night LS 2001 Warofthe.txt	PR3_WHT_Night_LS_2001_Warofthe.txt	application/xml	5977
 PR3 WHT Reinhold LS 2001 DeckTech.txt	PR3_WHT_Reinhold_LS_2001_DeckTech.txt	application/xml	5686
 PR3 WHT Robinson LS 2001 DeckTech.txt	PR3_WHT_Robinson_LS_2001_DeckTech.txt	application/xml	5731
-PR3 WHT Seymour LS 2001 19749.txt	PR3_WHT_Seymour_LS_2001_19749.txt	application/xml	4702
+PR3 WHT Seymour LS 2001 19749.txt	PR3_WHT_Seymour_LS_2001_19749.txt	application/xml	5869
 PR3 WHT Seymour LS 2001 DeckTech.txt	PR3_WHT_Seymour_LS_2001_DeckTech.txt	application/xml	5132
 PR3 WHT Spooky) LS 2003 LightLSC.txt	PR3_WHT_Spooky)_LS_2003_LightLSC.txt	application/xml	4082
 PR3 WHT TC-14 LS 2003 GPN.txt	PR3_WHT_TC-14_LS_2003_GPN.txt	application/xml	4721
@@ -31583,7 +31584,7 @@ PSE Deal Meyer DS 2001 OuterRim.txt	PSE_Deal_Meyer_DS_2001_OuterRim.txt	applicat
 PSE Deal Vanderlaan DS 2001 OuterRim.txt	PSE_Deal_Vanderlaan_DS_2001_OuterRim.txt	application/xml	4843
 PSE EPP & ECC Beatdown DS-61-4 LS 2001.txt	PSE_EPP_&_ECC_Beatdown_DS-61-4_LS_2001.txt	application/xml	4461
 PSE First Rebellion (Fun) Snider LS 1999.txt	PSE_First_Rebellion_(Fun)_Snider_LS_1999.txt	application/xml	4823
-PSE HWC7M chris engler DS 2004 GPN.txt	PSE_HWC7M_chris_engler_DS_2004_GPN.txt	application/xml	4513
+PSE HWC7M chris engler DS 2004 GPN.txt	PSE_HWC7M_chris_engler_DS_2004_GPN.txt	application/xml	4749
 PSE IOcc Hardy DS 1999 Red32.txt	PSE_IOcc_Hardy_DS_1999_Red32.txt	application/xml	4854
 PSE ISB Christinus DS 2001 OuterRim.txt	PSE_ISB_Christinus_DS_2001_OuterRim.txt	application/xml	4592
 PSE Jabba's Palace Audience Chamber cat.txt	PSE_Jabba's_Palace_Audience_Chamber_cat.txt	application/xml	4491
@@ -31596,7 +31597,7 @@ PSE OWHut Hardy LS 1999 Red32.txt	PSE_OWHut_Hardy_LS_1999_Red32.txt	application/
 PSE Ops Potter DS 1998 Worlds.txt	PSE_Ops_Potter_DS_1998_Worlds.txt	application/xml	4442
 PSE Ops Potter LS 1998 Worlds.txt	PSE_Ops_Potter_LS_1998_Worlds.txt	application/xml	5088
 PSE Profit Hardy LS 2000 Red32.txt	PSE_Profit_Hardy_LS_2000_Red32.txt	application/xml	4393
-PSE RTP Guzman LS 2001 OuterRim.txt	PSE_RTP_Guzman_LS_2001_OuterRim.txt	application/xml	4538
+PSE RTP Guzman LS 2001 OuterRim.txt	PSE_RTP_Guzman_LS_2001_OuterRim.txt	application/xml	4608
 PSE Star Destroyer Launch Bay menace64.txt	PSE_Star_Destroyer_Launch_Bay_menace64.txt	application/xml	5316
 PSE TatJP Hardy DS 1999 PoweredA.txt	PSE_TatJP_Hardy_DS_1999_PoweredA.txt	application/xml	4898
 PSE TatJP Hardy DS 1999 Red32.txt	PSE_TatJP_Hardy_DS_1999_Red32.txt	application/xml	4741
@@ -31920,7 +31921,7 @@ PTat TSQ Hunter LS 2001 DeckTech.txt	PTat_TSQ_Hunter_LS_2001_DeckTech.txt	applic
 PTat TSQ Snider LS 2001 DeckTech.txt	PTat_TSQ_Snider_LS_2001_DeckTech.txt	application/xml	4307
 PTat TSQ Swanek LS 2001 DeckTech.txt	PTat_TSQ_Swanek_LS_2001_DeckTech.txt	application/xml	4785
 PTat TSQ Trevethan LS 2001 DeckTech.txt	PTat_TSQ_Trevethan_LS_2001_DeckTech.txt	application/xml	3308
-PTat TatJP EasterlingMaster DS 2004 5434.txt	PTat_TatJP_EasterlingMaster_DS_2004_5434.txt	application/xml	4434
+PTat TatJP EasterlingMaster DS 2004 5434.txt	PTat_TatJP_EasterlingMaster_DS_2004_5434.txt	application/xml	4762
 PTat TatJP EasterlingMaster DS 2004 GPN.txt	PTat_TatJP_EasterlingMaster_DS_2004_GPN.txt	application/xml	4504
 PTat TatJP PacifikBreez DS 2003 GPN.txt	PTat_TatJP_PacifikBreez_DS_2003_GPN.txt	application/xml	4697
 PTat TatJP Pistone DS 2001 DeckTech.txt	PTat_TatJP_Pistone_DS_2001_DeckTech.txt	application/xml	4801
@@ -31983,7 +31984,7 @@ PTheed AOBS spideyguy0 DS 2003 GPN.txt	PTheed_AOBS_spideyguy0_DS_2003_GPN.txt	ap
 PTheed BHBM BigJoint DS 2002 GPN.txt	PTheed_BHBM_BigJoint_DS_2002_GPN.txt	application/xml	4980
 PTheed BHBM Cantea DS 2001 GPN.txt	PTheed_BHBM_Cantea_DS_2001_GPN.txt	application/xml	4834
 PTheed BHBM Desnoy DS 2003 GPN.txt	PTheed_BHBM_Desnoy_DS_2003_GPN.txt	application/xml	4689
-PTheed BHBM Malar DS 2004 GPN.txt	PTheed_BHBM_Malar_DS_2004_GPN.txt	application/xml	4678
+PTheed BHBM Malar DS 2004 GPN.txt	PTheed_BHBM_Malar_DS_2004_GPN.txt	application/xml	4796
 PTheed BHBM blp DS 2003 GPN.txt	PTheed_BHBM_blp_DS_2003_GPN.txt	application/xml	5078
 PTheed BHBM spencerskywalker DS 2002 GPN.txt	PTheed_BHBM_spencerskywalker_DS_2002_GPN.txt	application/xml	4945
 PTheed BHBM spencerskywalker DS 2002 NewAgeOl.txt	PTheed_BHBM_spencerskywalker_DS_2002_NewAgeOl.txt	application/xml	5156
@@ -32002,7 +32003,7 @@ PTheed Court Lackey LS 2001 GPN.txt	PTheed_Court_Lackey_LS_2001_GPN.txt	applicat
 PTheed Court frostycellnex LS 2001 GPN.txt	PTheed_Court_frostycellnex_LS_2001_GPN.txt	application/xml	4513
 PTheed Court icebreath LS 2003 GPN.txt	PTheed_Court_icebreath_LS_2003_GPN.txt	application/xml	4768
 PTheed Court jedimaster LS 2003 GPN.txt	PTheed_Court_jedimaster_LS_2003_GPN.txt	application/xml	5172
-PTheed DE Han LS 2004 GPN.txt	PTheed_DE_Han_LS_2004_GPN.txt	application/xml	4431
+PTheed DE Han LS 2004 GPN.txt	PTheed_DE_Han_LS_2004_GPN.txt	application/xml	4667
 PTheed DLS Cantea DS 2001 GPN.txt	PTheed_DLS_Cantea_DS_2001_GPN.txt	application/xml	4941
 PTheed DLS Lancer4life DS 2001 GPN.txt	PTheed_DLS_Lancer4life_DS_2001_GPN.txt	application/xml	4725
 PTheed DS2TR catman421 DS 2003 GPN.txt	PTheed_DS2TR_catman421_DS_2003_GPN.txt	application/xml	4538
@@ -32010,13 +32011,13 @@ PTheed DS2TR catman421 DS 2003 SienarFl.txt	PTheed_DS2TR_catman421_DS_2003_Siena
 PTheed Dantooine Base Operations Roofoo.txt	PTheed_Dantooine_Base_Operations_Roofoo.txt	application/xml	5138
 PTheed Deal Admiral DS 2001 GPN.txt	PTheed_Deal_Admiral_DS_2001_GPN.txt	application/xml	4994
 PTheed Deal Cantea DS 2001 GPN.txt	PTheed_Deal_Cantea_DS_2001_GPN.txt	application/xml	4873
-PTheed Deal Han DS 2004 GPN.txt	PTheed_Deal_Han_DS_2004_GPN.txt	application/xml	4685
+PTheed Deal Han DS 2004 GPN.txt	PTheed_Deal_Han_DS_2004_GPN.txt	application/xml	4688
 PTheed Deal Jirving00 DS 2001 GPN.txt	PTheed_Deal_Jirving00_DS_2001_GPN.txt	application/xml	5884
 PTheed Deal Ultima1 DS 2001 GPN.txt	PTheed_Deal_Ultima1_DS_2001_GPN.txt	application/xml	4786
 PTheed Deal Winsafra DS 2001 GPN.txt	PTheed_Deal_Winsafra_DS_2001_GPN.txt	application/xml	4975
 PTheed Deal Winsafra DS 2001 MINE.txt	PTheed_Deal_Winsafra_DS_2001_MINE.txt	application/xml	4907
 PTheed Deal cirone a03 DS 2002 GPN.txt	PTheed_Deal_cirone_a03_DS_2002_GPN.txt	application/xml	4720
-PTheed Deal furhead16 DS 2004 GPN.txt	PTheed_Deal_furhead16_DS_2004_GPN.txt	application/xml	4662
+PTheed Deal furhead16 DS 2004 GPN.txt	PTheed_Deal_furhead16_DS_2004_GPN.txt	application/xml	4952
 PTheed Deal swcironecg DS 2003 MyDecksA.txt	PTheed_Deal_swcironecg_DS_2003_MyDecksA.txt	application/xml	4712
 PTheed Deal swcironecg DS 2003 TDIGWATT 3695.txt	PTheed_Deal_swcironecg_DS_2003_TDIGWATT_3695.txt	application/xml	4892
 PTheed Deal swcironecg DS 2003 TDIGWATT.txt	PTheed_Deal_swcironecg_DS_2003_TDIGWATT.txt	application/xml	4864
@@ -32034,7 +32035,7 @@ PTheed Endor Forest Clearing abominable.txt	PTheed_Endor_Forest_Clearing_abomina
 PTheed Endor Hidden Forest Trail router.txt	PTheed_Endor_Hidden_Forest_Trail_router.txt	application/xml	4843
 PTheed Endor Landing Platform (Docking.txt	PTheed_Endor_Landing_Platform_(Docking.txt	application/xml	4661
 PTheed Executor Control Station Heritag.txt	PTheed_Executor_Control_Station_Heritag.txt	application/xml	5114
-PTheed FPS Stormtrooper LS 2004 GPN.txt	PTheed_FPS_Stormtrooper_LS_2004_GPN.txt	application/xml	4674
+PTheed FPS Stormtrooper LS 2004 GPN.txt	PTheed_FPS_Stormtrooper_LS_2004_GPN.txt	application/xml	4914
 PTheed FirstMove Bob DS 2001 GPN.txt	PTheed_FirstMove_Bob_DS_2001_GPN.txt	application/xml	4958
 PTheed FirstMove JediJt DS 2001 GPN.txt	PTheed_FirstMove_JediJt_DS_2001_GPN.txt	application/xml	4748
 PTheed FirstMove Misterfett DS 2001 GPN.txt	PTheed_FirstMove_Misterfett_DS_2001_GPN.txt	application/xml	4679
@@ -32045,7 +32046,7 @@ PTheed FirstMove furhead16 DS 2003 GPN.txt	PTheed_FirstMove_furhead16_DS_2003_GP
 PTheed FirstMove hjedi DS 2001 DLSC.txt	PTheed_FirstMove_hjedi_DS_2001_DLSC.txt	application/xml	5437
 PTheed FirstMove hjedi DS 2001 GPN.txt	PTheed_FirstMove_hjedi_DS_2001_GPN.txt	application/xml	5661
 PTheed HB Kavanix LS 2001 GPN.txt	PTheed_HB_Kavanix_LS_2001_GPN.txt	application/xml	4679
-PTheed HB away LS 2004 GPN.txt	PTheed_HB_away_LS_2004_GPN.txt	application/xml	4479
+PTheed HB away LS 2004 GPN.txt	PTheed_HB_away_LS_2004_GPN.txt	application/xml	4722
 PTheed HB catman421 LS 2003 GPN.txt	PTheed_HB_catman421_LS_2003_GPN.txt	application/xml	4392
 PTheed HB garytom LS 2003 GPN.txt	PTheed_HB_garytom_LS_2003_GPN.txt	application/xml	4327
 PTheed HD Anakin1012 DS 2001 GPN.txt	PTheed_HD_Anakin1012_DS_2001_GPN.txt	application/xml	4905
@@ -32066,7 +32067,7 @@ PTheed Hoth Main Power Generators (1st SimpleSt.txt	PTheed_Hoth_Main_Power_Gener
 PTheed Hoth Main Power Generators (1st.txt	PTheed_Hoth_Main_Power_Generators_(1st.txt	application/xml	4734
 PTheed Hoth North Ridge (4th Marker) mc.txt	PTheed_Hoth_North_Ridge_(4th_Marker)_mc.txt	application/xml	4650
 PTheed IOcc Fett DS 2003 GPN.txt	PTheed_IOcc_Fett_DS_2003_GPN.txt	application/xml	5518
-PTheed IOcc LordHoban DS 2003 Battleof.txt	PTheed_IOcc_LordHoban_DS_2003_Battleof.txt	application/xml	4749
+PTheed IOcc LordHoban DS 2003 Battleof.txt	PTheed_IOcc_LordHoban_DS_2003_Battleof.txt	application/xml	7225
 PTheed IOcc LordHoban DS 2003 GPN.txt	PTheed_IOcc_LordHoban_DS_2003_GPN.txt	application/xml	4847
 PTheed ISB MPistone DS 2001 GPN.txt	PTheed_ISB_MPistone_DS_2001_GPN.txt	application/xml	5737
 PTheed ISB swcironecg DS 2003 GPN.txt	PTheed_ISB_swcironecg_DS_2003_GPN.txt	application/xml	4766
@@ -44019,7 +44020,7 @@ VB7-p3-62-Kashyyyk_Forest_Maze.png	VB7-p3-62-Kashyyyk_Forest_Maze.png	image/png	
 VB7-p3-63-Kashyyyk_Slaving_Camp_Headquarters.png	VB7-p3-63-Kashyyyk_Slaving_Camp_Headquarters.png	image/png	466778
 VB7-p3-66-Commander_Wedge_Antilles.png	VB7-p3-66-Commander_Wedge_Antilles.png	image/png	350984
 VB7-p3-67-Corporal_Beezer.png	VB7-p3-67-Corporal_Beezer.png	image/png	335481
-VB7-p3-92-A Dark Time For The Rebellion-PC-E1-cardmaker.png	VB7-p3-92-A_Dark_Time_For_The_Rebellion-PC-E1-cardmaker.png	image/png	916362
+VB7-p3-92-A Dark Time For The Rebellion-PC-E1-cardmaker.png	VB7-p3-92-A_Dark_Time_For_The_Rebellion-PC-E1-cardmaker.png	image/png	915195
 VB7-p3-92-A_Dark_Time_For_The_Rebellion.png	VB7-p3-92-A_Dark_Time_For_The_Rebellion.png	image/png	162348
 VB7-p3-93-Evacuate-PC-E1-cardmaker.png	VB7-p3-93-Evacuate-PC-E1-cardmaker.png	image/png	741224
 VB7-p3-93-Evacuate-original-cardmaker.png	VB7-p3-93-Evacuate-original-cardmaker.png	image/png	922801
@@ -44395,7 +44396,7 @@ VB8-L-youwilltakemetojabbanow-pre.gif	VB8-L-youwilltakemetojabbanow-pre.gif	imag
 VB8-L-youwilltakemetojabbanow.gif	VB8-L-youwilltakemetojabbanow.gif	image/gif	94343
 VB8-Tatooine Cantina-preview-2012-12-cardmaker.png	VB8-Tatooine_Cantina-preview-2012-12-cardmaker.png	image/png	1123560
 VB8-p2-07-OOM_9.png	VB8-p2-07-OOM_9.png	image/png	161278
-VB8-p2-08-Jet Pack-PC-E1-cardmaker.png	VB8-p2-08-Jet_Pack-PC-E1-cardmaker.png	image/png	720610
+VB8-p2-08-Jet Pack-PC-E1-cardmaker.png	VB8-p2-08-Jet_Pack-PC-E1-cardmaker.png	image/png	721494
 VB8-p2-08-Jet Pack-original-cardmaker.png	VB8-p2-08-Jet_Pack-original-cardmaker.png	image/png	721619
 VB8-p2-08-Jet_Pack.png	VB8-p2-08-Jet_Pack.png	image/png	132093
 VB8-p2-54-Chevin.png	VB8-p2-54-Chevin.png	image/png	139593
@@ -44414,7 +44415,7 @@ VB8-p3-15-Well Guarded-PC-E1-cardmaker.png	VB8-p3-15-Well_Guarded-PC-E1-cardmake
 VB8-p3-15-Well Guarded-PC-E2-master-list.png	VB8-p3-15-Well_Guarded-PC-E2-master-list.png	image/png	123080
 VB8-p3-15-Well Guarded-original-cardmaker.png	VB8-p3-15-Well_Guarded-original-cardmaker.png	image/png	828368
 VB8-p3-15-Well_Guarded.png	VB8-p3-15-Well_Guarded.png	image/png	165926
-VB8-p3-16-Abyssin Ornament-PC-E1-cardmaker.png	VB8-p3-16-Abyssin_Ornament-PC-E1-cardmaker.png	image/png	919208
+VB8-p3-16-Abyssin Ornament-PC-E1-cardmaker.png	VB8-p3-16-Abyssin_Ornament-PC-E1-cardmaker.png	image/png	916336
 VB8-p3-16-Abyssin Ornament-original-cardmaker.png	VB8-p3-16-Abyssin_Ornament-original-cardmaker.png	image/png	919593
 VB8-p3-16-Abyssin_Ornament.png	VB8-p3-16-Abyssin_Ornament.png	image/png	150152
 VB8-p3-17-Sonic Bombardment-PC-E1-cardmaker.png	VB8-p3-17-Sonic_Bombardment-PC-E1-cardmaker.png	image/png	792949

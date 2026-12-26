@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- R5-A2 (Arfive-Aytoo) played: GEMP has no card with its text; 2_101 (R5-A2 (Arfive-Aytoo)) stands in -->
+    <!-- Presence Of The Force played: GEMP has no card with its text; 1_227 (Presence Of The Force) stands in -->
+    <!-- Death Star played: GEMP has no card with its text; 2_143 (Death Star) stands in -->
+    <!-- Kessel (Dark) played: GEMP has no card with its text; 1_288 (Kessel) stands in -->
+    <card blueprintId="1_168o" horizontal="false" title="Darth Vader"/>
+    <card blueprintId="1_179o" horizontal="false" title="Grand Moff Tarkin"/>
+    <card blueprintId="1_164o" horizontal="false" title="Admiral Motti"/>
+    <card blueprintId="1_178" horizontal="false" title="General Tagge"/>
+    <card blueprintId="3_85o" horizontal="false" title="Captain Piett"/>
+    <card blueprintId="3_84o" horizontal="false" title="Captain Lennox"/>
+    <card blueprintId="3_89o" horizontal="false" title="Lieutenant Cabbel"/>
+    <card blueprintId="2_98o" horizontal="false" title="Officer Evax"/>
+    <card blueprintId="1_173o" horizontal="false" title="DS-61-2"/>
+    <card blueprintId="1_174o" horizontal="false" title="DS-61-3"/>
+    <card blueprintId="2_88o" horizontal="false" title="DS-61-4"/>
+    <card blueprintId="2_85o" horizontal="false" title="Danz Borin"/>
+    <card blueprintId="2_101" horizontal="false" title="R5-A2 (Arfive-Aytoo)"/>
+    <card blueprintId="2_101" horizontal="false" title="R5-A2 (Arfive-Aytoo)"/>
+    <card blueprintId="2_115o" horizontal="false" title="Tractor Beam"/>
+    <card blueprintId="2_115o" horizontal="false" title="Tractor Beam"/>
+    <card blueprintId="1_227" horizontal="false" title="Presence Of The Force"/>
+    <card blueprintId="1_236" horizontal="false" title="Charming To The Last"/>
+    <card blueprintId="1_239" horizontal="false" title="Dark Collaboration"/>
+    <card blueprintId="1_248" horizontal="false" title="I Have You Now"/>
+    <card blueprintId="1_280" horizontal="false" title="Your Powers Are Weak, Old Man"/>
+    <card blueprintId="1_240" horizontal="false" title="Dark Jedi Presence"/>
+    <card blueprintId="1_272" horizontal="false" title="The Empire's Back"/>
+    <card blueprintId="1_241" horizontal="false" title="Dark Maneuvers"/>
+    <card blueprintId="1_241" horizontal="false" title="Dark Maneuvers"/>
+    <card blueprintId="1_241" horizontal="false" title="Dark Maneuvers"/>
+    <card blueprintId="3_131" horizontal="false" title="Our First Catch Of The Day"/>
+    <card blueprintId="3_131" horizontal="false" title="Our First Catch Of The Day"/>
+    <card blueprintId="1_235" horizontal="false" title="Boring Conversation Anyway"/>
+    <card blueprintId="1_235" horizontal="false" title="Boring Conversation Anyway"/>
+    <card blueprintId="3_120o" horizontal="false" title="Crash Landing"/>
+    <card blueprintId="1_270o" horizontal="false" title="Tallon Roll"/>
+    <card blueprintId="1_270o" horizontal="false" title="Tallon Roll"/>
+    <card blueprintId="3_138o" horizontal="false" title="Trample"/>
+    <card blueprintId="2_143" horizontal="false" title="Death Star"/>
+    <card blueprintId="1_283" horizontal="true" title="Death Star: Central Core"/>
+    <card blueprintId="1_284" horizontal="true" title="Death Star: Detention Block Corridor"/>
+    <card blueprintId="1_286" horizontal="true" title="Death Star: Level 4 Military Corridor"/>
+    <card blueprintId="1_287" horizontal="true" title="Death Star: War Room"/>
+    <card blueprintId="2_146" horizontal="false" title="Kashyyyk"/>
+    <card blueprintId="1_288" horizontal="false" title="Kessel"/>
+    <card blueprintId="2_152o" horizontal="false" title="Conquest"/>
+    <card blueprintId="3_153" horizontal="false" title="Tyrant"/>
+    <card blueprintId="1_302" horizontal="false" title="Imperial-Class Star Destroyer"/>
+    <card blueprintId="1_302" horizontal="false" title="Imperial-Class Star Destroyer"/>
+    <card blueprintId="1_303" horizontal="false" title="TIE Advanced x1"/>
+    <card blueprintId="1_303" horizontal="false" title="TIE Advanced x1"/>
+    <card blueprintId="1_303" horizontal="false" title="TIE Advanced x1"/>
+    <card blueprintId="1_303" horizontal="false" title="TIE Advanced x1"/>
+    <card blueprintId="3_154o" horizontal="false" title="Blizzard 1"/>
+    <card blueprintId="3_155o" horizontal="false" title="Blizzard 2"/>
+    <card blueprintId="3_157o" horizontal="false" title="Blizzard Walker"/>
+    <card blueprintId="3_157o" horizontal="false" title="Blizzard Walker"/>
+    <card blueprintId="1_312o" horizontal="false" title="Blaster Rifle"/>
+    <card blueprintId="1_312o" horizontal="false" title="Blaster Rifle"/>
+    <card blueprintId="1_314o" horizontal="false" title="Dark Jedi Lightsaber"/>
+    <card blueprintId="1_324o" horizontal="false" title="Vader's Lightsaber"/>
+    <card blueprintId="1_318o" horizontal="false" title="Ion Cannon"/>
+    <card blueprintId="1_318o" horizontal="false" title="Ion Cannon"/>
+</deck>

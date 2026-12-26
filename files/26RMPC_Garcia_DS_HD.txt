@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="108_6*" horizontal="false" title="Darth Vader With Lightsaber"/>
+    <!-- Sniper (PC Errata 2019 disc card) played: GEMP has no card with its text; 2_139 (Sniper) stands in -->
+    <card blueprintId="7_297" horizontal="false" title="Hunt Down And Destroy The Jedi"/>
+    <card blueprintId="108_6" horizontal="false" title="Darth Vader With Lightsaber"/>
     <card blueprintId="108_6" horizontal="false" title="Darth Vader With Lightsaber"/>
     <card blueprintId="108_6" horizontal="false" title="Darth Vader With Lightsaber"/>
     <card blueprintId="108_6" horizontal="false" title="Darth Vader With Lightsaber"/>
@@ -55,7 +57,6 @@
     <card blueprintId="4_163" horizontal="true" title="Executor: Meditation Chamber"/>
     <card blueprintId="7_286" horizontal="false" title="Kuat"/>
     <card blueprintId="1_297" horizontal="true" title="Yavin 4: Docking Bay"/>
-    <card blueprintId="7_297" horizontal="false" title="Hunt Down And Destroy The Jedi"/>
     <card blueprintId="109_8" horizontal="false" title="Boba Fett In Slave I"/>
     <card blueprintId="1_305" horizontal="false" title="TIE Scout"/>
     <card blueprintId="110_12" horizontal="false" title="Zuckuss In Mist Hunter"/>

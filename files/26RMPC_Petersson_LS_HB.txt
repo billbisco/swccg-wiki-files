@@ -4,7 +4,7 @@
     <card blueprintId="1_4" horizontal="false" title="BoShek"/>
     <card blueprintId="110_1" horizontal="false" title="Boushh"/>
     <card blueprintId="5_1" horizontal="false" title="Captain Han Solo"/>
-    <card blueprintId="9_13*" horizontal="false" title="General Calrissian"/>
+    <card blueprintId="9_13" horizontal="false" title="General Calrissian"/>
     <card blueprintId="108_1" horizontal="false" title="Han With Heavy Blaster Pistol"/>
     <card blueprintId="1_13" horizontal="false" title="Jek Porkins"/>
     <card blueprintId="108_2" horizontal="false" title="Leia With Blaster Rifle"/>
@@ -43,7 +43,7 @@
     <card blueprintId="7_116" horizontal="false" title="Coruscant"/>
     <card blueprintId="8_68" horizontal="false" title="Endor"/>
     <card blueprintId="2_64" horizontal="false" title="Kashyyyk"/>
-    <card blueprintId="1_126*" horizontal="false" title="Kessel"/>
+    <card blueprintId="1_126" horizontal="false" title="Kessel"/>
     <card blueprintId="6_83" horizontal="false" title="Kiffex"/>
     <card blueprintId="7_123" horizontal="false" title="Rendezvous Point"/>
     <card blueprintId="1_127" horizontal="false" title="Tatooine"/>
@@ -54,7 +54,7 @@
     <card blueprintId="1_143" horizontal="false" title="Millennium Falcon"/>
     <card blueprintId="2_72" horizontal="false" title="Red 6"/>
     <card blueprintId="103_2" horizontal="false" title="Red Leader In Red 1"/>
-    <card blueprintId="9_81*" horizontal="false" title="Red Squadron 1"/>
+    <card blueprintId="9_81" horizontal="false" title="Red Squadron 1"/>
     <card blueprintId="7_149" horizontal="false" title="Spiral"/>
     <card blueprintId="9_85" horizontal="false" title="Tala 2"/>
     <card blueprintId="2_73" horizontal="false" title="Tantive IV"/>

@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Blizzard 2 (PC Errata 2018 E card) played: GEMP has no card with its text; 3_155o (Blizzard 2) stands in -->
+    <card blueprintId="9_151" horizontal="false" title="Bring Him Before Me"/>
     <card blueprintId="109_6" horizontal="false" title="4-LOM With Concussion Rifle"/>
     <card blueprintId="9_97" horizontal="false" title="Admiral Chiraneau"/>
     <card blueprintId="3_82" horizontal="false" title="Admiral Ozzel"/>
@@ -50,12 +52,11 @@
     <card blueprintId="3_147" horizontal="true" title="Hoth: Echo Docking Bay"/>
     <card blueprintId="7_287" horizontal="false" title="Rendili"/>
     <card blueprintId="1_297" horizontal="true" title="Yavin 4: Docking Bay"/>
-    <card blueprintId="9_151" horizontal="false" title="Bring Him Before Me"/>
     <card blueprintId="7_301" horizontal="false" title="Bossk In Hound's Tooth"/>
     <card blueprintId="9_155" horizontal="false" title="Dominator"/>
     <card blueprintId="4_167" horizontal="false" title="Executor"/>
     <card blueprintId="110_12" horizontal="false" title="Zuckuss In Mist Hunter"/>
-    <card blueprintId="3_155" horizontal="false" title="Blizzard 2"/>
+    <card blueprintId="3_155o" horizontal="false" title="Blizzard 2"/>
     <card blueprintId="8_170" horizontal="false" title="Tempest 1"/>
     <card blueprintId="8_177" horizontal="false" title="Tempest Scout 6"/>
     <card blueprintId="110_11" horizontal="false" title="Mara Jade's Lightsaber"/>

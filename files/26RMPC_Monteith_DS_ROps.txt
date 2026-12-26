@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <card blueprintId="7_300" horizontal="false" title="Ralltiir Operations"/>
     <card blueprintId="8_91" horizontal="false" title="AT-ST Pilot"/>
     <card blueprintId="8_91" horizontal="false" title="AT-ST Pilot"/>
     <card blueprintId="3_82" horizontal="false" title="Admiral Ozzel"/>
@@ -46,10 +47,9 @@
     <card blueprintId="2_146" horizontal="false" title="Kashyyyk"/>
     <card blueprintId="7_286" horizontal="false" title="Kuat"/>
     <card blueprintId="2_148" horizontal="false" title="Ralltiir"/>
-    <card blueprintId="7_289*" horizontal="true" title="Spaceport Docking Bay"/>
+    <card blueprintId="7_289" horizontal="true" title="Spaceport Docking Bay"/>
     <card blueprintId="7_291" horizontal="true" title="Spaceport Street"/>
     <card blueprintId="7_295" horizontal="false" title="Wakeelmui"/>
-    <card blueprintId="7_300" horizontal="false" title="Ralltiir Operations"/>
     <card blueprintId="109_8" horizontal="false" title="Boba Fett In Slave I"/>
     <card blueprintId="7_301" horizontal="false" title="Bossk In Hound's Tooth"/>
     <card blueprintId="109_10" horizontal="false" title="Dengar In Punishing One"/>

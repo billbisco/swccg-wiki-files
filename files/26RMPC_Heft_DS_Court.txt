@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Blizzard 2 (PC 2022 D-E1 card) played: GEMP has no card with its text; 3_155o (Blizzard 2) stands in -->
+    <card blueprintId="110_6" horizontal="false" title="Court Of The Vile Gangster"/>
     <card blueprintId="9_96" horizontal="false" title="We're In Attack Position Now"/>
     <card blueprintId="109_6" horizontal="false" title="4-LOM With Concussion Rifle"/>
     <card blueprintId="9_97" horizontal="false" title="Admiral Chiraneau"/>
@@ -51,12 +53,11 @@
     <card blueprintId="1_289" horizontal="false" title="Tatooine"/>
     <card blueprintId="1_291" horizontal="true" title="Tatooine: Docking Bay 94"/>
     <card blueprintId="6_170" horizontal="true" title="Tatooine: Great Pit Of Carkoon"/>
-    <card blueprintId="110_6" horizontal="false" title="Court Of The Vile Gangster"/>
     <card blueprintId="109_10" horizontal="false" title="Dengar In Punishing One"/>
     <card blueprintId="9_156" horizontal="false" title="Emperor's Personal Shuttle"/>
-    <card blueprintId="4_167" horizontal="true" title="Executor"/>
+    <card blueprintId="4_167" horizontal="false" title="Executor"/>
     <card blueprintId="110_12" horizontal="false" title="Zuckuss In Mist Hunter"/>
-    <card blueprintId="3_155" horizontal="false" title="Blizzard 2"/>
+    <card blueprintId="3_155o" horizontal="false" title="Blizzard 2"/>
     <card blueprintId="8_170" horizontal="false" title="Tempest 1"/>
     <card blueprintId="110_11" horizontal="false" title="Mara Jade's Lightsaber"/>
     <card blueprintId="1_324" horizontal="false" title="Vader's Lightsaber"/>

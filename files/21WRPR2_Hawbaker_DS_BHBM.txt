@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Blizzard 2 (PC Errata 2018 E card) played: GEMP has no card with its text; 3_155o (Blizzard 2) stands in -->
+    <card blueprintId="9_151" horizontal="false" title="Bring Him Before Me"/>
     <card blueprintId="9_97" horizontal="false" title="Admiral Chiraneau"/>
     <card blueprintId="3_82" horizontal="false" title="Admiral Ozzel"/>
     <card blueprintId="9_98" horizontal="false" title="Admiral Piett"/>
@@ -18,7 +20,7 @@
     <card blueprintId="9_113" horizontal="false" title="Lord Vader"/>
     <card blueprintId="110_10" horizontal="false" title="Mara Jade, The Emperor's Hand"/>
     <card blueprintId="2_98" horizontal="false" title="Officer Evax"/>
-    <card blueprintId="2_107" horizontal="false" title="U-3PO (Yoo-Threepio)"/>
+    <card blueprintId="2_107o" horizontal="false" title="U-3PO (Yoo-Threepio)"/>
     <card blueprintId="4_116" horizontal="false" title="Bad Feeling Have I"/>
     <card blueprintId="3_99" horizontal="false" title="Death Mark"/>
     <card blueprintId="8_126" horizontal="false" title="Imperial Arrest Order"/>
@@ -50,9 +52,8 @@
     <card blueprintId="7_282" horizontal="true" title="Executor: Docking Bay"/>
     <card blueprintId="7_283" horizontal="false" title="Fondor"/>
     <card blueprintId="7_289" horizontal="true" title="Spaceport Docking Bay"/>
-    <card blueprintId="9_151" horizontal="false" title="Bring Him Before Me"/>
     <card blueprintId="4_167" horizontal="false" title="Executor"/>
-    <card blueprintId="3_155" horizontal="false" title="Blizzard 2"/>
+    <card blueprintId="3_155o" horizontal="false" title="Blizzard 2"/>
     <card blueprintId="3_156" horizontal="false" title="Blizzard Scout 1"/>
     <card blueprintId="8_170" horizontal="false" title="Tempest 1"/>
     <card blueprintId="8_174" horizontal="false" title="Tempest Scout 3"/>

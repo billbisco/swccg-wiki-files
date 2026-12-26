@@ -59,7 +59,7 @@
     <card blueprintId="9_172" horizontal="false" title="The Emperor's Shield"/>
     <card blueprintId="9_173" horizontal="false" title="The Emperor's Sword"/>
     <card blueprintId="110_12" horizontal="false" title="Zuckuss In Mist Hunter"/>
-    <card blueprintId="3_155" horizontal="false" title="Blizzard 2"/>
+    <card blueprintId="3_155o" horizontal="false" title="Blizzard 2"/>
     <cardOutsideDeck blueprintId="110_7" horizontal="false" title="Dengar With Blaster Carbine"/>
     <cardOutsideDeck blueprintId="102_8" horizontal="false" title="Gravity Shadow"/>
     <cardOutsideDeck blueprintId="3_127" horizontal="false" title="I'd Just As Soon Kiss A Wookiee"/>
