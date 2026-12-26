@@ -1,12 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Supreme Chancellor Valorum played: GEMP has no card with its text; 12_30 (Supreme Chancellor Valorum) stands in -->
     <card blueprintId="12_88" horizontal="false" title="Plead My Case To The Senate"/>
-    <card blueprintId="12_75" horizontal="true" title="Coruscant: Galactic Senate"/>
-    <card blueprintId="12_76" horizontal="true" title="Coruscant: Jedi Council Chamber"/>
-    <card blueprintId="11_44" horizontal="true" title="Tatooine: Podrace Arena"/>
-    <card blueprintId="12_87" horizontal="true" title="Tatooine: Watto's Junkyard"/>
-    <card blueprintId="12_78" horizontal="false" title="Naboo"/>
-    <card blueprintId="12_77" horizontal="false" title="Malastare"/>
     <card blueprintId="12_28" horizontal="false" title="Senator Palpatine"/>
     <card blueprintId="12_28" horizontal="false" title="Senator Palpatine"/>
     <card blueprintId="12_32" horizontal="false" title="Tendau Bendon"/>
@@ -32,7 +27,8 @@
     <card blueprintId="12_45" horizontal="false" title="Plea To The Court"/>
     <card blueprintId="12_40" horizontal="false" title="Ascertaining The Truth"/>
     <card blueprintId="12_49" horizontal="false" title="Thrown Back"/>
-    <card blueprintId="11_49" horizontal="false" title="Qui-Gon Jinn's Lightsaber"/>
+    <card blueprintId="11_24" horizontal="false" title="Boonta Eve Podrace"/>
+    <card blueprintId="11_25o" horizontal="false" title="I Did It!"/>
     <card blueprintId="11_39" horizontal="false" title="Podrace Prep"/>
     <card blueprintId="12_61" horizontal="false" title="Might Of The Republic"/>
     <card blueprintId="12_61" horizontal="false" title="Might Of The Republic"/>
@@ -54,10 +50,15 @@
     <card blueprintId="12_67" horizontal="false" title="Reveal Ourselves To The Jedi"/>
     <card blueprintId="12_72" horizontal="false" title="We Wish To Board At Once"/>
     <card blueprintId="12_72" horizontal="false" title="We Wish To Board At Once"/>
+    <card blueprintId="12_75" horizontal="true" title="Coruscant: Galactic Senate"/>
+    <card blueprintId="12_76" horizontal="true" title="Coruscant: Jedi Council Chamber"/>
+    <card blueprintId="11_44" horizontal="true" title="Tatooine: Podrace Arena"/>
+    <card blueprintId="12_87" horizontal="true" title="Tatooine: Watto's Junkyard"/>
+    <card blueprintId="12_78" horizontal="false" title="Naboo"/>
+    <card blueprintId="12_77" horizontal="false" title="Malastare"/>
+    <card blueprintId="11_47" horizontal="false" title="Anakin's Podracer"/>
     <card blueprintId="12_91" horizontal="false" title="Queen's Royal Starship"/>
     <card blueprintId="12_91" horizontal="false" title="Queen's Royal Starship"/>
     <card blueprintId="12_92" horizontal="false" title="Radiant VII"/>
-    <card blueprintId="11_47" horizontal="false" title="Anakin's Podracer"/>
-    <card blueprintId="11_24" horizontal="false" title="Boonta Eve Podrace"/>
-    <card blueprintId="11_25" horizontal="false" title="I Did It!"/>
+    <card blueprintId="11_49" horizontal="false" title="Qui-Gon Jinn's Lightsaber"/>
 </deck>

@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="106_11" horizontal="false" title="Chall Bekan"/>
+    <!-- Skiff (Dark) played: GEMP has no card with its text; 6_173 (Skiff) stands in -->
+    <card blueprintId="106_11o" horizontal="false" title="Chall Bekan"/>
     <card blueprintId="6_107" horizontal="false" title="Herat"/>
     <card blueprintId="6_107" horizontal="false" title="Herat"/>
     <card blueprintId="6_107" horizontal="false" title="Herat"/>
@@ -28,7 +29,7 @@
     <card blueprintId="6_135" horizontal="false" title="Wittin"/>
     <card blueprintId="6_135" horizontal="false" title="Wittin"/>
     <card blueprintId="6_138" horizontal="false" title="Bubo"/>
-    <card blueprintId="5_110" horizontal="false" title="Ability, Ability, Ability"/>
+    <card blueprintId="5_110o" horizontal="false" title="Ability, Ability, Ability"/>
     <card blueprintId="6_143" horizontal="false" title="Den Of Thieves"/>
     <card blueprintId="1_219" horizontal="false" title="Jawa Pack"/>
     <card blueprintId="1_219" horizontal="false" title="Jawa Pack"/>
@@ -47,8 +48,8 @@
     <card blueprintId="6_151" horizontal="false" title="Abyssin Ornament"/>
     <card blueprintId="6_153" horizontal="false" title="Dune Sea Sabacc"/>
     <card blueprintId="6_153" horizontal="false" title="Dune Sea Sabacc"/>
-    <card blueprintId="1_243" horizontal="false" title="Elis Helrot"/>
-    <card blueprintId="1_243" horizontal="false" title="Elis Helrot"/>
+    <card blueprintId="1_243o" horizontal="false" title="Elis Helrot"/>
+    <card blueprintId="1_243o" horizontal="false" title="Elis Helrot"/>
     <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
     <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
     <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>

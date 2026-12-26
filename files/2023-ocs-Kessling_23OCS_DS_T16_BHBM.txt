@@ -19,7 +19,7 @@
     <card blueprintId="210_40" title="Nute Gunray"/>
     <card blueprintId="217_19" title="Qi'ra, Top Lieutenant"/>
     <card blueprintId="205_15" title="Sim Aloo"/>
-    <card blueprintId="200_90" title="Sith Probe Droid"/>
+    <card blueprintId="701_90" title="Sith Probe Droid"/>
     <card blueprintId="1_210" title="Blast Door Controls"/>
     <card blueprintId="9_123" title="Emperor's Power"/>
     <card blueprintId="7_229" title="First Strike"/>

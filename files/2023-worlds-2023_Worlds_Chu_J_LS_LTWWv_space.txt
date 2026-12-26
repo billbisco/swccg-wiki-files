@@ -50,7 +50,7 @@
     <card blueprintId="9_73" title="Green Squadron A-wing"/>
     <card blueprintId="9_73" title="Green Squadron A-wing"/>
     <card blueprintId="205_7" title="Han, Chewie, And The Falcon"/>
-    <card blueprintId="200_63" title="Obi-Wan In Radiant VII"/>
+    <card blueprintId="701_63" title="Obi-Wan In Radiant VII"/>
     <card blueprintId="200_66" title="Red 8"/>
     <card blueprintId="106_7" title="Red Squadron X-wing"/>
     <card blueprintId="106_7" title="Red Squadron X-wing"/>

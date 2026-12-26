@@ -16,8 +16,8 @@
     <card blueprintId="208_34" title="Lord Maul With Lightsaber"/>
     <card blueprintId="208_34" title="Lord Maul With Lightsaber"/>
     <card blueprintId="200_86" title="Mara Jade With Lightsaber"/>
-    <card blueprintId="200_90" title="Sith Probe Droid"/>
-    <card blueprintId="200_90" title="Sith Probe Droid"/>
+    <card blueprintId="701_90" title="Sith Probe Droid"/>
+    <card blueprintId="701_90" title="Sith Probe Droid"/>
     <card blueprintId="209_40" title="Vanee"/>
     <card blueprintId="209_40" title="Vanee"/>
     <card blueprintId="209_40" title="Vanee"/>

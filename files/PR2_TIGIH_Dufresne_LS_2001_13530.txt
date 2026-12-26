@@ -1,15 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="8_68" horizontal="false" title="Endor"/>
-    <card blueprintId="8_76" horizontal="true" title="Endor: Landing Platform (Docking Bay)"/>
-    <card blueprintId="8_77" horizontal="true" title="Endor: Rebel Landing Site (Forest)"/>
-    <card blueprintId="8_75" horizontal="true" title="Endor: Hidden Forest Trail"/>
-    <card blueprintId="8_74" horizontal="true" title="Endor: Great Forest"/>
-    <card blueprintId="8_71" horizontal="true" title="Endor: Chief Chirpa's Hut"/>
-    <card blueprintId="9_58" horizontal="true" title="Home One: War Room"/>
-    <card blueprintId="9_57" horizontal="true" title="Home One: Docking Bay"/>
-    <card blueprintId="1_126" horizontal="false" title="Kessel"/>
-    <card blueprintId="7_123" horizontal="false" title="Rendezvous Point"/>
+    <card blueprintId="9_61" horizontal="false" title="There Is Good In Him"/>
     <card blueprintId="108_1" horizontal="false" title="Han With Heavy Blaster Pistol"/>
     <card blueprintId="108_2" horizontal="false" title="Leia With Blaster Rifle"/>
     <card blueprintId="108_3" horizontal="false" title="Luke With Lightsaber"/>
@@ -22,7 +13,7 @@
     <card blueprintId="7_3" horizontal="false" title="ASP-707 (Ayesspee)"/>
     <card blueprintId="7_3" horizontal="false" title="ASP-707 (Ayesspee)"/>
     <card blueprintId="10_9" horizontal="false" title="LE-BO2D9 (Leebo)"/>
-    <card blueprintId="5_9" horizontal="false" title="Treva Horme"/>
+    <card blueprintId="5_9o" horizontal="false" title="Treva Horme"/>
     <card blueprintId="6_6" horizontal="false" title="Baragwin"/>
     <card blueprintId="6_6" horizontal="false" title="Baragwin"/>
     <card blueprintId="6_6" horizontal="false" title="Baragwin"/>
@@ -30,16 +21,6 @@
     <card blueprintId="8_2" horizontal="false" title="Chewbacca Of Kashyyyk"/>
     <card blueprintId="8_4" horizontal="false" title="Corporal Beezer"/>
     <card blueprintId="9_6" horizontal="false" title="Admiral Ackbar"/>
-    <card blueprintId="10_17" horizontal="false" title="Outrider"/>
-    <card blueprintId="10_20" horizontal="false" title="Pulsar Skate"/>
-    <card blueprintId="9_68" horizontal="false" title="Gold Squadron 1"/>
-    <card blueprintId="9_74" horizontal="false" title="Home One"/>
-    <card blueprintId="7_149" horizontal="false" title="Spiral"/>
-    <card blueprintId="109_2" horizontal="false" title="Lando In Millennium Falcon"/>
-    <card blueprintId="9_90" horizontal="false" title="Luke's Lightsaber"/>
-    <card blueprintId="7_159" horizontal="false" title="Intruder Missile"/>
-    <card blueprintId="7_159" horizontal="false" title="Intruder Missile"/>
-    <card blueprintId="8_88" horizontal="false" title="Ewok Catapult"/>
     <card blueprintId="7_53" horizontal="false" title="Portable Scanner"/>
     <card blueprintId="5_12" horizontal="false" title="Bionic Hand"/>
     <card blueprintId="9_39" horizontal="false" title="Squadron Assignments"/>
@@ -51,8 +32,8 @@
     <card blueprintId="6_59" horizontal="false" title="Yarna d'al' Gargan"/>
     <card blueprintId="9_33" horizontal="false" title="Honor Of The Jedi"/>
     <card blueprintId="5_23" horizontal="false" title="Frozen Assets"/>
-    <card blueprintId="3_32" horizontal="false" title="Bacta Tank"/>
-    <card blueprintId="5_20" horizontal="false" title="Civil Disorder"/>
+    <card blueprintId="3_32o" horizontal="false" title="Bacta Tank"/>
+    <card blueprintId="5_20o" horizontal="false" title="Civil Disorder"/>
     <card blueprintId="4_30" horizontal="false" title="Order To Engage"/>
     <card blueprintId="9_48" horizontal="false" title="Anakin Skywalker"/>
     <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
@@ -61,5 +42,24 @@
     <card blueprintId="6_77" horizontal="false" title="The Signal"/>
     <card blueprintId="1_101" horizontal="false" title="On The Edge"/>
     <card blueprintId="1_101" horizontal="false" title="On The Edge"/>
-    <card blueprintId="9_61" horizontal="false" title="There Is Good In Him"/>
+    <card blueprintId="8_68" horizontal="false" title="Endor"/>
+    <card blueprintId="8_76" horizontal="true" title="Endor: Landing Platform (Docking Bay)"/>
+    <card blueprintId="8_77" horizontal="true" title="Endor: Rebel Landing Site (Forest)"/>
+    <card blueprintId="8_75" horizontal="true" title="Endor: Hidden Forest Trail"/>
+    <card blueprintId="8_74" horizontal="true" title="Endor: Great Forest"/>
+    <card blueprintId="8_71" horizontal="true" title="Endor: Chief Chirpa's Hut"/>
+    <card blueprintId="9_58" horizontal="true" title="Home One: War Room"/>
+    <card blueprintId="9_57" horizontal="true" title="Home One: Docking Bay"/>
+    <card blueprintId="1_126" horizontal="false" title="Kessel"/>
+    <card blueprintId="7_123o" horizontal="false" title="Rendezvous Point"/>
+    <card blueprintId="10_17" horizontal="false" title="Outrider"/>
+    <card blueprintId="10_20" horizontal="false" title="Pulsar Skate"/>
+    <card blueprintId="9_68" horizontal="false" title="Gold Squadron 1"/>
+    <card blueprintId="9_74" horizontal="false" title="Home One"/>
+    <card blueprintId="7_149" horizontal="false" title="Spiral"/>
+    <card blueprintId="109_2" horizontal="false" title="Lando In Millennium Falcon"/>
+    <card blueprintId="9_90" horizontal="false" title="Luke's Lightsaber"/>
+    <card blueprintId="7_159o" horizontal="false" title="Intruder Missile"/>
+    <card blueprintId="7_159o" horizontal="false" title="Intruder Missile"/>
+    <card blueprintId="8_88" horizontal="false" title="Ewok Catapult"/>
 </deck>

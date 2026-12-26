@@ -48,16 +48,16 @@
     <card blueprintId="8_166" horizontal="true" title="Endor: Landing Platform (Docking Bay)"/>
     <card blueprintId="9_147" horizontal="true" title="Death Star II: Throne Room"/>
     <card blueprintId="9_145" horizontal="true" title="Death Star II: Docking Bay"/>
-    <card blueprintId="8_180" horizontal="false" title="Speeder Bike Cannon"/>
-    <card blueprintId="8_180" horizontal="false" title="Speeder Bike Cannon"/>
-    <card blueprintId="8_180" horizontal="false" title="Speeder Bike Cannon"/>
+    <card blueprintId="110_8" horizontal="false" title="IG-88 In IG-2000"/>
+    <card blueprintId="7_301" horizontal="false" title="Bossk In Hound's Tooth"/>
+    <card blueprintId="110_12o" horizontal="false" title="Zuckuss In Mist Hunter"/>
     <card blueprintId="8_170" horizontal="false" title="Tempest 1"/>
     <card blueprintId="8_169" horizontal="false" title="Speeder Bike"/>
     <card blueprintId="8_169" horizontal="false" title="Speeder Bike"/>
     <card blueprintId="8_169" horizontal="false" title="Speeder Bike"/>
     <card blueprintId="8_169" horizontal="false" title="Speeder Bike"/>
     <card blueprintId="8_169" horizontal="false" title="Speeder Bike"/>
-    <card blueprintId="110_8" horizontal="false" title="IG-88 In IG-2000"/>
-    <card blueprintId="7_301" horizontal="false" title="Bossk In Hound's Tooth"/>
-    <card blueprintId="110_12" horizontal="false" title="Zuckuss In Mist Hunter"/>
+    <card blueprintId="8_180" horizontal="false" title="Speeder Bike Cannon"/>
+    <card blueprintId="8_180" horizontal="false" title="Speeder Bike Cannon"/>
+    <card blueprintId="8_180" horizontal="false" title="Speeder Bike Cannon"/>
 </deck>

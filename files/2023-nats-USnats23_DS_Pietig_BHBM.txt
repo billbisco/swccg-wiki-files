@@ -16,8 +16,8 @@
     <card blueprintId="208_34" title="Lord Maul With Lightsaber"/>
     <card blueprintId="208_34" title="Lord Maul With Lightsaber"/>
     <card blueprintId="205_15" title="Sim Aloo"/>
-    <card blueprintId="200_90" title="Sith Probe Droid"/>
-    <card blueprintId="200_90" title="Sith Probe Droid"/>
+    <card blueprintId="701_90" title="Sith Probe Droid"/>
+    <card blueprintId="701_90" title="Sith Probe Droid"/>
     <card blueprintId="1_205" title="Restraining Bolt"/>
     <card blueprintId="1_210" title="Blast Door Controls"/>
     <card blueprintId="9_123" title="Emperor's Power"/>

@@ -1,11 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Fall Of The Legend played: GEMP has no card with its text; 5_47 (Fall Of The Legend) stands in -->
     <card blueprintId="9_61" horizontal="false" title="There Is Good In Him"/>
-    <card blueprintId="8_71" horizontal="true" title="Endor: Chief Chirpa's Hut"/>
-    <card blueprintId="8_76" horizontal="true" title="Endor: Landing Platform (Docking Bay)"/>
-    <card blueprintId="8_69" horizontal="true" title="Endor: Back Door"/>
-    <card blueprintId="9_57" horizontal="true" title="Home One: Docking Bay"/>
-    <card blueprintId="7_126" horizontal="true" title="Spaceport Docking Bay"/>
     <card blueprintId="10_10" horizontal="false" title="Luke Skywalker, Rebel Scout"/>
     <card blueprintId="9_24" horizontal="false" title="Luke Skywalker, Jedi Knight"/>
     <card blueprintId="110_1" horizontal="false" title="Boushh"/>
@@ -29,9 +25,12 @@
     <card blueprintId="8_19" horizontal="false" title="Lieutenant Page"/>
     <card blueprintId="8_29" horizontal="false" title="Sergeant Junkin"/>
     <card blueprintId="10_5" horizontal="false" title="Corran Horn"/>
-    <card blueprintId="112_3" horizontal="false" title="Lando With Vibro-Ax"/>
-    <card blueprintId="9_90" horizontal="false" title="Luke's Lightsaber"/>
-    <card blueprintId="9_74" horizontal="false" title="Home One"/>
+    <card blueprintId="112_3o" horizontal="false" title="Lando With Vibro-Ax"/>
+    <card blueprintId="8_40" horizontal="false" title="Insurrection"/>
+    <card blueprintId="9_40" horizontal="false" title="Staging Areas"/>
+    <card blueprintId="9_41" horizontal="false" title="Strike Planning"/>
+    <card blueprintId="9_33" horizontal="false" title="Honor Of The Jedi"/>
+    <card blueprintId="9_34" horizontal="false" title="I Feel The Conflict"/>
     <card blueprintId="9_52" horizontal="false" title="Insertion Planning"/>
     <card blueprintId="9_52" horizontal="false" title="Insertion Planning"/>
     <card blueprintId="9_52" horizontal="false" title="Insertion Planning"/>
@@ -41,22 +40,24 @@
     <card blueprintId="8_63" horizontal="false" title="Throw Me Another Charge"/>
     <card blueprintId="5_47" horizontal="false" title="Fall Of The Legend"/>
     <card blueprintId="5_47" horizontal="false" title="Fall Of The Legend"/>
-    <card blueprintId="6_66" horizontal="false" title="Fallen Portal"/>
-    <card blueprintId="6_66" horizontal="false" title="Fallen Portal"/>
-    <card blueprintId="6_66" horizontal="false" title="Fallen Portal"/>
+    <card blueprintId="6_66o" horizontal="false" title="Fallen Portal"/>
+    <card blueprintId="6_66o" horizontal="false" title="Fallen Portal"/>
+    <card blueprintId="6_66o" horizontal="false" title="Fallen Portal"/>
     <card blueprintId="4_67" horizontal="false" title="Tunnel Vision"/>
     <card blueprintId="4_67" horizontal="false" title="Tunnel Vision"/>
     <card blueprintId="1_101" horizontal="false" title="On The Edge"/>
     <card blueprintId="1_101" horizontal="false" title="On The Edge"/>
     <card blueprintId="5_59" horizontal="false" title="Off The Edge"/>
     <card blueprintId="5_59" horizontal="false" title="Off The Edge"/>
-    <card blueprintId="10_16" horizontal="false" title="Out Of Commission &amp; Transmission Terminated"/>
-    <card blueprintId="10_16" horizontal="false" title="Out Of Commission &amp; Transmission Terminated"/>
+    <card blueprintId="10_16" horizontal="false" title="Out of Commission &amp; Transmission Terminated"/>
+    <card blueprintId="10_16" horizontal="false" title="Out of Commission &amp; Transmission Terminated"/>
     <card blueprintId="10_25" horizontal="false" title="The Bith Shuffle &amp; Desperate Reach"/>
     <card blueprintId="1_105" horizontal="false" title="Rebel Barrier"/>
-    <card blueprintId="8_40" horizontal="false" title="Insurrection"/>
-    <card blueprintId="9_40" horizontal="false" title="Staging Areas"/>
-    <card blueprintId="9_41" horizontal="false" title="Strike Planning"/>
-    <card blueprintId="9_33" horizontal="false" title="Honor Of The Jedi"/>
-    <card blueprintId="9_34" horizontal="false" title="I Feel The Conflict"/>
+    <card blueprintId="8_71" horizontal="true" title="Endor: Chief Chirpa's Hut"/>
+    <card blueprintId="8_76" horizontal="true" title="Endor: Landing Platform (Docking Bay)"/>
+    <card blueprintId="8_69" horizontal="true" title="Endor: Back Door"/>
+    <card blueprintId="9_57" horizontal="true" title="Home One: Docking Bay"/>
+    <card blueprintId="7_126" horizontal="true" title="Spaceport Docking Bay"/>
+    <card blueprintId="9_74" horizontal="false" title="Home One"/>
+    <card blueprintId="9_90" horizontal="false" title="Luke's Lightsaber"/>
 </deck>

@@ -60,7 +60,7 @@
 <card blueprintId="209_32" title="Blue 11"/>
 <card blueprintId="201_20" title="Dash In Rogue 12"/>
 <card blueprintId="3_68" title="Rogue 3"/>
-<cardOutsideDeck blueprintId="200_16" title="Jabba's Prize"/>
+<cardOutsideDeck blueprintId="701_16" title="Jabba's Prize"/>
 <cardOutsideDeck blueprintId="13_1" title="A Close Race"/>
 <cardOutsideDeck blueprintId="13_3" title="A Tragedy Has Occurred"/>
 <cardOutsideDeck blueprintId="200_25" title="Affect Mind"/>

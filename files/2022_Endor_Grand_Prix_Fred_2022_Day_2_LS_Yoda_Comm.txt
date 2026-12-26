@@ -1,4 +1,4 @@
-I<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
 <card blueprintId="200_2" title="Anakin Skywalker, Padawan Learner"/>
 <card blueprintId="204_1" title="BB-8 (Beebee-Ate)"/>
@@ -60,7 +60,7 @@ I<?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <card blueprintId="9_90" title="Luke's Lightsaber"/>
 <card blueprintId="201_21" title="Mace Windu's Lightsaber"/>
 <card blueprintId="11_50" title="Qui-Gon Jinn's Lightsaber"/>
-<cardOutsideDeck blueprintId="200_16" title="Jabba's Prize"/>
+<cardOutsideDeck blueprintId="701_16" title="Jabba's Prize"/>
 <cardOutsideDeck blueprintId="13_1" title="A Close Race"/>
 <cardOutsideDeck blueprintId="13_3" title="A Tragedy Has Occurred"/>
 <cardOutsideDeck blueprintId="200_25" title="Affect Mind"/>

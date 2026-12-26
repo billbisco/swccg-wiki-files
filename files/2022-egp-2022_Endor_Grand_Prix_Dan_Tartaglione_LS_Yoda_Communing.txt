@@ -53,14 +53,14 @@
 <card blueprintId="12_77" title="Malastare"/>
 <card blueprintId="13_31" title="Naboo: Theed Palace Generator"/>
 <card blueprintId="211_28" title="BB-8 In Black Squadron 1"/>
-<card blueprintId="200_63" title="Obi-Wan In Radiant VII"/>
+<card blueprintId="701_63" title="Obi-Wan In Radiant VII"/>
 <card blueprintId="209_31" title="Red 5"/>
 <card blueprintId="9_81" title="Red Squadron 1"/>
 <card blueprintId="206_8" title="The Falcon"/>
 <card blueprintId="211_33" title="Jedi Lightsaber"/>
 <card blueprintId="211_33" title="Jedi Lightsaber"/>
 <card blueprintId="7_162" title="X-wing Laser Cannon"/>
-<cardOutsideDeck blueprintId="200_16" title="Jabba's Prize"/>
+<cardOutsideDeck blueprintId="701_16" title="Jabba's Prize"/>
 <cardOutsideDeck blueprintId="13_1" title="A Close Race"/>
 <cardOutsideDeck blueprintId="13_3" title="A Tragedy Has Occurred"/>
 <cardOutsideDeck blueprintId="200_25" title="Affect Mind"/>

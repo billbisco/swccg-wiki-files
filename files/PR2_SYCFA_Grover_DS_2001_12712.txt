@@ -1,6 +1,32 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Death Star played: GEMP has no card with its text; 2_143 (Death Star) stands in -->
     <card blueprintId="111_6" horizontal="false" title="Set Your Course For Alderaan"/>
+    <card blueprintId="9_109" horizontal="false" title="Emperor Palpatine"/>
+    <card blueprintId="9_109" horizontal="false" title="Emperor Palpatine"/>
+    <card blueprintId="9_113" horizontal="false" title="Lord Vader"/>
+    <card blueprintId="9_101o" horizontal="false" title="Captain Jonus"/>
+    <card blueprintId="9_115" horizontal="false" title="Major Rhymer"/>
+    <card blueprintId="9_129" horizontal="false" title="Mobilization Points"/>
+    <card blueprintId="4_134" horizontal="false" title="There Is No Try"/>
+    <card blueprintId="7_235" horizontal="false" title="Planetary Subjugation"/>
+    <card blueprintId="5_120o" horizontal="false" title="Imperial Decree"/>
+    <card blueprintId="8_118" horizontal="false" title="Battle Order"/>
+    <card blueprintId="7_234" horizontal="false" title="Oppressive Enforcement"/>
+    <card blueprintId="1_222" horizontal="false" title="Lateral Damage"/>
+    <card blueprintId="7_229" horizontal="false" title="First Strike"/>
+    <card blueprintId="4_117" horizontal="false" title="Bombing Run"/>
+    <card blueprintId="7_241o" horizontal="false" title="Sienar Fleet Systems"/>
+    <card blueprintId="7_241o" horizontal="false" title="Sienar Fleet Systems"/>
+    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
+    <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
+    <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
+    <card blueprintId="7_246" horizontal="false" title="All Power To Weapons"/>
+    <card blueprintId="7_246" horizontal="false" title="All Power To Weapons"/>
+    <card blueprintId="7_246" horizontal="false" title="All Power To Weapons"/>
+    <card blueprintId="7_246" horizontal="false" title="All Power To Weapons"/>
+    <card blueprintId="1_249" horizontal="false" title="Imperial Barrier"/>
+    <card blueprintId="1_249" horizontal="false" title="Imperial Barrier"/>
     <card blueprintId="2_143" horizontal="false" title="Death Star"/>
     <card blueprintId="1_285" horizontal="true" title="Death Star: Docking Bay 327"/>
     <card blueprintId="1_281" horizontal="false" title="Alderaan"/>
@@ -11,11 +37,6 @@
     <card blueprintId="2_147" horizontal="false" title="Kiffex"/>
     <card blueprintId="4_155" horizontal="false" title="Asteroid Field"/>
     <card blueprintId="4_155" horizontal="false" title="Asteroid Field"/>
-    <card blueprintId="9_109" horizontal="false" title="Emperor Palpatine"/>
-    <card blueprintId="9_109" horizontal="false" title="Emperor Palpatine"/>
-    <card blueprintId="9_113" horizontal="false" title="Lord Vader"/>
-    <card blueprintId="9_101" horizontal="false" title="Captain Jonus"/>
-    <card blueprintId="9_115" horizontal="false" title="Major Rhymer"/>
     <card blueprintId="9_166" horizontal="false" title="Scimitar 1"/>
     <card blueprintId="9_167" horizontal="false" title="Scimitar 2"/>
     <card blueprintId="9_168" horizontal="false" title="Scimitar Squadron TIE"/>
@@ -40,24 +61,4 @@
     <card blueprintId="4_179" horizontal="false" title="Proton Bombs"/>
     <card blueprintId="4_179" horizontal="false" title="Proton Bombs"/>
     <card blueprintId="4_179" horizontal="false" title="Proton Bombs"/>
-    <card blueprintId="9_129" horizontal="false" title="Mobilization Points"/>
-    <card blueprintId="4_134" horizontal="false" title="There Is No Try"/>
-    <card blueprintId="7_235" horizontal="false" title="Planetary Subjugation"/>
-    <card blueprintId="5_120" horizontal="false" title="Imperial Decree"/>
-    <card blueprintId="8_118" horizontal="false" title="Battle Order"/>
-    <card blueprintId="7_234" horizontal="false" title="Oppressive Enforcement"/>
-    <card blueprintId="1_222" horizontal="false" title="Lateral Damage"/>
-    <card blueprintId="7_229" horizontal="false" title="First Strike"/>
-    <card blueprintId="4_117" horizontal="false" title="Bombing Run"/>
-    <card blueprintId="7_241" horizontal="false" title="Sienar Fleet Systems"/>
-    <card blueprintId="7_241" horizontal="false" title="Sienar Fleet Systems"/>
-    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
-    <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
-    <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
-    <card blueprintId="7_246" horizontal="false" title="All Power To Weapons"/>
-    <card blueprintId="7_246" horizontal="false" title="All Power To Weapons"/>
-    <card blueprintId="7_246" horizontal="false" title="All Power To Weapons"/>
-    <card blueprintId="7_246" horizontal="false" title="All Power To Weapons"/>
-    <card blueprintId="1_249" horizontal="false" title="Imperial Barrier"/>
-    <card blueprintId="1_249" horizontal="false" title="Imperial Barrier"/>
 </deck>

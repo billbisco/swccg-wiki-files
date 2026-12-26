@@ -1,15 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Supreme Chancellor Valorum played: GEMP has no card with its text; 12_30 (Supreme Chancellor Valorum) stands in -->
     <card blueprintId="12_88" horizontal="false" title="Plead My Case To The Senate"/>
-    <card blueprintId="12_75" horizontal="true" title="Coruscant: Galactic Senate"/>
-    <card blueprintId="12_76" horizontal="true" title="Coruscant: Jedi Council Chamber"/>
-    <card blueprintId="11_39" horizontal="false" title="Podrace Prep"/>
-    <card blueprintId="11_16" horizontal="false" title="Brisky Morning Munchen"/>
-    <card blueprintId="11_44" horizontal="true" title="Tatooine: Podrace Arena"/>
-    <card blueprintId="11_47" horizontal="false" title="Anakin's Podracer"/>
-    <card blueprintId="11_24" horizontal="false" title="Boonta Eve Podrace"/>
-    <card blueprintId="1_127" horizontal="false" title="Tatooine"/>
-    <card blueprintId="11_46" horizontal="true" title="Tatooine: Slave Quarters"/>
     <card blueprintId="12_2" horizontal="false" title="Captain Panaka"/>
     <card blueprintId="12_2" horizontal="false" title="Captain Panaka"/>
     <card blueprintId="12_8" horizontal="false" title="Horox Ryyder"/>
@@ -30,8 +22,13 @@
     <card blueprintId="11_13" horizontal="false" title="Threepio With His Parts Showing"/>
     <card blueprintId="12_34" horizontal="false" title="Yarua"/>
     <card blueprintId="12_35" horizontal="false" title="Yoda, Senior Council Member"/>
-    <card blueprintId="12_91" horizontal="false" title="Queen's Royal Starship"/>
-    <card blueprintId="12_92" horizontal="false" title="Radiant VII"/>
+    <card blueprintId="11_16" horizontal="false" title="Brisky Morning Munchen"/>
+    <card blueprintId="12_37o" horizontal="false" title="A Tragedy Has Occurred"/>
+    <card blueprintId="12_47" horizontal="false" title="Security Control"/>
+    <card blueprintId="12_49" horizontal="false" title="Thrown Back"/>
+    <card blueprintId="11_24" horizontal="false" title="Boonta Eve Podrace"/>
+    <card blueprintId="11_25o" horizontal="false" title="I Did It!"/>
+    <card blueprintId="11_39" horizontal="false" title="Podrace Prep"/>
     <card blueprintId="11_30" horizontal="false" title="A Step Backward"/>
     <card blueprintId="11_30" horizontal="false" title="A Step Backward"/>
     <card blueprintId="11_30" horizontal="false" title="A Step Backward"/>
@@ -53,11 +50,15 @@
     <card blueprintId="11_40" horizontal="false" title="Too Close For Comfort"/>
     <card blueprintId="11_40" horizontal="false" title="Too Close For Comfort"/>
     <card blueprintId="12_72" horizontal="false" title="We Wish To Board At Once"/>
-    <card blueprintId="12_37" horizontal="false" title="A Tragedy Has Occurred"/>
-    <card blueprintId="12_47" horizontal="false" title="Security Control"/>
-    <card blueprintId="12_49" horizontal="false" title="Thrown Back"/>
+    <card blueprintId="12_75" horizontal="true" title="Coruscant: Galactic Senate"/>
+    <card blueprintId="12_76" horizontal="true" title="Coruscant: Jedi Council Chamber"/>
+    <card blueprintId="11_44" horizontal="true" title="Tatooine: Podrace Arena"/>
+    <card blueprintId="1_127" horizontal="false" title="Tatooine"/>
+    <card blueprintId="11_46" horizontal="true" title="Tatooine: Slave Quarters"/>
+    <card blueprintId="11_47" horizontal="false" title="Anakin's Podracer"/>
+    <card blueprintId="12_91" horizontal="false" title="Queen's Royal Starship"/>
+    <card blueprintId="12_92" horizontal="false" title="Radiant VII"/>
     <card blueprintId="12_96" horizontal="false" title="Panaka's Blaster"/>
     <card blueprintId="11_49" horizontal="false" title="Qui-Gon Jinn's Lightsaber"/>
     <card blueprintId="11_49" horizontal="false" title="Qui-Gon Jinn's Lightsaber"/>
-    <card blueprintId="11_25" horizontal="false" title="I Did It!"/>
 </deck>

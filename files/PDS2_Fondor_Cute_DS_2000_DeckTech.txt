@@ -1,5 +1,22 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Kessel (Dark) played: GEMP has no card with its text; 1_288 (Kessel) stands in -->
+    <card blueprintId="9_92" horizontal="false" title="Battle Deployment"/>
+    <card blueprintId="9_92" horizontal="false" title="Battle Deployment"/>
+    <card blueprintId="9_98" horizontal="false" title="Admiral Piett"/>
+    <card blueprintId="8_91" horizontal="false" title="AT-ST Pilot"/>
+    <card blueprintId="8_91" horizontal="false" title="AT-ST Pilot"/>
+    <card blueprintId="8_91" horizontal="false" title="AT-ST Pilot"/>
+    <card blueprintId="9_106" horizontal="false" title="Commander Merrejk"/>
+    <card blueprintId="8_122" horizontal="false" title="Early Warning Network"/>
+    <card blueprintId="8_126" horizontal="false" title="Imperial Arrest Order"/>
+    <card blueprintId="5_120o" horizontal="false" title="Imperial Decree"/>
+    <card blueprintId="9_129" horizontal="false" title="Mobilization Points"/>
+    <card blueprintId="8_127" horizontal="false" title="Ominous Rumors"/>
+    <card blueprintId="9_133" horizontal="false" title="You Cannot Hide Forever"/>
+    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
+    <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
+    <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
     <card blueprintId="7_283" horizontal="false" title="Fondor"/>
     <card blueprintId="5_169" horizontal="true" title="Cloud City: East Platform (Docking Bay)"/>
     <card blueprintId="7_276" horizontal="true" title="Coruscant: Docking Bay"/>
@@ -10,11 +27,6 @@
     <card blueprintId="7_284" horizontal="true" title="Forest"/>
     <card blueprintId="1_288" horizontal="false" title="Kessel"/>
     <card blueprintId="7_289" horizontal="true" title="Spaceport Docking Bay"/>
-    <card blueprintId="9_98" horizontal="false" title="Admiral Piett"/>
-    <card blueprintId="8_91" horizontal="false" title="AT-ST Pilot"/>
-    <card blueprintId="8_91" horizontal="false" title="AT-ST Pilot"/>
-    <card blueprintId="8_91" horizontal="false" title="AT-ST Pilot"/>
-    <card blueprintId="9_106" horizontal="false" title="Commander Merrejk"/>
     <card blueprintId="9_152" horizontal="false" title="Accuser"/>
     <card blueprintId="9_152" horizontal="false" title="Accuser"/>
     <card blueprintId="9_157" horizontal="false" title="Flagship Executor"/>
@@ -38,15 +50,6 @@
     <card blueprintId="2_155" horizontal="false" title="Victory-Class Star Destroyer"/>
     <card blueprintId="2_155" horizontal="false" title="Victory-Class Star Destroyer"/>
     <card blueprintId="2_155" horizontal="false" title="Victory-Class Star Destroyer"/>
-    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
-    <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
-    <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
-    <card blueprintId="8_122" horizontal="false" title="Early Warning Network"/>
-    <card blueprintId="8_126" horizontal="false" title="Imperial Arrest Order"/>
-    <card blueprintId="5_120" horizontal="false" title="Imperial Decree"/>
-    <card blueprintId="9_129" horizontal="false" title="Mobilization Points"/>
-    <card blueprintId="8_127" horizontal="false" title="Ominous Rumors"/>
-    <card blueprintId="9_133" horizontal="false" title="You Cannot Hide Forever"/>
     <card blueprintId="8_170" horizontal="false" title="Tempest 1"/>
     <card blueprintId="8_171" horizontal="false" title="Tempest Scout"/>
     <card blueprintId="8_171" horizontal="false" title="Tempest Scout"/>
@@ -58,6 +61,4 @@
     <card blueprintId="8_171" horizontal="false" title="Tempest Scout"/>
     <card blueprintId="8_171" horizontal="false" title="Tempest Scout"/>
     <card blueprintId="8_171" horizontal="false" title="Tempest Scout"/>
-    <card blueprintId="9_92" horizontal="false" title="Battle Deployment"/>
-    <card blueprintId="9_92" horizontal="false" title="Battle Deployment"/>
 </deck>

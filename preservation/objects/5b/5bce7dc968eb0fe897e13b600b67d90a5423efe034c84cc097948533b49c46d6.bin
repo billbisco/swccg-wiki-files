@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<deck>
+    <!-- Kitik Keed'kak played: GEMP has no card with its text; 1_183 (Kitik Keed'kak) stands in -->
+    <!-- Presence Of The Force played: GEMP has no card with its text; 1_227 (Presence Of The Force) stands in -->
+    <!-- Evader played: GEMP has no card with its text; 2_131 (Evader) stands in -->
+    <!-- Black 2 played: GEMP has no card with its text; 1_299 (Black 2) stands in -->
+    <!-- Black 3 played: GEMP has no card with its text; 1_300 (Black 3) stands in -->
+    <!-- Ubrikkian 9000 Z001 played: GEMP has no card with its text; 1_310 (Ubrikkian 9000 Z001) stands in -->
+    <card blueprintId="3_82o" horizontal="false" title="Admiral Ozzel"/>
+    <card blueprintId="2_83o" horizontal="false" title="Captain Khurgee"/>
+    <card blueprintId="4_99" horizontal="false" title="Corporal Vandolay"/>
+    <card blueprintId="1_168o" horizontal="false" title="Darth Vader"/>
+    <card blueprintId="1_168o" horizontal="false" title="Darth Vader"/>
+    <card blueprintId="1_172o" horizontal="false" title="Dr. Evazan"/>
+    <card blueprintId="1_173o" horizontal="false" title="DS-61-2"/>
+    <card blueprintId="1_179o" horizontal="false" title="Grand Moff Tarkin"/>
+    <card blueprintId="1_183" horizontal="false" title="Kitik Keed'kak"/>
+    <card blueprintId="1_184" horizontal="false" title="Labria"/>
+    <card blueprintId="2_95o" horizontal="false" title="Lt. Pol Treidum"/>
+    <card blueprintId="2_97o" horizontal="false" title="Mosep"/>
+    <card blueprintId="1_189" horizontal="false" title="Myo"/>
+    <card blueprintId="2_98o" horizontal="false" title="Officer Evax"/>
+    <card blueprintId="2_106" horizontal="false" title="Trooper Davin Felth"/>
+    <card blueprintId="2_107o" horizontal="false" title="U-3PO (Yoo-Threepio)"/>
+    <card blueprintId="1_198" horizontal="false" title="Wuher"/>
+    <card blueprintId="4_107o" horizontal="false" title="Zuckuss"/>
+    <card blueprintId="1_227" horizontal="false" title="Presence Of The Force"/>
+    <card blueprintId="4_134" horizontal="false" title="There Is No Try"/>
+    <card blueprintId="2_128o" horizontal="false" title="There'll Be Hell To Pay"/>
+    <card blueprintId="1_235" horizontal="false" title="Boring Conversation Anyway"/>
+    <card blueprintId="4_139" horizontal="false" title="Control"/>
+    <card blueprintId="4_139" horizontal="false" title="Control"/>
+    <card blueprintId="4_139" horizontal="false" title="Control"/>
+    <card blueprintId="4_139" horizontal="false" title="Control"/>
+    <card blueprintId="1_243o" horizontal="false" title="Elis Helrot"/>
+    <card blueprintId="2_131" horizontal="false" title="Evader"/>
+    <card blueprintId="2_132o" horizontal="false" title="Ghhhk"/>
+    <card blueprintId="1_248" horizontal="false" title="I Have You Now"/>
+    <card blueprintId="1_248" horizontal="false" title="I Have You Now"/>
+    <card blueprintId="1_259" horizontal="false" title="Look Sir, Droids"/>
+    <card blueprintId="2_135o" horizontal="false" title="Monnok"/>
+    <card blueprintId="2_135o" horizontal="false" title="Monnok"/>
+    <card blueprintId="1_261o" horizontal="false" title="Nevar Yalnal"/>
+    <card blueprintId="2_137" horizontal="false" title="Oo-ta Goo-ta, Solo?"/>
+    <card blueprintId="1_266" horizontal="false" title="Scanning Crew"/>
+    <card blueprintId="1_266" horizontal="false" title="Scanning Crew"/>
+    <card blueprintId="2_140o" horizontal="false" title="Stunning Leader"/>
+    <card blueprintId="2_140o" horizontal="false" title="Stunning Leader"/>
+    <card blueprintId="1_270o" horizontal="false" title="Tallon Roll"/>
+    <card blueprintId="3_138o" horizontal="false" title="Trample"/>
+    <card blueprintId="4_152" horizontal="false" title="Unexpected Interruption"/>
+    <card blueprintId="4_153" horizontal="false" title="Voyeur"/>
+    <card blueprintId="1_284" horizontal="true" title="Death Star: Detention Block Corridor"/>
+    <card blueprintId="1_287" horizontal="true" title="Death Star: War Room"/>
+    <card blueprintId="3_144" horizontal="true" title="Hoth: Defensive Perimeter (3rd Marker)"/>
+    <card blueprintId="3_148" horizontal="true" title="Hoth: Ice Plains (5th Marker)"/>
+    <card blueprintId="3_150" horizontal="true" title="Hoth: Wampa Cave (7th Marker)"/>
+    <card blueprintId="1_290" horizontal="true" title="Tatooine: Cantina"/>
+    <card blueprintId="1_293" horizontal="true" title="Tatooine: Jundland Wastes"/>
+    <card blueprintId="1_294" horizontal="true" title="Tatooine: Lars' Moisture Farm"/>
+    <card blueprintId="1_295" horizontal="true" title="Tatooine: Mos Eisley"/>
+    <card blueprintId="4_166" horizontal="false" title="Avenger"/>
+    <card blueprintId="1_299" horizontal="false" title="Black 2"/>
+    <card blueprintId="1_300" horizontal="false" title="Black 3"/>
+    <card blueprintId="3_154o" horizontal="false" title="Blizzard 1"/>
+    <card blueprintId="3_155o" horizontal="false" title="Blizzard 2"/>
+    <card blueprintId="3_156" horizontal="false" title="Blizzard Scout 1"/>
+    <card blueprintId="1_310" horizontal="false" title="Ubrikkian 9000 Z001"/>
+    <card blueprintId="1_324o" horizontal="false" title="Vader's Lightsaber"/>
+</deck>

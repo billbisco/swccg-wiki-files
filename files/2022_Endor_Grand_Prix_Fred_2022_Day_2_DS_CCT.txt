@@ -1,4 +1,4 @@
-I<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
 <card blueprintId="200_74" title="Arica"/>
 <card blueprintId="212_3" title="Aurra Sing With Blaster Rifle"/>

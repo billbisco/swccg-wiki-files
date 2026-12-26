@@ -12,7 +12,7 @@
     <card blueprintId="208_34" title="Lord Maul With Lightsaber"/>
     <card blueprintId="208_34" title="Lord Maul With Lightsaber"/>
     <card blueprintId="200_86" title="Mara Jade With Lightsaber"/>
-    <card blueprintId="200_90" title="Sith Probe Droid"/>
+    <card blueprintId="701_90" title="Sith Probe Droid"/>
     <card blueprintId="220_4" title="Third Sister"/>
     <card blueprintId="219_26" title="Vader"/>
     <card blueprintId="219_26" title="Vader"/>

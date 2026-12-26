@@ -61,7 +61,7 @@
 <card blueprintId="13_40" title="Qui-Gon's Lightsaber"/>
 <card blueprintId="215_21" title="Uncivilized Blaster"/>
 <cardOutsideDeck blueprintId="211_59" title="Ahsoka Tano"/>
-<cardOutsideDeck blueprintId="200_16" title="Jabba's Prize"/>
+<cardOutsideDeck blueprintId="701_16" title="Jabba's Prize"/>
 <cardOutsideDeck blueprintId="13_1" title="A Close Race"/>
 <cardOutsideDeck blueprintId="13_3" title="A Tragedy Has Occurred"/>
 <cardOutsideDeck blueprintId="200_25" title="Affect Mind"/>

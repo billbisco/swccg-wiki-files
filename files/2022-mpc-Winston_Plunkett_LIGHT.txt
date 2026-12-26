@@ -60,7 +60,7 @@
 <card blueprintId="3_71" title="Anakin's Lightsaber"/>
 <card blueprintId="211_33" title="Jedi Lightsaber"/>
 <card blueprintId="7_161" title="Leia's Blaster Rifle"/>
-<cardOutsideDeck blueprintId="200_16" title="Jabba's Prize"/>
+<cardOutsideDeck blueprintId="701_16" title="Jabba's Prize"/>
 <cardOutsideDeck blueprintId="13_1" title="A Close Race"/>
 <cardOutsideDeck blueprintId="13_3" title="A Tragedy Has Occurred"/>
 <cardOutsideDeck blueprintId="200_25" title="Affect Mind"/>

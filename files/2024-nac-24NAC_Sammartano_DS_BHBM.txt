@@ -17,8 +17,8 @@
     <card blueprintId="12_114" title="P-59"/>
     <card blueprintId="222_12" title="Palpatine, Galactic Emperor"/>
     <card blueprintId="205_15" title="Sim Aloo"/>
-    <card blueprintId="200_90" title="Sith Probe Droid"/>
-    <card blueprintId="200_90" title="Sith Probe Droid"/>
+    <card blueprintId="701_90" title="Sith Probe Droid"/>
+    <card blueprintId="701_90" title="Sith Probe Droid"/>
     <card blueprintId="1_210" title="Blast Door Controls"/>
     <card blueprintId="109_9" title="Crush The Rebellion"/>
     <card blueprintId="9_123" title="Emperor's Power"/>

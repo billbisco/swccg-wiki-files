@@ -60,7 +60,7 @@
 <card blueprintId="205_7" title="Han, Chewie, And The Falcon"/>
 <card blueprintId="201_19" title="Tantive IV"/>
 <card blueprintId="9_90" title="Luke's Lightsaber"/>
-<cardOutsideDeck blueprintId="200_16" title="Jabba's Prize"/>
+<cardOutsideDeck blueprintId="701_16" title="Jabba's Prize"/>
 <cardOutsideDeck blueprintId="13_3" title="A Tragedy Has Occurred"/>
 <cardOutsideDeck blueprintId="200_25" title="Affect Mind"/>
 <cardOutsideDeck blueprintId="13_4" title="Aim High"/>

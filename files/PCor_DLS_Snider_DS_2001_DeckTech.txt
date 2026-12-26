@@ -1,11 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="11_92" horizontal="true" title="Tatooine: Desert Landing Site"/>
-    <card blueprintId="11_94" horizontal="true" title="Tatooine: Podrace Arena"/>
-    <card blueprintId="11_87" horizontal="false" title="Start Your Engines!"/>
-    <card blueprintId="11_75" horizontal="false" title="Watto's Box"/>
-    <card blueprintId="11_79" horizontal="false" title="Boonta Eve Podrace"/>
-    <card blueprintId="11_97" horizontal="false" title="Sebulba's Podracer"/>
     <card blueprintId="11_54" horizontal="false" title="Darth Maul"/>
     <card blueprintId="11_54" horizontal="false" title="Darth Maul"/>
     <card blueprintId="11_54" horizontal="false" title="Darth Maul"/>
@@ -26,15 +20,14 @@
     <card blueprintId="12_109" horizontal="false" title="Keder The Black"/>
     <card blueprintId="11_51" horizontal="false" title="Aurra Sing"/>
     <card blueprintId="11_51" horizontal="false" title="Aurra Sing"/>
-    <card blueprintId="11_99" horizontal="false" title="Maul's Lightsaber"/>
-    <card blueprintId="11_99" horizontal="false" title="Maul's Lightsaber"/>
-    <card blueprintId="12_170" horizontal="true" title="Naboo: Battle Plains"/>
-    <card blueprintId="12_174" horizontal="true" title="Naboo: Theed Palace Throne Room"/>
+    <card blueprintId="11_75" horizontal="false" title="Watto's Box"/>
     <card blueprintId="12_139" horizontal="false" title="The Phantom Menace"/>
     <card blueprintId="12_139" horizontal="false" title="The Phantom Menace"/>
     <card blueprintId="12_139" horizontal="false" title="The Phantom Menace"/>
     <card blueprintId="12_141" horizontal="false" title="They Will Be No Match For You"/>
     <card blueprintId="12_132" horizontal="false" title="Drop!"/>
+    <card blueprintId="11_79" horizontal="false" title="Boonta Eve Podrace"/>
+    <card blueprintId="11_87" horizontal="false" title="Start Your Engines!"/>
     <card blueprintId="12_163" horizontal="false" title="We Must Accelerate Our Plans"/>
     <card blueprintId="12_163" horizontal="false" title="We Must Accelerate Our Plans"/>
     <card blueprintId="11_85" horizontal="false" title="Podracer Collision"/>
@@ -60,4 +53,11 @@
     <card blueprintId="12_150" horizontal="false" title="Lana Dobreed"/>
     <card blueprintId="12_147" horizontal="false" title="Dioxis"/>
     <card blueprintId="12_147" horizontal="false" title="Dioxis"/>
+    <card blueprintId="11_92" horizontal="true" title="Tatooine: Desert Landing Site"/>
+    <card blueprintId="11_94" horizontal="true" title="Tatooine: Podrace Arena"/>
+    <card blueprintId="12_170o" horizontal="true" title="Naboo: Battle Plains"/>
+    <card blueprintId="12_174" horizontal="true" title="Naboo: Theed Palace Throne Room"/>
+    <card blueprintId="11_97" horizontal="false" title="Sebulba's Podracer"/>
+    <card blueprintId="11_99" horizontal="false" title="Maul's Lightsaber"/>
+    <card blueprintId="11_99" horizontal="false" title="Maul's Lightsaber"/>
 </deck>

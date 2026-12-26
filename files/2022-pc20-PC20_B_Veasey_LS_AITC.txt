@@ -58,7 +58,7 @@
 <card blueprintId="112_9" title="Tatooine: Hutt Trade Route (Desert)"/>
 <card blueprintId="205_6" title="Tatooine: Lars' Moisture Farm"/>
 <card blueprintId="112_1" title="Agents In The Court"/>
-<card blueprintId="200_63" title="Obi-Wan In Radiant VII"/>
+<card blueprintId="701_63" title="Obi-Wan In Radiant VII"/>
 <card blueprintId="203_21^" title="Wild Karrde"/>
 <cardOutsideDeck blueprintId="200_16" title="The Mythrol"/>
 <cardOutsideDeck blueprintId="13_1" title="A Close Race"/>

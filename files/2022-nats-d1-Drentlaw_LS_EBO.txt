@@ -54,7 +54,7 @@
 <card blueprintId="201_18" title="Green Leader In Green Squadron 1"/>
 <card blueprintId="213_58" title="Leia's Resistance Transport"/>
 <card blueprintId="209_30" title="Lightmaker"/>
-<card blueprintId="200_63" title="Obi-Wan In Radiant VII"/>
+<card blueprintId="701_63" title="Obi-Wan In Radiant VII"/>
 <card blueprintId="207_18" title="Profundity"/>
 <card blueprintId="7_149" title="Spiral"/>
 <card blueprintId="211_35" title="Tallie Lintra In Blue 1"/>

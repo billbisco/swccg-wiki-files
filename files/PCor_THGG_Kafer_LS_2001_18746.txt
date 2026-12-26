@@ -1,11 +1,10 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="12_62" horizontal="false" title="Mindful Of The Future"/>
-    <card blueprintId="12_47" horizontal="false" title="Security Control"/>
-    <card blueprintId="11_42" horizontal="true" title="Tatooine: City Outskirts"/>
-    <card blueprintId="12_87" horizontal="true" title="Tatooine: Watto's Junkyard"/>
-    <card blueprintId="12_42" horizontal="false" title="Credits Will Do Fine"/>
-    <card blueprintId="12_89" horizontal="false" title="The Hyperdrive Generator's Gone"/>
+    <!-- Sabé played: GEMP has no card with its text; 12_25 (Sabe) stands in -->
+    <!-- Saché played: GEMP has no card with its text; 12_26 (Sache) stands in -->
+    <!-- Supreme Chancellor Valorum played: GEMP has no card with its text; 12_30 (Supreme Chancellor Valorum) stands in -->
+    <!-- Yané played: GEMP has no card with its text; 12_33 (Yane) stands in -->
+    <card blueprintId="12_89o" horizontal="false" title="The Hyperdrive Generator's Gone"/>
     <card blueprintId="12_2" horizontal="false" title="Captain Panaka"/>
     <card blueprintId="12_8" horizontal="false" title="Horox Ryyder"/>
     <card blueprintId="11_4" horizontal="false" title="Jar Jar Binks"/>
@@ -33,15 +32,12 @@
     <card blueprintId="11_13" horizontal="false" title="Threepio With His Parts Showing"/>
     <card blueprintId="12_33" horizontal="false" title="Yane"/>
     <card blueprintId="12_34" horizontal="false" title="Yarua"/>
-    <card blueprintId="12_91" horizontal="false" title="Queen's Royal Starship"/>
-    <card blueprintId="12_91" horizontal="false" title="Queen's Royal Starship"/>
-    <card blueprintId="12_96" horizontal="false" title="Panaka's Blaster"/>
-    <card blueprintId="11_49" horizontal="false" title="Qui-Gon Jinn's Lightsaber"/>
-    <card blueprintId="11_49" horizontal="false" title="Qui-Gon Jinn's Lightsaber"/>
-    <card blueprintId="11_47" horizontal="false" title="Anakin's Podracer"/>
-    <card blueprintId="12_37" horizontal="false" title="A Tragedy Has Occurred"/>
+    <card blueprintId="12_47" horizontal="false" title="Security Control"/>
+    <card blueprintId="12_42" horizontal="false" title="Credits Will Do Fine"/>
+    <card blueprintId="12_37o" horizontal="false" title="A Tragedy Has Occurred"/>
     <card blueprintId="12_46" horizontal="false" title="Secure Route"/>
-    <card blueprintId="12_50" horizontal="false" title="We're Leaving"/>
+    <card blueprintId="12_50o" horizontal="false" title="We're Leaving"/>
+    <card blueprintId="12_62" horizontal="false" title="Mindful Of The Future"/>
     <card blueprintId="12_54" horizontal="false" title="Alter"/>
     <card blueprintId="12_54" horizontal="false" title="Alter"/>
     <card blueprintId="11_30" horizontal="false" title="A Step Backward"/>
@@ -57,7 +53,15 @@
     <card blueprintId="12_70" horizontal="false" title="Stay Here, Where It's Safe"/>
     <card blueprintId="11_40" horizontal="false" title="Too Close For Comfort"/>
     <card blueprintId="12_72" horizontal="false" title="We Wish To Board At Once"/>
+    <card blueprintId="11_42" horizontal="true" title="Tatooine: City Outskirts"/>
+    <card blueprintId="12_87" horizontal="true" title="Tatooine: Watto's Junkyard"/>
     <card blueprintId="12_75" horizontal="true" title="Coruscant: Galactic Senate"/>
     <card blueprintId="12_84" horizontal="false" title="Tatooine"/>
     <card blueprintId="12_86" horizontal="true" title="Tatooine: Mos Espa Docking Bay"/>
+    <card blueprintId="11_47" horizontal="false" title="Anakin's Podracer"/>
+    <card blueprintId="12_91" horizontal="false" title="Queen's Royal Starship"/>
+    <card blueprintId="12_91" horizontal="false" title="Queen's Royal Starship"/>
+    <card blueprintId="12_96" horizontal="false" title="Panaka's Blaster"/>
+    <card blueprintId="11_49" horizontal="false" title="Qui-Gon Jinn's Lightsaber"/>
+    <card blueprintId="11_49" horizontal="false" title="Qui-Gon Jinn's Lightsaber"/>
 </deck>

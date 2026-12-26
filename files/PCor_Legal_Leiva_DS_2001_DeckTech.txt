@@ -1,11 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="12_164" horizontal="true" title="Blockade Flagship: Bridge"/>
-    <card blueprintId="12_167" horizontal="true" title="Coruscant: Galactic Senate"/>
-    <card blueprintId="12_175" horizontal="false" title="Tatooine"/>
-    <card blueprintId="11_92" horizontal="true" title="Tatooine: Desert Landing Site"/>
-    <card blueprintId="12_176" horizontal="true" title="Tatooine: Marketplace"/>
-    <card blueprintId="12_178" horizontal="true" title="Tatooine: Watto's Junkyard"/>
+    <!-- Trade Federation Droid Control Ship played: GEMP has no card with its text; 12_185 (Trade Federation Droid Control Ship) stands in -->
+    <card blueprintId="12_179" horizontal="false" title="My Lord, Is That Legal?"/>
     <card blueprintId="12_97" horizontal="false" title="Aks Moe"/>
     <card blueprintId="11_54" horizontal="false" title="Darth Maul"/>
     <card blueprintId="11_54" horizontal="false" title="Darth Maul"/>
@@ -30,8 +26,12 @@
     <card blueprintId="11_65" horizontal="false" title="Watto"/>
     <card blueprintId="12_125" horizontal="false" title="Yade M'rak"/>
     <card blueprintId="12_126" horizontal="false" title="Yeb Yeb Adem'thorn"/>
-    <card blueprintId="12_185" horizontal="false" title="Trade Federation Droid Control Ship"/>
-    <card blueprintId="12_185" horizontal="false" title="Trade Federation Droid Control Ship"/>
+    <card blueprintId="12_127" horizontal="false" title="Accepting Trade Federation Control"/>
+    <card blueprintId="12_128o" horizontal="false" title="Allegations Of Corruption"/>
+    <card blueprintId="12_132" horizontal="false" title="Drop!"/>
+    <card blueprintId="12_138" horizontal="false" title="Our Blockade Is Perfectly Legal"/>
+    <card blueprintId="12_139" horizontal="false" title="The Phantom Menace"/>
+    <card blueprintId="12_142" horizontal="false" title="This Is Outrageous!"/>
     <card blueprintId="12_145" horizontal="false" title="Alter"/>
     <card blueprintId="12_145" horizontal="false" title="Alter"/>
     <card blueprintId="12_145" horizontal="false" title="Alter"/>
@@ -50,14 +50,15 @@
     <card blueprintId="12_160" horizontal="false" title="The Point Is Conceded"/>
     <card blueprintId="12_160" horizontal="false" title="The Point Is Conceded"/>
     <card blueprintId="12_163" horizontal="false" title="We Must Accelerate Our Plans"/>
-    <card blueprintId="12_127" horizontal="false" title="Accepting Trade Federation Control"/>
-    <card blueprintId="12_128" horizontal="false" title="Allegations Of Corruption"/>
-    <card blueprintId="12_132" horizontal="false" title="Drop!"/>
-    <card blueprintId="12_138" horizontal="false" title="Our Blockade Is Perfectly Legal"/>
-    <card blueprintId="12_139" horizontal="false" title="The Phantom Menace"/>
-    <card blueprintId="12_142" horizontal="false" title="This Is Outrageous!"/>
+    <card blueprintId="12_164" horizontal="true" title="Blockade Flagship: Bridge"/>
+    <card blueprintId="12_167" horizontal="true" title="Coruscant: Galactic Senate"/>
+    <card blueprintId="12_175" horizontal="false" title="Tatooine"/>
+    <card blueprintId="11_92" horizontal="true" title="Tatooine: Desert Landing Site"/>
+    <card blueprintId="12_176" horizontal="true" title="Tatooine: Marketplace"/>
+    <card blueprintId="12_178" horizontal="true" title="Tatooine: Watto's Junkyard"/>
+    <card blueprintId="11_97" horizontal="false" title="Sebulba's Podracer"/>
+    <card blueprintId="12_185" horizontal="false" title="Trade Federation Droid Control Ship"/>
+    <card blueprintId="12_185" horizontal="false" title="Trade Federation Droid Control Ship"/>
     <card blueprintId="12_187" horizontal="false" title="Laser Cannon Battery"/>
     <card blueprintId="11_99" horizontal="false" title="Maul's Lightsaber"/>
-    <card blueprintId="11_97" horizontal="false" title="Sebulba's Podracer"/>
-    <card blueprintId="12_179" horizontal="false" title="My Lord, Is That Legal?"/>
 </deck>

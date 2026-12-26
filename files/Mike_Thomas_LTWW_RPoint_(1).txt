@@ -50,7 +50,7 @@
 <card blueprintId="209_30" title="Lightmaker"/>
 <card blueprintId="204_33" title="Masanya"/>
 <card blueprintId="7_144" title="Medium Bulk Freighter"/>
-<card blueprintId="200_63" title="Obi-Wan In Radiant VII"/>
+<card blueprintId="701_63" title="Obi-Wan In Radiant VII"/>
 <card blueprintId="207_18" title="Profundity"/>
 <card blueprintId="200_66" title="Red 8"/>
 <card blueprintId="205_9" title="Ric In Queen's Royal Starship"/>

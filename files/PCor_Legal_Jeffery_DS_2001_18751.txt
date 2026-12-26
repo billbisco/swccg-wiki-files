@@ -1,13 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
     <card blueprintId="12_179" horizontal="false" title="My Lord, Is That Legal?"/>
-    <card blueprintId="12_130" horizontal="false" title="Begin Landing Your Troops"/>
-    <card blueprintId="11_87" horizontal="false" title="Start Your Engines!"/>
-    <card blueprintId="11_97" horizontal="false" title="Sebulba's Podracer"/>
-    <card blueprintId="11_79" horizontal="false" title="Boonta Eve Podrace"/>
-    <card blueprintId="11_94" horizontal="true" title="Tatooine: Podrace Arena"/>
-    <card blueprintId="11_92" horizontal="true" title="Tatooine: Desert Landing Site"/>
-    <card blueprintId="12_167" horizontal="true" title="Coruscant: Galactic Senate"/>
     <card blueprintId="12_101" horizontal="false" title="Darth Maul, Young Apprentice"/>
     <card blueprintId="12_101" horizontal="false" title="Darth Maul, Young Apprentice"/>
     <card blueprintId="11_54" horizontal="false" title="Darth Maul"/>
@@ -31,6 +24,7 @@
     <card blueprintId="12_109" horizontal="false" title="Keder The Black"/>
     <card blueprintId="12_106" horizontal="false" title="Gardulla The Hutt"/>
     <card blueprintId="12_112" horizontal="false" title="Nute Gunray"/>
+    <card blueprintId="12_130" horizontal="false" title="Begin Landing Your Troops"/>
     <card blueprintId="12_139" horizontal="false" title="The Phantom Menace"/>
     <card blueprintId="12_139" horizontal="false" title="The Phantom Menace"/>
     <card blueprintId="12_132" horizontal="false" title="Drop!"/>
@@ -38,6 +32,8 @@
     <card blueprintId="12_138" horizontal="false" title="Our Blockade Is Perfectly Legal"/>
     <card blueprintId="12_127" horizontal="false" title="Accepting Trade Federation Control"/>
     <card blueprintId="12_137" horizontal="false" title="Motion Supported"/>
+    <card blueprintId="11_79" horizontal="false" title="Boonta Eve Podrace"/>
+    <card blueprintId="11_87" horizontal="false" title="Start Your Engines!"/>
     <card blueprintId="12_153" horizontal="false" title="Maul Strikes"/>
     <card blueprintId="12_153" horizontal="false" title="Maul Strikes"/>
     <card blueprintId="12_153" horizontal="false" title="Maul Strikes"/>
@@ -54,9 +50,13 @@
     <card blueprintId="12_146" horizontal="false" title="Control"/>
     <card blueprintId="12_146" horizontal="false" title="Control"/>
     <card blueprintId="12_156" horizontal="false" title="On The Payroll Of The Trade Federation"/>
+    <card blueprintId="11_94" horizontal="true" title="Tatooine: Podrace Arena"/>
+    <card blueprintId="11_92" horizontal="true" title="Tatooine: Desert Landing Site"/>
+    <card blueprintId="12_167" horizontal="true" title="Coruscant: Galactic Senate"/>
     <card blueprintId="12_164" horizontal="true" title="Blockade Flagship: Bridge"/>
-    <card blueprintId="7_276" horizontal="true" title="Coruscant: Docking Bay"/>
+    <card blueprintId="12_166" horizontal="true" title="Coruscant: Docking Bay"/>
     <card blueprintId="12_177" horizontal="true" title="Tatooine: Mos Espa Docking Bay"/>
+    <card blueprintId="11_97" horizontal="false" title="Sebulba's Podracer"/>
     <card blueprintId="11_99" horizontal="false" title="Maul's Lightsaber"/>
     <card blueprintId="11_99" horizontal="false" title="Maul's Lightsaber"/>
 </deck>

@@ -1,13 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="12_76" horizontal="true" title="Coruscant: Jedi Council Chamber"/>
-    <card blueprintId="11_24" horizontal="false" title="Boonta Eve Podrace"/>
-    <card blueprintId="11_47" horizontal="false" title="Anakin's Podracer"/>
-    <card blueprintId="11_44" horizontal="true" title="Tatooine: Podrace Arena"/>
-    <card blueprintId="12_47" horizontal="false" title="Security Control"/>
-    <card blueprintId="12_82" horizontal="true" title="Naboo: Theed Palace Docking Bay"/>
-    <card blueprintId="12_74" horizontal="true" title="Coruscant: Docking Bay"/>
-    <card blueprintId="11_25" horizontal="false" title="I Did It!"/>
+    <!-- Supreme Chancellor Valorum played: GEMP has no card with its text; 12_30 (Supreme Chancellor Valorum) stands in -->
+    <!-- Yané played: GEMP has no card with its text; 12_33 (Yane) stands in -->
+    <!-- Saché played: GEMP has no card with its text; 12_26 (Sache) stands in -->
     <card blueprintId="12_28" horizontal="false" title="Senator Palpatine"/>
     <card blueprintId="12_28" horizontal="false" title="Senator Palpatine"/>
     <card blueprintId="12_22" horizontal="false" title="Queen Amidala, Ruler Of Naboo"/>
@@ -25,6 +20,11 @@
     <card blueprintId="12_15" horizontal="false" title="Mas Amedda"/>
     <card blueprintId="12_34" horizontal="false" title="Yarua"/>
     <card blueprintId="12_11" horizontal="false" title="Liana Merian"/>
+    <card blueprintId="12_47" horizontal="false" title="Security Control"/>
+    <card blueprintId="12_39" horizontal="false" title="Another Pathetic Lifeform"/>
+    <card blueprintId="12_37o" horizontal="false" title="A Tragedy Has Occurred"/>
+    <card blueprintId="11_24" horizontal="false" title="Boonta Eve Podrace"/>
+    <card blueprintId="11_25o" horizontal="false" title="I Did It!"/>
     <card blueprintId="11_30" horizontal="false" title="A Step Backward"/>
     <card blueprintId="11_30" horizontal="false" title="A Step Backward"/>
     <card blueprintId="11_30" horizontal="false" title="A Step Backward"/>
@@ -56,7 +56,10 @@
     <card blueprintId="12_68" horizontal="false" title="Sense"/>
     <card blueprintId="11_38" horizontal="false" title="Neck And Neck"/>
     <card blueprintId="11_39" horizontal="false" title="Podrace Prep"/>
-    <card blueprintId="12_39" horizontal="false" title="Another Pathetic Lifeform"/>
-    <card blueprintId="12_37" horizontal="false" title="A Tragedy Has Occurred"/>
+    <card blueprintId="12_76" horizontal="true" title="Coruscant: Jedi Council Chamber"/>
+    <card blueprintId="11_44" horizontal="true" title="Tatooine: Podrace Arena"/>
+    <card blueprintId="12_82" horizontal="true" title="Naboo: Theed Palace Docking Bay"/>
+    <card blueprintId="12_74" horizontal="true" title="Coruscant: Docking Bay"/>
+    <card blueprintId="11_47" horizontal="false" title="Anakin's Podracer"/>
     <card blueprintId="11_48" horizontal="false" title="Eopie"/>
 </deck>

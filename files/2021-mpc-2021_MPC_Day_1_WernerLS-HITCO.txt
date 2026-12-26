@@ -60,7 +60,7 @@
 <card blueprintId="214_15" title="Ahsoka's Shoto Lightsaber"/>
 <card blueprintId="9_90*" title="Luke's Lightsaber"/>
 <card blueprintId="9_90*" title="Luke's Lightsaber"/>
-<cardOutsideDeck blueprintId="200_16" title="Jabba's Prize"/>
+<cardOutsideDeck blueprintId="701_16" title="Jabba's Prize"/>
 <cardOutsideDeck blueprintId="13_1*" title="A Close Race"/>
 <cardOutsideDeck blueprintId="13_3*" title="A Tragedy Has Occurred"/>
 <cardOutsideDeck blueprintId="200_25*" title="Affect Mind"/>

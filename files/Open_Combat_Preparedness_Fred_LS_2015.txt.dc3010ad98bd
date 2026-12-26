@@ -1,13 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="200_35" horizontal="false" title="Anger, Fear, Aggression"/>
+    <!-- Jabba's Prize (V) (Set 0, Original) played: GEMP has no card with its text; 701_16 (Jabba's Prize) stands in; 2261_67 (Jabba's Prize, Legacy) has the same text -->
     <card blueprintId="13_46" horizontal="false" title="We'll Handle This"/>
-    <card blueprintId="13_24" horizontal="false" title="Inner Strength"/>
-    <card blueprintId="13_31" horizontal="true" title="Naboo: Theed Palace Generator"/>
-    <card blueprintId="13_32" horizontal="true" title="Naboo: Theed Palace Generator Core"/>
-    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
-    <card blueprintId="2_63" horizontal="true" title="Dejarik Hologameboard"/>
-    <card blueprintId="14_49" horizontal="true" title="Naboo: Boss Nass' Chambers"/>
     <card blueprintId="200_2" horizontal="false" title="Anakin Skywalker, Padawan Learner"/>
     <card blueprintId="200_2" horizontal="false" title="Anakin Skywalker, Padawan Learner"/>
     <card blueprintId="13_27" horizontal="false" title="Lando Calrissian, Scoundrel"/>
@@ -25,19 +19,18 @@
     <card blueprintId="11_13" horizontal="false" title="Threepio With His Parts Showing"/>
     <card blueprintId="13_48" horizontal="false" title="Yoda, Master Of The Force"/>
     <card blueprintId="13_48" horizontal="false" title="Yoda, Master Of The Force"/>
-    <card blueprintId="3_71" horizontal="false" title="Anakin's Lightsaber"/>
-    <card blueprintId="9_90" horizontal="false" title="Luke's Lightsaber"/>
-    <card blueprintId="13_40" horizontal="false" title="Qui-Gon's Lightsaber"/>
-    <card blueprintId="13_40" horizontal="false" title="Qui-Gon's Lightsaber"/>
-    <card blueprintId="200_33" horizontal="false" title="Luke's Bionic Hand"/>
-    <card blueprintId="200_33" horizontal="false" title="Luke's Bionic Hand"/>
-    <card blueprintId="5_20" horizontal="false" title="Civil Disorder"/>
+    <card blueprintId="200_33o" horizontal="false" title="Luke's Bionic Hand"/>
+    <card blueprintId="200_33o" horizontal="false" title="Luke's Bionic Hand"/>
+    <card blueprintId="601_39" horizontal="false" title="Anger, Fear, Aggression"/>
+    <card blueprintId="702_200037" horizontal="false" title="Civil Disorder"/>
     <card blueprintId="1_48" horizontal="false" title="Disarmed"/>
-    <card blueprintId="3_35" horizontal="false" title="Evacuation Control"/>
+    <card blueprintId="701_39" horizontal="false" title="Evacuation Control"/>
     <card blueprintId="6_56" horizontal="false" title="Projection Of A Skywalker"/>
     <card blueprintId="6_56" horizontal="false" title="Projection Of A Skywalker"/>
-    <card blueprintId="200_45" horizontal="false" title="Sai'torr Kal Fas"/>
-    <card blueprintId="200_47" horizontal="false" title="Wokling"/>
+    <card blueprintId="200_45o" horizontal="false" title="Sai'torr Kal Fas"/>
+    <card blueprintId="200_47o" horizontal="false" title="Wokling"/>
+    <card blueprintId="13_24" horizontal="false" title="Inner Strength"/>
+    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
     <card blueprintId="11_29" horizontal="false" title="A Jedi's Resilience"/>
     <card blueprintId="11_29" horizontal="false" title="A Jedi's Resilience"/>
     <card blueprintId="6_61" horizontal="false" title="Blaster Deflection"/>
@@ -50,9 +43,9 @@
     <card blueprintId="2_50" horizontal="false" title="Houjix"/>
     <card blueprintId="1_90" horizontal="false" title="It Could Be Worse"/>
     <card blueprintId="1_101" horizontal="false" title="On The Edge"/>
-    <card blueprintId="10_16" horizontal="false" title="Out Of Commission &amp; Transmission Terminated"/>
-    <card blueprintId="10_16" horizontal="false" title="Out Of Commission &amp; Transmission Terminated"/>
-    <card blueprintId="10_21" horizontal="false" title="Sense &amp; Recoil In Fear"/>
+    <card blueprintId="10_16" horizontal="false" title="Out of Commission &amp; Transmission Terminated"/>
+    <card blueprintId="10_16" horizontal="false" title="Out of Commission &amp; Transmission Terminated"/>
+    <card blueprintId="10_21o" horizontal="false" title="Sense &amp; Recoil In Fear"/>
     <card blueprintId="10_25" horizontal="false" title="The Bith Shuffle &amp; Desperate Reach"/>
     <card blueprintId="1_120" horizontal="false" title="We're Doomed"/>
     <card blueprintId="8_64" horizontal="false" title="Were You Looking For Me?"/>
@@ -60,12 +53,27 @@
     <card blueprintId="14_46" horizontal="false" title="Wesa Gotta Grand Army"/>
     <card blueprintId="14_46" horizontal="false" title="Wesa Gotta Grand Army"/>
     <card blueprintId="14_46" horizontal="false" title="Wesa Gotta Grand Army"/>
-    <card blueprintId="12_37" horizontal="false" title="A Tragedy Has Occurred"/>
-    <card blueprintId="8_34" horizontal="false" title="Aim High"/>
-    <card blueprintId="8_35" horizontal="false" title="Battle Plan"/>
-    <card blueprintId="4_21" horizontal="false" title="Do, Or Do Not"/>
-    <card blueprintId="11_17" horizontal="false" title="Don't Do That Again"/>
-    <card blueprintId="6_58" horizontal="false" title="Ultimatum"/>
-    <card blueprintId="7_80" horizontal="false" title="Weapons Display"/>
-    <card blueprintId="9_47" horizontal="false" title="Your Insight Serves You Well"/>
+    <card blueprintId="13_31" horizontal="true" title="Naboo: Theed Palace Generator"/>
+    <card blueprintId="13_32o" horizontal="false" title="Naboo: Theed Palace Generator Core"/>
+    <card blueprintId="2_63" horizontal="true" title="Dejarik Hologameboard"/>
+    <card blueprintId="14_49" horizontal="true" title="Naboo: Boss Nass' Chambers"/>
+    <card blueprintId="3_71" horizontal="false" title="Anakin's Lightsaber"/>
+    <card blueprintId="9_90" horizontal="false" title="Luke's Lightsaber"/>
+    <card blueprintId="13_40" horizontal="false" title="Qui-Gon's Lightsaber"/>
+    <card blueprintId="13_40" horizontal="false" title="Qui-Gon's Lightsaber"/>
+    <cardOutsideDeck blueprintId="13_3o" horizontal="false" title="A Tragedy Has Occurred"/>
+    <cardOutsideDeck blueprintId="13_4" horizontal="false" title="Aim High"/>
+    <cardOutsideDeck blueprintId="13_8" horizontal="false" title="Battle Plan"/>
+    <cardOutsideDeck blueprintId="13_15" horizontal="false" title="Do, Or Do Not"/>
+    <cardOutsideDeck blueprintId="200_26o" horizontal="false" title="Don't Do That Again"/>
+    <cardOutsideDeck blueprintId="702_200027o" horizontal="false" title="Goldenrod"/>
+    <cardOutsideDeck blueprintId="13_22" horizontal="false" title="He Can Go About His Business"/>
+    <cardOutsideDeck blueprintId="13_35" horizontal="false" title="Only Jedi Carry That Weapon"/>
+    <cardOutsideDeck blueprintId="13_38" horizontal="false" title="Planetary Defenses"/>
+    <cardOutsideDeck blueprintId="200_28" horizontal="false" title="Simple Tricks And Nonsense"/>
+    <cardOutsideDeck blueprintId="200_29o" horizontal="false" title="The Republic No Longer Functions"/>
+    <cardOutsideDeck blueprintId="13_44" horizontal="false" title="Ultimatum"/>
+    <cardOutsideDeck blueprintId="702_200030" horizontal="false" title="Weapons Display"/>
+    <cardOutsideDeck blueprintId="200_32o" horizontal="false" title="Your Insight Serves You Well"/>
+    <cardOutsideDeck blueprintId="701_16" horizontal="false" title="Jabba's Prize"/>
 </deck>

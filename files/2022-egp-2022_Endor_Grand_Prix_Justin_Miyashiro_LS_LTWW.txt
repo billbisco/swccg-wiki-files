@@ -60,7 +60,7 @@
 <card blueprintId="217_47" title="Tatooine: Skywalker Hut"/>
 <card blueprintId="11_46" title="Tatooine: Slave Quarters"/>
 <card blueprintId="210_3" title="Anakin's Lightsaber"/>
-<cardOutsideDeck blueprintId="200_16" title="Jabba's Prize"/>
+<cardOutsideDeck blueprintId="701_16" title="Jabba's Prize"/>
 <cardOutsideDeck blueprintId="13_1" title="A Close Race"/>
 <cardOutsideDeck blueprintId="13_3" title="A Tragedy Has Occurred"/>
 <cardOutsideDeck blueprintId="200_25" title="Affect Mind"/>

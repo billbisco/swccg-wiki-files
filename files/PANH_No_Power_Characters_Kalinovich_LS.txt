@@ -1,57 +1,40 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="1_122" horizontal="false" title="Dantooine"/>
-    <card blueprintId="1_136" horizontal="true" title="Yavin 4: Docking Bay"/>
-    <card blueprintId="1_139" horizontal="true" title="Yavin 4: Massassi War Room"/>
-    <card blueprintId="1_135" horizontal="false" title="Yavin 4"/>
-    <card blueprintId="1_132" horizontal="true" title="Tatooine: Lars' Moisture Farm"/>
-    <card blueprintId="1_128" horizontal="true" title="Tatooine: Cantina"/>
-    <card blueprintId="1_133" horizontal="true" title="Tatooine: Mos Eisley"/>
-    <card blueprintId="1_140" horizontal="false" title="Corellian Corvette"/>
-    <card blueprintId="1_140" horizontal="false" title="Corellian Corvette"/>
-    <card blueprintId="1_140" horizontal="false" title="Corellian Corvette"/>
-    <card blueprintId="1_143" horizontal="false" title="Millennium Falcon"/>
-    <card blueprintId="1_144" horizontal="false" title="Red 1"/>
-    <card blueprintId="1_145" horizontal="false" title="Red 3"/>
-    <card blueprintId="1_141" horizontal="false" title="Gold 1"/>
-    <card blueprintId="1_142" horizontal="false" title="Gold 5"/>
+    <!-- Obi-Wan's Cape played: GEMP has no card with its text; 1_57 (Obi-Wan's Cape) stands in -->
+    <!-- Millennium Falcon played: GEMP has no card with its text; 1_143 (Millennium Falcon) stands in -->
+    <!-- Red 1 played: GEMP has no card with its text; 1_144 (Red 1) stands in -->
+    <!-- Gold 1 played: GEMP has no card with its text; 1_141 (Gold 1) stands in -->
     <card blueprintId="101_2" horizontal="false" title="Luke"/>
-    <card blueprintId="102_3" horizontal="false" title="Leia"/>
+    <card blueprintId="1_17" horizontal="false" title="Leia Organa"/>
     <card blueprintId="1_14" horizontal="false" title="Kabe"/>
     <card blueprintId="1_9" horizontal="false" title="Figrin D'an"/>
-    <card blueprintId="1_32" horizontal="false" title="WED-9-M1 'Bantha' Droid"/>
+    <card blueprintId="1_32o" horizontal="false" title="WED-9-M1 'Bantha' Droid"/>
     <card blueprintId="1_1" horizontal="false" title="2X-3KPR (Tooex)"/>
-    <card blueprintId="1_22" horizontal="false" title="Owen Lars"/>
+    <card blueprintId="1_22o" horizontal="false" title="Owen Lars"/>
     <card blueprintId="1_2" horizontal="false" title="Beru Lars"/>
-    <card blueprintId="1_23" horizontal="false" title="Pops"/>
-    <card blueprintId="1_3" horizontal="false" title="Biggs Darklighter"/>
-    <card blueprintId="1_13" horizontal="false" title="Jek Porkins"/>
+    <card blueprintId="1_23o" horizontal="false" title="Pops"/>
+    <card blueprintId="1_3o" horizontal="false" title="Biggs Darklighter"/>
+    <card blueprintId="1_13o" horizontal="false" title="Jek Porkins"/>
     <card blueprintId="1_16" horizontal="false" title="Leesub Sirln"/>
-    <card blueprintId="1_4" horizontal="false" title="BoShek"/>
+    <card blueprintId="1_4o" horizontal="false" title="BoShek"/>
     <card blueprintId="1_7" horizontal="false" title="Dice Ibegon"/>
     <card blueprintId="1_40" horizontal="false" title="Tatooine Utility Belt"/>
-    <card blueprintId="1_158" horizontal="false" title="Proton Torpedoes"/>
-    <card blueprintId="1_161" horizontal="false" title="Tarkin Seeker"/>
-    <card blueprintId="1_155" horizontal="false" title="Jedi Lightsaber"/>
-    <card blueprintId="1_155" horizontal="false" title="Jedi Lightsaber"/>
-    <card blueprintId="1_154" horizontal="false" title="Han's Heavy Blaster Pistol"/>
-    <card blueprintId="7_161" horizontal="false" title="Leia's Blaster Rifle"/>
-    <card blueprintId="1_37" horizontal="false" title="Hydroponics Station"/>
+    <card blueprintId="1_37o" horizontal="false" title="Hydroponics Station"/>
     <card blueprintId="1_41" horizontal="false" title="Vaporator"/>
-    <card blueprintId="1_55" horizontal="false" title="Mantellian Savrip"/>
-    <card blueprintId="1_43" horizontal="false" title="Affect Mind"/>
+    <card blueprintId="1_55o" horizontal="false" title="Mantellian Savrip"/>
+    <card blueprintId="1_43o" horizontal="false" title="Affect Mind"/>
     <card blueprintId="1_57" horizontal="false" title="Obi-Wan's Cape"/>
-    <card blueprintId="1_45" horizontal="false" title="Crash Site Memorial"/>
+    <card blueprintId="1_45o" horizontal="false" title="Crash Site Memorial"/>
     <card blueprintId="1_56" horizontal="false" title="Nightfall"/>
     <card blueprintId="1_46" horizontal="false" title="Death Star Plans"/>
-    <card blueprintId="1_65" horizontal="false" title="Special Modifications"/>
-    <card blueprintId="1_60" horizontal="false" title="Rebel Planners"/>
-    <card blueprintId="1_47" horizontal="false" title="Demotion"/>
-    <card blueprintId="1_119" horizontal="false" title="Warrior's Courage"/>
-    <card blueprintId="1_97" horizontal="false" title="Nabrun Leids"/>
+    <card blueprintId="1_65o" horizontal="false" title="Special Modifications"/>
+    <card blueprintId="1_60o" horizontal="false" title="Rebel Planners"/>
+    <card blueprintId="1_47o" horizontal="false" title="Demotion"/>
+    <card blueprintId="1_119o" horizontal="false" title="Warrior's Courage"/>
+    <card blueprintId="1_97o" horizontal="false" title="Nabrun Leids"/>
     <card blueprintId="1_108" horizontal="false" title="Scomp Link Access"/>
-    <card blueprintId="1_100" horizontal="false" title="Old Ben"/>
-    <card blueprintId="1_81" horizontal="false" title="Full Throttle"/>
+    <card blueprintId="1_100o" horizontal="false" title="Old Ben"/>
+    <card blueprintId="1_81o" horizontal="false" title="Full Throttle"/>
     <card blueprintId="1_94" horizontal="false" title="Leia's Back"/>
     <card blueprintId="1_95" horizontal="false" title="Luke's Back"/>
     <card blueprintId="1_109" horizontal="false" title="Sense"/>
@@ -61,4 +44,25 @@
     <card blueprintId="1_71" horizontal="false" title="Alter"/>
     <card blueprintId="1_104" horizontal="false" title="Radar Scanner"/>
     <card blueprintId="1_99" horizontal="false" title="Noble Sacrifice"/>
+    <card blueprintId="1_122" horizontal="false" title="Dantooine"/>
+    <card blueprintId="1_136" horizontal="true" title="Yavin 4: Docking Bay"/>
+    <card blueprintId="1_139" horizontal="true" title="Yavin 4: Massassi War Room"/>
+    <card blueprintId="1_135" horizontal="false" title="Yavin 4"/>
+    <card blueprintId="1_132o" horizontal="false" title="Tatooine: Lars' Moisture Farm"/>
+    <card blueprintId="1_128" horizontal="true" title="Tatooine: Cantina"/>
+    <card blueprintId="1_133" horizontal="true" title="Tatooine: Mos Eisley"/>
+    <card blueprintId="1_140" horizontal="false" title="Corellian Corvette"/>
+    <card blueprintId="1_140" horizontal="false" title="Corellian Corvette"/>
+    <card blueprintId="1_140" horizontal="false" title="Corellian Corvette"/>
+    <card blueprintId="1_143" horizontal="false" title="Millennium Falcon"/>
+    <card blueprintId="1_144" horizontal="false" title="Red 1"/>
+    <card blueprintId="1_145o" horizontal="false" title="Red 3"/>
+    <card blueprintId="1_141" horizontal="false" title="Gold 1"/>
+    <card blueprintId="1_142o" horizontal="false" title="Gold 5"/>
+    <card blueprintId="1_158o" horizontal="false" title="Proton Torpedoes"/>
+    <card blueprintId="1_161o" horizontal="false" title="Tarkin Seeker"/>
+    <card blueprintId="1_155o" horizontal="false" title="Jedi Lightsaber"/>
+    <card blueprintId="1_155o" horizontal="false" title="Jedi Lightsaber"/>
+    <card blueprintId="1_154o" horizontal="false" title="Han's Heavy Blaster Pistol"/>
+    <card blueprintId="1_156o" horizontal="false" title="Leia's Sporting Blaster"/>
 </deck>

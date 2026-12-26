@@ -17,7 +17,7 @@
     <card blueprintId="200_86" title="Mara Jade With Lightsaber"/>
     <card blueprintId="213_11" title="Ninth Sister"/>
     <card blueprintId="213_12" title="Seventh Sister"/>
-    <card blueprintId="200_90" title="Sith Probe Droid"/>
+    <card blueprintId="701_90" title="Sith Probe Droid"/>
     <card blueprintId="200_92" title="Ysanne Isard"/>
     <card blueprintId="1_210" title="Blast Door Controls"/>
     <card blueprintId="9_123" title="Emperor's Power"/>

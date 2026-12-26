@@ -60,7 +60,7 @@
 <card blueprintId="10_20" title="Pulsar Skate"/>
 <card blueprintId="203_21" title="Wild Karrde"/>
 <card blueprintId="9_90" title="Luke's Lightsaber"/>
-<cardOutsideDeck blueprintId="200_16" title="Jabba's Prize"/>
+<cardOutsideDeck blueprintId="701_16" title="Jabba's Prize"/>
 <cardOutsideDeck blueprintId="13_3" title="A Tragedy Has Occurred"/>
 <cardOutsideDeck blueprintId="200_25" title="Affect Mind"/>
 <cardOutsideDeck blueprintId="13_4" title="Aim High"/>

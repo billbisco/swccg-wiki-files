@@ -1,11 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="11_46" horizontal="true" title="Tatooine: Slave Quarters"/>
-    <card blueprintId="12_73" horizontal="false" title="Coruscant"/>
-    <card blueprintId="12_77" horizontal="false" title="Malastare"/>
-    <card blueprintId="12_84" horizontal="false" title="Tatooine"/>
-    <card blueprintId="12_78" horizontal="false" title="Naboo"/>
-    <card blueprintId="12_76" horizontal="true" title="Coruscant: Jedi Council Chamber"/>
+    <!-- Supreme Chancellor Valorum played: GEMP has no card with its text; 12_30 (Supreme Chancellor Valorum) stands in -->
     <card blueprintId="11_12" horizontal="false" title="Shmi Skywalker"/>
     <card blueprintId="11_13" horizontal="false" title="Threepio With His Parts Showing"/>
     <card blueprintId="11_10" horizontal="false" title="Qui-Gon Jinn"/>
@@ -19,24 +14,9 @@
     <card blueprintId="12_28" horizontal="false" title="Senator Palpatine"/>
     <card blueprintId="12_30" horizontal="false" title="Supreme Chancellor Valorum"/>
     <card blueprintId="11_8" horizontal="false" title="Padme Naberrie"/>
-    <card blueprintId="12_90" horizontal="false" title="Naboo Defense Fighter"/>
-    <card blueprintId="12_90" horizontal="false" title="Naboo Defense Fighter"/>
-    <card blueprintId="12_90" horizontal="false" title="Naboo Defense Fighter"/>
-    <card blueprintId="12_90" horizontal="false" title="Naboo Defense Fighter"/>
-    <card blueprintId="12_90" horizontal="false" title="Naboo Defense Fighter"/>
-    <card blueprintId="12_90" horizontal="false" title="Naboo Defense Fighter"/>
-    <card blueprintId="12_90" horizontal="false" title="Naboo Defense Fighter"/>
-    <card blueprintId="12_90" horizontal="false" title="Naboo Defense Fighter"/>
-    <card blueprintId="12_93" horizontal="false" title="Republic Cruiser"/>
-    <card blueprintId="12_93" horizontal="false" title="Republic Cruiser"/>
-    <card blueprintId="12_96" horizontal="false" title="Panaka's Blaster"/>
-    <card blueprintId="12_96" horizontal="false" title="Panaka's Blaster"/>
-    <card blueprintId="11_49" horizontal="false" title="Qui-Gon Jinn's Lightsaber"/>
-    <card blueprintId="11_49" horizontal="false" title="Qui-Gon Jinn's Lightsaber"/>
-    <card blueprintId="12_37" horizontal="false" title="A Tragedy Has Occurred"/>
+    <card blueprintId="12_37o" horizontal="false" title="A Tragedy Has Occurred"/>
     <card blueprintId="12_38" horizontal="false" title="A Vergence In The Force"/>
     <card blueprintId="12_38" horizontal="false" title="A Vergence In The Force"/>
-    <card blueprintId="11_47" horizontal="false" title="Anakin's Podracer"/>
     <card blueprintId="12_62" horizontal="false" title="Mindful Of The Future"/>
     <card blueprintId="12_62" horizontal="false" title="Mindful Of The Future"/>
     <card blueprintId="12_62" horizontal="false" title="Mindful Of The Future"/>
@@ -60,4 +40,25 @@
     <card blueprintId="12_72" horizontal="false" title="We Wish To Board At Once"/>
     <card blueprintId="12_67" horizontal="false" title="Reveal Ourselves To The Jedi"/>
     <card blueprintId="12_67" horizontal="false" title="Reveal Ourselves To The Jedi"/>
+    <card blueprintId="11_46" horizontal="true" title="Tatooine: Slave Quarters"/>
+    <card blueprintId="12_73" horizontal="false" title="Coruscant"/>
+    <card blueprintId="12_77" horizontal="false" title="Malastare"/>
+    <card blueprintId="12_84" horizontal="false" title="Tatooine"/>
+    <card blueprintId="12_78" horizontal="false" title="Naboo"/>
+    <card blueprintId="12_76" horizontal="true" title="Coruscant: Jedi Council Chamber"/>
+    <card blueprintId="11_47" horizontal="false" title="Anakin's Podracer"/>
+    <card blueprintId="12_90" horizontal="false" title="Naboo Defense Fighter"/>
+    <card blueprintId="12_90" horizontal="false" title="Naboo Defense Fighter"/>
+    <card blueprintId="12_90" horizontal="false" title="Naboo Defense Fighter"/>
+    <card blueprintId="12_90" horizontal="false" title="Naboo Defense Fighter"/>
+    <card blueprintId="12_90" horizontal="false" title="Naboo Defense Fighter"/>
+    <card blueprintId="12_90" horizontal="false" title="Naboo Defense Fighter"/>
+    <card blueprintId="12_90" horizontal="false" title="Naboo Defense Fighter"/>
+    <card blueprintId="12_90" horizontal="false" title="Naboo Defense Fighter"/>
+    <card blueprintId="12_93" horizontal="false" title="Republic Cruiser"/>
+    <card blueprintId="12_93" horizontal="false" title="Republic Cruiser"/>
+    <card blueprintId="12_96" horizontal="false" title="Panaka's Blaster"/>
+    <card blueprintId="12_96" horizontal="false" title="Panaka's Blaster"/>
+    <card blueprintId="11_49" horizontal="false" title="Qui-Gon Jinn's Lightsaber"/>
+    <card blueprintId="11_49" horizontal="false" title="Qui-Gon Jinn's Lightsaber"/>
 </deck>

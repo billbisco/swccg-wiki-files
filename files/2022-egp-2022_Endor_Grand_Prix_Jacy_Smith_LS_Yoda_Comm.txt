@@ -60,7 +60,7 @@
 <card blueprintId="211_33" title="Jedi Lightsaber"/>
 <card blueprintId="201_21" title="Mace Windu's Lightsaber"/>
 <card blueprintId="11_49" title="Qui-Gon Jinn's Lightsaber"/>
-<cardOutsideDeck blueprintId="200_16" title="Jabba's Prize"/>
+<cardOutsideDeck blueprintId="701_16" title="Jabba's Prize"/>
 <cardOutsideDeck blueprintId="13_1" title="A Close Race"/>
 <cardOutsideDeck blueprintId="13_3" title="A Tragedy Has Occurred"/>
 <cardOutsideDeck blueprintId="200_25" title="Affect Mind"/>

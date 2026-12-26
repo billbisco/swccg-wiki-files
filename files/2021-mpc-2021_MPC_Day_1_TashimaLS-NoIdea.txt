@@ -62,7 +62,7 @@
 <card blueprintId="209_32" title="Blue 11"/>
 <cardOutsideDeck blueprintId="204_2" title="Bail Organa"/>
 <cardOutsideDeck blueprintId="203_5" title="Endor Commando Team"/>
-<cardOutsideDeck blueprintId="200_16" title="Jabba's Prize"/>
+<cardOutsideDeck blueprintId="701_16" title="Jabba's Prize"/>
 <cardOutsideDeck blueprintId="200_20" title="Luke Skywalker"/>
 <cardOutsideDeck blueprintId="203_12" title="Toryn Farr"/>
 <cardOutsideDeck blueprintId="214_16" title="Beaumont Kin"/>

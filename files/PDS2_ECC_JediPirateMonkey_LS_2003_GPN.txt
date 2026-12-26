@@ -1,22 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="3_57" horizontal="true" title="Hoth: Echo Command Center (War Room)"/>
-    <card blueprintId="3_55" horizontal="false" title="Hoth"/>
-    <card blueprintId="3_55" horizontal="false" title="Hoth"/>
-    <card blueprintId="3_64" horizontal="false" title="Ord Mantell"/>
-    <card blueprintId="3_57" horizontal="true" title="Hoth: Echo Command Center (War Room)"/>
-    <card blueprintId="3_58" horizontal="true" title="Hoth: Echo Corridor"/>
-    <card blueprintId="3_58" horizontal="true" title="Hoth: Echo Corridor"/>
-    <card blueprintId="3_59" horizontal="true" title="Hoth: Echo Docking Bay"/>
-    <card blueprintId="3_59" horizontal="true" title="Hoth: Echo Docking Bay"/>
-    <card blueprintId="3_61" horizontal="true" title="Hoth: Main Power Generators (1st Marker)"/>
-    <card blueprintId="3_63" horizontal="true" title="Hoth: Snow Trench (2nd Marker)"/>
-    <card blueprintId="3_56" horizontal="true" title="Hoth: Defensive Perimeter (3rd Marker)"/>
-    <card blueprintId="3_56" horizontal="true" title="Hoth: Defensive Perimeter (3rd Marker)"/>
-    <card blueprintId="3_62" horizontal="true" title="Hoth: North Ridge (4th Marker)"/>
-    <card blueprintId="3_62" horizontal="true" title="Hoth: North Ridge (4th Marker)"/>
     <card blueprintId="3_3" horizontal="false" title="Commander Luke Skywalker"/>
-    <card blueprintId="7_12" horizontal="false" title="Commander Wedge Antilles"/>
+    <card blueprintId="7_12o" horizontal="false" title="Commander Wedge Antilles"/>
     <card blueprintId="3_4" horizontal="false" title="Dack Ralter"/>
     <card blueprintId="3_27" horizontal="false" title="Zev Senesca"/>
     <card blueprintId="3_25" horizontal="false" title="Wes Janson"/>
@@ -30,6 +15,36 @@
     <card blueprintId="3_7" horizontal="false" title="Echo Base Trooper Officer"/>
     <card blueprintId="3_7" horizontal="false" title="Echo Base Trooper Officer"/>
     <card blueprintId="3_17" horizontal="false" title="Rogue Gunner"/>
+    <card blueprintId="3_28o" horizontal="false" title="Artillery Remote"/>
+    <card blueprintId="3_39" horizontal="false" title="The First Transport Is Away!"/>
+    <card blueprintId="3_47" horizontal="false" title="One More Pass"/>
+    <card blueprintId="3_47" horizontal="false" title="One More Pass"/>
+    <card blueprintId="3_40" horizontal="false" title="Attack Pattern Delta"/>
+    <card blueprintId="3_44" horizontal="false" title="It Can Wait"/>
+    <card blueprintId="7_86" horizontal="false" title="Desperate Tactics"/>
+    <card blueprintId="3_51" horizontal="false" title="Walker Sighting"/>
+    <card blueprintId="3_57" horizontal="true" title="Hoth: Echo Command Center (War Room)"/>
+    <card blueprintId="3_57" horizontal="true" title="Hoth: Echo Command Center (War Room)"/>
+    <card blueprintId="3_55" horizontal="false" title="Hoth"/>
+    <card blueprintId="3_55" horizontal="false" title="Hoth"/>
+    <card blueprintId="3_64" horizontal="false" title="Ord Mantell"/>
+    <card blueprintId="3_58" horizontal="true" title="Hoth: Echo Corridor"/>
+    <card blueprintId="3_58" horizontal="true" title="Hoth: Echo Corridor"/>
+    <card blueprintId="3_59" horizontal="true" title="Hoth: Echo Docking Bay"/>
+    <card blueprintId="3_59" horizontal="true" title="Hoth: Echo Docking Bay"/>
+    <card blueprintId="3_61" horizontal="true" title="Hoth: Main Power Generators (1st Marker)"/>
+    <card blueprintId="3_63" horizontal="true" title="Hoth: Snow Trench (2nd Marker)"/>
+    <card blueprintId="3_56" horizontal="true" title="Hoth: Defensive Perimeter (3rd Marker)"/>
+    <card blueprintId="3_56" horizontal="true" title="Hoth: Defensive Perimeter (3rd Marker)"/>
+    <card blueprintId="3_62" horizontal="true" title="Hoth: North Ridge (4th Marker)"/>
+    <card blueprintId="3_62" horizontal="true" title="Hoth: North Ridge (4th Marker)"/>
+    <card blueprintId="109_2" horizontal="false" title="Lando In Millennium Falcon"/>
+    <card blueprintId="9_80" horizontal="false" title="Nebulon-B Frigate"/>
+    <card blueprintId="9_77o" horizontal="false" title="Luminous"/>
+    <card blueprintId="3_66" horizontal="false" title="Rogue 1"/>
+    <card blueprintId="3_67" horizontal="false" title="Rogue 2"/>
+    <card blueprintId="3_68" horizontal="false" title="Rogue 3"/>
+    <card blueprintId="7_154" horizontal="false" title="Rogue 4"/>
     <card blueprintId="7_158" horizontal="false" title="Echo Base Trooper Rifle"/>
     <card blueprintId="1_152" horizontal="false" title="Blaster"/>
     <card blueprintId="1_152" horizontal="false" title="Blaster"/>
@@ -45,19 +60,4 @@
     <card blueprintId="3_75" horizontal="false" title="Golan Laser Battery"/>
     <card blueprintId="3_75" horizontal="false" title="Golan Laser Battery"/>
     <card blueprintId="3_78" horizontal="false" title="Planet Defender Ion Cannon"/>
-    <card blueprintId="3_28" horizontal="false" title="Artillery Remote"/>
-    <card blueprintId="109_2" horizontal="false" title="Lando In Millennium Falcon"/>
-    <card blueprintId="9_80" horizontal="false" title="Nebulon-B Frigate"/>
-    <card blueprintId="9_77" horizontal="false" title="Luminous"/>
-    <card blueprintId="3_66" horizontal="false" title="Rogue 1"/>
-    <card blueprintId="3_67" horizontal="false" title="Rogue 2"/>
-    <card blueprintId="3_68" horizontal="false" title="Rogue 3"/>
-    <card blueprintId="7_154" horizontal="false" title="Rogue 4"/>
-    <card blueprintId="3_39" horizontal="false" title="The First Transport Is Away!"/>
-    <card blueprintId="3_47" horizontal="false" title="One More Pass"/>
-    <card blueprintId="3_47" horizontal="false" title="One More Pass"/>
-    <card blueprintId="3_40" horizontal="false" title="Attack Pattern Delta"/>
-    <card blueprintId="3_44" horizontal="false" title="It Can Wait"/>
-    <card blueprintId="7_86" horizontal="false" title="Desperate Tactics"/>
-    <card blueprintId="3_51" horizontal="false" title="Walker Sighting"/>
 </deck>

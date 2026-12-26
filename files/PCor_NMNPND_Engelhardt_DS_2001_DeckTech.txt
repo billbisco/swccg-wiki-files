@@ -1,20 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Presence Of The Force played: GEMP has no card with its text; 1_227 (Presence Of The Force) stands in -->
     <card blueprintId="12_180" horizontal="false" title="No Money, No Parts, No Deal!"/>
-    <card blueprintId="11_93" horizontal="true" title="Tatooine: Mos Espa"/>
-    <card blueprintId="12_178" horizontal="true" title="Tatooine: Watto's Junkyard"/>
-    <card blueprintId="11_94" horizontal="true" title="Tatooine: Podrace Arena"/>
-    <card blueprintId="11_75" horizontal="false" title="Watto's Box"/>
-    <card blueprintId="11_79" horizontal="false" title="Boonta Eve Podrace"/>
-    <card blueprintId="11_97" horizontal="false" title="Sebulba's Podracer"/>
-    <card blueprintId="11_87" horizontal="false" title="Start Your Engines!"/>
-    <card blueprintId="12_176" horizontal="true" title="Tatooine: Marketplace"/>
-    <card blueprintId="6_171" horizontal="true" title="Tatooine: Jabba's Palace"/>
-    <card blueprintId="6_162" horizontal="true" title="Jabba's Palace: Audience Chamber"/>
-    <card blueprintId="12_182" horizontal="false" title="Maul's Sith Infiltrator"/>
-    <card blueprintId="110_11" horizontal="false" title="Mara Jade's Lightsaber"/>
-    <card blueprintId="11_99" horizontal="false" title="Maul's Lightsaber"/>
-    <card blueprintId="11_99" horizontal="false" title="Maul's Lightsaber"/>
     <card blueprintId="11_65" horizontal="false" title="Watto"/>
     <card blueprintId="11_65" horizontal="false" title="Watto"/>
     <card blueprintId="11_65" horizontal="false" title="Watto"/>
@@ -31,7 +18,17 @@
     <card blueprintId="7_175" horizontal="false" title="Darth Vader, Dark Lord Of The Sith"/>
     <card blueprintId="108_6" horizontal="false" title="Darth Vader With Lightsaber"/>
     <card blueprintId="108_6" horizontal="false" title="Darth Vader With Lightsaber"/>
-    <card blueprintId="10_46" horizontal="false" title="Sense &amp; Uncertain Is The Future"/>
+    <card blueprintId="11_75" horizontal="false" title="Watto's Box"/>
+    <card blueprintId="112_16" horizontal="false" title="No Escape"/>
+    <card blueprintId="1_210" horizontal="false" title="Blast Door Controls"/>
+    <card blueprintId="9_132" horizontal="false" title="Something Special Planned For Them"/>
+    <card blueprintId="1_227" horizontal="false" title="Presence Of The Force"/>
+    <card blueprintId="12_139" horizontal="false" title="The Phantom Menace"/>
+    <card blueprintId="12_139" horizontal="false" title="The Phantom Menace"/>
+    <card blueprintId="12_139" horizontal="false" title="The Phantom Menace"/>
+    <card blueprintId="11_79" horizontal="false" title="Boonta Eve Podrace"/>
+    <card blueprintId="11_87" horizontal="false" title="Start Your Engines!"/>
+    <card blueprintId="10_46o" horizontal="false" title="Sense &amp; Uncertain Is The Future"/>
     <card blueprintId="1_248" horizontal="false" title="I Have You Now"/>
     <card blueprintId="1_249" horizontal="false" title="Imperial Barrier"/>
     <card blueprintId="1_249" horizontal="false" title="Imperial Barrier"/>
@@ -53,11 +50,15 @@
     <card blueprintId="12_154" horizontal="false" title="Neimoidian Advisor"/>
     <card blueprintId="12_154" horizontal="false" title="Neimoidian Advisor"/>
     <card blueprintId="12_154" horizontal="false" title="Neimoidian Advisor"/>
-    <card blueprintId="112_16" horizontal="false" title="No Escape"/>
-    <card blueprintId="1_210" horizontal="false" title="Blast Door Controls"/>
-    <card blueprintId="9_132" horizontal="false" title="Something Special Planned For Them"/>
-    <card blueprintId="1_227" horizontal="false" title="Presence Of The Force"/>
-    <card blueprintId="12_139" horizontal="false" title="The Phantom Menace"/>
-    <card blueprintId="12_139" horizontal="false" title="The Phantom Menace"/>
-    <card blueprintId="12_139" horizontal="false" title="The Phantom Menace"/>
+    <card blueprintId="11_93" horizontal="true" title="Tatooine: Mos Espa"/>
+    <card blueprintId="12_178" horizontal="true" title="Tatooine: Watto's Junkyard"/>
+    <card blueprintId="11_94" horizontal="true" title="Tatooine: Podrace Arena"/>
+    <card blueprintId="12_176" horizontal="true" title="Tatooine: Marketplace"/>
+    <card blueprintId="6_171" horizontal="true" title="Tatooine: Jabba's Palace"/>
+    <card blueprintId="6_162" horizontal="true" title="Jabba's Palace: Audience Chamber"/>
+    <card blueprintId="11_97" horizontal="false" title="Sebulba's Podracer"/>
+    <card blueprintId="12_182" horizontal="false" title="Maul's Sith Infiltrator"/>
+    <card blueprintId="110_11" horizontal="false" title="Mara Jade's Lightsaber"/>
+    <card blueprintId="11_99" horizontal="false" title="Maul's Lightsaber"/>
+    <card blueprintId="11_99" horizontal="false" title="Maul's Lightsaber"/>
 </deck>

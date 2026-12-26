@@ -19,7 +19,7 @@
     <card blueprintId="201_25*" title="Jango Fett"/>
     <card blueprintId="209_37" title="Kylo Ren With Lightsaber"/>
     <card blueprintId="200_86" title="Mara Jade With Lightsaber"/>
-    <card blueprintId="200_90" title="Sith Probe Droid"/>
+    <card blueprintId="701_90" title="Sith Probe Droid"/>
     <card blueprintId="1_205" title="Restraining Bolt"/>
     <card blueprintId="12_129" title="Battle Order &amp; First Strike"/>
     <card blueprintId="221_18" title="Deactivated Hyperdrive"/>

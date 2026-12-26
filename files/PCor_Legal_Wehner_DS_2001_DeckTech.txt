@@ -1,15 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
     <card blueprintId="12_179" horizontal="false" title="My Lord, Is That Legal?"/>
-    <card blueprintId="12_167" horizontal="true" title="Coruscant: Galactic Senate"/>
-    <card blueprintId="11_92" horizontal="true" title="Tatooine: Desert Landing Site"/>
-    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
-    <card blueprintId="109_9" horizontal="false" title="Crush The Rebellion"/>
-    <card blueprintId="10_52" horizontal="false" title="There Is No Try &amp; Oppressive Enforcement"/>
-    <card blueprintId="12_139" horizontal="false" title="The Phantom Menace"/>
-    <card blueprintId="2_145" horizontal="true" title="Imperial Holotable"/>
-    <card blueprintId="1_290" horizontal="true" title="Tatooine: Cantina"/>
-    <card blueprintId="12_164" horizontal="true" title="Blockade Flagship: Bridge"/>
     <card blueprintId="12_110" horizontal="false" title="Lott Dod"/>
     <card blueprintId="12_110" horizontal="false" title="Lott Dod"/>
     <card blueprintId="12_110" horizontal="false" title="Lott Dod"/>
@@ -38,8 +29,15 @@
     <card blueprintId="11_54" horizontal="false" title="Darth Maul"/>
     <card blueprintId="11_54" horizontal="false" title="Darth Maul"/>
     <card blueprintId="12_112" horizontal="false" title="Nute Gunray"/>
-    <card blueprintId="12_182" horizontal="false" title="Maul's Sith Infiltrator"/>
-    <card blueprintId="110_12" horizontal="false" title="Zuckuss In Mist Hunter"/>
+    <card blueprintId="109_9" horizontal="false" title="Crush The Rebellion"/>
+    <card blueprintId="10_52" horizontal="false" title="There Is No Try &amp; Oppressive Enforcement"/>
+    <card blueprintId="12_139" horizontal="false" title="The Phantom Menace"/>
+    <card blueprintId="12_135" horizontal="false" title="Imperial Arrest Order &amp; Secret Plans"/>
+    <card blueprintId="2_128o" horizontal="false" title="There'll Be Hell To Pay"/>
+    <card blueprintId="12_128o" horizontal="false" title="Allegations Of Corruption"/>
+    <card blueprintId="12_142" horizontal="false" title="This Is Outrageous!"/>
+    <card blueprintId="12_138" horizontal="false" title="Our Blockade Is Perfectly Legal"/>
+    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
     <card blueprintId="5_163" horizontal="false" title="You Are Beaten"/>
     <card blueprintId="10_44" horizontal="false" title="Ommni Box &amp; It's Worse"/>
     <card blueprintId="10_38" horizontal="false" title="Evader &amp; Monnok"/>
@@ -53,11 +51,13 @@
     <card blueprintId="7_257" horizontal="false" title="Masterful Move"/>
     <card blueprintId="12_153" horizontal="false" title="Maul Strikes"/>
     <card blueprintId="12_153" horizontal="false" title="Maul Strikes"/>
-    <card blueprintId="12_135" horizontal="false" title="Imperial Arrest Order &amp; Secret Plans"/>
-    <card blueprintId="2_128" horizontal="false" title="There'll Be Hell To Pay"/>
-    <card blueprintId="12_128" horizontal="false" title="Allegations Of Corruption"/>
-    <card blueprintId="12_142" horizontal="false" title="This Is Outrageous!"/>
-    <card blueprintId="12_138" horizontal="false" title="Our Blockade Is Perfectly Legal"/>
+    <card blueprintId="12_167" horizontal="true" title="Coruscant: Galactic Senate"/>
+    <card blueprintId="11_92" horizontal="true" title="Tatooine: Desert Landing Site"/>
+    <card blueprintId="2_145" horizontal="true" title="Imperial Holotable"/>
+    <card blueprintId="1_290" horizontal="true" title="Tatooine: Cantina"/>
+    <card blueprintId="12_164" horizontal="true" title="Blockade Flagship: Bridge"/>
+    <card blueprintId="12_182" horizontal="false" title="Maul's Sith Infiltrator"/>
+    <card blueprintId="110_12o" horizontal="false" title="Zuckuss In Mist Hunter"/>
     <card blueprintId="11_99" horizontal="false" title="Maul's Lightsaber"/>
     <card blueprintId="11_99" horizontal="false" title="Maul's Lightsaber"/>
 </deck>
