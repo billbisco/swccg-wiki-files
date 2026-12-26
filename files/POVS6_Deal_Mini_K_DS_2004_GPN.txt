@@ -1,14 +1,11 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Come With Me (V) (Virtual Set 3: Revolution) (Original) played: GEMP has no card with its text; 1103_29 (Come With Me) stands in -->
+    <!-- Spice Mines of Kessel (V) (Virtual Set 3: Revolution) (Original) played: GEMP has no card with its text; 1103_46 (Spice Mines Of Kessel) stands in -->
+    <!-- Fusion Generator Supply Tanks (V) (Dark) (Virtual Set 1: Legacy) (Numbered black-on-white) played: GEMP has no card with its text; 1101_11 (Fusion Generator Supply Tanks) stands in -->
     <card blueprintId="109_12" horizontal="false" title="This Deal Is Getting Worse All The Time"/>
-    <card blueprintId="5_166" horizontal="true" title="Cloud City: Carbonite Chamber"/>
-    <card blueprintId="12_135" horizontal="false" title="Imperial Arrest Order &amp; Secret Plans"/>
-    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
-    <card blueprintId="3_106" horizontal="false" title="Imperial Domination"/>
-    <card blueprintId="5_123" horizontal="false" title="Special Delivery"/>
-    <card blueprintId="9_129" horizontal="false" title="Mobilization Points"/>
-    <card blueprintId="13_69" horizontal="false" title="Fear Is My Ally"/>
-    <card blueprintId="5_107" horizontal="false" title="Carbonite Chamber Console"/>
+    <card blueprintId="9_96" horizontal="false" title="We're In Attack Position Now"/>
+    <card blueprintId="9_96" horizontal="false" title="We're In Attack Position Now"/>
     <card blueprintId="9_109" horizontal="false" title="Emperor Palpatine"/>
     <card blueprintId="9_109" horizontal="false" title="Emperor Palpatine"/>
     <card blueprintId="108_6" horizontal="false" title="Darth Vader With Lightsaber"/>
@@ -18,22 +15,24 @@
     <card blueprintId="9_98" horizontal="false" title="Admiral Piett"/>
     <card blueprintId="9_97" horizontal="false" title="Admiral Chiraneau"/>
     <card blueprintId="3_82" horizontal="false" title="Admiral Ozzel"/>
+    <card blueprintId="1103_40o" horizontal="false" title="Motti"/>
     <card blueprintId="13_59" horizontal="false" title="Boba Fett, Bounty Hunter"/>
-    <card blueprintId="7_305" horizontal="false" title="OS-72-1 In Obsidian 1"/>
-    <card blueprintId="9_172" horizontal="false" title="The Emperor's Shield"/>
-    <card blueprintId="9_158" horizontal="false" title="Judicator"/>
-    <card blueprintId="3_153" horizontal="false" title="Tyrant"/>
-    <card blueprintId="9_154" horizontal="false" title="Chimaera"/>
-    <card blueprintId="9_154" horizontal="false" title="Chimaera"/>
-    <card blueprintId="4_167" horizontal="false" title="Executor"/>
-    <card blueprintId="13_56" horizontal="false" title="Blizzard 4"/>
-    <card blueprintId="12_187" horizontal="false" title="Laser Cannon Battery"/>
+    <card blueprintId="12_135" horizontal="false" title="Imperial Arrest Order &amp; Secret Plans"/>
+    <card blueprintId="3_106" horizontal="false" title="Imperial Domination"/>
+    <card blueprintId="5_123o" horizontal="false" title="Special Delivery"/>
+    <card blueprintId="9_129" horizontal="false" title="Mobilization Points"/>
+    <card blueprintId="13_69" horizontal="false" title="Fear Is My Ally"/>
+    <card blueprintId="1106_41o" horizontal="false" title="Kuat Drive Yards"/>
+    <card blueprintId="1103_29" horizontal="false" title="Come With Me"/>
+    <card blueprintId="1103_46" horizontal="false" title="Spice Mines Of Kessel"/>
     <card blueprintId="7_223" horizontal="false" title="Cloud City Occupation"/>
+    <card blueprintId="1106_38o" horizontal="false" title="Imperial Decree"/>
     <card blueprintId="112_16" horizontal="false" title="No Escape"/>
-    <card blueprintId="12_131" horizontal="false" title="Do They Have A Code Clearance?"/>
+    <card blueprintId="12_131o" horizontal="false" title="Do They Have A Code Clearance?"/>
     <card blueprintId="13_91" horizontal="false" title="They Must Never Again Leave This City"/>
-    <card blueprintId="5_112" horizontal="false" title="All Too Easy"/>
+    <card blueprintId="5_112o" horizontal="false" title="All Too Easy"/>
     <card blueprintId="1_222" horizontal="false" title="Lateral Damage"/>
+    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
     <card blueprintId="5_149" horizontal="false" title="Projective Telepathy"/>
     <card blueprintId="1_249" horizontal="false" title="Imperial Barrier"/>
     <card blueprintId="5_146" horizontal="false" title="Levitation Attack"/>
@@ -48,11 +47,23 @@
     <card blueprintId="9_136" horizontal="false" title="Force Lightning"/>
     <card blueprintId="10_47" horizontal="false" title="Sniper &amp; Dark Strike"/>
     <card blueprintId="1_255" horizontal="false" title="Limited Resources"/>
-    <card blueprintId="9_96" horizontal="false" title="We're In Attack Position Now"/>
-    <card blueprintId="9_96" horizontal="false" title="We're In Attack Position Now"/>
+    <card blueprintId="5_166" horizontal="true" title="Cloud City: Carbonite Chamber"/>
     <card blueprintId="5_164" horizontal="false" title="Bespin"/>
     <card blueprintId="5_165" horizontal="false" title="Bespin: Cloud City"/>
     <card blueprintId="5_169" horizontal="true" title="Cloud City: East Platform (Docking Bay)"/>
     <card blueprintId="9_150" horizontal="false" title="Sullust"/>
     <card blueprintId="1_288" horizontal="false" title="Kessel"/>
+    <card blueprintId="7_305" horizontal="false" title="OS-72-1 In Obsidian 1"/>
+    <card blueprintId="9_172" horizontal="false" title="The Emperor's Shield"/>
+    <card blueprintId="9_158" horizontal="false" title="Judicator"/>
+    <card blueprintId="3_153" horizontal="false" title="Tyrant"/>
+    <card blueprintId="9_154" horizontal="false" title="Chimaera"/>
+    <card blueprintId="9_154" horizontal="false" title="Chimaera"/>
+    <card blueprintId="4_167" horizontal="false" title="Executor"/>
+    <card blueprintId="13_56" horizontal="false" title="Blizzard 4"/>
+    <card blueprintId="12_187" horizontal="false" title="Laser Cannon Battery"/>
+    <cardOutsideDeck blueprintId="5_107" horizontal="false" title="Carbonite Chamber Console"/>
+    <cardOutsideDeck blueprintId="1104_36o" horizontal="false" title="Deflector Shield Generators"/>
+    <cardOutsideDeck blueprintId="1104_36o" horizontal="false" title="Deflector Shield Generators"/>
+    <cardOutsideDeck blueprintId="1101_11" horizontal="false" title="Fusion Generator Supply Tanks"/>
 </deck>

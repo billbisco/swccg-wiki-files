@@ -1,21 +1,25 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="13_69" horizontal="false" title="Fear Is My Ally"/>
-    <card blueprintId="3_144" horizontal="true" title="Hoth: Defensive Perimeter (3rd Marker)"/>
-    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
-    <card blueprintId="12_130" horizontal="false" title="Begin Landing Your Troops"/>
-    <card blueprintId="5_120" horizontal="false" title="Imperial Decree"/>
-    <card blueprintId="12_144" horizontal="false" title="You Cannot Hide Forever &amp; Mobilization Points"/>
-    <card blueprintId="4_164" horizontal="false" title="Raithal"/>
-    <card blueprintId="7_276" horizontal="true" title="Coruscant: Docking Bay"/>
-    <card blueprintId="1_285" horizontal="true" title="Death Star: Docking Bay 327"/>
-    <card blueprintId="3_147" horizontal="true" title="Hoth: Echo Docking Bay"/>
+    <!-- Imperial Trooper Guard (Decipher Errata 1998) played: GEMP has no card with its text; 1_181 (Imperial Trooper Guard) stands in -->
+    <!-- Stormtrooper (V) (Virtual Set 2: Our Most Desperate Hour) (Original) played: GEMP has no card with its text; 1102_45 (Stormtrooper) stands in -->
+    <!-- General Tagge (V) (Virtual Set 2: Our Most Desperate Hour) (Original) played: GEMP has no card with its text; 1102_33 (General Tagge) stands in -->
+    <!-- Death Star Sentry (V) (Virtual Set 2: Our Most Desperate Hour) (Original) played: GEMP has no card with its text; 1102_29 (Death Star Sentry) stands in -->
     <card blueprintId="1_181" horizontal="false" title="Imperial Trooper Guard"/>
     <card blueprintId="1_181" horizontal="false" title="Imperial Trooper Guard"/>
     <card blueprintId="2_92" horizontal="false" title="Imperial Squad Leader"/>
     <card blueprintId="2_92" horizontal="false" title="Imperial Squad Leader"/>
     <card blueprintId="2_92" horizontal="false" title="Imperial Squad Leader"/>
+    <card blueprintId="1102_45" horizontal="false" title="Stormtrooper"/>
+    <card blueprintId="1102_45" horizontal="false" title="Stormtrooper"/>
+    <card blueprintId="1102_45" horizontal="false" title="Stormtrooper"/>
+    <card blueprintId="1102_45" horizontal="false" title="Stormtrooper"/>
+    <card blueprintId="1102_45" horizontal="false" title="Stormtrooper"/>
+    <card blueprintId="1102_45" horizontal="false" title="Stormtrooper"/>
+    <card blueprintId="1102_45" horizontal="false" title="Stormtrooper"/>
+    <card blueprintId="1102_45" horizontal="false" title="Stormtrooper"/>
+    <card blueprintId="1102_45" horizontal="false" title="Stormtrooper"/>
     <card blueprintId="3_87" horizontal="false" title="General Veers"/>
+    <card blueprintId="1102_33" horizontal="false" title="General Tagge"/>
     <card blueprintId="2_106" horizontal="false" title="Trooper Davin Felth"/>
     <card blueprintId="8_100" horizontal="false" title="Elite Squadron Stormtrooper"/>
     <card blueprintId="108_6" horizontal="false" title="Darth Vader With Lightsaber"/>
@@ -23,19 +27,16 @@
     <card blueprintId="13_87" horizontal="false" title="Stormtrooper Garrison"/>
     <card blueprintId="8_103" horizontal="false" title="Lieutenant Renz"/>
     <card blueprintId="8_94" horizontal="false" title="Commander Igar"/>
-    <card blueprintId="12_189" horizontal="false" title="Naboo Blaster Rifle"/>
-    <card blueprintId="12_189" horizontal="false" title="Naboo Blaster Rifle"/>
-    <card blueprintId="12_189" horizontal="false" title="Naboo Blaster Rifle"/>
-    <card blueprintId="12_189" horizontal="false" title="Naboo Blaster Rifle"/>
-    <card blueprintId="12_189" horizontal="false" title="Naboo Blaster Rifle"/>
-    <card blueprintId="1_312" horizontal="false" title="Blaster Rifle"/>
-    <card blueprintId="1_312" horizontal="false" title="Blaster Rifle"/>
-    <card blueprintId="4_167" horizontal="false" title="Executor"/>
-    <card blueprintId="4_123" horizontal="false" title="He Is Not Ready"/>
-    <card blueprintId="4_123" horizontal="false" title="He Is Not Ready"/>
+    <card blueprintId="13_69" horizontal="false" title="Fear Is My Ally"/>
+    <card blueprintId="12_130" horizontal="false" title="Begin Landing Your Troops"/>
+    <card blueprintId="5_120" horizontal="false" title="Imperial Decree"/>
+    <card blueprintId="12_144" horizontal="false" title="You Cannot Hide Forever &amp; Mobilization Points"/>
+    <card blueprintId="4_123o" horizontal="false" title="He Is Not Ready"/>
+    <card blueprintId="4_123o" horizontal="false" title="He Is Not Ready"/>
     <card blueprintId="9_126" horizontal="false" title="Inconsequential Losses"/>
     <card blueprintId="8_125" horizontal="false" title="Imperial Academy Training"/>
     <card blueprintId="8_116" horizontal="false" title="An Entire Legion Of My Best Troops"/>
+    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
     <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
     <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
     <card blueprintId="10_44" horizontal="false" title="Ommni Box &amp; It's Worse"/>
@@ -49,5 +50,27 @@
     <card blueprintId="7_247" horizontal="false" title="Blast Points"/>
     <card blueprintId="7_247" horizontal="false" title="Blast Points"/>
     <card blueprintId="3_136" horizontal="false" title="Tactical Support"/>
+    <card blueprintId="3_144" horizontal="true" title="Hoth: Defensive Perimeter (3rd Marker)"/>
+    <card blueprintId="4_164" horizontal="false" title="Raithal"/>
+    <card blueprintId="7_276" horizontal="true" title="Coruscant: Docking Bay"/>
+    <card blueprintId="1_285" horizontal="true" title="Death Star: Docking Bay 327"/>
+    <card blueprintId="3_147" horizontal="true" title="Hoth: Echo Docking Bay"/>
     <card blueprintId="11_97" horizontal="false" title="Sebulba's Podracer"/>
+    <card blueprintId="4_167" horizontal="false" title="Executor"/>
+    <card blueprintId="12_189" horizontal="false" title="Naboo Blaster Rifle"/>
+    <card blueprintId="12_189" horizontal="false" title="Naboo Blaster Rifle"/>
+    <card blueprintId="12_189" horizontal="false" title="Naboo Blaster Rifle"/>
+    <card blueprintId="12_189" horizontal="false" title="Naboo Blaster Rifle"/>
+    <card blueprintId="12_189" horizontal="false" title="Naboo Blaster Rifle"/>
+    <card blueprintId="1_312" horizontal="false" title="Blaster Rifle"/>
+    <card blueprintId="1_312" horizontal="false" title="Blaster Rifle"/>
+    <cardOutsideDeck blueprintId="13_100" horizontal="false" title="You've Never Won A Race?"/>
+    <cardOutsideDeck blueprintId="13_86" horizontal="false" title="Secret Plans"/>
+    <cardOutsideDeck blueprintId="13_66o" horizontal="false" title="Do They Have A Code Clearance?"/>
+    <cardOutsideDeck blueprintId="1102_29" horizontal="false" title="Death Star Sentry"/>
+    <cardOutsideDeck blueprintId="13_90" horizontal="false" title="There Is No Try"/>
+    <cardOutsideDeck blueprintId="13_68" horizontal="false" title="Fanfare"/>
+    <cardOutsideDeck blueprintId="13_78" horizontal="false" title="No Escape"/>
+    <cardOutsideDeck blueprintId="13_72" horizontal="false" title="Leave Them To Me"/>
+    <cardOutsideDeck blueprintId="13_96" horizontal="false" title="We'll Let Fate-a Decide, Huh?"/>
 </deck>
