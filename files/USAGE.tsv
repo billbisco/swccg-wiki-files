@@ -8164,6 +8164,7 @@
 2026 EC T8 Meijssen DS SC.txt	2026 European Championship Top 8 Koen Meijssen DS MKOS
 2026 EC T8 Meijssen LS ZH.txt	2026 European Championship Top 8 Koen Meijssen LS Zero Hour
 2026 EC Tegeler DS ROTS Vader.txt	2026 European Championship Marvin Tegeler DS ROTS Vader
+2026 EC Tegeler LS HITCO.txt	2026 European Championship Marvin Tegeler LS HITCO
 2026 EC Wallin DS AOBS.txt	2026 European Championship Emil Wallin DS AOBS
 2026 Kashyyyk League event 2 standings after game 6.png	Kashyyyk League
 2026 Kashyyyk League event 3 final results.png	Kashyyyk League
@@ -9756,6 +9757,7 @@
 26Worlds Desai LS Luke Saga.txt	2026 Worlds Justin Desai LS Luke Saga
 26Worlds Fred DS ROTS Dooku.txt	2026 Worlds Brian Fred DS ROTS Dooku
 26Worlds Fred LS Boy Crazy.txt	2026 Worlds Brian Fred LS Boy Crazy
+26Worlds Fred LS Boy Crazy.txt	Talk:2026 Worlds Brian Fred LS Boy Crazy
 26Worlds Harrison-Trainor DS ROTS Dooku.txt	2026 Worlds Matthew Harrison-Trainor DS ROTS Dooku
 26Worlds Harrison-Trainor LS NI.txt	2026 Worlds Matthew Harrison-Trainor LS NI
 26Worlds Hatoum DS MKOS.txt	2026 Worlds AJ Hatoum DS MKOS
@@ -9806,6 +9808,7 @@
 26Worlds Mischke DS AOBS.txt	2026 Worlds Bryan Mischke DS AOBS
 26Worlds Mischke LS WYS.txt	2026 Worlds Bryan Mischke LS WYS
 26Worlds Miyashiro DS Verge.txt	2026 Worlds Justin Miyashiro DS Verge
+26Worlds Miyashiro DS Verge.txt	Talk:2026 Worlds Justin Miyashiro DS Verge
 26Worlds Miyashiro LS LTWW chewie Hut.txt	2026 Worlds Justin Miyashiro LS LTWW chewie Hut
 26Worlds Moss DS IE.txt	2026 Worlds Andrew Moss DS IE
 26Worlds Moss LS Speeders.txt	2026 Worlds Andrew Moss LS Speeders
@@ -9838,6 +9841,7 @@
 26Worlds T8 Fred LS Diplo.txt	2026 Worlds Top 8 Brian Fred LS Diplo
 26Worlds T8 Horbey DS HDv.txt	2026 Worlds Top 8 Joe Horbey DS HDv
 26Worlds T8 Horbey LS Luke Saga.txt	2026 Worlds Top 8 Joe Horbey LS Luke Saga
+26Worlds T8 Horbey LS Luke Saga.txt	Talk:2026 Worlds Top 8 Joe Horbey LS Luke Saga
 26Worlds T8 Lichtenstein DS Verge.txt	2026 Worlds Top 8 Drew Lichtenstein DS Verge
 26Worlds T8 Lichtenstein LS No Idea.txt	2026 Worlds Top 8 Drew Lichtenstein LS No Idea
 26Worlds T8 Mischke DS HD.txt	2026 Worlds Top 8 Bryan Mischke DS HD
@@ -10251,6 +10255,8 @@ ANH-D-magneticsuctiontube.gif	PC-only
 ANH-D-magneticsuctiontube.gif	Promoted
 ANH-D-maneuvercheck-decipher-archive.gif	A New Hope Limited
 ANH-D-maneuvercheck-decipher-archive.gif	Maneuver Check
+ANH-D-maneuvercheck-decipher-card.png	A New Hope Limited
+ANH-D-maneuvercheck-decipher-card.png	Maneuver Check
 ANH-D-maneuvercheck-hires.webp	Maneuver Check
 ANH-D-maneuvercheck.gif	A New Hope Limited
 ANH-D-maneuvercheck.gif	Maneuver Check
@@ -10306,6 +10312,9 @@ ANH-D-officerevax-decipher-archive.gif	Errata
 ANH-D-officerevax-decipher-archive.gif	Officer Evax (Original)
 ANH-D-officerevax-decipher-archive.gif	PC-only
 ANH-D-officerevax-decipher-archive.gif	Promoted
+ANH-D-officerevax-decipher-card.png	A New Hope Limited
+ANH-D-officerevax-decipher-card.png	Errata
+ANH-D-officerevax-decipher-card.png	Officer Evax
 ANH-D-officerevax-hires.webp	Officer Evax
 ANH-D-officerevax.gif	A New Hope Limited
 ANH-D-officerevax.gif	Errata
@@ -11783,6 +11792,7 @@ Achievement No Match For A Sith gold.png	Achievements
 Achievement No Time To Discuss This As A Committee silver.png	Achievements
 Achievement No Time To Discuss This As A Committee silver.png	File:Achievement No Time To Discuss This As A Committee black.png
 Achievement No Time To Discuss This As A Committee silver.png	File:Achievement No Time To Discuss This As A Committee gold.png
+Achievement On The Double black.png	Achievements
 Achievement Order In The Senate gold.png	Achievements
 Achievement Out Of Control black.png	Achievements
 Achievement Out Of Control silver.png	Achievements
@@ -11830,9 +11840,11 @@ Achievement Squid Heads silver.png	File:Achievement Squid Heads gold.png
 Achievement Stay Sharp! silver.png	Achievements
 Achievement Stay Sharp! silver.png	File:Achievement Stay Sharp! black.png
 Achievement Stay Sharp! silver.png	File:Achievement Stay Sharp! gold.png
+Achievement Street-Corner Market gold.png	Achievements
 Achievement Tail Gunner black.png	Achievements
 Achievement Teeth Of The Wind black.png	Achievements
 Achievement Terrifying Scream black.png	Achievements
+Achievement The Cave Is Collapsing black.png	Achievements
 Achievement The Chain Of Command silver.png	Achievements
 Achievement The Chain Of Command silver.png	File:Achievement The Chain Of Command black.png
 Achievement The Chain Of Command silver.png	File:Achievement The Chain Of Command gold.png
@@ -11854,6 +11866,7 @@ Achievement They're Lost silver.png	Achievements
 Achievement They're Lost silver.png	File:Achievement They're Lost black.png
 Achievement They're Lost silver.png	File:Achievement They're Lost gold.png
 Achievement This Bickering Is Pointless black.png	Achievements
+Achievement This Is The Way gold.png	Achievements
 Achievement This Place Can Be A Little Rough gold.png	Achievements
 Achievement Torpedoes Away gold.png	Achievements
 Achievement Trade Federation Blockade black.png	Achievements
@@ -11872,6 +11885,9 @@ Achievement Wookiee Strangle silver.png	File:Achievement Wookiee Strangle gold.p
 Achievement Yoto Yoto gold.png	Achievements
 Achievement You Hear Me, Baby? Hold Together! black.png	Achievements
 Achievement You Swindled Me! black.png	Achievements
+Achievement You Swindled Me! silver.png	Achievements
+Achievement You Swindled Me! silver.png	File:Achievement You Swindled Me! black.png
+Achievement You Swindled Me! silver.png	File:Achievement You Swindled Me! gold.png
 Achievement Your Overconfidence Is Your Weakness silver.png	Achievements
 Achievement Your Overconfidence Is Your Weakness silver.png	File:Achievement Your Overconfidence Is Your Weakness black.png
 Achievement Your Overconfidence Is Your Weakness silver.png	File:Achievement Your Overconfidence Is Your Weakness gold.png
@@ -13866,6 +13882,8 @@ Cor-L-graxolkelvyyn.gif	Coruscant
 Cor-L-graxolkelvyyn.gif	Graxol Kelvyyn
 Cor-L-gunganwarrior-decipher-archive.jpg	Coruscant (expansion)
 Cor-L-gunganwarrior-decipher-archive.jpg	Gungan Warrior
+Cor-L-gunganwarrior-decipher-card.png	Coruscant (expansion)
+Cor-L-gunganwarrior-decipher-card.png	Gungan Warrior
 Cor-L-gunganwarrior.gif	Coruscant
 Cor-L-gunganwarrior.gif	Gungan Warrior
 Cor-L-horoxryyder-decipher-archive.jpg	Coruscant (expansion)
@@ -13934,6 +13952,8 @@ Cor-L-masterquigon.gif	Coruscant
 Cor-L-masterquigon.gif	Master Qui-Gon
 Cor-L-mightoftherepublic-decipher-archive.jpg	Coruscant (expansion)
 Cor-L-mightoftherepublic-decipher-archive.jpg	Might Of The Republic
+Cor-L-mightoftherepublic-decipher-card.png	Coruscant (expansion)
+Cor-L-mightoftherepublic-decipher-card.png	Might Of The Republic
 Cor-L-mightoftherepublic.gif	Coruscant
 Cor-L-mightoftherepublic.gif	Might Of The Republic
 Cor-L-mindfulofthefuture-decipher-archive.jpg	Coruscant (expansion)
@@ -14498,6 +14518,8 @@ DS2-D-obsidian10.gif	Death Star II
 DS2-D-obsidian10.gif	Obsidian 10
 DS2-D-onyx1-decipher-archive.gif	Death Star II (expansion)
 DS2-D-onyx1-decipher-archive.gif	Onyx 1
+DS2-D-onyx1-decipher-card.png	Death Star II (expansion)
+DS2-D-onyx1-decipher-card.png	Onyx 1
 DS2-D-onyx1.gif	Death Star II
 DS2-D-onyx1.gif	Onyx 1
 DS2-D-onyx2-decipher-archive.gif	Death Star II (expansion)
@@ -20681,6 +20703,8 @@ Hoth-R-L-concussiongrenadewb.gif	Concussion Grenade (Revised)
 Hoth-R-L-concussiongrenadewb.gif	Revised Hoth
 Hoth-R-L-dackralterwb.gif	Dack Ralter (Revised)
 Hoth-R-L-dackralterwb.gif	Revised Hoth
+Hoth-R-L-darkdissensionwb-card.png	Dark Dissension (Revised)
+Hoth-R-L-darkdissensionwb-card.png	Revised Hoth
 Hoth-R-L-darkdissensionwb.gif	Dark Dissension (Revised)
 Hoth-R-L-darkdissensionwb.gif	Revised Hoth
 Hoth-R-L-derekhobbieklivianwb.gif	Derek 'Hobbie' Klivian (Revised)
@@ -21468,6 +21492,9 @@ JP-D-weequayguard-decipher-archive.gif	Weequay Guard
 JP-D-weequayguard.gif	Jabba's Palace Limited
 JP-D-weequayguard.gif	Weequay Guard
 JP-D-weequayhunter-decipher-archive.gif	Jokes
+JP-D-weequayhunter-decipher-card.png	Jabba's Palace Limited
+JP-D-weequayhunter-decipher-card.png	Jokes
+JP-D-weequayhunter-decipher-card.png	Weequay Hunter
 JP-D-weequayhunter.gif	Jabba's Palace Limited
 JP-D-weequayhunter.gif	Weequay Hunter
 JP-D-weequaymarksman.gif	Errata
@@ -25538,6 +25565,7 @@ OVS4-28-Blizzard 1-remaster.webp	Virtual Set 4: Battle Of Hoth
 OVS4-29-Blizzard 2-remaster.webp	Blizzard 2 (V) (Virtual Set 4: Battle Of Hoth)
 OVS4-29-Blizzard 2-remaster.webp	Virtual Set 4: Battle Of Hoth
 OVS4-30-Blizzard Scout 1-remaster.webp	Blizzard Scout 1 (V) (Virtual Set 4: Battle Of Hoth)
+OVS4-30-Blizzard Scout 1-remaster.webp	Blizzard Scout 1 (V) (Virtual Set 4: Battle Of Hoth) (Remastered 2006)
 OVS4-30-Blizzard Scout 1-remaster.webp	Virtual Set 4: Battle Of Hoth
 OVS4-31-Breached Defenses-remaster.webp	Breached Defenses (V) (Virtual Set 4: Battle Of Hoth)
 OVS4-31-Breached Defenses-remaster.webp	Virtual Set 4: Battle Of Hoth
@@ -25934,6 +25962,8 @@ OVS7-17-Information Exchange-remaster.webp	Virtual Set 7: Shadows Of The Empire
 OVS7-18-Prince Xizor-remaster.webp	Prince Xizor (V) (Virtual Set 7: Shadows Of The Empire)
 OVS7-18-Prince Xizor-remaster.webp	Virtual Set 7: Shadows Of The Empire
 OVS7-19-Slave I-remaster.webp	Slave I (V) (Virtual Set 7: Shadows Of The Empire)
+OVS7-19-Slave I-remaster.webp	Slave I (V) (Virtual Set 7: Shadows Of The Empire) (Remastered 2006)
+OVS7-19-Slave I-remaster.webp	Slave I (persona)
 OVS7-19-Slave I-remaster.webp	Virtual Set 7: Shadows Of The Empire
 OVS7-20-Those Rebels Won t Escape Us-remaster.webp	Those Rebels Won't Escape Us (V) (Virtual Set 7: Shadows Of The Empire)
 OVS7-20-Those Rebels Won t Escape Us-remaster.webp	Virtual Set 7: Shadows Of The Empire
@@ -26250,6 +26280,7 @@ Open AOBS Winkelhaus DS 2018 Worlds.txt	2018 Worlds Day 3 Bastian Winkelhaus DS 
 Open AOBS Yanaga DS 2016 EGP.txt	2016 EGP Camden Yanaga DS Agents Of Black Sun
 Open ASM Plunkett DS 2021 Worlds D1.txt	2021 Worlds Winston Plunkett DS A Stunning Move
 Open Agents Of Black Sun Desai DS 2020 TMW R16.txt	2020 TMW Round of 16 Justin Desai DS Agents Of Black Sun
+Open Agents Of Black Sun Krueger DS 2020 TMW Pods.txt	2020 TMW Pods Kyle Krueger DS Agents Of Black Sun
 Open BHBM Aldred DS 2022 MPC.txt	2022 MPC Cal Aldred DS BHBM
 Open BHBM Alperstein DS 2016 EGP.txt	2016 EGP Barry Alperstein DS Bring Him Before Me
 Open BHBM Anis DS 2016 MPC.txt	2016 MPC Casey Anis DS Bring Him Before Me
@@ -26356,6 +26387,7 @@ Open CCT Lepine DS 2015 MPC.txt	2015 MPC Cole Lepine DS Carbon Chamber Testing
 Open CCT Lichtenstein DS 2022 MPC.txt	2022 MPC Top 8 Drew Lichtenstein DS CCT
 Open CCT Lingrell DS 2018 Worlds.txt	2018 Worlds Day 2 Scott Lingrell DS Carbon Chamber Testing
 Open CCT Lingrell DS 2019 MPC.txt	2019 MPC Scott Lingrell DS Carbon Chamber Testing
+Open CCT Lingrell DS 2021 Worlds D1.txt	2021 Worlds Scott Lingrell DS Carbon Chamber Testing
 Open CCT Lingrell DS 2022 MPC.txt	2022 MPC Scott Lingrell DS CCT
 Open CCT McFarland DS 2017 Nats.txt	2017 US Nationals Jon McFarland DS Carbon Chamber Testing
 Open CCT Mischke DS 2018 EGP.txt	2018 EGP Bryan Mischke DS Carbon Chamber Testing
@@ -26459,6 +26491,7 @@ Open Combat Preparedness Meijssen LS.txt	2015 European Championship Day 2 Koen M
 Open Combat Preparedness Miller LS 2 2.txt	2015 Worlds Day 2 Steve Miller LS Combat Preparedness
 Open Combat Preparedness Miller LS 2015.txt	2015 Worlds Day 2 Sean Miller LS Combat Preparedness
 Open Combat Preparedness Mischke LS 2015.txt	2015 Worlds Day 2 Bryan Mischke LS Combat Preparedness
+Open Combat Preparedness Mischke LS 2015.txt	2015 Worlds Day 2 Bryan Mischke LS We'll Handle This
 Open Combat Preparedness Nelson LS 2015.txt	2015 Worlds Day 2 Jake Nelson LS Combat Preparedness
 Open Combat Preparedness Nelson LS 2015.txt	2015 Worlds Day 2 Jake Nelson LS We'll Handle This
 Open Combat Preparedness Nieland LS 2015.txt	2015 Worlds Day 2 Mitch Nieland LS Combat Preparedness
@@ -26649,6 +26682,7 @@ Open Deal Vos DS 2017 EC.txt	2017 European Championship Day 2 Stephan de Vos DS 
 Open Deal Wirfs DS 2015 Worlds.txt	2015 Worlds Day 2 Chris Wirfs DS This Deal Is Getting Worse All The Time
 Open Deal d'Amboise DS 2015 Worlds.txt	2015 Worlds Day 2 Mike d'Amboise DS This Deal Is Getting Worse All The Time
 Open Diplo Myers LS 2020 Worlds D1.txt	2020 Worlds Paul Myers LS Diplomatic Mission To Alderaan
+Open Diplo Myers LS 2020 Worlds D3.txt	2020 Worlds Day 3 Paul Myers LS Diplomatic Mission To Alderaan
 Open Diplomatic Mission To Aldera Rubin.txt	2022 MPC Lenny Rubin LS Diplo
 Open Diplomatic Mission To Alderaan 10.txt	2018 EGP Trevor Partridge LS Diplomatic Mission To Alderaan
 Open Diplomatic Mission To Alderaan 11.txt	2018 European Championship Day 2 Ziemowit Skwara LS Diplomatic Mission To Alderaan
@@ -26722,6 +26756,7 @@ Open EBO Arlandson LS 2016 Worlds.txt	2016 Worlds Day 2 Charlie Arlandson LS Ech
 Open EBO Arlandson LS 2016 Worlds.txt	2016 Worlds Day 2 Charlie Arlandson LS Hoth
 Open EBO Destefanis LS 2015 EC.txt	2015 European Championship Day 2 David Destefanis LS Echo Base Operations
 Open EBO Gladney LS 2018 Nats.txt	2018 US Nationals Phillip Gladney LS Echo Base Operations
+Open EBO Gogolen LS 2020 Worlds D1.txt	2020 Worlds Chris Gogolen LS Careful Planning (V)
 Open EBO Haid LS 2017 Nats.txt	2017 US Nationals Tom Haid LS Echo Base Operations
 Open EBO Veasey LS 2015 Worlds.txt	2015 Worlds Day 2 John Veasey LS Echo Base Operations
 Open EOps Aasen DS 2016 EGP.txt	2016 EGP Phil Aasen DS Endor Operations
@@ -27064,6 +27099,7 @@ Open HDv Miyashiro DS 2020 Worlds D1.txt	2020 Worlds Justin Miyashiro DS Hunt Do
 Open HDv Scott DS 2020 Worlds D1.txt	2020 Worlds Matt Scott DS Hunt Down And Destroy The Jedi (V)
 Open HITC CTerwilliger LS 2020 Worlds D1.txt	2020 Worlds Chris Terwilliger LS He Is The Chosen One
 Open HITCO CKelly LS 2020 Worlds D1.txt	2020 Worlds Chris Kelly LS He Is The Chosen One
+Open HITCO Cullen LS 2020 Worlds D1.txt	2020 Worlds Wayne Cullen LS He Is The Chosen One
 Open HITCO Erisman LS 2020 Worlds D1.txt	2020 Worlds Michael Erisman LS He Is The Chosen One
 Open HITCO Furgut LS 2020 Worlds D2.txt	2020 Worlds Day 2 Quirin Fürgut LS He Is The Chosen One
 Open HITCO Kopsen LS 2020 Worlds D1.txt	2020 Worlds Hugh Kopsen LS He Is The Chosen One
@@ -27254,6 +27290,7 @@ Open ISB Kippel DS 2020 Texas.txt	2020 TMW Pods Brad Kippel DS ISB Operations
 Open ISB Mackin DS 2020 Texas.txt	2020 TMW Pods Sean Mackin DS ISB Operations (2)
 Open ISB Nelson DS 2018 Worlds.txt	2018 Worlds Day 2 Jake Nelson DS ISB Operations
 Open ISB Operations Amor DS 2020 TMW Pods.txt	2020 TMW Pods Daniel Amor DS ISB Operations
+Open ISB Operations Hutchins DS 2020 TMW Pods.txt	2020 TMW Pods Grady Hutchins DS ISB Operations
 Open ISB Operations Kafer DS 2020 TMW Pods.txt	2020 TMW Pods Bill Kafer DS ISB Operations
 Open ISB Operations Kafer DS 2020 TMW T8.txt	2020 TMW Top 8 Bill Kafer DS ISB Operations
 Open ISB Operations Kessling DS 2020 TMW Pods.txt	2020 TMW Pods Mike Kessling DS ISB Operations
@@ -27972,6 +28009,7 @@ Open This Is Getting Out Of Hand Alp 2.txt	2016 Worlds Day 2 Barry Alperstein LS
 Open This Is Getting Out Of Hand Alperst.txt	2015 San Diego Grand Prix Results Barry Alperstein LS This Is Getting Out Of Hand
 Open This Is Getting Out Of Hand Arlands.txt	2016 Worlds Day 3 Charlie Arlandson LS This Is Getting Out Of Hand
 Open This Is Getting Out Of Hand Benthin.txt	2015 San Diego Grand Prix Results Jeb Benthin LS This Is Getting Out Of Hand
+Open This Is Getting Out Of Hand Bre 2.txt	2015 San Diego Grand Prix Results Steve Brentson LS There Is Good In Him
 Open This Is Getting Out Of Hand Bre 2.txt	2015 San Diego Grand Prix Results Steve Brentson LS This Is Getting Out Of Hand
 Open This Is Getting Out Of Hand Brentso.txt	2015 MPC Steve Brentson LS This Is Getting Out Of Hand
 Open This Is Getting Out Of Hand Carulli.txt	2015 MPC Matt Carulli LS This Is Getting Out Of Hand
@@ -28281,6 +28319,7 @@ Open Yavin 4 Base Operations Huo LS 2020.txt	2020 TMW Pods Ming Huo LS Yavin 4 B
 Open Yavin 4 Base Operations Kelly LS.txt	2020 TMW Pods Chris Kelly LS Yavin 4 Base Operations
 Open Yavin 4 Base Operations Sarachan LS.txt	2020 TMW Pods Tom Sarachan LS Yavin 4 Base Operations
 Open Yavin 4 Base Operations Sersen LS.txt	2020 TMW Pods Ryan Sersen LS Yavin 4 Base Operations
+Open Yavin 4 Massassi Throne Mack LS 2016 MPC D1.txt	2016 MPC Josh Mack LS Yavin 4: Massassi Throne Room
 Open Yavin 4 Massassi Throne Mischke LS 2019 Outrider R1.txt	2019 Outrider Cup Round 1 Bryan Mischke LS Yavin 4: Massassi Throne Room
 Open Yavin 4 Massassi Throne Mischke LS 2019 Worlds D3.txt	2019 Worlds Day 3 Bryan Mischke LS Yavin 4: Massassi Throne Room
 Open Yavin 4 Massassi Throne Roo Anis L.txt	2020 TMW Pods Casey Anis LS Yavin 4: Massassi Throne Room (2)
@@ -32573,6 +32612,7 @@ PR2 MKOS Lapointe DS 2001 DeckTech.txt	2001 Normal DPC Yannick Lapointe DS
 PR2 MKOS Li DS 2000 DeckTech.txt	Jim Li Stimmed Jim's MKOS
 PR2 MKOS McClure DS 2001 DeckTech.txt	Andy McClure I don't need no stinkin' starships or do I - The sequal
 PR2 MKOS Monroe DS 2001 12742.txt	Jono Monroe Uterus' Scum For Life
+PR2 MKOS Monroe DS 2001 DeckTech.txt	Jono Monroe DS (12841)
 PR2 MKOS Monroe DS 2001 DeckTech.txt	Jono Monroe Uterus' Scum For Life 2 0
 PR2 MKOS Oakes DS 2001 DeckTech.txt	Jeremy Oakes MKOS Machine - UNH Style
 PR2 MKOS Prosser DS 2001 DeckTech.txt	Matt Prosser All Your Base Are Belong To Us
@@ -32890,6 +32930,7 @@ PR2 TRM Harpster LS 2001 DeckTech.txt	Steve Harpster Throne Room Retreival
 PR2 TRM Helmke LS 2001 DeckTech.txt	Alex Helmke throne room done right aka i wish i was huntawarya
 PR2 TRM Jeffery LS 2001 DeckTech.txt	Rich Jeffery The Bothan Spy Deck aka The Green Destiny
 PR2 TRM Larson LS 2001 DeckTech.txt	Garrett Larson Deadbody's Schoolgirl Mains
+PR2 TRM Larson LS 2001 DeckTech.txt	Garrett Larson LS
 PR2 TRM Praskac LS 2001 DeckTech.txt	Chris Praskac Shopping Cart Barrier (DPC WINNING Day 1)
 PR2 TRM Schiemer LS 2001 DeckTech.txt	Michael Schiemer Mike Schiemers New Age Throne Room
 PR2 TRM Walker LS 2001 14876.txt	Evan Walker Throne Room Mains v 1 0
@@ -34877,6 +34918,8 @@ Premiere-D-miiyoomonith.gif	Premiere Limited
 Premiere-D-miiyoomonith.gif	Promoted
 Premiere-D-molator-decipher-archive.gif	Molator
 Premiere-D-molator-decipher-archive.gif	Premiere Limited
+Premiere-D-molator-decipher-card.png	Molator
+Premiere-D-molator-decipher-card.png	Premiere Limited
 Premiere-D-molator.gif	Molator
 Premiere-D-molator.gif	Premiere Limited
 Premiere-D-momentoftriumph-decipher-archive.gif	Errata
@@ -35120,6 +35163,9 @@ Premiere-D-thecircleisnowcomplete.gif	Premiere Limited
 Premiere-D-thecircleisnowcomplete.gif	Promoted
 Premiere-D-thecircleisnowcomplete.gif	The Circle Is Now Complete (PC Errata)
 Premiere-D-theempiresback-decipher-archive.gif	Jokes
+Premiere-D-theempiresback-decipher-card.png	Jokes
+Premiere-D-theempiresback-decipher-card.png	Premiere Limited
+Premiere-D-theempiresback-decipher-card.png	The Empire's Back
 Premiere-D-theempiresback.gif	Premiere Limited
 Premiere-D-theempiresback.gif	The Empire's Back
 Premiere-D-tieadvancedx1-decipher-archive.gif	Premiere Limited
@@ -40308,6 +40354,8 @@ Ref3-L-quigonjinnjedimaster.gif	Qui-Gon Jinn, Jedi Master
 Ref3-L-quigonjinnjedimaster.gif	Reflections III: A Collector's Bounty
 Ref3-L-quigonslightsaber-decipher-archive.jpg	Qui-Gon's Lightsaber
 Ref3-L-quigonslightsaber-decipher-archive.jpg	Reflections III
+Ref3-L-quigonslightsaber-decipher-card.png	Qui-Gon's Lightsaber
+Ref3-L-quigonslightsaber-decipher-card.png	Reflections III
 Ref3-L-quigonslightsaber.gif	Qui-Gon's Lightsaber
 Ref3-L-quigonslightsaber.gif	Reflections III: A Collector's Bounty
 Ref3-L-sandoaquamonster-decipher-archive.jpg	Reflections III
@@ -40320,6 +40368,8 @@ Ref3-L-siobibble.gif	Reflections III: A Collector's Bounty
 Ref3-L-siobibble.gif	Sio Bibble
 Ref3-L-strikeblocked-decipher-archive.jpg	Reflections III
 Ref3-L-strikeblocked-decipher-archive.jpg	Strike Blocked
+Ref3-L-strikeblocked-decipher-card.png	Reflections III
+Ref3-L-strikeblocked-decipher-card.png	Strike Blocked
 Ref3-L-strikeblocked.gif	Reflections III: A Collector's Bounty
 Ref3-L-strikeblocked.gif	Strike Blocked
 Ref3-L-ultimatum-decipher-archive.jpg	Reflections III
@@ -40730,6 +40780,8 @@ SE-D-destroyedhomestead.gif	Destroyed Homestead
 SE-D-destroyedhomestead.gif	Special Edition
 SE-D-dewback-decipher-archive.gif	Dewback
 SE-D-dewback-decipher-archive.gif	Special Edition
+SE-D-dewback-decipher-card.png	Dewback
+SE-D-dewback-decipher-card.png	Special Edition
 SE-D-dewback.gif	Dewback
 SE-D-dewback.gif	Special Edition
 SE-D-disruptorpistol-decipher-archive.gif	Disruptor Pistol (Dark)
@@ -41569,6 +41621,8 @@ SE-L-kalitssandcrawler.gif	Kalit's Sandcrawler
 SE-L-kalitssandcrawler.gif	Special Edition
 SE-L-kashyyykoperative-decipher-archive.gif	Kashyyyk Operative
 SE-L-kashyyykoperative-decipher-archive.gif	Special Edition
+SE-L-kashyyykoperative-decipher-card.png	Kashyyyk Operative
+SE-L-kashyyykoperative-decipher-card.png	Special Edition
 SE-L-kashyyykoperative.gif	Kashyyyk Operative
 SE-L-kashyyykoperative.gif	Special Edition
 SE-L-ketwol-decipher-archive.gif	Ketwol
@@ -43388,6 +43442,8 @@ Tat-L-toocloseforcomfort.gif	Tatooine
 Tat-L-toocloseforcomfort.gif	Too Close For Comfort
 Tat-L-whatwasit-decipher-archive.jpg	Tatooine (expansion)
 Tat-L-whatwasit-decipher-archive.jpg	What Was It?
+Tat-L-whatwasit-decipher-card.png	Tatooine (expansion)
+Tat-L-whatwasit-decipher-card.png	What Was It?
 Tat-L-whatwasit.gif	Tatooine
 Tat-L-whatwasit.gif	What Was It?
 Tat-L-yottsorren-decipher-archive.jpg	Tatooine (expansion)
@@ -50838,6 +50894,7 @@ VB4-91E-Uncharted Settlements-PC-E1-cardmaker.png	Virtual Block 4
 VB4-91E-Uncharted Settlements.png	Virtual Block 4
 VB4-92-Wokling.png	Virtual Block 4
 VB4-93E-Careful Planning-PC-E3-cardmaker.png	Careful Planning (V) (Virtual Block 4) (Errata 3)
+VB4-93E-Careful Planning-PC-E3-cardmaker.png	Careful Planning (V) (Virtual Block 4) (PC Errata 2012 card list)
 VB4-93E-Careful Planning.png	Virtual Block 4
 VB4-94E-Hear Me Baby Hold Together.png	Virtual Block 4
 VB4-95-Shoo Shoo.png	Virtual Block 4
@@ -53043,6 +53100,7 @@ VB7-p2-83-Grand Moff Tarkin.png	Virtual Block 7
 VB7-p2-86-Sy Snootles.png	Virtual Block 7
 VB7-p2-Garindan.png	Garindan (V)
 VB7-p3-08-Combat Response-PC-E1-cardmaker.png	Combat Response (V) (Virtual Block 7) (Errata)
+VB7-p3-08-Combat Response-PC-E1-cardmaker.png	Combat Response (V) (Virtual Block 7) (PC Errata 2012 card list)
 VB7-p3-08-Combat Response-PC-E1-cardmaker.png	Virtual Block 7
 VB7-p3-08-Combat Response.png	Virtual Block 7
 VB7-p3-138-Your Powers Are Weak Old Man.png	Virtual Block 7
