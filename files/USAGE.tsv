@@ -8469,6 +8469,7 @@
 2026 EC Smolarek LS Hidden Base.txt	2026 European Championship Julian Smolarek LS Hidden Base
 2026 EC T8 Csapi DS HDv.txt	2026 European Championship Top 8 Patrik Csapi DS HD(V)
 2026 EC T8 Dusel DS Thrawn.txt	2026 European Championship Top 8 Timo Dusel DS Thrawn
+2026 EC T8 Furgut DS SYCFA.txt	2026 European Championship Top 8 Quirin Fürgut DS SYCFA
 2026 EC T8 Meijssen DS SC.txt	2026 European Championship Top 8 Koen Meijssen DS MKOS
 2026 EC T8 Meijssen LS ZH.txt	2026 European Championship Top 8 Koen Meijssen LS Zero Hour
 2026 EC T8 Olson DS SC.txt	2026 European Championship Top 8 Joe Olson DS SC
@@ -9776,6 +9777,7 @@
 26Nats Fredericks DS Invasion.txt	2026 US Nationals Noah Frederiks DS Invasion
 26Nats Fredericks DS Invasion.txt	2026 US Nationals Noah Fredriks DS Invasion
 26Nats Fredericks LS Wookiees.txt	2026 US Nationals Noah Frederiks LS Wookiees
+26Nats Fredericks LS Wookiees.txt	2026 US Nationals Noah Fredriks LS Wookiees
 26Nats Gogolen DS ROTS Dooku.txt	2026 US Nationals Chris Gogolen DS ROTS Dooku
 26Nats Gogolen LS WYS.txt	2026 US Nationals Chris Gogolen LS WYS
 26Nats Halman DS Court.txt	2026 US Nationals Kendall Halman DS Court
@@ -10079,6 +10081,7 @@
 26Worlds Amor DS Court.txt	2026 Worlds Daniel Amor DS Court
 26Worlds Amor DS Court.txt	Talk:2026 Worlds Daniel Amor DS Court
 26Worlds Amor LS WYS.txt	2026 Worlds Daniel Amor LS WYS
+26Worlds Amor LS WYS.txt	Talk:2026 Worlds Daniel Amor LS WYS
 26Worlds Anis DS Hunt Down.txt	2026 Worlds Casey Anis DS Hunt Down
 26Worlds Anis DS Hunt Down.txt	Talk:2026 Worlds Casey Anis DS Hunt Down
 26Worlds Anis LS HITCO.txt	2026 Worlds Casey Anis LS HITCO
@@ -11065,6 +11068,9 @@ ANH-D-undercover-decipher-archive.gif	PC-only
 ANH-D-undercover-decipher-archive.gif	Promoted
 ANH-D-undercover-decipher-archive.gif	Undercover (Dark)
 ANH-D-undercover-decipher-archive.gif	Undercover (Dark) (Original)
+ANH-D-undercover-decipher-card.png	A New Hope Limited
+ANH-D-undercover-decipher-card.png	Errata
+ANH-D-undercover-decipher-card.png	Undercover (Dark)
 ANH-D-undercover-hires.webp	Undercover (Dark)
 ANH-D-undercover.gif	A New Hope Limited
 ANH-D-undercover.gif	Errata
@@ -11970,6 +11976,8 @@ ANH-R-D-hyperwavescanwb.gif	Hyperwave Scan (Revised)
 ANH-R-D-hyperwavescanwb.gif	Revised A New Hope
 ANH-R-D-hypowb.gif	Hypo (Revised)
 ANH-R-D-hypowb.gif	Revised A New Hope
+ANH-R-D-imontheleaderwb-card.png	I'm On The Leader (Revised)
+ANH-R-D-imontheleaderwb-card.png	Revised A New Hope
 ANH-R-D-imontheleaderwb.gif	I'm On The Leader (Revised)
 ANH-R-D-imontheleaderwb.gif	Revised A New Hope
 ANH-R-D-imperialcommanderwb-card.png	Imperial Commander (Revised)
@@ -12767,6 +12775,9 @@ Achievement B-wing Barrage silver.png	File:Achievement B-wing Barrage black.png
 Achievement B-wing Barrage silver.png	File:Achievement B-wing Barrage gold.png
 Achievement Back To The Hangar black.png	Achievements
 Achievement Back To The Hangar gold.png	Achievements
+Achievement Back To The Hangar silver.png	Achievements
+Achievement Back To The Hangar silver.png	File:Achievement Back To The Hangar black.png
+Achievement Back To The Hangar silver.png	File:Achievement Back To The Hangar gold.png
 Achievement Backseat Driver black.png	Achievements
 Achievement Backseat Driver silver.png	Achievements
 Achievement Backseat Driver silver.png	File:Achievement Backseat Driver black.png
@@ -13002,6 +13013,9 @@ Achievement Close Up Formation silver.png	File:Achievement Close Up Formation bl
 Achievement Close Up Formation silver.png	File:Achievement Close Up Formation gold.png
 Achievement Cloud Car Escort black.png	Achievements
 Achievement Cloud Car Escort gold.png	Achievements
+Achievement Cloud Car Escort silver.png	Achievements
+Achievement Cloud Car Escort silver.png	File:Achievement Cloud Car Escort black.png
+Achievement Cloud Car Escort silver.png	File:Achievement Cloud Car Escort gold.png
 Achievement Collision Course black.png	Achievements
 Achievement Collision Course gold.png	Achievements
 Achievement Collision Course silver.png	Achievements
@@ -13561,6 +13575,9 @@ Achievement Headhunters black.png	Achievements
 Achievement Headhunters gold.png	Achievements
 Achievement Help Me, Obi-Wan Kenobi black.png	Achievements
 Achievement Help Me, Obi-Wan Kenobi gold.png	Achievements
+Achievement Help Me, Obi-Wan Kenobi silver.png	Achievements
+Achievement Help Me, Obi-Wan Kenobi silver.png	File:Achievement Help Me, Obi-Wan Kenobi black.png
+Achievement Help Me, Obi-Wan Kenobi silver.png	File:Achievement Help Me, Obi-Wan Kenobi gold.png
 Achievement Help You I Can, Yes gold.png	Achievements
 Achievement Help You I Can, Yes silver.png	Achievements
 Achievement Help You I Can, Yes silver.png	File:Achievement Help You I Can, Yes black.png
@@ -13588,6 +13605,7 @@ Achievement Hero Of The Dune Sea gold.png	Achievements
 Achievement Hero Of The Dune Sea silver.png	Achievements
 Achievement Hero Of The Dune Sea silver.png	File:Achievement Hero Of The Dune Sea black.png
 Achievement Hero Of The Dune Sea silver.png	File:Achievement Hero Of The Dune Sea gold.png
+Achievement Hiding In The Asteroids black.png	Achievements
 Achievement Hiding In The Asteroids gold.png	Achievements
 Achievement Hiding In The Asteroids silver.png	Achievements
 Achievement Hiding In The Asteroids silver.png	File:Achievement Hiding In The Asteroids black.png
@@ -13738,6 +13756,7 @@ Achievement Imperial Purity gold.png	Achievements
 Achievement Imperial Purity silver.png	Achievements
 Achievement Imperial Purity silver.png	File:Achievement Imperial Purity black.png
 Achievement Imperial Purity silver.png	File:Achievement Imperial Purity gold.png
+Achievement Imperial Walkers Are Coming In black.png	Achievements
 Achievement Imperial Walkers Are Coming In gold.png	Achievements
 Achievement Imperial Walkers Are Coming In silver.png	Achievements
 Achievement Imperial Walkers Are Coming In silver.png	File:Achievement Imperial Walkers Are Coming In black.png
@@ -14013,6 +14032,9 @@ Achievement Luminous Beings Are We silver.png	File:Achievement Luminous Beings A
 Achievement Luminous Beings Are We silver.png	File:Achievement Luminous Beings Are We gold.png
 Achievement Mad About Me black.png	Achievements
 Achievement Mad About Me gold.png	Achievements
+Achievement Mad About Me silver.png	Achievements
+Achievement Mad About Me silver.png	File:Achievement Mad About Me black.png
+Achievement Mad About Me silver.png	File:Achievement Mad About Me gold.png
 Achievement Man Your Ships black.png	Achievements
 Achievement Man Your Ships gold.png	Achievements
 Achievement Man Your Ships silver.png	Achievements
@@ -14260,6 +14282,7 @@ Achievement Outdrawn gold.png	Achievements
 Achievement Outdrawn silver.png	Achievements
 Achievement Outdrawn silver.png	File:Achievement Outdrawn black.png
 Achievement Outdrawn silver.png	File:Achievement Outdrawn gold.png
+Achievement Outflanked black.png	Achievements
 Achievement Outflanked gold.png	Achievements
 Achievement Over Six Million Forms Of Communication black.png	Achievements
 Achievement Over Six Million Forms Of Communication gold.png	Achievements
@@ -15253,6 +15276,7 @@ Achievement You Swindled Me! gold.png	Achievements
 Achievement You Swindled Me! silver.png	Achievements
 Achievement You Swindled Me! silver.png	File:Achievement You Swindled Me! black.png
 Achievement You Swindled Me! silver.png	File:Achievement You Swindled Me! gold.png
+Achievement You Underestimate My Power black.png	Achievements
 Achievement You Underestimate My Power gold.png	Achievements
 Achievement You Underestimate My Power silver.png	Achievements
 Achievement You Underestimate My Power silver.png	File:Achievement You Underestimate My Power black.png
@@ -17831,6 +17855,8 @@ Cor-L-inconsequentialbarriers.gif	Coruscant
 Cor-L-inconsequentialbarriers.gif	Inconsequential Barriers
 Cor-L-insurrection&aimhigh-decipher-archive.jpg	Coruscant (expansion)
 Cor-L-insurrection&aimhigh-decipher-archive.jpg	Insurrection & •Aim High
+Cor-L-insurrection&aimhigh-decipher-card.png	Coruscant (expansion)
+Cor-L-insurrection&aimhigh-decipher-card.png	Insurrection & •Aim High
 Cor-L-insurrection&aimhigh.gif	Coruscant
 Cor-L-insurrection&aimhigh.gif	Insurrection & •Aim High
 Cor-L-ivedecidedtogoback-decipher-archive.jpg	Coruscant (expansion)
@@ -17876,6 +17902,8 @@ Cor-L-macewindu ai.gif	Coruscant
 Cor-L-macewindu ai.gif	Mace Windu (AI)
 Cor-L-macewindu-decipher-archive.jpg	Coruscant (expansion)
 Cor-L-macewindu-decipher-archive.jpg	Mace Windu
+Cor-L-macewindu-decipher-card.png	Coruscant (expansion)
+Cor-L-macewindu-decipher-card.png	Mace Windu
 Cor-L-macewindu.gif	Alternate Image
 Cor-L-macewindu.gif	Coruscant
 Cor-L-macewindu.gif	Mace Windu
@@ -19035,6 +19063,8 @@ DS2-L-generalcalrissian.gif	Death Star II
 DS2-L-generalcalrissian.gif	General Calrissian
 DS2-L-generalwalexblissex-decipher-archive.gif	Death Star II (expansion)
 DS2-L-generalwalexblissex-decipher-archive.gif	General Walex Blissex
+DS2-L-generalwalexblissex-decipher-card.png	Death Star II (expansion)
+DS2-L-generalwalexblissex-decipher-card.png	General Walex Blissex
 DS2-L-generalwalexblissex.gif	Death Star II
 DS2-L-generalwalexblissex.gif	General Walex Blissex
 DS2-L-goldsquadron1-decipher-archive.gif	Death Star II (expansion)
@@ -22396,6 +22426,8 @@ DuselDay2LS-NoIdea.txt	-
 DuselLS-Diplo.txt	-
 DuselLightHB.txt	-
 E-Type Erik sealed pack layout.jpg	SWCCG Memorabilia
+ECC-D-4lomwithconcussionrifle-decipher-card.png	4-LOM With Concussion Rifle
+ECC-D-4lomwithconcussionrifle-decipher-card.png	Enhanced Cloud City
 ECC-D-4lomwithconcussionrifle.gif	4-LOM With Concussion Rifle
 ECC-D-4lomwithconcussionrifle.gif	Enhanced Cloud City
 ECC-D-anymethodsnecessary-decipher-card.png	Any Methods Necessary
@@ -22989,6 +23021,8 @@ Endor-D-bikerscouttrooper.gif	Biker Scout Trooper
 Endor-D-bikerscouttrooper.gif	Endor
 Endor-D-carida-decipher-archive-flipped.gif	Carida
 Endor-D-carida-decipher-archive-flipped.gif	Endor (expansion)
+Endor-D-carida-decipher-card-flipped.png	Carida
+Endor-D-carida-decipher-card-flipped.png	Endor (expansion)
 Endor-D-carida.gif	Carida
 Endor-D-carida.gif	Endor
 Endor-D-closeddoor-decipher-archive.gif	Closed Door
@@ -26112,6 +26146,8 @@ Hoth-R-D-probedroidwb-card.png	Probe Droid (Revised)
 Hoth-R-D-probedroidwb-card.png	Revised Hoth
 Hoth-R-D-probedroidwb.gif	Probe Droid (Revised)
 Hoth-R-D-probedroidwb.gif	Revised Hoth
+Hoth-R-D-probetelemetrywb-card.png	Probe Telemetry (Revised)
+Hoth-R-D-probetelemetrywb-card.png	Revised Hoth
 Hoth-R-D-probetelemetrywb.gif	Probe Telemetry (Revised)
 Hoth-R-D-probetelemetrywb.gif	Revised Hoth
 Hoth-R-D-responsibilityofcommandwb-card.png	Responsibility Of Command (Revised)
@@ -26192,6 +26228,8 @@ Hoth-R-D-weaponmalfunctionwb-card.png	Revised Hoth
 Hoth-R-D-weaponmalfunctionwb-card.png	Weapon Malfunction (Revised)
 Hoth-R-D-weaponmalfunctionwb.gif	Revised Hoth
 Hoth-R-D-weaponmalfunctionwb.gif	Weapon Malfunction (Revised)
+Hoth-R-D-yagglegakklewb-card.png	Revised Hoth
+Hoth-R-D-yagglegakklewb-card.png	Yaggle Gakkle (Revised)
 Hoth-R-D-yagglegakklewb.gif	Revised Hoth
 Hoth-R-D-yagglegakklewb.gif	Yaggle Gakkle (Revised)
 Hoth-R-L-21btooonebeewb.gif	2-1B (Too-Onebee) (Revised)
@@ -26432,6 +26470,8 @@ Hoth-R-L-thefirsttransportisawaywb-card.png	Revised Hoth
 Hoth-R-L-thefirsttransportisawaywb-card.png	The First Transport Is Away! (Revised)
 Hoth-R-L-thefirsttransportisawaywb.gif	Revised Hoth
 Hoth-R-L-thefirsttransportisawaywb.gif	The First Transport Is Away! (Revised)
+Hoth-R-L-tigranjanirowb-card.png	Revised Hoth
+Hoth-R-L-tigranjanirowb-card.png	Tigran Jamiro (Revised)
 Hoth-R-L-tigranjanirowb.gif	Revised Hoth
 Hoth-R-L-tigranjanirowb.gif	Tigran Jamiro (Revised)
 Hoth-R-L-torynfarrwb.gif	Revised Hoth
@@ -27170,6 +27210,8 @@ JP-D-torture.gif	Jabba's Palace Limited
 JP-D-torture.gif	Torture
 JP-D-trandoshan-decipher-archive.gif	Jabba's Palace Limited
 JP-D-trandoshan-decipher-archive.gif	Trandoshan
+JP-D-trandoshan-decipher-card.png	Jabba's Palace Limited
+JP-D-trandoshan-decipher-card.png	Trandoshan
 JP-D-trandoshan.gif	Jabba's Palace Limited
 JP-D-trandoshan.gif	Trandoshan
 JP-D-trapdoor-decipher-archive.gif	Jabba's Palace Limited
@@ -27283,6 +27325,8 @@ JP-L-agift.gif	A Gift
 JP-L-agift.gif	Jabba's Palace Limited
 JP-L-arcwelder-decipher-archive.gif	Arc Welder
 JP-L-arcwelder-decipher-archive.gif	Jabba's Palace Limited
+JP-L-arcwelder-decipher-card.png	Arc Welder
+JP-L-arcwelder-decipher-card.png	Jabba's Palace Limited
 JP-L-arcwelder.gif	Arc Welder
 JP-L-arcwelder.gif	Jabba's Palace Limited
 JP-L-ardonvaporcrell-decipher-archive.gif	Jokes
@@ -32430,6 +32474,7 @@ OVS6-26-A Day Long Remembered-remaster.webp	A Day Long Remembered (V) (Virtual S
 OVS6-26-A Day Long Remembered-remaster.webp	A Day Long Remembered (V) (Virtual Set 6: City In The Clouds) (Remastered 2006)
 OVS6-26-A Day Long Remembered-remaster.webp	Virtual Set 6: City In The Clouds
 OVS6-27-Ability Ability Ability-remaster.webp	Ability, Ability, Ability (V) (Virtual Set 6: City In The Clouds)
+OVS6-27-Ability Ability Ability-remaster.webp	Ability, Ability, Ability (V) (Virtual Set 6: City In The Clouds) (Remastered 2006)
 OVS6-27-Ability Ability Ability-remaster.webp	Virtual Set 6: City In The Clouds
 OVS6-28-Atmospheric Assault-remaster.webp	Atmospheric Assault (V) (Virtual Set 6: City In The Clouds)
 OVS6-28-Atmospheric Assault-remaster.webp	Atmospheric Assault (V) (Virtual Set 6: City In The Clouds) (Remastered 2006)
@@ -32641,6 +32686,7 @@ OVS8-20-The Time For Our Attack Has Come-remaster.webp	Virtual Set 8: Jabba's Co
 OVS8-21-Thrown Back-remaster.webp	Thrown Back (V) (Virtual Set 8: Jabba's Court)
 OVS8-21-Thrown Back-remaster.webp	Virtual Set 8: Jabba's Court
 OVS8-22-Tusken Breath Mask-remaster.webp	Tusken Breath Mask (V) (Virtual Set 8: Jabba's Court)
+OVS8-22-Tusken Breath Mask-remaster.webp	Tusken Breath Mask (V) (Virtual Set 8: Jabba's Court) (Revised 2007)
 OVS8-22-Tusken Breath Mask-remaster.webp	Virtual Set 8: Jabba's Court
 OVS8-23-Ultimatum-remaster.webp	Ultimatum (V) (Virtual Set 8: Jabba's Court)
 OVS8-23-Ultimatum-remaster.webp	Ultimatum (V) (Virtual Set 8: Jabba's Court) (Remastered 2006)
@@ -32756,6 +32802,7 @@ OVS9-10-I m With You Too-remaster.webp	I'm With You Too (V) (Virtual Set 9: Sanc
 OVS9-10-I m With You Too-remaster.webp	I'm With You Too (V) (Virtual Set 9: Sanctuary Moon) (Revised 2007)
 OVS9-10-I m With You Too-remaster.webp	Virtual Set 9: Sanctuary Moon
 OVS9-11-I Wonder Who They Found-remaster.webp	I Wonder Who They Found (V) (Virtual Set 9: Sanctuary Moon)
+OVS9-11-I Wonder Who They Found-remaster.webp	I Wonder Who They Found (V) (Virtual Set 9: Sanctuary Moon) (Remastered 2006)
 OVS9-11-I Wonder Who They Found-remaster.webp	Virtual Set 9: Sanctuary Moon
 OVS9-12-Jedi Lightsaber-remaster.webp	Jedi Lightsaber (V) (Virtual Set 9: Sanctuary Moon)
 OVS9-12-Jedi Lightsaber-remaster.webp	Jedi Lightsaber (V) (Virtual Set 9: Sanctuary Moon) (Remastered 2006)
@@ -33648,6 +33695,7 @@ Open EBO Destefanis LS 2020 Worlds D1.txt	2020 Worlds David Destefanis LS Carefu
 Open EBO Gladney LS 2018 Nats.txt	2018 US Nationals Phillip Gladney LS Echo Base Operations
 Open EBO Gogolen LS 2020 Worlds D1.txt	2020 Worlds Chris Gogolen LS Careful Planning (V)
 Open EBO Haid LS 2017 Nats.txt	2017 US Nationals Tom Haid LS Echo Base Operations
+Open EBO Palmqvist LS 2020 Worlds D1.txt	2020 Worlds Björn Palmqvist LS Careful Planning (V)
 Open EBO Radic LS 2020 Worlds D1.txt	2020 Worlds Adam Radic LS Careful Planning (V)
 Open EBO Stenerson LS 2020 Worlds D1.txt	2020 Worlds Zach Stenerson LS Careful Planning (V)
 Open EBO Veasey LS 2015 Worlds.txt	2015 Worlds Day 2 John Veasey LS Echo Base Operations
@@ -43265,6 +43313,8 @@ Premiere-L-cz3.gif	CZ-3 (Seezee-Three)
 Premiere-L-cz3.gif	Premiere Limited
 Premiere-L-dantooine-decipher-archive.gif	Dantooine
 Premiere-L-dantooine-decipher-archive.gif	Premiere Limited
+Premiere-L-dantooine-decipher-card.png	Dantooine
+Premiere-L-dantooine-decipher-card.png	Premiere Limited
 Premiere-L-dantooine.gif	Dantooine
 Premiere-L-dantooine.gif	Premiere Limited
 Premiere-L-deathstardetentionblockcontrolroom-Decipher-Errata-2002-cardmaker.png	Death Star: Detention Block Control Room (Decipher Errata 2002)
@@ -43687,6 +43737,8 @@ Premiere-L-kraytdragonhowl.gif	Krayt Dragon Howl
 Premiere-L-kraytdragonhowl.gif	Premiere Limited
 Premiere-L-leesubsirln-decipher-archive.gif	Leesub Sirln
 Premiere-L-leesubsirln-decipher-archive.gif	Premiere Limited
+Premiere-L-leesubsirln-decipher-card.png	Leesub Sirln
+Premiere-L-leesubsirln-decipher-card.png	Premiere Limited
 Premiere-L-leesubsirln.gif	Leesub Sirln
 Premiere-L-leesubsirln.gif	Premiere Limited
 Premiere-L-leiaorgana-decipher-archive.gif	Leia Organa
@@ -44361,6 +44413,8 @@ Premiere-L-thankthemaker.gif	Premiere Limited
 Premiere-L-thankthemaker.gif	Thank The Maker
 Premiere-L-thebithshuffle-decipher-archive.gif	Premiere Limited
 Premiere-L-thebithshuffle-decipher-archive.gif	The Bith Shuffle
+Premiere-L-thebithshuffle-decipher-card.png	Premiere Limited
+Premiere-L-thebithshuffle-decipher-card.png	The Bith Shuffle
 Premiere-L-thebithshuffle.gif	Premiere Limited
 Premiere-L-thebithshuffle.gif	The Bith Shuffle
 Premiere-L-theforceisstrongwiththisone-decipher-archive.gif	Premiere Limited
@@ -48621,6 +48675,8 @@ Ref3-L-nabootheedpalacegeneratorcore.gif	Naboo: Theed Palace Generator Core
 Ref3-L-nabootheedpalacegeneratorcore.gif	Reflections III: A Collector's Bounty
 Ref3-L-obiwankenobijediknight-decipher-archive.jpg	Obi-Wan Kenobi, Jedi Knight
 Ref3-L-obiwankenobijediknight-decipher-archive.jpg	Reflections III
+Ref3-L-obiwankenobijediknight-decipher-card.png	Obi-Wan Kenobi, Jedi Knight
+Ref3-L-obiwankenobijediknight-decipher-card.png	Reflections III
 Ref3-L-obiwankenobijediknight.gif	Obi-Wan Kenobi, Jedi Knight
 Ref3-L-obiwankenobijediknight.gif	Reflections III: A Collector's Bounty
 Ref3-L-obiwanslightsaber-decipher-archive.jpg	Obi-Wan's Lightsaber (Reflections III)
@@ -49457,6 +49513,8 @@ SE-D-lobel.gif	Lobel
 SE-D-lobel.gif	Special Edition
 SE-D-lobot-decipher-archive.gif	Lobot (Dark)
 SE-D-lobot-decipher-archive.gif	Special Edition
+SE-D-lobot-decipher-card.png	Lobot (Dark)
+SE-D-lobot-decipher-card.png	Special Edition
 SE-D-lobot.gif	Lobot (Dark)
 SE-D-lobot.gif	Special Edition
 SE-D-lynme-decipher-archive.gif	Lyn Me
@@ -53262,6 +53320,8 @@ Theed-L-royalnaboosecurityofficer.gif	Royal Naboo Security Officer
 Theed-L-royalnaboosecurityofficer.gif	Theed Palace
 Theed-L-senatehovercam-decipher-archive.jpg	Senate Hovercam
 Theed-L-senatehovercam-decipher-archive.jpg	Theed Palace
+Theed-L-senatehovercam-decipher-card.png	Senate Hovercam
+Theed-L-senatehovercam-decipher-card.png	Theed Palace
 Theed-L-senatehovercam.gif	Senate Hovercam
 Theed-L-senatehovercam.gif	Theed Palace
 Theed-L-steadysteady-decipher-archive.jpg	Steady, Steady
@@ -61201,6 +61261,7 @@ VB6-28-Firefight.png	Virtual Block 6
 VB6-29-Im Here To Rescue You.png	Virtual Block 6
 VB6-30-Its Not My Fault.png	Virtual Block 6
 VB6-31-Breached Defenses Molator-PC-E1-cardmaker.png	Breached Defenses & •Molator (Errata)
+VB6-31-Breached Defenses Molator-PC-E1-cardmaker.png	Breached Defenses & •Molator (PC Errata 2012 card list)
 VB6-31-Breached Defenses Molator-PC-E1-cardmaker.png	Virtual Block 6
 VB6-31-Breached Defenses Molator.png	Virtual Block 6
 VB6-31-Dressel.png	Virtual Block 6
