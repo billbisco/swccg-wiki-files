@@ -1,12 +1,19 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <!-- Bossk With Mortar Gun played: GEMP has no card with its text; 110_5 (Bossk With Mortar Gun) stands in -->
-    <!-- Ket Maliss (V) (Virtual Set 3: Revolution) (Original) played: GEMP has no card with its text; 1103_38 (Ket Maliss) stands in -->
-    <!-- Blaster Rack (V) (Virtual Set 1: Legacy) (Numbered black-on-white) played: GEMP has no card with its text; 1101_9 (Blaster Rack) stands in -->
-    <!-- IG-88's Neural Inhibitor (V) (Virtual Set 5: A Dark Time) (Original) played: GEMP has no card with its text; 1105_41 (IG-88's Neural Inhibitor) stands in -->
     <card blueprintId="10_29" horizontal="false" title="Agents Of Black Sun"/>
+    <card blueprintId="7_277" horizontal="true" title="Coruscant: Imperial City"/>
+    <card blueprintId="7_275" horizontal="false" title="Coruscant"/>
     <card blueprintId="10_45" horizontal="false" title="Prince Xizor"/>
-    <card blueprintId="1105_40o" horizontal="false" title="IG-88"/>
+    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
+    <card blueprintId="7_225" horizontal="false" title="Desilijic Tattoo"/>
+    <card blueprintId="13_69" horizontal="false" title="Fear Is My Ally"/>
+    <card blueprintId="7_276" horizontal="true" title="Coruscant: Docking Bay"/>
+    <card blueprintId="7_289" horizontal="true" title="Spaceport Docking Bay"/>
+    <card blueprintId="7_282" horizontal="true" title="Executor: Docking Bay"/>
+    <card blueprintId="9_145" horizontal="true" title="Death Star II: Docking Bay"/>
+    <card blueprintId="8_166" horizontal="true" title="Endor: Landing Platform (Docking Bay)"/>
+    <card blueprintId="14_111" horizontal="true" title="Blockade Flagship: Docking Bay"/>
+    <card blueprintId="4_101" horizontal="false" title="IG-88"/>
     <card blueprintId="109_11" horizontal="false" title="IG-88 With Riot Gun"/>
     <card blueprintId="11_51" horizontal="false" title="Aurra Sing"/>
     <card blueprintId="13_59" horizontal="false" title="Boba Fett, Bounty Hunter"/>
@@ -21,14 +28,6 @@
     <card blueprintId="10_37" horizontal="false" title="Dr. Evazan &amp; Ponda Baba"/>
     <card blueprintId="10_37" horizontal="false" title="Dr. Evazan &amp; Ponda Baba"/>
     <card blueprintId="109_6" horizontal="false" title="4-LOM With Concussion Rifle"/>
-    <card blueprintId="1105_35o" horizontal="false" title="Desilijic Tattoo"/>
-    <card blueprintId="1103_38o" horizontal="false" title="Ket Maliss"/>
-    <card blueprintId="1101_9" horizontal="false" title="Blaster Rack"/>
-    <card blueprintId="13_69" horizontal="false" title="Fear Is My Ally"/>
-    <card blueprintId="112_16" horizontal="false" title="No Escape"/>
-    <card blueprintId="7_229" horizontal="false" title="First Strike"/>
-    <card blueprintId="14_94" horizontal="false" title="After Her!"/>
-    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
     <card blueprintId="9_136" horizontal="false" title="Force Lightning"/>
     <card blueprintId="9_136" horizontal="false" title="Force Lightning"/>
     <card blueprintId="9_136" horizontal="false" title="Force Lightning"/>
@@ -41,26 +40,21 @@
     <card blueprintId="7_257" horizontal="false" title="Masterful Move"/>
     <card blueprintId="7_257" horizontal="false" title="Masterful Move"/>
     <card blueprintId="2_135" horizontal="false" title="Monnok"/>
-    <card blueprintId="2_132d" horizontal="false" title="Ghhhk"/>
+    <card blueprintId="2_132" horizontal="false" title="Ghhhk"/>
     <card blueprintId="1_254" horizontal="false" title="Kintan Strider"/>
     <card blueprintId="1_254" horizontal="false" title="Kintan Strider"/>
     <card blueprintId="1_254" horizontal="false" title="Kintan Strider"/>
-    <card blueprintId="2_140d" horizontal="false" title="Stunning Leader"/>
-    <card blueprintId="2_140d" horizontal="false" title="Stunning Leader"/>
-    <card blueprintId="2_140d" horizontal="false" title="Stunning Leader"/>
-    <card blueprintId="5_145o" horizontal="false" title="Human Shield"/>
+    <card blueprintId="2_140" horizontal="false" title="Stunning Leader"/>
+    <card blueprintId="2_140" horizontal="false" title="Stunning Leader"/>
+    <card blueprintId="2_140" horizontal="false" title="Stunning Leader"/>
+    <card blueprintId="5_145" horizontal="false" title="Human Shield"/>
     <card blueprintId="1_249" horizontal="false" title="Imperial Barrier"/>
     <card blueprintId="1_249" horizontal="false" title="Imperial Barrier"/>
     <card blueprintId="1_249" horizontal="false" title="Imperial Barrier"/>
-    <card blueprintId="7_277" horizontal="true" title="Coruscant: Imperial City"/>
-    <card blueprintId="7_275" horizontal="false" title="Coruscant"/>
-    <card blueprintId="12_166" horizontal="true" title="Coruscant: Docking Bay"/>
-    <card blueprintId="7_289" horizontal="true" title="Spaceport Docking Bay"/>
-    <card blueprintId="7_282" horizontal="true" title="Executor: Docking Bay"/>
-    <card blueprintId="9_145" horizontal="true" title="Death Star II: Docking Bay"/>
-    <card blueprintId="8_166" horizontal="true" title="Endor: Landing Platform (Docking Bay)"/>
-    <card blueprintId="14_111" horizontal="true" title="Blockade Flagship: Docking Bay"/>
-    <card blueprintId="1105_41" horizontal="false" title="IG-88's Neural Inhibitor"/>
+    <card blueprintId="112_16" horizontal="false" title="No Escape"/>
+    <card blueprintId="7_229" horizontal="false" title="First Strike"/>
+    <card blueprintId="14_94" horizontal="false" title="After Her!"/>
+    <card blueprintId="4_177" horizontal="false" title="IG-88's Neural Inhibitor"/>
     <card blueprintId="6_175" horizontal="false" title="Dengar's Modified Riot Gun"/>
     <card blueprintId="7_320" horizontal="false" title="Dr. Evazan's Sawed-off Blaster"/>
     <card blueprintId="13_53" horizontal="false" title="Aurra Sing's Blaster Rifle"/>
