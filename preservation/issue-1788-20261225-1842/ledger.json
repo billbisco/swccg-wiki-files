@@ -1,0 +1,33 @@
+{
+ "checked": "Each File version was read from its public swccg.com URL (the new version after its upload, the replaced one before it); the SHA-1 MediaWiki records matches the bytes; SHA-256 recorded. role: replaced = the version an upload on this ticket replaced; new = the version uploaded.",
+ "checked_at": "2026-12-26T00:19:41.507744+00:00",
+ "files": [
+  {
+   "bytes": 6010,
+   "file": "Open The Hyperdrive Generator's Gone 4.txt",
+   "mime": "application/xml",
+   "path": "preservation/issue-1788-20261225-1842/bc4d6f0b2766c7d0043b1d05e06c53d8c4e501f4/Open_The_Hyperdrive_Generator's_Gone_4.txt",
+   "role": "replaced",
+   "sha1": "bc4d6f0b2766c7d0043b1d05e06c53d8c4e501f4",
+   "sha256": "476042595a19299bb5a69f54e0b8b509c4679d10b415164a8f377ff9be997c80",
+   "size": 6010,
+   "timestamp": "2026-12-25T16:16:42Z",
+   "title": "File:Open The Hyperdrive Generator's Gone 4.txt",
+   "url": "https://swccg.com/wiki/images/archive/e/e9/20261226001935%21Open_The_Hyperdrive_Generator%27s_Gone_4.txt"
+  },
+  {
+   "bytes": 6016,
+   "file": "Open The Hyperdrive Generator's Gone 4.txt",
+   "mime": "application/xml",
+   "path": "preservation/issue-1788-20261225-1842/7050d61b5ed6d3674efd04cb917b49c84d1faed7/Open_The_Hyperdrive_Generator's_Gone_4.txt",
+   "role": "new",
+   "sha1": "7050d61b5ed6d3674efd04cb917b49c84d1faed7",
+   "sha256": "dbfa7bfea8810e35438046b38259258f35d41c565298020111b9644ee1b3f876",
+   "size": 6016,
+   "timestamp": "2026-12-26T00:19:35Z",
+   "title": "File:Open The Hyperdrive Generator's Gone 4.txt",
+   "url": "https://swccg.com/wiki/images/e/e9/Open_The_Hyperdrive_Generator%27s_Gone_4.txt"
+  }
+ ],
+ "ticket": "https://github.com/swccg-guild/work/issues/1788"
+}
