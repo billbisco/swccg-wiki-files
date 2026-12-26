@@ -8230,6 +8230,7 @@
 2026 EC Kessling DS SC.txt	2026 European Championship Mike Kessling DS SC
 2026 EC Olson LS Chewies Hut.txt	2026 European Championship Joe Olson LS Chewie's Hut
 2026 EC Smolarek DS TDIGWATT.txt	2026 European Championship Julian Smolarek DS TDIGWATT
+2026 EC T8 Csapi DS HDv.txt	2026 European Championship Top 8 Patrik Csapi DS HD(V)
 2026 EC T8 Meijssen DS SC.txt	2026 European Championship Top 8 Koen Meijssen DS MKOS
 2026 EC T8 Meijssen LS ZH.txt	2026 European Championship Top 8 Koen Meijssen LS Zero Hour
 2026 EC T8 Vanderhaegen LS WYS.txt	2026 European Championship Top 8 Cedrik Vanderhaegen LS WYS
@@ -10243,6 +10244,9 @@ ANH-D-ghhhk.gif	PC-only
 ANH-D-ghhhk.gif	Promoted
 ANH-D-greedo-decipher-archive.gif	A New Hope Limited
 ANH-D-greedo-decipher-archive.gif	Greedo
+ANH-D-greedo-decipher-card.png	A New Hope Limited
+ANH-D-greedo-decipher-card.png	Greedo
+ANH-D-greedo-decipher-card.png	Greedo (persona)
 ANH-D-greedo-hires.webp	Greedo
 ANH-D-greedo.gif	A New Hope Limited
 ANH-D-greedo.gif	Greedo
@@ -11673,6 +11677,8 @@ ANH-R-L-hunchbackwb.gif	Hunchback (Revised)
 ANH-R-L-hunchbackwb.gif	Revised A New Hope
 ANH-R-L-ickabelgontwb.gif	Ickabel G'ont (Revised)
 ANH-R-L-ickabelgontwb.gif	Revised A New Hope
+ANH-R-L-ihaveaverybadfeelingabouttwb-card.png	I Have A Very Bad Feeling About This (Revised)
+ANH-R-L-ihaveaverybadfeelingabouttwb-card.png	Revised A New Hope
 ANH-R-L-ihaveaverybadfeelingabouttwb.gif	I Have A Very Bad Feeling About This (Revised)
 ANH-R-L-ihaveaverybadfeelingabouttwb.gif	Revised A New Hope
 ANH-R-L-imheretorescueyouwb.gif	I'm Here To Rescue You (Revised)
@@ -11942,6 +11948,9 @@ Achievement A Prize For The Emperor black.png	Achievements
 Achievement A Prize For The Emperor silver.png	Achievements
 Achievement A Prize For The Emperor silver.png	File:Achievement A Prize For The Emperor black.png
 Achievement A Prize For The Emperor silver.png	File:Achievement A Prize For The Emperor gold.png
+Achievement A Vote Of No Confidence silver.png	Achievements
+Achievement A Vote Of No Confidence silver.png	File:Achievement A Vote Of No Confidence black.png
+Achievement A Vote Of No Confidence silver.png	File:Achievement A Vote Of No Confidence gold.png
 Achievement A Warrior After All black.png	Achievements
 Achievement Abandon Ship gold.png	Achievements
 Achievement Abandon Ship silver.png	Achievements
@@ -12112,6 +12121,7 @@ Achievement Combined Arms silver.png	Achievements
 Achievement Combined Arms silver.png	File:Achievement Combined Arms black.png
 Achievement Combined Arms silver.png	File:Achievement Combined Arms gold.png
 Achievement Combined Attack gold.png	Achievements
+Achievement Combined Operations black.png	Achievements
 Achievement Coming, Aunt Beru black.png	Achievements
 Achievement Coming, Aunt Beru silver.png	Achievements
 Achievement Coming, Aunt Beru silver.png	File:Achievement Coming, Aunt Beru black.png
@@ -12316,6 +12326,7 @@ Achievement He Will Be A Jedi, I Promise silver.png	File:Achievement He Will Be 
 Achievement He Will Be A Jedi, I Promise silver.png	File:Achievement He Will Be A Jedi, I Promise gold.png
 Achievement He's No Longer On Our Scopes black.png	Achievements
 Achievement He's The Brains, Sweetheart black.png	Achievements
+Achievement He's The Brains, Sweetheart gold.png	Achievements
 Achievement Head Hunter black.png	Achievements
 Achievement Help You I Can, Yes gold.png	Achievements
 Achievement Help You I Can, Yes silver.png	Achievements
@@ -12516,6 +12527,10 @@ Achievement Marksman black.png	Achievements
 Achievement Massing Near Sullust black.png	Achievements
 Achievement Massing Near Sullust gold.png	Achievements
 Achievement Maul Strikes gold.png	Achievements
+Achievement Maul Strikes silver.png	Achievements
+Achievement Maul Strikes silver.png	File:Achievement Maul Strikes black.png
+Achievement Maul Strikes silver.png	File:Achievement Maul Strikes gold.png
+Achievement Mechanized Division black.png	Achievements
 Achievement Mechanized Division silver.png	Achievements
 Achievement Mechanized Division silver.png	File:Achievement Mechanized Division black.png
 Achievement Mechanized Division silver.png	File:Achievement Mechanized Division gold.png
@@ -22034,6 +22049,8 @@ Hoth-L-rogue3.gif	Hoth Limited
 Hoth-L-rogue3.gif	Rogue 3
 Hoth-L-roguegunner-PC-Errata-2017-slip.png	Rogue Gunner (PC Errata 2017 slip)
 Hoth-L-roguegunner-decipher-archive.gif	Rogue Gunner
+Hoth-L-roguegunner-decipher-card.png	Hoth Limited
+Hoth-L-roguegunner-decipher-card.png	Rogue Gunner
 Hoth-L-roguegunner.gif	Hoth Limited
 Hoth-L-roguegunner.gif	Rogue Gunner
 Hoth-L-romaslocknavander-decipher-archive.gif	Errata
@@ -26939,6 +26956,7 @@ OVS15-12-Hidden Base-remaster.webp	Virtual Set 15: Galactic Frontier
 OVS15-12b-Systems Will Slip Through Your Fingers-remaster.webp	Hidden Base (V) / Systems Will Slip Through Your Fingers (V) (Virtual Set 15: Galactic Frontier)
 OVS15-12b-Systems Will Slip Through Your Fingers-remaster.webp	Virtual Set 15: Galactic Frontier
 OVS15-13-IL 19-remaster.webp	IL-19 (V) (Virtual Set 15: Galactic Frontier)
+OVS15-13-IL 19-remaster.webp	IL-19 (V) (Virtual Set 15: Galactic Frontier) (Original)
 OVS15-13-IL 19-remaster.webp	Virtual Set 15: Galactic Frontier
 OVS15-14-Insurrection-remaster.webp	Insurrection (V) (Virtual Set 15: Galactic Frontier)
 OVS15-14-Insurrection-remaster.webp	Virtual Set 15: Galactic Frontier
@@ -27309,6 +27327,7 @@ OVS2-06-Escape Pod-remaster.webp	Virtual Set 2: Our Most Desperate Hour
 OVS2-07-General Dodonna-remaster.webp	General Dodonna (V) (Virtual Set 2: Our Most Desperate Hour)
 OVS2-07-General Dodonna-remaster.webp	Virtual Set 2: Our Most Desperate Hour
 OVS2-08-Han s Back-remaster.webp	Han's Back (V) (Virtual Set 2: Our Most Desperate Hour)
+OVS2-08-Han s Back-remaster.webp	Han's Back (V) (Virtual Set 2: Our Most Desperate Hour) (Remastered 2006)
 OVS2-08-Han s Back-remaster.webp	Virtual Set 2: Our Most Desperate Hour
 OVS2-09-Han s Dice-remaster.webp	Han's Dice (V) (Virtual Set 2: Our Most Desperate Hour)
 OVS2-09-Han s Dice-remaster.webp	Virtual Set 2: Our Most Desperate Hour
@@ -28938,6 +28957,7 @@ Open Court Of The Vile Gangst Shaw DS 2020 TMW R16.txt	2020 TMW Round of 16 Greg
 Open Court Of The Vile Gangst Smith DS 2020 TMW R16.txt	2020 TMW Round of 16 Jacy Smith DS Court Of The Vile Gangster
 Open Court Of The Vile Gangst Spijksma DS 2020 TMW R16.txt	2020 TMW Round of 16 Erik Spijksma DS Court Of The Vile Gangster
 Open Court Of The Vile Gangst Tashima DS 2020 TMW Pods 2.txt	2020 TMW Pods Sam Tashima DS Court Of The Vile Gangster (2)
+Open Court Of The Vile Gangst Tashima DS 2020 TMW Pods.txt	2020 TMW Pods Sam Tashima DS Court Of The Vile Gangster
 Open DS2TR Claßen DS 2017 European.txt	2017 European Championship Day 2 Christopher Claßen DS Death Star II: Throne Room
 Open DS2TRSSAv Rossi DS 2021 Worlds D1.txt	2021 Worlds Vincent Rossi DS Slip Sliding Away (V)
 Open Dagobah Cave Sersen DS 2020 Texas.txt	2020 TMW Pods Ryan Sersen DS Dagobah: Cave
@@ -29232,6 +29252,7 @@ Open EOps Wirfs DS 2025 Las.txt	2025 LVGP Chris Wirfs DS Endor Operations
 Open Echo Base Operations Konsker LS 2020 TMW R16.txt	2020 TMW Round of 16 Jarad Konsker LS Echo Base Operations
 Open Echo Base Operations Tartaglione LS 2020 TMW R16.txt	2020 TMW Round of 16 Dan Tartaglione LS Echo Base Operations
 Open Endor Anakin’s Funeral Pyre Aldred.txt	2022 EGP Cal Alrdred LS Endor: Anakin’s Funeral Pyre
+Open Endor Chief Chirpas Hut Olson LS 2020 TMW F4.txt	2020 TMW Final Four Joe Olson LS Endor: Chief Chirpa's Hut
 Open Endor Operations Lutz DS 2020 TMW R16.txt	2020 TMW Round of 16 Matt Lutz DS Endor Operations
 Open Endor Operations Squirlock DS 2020 TMW Pods.txt	2020 TMW Pods Stephen Squirlock DS Endor Operations
 Open Endor Operations Tartaglione DS 2020 TMW R16.txt	2020 TMW Round of 16 Dan Tartaglione DS Endor Operations
@@ -29430,6 +29451,7 @@ Open HITCO CJohnson LS 2020 Worlds D1.txt	2020 Worlds Casey Johnson LS He Is The
 Open HITCO CKelly LS 2020 Worlds D1.txt	2020 Worlds Chris Kelly LS He Is The Chosen One
 Open HITCO CKelly LS 2020 Worlds D2.txt	2020 Worlds Day 2 Chris Kelly LS He Is The Chosen One
 Open HITCO CKelly LS 2020 Worlds D3.txt	2020 Worlds Day 3 Chris Kelly LS He Is The Chosen One
+Open HITCO Cassidy LS 2020 Worlds D1.txt	2020 Worlds Jonathan Cassidy LS He Is The Chosen One
 Open HITCO Cullen LS 2020 Worlds D1.txt	2020 Worlds Wayne Cullen LS He Is The Chosen One
 Open HITCO Erisman LS 2020 Worlds D1.txt	2020 Worlds Michael Erisman LS He Is The Chosen One
 Open HITCO Furgut LS 2020 Worlds D1.txt	2020 Worlds Quirin Fürgut LS He Is The Chosen One
@@ -29608,6 +29630,7 @@ Open I Want That Map Winkelhaus DS 2019.txt	2019 European Championship Day 2 Bas
 Open I Want That Map Wirfs DS 2018 EGP.txt	2018 EGP Chris Wirfs DS I Want That Map
 Open I Want That Map Wirfs DS 2018 Nats.txt	2018 US Nationals Chris Wirfs DS I Want That Map
 Open IE Dusel DS 2020 Worlds D1.txt	2020 Worlds Timo Dusel DS Imperial Entanglements
+Open IE Myers DS 2020 Worlds D1.txt	2020 Worlds Paul Myers DS Imperial Entanglements
 Open IE Myers DS 2020 Worlds D2.txt	2020 Worlds Day 2 Paul Myers DS Imperial Entanglements
 Open IE Ortlund DS 2020 Worlds D1.txt	2020 Worlds Gavin Ortlund DS Imperial Entanglements
 Open ISB Anis DS 2020 Texas.txt	2020 TMW Pods Casey Anis DS ISB Operations
@@ -30440,10 +30463,12 @@ Open The Galaxy May Need A Le Desai LS 2020 TMW Pods 2.txt	2020 TMW Pods Justin 
 Open The Galaxy May Need A Le Desai LS 2020 TMW T8.txt	2020 TMW Top 8 Justin Desai LS The Galaxy May Need A Legend
 Open The Galaxy May Need A Le Eriksen LS 2020 TMW Pods.txt	2020 TMW Pods Rikard Eriksen LS The Galaxy May Need A Legend
 Open The Galaxy May Need A Le Harrison-Trainor LS 2020 TMW T8.txt	2020 TMW Top 8 Matthew Harrison-Trainor LS The Galaxy May Need A Legend
+Open The Galaxy May Need A Le Napolitano LS 2020 TMW Pods.txt	2020 TMW Pods Jared Napolitano LS The Galaxy May Need A Legend
 Open The Galaxy May Need A Le Sersen LS 2020 TMW Pods.txt	2020 TMW Pods Ryan Sersen LS The Galaxy May Need A Legend
 Open The Galaxy May Need A Le Shaw LS 2020 TMW F4.txt	2020 TMW Final Four Greg Shaw LS The Galaxy May Need A Legend
 Open The Galaxy May Need A Le Shaw LS 2020 TMW Final.txt	2020 TMW Finals Greg Shaw LS The Galaxy May Need A Legend
 Open The Galaxy May Need A Le Winkelhaus LS 2020 TMW Pods.txt	2020 TMW Pods Bastian Winkelhaus LS The Galaxy May Need A Legend
+Open The Galaxy May Need A Le Woods LS 2020 TMW R16.txt	2020 TMW Round of 16 David Woods LS The Galaxy May Need A Legend
 Open The Galaxy May Need A Legend Angulo.txt	2019 NAC Chris Angulo LS The Galaxy May Need A Legend
 Open The Galaxy May Need A Legend Baroni.txt	2020 TMW Pods Steve Baroni LS The Galaxy May Need A Legend
 Open The Galaxy May Need A Legend Chien.txt	2022 MPC Edward Chien LS LEGEND
@@ -43485,6 +43510,9 @@ SE-D-banthaherd-decipher-archive.gif	Bantha Herd (Original)
 SE-D-banthaherd-decipher-archive.gif	Errata
 SE-D-banthaherd-decipher-archive.gif	PC-only
 SE-D-banthaherd-decipher-archive.gif	Promoted
+SE-D-banthaherd-decipher-card.png	Bantha Herd
+SE-D-banthaherd-decipher-card.png	Errata
+SE-D-banthaherd-decipher-card.png	Special Edition
 SE-D-banthaherd.gif	Bantha Herd (PC Errata)
 SE-D-banthaherd.gif	Errata
 SE-D-banthaherd.gif	File:SE-D-banthaherd-decipher-archive.gif
@@ -43729,6 +43757,9 @@ SE-D-flaresracingswoop.gif	Flare-S Racing Swoop
 SE-D-flaresracingswoop.gif	Special Edition
 SE-D-flawlessmarksmanship-decipher-archive.gif	Flawless Marksmanship
 SE-D-flawlessmarksmanship-decipher-archive.gif	Special Edition
+SE-D-flawlessmarksmanship-decipher-card.png	Flawless Marksmanship
+SE-D-flawlessmarksmanship-decipher-card.png	Flawless Marksmanship (Death Star II Starter)
+SE-D-flawlessmarksmanship-decipher-card.png	Special Edition
 SE-D-flawlessmarksmanship.gif	Death Star II Starter Decks
 SE-D-flawlessmarksmanship.gif	Flawless Marksmanship
 SE-D-flawlessmarksmanship.gif	Special Edition
@@ -44880,6 +44911,8 @@ SE-L-sergeanthollis.gif	Sergeant Hollis
 SE-L-sergeanthollis.gif	Special Edition
 SE-L-sfoils-decipher-archive.gif	S-foils
 SE-L-sfoils-decipher-archive.gif	Special Edition
+SE-L-sfoils-decipher-card.png	S-foils
+SE-L-sfoils-decipher-card.png	Special Edition
 SE-L-sfoils.gif	S-foils
 SE-L-sfoils.gif	Special Edition
 SE-L-slaynkorpilfacilities-decipher-archive.gif	Jokes
@@ -47146,6 +47179,9 @@ Theed-L-panakaprotectorofthequeen.gif	Alternate Image
 Theed-L-panakaprotectorofthequeen.gif	Panaka, Protector Of The Queen
 Theed-L-panakaprotectorofthequeen.gif	Theed Palace
 Theed-L-protontorpedoes-decipher-archive.jpg	Jokes
+Theed-L-protontorpedoes-decipher-card.png	Jokes
+Theed-L-protontorpedoes-decipher-card.png	Proton Torpedoes (Theed Palace)
+Theed-L-protontorpedoes-decipher-card.png	Theed Palace
 Theed-L-protontorpedoes-printed-scan.png	Proton Torpedoes (Theed Palace)
 Theed-L-protontorpedoes.gif	Proton Torpedoes (Theed Palace)
 Theed-L-protontorpedoes.gif	Theed Palace
@@ -55082,6 +55118,7 @@ VB6-35-Hes No Jedi-PC-E3-master-list.png	Virtual Block 6
 VB6-35-Hes No Jedi.png	Virtual Block 6
 VB6-36-Hutt Influence.png	Virtual Block 6
 VB6-37-Protocol Failure-PC-E1-cardmaker.png	Protocol Failure (Errata)
+VB6-37-Protocol Failure-PC-E1-cardmaker.png	Protocol Failure (PC Errata 2014 errata post)
 VB6-37-Protocol Failure-PC-E1-cardmaker.png	Virtual Block 6
 VB6-37-Protocol Failure.png	Virtual Block 6
 VB6-38-Royal Escort.png	Virtual Block 6
