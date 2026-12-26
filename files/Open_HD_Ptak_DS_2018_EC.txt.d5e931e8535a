@@ -1,13 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="200_110" horizontal="false" title="Knowledge And Defense"/>
+    <!-- Presence Of The Force played: GEMP has no card with its text; 1_227 (Presence Of The Force) stands in -->
     <card blueprintId="7_297" horizontal="false" title="Hunt Down And Destroy The Jedi"/>
-    <card blueprintId="4_161" horizontal="true" title="Executor: Holotheatre"/>
-    <card blueprintId="4_163" horizontal="true" title="Executor: Meditation Chamber"/>
-    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
-    <card blueprintId="13_62" horizontal="false" title="Conduct Your Search"/>
-    <card blueprintId="205_17" horizontal="false" title="I Am Your Father"/>
-    <card blueprintId="12_135" horizontal="false" title="Imperial Arrest Order &amp; Secret Plans"/>
     <card blueprintId="206_9" horizontal="false" title="Boba Fett"/>
     <card blueprintId="10_37" horizontal="false" title="Dr. Evazan &amp; Ponda Baba"/>
     <card blueprintId="200_86" horizontal="false" title="Mara Jade With Lightsaber"/>
@@ -23,7 +17,10 @@
     <card blueprintId="9_113" horizontal="false" title="Lord Vader"/>
     <card blueprintId="14_77" horizontal="false" title="Darth Maul With Lightsaber"/>
     <card blueprintId="14_77" horizontal="false" title="Darth Maul With Lightsaber"/>
-    <card blueprintId="5_110" horizontal="false" title="Ability, Ability, Ability"/>
+    <card blueprintId="13_62" horizontal="false" title="Conduct Your Search"/>
+    <card blueprintId="205_17" horizontal="false" title="I Am Your Father"/>
+    <card blueprintId="12_135" horizontal="false" title="Imperial Arrest Order &amp; Secret Plans"/>
+    <card blueprintId="702_200102" horizontal="false" title="Ability, Ability, Ability"/>
     <card blueprintId="1_210" horizontal="false" title="Blast Door Controls"/>
     <card blueprintId="7_229" horizontal="false" title="First Strike"/>
     <card blueprintId="112_16" horizontal="false" title="No Escape"/>
@@ -33,12 +30,14 @@
     <card blueprintId="4_135" horizontal="false" title="Visage Of The Emperor"/>
     <card blueprintId="4_135" horizontal="false" title="Visage Of The Emperor"/>
     <card blueprintId="4_135" horizontal="false" title="Visage Of The Emperor"/>
+    <card blueprintId="200_110" horizontal="false" title="Knowledge And Defense"/>
+    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
     <card blueprintId="201_33" horizontal="false" title="A Dark Time For The Rebellion"/>
     <card blueprintId="10_38" horizontal="false" title="Evader &amp; Monnok"/>
-    <card blueprintId="200_120" horizontal="false" title="Force Push"/>
+    <card blueprintId="601_80" horizontal="false" title="Force Push"/>
     <card blueprintId="1_248" horizontal="false" title="I Have You Now"/>
     <card blueprintId="1_248" horizontal="false" title="I Have You Now"/>
-    <card blueprintId="209_48" horizontal="false" title="Lana Dobreed &amp; Sacrifice"/>
+    <card blueprintId="209_48o" horizontal="false" title="Lana Dobreed &amp; Sacrifice"/>
     <card blueprintId="12_152" horizontal="false" title="Masterful Move &amp; Endor Occupation"/>
     <card blueprintId="12_153" horizontal="false" title="Maul Strikes"/>
     <card blueprintId="205_20" horizontal="false" title="Point Man"/>
@@ -51,6 +50,8 @@
     <card blueprintId="5_163" horizontal="false" title="You Are Beaten"/>
     <card blueprintId="5_163" horizontal="false" title="You Are Beaten"/>
     <card blueprintId="5_163" horizontal="false" title="You Are Beaten"/>
+    <card blueprintId="4_161" horizontal="true" title="Executor: Holotheatre"/>
+    <card blueprintId="4_163" horizontal="true" title="Executor: Meditation Chamber"/>
     <card blueprintId="12_164" horizontal="true" title="Blockade Flagship: Bridge"/>
     <card blueprintId="8_159" horizontal="true" title="Endor: Back Door"/>
     <card blueprintId="8_166" horizontal="true" title="Endor: Landing Platform (Docking Bay)"/>
