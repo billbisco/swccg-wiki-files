@@ -8439,6 +8439,7 @@
 2026 EC Meijssen DS SC.txt	2026 European Championship Koen Meijssen DS SC
 2026 EC Meijssen LS WYS.txt	2026 European Championship Koen Meijssen LS WYS
 2026 EC Menzel LS Senate.txt	2026 European Championship Chris Menzel LS Senate
+2026 EC Nickels LS Hyper(v).txt	2026 European Championship Marc Nickels LS Hyperdrive (V)
 2026 EC Norregaard LS WHAP.txt	2026 European Championship Jonas Hagen Nørregaard LS WHAP
 2026 EC Olson DS TDIGWATT.txt	2026 European Championship Joe Olson DS TDIGWATT(V)
 2026 EC Olson LS Chewies Hut.txt	2026 European Championship Joe Olson LS Chewie's Hut
@@ -12609,6 +12610,7 @@ Achievement Aggressive Negotiations silver.png	Achievements
 Achievement Aggressive Negotiations silver.png	File:Achievement Aggressive Negotiations black.png
 Achievement Aggressive Negotiations silver.png	File:Achievement Aggressive Negotiations gold.png
 Achievement Ah-hahahahaha! black.png	Achievements
+Achievement Ah-hahahahaha! gold.png	Achievements
 Achievement Ah-hahahahaha! silver.png	Achievements
 Achievement Ah-hahahahaha! silver.png	File:Achievement Ah-hahahahaha! black.png
 Achievement Ah-hahahahaha! silver.png	File:Achievement Ah-hahahahaha! gold.png
@@ -12758,6 +12760,7 @@ Achievement Behind The Laser Gates silver.png	Achievements
 Achievement Behind The Laser Gates silver.png	File:Achievement Behind The Laser Gates black.png
 Achievement Behind The Laser Gates silver.png	File:Achievement Behind The Laser Gates gold.png
 Achievement Ben's Journal black.png	Achievements
+Achievement Ben's Journal gold.png	Achievements
 Achievement Ben's Journal silver.png	Achievements
 Achievement Ben's Journal silver.png	File:Achievement Ben's Journal black.png
 Achievement Ben's Journal silver.png	File:Achievement Ben's Journal gold.png
@@ -13727,6 +13730,7 @@ Achievement Jawa Trading Party gold.png	Achievements
 Achievement Jawa Trading Party silver.png	Achievements
 Achievement Jawa Trading Party silver.png	File:Achievement Jawa Trading Party black.png
 Achievement Jawa Trading Party silver.png	File:Achievement Jawa Trading Party gold.png
+Achievement Jedi Rocks black.png	Achievements
 Achievement Jedi Rocks gold.png	Achievements
 Achievement Jedi Rocks silver.png	Achievements
 Achievement Jedi Rocks silver.png	File:Achievement Jedi Rocks black.png
@@ -13793,6 +13797,9 @@ Achievement Landspeed 6 silver.png	Achievements
 Achievement Landspeed 6 silver.png	File:Achievement Landspeed 6 black.png
 Achievement Landspeed 6 silver.png	File:Achievement Landspeed 6 gold.png
 Achievement Lapti Nek black.png	Achievements
+Achievement Lapti Nek silver.png	Achievements
+Achievement Lapti Nek silver.png	File:Achievement Lapti Nek black.png
+Achievement Lapti Nek silver.png	File:Achievement Lapti Nek gold.png
 Achievement Last Call black.png	Achievements
 Achievement Last-Minute Adjustments black.png	Achievements
 Achievement Last-Minute Adjustments gold.png	Achievements
@@ -14088,6 +14095,7 @@ Achievement Onyx Leader silver.png	Achievements
 Achievement Onyx Leader silver.png	File:Achievement Onyx Leader black.png
 Achievement Onyx Leader silver.png	File:Achievement Onyx Leader gold.png
 Achievement Onyx Squadron black.png	Achievements
+Achievement Onyx Squadron gold.png	Achievements
 Achievement Oops! black.png	Achievements
 Achievement Oops! gold.png	Achievements
 Achievement Oops! silver.png	Achievements
@@ -14281,6 +14289,7 @@ Achievement Roger, Roger silver.png	File:Achievement Roger, Roger black.png
 Achievement Roger, Roger silver.png	File:Achievement Roger, Roger gold.png
 Achievement Rogue Squadron black.png	Achievements
 Achievement Rogue Squadron gold.png	Achievements
+Achievement Rolling Out gold.png	Achievements
 Achievement Rolling Out silver.png	Achievements
 Achievement Rolling Out silver.png	File:Achievement Rolling Out black.png
 Achievement Rolling Out silver.png	File:Achievement Rolling Out gold.png
@@ -14521,6 +14530,8 @@ Achievement Stun Setting silver.png	Achievements
 Achievement Stun Setting silver.png	File:Achievement Stun Setting black.png
 Achievement Stun Setting silver.png	File:Achievement Stun Setting gold.png
 Achievement Such Quick Reflexes black.png	Achievements
+Achievement Such Quick Reflexes gold.png	Achievements
+Achievement Sucked Up gold.png	Achievements
 Achievement Survival Training black.png	Achievements
 Achievement Survival Training gold.png	Achievements
 Achievement Survival Training silver.png	Achievements
@@ -14603,6 +14614,9 @@ Achievement The Chimaera silver.png	Achievements
 Achievement The Chimaera silver.png	File:Achievement The Chimaera black.png
 Achievement The Chimaera silver.png	File:Achievement The Chimaera gold.png
 Achievement The Emperor's Arrival gold.png	Achievements
+Achievement The Emperor's Arrival silver.png	Achievements
+Achievement The Emperor's Arrival silver.png	File:Achievement The Emperor's Arrival black.png
+Achievement The Emperor's Arrival silver.png	File:Achievement The Emperor's Arrival gold.png
 Achievement The Emperor's Council gold.png	Achievements
 Achievement The Emperor's Council silver.png	Achievements
 Achievement The Emperor's Council silver.png	File:Achievement The Emperor's Council black.png
@@ -16349,6 +16363,8 @@ CC-L-landocalrissian.gif	PC-only
 CC-L-landocalrissian.gif	Promoted
 CC-L-landoswristcomlink-decipher-archive.gif	Cloud City Limited
 CC-L-landoswristcomlink-decipher-archive.gif	Lando's Wrist Comlink
+CC-L-landoswristcomlink-decipher-card.png	Cloud City Limited
+CC-L-landoswristcomlink-decipher-card.png	Lando's Wrist Comlink
 CC-L-landoswristcomlink.gif	Cloud City Limited
 CC-L-landoswristcomlink.gif	Lando's Wrist Comlink
 CC-L-leiaofalderaan-decipher-archive.gif	Jokes
@@ -18977,6 +18993,8 @@ DS2-L-lieutenantblount.gif	Death Star II
 DS2-L-lieutenantblount.gif	Lieutenant Blount
 DS2-L-lieutenantstoovees-decipher-archive.gif	Death Star II (expansion)
 DS2-L-lieutenantstoovees-decipher-archive.gif	Lieutenant s'Too Vees
+DS2-L-lieutenantstoovees-decipher-card.png	Death Star II (expansion)
+DS2-L-lieutenantstoovees-decipher-card.png	Lieutenant s'Too Vees
 DS2-L-lieutenantstoovees.gif	Death Star II
 DS2-L-lieutenantstoovees.gif	Lieutenant s'Too Vees
 DS2-L-lieutenanttelsij.gif	Death Star II
@@ -20841,6 +20859,10 @@ Dagobah-L-whatisthybiddingmymaster-decipher-archive.gif	Errata
 Dagobah-L-whatisthybiddingmymaster-decipher-archive.gif	PC-only
 Dagobah-L-whatisthybiddingmymaster-decipher-archive.gif	Promoted
 Dagobah-L-whatisthybiddingmymaster-decipher-archive.gif	What Is Thy Bidding, My Master? (Original)
+Dagobah-L-whatisthybiddingmymaster-decipher-card.png	Dagobah Limited
+Dagobah-L-whatisthybiddingmymaster-decipher-card.png	Decipher.com contests
+Dagobah-L-whatisthybiddingmymaster-decipher-card.png	Errata
+Dagobah-L-whatisthybiddingmymaster-decipher-card.png	What Is Thy Bidding, My Master?
 Dagobah-L-whatisthybiddingmymaster.gif	Dagobah Limited
 Dagobah-L-whatisthybiddingmymaster.gif	Errata
 Dagobah-L-whatisthybiddingmymaster.gif	File:Dagobah-L-whatisthybiddingmymaster-decipher-archive.gif
@@ -22720,6 +22742,8 @@ Endor-D-bikerscoutgear.gif	Biker Scout Gear
 Endor-D-bikerscoutgear.gif	Endor
 Endor-D-bikerscouttrooper-decipher-archive.gif	Biker Scout Trooper
 Endor-D-bikerscouttrooper-decipher-archive.gif	Endor (expansion)
+Endor-D-bikerscouttrooper-decipher-card.png	Biker Scout Trooper
+Endor-D-bikerscouttrooper-decipher-card.png	Endor (expansion)
 Endor-D-bikerscouttrooper.gif	Biker Scout Trooper
 Endor-D-bikerscouttrooper.gif	Endor
 Endor-D-carida-decipher-archive-flipped.gif	Carida
@@ -23021,6 +23045,8 @@ Endor-D-navytrooperfenson.gif	Endor
 Endor-D-navytrooperfenson.gif	Navy Trooper Fenson
 Endor-D-navytroopershieldtechnician-decipher-archive.gif	Endor (expansion)
 Endor-D-navytroopershieldtechnician-decipher-archive.gif	Navy Trooper Shield Technician
+Endor-D-navytroopershieldtechnician-decipher-card.png	Endor (expansion)
+Endor-D-navytroopershieldtechnician-decipher-card.png	Navy Trooper Shield Technician
 Endor-D-navytroopershieldtechnician-hires.webp	Navy Trooper Shield Technician
 Endor-D-navytroopershieldtechnician.gif	Endor
 Endor-D-navytroopershieldtechnician.gif	Navy Trooper Shield Technician
@@ -23186,6 +23212,8 @@ Endor-D-tempestscout5.gif	Endor
 Endor-D-tempestscout5.gif	Tempest Scout 5
 Endor-D-tempestscout6-decipher-archive.gif	Endor (expansion)
 Endor-D-tempestscout6-decipher-archive.gif	Tempest Scout 6
+Endor-D-tempestscout6-decipher-card.png	Endor (expansion)
+Endor-D-tempestscout6-decipher-card.png	Tempest Scout 6
 Endor-D-tempestscout6.gif	Endor
 Endor-D-tempestscout6.gif	Tempest Scout 6
 Endor-D-wellearnedcommand-decipher-archive.gif	Endor (expansion)
@@ -23401,6 +23429,8 @@ Endor-L-endorcelebration.gif	Endor
 Endor-L-endorcelebration.gif	Endor Celebration
 Endor-L-endorchiefchirpashut-decipher-archive.gif	Endor (expansion)
 Endor-L-endorchiefchirpashut-decipher-archive.gif	Endor: Chief Chirpa's Hut
+Endor-L-endorchiefchirpashut-decipher-card.png	Endor (expansion)
+Endor-L-endorchiefchirpashut-decipher-card.png	Endor: Chief Chirpa's Hut
 Endor-L-endorchiefchirpashut.gif	Endor
 Endor-L-endorchiefchirpashut.gif	Endor: Chief Chirpa's Hut
 Endor-L-endordenseforest-decipher-archive.gif	Endor (expansion)
@@ -23700,6 +23730,8 @@ Endor-L-soundtheattack.gif	Endor
 Endor-L-soundtheattack.gif	Sound The Attack
 Endor-L-speederbike-decipher-archive.gif	Endor (expansion)
 Endor-L-speederbike-decipher-archive.gif	Speeder Bike
+Endor-L-speederbike-decipher-card.png	Endor (expansion)
+Endor-L-speederbike-decipher-card.png	Speeder Bike
 Endor-L-speederbike.gif	Endor
 Endor-L-speederbike.gif	Speeder Bike
 Endor-L-surprisecounterassault-decipher-archive.gif	Endor (expansion)
@@ -27764,6 +27796,10 @@ JabbasPalace-L-vultazaene-decipher-archive.gif	Errata
 JabbasPalace-L-vultazaene-decipher-archive.gif	PC-only
 JabbasPalace-L-vultazaene-decipher-archive.gif	Promoted
 JabbasPalace-L-vultazaene-decipher-archive.gif	Vul Tazaene (Original)
+JabbasPalace-L-vultazaene-decipher-card.png	Errata
+JabbasPalace-L-vultazaene-decipher-card.png	Jabba's Palace Limited
+JabbasPalace-L-vultazaene-decipher-card.png	Jokes
+JabbasPalace-L-vultazaene-decipher-card.png	Vul Tazaene
 Jacek Szczesny Facebook portrait.jpg	Jacek Szczesny
 Jacek Szczesny portrait.jpg	Jacek Szczesny
 Jacek Szczesny portrait.jpg	Squadron Members
@@ -31513,6 +31549,7 @@ OVS3-31-Dark Forces-remaster.webp	Dark Forces (V) (Virtual Set 3: Revolution)
 OVS3-31-Dark Forces-remaster.webp	Original Virtual Set 3 remaster review
 OVS3-31-Dark Forces-remaster.webp	Virtual Set 3: Revolution
 OVS3-32-Greedo-remaster.webp	Greedo (V) (Virtual Set 3: Revolution)
+OVS3-32-Greedo-remaster.webp	Greedo (V) (Virtual Set 3: Revolution) (Remastered 2006)
 OVS3-32-Greedo-remaster.webp	Original Virtual Set 3 remaster review
 OVS3-32-Greedo-remaster.webp	Virtual Set 3: Revolution
 OVS3-33-Hem Dazon-remaster.webp	Hem Dazon (V) (Virtual Set 3: Revolution)
@@ -31592,6 +31629,8 @@ OVS4-02-Attack Pattern Delta-remaster.webp	Attack Pattern Delta (V) (Virtual Set
 OVS4-02-Attack Pattern Delta-remaster.webp	SWCCG Wiki:Card infobox test B/Attack Pattern Delta (V) (Virtual Set 4: Battle Of Hoth)
 OVS4-02-Attack Pattern Delta-remaster.webp	Virtual Set 4: Battle Of Hoth
 OVS4-03-Commander Luke Skywalker-remaster.webp	Commander Luke Skywalker (V) (Virtual Set 4: Battle Of Hoth)
+OVS4-03-Commander Luke Skywalker-remaster.webp	Commander Luke Skywalker (V) (Virtual Set 4: Battle Of Hoth) (Remastered 2006)
+OVS4-03-Commander Luke Skywalker-remaster.webp	Luke Skywalker (persona)
 OVS4-03-Commander Luke Skywalker-remaster.webp	Virtual Set 4: Battle Of Hoth
 OVS4-04-Dark Dissension-remaster.webp	Dark Dissension (V) (Virtual Set 4: Battle Of Hoth)
 OVS4-04-Dark Dissension-remaster.webp	Dark Dissension (V) (Virtual Set 4: Battle Of Hoth) (Remastered 2006)
@@ -40716,6 +40755,7 @@ PTat HD Rich DS 2001 DeckTech.txt	Jake Rich DS
 PTat HD Rumans DS 2001 DeckTech.txt	Travis Rumans HD/P
 PTat HD Sanchez DS 2001 DeckTech.txt	Miguel Sanchez Podracing Espanol Style
 PTat HD Sorrell DS 2001 DeckTech.txt	Michael Sorrell The Most Solid Dark Deck Around v1 2
+PTat HD Sowden DS 2001 DeckTech.txt	James Sowden DS
 PTat HD Sowden DS 2001 DeckTech.txt	James Sowden Hunt Down And Slaughter Your Ass With Podracing
 PTat HD Sutton DS 2001 DeckTech.txt	Alan Sutton The Most Dangerous Game Hunting Jedis
 PTat HD Wade DS 2001 DeckTech.txt	Jason Wade Jason's HD pod racing
@@ -62612,6 +62652,7 @@ VB8-p4-76-Rennek.png	Virtual Block 8
 VB8-p4-78-Corellian Slip.png	Virtual Block 8
 VB8-p4-80-Either Way You Win.png	Virtual Block 8
 VB8-p4-81-You Will Take Me To Jabba Now-PC-E1-cardmaker.png	You Will Take Me To Jabba Now (V) (Errata)
+VB8-p4-81-You Will Take Me To Jabba Now-PC-E1-cardmaker.png	You Will Take Me To Jabba Now (V) (PC Errata 2012 card list)
 VB8-p4-81-You Will Take Me To Jabba Now.png	Virtual Block 8
 VB8-p4-84-Hoth Echo Corridor.png	Virtual Block 8
 VB8-p5-109-Tatooine Cantina.png	Virtual Block 8
