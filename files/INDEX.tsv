@@ -12533,7 +12533,7 @@ Achievement Wookiee Strangle gold.png	Achievement_Wookiee_Strangle_gold.png	imag
 Achievement Wookiee Strangle silver.png	Achievement_Wookiee_Strangle_silver.png	image/png	1375543
 Achievement Wretched Hive black.png	Achievement_Wretched_Hive_black.png	image/png	623808
 Achievement Wretched Hive gold.png	Achievement_Wretched_Hive_gold.png	image/png	841949
-Achievement Wretched Hive silver.png	Achievement_Wretched_Hive_silver.png	image/png	1548381
+Achievement Wretched Hive silver.png	Achievement_Wretched_Hive_silver.png	image/png	1251262
 Achievement Yeah, I Said Closer! black.png	Achievement_Yeah,_I_Said_Closer!_black.png	image/png	612200
 Achievement Yeah, I Said Closer! gold.png	Achievement_Yeah,_I_Said_Closer!_gold.png	image/png	1091105
 Achievement Yeah, I Said Closer! silver.png	Achievement_Yeah,_I_Said_Closer!_silver.png	image/png	1584400
@@ -20925,7 +20925,7 @@ OVS1-06-Sai torr Kal Fas-remaster.webp	OVS1-06-Sai_torr_Kal_Fas-remaster.webp.5b
 OVS1-06-Sai_torr_Kal_Fas-remaster.webp	OVS1-06-Sai_torr_Kal_Fas-remaster.webp	image/webp	157116
 OVS1-07-Assault Rifle-remaster.webp	OVS1-07-Assault_Rifle-remaster.webp.405b196063e9	image/webp	119688
 OVS1-07-Assault_Rifle-remaster.webp	OVS1-07-Assault_Rifle-remaster.webp	image/webp	115106
-OVS1-08-Black 2-remaster.webp	OVS1-08-Black_2-remaster.webp.3eac6d6f8255	image/webp	117910
+OVS1-08-Black 2-remaster.webp	OVS1-08-Black_2-remaster.webp.3eac6d6f8255	image/webp	135902
 OVS1-08-Black_2-remaster.webp	OVS1-08-Black_2-remaster.webp	image/webp	117412
 OVS1-09-Blaster Rack-remaster.webp	OVS1-09-Blaster_Rack-remaster.webp.55d89ff9a897	image/webp	142738
 OVS1-09-Blaster_Rack-remaster.webp	OVS1-09-Blaster_Rack-remaster.webp	image/webp	122076
@@ -22313,7 +22313,7 @@ Open AOBS Napolitano DS 2021 Worlds D1.txt	Open_AOBS_Napolitano_DS_2021_Worlds_D
 Open AOBS Napolitano DS 2021 Worlds D2.txt	Open_AOBS_Napolitano_DS_2021_Worlds_D2.txt	application/xml	4820
 Open AOBS Norregaard DS 2018 EC 2.txt	Open_AOBS_Norregaard_DS_2018_EC_2.txt.8a08b7b59b42	application/xml	5087
 Open AOBS Norregaard DS 2018 EC.txt	Open_AOBS_Norregaard_DS_2018_EC.txt.f78fc4f2d5b6	application/xml	5103
-Open AOBS Olson DS 2016 Worlds.txt	Open_AOBS_Olson_DS_2016_Worlds.txt.5ba32e25cab1	application/xml	6271
+Open AOBS Olson DS 2016 Worlds.txt	Open_AOBS_Olson_DS_2016_Worlds.txt.5ba32e25cab1	application/xml	6028
 Open AOBS Olson DS 2018 Worlds.txt	Open_AOBS_Olson_DS_2018_Worlds.txt.77b305ad3a93	application/xml	5039
 Open AOBS Olson DS 2021 Worlds D2.txt	Open_AOBS_Olson_DS_2021_Worlds_D2.txt	application/xml	4968
 Open AOBS Phillips DS 2016 EGP.txt	Open_AOBS_Phillips_DS_2016_EGP.txt.60199baa1395	application/xml	5665
@@ -22365,7 +22365,7 @@ Open BHBM Alperstein DS 2016 EGP.txt	Open_BHBM_Alperstein_DS_2016_EGP.txt	applic
 Open BHBM Anis DS 2016 MPC.txt	Open_BHBM_Anis_DS_2016_MPC.txt.2d1a60c649d9	application/xml	5715
 Open BHBM Bisz DS 2016 MPC.txt	Open_BHBM_Bisz_DS_2016_MPC.txt.431dfb615364	application/xml	5862
 Open BHBM Boef DS 2017 EC.txt	Open_BHBM_Boef_DS_2017_EC.txt.e1b132b25223	application/xml	5009
-Open BHBM Bukkehave DS 2016 EC.txt	Open_BHBM_Bukkehave_DS_2016_EC.txt	application/xml	6354
+Open BHBM Bukkehave DS 2016 EC.txt	Open_BHBM_Bukkehave_DS_2016_EC.txt	application/xml	5548
 Open BHBM Carulli DS 2020 TMW.txt	Open_BHBM_Carulli_DS_2020_TMW.txt.2cd60c019a18	application/xml	5009
 Open BHBM Cassidy DS 2020 Worlds D1.txt	Open_BHBM_Cassidy_DS_2020_Worlds_D1.txt	application/xml	4859
 Open BHBM Chien DS 2022 MPC.txt	Open_BHBM_Chien_DS_2022_MPC.txt	application/xml	4870
@@ -22622,9 +22622,9 @@ Open Combat Preparedness Malins LS 2018.txt	Open_Combat_Preparedness_Malins_LS_2
 Open Combat Preparedness Meijssen LS.txt	Open_Combat_Preparedness_Meijssen_LS.txt.f9170d08f251	application/xml	6162
 Open Combat Preparedness Miller LS 2 2.txt	Open_Combat_Preparedness_Miller_LS_2_2.txt.799ba49aaab3	application/xml	6296
 Open Combat Preparedness Miller LS 2015.txt	Open_Combat_Preparedness_Miller_LS_2015.txt.c22b903a59a2	application/xml	6315
-Open Combat Preparedness Mischke LS 2015.txt	Open_Combat_Preparedness_Mischke_LS_2015.txt.4004de06701f	application/xml	6307
+Open Combat Preparedness Mischke LS 2015.txt	Open_Combat_Preparedness_Mischke_LS_2015.txt.4004de06701f	application/xml	5987
 Open Combat Preparedness Nelson LS 2015.txt	Open_Combat_Preparedness_Nelson_LS_2015.txt.ca2e3fbb1a24	application/xml	5811
-Open Combat Preparedness Nieland LS 2015.txt	Open_Combat_Preparedness_Nieland_LS_2015.txt.ef197b2dd63a	application/xml	5436
+Open Combat Preparedness Nieland LS 2015.txt	Open_Combat_Preparedness_Nieland_LS_2015.txt.ef197b2dd63a	application/xml	6134
 Open Combat Preparedness Ptak LS 2015 EC.txt	Open_Combat_Preparedness_Ptak_LS_2015_EC.txt.47d2ed77f9b0	application/xml	6232
 Open Combat Preparedness Saczek LS 2015.txt	Open_Combat_Preparedness_Saczek_LS_2015.txt.2ce3ed59e161	application/xml	6081
 Open Combat Preparedness Smith LS 2015.txt	Open_Combat_Preparedness_Smith_LS_2015.txt.bf290d671822	application/xml	5666
@@ -22665,19 +22665,19 @@ Open Combat Readiness (V) Fred DS 20 3.txt	Open_Combat_Readiness_(V)_Fred_DS_20_
 Open Combat Readiness (V) Fred DS 2016.txt	Open_Combat_Readiness_(V)_Fred_DS_2016.txt.d951618fd7bd	application/xml	6185
 Open Combat Readiness (V) Fulner DS 2017.txt	Open_Combat_Readiness_(V)_Fulner_DS_2017.txt.fda7fb619e11	application/xml	4711
 Open Combat Readiness (V) Furgut DS 2017.txt	Open_Combat_Readiness_(V)_Furgut_DS_2017.txt.37b83f7c91f1	application/xml	4877
-Open Combat Readiness (V) Garcia DS 2015.txt	Open_Combat_Readiness_(V)_Garcia_DS_2015.txt.829608983f4c	application/xml	6076
+Open Combat Readiness (V) Garcia DS 2015.txt	Open_Combat_Readiness_(V)_Garcia_DS_2015.txt.829608983f4c	application/xml	6382
 Open Combat Readiness (V) Gogolen DS.txt	Open_Combat_Readiness_(V)_Gogolen_DS.txt.9bb6c15292b8	application/xml	6115
 Open Combat Readiness (V) Haid DS 2015.txt	Open_Combat_Readiness_(V)_Haid_DS_2015.txt.81d310c1361a	application/xml	6140
 Open Combat Readiness (V) Harrison-Train.txt	Open_Combat_Readiness_(V)_Harrison-Train.txt.c43357e09c06	application/xml	6932
 Open Combat Readiness (V) Hawbaker DS.txt	Open_Combat_Readiness_(V)_Hawbaker_DS.txt.5125bf6ee4cf	application/xml	6228
-Open Combat Readiness (V) Heine DS 2016.txt	Open_Combat_Readiness_(V)_Heine_DS_2016.txt.3fea17f397ea	application/xml	6430
+Open Combat Readiness (V) Heine DS 2016.txt	Open_Combat_Readiness_(V)_Heine_DS_2016.txt.3fea17f397ea	application/xml	6299
 Open Combat Readiness (V) Holtet DS 2.txt	Open_Combat_Readiness_(V)_Holtet_DS_2.txt.65975e0ee292	application/xml	6149
 Open Combat Readiness (V) Holtet DS 2016.txt	Open_Combat_Readiness_(V)_Holtet_DS_2016.txt.fa8bdb44077b	application/xml	6143
 Open Combat Readiness (V) Huo DS 2017.txt	Open_Combat_Readiness_(V)_Huo_DS_2017.txt.40744f9f65e5	application/xml	4855
 Open Combat Readiness (V) Jacobsen DS.txt	Open_Combat_Readiness_(V)_Jacobsen_DS.txt.24ff7be9fac7	application/xml	4838
 Open Combat Readiness (V) Jellison D 2.txt	Open_Combat_Readiness_(V)_Jellison_D_2.txt.8a7e99ac361b	application/xml	4799
 Open Combat Readiness (V) Jellison D 3.txt	Open_Combat_Readiness_(V)_Jellison_D_3.txt.4a7c25927937	application/xml	5079
-Open Combat Readiness (V) Jellison DS.txt	Open_Combat_Readiness_(V)_Jellison_DS.txt.58b2c18fcb96	application/xml	6937
+Open Combat Readiness (V) Jellison DS.txt	Open_Combat_Readiness_(V)_Jellison_DS.txt.58b2c18fcb96	application/xml	6400
 Open Combat Readiness (V) Johns DS 2016.txt	Open_Combat_Readiness_(V)_Johns_DS_2016.txt.d40e3b4aca5f	application/xml	5746
 Open Combat Readiness (V) Johnson DS.txt	Open_Combat_Readiness_(V)_Johnson_DS.txt.1105c5006b29	application/xml	5626
 Open Combat Readiness (V) Jones DS 2022.txt	Open_Combat_Readiness_(V)_Jones_DS_2022.txt	application/xml	4841
@@ -22685,7 +22685,7 @@ Open Combat Readiness (V) Jorgensen DS.txt	Open_Combat_Readiness_(V)_Jorgensen_D
 Open Combat Readiness (V) Kafer DS 2015.txt	Open_Combat_Readiness_(V)_Kafer_DS_2015.txt.8956a212dd6e	application/xml	6119
 Open Combat Readiness (V) Kafer DS 2016.txt	Open_Combat_Readiness_(V)_Kafer_DS_2016.txt	application/xml	5643
 Open Combat Readiness (V) Kafer DS 2017.txt	Open_Combat_Readiness_(V)_Kafer_DS_2017.txt.7fc2629c0cf0	application/xml	4874
-Open Combat Readiness (V) Karge DS 2015.txt	Open_Combat_Readiness_(V)_Karge_DS_2015.txt.5d26c01eb5e7	application/xml	6293
+Open Combat Readiness (V) Karge DS 2015.txt	Open_Combat_Readiness_(V)_Karge_DS_2015.txt.5d26c01eb5e7	application/xml	6167
 Open Combat Readiness (V) Karge DS 2016.txt	Open_Combat_Readiness_(V)_Karge_DS_2016.txt.39904b9ce96f	application/xml	6089
 Open Combat Readiness (V) Karge DS 2017.txt	Open_Combat_Readiness_(V)_Karge_DS_2017.txt.fca959d1777c	application/xml	4883
 Open Combat Readiness (V) Kelly DS 2 2.txt	Open_Combat_Readiness_(V)_Kelly_DS_2_2.txt.dee24260d503	application/xml	4930
@@ -22824,9 +22824,9 @@ Open Deal Richards DS 2016 TMW.txt	Open_Deal_Richards_DS_2016_TMW.txt.05148e3d09
 Open Deal Sauvageau DS 2017 Worlds.txt	Open_Deal_Sauvageau_DS_2017_Worlds.txt.ef78b8045504	application/xml	4939
 Open Deal Schwarz DS 2015 MPC.txt	Open_Deal_Schwarz_DS_2015_MPC.txt.fa5258928264	application/xml	6117
 Open Deal Terwilliger DS 2015 Worlds.txt	Open_Deal_Terwilliger_DS_2015_Worlds.txt.d7c69239dc95	application/xml	6219
-Open Deal Trothing DS 2015 SDGP.txt	Open_Deal_Trothing_DS_2015_SDGP.txt.9902562861be	application/xml	6451
+Open Deal Trothing DS 2015 SDGP.txt	Open_Deal_Trothing_DS_2015_SDGP.txt.9902562861be	application/xml	6239
 Open Deal Vos DS 2017 EC.txt	Open_Deal_Vos_DS_2017_EC.txt.87714103fb50	application/xml	4960
-Open Deal Wirfs DS 2015 Worlds.txt	Open_Deal_Wirfs_DS_2015_Worlds.txt.ee0a263adf57	application/xml	6695
+Open Deal Wirfs DS 2015 Worlds.txt	Open_Deal_Wirfs_DS_2015_Worlds.txt.ee0a263adf57	application/xml	6369
 Open Deal d'Amboise DS 2015 Worlds.txt	Open_Deal_d'Amboise_DS_2015_Worlds.txt.876cd548e9fa	application/xml	5082
 Open Diplo Baroni LS 2020 Worlds D2.txt	Open_Diplo_Baroni_LS_2020_Worlds_D2.txt	application/xml	4841
 Open Diplo Dusel LS 2020 Worlds D1.txt	Open_Diplo_Dusel_LS_2020_Worlds_D1.txt	application/xml	4818
@@ -22997,7 +22997,7 @@ Open EOps Huo DS 2018 Worlds.txt	Open_EOps_Huo_DS_2018_Worlds.txt.af325d3abea6	a
 Open EOps Jaap DS 2017 EC.txt	Open_EOps_Jaap_DS_2017_EC.txt.2f293e8886c4	application/xml	4774
 Open EOps Jakubowski DS 2015 EC.txt	Open_EOps_Jakubowski_DS_2015_EC.txt.01491604117e	application/xml	5725
 Open EOps Jellison DS 2017 Worlds.txt	Open_EOps_Jellison_DS_2017_Worlds.txt.04a803d7e79c	application/xml	4881
-Open EOps Juul DS 2015 EC.txt	Open_EOps_Juul_DS_2015_EC.txt.42ac926a772f	application/xml	6099
+Open EOps Juul DS 2015 EC.txt	Open_EOps_Juul_DS_2015_EC.txt.42ac926a772f	application/xml	6084
 Open EOps Kafer DS 2016 TMW.txt	Open_EOps_Kafer_DS_2016_TMW.txt.f9f6e68fab79	application/xml	6208
 Open EOps Kingery DS 2016 MPC.txt	Open_EOps_Kingery_DS_2016_MPC.txt.f6c227fb147a	application/xml	5768
 Open EOps Kingery DS 2018 MPC.txt	Open_EOps_Kingery_DS_2018_MPC.txt.e183ecfcbb6d	application/xml	4691
@@ -23040,7 +23040,7 @@ Open EOps Rossi DS 2017 Nats.txt	Open_EOps_Rossi_DS_2017_Nats.txt.fb3c0c5b436b	a
 Open EOps Rossi DS 2022 MPC.txt	Open_EOps_Rossi_DS_2022_MPC.txt	application/xml	4832
 Open EOps Rubin DS 2017 Worlds.txt	Open_EOps_Rubin_DS_2017_Worlds.txt.c2e52610f5a1	application/xml	4789
 Open EOps Schellberg DS 2016 Worlds.txt	Open_EOps_Schellberg_DS_2016_Worlds.txt.6985c70df6d8	application/xml	6224
-Open EOps Schroeder DS 2015 TMW.txt	Open_EOps_Schroeder_DS_2015_TMW.txt.55de4729f721	application/xml	6134
+Open EOps Schroeder DS 2015 TMW.txt	Open_EOps_Schroeder_DS_2015_TMW.txt.55de4729f721	application/xml	6155
 Open EOps Scott DS 2017 MPC.txt	Open_EOps_Scott_DS_2017_MPC.txt.49ce43002b54	application/xml	4765
 Open EOps Scott DS 2017 Nats.txt	Open_EOps_Scott_DS_2017_Nats.txt.76ab0b2c068b	application/xml	4805
 Open EOps Scott DS 2017 TMW.txt	Open_EOps_Scott_DS_2017_TMW.txt.0d8dde4513a9	application/xml	4807
@@ -23051,7 +23051,7 @@ Open EOps Skilton DS 2016 MPC.txt	Open_EOps_Skilton_DS_2016_MPC.txt.6408499e9370
 Open EOps Skwara DS 2017 EC.txt	Open_EOps_Skwara_DS_2017_EC.txt.7f37d431896e	application/xml	4824
 Open EOps Smith DS 2018 MPC.txt	Open_EOps_Smith_DS_2018_MPC.txt.3e7119568067	application/xml	4903
 Open EOps Sokol DS 2015 MPC.txt	Open_EOps_Sokol_DS_2015_MPC.txt.5ba0d9f3fd1a	application/xml	6004
-Open EOps Sokol DS 2015 Worlds.txt	Open_EOps_Sokol_DS_2015_Worlds.txt.d8c0caf01409	application/xml	6113
+Open EOps Sokol DS 2015 Worlds.txt	Open_EOps_Sokol_DS_2015_Worlds.txt.d8c0caf01409	application/xml	6321
 Open EOps Sokol DS 2016 EGP.txt	Open_EOps_Sokol_DS_2016_EGP.txt.efba5f1a33bc	application/xml	5723
 Open EOps Sokol DS 2016 MPC.txt	Open_EOps_Sokol_DS_2016_MPC.txt.d9ce6d86ef61	application/xml	5723
 Open EOps Sokol DS 2017 MPC.txt	Open_EOps_Sokol_DS_2017_MPC.txt.7e60edffc31f	application/xml	4913
@@ -23167,7 +23167,7 @@ Open HD Carulli DS 2018 Worlds.txt	Open_HD_Carulli_DS_2018_Worlds.txt.18a7cbeb17
 Open HD Cazon DS 2017 EC.txt	Open_HD_Cazon_DS_2017_EC.txt.294f093d4079	application/xml	5037
 Open HD Cazon DS 2018 EC.txt	Open_HD_Cazon_DS_2018_EC.txt.b452d779754b	application/xml	4908
 Open HD Cazon DS 2019 EC.txt	Open_HD_Cazon_DS_2019_EC.txt.b7b8ba1f107b	application/xml	4942
-Open HD Chng DS 2015 SDGP.txt	Open_HD_Chng_DS_2015_SDGP.txt.d5e8dea427e2	application/xml	6243
+Open HD Chng DS 2015 SDGP.txt	Open_HD_Chng_DS_2015_SDGP.txt.d5e8dea427e2	application/xml	6219
 Open HD Chu DS 2019 EGP.txt	Open_HD_Chu_DS_2019_EGP.txt.92c8f0927470	application/xml	4942
 Open HD Chutino DS 2019 MPC.txt	Open_HD_Chutino_DS_2019_MPC.txt.1bdfe2520983	application/xml	4999
 Open HD Colussi DS 2017 EC.txt	Open_HD_Colussi_DS_2017_EC.txt.d877d63d0edc	application/xml	4789
@@ -23207,7 +23207,7 @@ Open HD Krueger DS 2018 Worlds.txt	Open_HD_Krueger_DS_2018_Worlds.txt.ef9c431b68
 Open HD Krueger DS 2019 EGP.txt	Open_HD_Krueger_DS_2019_EGP.txt.8f334c604982	application/xml	4851
 Open HD Littauer DS 2018 Worlds.txt	Open_HD_Littauer_DS_2018_Worlds.txt.955fe76280bb	application/xml	4623
 Open HD Lund DS 2016 MPC.txt	Open_HD_Lund_DS_2016_MPC.txt.70e74a2779d9	application/xml	5610
-Open HD Lush DS 2016 Worlds.txt	Open_HD_Lush_DS_2016_Worlds.txt.cee9b67f6d5a	application/xml	6427
+Open HD Lush DS 2016 Worlds.txt	Open_HD_Lush_DS_2016_Worlds.txt.cee9b67f6d5a	application/xml	6253
 Open HD Mack DS 2015 MPC.txt	Open_HD_Mack_DS_2015_MPC.txt.9096523e0d26	application/xml	6250
 Open HD Mack DS 2015 Worlds.txt	Open_HD_Mack_DS_2015_Worlds.txt.3bbf739069e2	application/xml	6421
 Open HD Mack DS 2018 MPC.txt	Open_HD_Mack_DS_2018_MPC.txt.37fccafc2190	application/xml	4906
@@ -23239,7 +23239,7 @@ Open HD Rowlands DS 2016 EC.txt	Open_HD_Rowlands_DS_2016_EC.txt	application/xml	
 Open HD Rowlands DS 2018 EC.txt	Open_HD_Rowlands_DS_2018_EC.txt.52fc70652867	application/xml	4821
 Open HD Rubin DS 2016 MPC.txt	Open_HD_Rubin_DS_2016_MPC.txt.68c461712959	application/xml	5815
 Open HD Schmaltz DS 2015 MPC.txt	Open_HD_Schmaltz_DS_2015_MPC.txt.c29977504884	application/xml	6286
-Open HD Shaw DS 2015 TMW.txt	Open_HD_Shaw_DS_2015_TMW.txt.5e77202fb988	application/xml	6543
+Open HD Shaw DS 2015 TMW.txt	Open_HD_Shaw_DS_2015_TMW.txt.5e77202fb988	application/xml	5849
 Open HD Shaw DS 2015 Worlds.txt	Open_HD_Shaw_DS_2015_Worlds.txt.84106b07cc5b	application/xml	6543
 Open HD Sieber DS 2018 EC.txt	Open_HD_Sieber_DS_2018_EC.txt.b9b1b3beb413	application/xml	4809
 Open HD Skilton DS 2015 TMW 2.txt	Open_HD_Skilton_DS_2015_TMW_2.txt.3ae384678cfc	application/xml	5557
@@ -23255,7 +23255,7 @@ Open HD Smith DS 2020 Worlds D1.txt	Open_HD_Smith_DS_2020_Worlds_D1.txt	applicat
 Open HD Smolarek DS 2016 EC.txt	Open_HD_Smolarek_DS_2016_EC.txt.94e9456e53d4	application/xml	6274
 Open HD Smolarek DS 2018 EC.txt	Open_HD_Smolarek_DS_2018_EC.txt.c079dbbfa271	application/xml	4941
 Open HD Smolarek DS 2019 Worlds.txt	Open_HD_Smolarek_DS_2019_Worlds.txt.fb771045017b	application/xml	4979
-Open HD Sokol DS 2015 Worlds.txt	Open_HD_Sokol_DS_2015_Worlds.txt.bcada4bdb821	application/xml	6255
+Open HD Sokol DS 2015 Worlds.txt	Open_HD_Sokol_DS_2015_Worlds.txt.bcada4bdb821	application/xml	6236
 Open HD Sokol DS 2020 Worlds D1.txt	Open_HD_Sokol_DS_2020_Worlds_D1.txt	application/xml	4915
 Open HD Speight DS 2018 MPC.txt	Open_HD_Speight_DS_2018_MPC.txt.51c4564578c2	application/xml	4884
 Open HD Terwilliger DS 2016 MPC 2.txt	Open_HD_Terwilliger_DS_2016_MPC_2.txt.12c7105f4d46	application/xml	6587
@@ -23268,7 +23268,7 @@ Open HD Turner DS 2019 MPC.txt	Open_HD_Turner_DS_2019_MPC.txt.e97a93b22627	appli
 Open HD Vanderhaegen DS 2018 MPC.txt	Open_HD_Vanderhaegen_DS_2018_MPC.txt.77952267dcf5	application/xml	4921
 Open HD Vries DS 2018 MPC.txt	Open_HD_Vries_DS_2018_MPC.txt.5bc9686bcea0	application/xml	4907
 Open HD Wachowiak DS 2015 EC.txt	Open_HD_Wachowiak_DS_2015_EC.txt.e0a8ce8a2049	application/xml	6246
-Open HD Walsh DS 2015 MPC.txt	Open_HD_Walsh_DS_2015_MPC.txt.a71ed19606d5	application/xml	5663
+Open HD Walsh DS 2015 MPC.txt	Open_HD_Walsh_DS_2015_MPC.txt.a71ed19606d5	application/xml	6371
 Open HD Westergard DS 2018 MPC.txt	Open_HD_Westergard_DS_2018_MPC.txt.6fa924d49283	application/xml	4948
 Open HD Yaeger DS 2021 Worlds D1.txt	Open_HD_Yaeger_DS_2021_Worlds_D1.txt	application/xml	5033
 Open HD Yim DS 2017 EGP.txt	Open_HD_Yim_DS_2017_EGP.txt.e981977c9f59	application/xml	5014
@@ -23544,7 +23544,7 @@ Open ISB Fred DS 2018 EGP.txt	Open_ISB_Fred_DS_2018_EGP.txt.e0b4a58e7c82	applica
 Open ISB Fred DS 2018 MPC.txt	Open_ISB_Fred_DS_2018_MPC.txt.8ab982764c87	application/xml	4908
 Open ISB Fred DS 2019 MPC.txt	Open_ISB_Fred_DS_2019_MPC.txt.9683f6f8aed3	application/xml	4755
 Open ISB Fred DS 2020 Texas.txt	Open_ISB_Fred_DS_2020_Texas.txt	application/xml	4719
-Open ISB Haid DS 2016 EC.txt	Open_ISB_Haid_DS_2016_EC.txt.222996c4528b	application/xml	6180
+Open ISB Haid DS 2016 EC.txt	Open_ISB_Haid_DS_2016_EC.txt.222996c4528b	application/xml	6442
 Open ISB Haid DS 2017 TMW.txt	Open_ISB_Haid_DS_2017_TMW.txt.d99df2dd4acb	application/xml	4614
 Open ISB Haid DS 2017 Worlds.txt	Open_ISB_Haid_DS_2017_Worlds.txt.ef040e14a0ba	application/xml	4728
 Open ISB Harrison-Trainor DS 2020 Te 2.txt	Open_ISB_Harrison-Trainor_DS_2020_Te_2.txt	application/xml	4698
@@ -23655,7 +23655,7 @@ Open Imperial Entanglements Harpster 2.txt	Open_Imperial_Entanglements_Harpster_
 Open Imperial Entanglements Harpster 3.txt	Open_Imperial_Entanglements_Harpster_3.txt.23694e3a7f89	application/xml	4695
 Open Imperial Entanglements Harpster DS.txt	Open_Imperial_Entanglements_Harpster_DS.txt.7b0b18a5b21e	application/xml	5667
 Open Imperial Entanglements Harrison 2.txt	Open_Imperial_Entanglements_Harrison_2.txt.fa1dc2a36541	application/xml	6257
-Open Imperial Entanglements Harrison-Tra.txt	Open_Imperial_Entanglements_Harrison-Tra.txt.9c3eefd4c48f	application/xml	6409
+Open Imperial Entanglements Harrison-Tra.txt	Open_Imperial_Entanglements_Harrison-Tra.txt.9c3eefd4c48f	application/xml	6088
 Open Imperial Entanglements Heffner DS.txt	Open_Imperial_Entanglements_Heffner_DS.txt.9611a87de3c2	application/xml	6184
 Open Imperial Entanglements Heine DS.txt	Open_Imperial_Entanglements_Heine_DS.txt.c35558db97ef	application/xml	4829
 Open Imperial Entanglements Hendon D 2.txt	Open_Imperial_Entanglements_Hendon_D_2.txt.93af1243f0c1	application/xml	5608
@@ -23685,7 +23685,7 @@ Open Imperial Entanglements Kwart DS.txt	Open_Imperial_Entanglements_Kwart_DS.tx
 Open Imperial Entanglements Lam DS 2018.txt	Open_Imperial_Entanglements_Lam_DS_2018.txt.fcfa50cf795a	application/xml	4727
 Open Imperial Entanglements Lavigne DS 2020 TMW Pods.txt	Open_Imperial_Entanglements_Lavigne_DS_2020_TMW_Pods.txt	application/xml	4686
 Open Imperial Entanglements Lingrell 2.txt	Open_Imperial_Entanglements_Lingrell_2.txt.a5d0a6b8cfa4	application/xml	6156
-Open Imperial Entanglements Lingrell DS.txt	Open_Imperial_Entanglements_Lingrell_DS.txt.683d32bd0a26	application/xml	6585
+Open Imperial Entanglements Lingrell DS.txt	Open_Imperial_Entanglements_Lingrell_DS.txt.683d32bd0a26	application/xml	6179
 Open Imperial Entanglements Mack DS 2017.txt	Open_Imperial_Entanglements_Mack_DS_2017.txt.5390ffd15735	application/xml	4762
 Open Imperial Entanglements Meijssen DS.txt	Open_Imperial_Entanglements_Meijssen_DS.txt.e268d1f1e104	application/xml	6074
 Open Imperial Entanglements Moss DS 2018.txt	Open_Imperial_Entanglements_Moss_DS_2018.txt.ecd48f6194a2	application/xml	4803
@@ -23711,7 +23711,7 @@ Open Imperial Entanglements Skwara D 2.txt	Open_Imperial_Entanglements_Skwara_D_
 Open Imperial Entanglements Skwara D 3.txt	Open_Imperial_Entanglements_Skwara_D_3.txt.4b6dd372fc51	application/xml	4769
 Open Imperial Entanglements Skwara D 4.txt	Open_Imperial_Entanglements_Skwara_D_4.txt.72d3482e1672	application/xml	4728
 Open Imperial Entanglements Skwara D 5.txt	Open_Imperial_Entanglements_Skwara_D_5.txt.0176f1cd3ccc	application/xml	4692
-Open Imperial Entanglements Skwara DS.txt	Open_Imperial_Entanglements_Skwara_DS.txt.6c8de01e4350	application/xml	6036
+Open Imperial Entanglements Skwara DS.txt	Open_Imperial_Entanglements_Skwara_DS.txt.6c8de01e4350	application/xml	6156
 Open Imperial Entanglements Szklenski DS.txt	Open_Imperial_Entanglements_Szklenski_DS.txt.efa90131ee32	application/xml	4814
 Open Imperial Entanglements Tashima DS.txt	Open_Imperial_Entanglements_Tashima_DS.txt.561a59e2e4c3	application/xml	4771
 Open Imperial Entanglements Thompson DS.txt	Open_Imperial_Entanglements_Thompson_DS.txt.643b9db19555	application/xml	4897
@@ -23979,7 +23979,7 @@ Open QMC Romano LS 2017 EGP.txt	Open_QMC_Romano_LS_2017_EGP.txt.4439e351a23b	app
 Open QMC Santosuosso LS 2023 San.txt	Open_QMC_Santosuosso_LS_2023_San.txt	application/xml	4773
 Open QMC Sauvageau LS 2017 Worlds.txt	Open_QMC_Sauvageau_LS_2017_Worlds.txt.7ed97b24baad	application/xml	5073
 Open QMC Skilton LS 2015 Worlds.txt	Open_QMC_Skilton_LS_2015_Worlds.txt.53df6ca87678	application/xml	6088
-Open QMC Skwara LS 2015 EC.txt	Open_QMC_Skwara_LS_2015_EC.txt.f41577bb0109	application/xml	6977
+Open QMC Skwara LS 2015 EC.txt	Open_QMC_Skwara_LS_2015_EC.txt.f41577bb0109	application/xml	6525
 Open QMC Skwara LS 2016 EC.txt	Open_QMC_Skwara_LS_2016_EC.txt	application/xml	6273
 Open QMC Skwara LS 2020 Worlds D1.txt	Open_QMC_Skwara_LS_2020_Worlds_D1.txt	application/xml	4916
 Open QMC Skwara LS 2020 Worlds D2.txt	Open_QMC_Skwara_LS_2020_Worlds_D2.txt	application/xml	4774
@@ -24084,7 +24084,7 @@ Open SYCFA Fred DS 2015 MPC.txt	Open_SYCFA_Fred_DS_2015_MPC.txt.cf64b1f256ce	app
 Open SYCFA Fred DS 2015 Worlds.txt	Open_SYCFA_Fred_DS_2015_Worlds.txt.f66bda42e8dd	application/xml	6140
 Open SYCFA Gardner DS 2018 Worlds.txt	Open_SYCFA_Gardner_DS_2018_Worlds.txt.1d79796b7c5c	application/xml	4922
 Open SYCFA Haid DS 2015 MPC.txt	Open_SYCFA_Haid_DS_2015_MPC.txt.d33c92b35095	application/xml	5618
-Open SYCFA Harpster DS 2015 SDGP.txt	Open_SYCFA_Harpster_DS_2015_SDGP.txt.9d6db69637ef	application/xml	6332
+Open SYCFA Harpster DS 2015 SDGP.txt	Open_SYCFA_Harpster_DS_2015_SDGP.txt.9d6db69637ef	application/xml	5722
 Open SYCFA Holtet DS 2018 EC.txt	Open_SYCFA_Holtet_DS_2018_EC.txt.bdb594452870	application/xml	4946
 Open SYCFA Howard DS 2015 SDGP.txt	Open_SYCFA_Howard_DS_2015_SDGP.txt.a3fc9d71c899	application/xml	6490
 Open SYCFA Jellison DS 2015 SDGP.txt	Open_SYCFA_Jellison_DS_2015_SDGP.txt.9230218f725d	application/xml	5662
@@ -24350,7 +24350,7 @@ Open TRM Tartaglione LS 2017 MPC.txt	Open_TRM_Tartaglione_LS_2017_MPC.txt.75c56d
 Open TRM Terwilliger LS 2018 Worlds.txt	Open_TRM_Terwilliger_LS_2018_Worlds.txt.0dad5ae61d60	application/xml	4947
 Open TRM Thornton LS 2015 SDGP.txt	Open_TRM_Thornton_LS_2015_SDGP.txt.016d1a0b0ed4	application/xml	6244
 Open TRM Trunzo LS 2017 Worlds.txt	Open_TRM_Trunzo_LS_2017_Worlds.txt.15d367daded6	application/xml	4938
-Open TRM Vanderhaegen LS 2015 EC.txt	Open_TRM_Vanderhaegen_LS_2015_EC.txt.52600d7ec9f8	application/xml	6235
+Open TRM Vanderhaegen LS 2015 EC.txt	Open_TRM_Vanderhaegen_LS_2015_EC.txt.52600d7ec9f8	application/xml	5706
 Open TRM Vos LS 2018 EC.txt	Open_TRM_Vos_LS_2018_EC.txt.f674c594457a	application/xml	5046
 Open TRM Vos LS 2018 MPC.txt	Open_TRM_Vos_LS_2018_MPC.txt.c522d3004e00	application/xml	4871
 Open TRM Vos LS 2019 EC.txt	Open_TRM_Vos_LS_2019_EC.txt.3a94bd277a60	application/xml	4868
@@ -24507,7 +24507,7 @@ Open This Is Getting Out Of Hand Sha 2.txt	Open_This_Is_Getting_Out_Of_Hand_Sha_
 Open This Is Getting Out Of Hand Sha 3.txt	Open_This_Is_Getting_Out_Of_Hand_Sha_3.txt.75d608574131	application/xml	6232
 Open This Is Getting Out Of Hand Shaw LS.txt	Open_This_Is_Getting_Out_Of_Hand_Shaw_LS.txt.e82e3f6cdbd0	application/xml	5617
 Open This Is Getting Out Of Hand Smith L.txt	Open_This_Is_Getting_Out_Of_Hand_Smith_L.txt.e351e9efcf3d	application/xml	6331
-Open This Is Getting Out Of Hand Smolare.txt	Open_This_Is_Getting_Out_Of_Hand_Smolare.txt.19488739d7d8	application/xml	6441
+Open This Is Getting Out Of Hand Smolare.txt	Open_This_Is_Getting_Out_Of_Hand_Smolare.txt.19488739d7d8	application/xml	6206
 Open This Is Getting Out Of Hand Sokol L.txt	Open_This_Is_Getting_Out_Of_Hand_Sokol_L.txt.a0ad26d33c73	application/xml	5496
 Open This Is Getting Out Of Hand Ter 2.txt	Open_This_Is_Getting_Out_Of_Hand_Ter_2.txt.4c5d8a59ffe7	application/xml	6256
 Open This Is Getting Out Of Hand Terwill.txt	Open_This_Is_Getting_Out_Of_Hand_Terwill.txt.407b81d2b636	application/xml	5887
@@ -24570,7 +24570,7 @@ Open Vile Kessling DS 2017 TMW.txt	Open_Vile_Kessling_DS_2017_TMW.txt.9102c82ab3
 Open Vile Kessling DS 2017 Worlds.txt	Open_Vile_Kessling_DS_2017_Worlds.txt.d0d69133faf0	application/xml	4946
 Open Vile Kessling DS 2018 Nats.txt	Open_Vile_Kessling_DS_2018_Nats.txt.585520af9960	application/xml	4850
 Open Vile Lund DS 2018 Worlds.txt	Open_Vile_Lund_DS_2018_Worlds.txt.7ea7a286f8d4	application/xml	5038
-Open Vile Meijssen DS 2016 EC.txt	Open_Vile_Meijssen_DS_2016_EC.txt.8b0dc7585917	application/xml	6158
+Open Vile Meijssen DS 2016 EC.txt	Open_Vile_Meijssen_DS_2016_EC.txt.8b0dc7585917	application/xml	6161
 Open Vile Meijssen DS 2017 EC.txt	Open_Vile_Meijssen_DS_2017_EC.txt.1167529fb6ea	application/xml	4976
 Open Vile Morosoff DS 2017 EGP.txt	Open_Vile_Morosoff_DS_2017_EGP.txt.578720896805	application/xml	4690
 Open Vile Morosoff DS 2018 EGP.txt	Open_Vile_Morosoff_DS_2018_EGP.txt.a4e038dfe22f	application/xml	4891
@@ -24684,7 +24684,7 @@ Open WYS Krueger LS 2016 MPC.txt	Open_WYS_Krueger_LS_2016_MPC.txt.275b31e6e8e7	a
 Open WYS Krueger LS 2020 EGP.txt	Open_WYS_Krueger_LS_2020_EGP.txt.64e5ac76b624	application/xml	4938
 Open WYS Larsen LS 2018 EC.txt	Open_WYS_Larsen_LS_2018_EC.txt.ca889d35b3ef	application/xml	4836
 Open WYS Lutz LS 2020 Worlds D2.txt	Open_WYS_Lutz_LS_2020_Worlds_D2.txt	application/xml	4944
-Open WYS Mack LS 2015 Worlds.txt	Open_WYS_Mack_LS_2015_Worlds.txt.053458a5338c	application/xml	6354
+Open WYS Mack LS 2015 Worlds.txt	Open_WYS_Mack_LS_2015_Worlds.txt.053458a5338c	application/xml	5369
 Open WYS Mack LS 2021 Worlds D1.txt	Open_WYS_Mack_LS_2021_Worlds_D1.txt	application/xml	5087
 Open WYS McFarland LS 2017 Nats.txt	Open_WYS_McFarland_LS_2017_Nats.txt.9ace19b6b9fd	application/xml	4846
 Open WYS Mears LS 2016 TMW.txt	Open_WYS_Mears_LS_2016_TMW.txt.3f2a58cccec4	application/xml	6399
@@ -24710,7 +24710,7 @@ Open WYS Schmaltz LS 2016 MPC.txt	Open_WYS_Schmaltz_LS_2016_MPC.txt.3182df91da57
 Open WYS Scott LS 2015 Worlds.txt	Open_WYS_Scott_LS_2015_Worlds.txt.e4738758c826	application/xml	5397
 Open WYS Scott LS 2016 MPC.txt	Open_WYS_Scott_LS_2016_MPC.txt.d24a168e7626	application/xml	6482
 Open WYS Scott LS 2018 MPC.txt	Open_WYS_Scott_LS_2018_MPC.txt.f8564d7dcaac	application/xml	5091
-Open WYS Shaw LS 2016 TMW.txt	Open_WYS_Shaw_LS_2016_TMW.txt.550d2f5677a4	application/xml	7165
+Open WYS Shaw LS 2016 TMW.txt	Open_WYS_Shaw_LS_2016_TMW.txt.550d2f5677a4	application/xml	6447
 Open WYS Shaw LS 2016 Worlds.txt	Open_WYS_Shaw_LS_2016_Worlds.txt.8f2ee06c6750	application/xml	6503
 Open WYS Smolarek LS 2016 EC.txt	Open_WYS_Smolarek_LS_2016_EC.txt.0e2a9abeaba7	application/xml	5476
 Open WYS Speight LS 2017 TMW.txt	Open_WYS_Speight_LS_2017_TMW.txt.c8b67cba67bb	application/xml	4861
@@ -24727,7 +24727,7 @@ Open WYS VanDriel LS 2015 Worlds.txt	Open_WYS_VanDriel_LS_2015_Worlds.txt.4cb721
 Open WYS Veasey LS 2017 Nats.txt	Open_WYS_Veasey_LS_2017_Nats.txt.28cb718440a1	application/xml	4757
 Open WYS Wallin LS 2015 Worlds.txt	Open_WYS_Wallin_LS_2015_Worlds.txt.e3cbe2f0aac7	application/xml	5443
 Open WYS Westergard LS 2015 TMW 2.txt	Open_WYS_Westergard_LS_2015_TMW_2.txt.45cdfa01011c	application/xml	5521
-Open WYS Westergard LS 2015 TMW.txt	Open_WYS_Westergard_LS_2015_TMW.txt.f72821102535	application/xml	5521
+Open WYS Westergard LS 2015 TMW.txt	Open_WYS_Westergard_LS_2015_TMW.txt.f72821102535	application/xml	6416
 Open WYS Westergard LS 2015 Worlds.txt	Open_WYS_Westergard_LS_2015_Worlds.txt.28474f4f76af	application/xml	6445
 Open WYS Westergard LS 2016 MPC.txt	Open_WYS_Westergard_LS_2016_MPC.txt.96516a49a266	application/xml	6423
 Open WYS Westergard LS 2017 EGP.txt	Open_WYS_Westergard_LS_2017_EGP.txt	application/xml	4916
@@ -24752,9 +24752,9 @@ Open Watto Chien DS 2020 Worlds D1.txt	Open_Watto_Chien_DS_2020_Worlds_D1.txt	ap
 Open Watto Olson DS 2020 Worlds D2.txt	Open_Watto_Olson_DS_2020_Worlds_D2.txt	application/xml	4859
 Open Watto Skwara DS 2020 Worlds D2.txt	Open_Watto_Skwara_DS_2020_Worlds_D2.txt	application/xml	4795
 Open Watto Squirlock DS 2020 Worlds D1.txt	Open_Watto_Squirlock_DS_2020_Worlds_D1.txt	application/xml	4880
-Open We Have A Plan Aldred LS 2015.txt	Open_We_Have_A_Plan_Aldred_LS_2015.txt.70c42092409d	application/xml	5783
+Open We Have A Plan Aldred LS 2015.txt	Open_We_Have_A_Plan_Aldred_LS_2015.txt.70c42092409d	application/xml	5469
 Open We Have A Plan Baity LS 2020 Texas.txt	Open_We_Have_A_Plan_Baity_LS_2020_Texas.txt	application/xml	4977
-Open We Have A Plan Bansal LS 2015 MPC.txt	Open_We_Have_A_Plan_Bansal_LS_2015_MPC.txt.b687abd28a74	application/xml	6366
+Open We Have A Plan Bansal LS 2015 MPC.txt	Open_We_Have_A_Plan_Bansal_LS_2015_MPC.txt.b687abd28a74	application/xml	5474
 Open We Have A Plan Branch LS 2018 EC.txt	Open_We_Have_A_Plan_Branch_LS_2018_EC.txt.69fee79672f8	application/xml	4945
 Open We Have A Plan Chu LS 2016 EGP.txt	Open_We_Have_A_Plan_Chu_LS_2016_EGP.txt	application/xml	6479
 Open We Have A Plan Chu LS 2016 MPC.txt	Open_We_Have_A_Plan_Chu_LS_2016_MPC.txt.8dae2de0687d	application/xml	6374
@@ -29383,7 +29383,7 @@ POVS1 Court Wright LS 2002 DeckTech.txt	POVS1_Court_Wright_LS_2002_DeckTech.txt	
 POVS1 Deal Atkin DS 2002 DeckTech.txt	POVS1_Deal_Atkin_DS_2002_DeckTech.txt	application/xml	5185
 POVS1 Deal Bastard DS 2002 ThisDeal.txt	POVS1_Deal_Bastard_DS_2002_ThisDeal.txt	application/xml	4777
 POVS1 Deal Frankino DS 2001 DeckTech.txt	POVS1_Deal_Frankino_DS_2001_DeckTech.txt	application/xml	4759
-POVS1 Deal GPNA DS 2002 ThisDeal.txt	POVS1_Deal_GPNA_DS_2002_ThisDeal.txt	application/xml	5118
+POVS1 Deal GPNA DS 2002 ThisDeal.txt	POVS1_Deal_GPNA_DS_2002_ThisDeal.txt	application/xml	4777
 POVS1 Deal Gillman DS 2002 DeckTech.txt	POVS1_Deal_Gillman_DS_2002_DeckTech.txt.09ab576759e3	application/xml	4617
 POVS1 Deal Hoth DS 2003 GPN.txt	POVS1_Deal_Hoth_DS_2003_GPN.txt	application/xml	6263
 POVS1 Deal Hoth DS 2004 GPN.txt	POVS1_Deal_Hoth_DS_2004_GPN.txt	application/xml	6289
@@ -29515,7 +29515,7 @@ POVS1 Legal Kline DS 2002 DeckTech.txt	POVS1_Legal_Kline_DS_2002_DeckTech.txt	ap
 POVS1 Legal Martin DS 2002 DeckTech.txt	POVS1_Legal_Martin_DS_2002_DeckTech.txt	application/xml	4513
 POVS1 Legal Seymour DS 2002 DeckTech.txt	POVS1_Legal_Seymour_DS_2002_DeckTech.txt	application/xml	5180
 POVS1 Legal Taylor DS 2002 DeckTech.txt	POVS1_Legal_Taylor_DS_2002_DeckTech.txt	application/xml	5739
-POVS1 Legal icebreath DS 2003 GPN.txt	POVS1_Legal_icebreath_DS_2003_GPN.txt	application/xml	4489
+POVS1 Legal icebreath DS 2003 GPN.txt	POVS1_Legal_icebreath_DS_2003_GPN.txt	application/xml	5147
 POVS1 Legal icebreath DS 2004 GPN.txt	POVS1_Legal_icebreath_DS_2004_GPN.txt	application/xml	5062
 POVS1 Legal karrde DS 2003 BlueChee.txt	POVS1_Legal_karrde_DS_2003_BlueChee.txt	application/xml	4804
 POVS1 Legal karrde DS 2003 GPN.txt	POVS1_Legal_karrde_DS_2003_GPN.txt	application/xml	5401
@@ -29679,7 +29679,7 @@ POVS1 WYS Fush LS 2003 MyOwnWYS.txt	POVS1_WYS_Fush_LS_2003_MyOwnWYS.txt	applicat
 POVS1 WYS Li LS 2002 DeckTech.txt	POVS1_WYS_Li_LS_2002_DeckTech.txt	application/xml	5029
 POVS1 WYS McCombie LS 2002 DeckTech.txt	POVS1_WYS_McCombie_LS_2002_DeckTech.txt	application/xml	4772
 POVS1 WYS Seymour LS 2002 DeckTech.txt	POVS1_WYS_Seymour_LS_2002_DeckTech.txt.30ec2ec385dd	application/xml	5872
-POVS1 WYS Tino LS 2002 VSCWYSwi.txt	POVS1_WYS_Tino_LS_2002_VSCWYSwi.txt	application/xml	4592
+POVS1 WYS Tino LS 2002 VSCWYSwi.txt	POVS1_WYS_Tino_LS_2002_VSCWYSwi.txt	application/xml	6207
 POVS1 WYS Warren LS 2001 DeckTech.txt	POVS1_WYS_Warren_LS_2001_DeckTech.txt	application/xml	5647
 POVS1 WYS big chief04 LS 2003 GPN.txt	POVS1_WYS_big_chief04_LS_2003_GPN.txt	application/xml	4433
 POVS1 WYS comando LS 2002 DeckTech.txt	POVS1_WYS_comando_LS_2002_DeckTech.txt	application/xml	4865
@@ -29739,7 +29739,7 @@ POVS2 BHBM spideyguy0 DS 2002 GPN.txt	POVS2_BHBM_spideyguy0_DS_2002_GPN.txt	appl
 POVS2 BHBM spideyguy0 DS 2003 GPN.txt	POVS2_BHBM_spideyguy0_DS_2003_GPN.txt	application/xml	5264
 POVS2 BHBM well. DS 2002 GPN.txt	POVS2_BHBM_well._DS_2002_GPN.txt	application/xml	5208
 POVS2 Big One Asteroid Cave Or Space Sl.txt	POVS2_Big_One_Asteroid_Cave_Or_Space_Sl.txt	application/xml	4117
-POVS2 CCT Leezeldafuzz DS 2003 LeesCarb.txt	POVS2_CCT_Leezeldafuzz_DS_2003_LeesCarb.txt	application/xml	5410
+POVS2 CCT Leezeldafuzz DS 2003 LeesCarb.txt	POVS2_CCT_Leezeldafuzz_DS_2003_LeesCarb.txt	application/xml	4554
 POVS2 CCT Vader1000 DS 2003 GPN.txt	POVS2_CCT_Vader1000_DS_2003_GPN.txt	application/xml	5349
 POVS2 CCT cirone a03 DS 2002 GPN.txt	POVS2_CCT_cirone_a03_DS_2002_GPN.txt	application/xml	5097
 POVS2 CDB OpusThePenguin DS 2004 GPN.txt	POVS2_CDB_OpusThePenguin_DS_2004_GPN.txt	application/xml	4860
@@ -29775,7 +29775,7 @@ POVS2 Fun With TIEs v5.0 Hoth DS 2003.txt	POVS2_Fun_With_TIEs_v5.0_Hoth_DS_2003.
 POVS2 Fun with TIEs v7.0 Hoth DS 2003.txt	POVS2_Fun_with_TIEs_v7.0_Hoth_DS_2003.txt	application/xml	5911
 POVS2 HB Tino LS 2002 GPN.txt	POVS2_HB_Tino_LS_2002_GPN.txt	application/xml	5107
 POVS2 HB challenger LS 2003 GPN.txt	POVS2_HB_challenger_LS_2003_GPN.txt	application/xml	5715
-POVS2 HB swcironecg LS 2002 GPN.txt	POVS2_HB_swcironecg_LS_2002_GPN.txt	application/xml	5388
+POVS2 HB swcironecg LS 2002 GPN.txt	POVS2_HB_swcironecg_LS_2002_GPN.txt	application/xml	4216
 POVS2 HB swcironecg LS 2003 HiddenBa.txt	POVS2_HB_swcironecg_LS_2003_HiddenBa.txt	application/xml	4819
 POVS2 HD Lusankya DS 2003 GPN.txt	POVS2_HD_Lusankya_DS_2003_GPN.txt	application/xml	5925
 POVS2 HD Warren DS 2002 DeckTech.txt	POVS2_HD_Warren_DS_2002_DeckTech.txt	application/xml	6111
@@ -29789,7 +29789,7 @@ POVS2 Hoth Defensive Perimeter (3rd Mar.txt	POVS2_Hoth_Defensive_Perimeter_(3rd_
 POVS2 Hoth Ice Plains (5th Marker) Shad.txt	POVS2_Hoth_Ice_Plains_(5th_Marker)_Shad.txt	application/xml	5289
 POVS2 Hoth Ice Plains (5th Marker) Shew ReEntryA.txt	POVS2_Hoth_Ice_Plains_(5th_Marker)_Shew_ReEntryA.txt	application/xml	5442
 POVS2 Hoth Ice Plains (5th Marker) Shew.txt	POVS2_Hoth_Ice_Plains_(5th_Marker)_Shew.txt	application/xml	5660
-POVS2 Hoth Ice Plains (5th Marker) tyra.txt	POVS2_Hoth_Ice_Plains_(5th_Marker)_tyra.txt	application/xml	4544
+POVS2 Hoth Ice Plains (5th Marker) tyra.txt	POVS2_Hoth_Ice_Plains_(5th_Marker)_tyra.txt	application/xml	4862
 POVS2 I Shall Enjoy Watching You Die kpi.txt	POVS2_I_Shall_Enjoy_Watching_You_Die_kpi.txt	application/xml	4526
 POVS2 IOcc 100000101 DS 2003 GPN.txt	POVS2_IOcc_100000101_DS_2003_GPN.txt	application/xml	5920
 POVS2 IOcc 100000101 DS 2003 MaximumF.txt	POVS2_IOcc_100000101_DS_2003_MaximumF.txt	application/xml	6211
@@ -29884,7 +29884,7 @@ POVS2 TRM McCombie LS 2002 DeckTech.txt	POVS2_TRM_McCombie_LS_2002_DeckTech.txt	
 POVS2 TatJP Mann DS 2002 DeckTech.txt	POVS2_TatJP_Mann_DS_2002_DeckTech.txt	application/xml	4831
 POVS2 Tatooine Docking Bay 94 Figrin DS.txt	POVS2_Tatooine_Docking_Bay_94_Figrin_DS.txt	application/xml	5929
 POVS2 Tatooine Jabba's Palace Admiral S.txt	POVS2_Tatooine_Jabba's_Palace_Admiral_S.txt	application/xml	4721
-POVS2 Tatooine Mos Eisley AdmiralThrawn TuskenSa.txt	POVS2_Tatooine_Mos_Eisley_AdmiralThrawn_TuskenSa.txt	application/xml	4895
+POVS2 Tatooine Mos Eisley AdmiralThrawn TuskenSa.txt	POVS2_Tatooine_Mos_Eisley_AdmiralThrawn_TuskenSa.txt	application/xml	4965
 POVS2 The Ultimate Power In The Universe.txt	POVS2_The_Ultimate_Power_In_The_Universe.txt	application/xml	4898
 POVS2 Vile Carulli DS 2002 DeckTech.txt	POVS2_Vile_Carulli_DS_2002_DeckTech.txt	application/xml	6212
 POVS2 Vile Felth DS 2002 GPN.txt	POVS2_Vile_Felth_DS_2002_GPN.txt	application/xml	6001
@@ -29896,7 +29896,7 @@ POVS2 WHT Lusankya LS 2002 GPN.txt	POVS2_WHT_Lusankya_LS_2002_GPN.txt	applicatio
 POVS2 WHT Lusankya LS 2002 RevisedW.txt	POVS2_WHT_Lusankya_LS_2002_RevisedW.txt	application/xml	5160
 POVS2 WHT Lusankya LS 2003 LSLSC.txt	POVS2_WHT_Lusankya_LS_2003_LSLSC.txt	application/xml	5127
 POVS2 WYS Mann LS 2002 DeckTech.txt	POVS2_WYS_Mann_LS_2002_DeckTech.txt	application/xml	4927
-POVS2 WYS Shewski LS 2003 GPN.txt	POVS2_WYS_Shewski_LS_2003_GPN.txt	application/xml	5561
+POVS2 WYS Shewski LS 2003 GPN.txt	POVS2_WYS_Shewski_LS_2003_GPN.txt	application/xml	4484
 POVS2 WYS icebreath LS 2003 GPN.txt	POVS2_WYS_icebreath_LS_2003_GPN.txt	application/xml	4497
 POVS3 AOBS 100000101 DS 2003 Shadowso 4800.txt	POVS3_AOBS_100000101_DS_2003_Shadowso_4800.txt	application/xml	4278
 POVS3 AOBS 100000101 DS 2003 Shadowso.txt	POVS3_AOBS_100000101_DS_2003_Shadowso.txt	application/xml	4252
@@ -29904,14 +29904,14 @@ POVS3 AOBS AdmiralThrawn36 DS 2003 GPN.txt	POVS3_AOBS_AdmiralThrawn36_DS_2003_GP
 POVS3 AOBS AdmiralThrawn36 DS 2003 InfoAgen.txt	POVS3_AOBS_AdmiralThrawn36_DS_2003_InfoAgen.txt	application/xml	5316
 POVS3 AOBS Assassin DS 2003 GPN.txt	POVS3_AOBS_Assassin_DS_2003_GPN.txt	application/xml	5454
 POVS3 AOBS Darkelf2000 DS 2003 BlackSun 4775.txt	POVS3_AOBS_Darkelf2000_DS_2003_BlackSun_4775.txt	application/xml	4516
-POVS3 AOBS Darkelf2000 DS 2003 BlackSun.txt	POVS3_AOBS_Darkelf2000_DS_2003_BlackSun.txt	application/xml	4365
+POVS3 AOBS Darkelf2000 DS 2003 BlackSun.txt	POVS3_AOBS_Darkelf2000_DS_2003_BlackSun.txt	application/xml	5526
 POVS3 AOBS Hoth DS 2003 GPN.txt	POVS3_AOBS_Hoth_DS_2003_GPN.txt	application/xml	4190
 POVS3 AOBS Kun DS 2003 Vengence.txt	POVS3_AOBS_Kun_DS_2003_Vengence.txt	application/xml	4451
 POVS3 AOBS Revelation DS 2003 DarkerNo 4740.txt	POVS3_AOBS_Revelation_DS_2003_DarkerNo_4740.txt	application/xml	5037
 POVS3 AOBS Revelation DS 2003 GPN.txt	POVS3_AOBS_Revelation_DS_2003_GPN.txt	application/xml	5307
 POVS3 AOBS Shewski DS 2003 GPN.txt	POVS3_AOBS_Shewski_DS_2003_GPN.txt	application/xml	4235
 POVS3 AOBS TheOutlawTorn DS 2003 GPN.txt	POVS3_AOBS_TheOutlawTorn_DS_2003_GPN.txt	application/xml	4159
-POVS3 AOBS challenger DS 2003 GPN.txt	POVS3_AOBS_challenger_DS_2003_GPN.txt	application/xml	6573
+POVS3 AOBS challenger DS 2003 GPN.txt	POVS3_AOBS_challenger_DS_2003_GPN.txt	application/xml	5575
 POVS3 AOBS dude DS 2003 GPN.txt	POVS3_AOBS_dude_DS_2003_GPN.txt	application/xml	5525
 POVS3 AOBS icebreath DS 2003 BlackSun.txt	POVS3_AOBS_icebreath_DS_2003_BlackSun.txt	application/xml	6014
 POVS3 AOBS icebreath DS 2003 GPN.txt	POVS3_AOBS_icebreath_DS_2003_GPN.txt	application/xml	5234
@@ -30026,7 +30026,7 @@ POVS3 Legal hunter6 DS 2003 MyLordIs 4280.txt	POVS3_Legal_hunter6_DS_2003_MyLord
 POVS3 Legal hunter6 DS 2003 MyLordIs 5114.txt	POVS3_Legal_hunter6_DS_2003_MyLordIs_5114.txt	application/xml	4964
 POVS3 Legal hunter6 DS 2003 MyLordIs.txt	POVS3_Legal_hunter6_DS_2003_MyLordIs.txt	application/xml	4914
 POVS3 MKOS AdmiralThrawn36 DS 2003 GPN.txt	POVS3_MKOS_AdmiralThrawn36_DS_2003_GPN.txt	application/xml	5421
-POVS3 MKOS Shewski DS 2003 GPN.txt	POVS3_MKOS_Shewski_DS_2003_GPN.txt	application/xml	5366
+POVS3 MKOS Shewski DS 2003 GPN.txt	POVS3_MKOS_Shewski_DS_2003_GPN.txt	application/xml	5516
 POVS3 MKOS Watabayashi DS 2002 DeckTech.txt	POVS3_MKOS_Watabayashi_DS_2002_DeckTech.txt	application/xml	5513
 POVS3 MKOS icebreath DS 2003 GPN.txt	POVS3_MKOS_icebreath_DS_2003_GPN.txt	application/xml	5179
 POVS3 MPG AdmiralThrawn36 LS 2003 EBODeckD.txt	POVS3_MPG_AdmiralThrawn36_LS_2003_EBODeckD.txt	application/xml	5083
@@ -30054,7 +30054,7 @@ POVS3 NMNPND Consoli DS 2002 DeckTech.txt	POVS3_NMNPND_Consoli_DS_2002_DeckTech.
 POVS3 NMNPND Desnoy DS 2003 GPN.txt	POVS3_NMNPND_Desnoy_DS_2003_GPN.txt	application/xml	5119
 POVS3 NMNPND Revelation DS 2003 GPN.txt	POVS3_NMNPND_Revelation_DS_2003_GPN.txt	application/xml	6567
 POVS3 NMNPND Revelation DS 2003 Lightnin 4172.txt	POVS3_NMNPND_Revelation_DS_2003_Lightnin_4172.txt	application/xml	6560
-POVS3 NMNPND challenger DS 2003 GPN.txt	POVS3_NMNPND_challenger_DS_2003_GPN.txt	application/xml	5151
+POVS3 NMNPND challenger DS 2003 GPN.txt	POVS3_NMNPND_challenger_DS_2003_GPN.txt	application/xml	6395
 POVS3 NMNPND krazy cheetah DS 2004 GPN.txt	POVS3_NMNPND_krazy_cheetah_DS_2004_GPN.txt	application/xml	5259
 POVS3 Naboo Boss Nass' Chambers icebrea.txt	POVS3_Naboo_Boss_Nass'_Chambers_icebrea.txt	application/xml	4818
 POVS3 Old Allies Revelation LS 2003 Challeng.txt	POVS3_Old_Allies_Revelation_LS_2003_Challeng.txt	application/xml	6687
@@ -30085,7 +30085,7 @@ POVS3 QMC icebreath LS 2003 GodsAndG.txt	POVS3_QMC_icebreath_LS_2003_GodsAndG.tx
 POVS3 QMC icebreath LS 2003 QMCBeats.txt	POVS3_QMC_icebreath_LS_2003_QMCBeats.txt	application/xml	5157
 POVS3 QMC xcshort LS 2003 GPN.txt	POVS3_QMC_xcshort_LS_2003_GPN.txt	application/xml	5086
 POVS3 QMC xcshort LS 2003 TheCloud.txt	POVS3_QMC_xcshort_LS_2003_TheCloud.txt	application/xml	5671
-POVS3 ROps Tsung DS 2003 GPN.txt	POVS3_ROps_Tsung_DS_2003_GPN.txt	application/xml	4443
+POVS3 ROps Tsung DS 2003 GPN.txt	POVS3_ROps_Tsung_DS_2003_GPN.txt	application/xml	4652
 POVS3 RST snoovabith LS 2002 GPN.txt	POVS3_RST_snoovabith_LS_2002_GPN.txt	application/xml	5502
 POVS3 RTP Blackford LS 2002 DeckTech.txt	POVS3_RTP_Blackford_LS_2002_DeckTech.txt	application/xml	4875
 POVS3 RTP DarthVader,AOE LS 2003 GPN.txt	POVS3_RTP_DarthVader,AOE_LS_2003_GPN.txt	application/xml	5932
@@ -30137,7 +30137,7 @@ POVS3 Vile Gamgee DS 2003 WeDONeed 4463.txt	POVS3_Vile_Gamgee_DS_2003_WeDONeed_4
 POVS3 Vile Gamgee DS 2003 WeDONeed 4515.txt	POVS3_Vile_Gamgee_DS_2003_WeDONeed_4515.txt	application/xml	5210
 POVS3 Vile Gamgee DS 2003 WeDoNeed.txt	POVS3_Vile_Gamgee_DS_2003_WeDoNeed.txt	application/xml	5298
 POVS3 Vile Gamgee DS 2004 GPN.txt	POVS3_Vile_Gamgee_DS_2004_GPN.txt	application/xml	4459
-POVS3 Vile LordHoban DS 2003 GPN.txt	POVS3_Vile_LordHoban_DS_2003_GPN.txt	application/xml	6257
+POVS3 Vile LordHoban DS 2003 GPN.txt	POVS3_Vile_LordHoban_DS_2003_GPN.txt	application/xml	5586
 POVS3 Vile LordHoban DS 2003 JabbasHi 4420.txt	POVS3_Vile_LordHoban_DS_2003_JabbasHi_4420.txt	application/xml	6570
 POVS3 Vile LordHoban DS 2003 JabbasHi.txt	POVS3_Vile_LordHoban_DS_2003_JabbasHi.txt	application/xml	5194
 POVS3 Vile Shewski DS 2003 GPN.txt	POVS3_Vile_Shewski_DS_2003_GPN.txt	application/xml	5183
