@@ -10,7 +10,7 @@
     <card blueprintId="14_77" horizontal="false" title="Darth Maul With Lightsaber"/>
     <card blueprintId="14_77" horizontal="false" title="Darth Maul With Lightsaber"/>
     <card blueprintId="7_175" horizontal="false" title="Darth Vader, Dark Lord Of The Sith"/>
-    <card blueprintId="601_6" horizontal="false" title="Dengar With Blaster Carbine"/>
+    <card blueprintId="200_79" horizontal="false" title="Dengar With Blaster Carbine"/>
     <card blueprintId="10_37" horizontal="false" title="Dr. Evazan &amp; Ponda Baba"/>
     <card blueprintId="1_173" horizontal="false" title="DS-61-2"/>
     <card blueprintId="9_109" horizontal="false" title="Emperor Palpatine"/>
@@ -24,17 +24,16 @@
     <card blueprintId="11_65" horizontal="false" title="Watto"/>
     <card blueprintId="200_105" horizontal="false" title="Combat Response"/>
     <card blueprintId="201_29" horizontal="false" title="Endor Shield"/>
-    <card blueprintId="601_1" horizontal="false" title="Knowledge And Defense"/>
     <card blueprintId="200_111" horizontal="false" title="Kuat Drive Yards"/>
     <card blueprintId="112_16" horizontal="false" title="No Escape"/>
-    <card blueprintId="12_143" horizontal="false" title="Wipe Them Out, All Of Them"/>
+    <card blueprintId="200_110" horizontal="false" title="Knowledge And Defense"/>
     <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
     <card blueprintId="201_34" horizontal="false" title="According To My Design"/>
     <card blueprintId="7_246" horizontal="false" title="All Power To Weapons"/>
     <card blueprintId="7_246" horizontal="false" title="All Power To Weapons"/>
     <card blueprintId="7_246" horizontal="false" title="All Power To Weapons"/>
     <card blueprintId="9_136" horizontal="false" title="Force Lightning"/>
-    <card blueprintId="601_80" horizontal="false" title="Force Push"/>
+    <card blueprintId="200_120" horizontal="false" title="Force Push"/>
     <card blueprintId="1_249" horizontal="false" title="Imperial Barrier"/>
     <card blueprintId="1_249" horizontal="false" title="Imperial Barrier"/>
     <card blueprintId="1_267" horizontal="false" title="Sense"/>
@@ -60,19 +59,20 @@
     <card blueprintId="200_140" horizontal="false" title="Blizzard Scout 1"/>
     <card blueprintId="7_324" horizontal="false" title="SFS L-s9.3 Laser Cannons"/>
     <card blueprintId="7_324" horizontal="false" title="SFS L-s9.3 Laser Cannons"/>
-    <cardOutsideDeck blueprintId="702_200093" horizontal="false" title="A Useless Gesture"/>
+    <cardOutsideDeck blueprintId="13_98" horizontal="false" title="Wipe Them Out, All Of Them"/>
+    <cardOutsideDeck blueprintId="1261_20" horizontal="false" title="A Useless Gesture"/>
     <cardOutsideDeck blueprintId="13_52" horizontal="false" title="Allegations Of Corruption"/>
     <cardOutsideDeck blueprintId="13_54" horizontal="false" title="Battle Order"/>
-    <cardOutsideDeck blueprintId="13_61" horizontal="false" title="Come Here You Big Coward"/>
-    <cardOutsideDeck blueprintId="13_66" horizontal="false" title="Do They Have A Code Clearance?"/>
-    <cardOutsideDeck blueprintId="200_95o" horizontal="false" title="Fanfare"/>
-    <cardOutsideDeck blueprintId="702_200096o" horizontal="false" title="Firepower"/>
-    <cardOutsideDeck blueprintId="702_200097" horizontal="false" title="I Find Your Lack Of Faith Disturbing"/>
+    <cardOutsideDeck blueprintId="225_3" horizontal="false" title="Come Here You Big Coward"/>
+    <cardOutsideDeck blueprintId="1261_26" horizontal="false" title="Do They Have A Code Clearance?"/>
+    <cardOutsideDeck blueprintId="1200_5" horizontal="false" title="Fanfare"/>
+    <cardOutsideDeck blueprintId="1200_1" horizontal="false" title="Firepower"/>
+    <cardOutsideDeck blueprintId="1200_2" horizontal="false" title="I Find Your Lack Of Faith Disturbing"/>
     <cardOutsideDeck blueprintId="13_84" horizontal="false" title="Resistance"/>
     <cardOutsideDeck blueprintId="13_86" horizontal="false" title="Secret Plans"/>
     <cardOutsideDeck blueprintId="13_90" horizontal="false" title="There Is No Try"/>
-    <cardOutsideDeck blueprintId="200_99o" horizontal="false" title="Vote Of No Confidence"/>
-    <cardOutsideDeck blueprintId="13_96" horizontal="false" title="We'll Let Fate-a Decide, Huh?"/>
+    <cardOutsideDeck blueprintId="200_99" horizontal="false" title="Vote Of No Confidence"/>
+    <cardOutsideDeck blueprintId="1261_30" horizontal="false" title="We'll Let Fate-a Decide, Huh?"/>
     <cardOutsideDeck blueprintId="13_95" horizontal="false" title="Weapon Of A Sith"/>
-    <cardOutsideDeck blueprintId="200_100o" horizontal="false" title="You Cannot Hide Forever"/>
+    <cardOutsideDeck blueprintId="1261_27" horizontal="false" title="You Cannot Hide Forever"/>
 </deck>

@@ -1,24 +1,25 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
     <!-- Bossk With Mortar Gun played: GEMP has no card with its text; 110_5 (Bossk With Mortar Gun) stands in -->
-    <!-- Location, Location, Location (V) (Virtual Set 5: A Dark Time) (Original) played: GEMP has no card with its text; 1105_43 (Location, Location, Location) stands in -->
-    <!-- Presence Of The Force played: GEMP has no card with its text; 1_227 (Presence Of The Force) stands in -->
-    <!-- Ket Maliss (V) (Virtual Set 3: Revolution) (Original) played: GEMP has no card with its text; 1103_38 (Ket Maliss) stands in -->
+    <!-- Reegesk played: GEMP has no card with its text; 2_102 (Reegesk) stands in -->
+    <!-- Location, Location, Location played: GEMP has no card with its text; 4_126 (Location, Location, Location) stands in -->
     <!-- Jabba's Through With You played: GEMP has no card with its text; 7_255 (Jabba's Through With You) stands in -->
+    <!-- Ghhhk played: GEMP has no card with its text; 2_132 (Ghhhk) stands in -->
+    <!-- Jabba's Sail Barge played: GEMP has no card with its text; 6_172 (Jabba's Sail Barge) stands in -->
     <card blueprintId="110_6" horizontal="false" title="Court Of The Vile Gangster"/>
     <card blueprintId="1_189" horizontal="false" title="Myo"/>
-    <card blueprintId="110_7" horizontal="false" title="Dengar With Blaster Carbine"/>
+    <card blueprintId="110_7o" horizontal="false" title="Dengar With Blaster Carbine"/>
     <card blueprintId="13_59" horizontal="false" title="Boba Fett, Bounty Hunter"/>
     <card blueprintId="6_121" horizontal="false" title="Ree-Yees"/>
     <card blueprintId="12_115" horizontal="false" title="P-60"/>
     <card blueprintId="10_37" horizontal="false" title="Dr. Evazan &amp; Ponda Baba"/>
-    <card blueprintId="2_104" horizontal="false" title="Rodian"/>
-    <card blueprintId="2_104" horizontal="false" title="Rodian"/>
+    <card blueprintId="2_104o" horizontal="false" title="Rodian"/>
+    <card blueprintId="2_104o" horizontal="false" title="Rodian"/>
     <card blueprintId="6_122" horizontal="false" title="Salacious Crumb"/>
-    <card blueprintId="4_107" horizontal="false" title="Zuckuss"/>
+    <card blueprintId="4_107o" horizontal="false" title="Zuckuss"/>
     <card blueprintId="6_95" horizontal="false" title="Bane Malar"/>
     <card blueprintId="110_5" horizontal="false" title="Bossk With Mortar Gun"/>
-    <card blueprintId="1105_40o" horizontal="false" title="IG-88"/>
+    <card blueprintId="4_101o" horizontal="false" title="IG-88"/>
     <card blueprintId="109_6" horizontal="false" title="4-LOM With Concussion Rifle"/>
     <card blueprintId="7_168" horizontal="false" title="Boelo"/>
     <card blueprintId="2_89" horizontal="false" title="Greedo"/>
@@ -30,22 +31,22 @@
     <card blueprintId="112_14" horizontal="false" title="Mighty Jabba"/>
     <card blueprintId="7_214" horizontal="false" title="Sarlacc"/>
     <card blueprintId="5_109" horizontal="false" title="Mandalorian Armor"/>
-    <card blueprintId="1105_35o" horizontal="false" title="Desilijic Tattoo"/>
-    <card blueprintId="1105_43" horizontal="false" title="Location, Location, Location"/>
+    <card blueprintId="7_225" horizontal="false" title="Desilijic Tattoo"/>
+    <card blueprintId="4_126" horizontal="false" title="Location, Location, Location"/>
     <card blueprintId="6_141o" horizontal="false" title="All Wrapped Up"/>
     <card blueprintId="1_227" horizontal="false" title="Presence Of The Force"/>
     <card blueprintId="3_113" horizontal="false" title="Too Cold For Speeders"/>
-    <card blueprintId="1103_38o" horizontal="false" title="Ket Maliss"/>
+    <card blueprintId="1103_38" horizontal="false" title="Ket Maliss"/>
     <card blueprintId="6_149" horizontal="false" title="Scum And Villainy"/>
     <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
     <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
     <card blueprintId="5_136" horizontal="false" title="Double Back"/>
     <card blueprintId="7_255" horizontal="false" title="Jabba's Through With You"/>
-    <card blueprintId="2_132d" horizontal="false" title="Ghhhk"/>
-    <card blueprintId="2_132d" horizontal="false" title="Ghhhk"/>
-    <card blueprintId="1103_41o" horizontal="false" title="Oo-ta Goo-ta, Solo?"/>
-    <card blueprintId="1103_41o" horizontal="false" title="Oo-ta Goo-ta, Solo?"/>
-    <card blueprintId="1103_41o" horizontal="false" title="Oo-ta Goo-ta, Solo?"/>
+    <card blueprintId="2_132" horizontal="false" title="Ghhhk"/>
+    <card blueprintId="2_132" horizontal="false" title="Ghhhk"/>
+    <card blueprintId="1103_41" horizontal="false" title="Oo-ta Goo-ta, Solo?"/>
+    <card blueprintId="1103_41" horizontal="false" title="Oo-ta Goo-ta, Solo?"/>
+    <card blueprintId="1103_41" horizontal="false" title="Oo-ta Goo-ta, Solo?"/>
     <card blueprintId="1_249" horizontal="false" title="Imperial Barrier"/>
     <card blueprintId="1_249" horizontal="false" title="Imperial Barrier"/>
     <card blueprintId="1_249" horizontal="false" title="Imperial Barrier"/>
@@ -63,5 +64,5 @@
     <card blueprintId="110_8" horizontal="false" title="IG-88 In IG-2000"/>
     <card blueprintId="6_172" horizontal="false" title="Jabba's Sail Barge"/>
     <card blueprintId="110_11" horizontal="false" title="Mara Jade's Lightsaber"/>
-    <card blueprintId="6_175" horizontal="false" title="Dengar's Modified Riot Gun"/>
+    <card blueprintId="6_175o" horizontal="false" title="Dengar's Modified Riot Gun"/>
 </deck>

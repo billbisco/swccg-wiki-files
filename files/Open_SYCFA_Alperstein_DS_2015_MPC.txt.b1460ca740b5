@@ -1,7 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <!-- Imperial Decree (V) (Virtual Set 0, Original) played: GEMP has no card with its text; 200_108 (Imperial Decree) stands in; 1220_38 (Imperial Decree, Legacy) has the same text -->
-    <!-- Death Star played: GEMP has no card with its text; 2_143 (Death Star) stands in -->
     <card blueprintId="111_6" horizontal="false" title="Set Your Course For Alderaan"/>
     <card blueprintId="9_93" horizontal="false" title="Fighter Cover"/>
     <card blueprintId="10_31" horizontal="false" title="Arica"/>
@@ -12,18 +10,18 @@
     <card blueprintId="1_173" horizontal="false" title="DS-61-2"/>
     <card blueprintId="200_77" horizontal="false" title="DS-61-5"/>
     <card blueprintId="12_109" horizontal="false" title="Keder The Black"/>
-    <card blueprintId="2_107o" horizontal="false" title="U-3PO (Yoo-Threepio)"/>
+    <card blueprintId="2_107" horizontal="false" title="U-3PO (Yoo-Threepio)"/>
     <card blueprintId="200_105" horizontal="false" title="Combat Response"/>
     <card blueprintId="200_107" horizontal="false" title="Image Of The Dark Lord"/>
     <card blueprintId="200_108" horizontal="false" title="Imperial Decree"/>
-    <card blueprintId="701_109" horizontal="false" title="Imperial Justice"/>
-    <card blueprintId="601_1" horizontal="false" title="Knowledge And Defense"/>
+    <card blueprintId="2_121" horizontal="false" title="Imperial Justice"/>
     <card blueprintId="200_111" horizontal="false" title="Kuat Drive Yards"/>
-    <card blueprintId="1_222" horizontal="false" title="Lateral Damage"/>
-    <card blueprintId="1_222" horizontal="false" title="Lateral Damage"/>
-    <card blueprintId="7_236o" horizontal="false" title="Pride Of The Empire"/>
+    <card blueprintId="7_236" horizontal="false" title="Pride Of The Empire"/>
     <card blueprintId="200_112" horizontal="false" title="Something Special Planned For Them"/>
+    <card blueprintId="200_110" horizontal="false" title="Knowledge And Defense"/>
     <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
+    <card blueprintId="1_222" horizontal="false" title="Lateral Damage"/>
+    <card blueprintId="1_222" horizontal="false" title="Lateral Damage"/>
     <card blueprintId="7_246" horizontal="false" title="All Power To Weapons"/>
     <card blueprintId="7_246" horizontal="false" title="All Power To Weapons"/>
     <card blueprintId="7_246" horizontal="false" title="All Power To Weapons"/>
@@ -33,7 +31,7 @@
     <card blueprintId="1_241" horizontal="false" title="Dark Maneuvers"/>
     <card blueprintId="200_119" horizontal="false" title="Force Field"/>
     <card blueprintId="200_119" horizontal="false" title="Force Field"/>
-    <card blueprintId="601_80" horizontal="false" title="Force Push"/>
+    <card blueprintId="200_120" horizontal="false" title="Force Push"/>
     <card blueprintId="2_132" horizontal="false" title="Ghhhk"/>
     <card blueprintId="1_249" horizontal="false" title="Imperial Barrier"/>
     <card blueprintId="1_249" horizontal="false" title="Imperial Barrier"/>
@@ -62,19 +60,19 @@
     <card blueprintId="200_138" horizontal="false" title="Vader's Personal Shuttle"/>
     <card blueprintId="7_324" horizontal="false" title="SFS L-s9.3 Laser Cannons"/>
     <card blueprintId="7_324" horizontal="false" title="SFS L-s9.3 Laser Cannons"/>
-    <cardOutsideDeck blueprintId="702_200093" horizontal="false" title="A Useless Gesture"/>
-    <cardOutsideDeck blueprintId="13_51" horizontal="false" title="A Useless Gesture"/>
+    <cardOutsideDeck blueprintId="1261_20" horizontal="false" title="A Useless Gesture"/>
+    <cardOutsideDeck blueprintId="1261_20" horizontal="false" title="A Useless Gesture"/>
     <cardOutsideDeck blueprintId="13_52" horizontal="false" title="Allegations Of Corruption"/>
     <cardOutsideDeck blueprintId="13_54" horizontal="false" title="Battle Order"/>
-    <cardOutsideDeck blueprintId="13_61" horizontal="false" title="Come Here You Big Coward"/>
-    <cardOutsideDeck blueprintId="702_200094" horizontal="false" title="Death Star Sentry"/>
-    <cardOutsideDeck blueprintId="13_66" horizontal="false" title="Do They Have A Code Clearance?"/>
-    <cardOutsideDeck blueprintId="200_95o" horizontal="false" title="Fanfare"/>
-    <cardOutsideDeck blueprintId="702_200096o" horizontal="false" title="Firepower"/>
+    <cardOutsideDeck blueprintId="225_3" horizontal="false" title="Come Here You Big Coward"/>
+    <cardOutsideDeck blueprintId="1200_17" horizontal="false" title="Death Star Sentry"/>
+    <cardOutsideDeck blueprintId="1261_26" horizontal="false" title="Do They Have A Code Clearance?"/>
+    <cardOutsideDeck blueprintId="1200_5" horizontal="false" title="Fanfare"/>
+    <cardOutsideDeck blueprintId="1200_1" horizontal="false" title="Firepower"/>
     <cardOutsideDeck blueprintId="13_81" horizontal="false" title="Oppressive Enforcement"/>
     <cardOutsideDeck blueprintId="13_84" horizontal="false" title="Resistance"/>
     <cardOutsideDeck blueprintId="13_86" horizontal="false" title="Secret Plans"/>
-    <cardOutsideDeck blueprintId="200_99o" horizontal="false" title="Vote Of No Confidence"/>
-    <cardOutsideDeck blueprintId="13_96" horizontal="false" title="We'll Let Fate-a Decide, Huh?"/>
-    <cardOutsideDeck blueprintId="200_100o" horizontal="false" title="You Cannot Hide Forever"/>
+    <cardOutsideDeck blueprintId="200_99" horizontal="false" title="Vote Of No Confidence"/>
+    <cardOutsideDeck blueprintId="1261_30" horizontal="false" title="We'll Let Fate-a Decide, Huh?"/>
+    <cardOutsideDeck blueprintId="1261_27" horizontal="false" title="You Cannot Hide Forever"/>
 </deck>

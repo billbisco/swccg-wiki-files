@@ -1,9 +1,11 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Ability, Ability, Ability played: GEMP has no card with its text; 5_110 (Ability, Ability, Ability) stands in -->
+    <!-- Vote Of No Confidence played: GEMP has no card with its text; 200_99 (Vote Of No Confidence) stands in -->
     <card blueprintId="8_167" horizontal="false" title="Endor Operations"/>
     <card blueprintId="10_32" horizontal="false" title="Black Sun Fleet"/>
     <card blueprintId="9_117" horizontal="false" title="Moff Jerjerrod"/>
-    <card blueprintId="3_82" horizontal="false" title="Admiral Ozzel"/>
+    <card blueprintId="3_82o" horizontal="false" title="Admiral Ozzel"/>
     <card blueprintId="9_98" horizontal="false" title="Admiral Piett"/>
     <card blueprintId="9_99" horizontal="false" title="Baron Soontir Fel"/>
     <card blueprintId="13_59" horizontal="false" title="Boba Fett, Bounty Hunter"/>
@@ -13,7 +15,7 @@
     <card blueprintId="200_82" horizontal="false" title="Grand Moff Tarkin"/>
     <card blueprintId="200_85" horizontal="false" title="Maarek Stele, The Emperor's Reach"/>
     <card blueprintId="9_114" horizontal="false" title="Major Mianda"/>
-    <card blueprintId="702_200102" horizontal="false" title="Ability, Ability, Ability"/>
+    <card blueprintId="5_110" horizontal="false" title="Ability, Ability, Ability"/>
     <card blueprintId="200_105" horizontal="false" title="Combat Response"/>
     <card blueprintId="201_29" horizontal="false" title="Endor Shield"/>
     <card blueprintId="200_108" horizontal="false" title="Imperial Decree"/>
@@ -24,7 +26,7 @@
     <card blueprintId="7_246" horizontal="false" title="All Power To Weapons"/>
     <card blueprintId="7_246" horizontal="false" title="All Power To Weapons"/>
     <card blueprintId="7_246" horizontal="false" title="All Power To Weapons"/>
-    <card blueprintId="601_196" horizontal="false" title="Alter"/>
+    <card blueprintId="1_234" horizontal="false" title="Alter"/>
     <card blueprintId="10_34" horizontal="false" title="Control &amp; Set For Stun"/>
     <card blueprintId="10_34" horizontal="false" title="Control &amp; Set For Stun"/>
     <card blueprintId="1_241" horizontal="false" title="Dark Maneuvers"/>
@@ -56,23 +58,23 @@
     <card blueprintId="9_169" horizontal="false" title="Scythe 1"/>
     <card blueprintId="9_170" horizontal="false" title="Scythe 3"/>
     <card blueprintId="200_138" horizontal="false" title="Vader's Personal Shuttle"/>
-    <card blueprintId="110_12" horizontal="false" title="Zuckuss In Mist Hunter"/>
+    <card blueprintId="110_12o" horizontal="false" title="Zuckuss In Mist Hunter"/>
     <card blueprintId="9_181" horizontal="false" title="SFS L-s7.2 TIE Cannon"/>
     <card blueprintId="9_181" horizontal="false" title="SFS L-s7.2 TIE Cannon"/>
     <card blueprintId="7_324" horizontal="false" title="SFS L-s9.3 Laser Cannons"/>
-    <cardOutsideDeck blueprintId="702_200093" horizontal="false" title="A Useless Gesture"/>
+    <cardOutsideDeck blueprintId="2261_20" horizontal="false" title="A Useless Gesture"/>
     <cardOutsideDeck blueprintId="13_52" horizontal="false" title="Allegations Of Corruption"/>
     <cardOutsideDeck blueprintId="13_54" horizontal="false" title="Battle Order"/>
-    <cardOutsideDeck blueprintId="13_61" horizontal="false" title="Come Here You Big Coward"/>
-    <cardOutsideDeck blueprintId="13_66" horizontal="false" title="Do They Have A Code Clearance?"/>
-    <cardOutsideDeck blueprintId="200_95o" horizontal="false" title="Fanfare"/>
-    <cardOutsideDeck blueprintId="702_200096o" horizontal="false" title="Firepower"/>
-    <cardOutsideDeck blueprintId="702_200097" horizontal="false" title="I Find Your Lack Of Faith Disturbing"/>
-    <cardOutsideDeck blueprintId="702_200098o" horizontal="false" title="Imperial Detention"/>
+    <cardOutsideDeck blueprintId="225_3" horizontal="false" title="Come Here You Big Coward"/>
+    <cardOutsideDeck blueprintId="1261_26" horizontal="false" title="Do They Have A Code Clearance?"/>
+    <cardOutsideDeck blueprintId="1200_5" horizontal="false" title="Fanfare"/>
+    <cardOutsideDeck blueprintId="2200_1" horizontal="false" title="Firepower"/>
+    <cardOutsideDeck blueprintId="1200_2" horizontal="false" title="I Find Your Lack Of Faith Disturbing"/>
+    <cardOutsideDeck blueprintId="1200_3" horizontal="false" title="Imperial Detention"/>
     <cardOutsideDeck blueprintId="13_81" horizontal="false" title="Oppressive Enforcement"/>
     <cardOutsideDeck blueprintId="13_84" horizontal="false" title="Resistance"/>
     <cardOutsideDeck blueprintId="13_86" horizontal="false" title="Secret Plans"/>
     <cardOutsideDeck blueprintId="13_90" horizontal="false" title="There Is No Try"/>
-    <cardOutsideDeck blueprintId="200_99o" horizontal="false" title="Vote Of No Confidence"/>
-    <cardOutsideDeck blueprintId="200_100o" horizontal="false" title="You Cannot Hide Forever"/>
+    <cardOutsideDeck blueprintId="200_99" horizontal="false" title="Vote Of No Confidence"/>
+    <cardOutsideDeck blueprintId="1261_27" horizontal="false" title="You Cannot Hide Forever"/>
 </deck>
