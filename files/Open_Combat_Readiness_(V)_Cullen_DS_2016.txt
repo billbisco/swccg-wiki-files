@@ -19,21 +19,21 @@
     <card blueprintId="14_77" horizontal="false" title="Darth Maul With Lightsaber"/>
     <card blueprintId="14_77" horizontal="false" title="Darth Maul With Lightsaber"/>
     <card blueprintId="200_108" horizontal="false" title="Imperial Decree"/>
-    <card blueprintId="1220_24" horizontal="false" title="Ability, Ability, Ability"/>
+    <card blueprintId="702_200102" horizontal="false" title="Ability, Ability, Ability"/>
     <card blueprintId="12_139" horizontal="false" title="The Phantom Menace"/>
     <card blueprintId="12_139" horizontal="false" title="The Phantom Menace"/>
     <card blueprintId="200_105" horizontal="false" title="Combat Response"/>
     <card blueprintId="200_111" horizontal="false" title="Kuat Drive Yards"/>
     <card blueprintId="200_107" horizontal="false" title="Image Of The Dark Lord"/>
-    <card blueprintId="1210_38" horizontal="false" title="Imperial Justice"/>
+    <card blueprintId="701_109" horizontal="false" title="Imperial Justice"/>
     <card blueprintId="8_132" horizontal="false" title="Security Precautions"/>
-    <card blueprintId="200_110" horizontal="false" title="Knowledge And Defense"/>
+    <card blueprintId="601_1" horizontal="false" title="Knowledge And Defense"/>
     <card blueprintId="8_135" horizontal="false" title="Always Thinking With Your Stomach"/>
     <card blueprintId="12_153" horizontal="false" title="Maul Strikes"/>
     <card blueprintId="2_132" horizontal="false" title="Ghhhk"/>
     <card blueprintId="1_248" horizontal="false" title="I Have You Now"/>
     <card blueprintId="1_248" horizontal="false" title="I Have You Now"/>
-    <card blueprintId="200_120" horizontal="false" title="Force Push"/>
+    <card blueprintId="601_80" horizontal="false" title="Force Push"/>
     <card blueprintId="10_47" horizontal="false" title="Sniper &amp; Dark Strike"/>
     <card blueprintId="200_117" horizontal="false" title="Combat Readiness"/>
     <card blueprintId="12_152" horizontal="false" title="Masterful Move &amp; Endor Occupation"/>
@@ -61,18 +61,18 @@
     <card blueprintId="7_324" horizontal="false" title="SFS L-s9.3 Laser Cannons"/>
     <card blueprintId="7_324" horizontal="false" title="SFS L-s9.3 Laser Cannons"/>
     <cardOutsideDeck blueprintId="13_96" horizontal="false" title="We'll Let Fate-a Decide, Huh?"/>
-    <cardOutsideDeck blueprintId="1261_20" horizontal="false" title="A Useless Gesture"/>
-    <cardOutsideDeck blueprintId="1200_17" horizontal="false" title="Death Star Sentry"/>
+    <cardOutsideDeck blueprintId="702_200093" horizontal="false" title="A Useless Gesture"/>
+    <cardOutsideDeck blueprintId="702_200094" horizontal="false" title="Death Star Sentry"/>
     <cardOutsideDeck blueprintId="13_61" horizontal="false" title="Come Here You Big Coward"/>
     <cardOutsideDeck blueprintId="13_84" horizontal="false" title="Resistance"/>
-    <cardOutsideDeck blueprintId="200_95" horizontal="false" title="Fanfare"/>
-    <cardOutsideDeck blueprintId="1200_1" horizontal="false" title="Firepower"/>
-    <cardOutsideDeck blueprintId="1200_2" horizontal="false" title="I Find Your Lack Of Faith Disturbing"/>
+    <cardOutsideDeck blueprintId="200_95o" horizontal="false" title="Fanfare"/>
+    <cardOutsideDeck blueprintId="702_200096o" horizontal="false" title="Firepower"/>
+    <cardOutsideDeck blueprintId="702_200097" horizontal="false" title="I Find Your Lack Of Faith Disturbing"/>
     <cardOutsideDeck blueprintId="13_54" horizontal="false" title="Battle Order"/>
     <cardOutsideDeck blueprintId="13_86" horizontal="false" title="Secret Plans"/>
     <cardOutsideDeck blueprintId="13_90" horizontal="false" title="There Is No Try"/>
     <cardOutsideDeck blueprintId="13_66" horizontal="false" title="Do They Have A Code Clearance?"/>
     <cardOutsideDeck blueprintId="13_52" horizontal="false" title="Allegations Of Corruption"/>
     <cardOutsideDeck blueprintId="13_99" horizontal="false" title="You Cannot Hide Forever"/>
-    <cardOutsideDeck blueprintId="200_99" horizontal="false" title="Vote Of No Confidence"/>
+    <cardOutsideDeck blueprintId="200_99o" horizontal="false" title="Vote Of No Confidence"/>
 </deck>
