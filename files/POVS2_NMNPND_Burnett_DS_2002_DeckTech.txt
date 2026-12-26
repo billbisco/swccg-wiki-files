@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
     <card blueprintId="12_180" horizontal="false" title="No Money, No Parts, No Deal!"/>
+    <card blueprintId="9_92" horizontal="false" title="Battle Deployment"/>
     <card blueprintId="11_65" horizontal="false" title="Watto"/>
     <card blueprintId="11_65" horizontal="false" title="Watto"/>
     <card blueprintId="11_65" horizontal="false" title="Watto"/>
@@ -25,20 +26,6 @@
     <card blueprintId="9_98" horizontal="false" title="Admiral Piett"/>
     <card blueprintId="9_106" horizontal="false" title="Commander Merrejk"/>
     <card blueprintId="3_82" horizontal="false" title="Admiral Ozzel"/>
-    <card blueprintId="4_167" horizontal="false" title="Executor"/>
-    <card blueprintId="9_154" horizontal="false" title="Chimaera"/>
-    <card blueprintId="9_154" horizontal="false" title="Chimaera"/>
-    <card blueprintId="110_12" horizontal="false" title="Zuckuss In Mist Hunter"/>
-    <card blueprintId="109_10" horizontal="false" title="Dengar In Punishing One"/>
-    <card blueprintId="7_301" horizontal="false" title="Bossk In Hound's Tooth"/>
-    <card blueprintId="13_56" horizontal="false" title="Blizzard 4"/>
-    <card blueprintId="12_178" horizontal="true" title="Tatooine: Watto's Junkyard"/>
-    <card blueprintId="11_93" horizontal="true" title="Tatooine: Mos Espa"/>
-    <card blueprintId="7_282" horizontal="true" title="Executor: Docking Bay"/>
-    <card blueprintId="7_289" horizontal="true" title="Spaceport Docking Bay"/>
-    <card blueprintId="12_164" horizontal="true" title="Blockade Flagship: Bridge"/>
-    <card blueprintId="7_283" horizontal="false" title="Fondor"/>
-    <card blueprintId="1_289" horizontal="false" title="Tatooine"/>
     <card blueprintId="13_69" horizontal="false" title="Fear Is My Ally"/>
     <card blueprintId="12_135" horizontal="false" title="Imperial Arrest Order &amp; Secret Plans"/>
     <card blueprintId="12_144" horizontal="false" title="You Cannot Hide Forever &amp; Mobilization Points"/>
@@ -58,6 +45,19 @@
     <card blueprintId="1_249" horizontal="false" title="Imperial Barrier"/>
     <card blueprintId="1_249" horizontal="false" title="Imperial Barrier"/>
     <card blueprintId="12_152" horizontal="false" title="Masterful Move &amp; Endor Occupation"/>
-    <card blueprintId="2_132" horizontal="false" title="Ghhhk"/>
-    <card blueprintId="9_92" horizontal="false" title="Battle Deployment"/>
+    <card blueprintId="2_132d" horizontal="false" title="Ghhhk"/>
+    <card blueprintId="12_178" horizontal="true" title="Tatooine: Watto's Junkyard"/>
+    <card blueprintId="11_93" horizontal="true" title="Tatooine: Mos Espa"/>
+    <card blueprintId="7_282" horizontal="true" title="Executor: Docking Bay"/>
+    <card blueprintId="7_289" horizontal="true" title="Spaceport Docking Bay"/>
+    <card blueprintId="12_164" horizontal="true" title="Blockade Flagship: Bridge"/>
+    <card blueprintId="7_283" horizontal="false" title="Fondor"/>
+    <card blueprintId="1_289" horizontal="false" title="Tatooine"/>
+    <card blueprintId="4_167" horizontal="false" title="Executor"/>
+    <card blueprintId="9_154" horizontal="false" title="Chimaera"/>
+    <card blueprintId="9_154" horizontal="false" title="Chimaera"/>
+    <card blueprintId="110_12o" horizontal="false" title="Zuckuss In Mist Hunter"/>
+    <card blueprintId="109_10" horizontal="false" title="Dengar In Punishing One"/>
+    <card blueprintId="7_301" horizontal="false" title="Bossk In Hound's Tooth"/>
+    <card blueprintId="13_56" horizontal="false" title="Blizzard 4"/>
 </deck>

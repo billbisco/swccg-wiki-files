@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Presence Of The Force played: GEMP has no card with its text; 1_227 (Presence Of The Force) stands in -->
     <card blueprintId="12_179" horizontal="false" title="My Lord, Is That Legal?"/>
     <card blueprintId="11_54" horizontal="false" title="Darth Maul"/>
     <card blueprintId="11_54" horizontal="false" title="Darth Maul"/>
@@ -25,22 +26,13 @@
     <card blueprintId="12_122" horizontal="false" title="Tikkes"/>
     <card blueprintId="12_116" horizontal="false" title="Passel Argente"/>
     <card blueprintId="12_97" horizontal="false" title="Aks Moe"/>
-    <card blueprintId="13_75" horizontal="false" title="Maul's Double-Bladed Lightsaber"/>
-    <card blueprintId="9_154" horizontal="false" title="Chimaera"/>
-    <card blueprintId="4_167" horizontal="false" title="Executor"/>
-    <card blueprintId="110_12" horizontal="false" title="Zuckuss In Mist Hunter"/>
-    <card blueprintId="12_167" horizontal="true" title="Coruscant: Galactic Senate"/>
-    <card blueprintId="11_92" horizontal="true" title="Tatooine: Desert Landing Site"/>
-    <card blueprintId="7_275" horizontal="false" title="Coruscant"/>
-    <card blueprintId="7_278" horizontal="true" title="Coruscant: Imperial Square"/>
-    <card blueprintId="4_158" horizontal="true" title="Dagobah: Cave"/>
     <card blueprintId="13_69" horizontal="false" title="Fear Is My Ally"/>
     <card blueprintId="12_139" horizontal="false" title="The Phantom Menace"/>
     <card blueprintId="12_130" horizontal="false" title="Begin Landing Your Troops"/>
     <card blueprintId="109_9" horizontal="false" title="Crush The Rebellion"/>
     <card blueprintId="1_227" horizontal="false" title="Presence Of The Force"/>
     <card blueprintId="1_227" horizontal="false" title="Presence Of The Force"/>
-    <card blueprintId="5_110" horizontal="false" title="Ability, Ability, Ability"/>
+    <card blueprintId="5_110o" horizontal="false" title="Ability, Ability, Ability"/>
     <card blueprintId="14_100" horizontal="false" title="Senate Hovercam"/>
     <card blueprintId="14_100" horizontal="false" title="Senate Hovercam"/>
     <card blueprintId="12_127" horizontal="false" title="Accepting Trade Federation Control"/>
@@ -56,8 +48,17 @@
     <card blueprintId="9_137" horizontal="false" title="Imperial Command"/>
     <card blueprintId="9_137" horizontal="false" title="Imperial Command"/>
     <card blueprintId="1_248" horizontal="false" title="I Have You Now"/>
-    <card blueprintId="10_46" horizontal="false" title="Sense &amp; Uncertain Is The Future"/>
-    <card blueprintId="10_46" horizontal="false" title="Sense &amp; Uncertain Is The Future"/>
+    <card blueprintId="10_46o" horizontal="false" title="Sense &amp; Uncertain Is The Future"/>
+    <card blueprintId="10_46o" horizontal="false" title="Sense &amp; Uncertain Is The Future"/>
     <card blueprintId="12_145" horizontal="false" title="Alter"/>
     <card blueprintId="1_234" horizontal="false" title="Alter"/>
+    <card blueprintId="12_167" horizontal="true" title="Coruscant: Galactic Senate"/>
+    <card blueprintId="11_92" horizontal="true" title="Tatooine: Desert Landing Site"/>
+    <card blueprintId="7_275" horizontal="false" title="Coruscant"/>
+    <card blueprintId="7_278" horizontal="true" title="Coruscant: Imperial Square"/>
+    <card blueprintId="4_158" horizontal="true" title="Dagobah: Cave"/>
+    <card blueprintId="9_154" horizontal="false" title="Chimaera"/>
+    <card blueprintId="4_167" horizontal="false" title="Executor"/>
+    <card blueprintId="110_12o" horizontal="false" title="Zuckuss In Mist Hunter"/>
+    <card blueprintId="13_75o" horizontal="false" title="Maul's Double-Bladed Lightsaber"/>
 </deck>

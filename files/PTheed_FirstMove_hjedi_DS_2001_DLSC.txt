@@ -1,17 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Trade Federation Droid Control Ship played: GEMP has no card with its text; 12_185 (Trade Federation Droid Control Ship) stands in -->
     <card blueprintId="13_73" horizontal="false" title="Let Them Make The First Move"/>
-    <card blueprintId="13_65" horizontal="false" title="Deep Hatred"/>
-    <card blueprintId="12_169" horizontal="false" title="Naboo"/>
-    <card blueprintId="12_170" horizontal="true" title="Naboo: Battle Plains"/>
-    <card blueprintId="12_172" horizontal="true" title="Naboo: Theed Palace Courtyard"/>
-    <card blueprintId="12_173" horizontal="true" title="Naboo: Theed Palace Docking Bay"/>
-    <card blueprintId="13_76" horizontal="true" title="Naboo: Theed Palace Generator"/>
-    <card blueprintId="13_77" horizontal="true" title="Naboo: Theed Palace Generator Core"/>
-    <card blueprintId="12_174" horizontal="true" title="Naboo: Theed Palace Throne Room"/>
-    <card blueprintId="12_164" horizontal="true" title="Blockade Flagship: Bridge"/>
-    <card blueprintId="11_54" horizontal="false" title="Darth Maul"/>
-    <card blueprintId="11_54" horizontal="false" title="Darth Maul"/>
+    <card blueprintId="13_74o" horizontal="false" title="Lord Maul"/>
+    <card blueprintId="13_74o" horizontal="false" title="Lord Maul"/>
     <card blueprintId="12_101" horizontal="false" title="Darth Maul, Young Apprentice"/>
     <card blueprintId="12_101" horizontal="false" title="Darth Maul, Young Apprentice"/>
     <card blueprintId="11_51" horizontal="false" title="Aurra Sing"/>
@@ -26,11 +18,17 @@
     <card blueprintId="12_104" horizontal="false" title="Destroyer Droid"/>
     <card blueprintId="12_104" horizontal="false" title="Destroyer Droid"/>
     <card blueprintId="12_119" horizontal="false" title="TC-14"/>
-    <card blueprintId="12_185" horizontal="false" title="Trade Federation Droid Control Ship"/>
-    <card blueprintId="12_184" horizontal="false" title="Trade Federation Battleship"/>
-    <card blueprintId="12_184" horizontal="false" title="Trade Federation Battleship"/>
-    <card blueprintId="12_184" horizontal="false" title="Trade Federation Battleship"/>
-    <card blueprintId="12_182" horizontal="false" title="Maul's Sith Infiltrator"/>
+    <card blueprintId="13_60o" horizontal="false" title="Colo Claw Fish"/>
+    <card blueprintId="12_139" horizontal="false" title="The Phantom Menace"/>
+    <card blueprintId="13_97" horizontal="false" title="Where Are Those Droidekas?!"/>
+    <card blueprintId="13_80" horizontal="false" title="Opee Sea Killer"/>
+    <card blueprintId="13_69" horizontal="false" title="Fear Is My Ally"/>
+    <card blueprintId="12_132" horizontal="false" title="Drop!"/>
+    <card blueprintId="11_74" horizontal="false" title="Quietly Observing"/>
+    <card blueprintId="12_141" horizontal="false" title="They Will Be No Match For You"/>
+    <card blueprintId="12_130" horizontal="false" title="Begin Landing Your Troops"/>
+    <card blueprintId="13_83" horizontal="false" title="Qui-Gon's End"/>
+    <card blueprintId="13_65" horizontal="false" title="Deep Hatred"/>
     <card blueprintId="12_154" horizontal="false" title="Neimoidian Advisor"/>
     <card blueprintId="4_139" horizontal="false" title="Control"/>
     <card blueprintId="4_139" horizontal="false" title="Control"/>
@@ -44,20 +42,29 @@
     <card blueprintId="13_58" horizontal="false" title="Blow Parried"/>
     <card blueprintId="1_267" horizontal="false" title="Sense"/>
     <card blueprintId="1_267" horizontal="false" title="Sense"/>
-    <card blueprintId="13_64" horizontal="false" title="Dark Rage"/>
+    <card blueprintId="13_64o" horizontal="false" title="Dark Rage"/>
     <card blueprintId="12_163" horizontal="false" title="We Must Accelerate Our Plans"/>
-    <card blueprintId="13_60" horizontal="false" title="Colo Claw Fish"/>
-    <card blueprintId="12_139" horizontal="false" title="The Phantom Menace"/>
-    <card blueprintId="13_97" horizontal="false" title="Where Are Those Droidekas?!"/>
-    <card blueprintId="13_80" horizontal="false" title="Opee Sea Killer"/>
-    <card blueprintId="13_69" horizontal="false" title="Fear Is My Ally"/>
-    <card blueprintId="12_132" horizontal="false" title="Drop!"/>
-    <card blueprintId="11_74" horizontal="false" title="Quietly Observing"/>
-    <card blueprintId="12_141" horizontal="false" title="They Will Be No Match For You"/>
-    <card blueprintId="12_130" horizontal="false" title="Begin Landing Your Troops"/>
-    <card blueprintId="13_83" horizontal="false" title="Qui-Gon's End"/>
-    <card blueprintId="13_75" horizontal="false" title="Maul's Double-Bladed Lightsaber"/>
-    <card blueprintId="13_75" horizontal="false" title="Maul's Double-Bladed Lightsaber"/>
-    <card blueprintId="13_75" horizontal="false" title="Maul's Double-Bladed Lightsaber"/>
+    <card blueprintId="12_169" horizontal="false" title="Naboo"/>
+    <card blueprintId="12_170o" horizontal="true" title="Naboo: Battle Plains"/>
+    <card blueprintId="12_172" horizontal="true" title="Naboo: Theed Palace Courtyard"/>
+    <card blueprintId="12_173" horizontal="true" title="Naboo: Theed Palace Docking Bay"/>
+    <card blueprintId="13_76" horizontal="true" title="Naboo: Theed Palace Generator"/>
+    <card blueprintId="13_77o" horizontal="false" title="Naboo: Theed Palace Generator Core"/>
+    <card blueprintId="12_174" horizontal="true" title="Naboo: Theed Palace Throne Room"/>
+    <card blueprintId="12_164" horizontal="true" title="Blockade Flagship: Bridge"/>
+    <card blueprintId="12_185" horizontal="false" title="Trade Federation Droid Control Ship"/>
+    <card blueprintId="12_184" horizontal="false" title="Trade Federation Battleship"/>
+    <card blueprintId="12_184" horizontal="false" title="Trade Federation Battleship"/>
+    <card blueprintId="12_184" horizontal="false" title="Trade Federation Battleship"/>
+    <card blueprintId="12_182" horizontal="false" title="Maul's Sith Infiltrator"/>
+    <card blueprintId="13_75o" horizontal="false" title="Maul's Double-Bladed Lightsaber"/>
+    <card blueprintId="13_75o" horizontal="false" title="Maul's Double-Bladed Lightsaber"/>
+    <card blueprintId="13_75o" horizontal="false" title="Maul's Double-Bladed Lightsaber"/>
     <card blueprintId="13_53" horizontal="false" title="Aurra Sing's Blaster Rifle"/>
+    <cardOutsideDeck blueprintId="13_95" horizontal="false" title="Weapon Of A Sith"/>
+    <cardOutsideDeck blueprintId="13_52o" horizontal="false" title="Allegations Of Corruption"/>
+    <cardOutsideDeck blueprintId="13_96" horizontal="false" title="We'll Let Fate-a Decide, Huh?"/>
+    <cardOutsideDeck blueprintId="13_68" horizontal="false" title="Fanfare"/>
+    <cardOutsideDeck blueprintId="13_98" horizontal="false" title="Wipe Them Out, All Of Them"/>
+    <cardOutsideDeck blueprintId="13_100" horizontal="false" title="You've Never Won A Race?"/>
 </deck>

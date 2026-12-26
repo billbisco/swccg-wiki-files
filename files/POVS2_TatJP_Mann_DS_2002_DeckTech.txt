@@ -1,5 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Jabba The Hutt played: GEMP has no card with its text; 6_109 (Jabba The Hutt) stands in -->
+    <!-- Dengar (Decipher Errata 1998) played: GEMP has no card with its text; 4_100 (Dengar) stands in -->
+    <!-- Bossk (Decipher Errata 1998) played: GEMP has no card with its text; 4_92 (Bossk) stands in -->
     <card blueprintId="6_109" horizontal="false" title="Jabba The Hutt"/>
     <card blueprintId="6_109" horizontal="false" title="Jabba The Hutt"/>
     <card blueprintId="6_104" horizontal="false" title="Gailid"/>
@@ -8,7 +11,7 @@
     <card blueprintId="6_98" horizontal="false" title="Bib Fortuna"/>
     <card blueprintId="6_101" horizontal="false" title="Ephant Mon"/>
     <card blueprintId="6_110" horizontal="false" title="J'Quille"/>
-    <card blueprintId="6_96" horizontal="false" title="Barada"/>
+    <card blueprintId="6_96o" horizontal="false" title="Barada"/>
     <card blueprintId="6_112" horizontal="false" title="Klaatu"/>
     <card blueprintId="6_111" horizontal="false" title="Kithaba"/>
     <card blueprintId="6_95" horizontal="false" title="Bane Malar"/>
@@ -34,15 +37,6 @@
     <card blueprintId="4_101" horizontal="false" title="IG-88"/>
     <card blueprintId="109_11" horizontal="false" title="IG-88 With Riot Gun"/>
     <card blueprintId="6_138" horizontal="false" title="Bubo"/>
-    <card blueprintId="6_176" horizontal="false" title="Double Laser Cannon"/>
-    <card blueprintId="6_172" horizontal="false" title="Jabba's Sail Barge"/>
-    <card blueprintId="6_171" horizontal="true" title="Tatooine: Jabba's Palace"/>
-    <card blueprintId="6_165" horizontal="true" title="Jabba's Palace: Entrance Cavern"/>
-    <card blueprintId="6_162" horizontal="true" title="Jabba's Palace: Audience Chamber"/>
-    <card blueprintId="6_164" horizontal="true" title="Jabba's Palace: Dungeon"/>
-    <card blueprintId="6_166" horizontal="true" title="Jabba's Palace: Rancor Pit"/>
-    <card blueprintId="6_163" horizontal="true" title="Jabba's Palace: Droid Workshop"/>
-    <card blueprintId="6_167" horizontal="true" title="Jabba's Sail Barge: Passenger Deck"/>
     <card blueprintId="7_233" horizontal="false" title="No Bargain"/>
     <card blueprintId="112_17" horizontal="false" title="Power Of The Hutt"/>
     <card blueprintId="6_149" horizontal="false" title="Scum And Villainy"/>
@@ -60,4 +54,13 @@
     <card blueprintId="1_249" horizontal="false" title="Imperial Barrier"/>
     <card blueprintId="1_249" horizontal="false" title="Imperial Barrier"/>
     <card blueprintId="1_249" horizontal="false" title="Imperial Barrier"/>
+    <card blueprintId="6_171" horizontal="true" title="Tatooine: Jabba's Palace"/>
+    <card blueprintId="6_165" horizontal="true" title="Jabba's Palace: Entrance Cavern"/>
+    <card blueprintId="6_162" horizontal="true" title="Jabba's Palace: Audience Chamber"/>
+    <card blueprintId="6_164" horizontal="true" title="Jabba's Palace: Dungeon"/>
+    <card blueprintId="6_166" horizontal="true" title="Jabba's Palace: Rancor Pit"/>
+    <card blueprintId="6_163" horizontal="true" title="Jabba's Palace: Droid Workshop"/>
+    <card blueprintId="6_167" horizontal="true" title="Jabba's Sail Barge: Passenger Deck"/>
+    <card blueprintId="6_172" horizontal="false" title="Jabba's Sail Barge"/>
+    <card blueprintId="6_176" horizontal="false" title="Double Laser Cannon"/>
 </deck>

@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Blizzard 2 (Decipher Errata 1998) played: GEMP has no card with its text; 3_155 (Blizzard 2) stands in -->
     <card blueprintId="9_109" horizontal="false" title="Emperor Palpatine"/>
     <card blueprintId="9_109" horizontal="false" title="Emperor Palpatine"/>
     <card blueprintId="110_10" horizontal="false" title="Mara Jade, The Emperor's Hand"/>
@@ -17,18 +18,6 @@
     <card blueprintId="2_88" horizontal="false" title="DS-61-4"/>
     <card blueprintId="10_37" horizontal="false" title="Dr. Evazan &amp; Ponda Baba"/>
     <card blueprintId="4_91" horizontal="false" title="4-LOM"/>
-    <card blueprintId="110_11" horizontal="false" title="Mara Jade's Lightsaber"/>
-    <card blueprintId="109_8" horizontal="false" title="Boba Fett In Slave I"/>
-    <card blueprintId="7_301" horizontal="false" title="Bossk In Hound's Tooth"/>
-    <card blueprintId="110_12" horizontal="false" title="Zuckuss In Mist Hunter"/>
-    <card blueprintId="13_56" horizontal="false" title="Blizzard 4"/>
-    <card blueprintId="3_155" horizontal="false" title="Blizzard 2"/>
-    <card blueprintId="8_170" horizontal="false" title="Tempest 1"/>
-    <card blueprintId="9_147" horizontal="true" title="Death Star II: Throne Room"/>
-    <card blueprintId="12_173" horizontal="true" title="Naboo: Theed Palace Docking Bay"/>
-    <card blueprintId="9_145" horizontal="true" title="Death Star II: Docking Bay"/>
-    <card blueprintId="8_166" horizontal="true" title="Endor: Landing Platform (Docking Bay)"/>
-    <card blueprintId="7_287" horizontal="false" title="Rendili"/>
     <card blueprintId="13_69" horizontal="false" title="Fear Is My Ally"/>
     <card blueprintId="12_135" horizontal="false" title="Imperial Arrest Order &amp; Secret Plans"/>
     <card blueprintId="12_144" horizontal="false" title="You Cannot Hide Forever &amp; Mobilization Points"/>
@@ -60,4 +49,16 @@
     <card blueprintId="9_141" horizontal="false" title="Young Fool"/>
     <card blueprintId="9_141" horizontal="false" title="Young Fool"/>
     <card blueprintId="5_163" horizontal="false" title="You Are Beaten"/>
+    <card blueprintId="9_147" horizontal="true" title="Death Star II: Throne Room"/>
+    <card blueprintId="12_173" horizontal="true" title="Naboo: Theed Palace Docking Bay"/>
+    <card blueprintId="9_145" horizontal="true" title="Death Star II: Docking Bay"/>
+    <card blueprintId="8_166" horizontal="true" title="Endor: Landing Platform (Docking Bay)"/>
+    <card blueprintId="7_287" horizontal="false" title="Rendili"/>
+    <card blueprintId="109_8" horizontal="false" title="Boba Fett In Slave I"/>
+    <card blueprintId="7_301" horizontal="false" title="Bossk In Hound's Tooth"/>
+    <card blueprintId="110_12o" horizontal="false" title="Zuckuss In Mist Hunter"/>
+    <card blueprintId="13_56" horizontal="false" title="Blizzard 4"/>
+    <card blueprintId="3_155" horizontal="false" title="Blizzard 2"/>
+    <card blueprintId="8_170" horizontal="false" title="Tempest 1"/>
+    <card blueprintId="110_11" horizontal="false" title="Mara Jade's Lightsaber"/>
 </deck>

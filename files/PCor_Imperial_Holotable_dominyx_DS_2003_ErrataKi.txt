@@ -1,17 +1,16 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="2_145" horizontal="true" title="Imperial Holotable"/>
-    <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
+    <!-- Presence Of The Force played: GEMP has no card with its text; 1_227 (Presence Of The Force) stands in -->
+    <card blueprintId="7_216o" horizontal="false" title="Floating Refinery"/>
+    <card blueprintId="7_216o" horizontal="false" title="Floating Refinery"/>
+    <card blueprintId="7_216o" horizontal="false" title="Floating Refinery"/>
+    <card blueprintId="7_216o" horizontal="false" title="Floating Refinery"/>
+    <card blueprintId="7_216o" horizontal="false" title="Floating Refinery"/>
+    <card blueprintId="7_216o" horizontal="false" title="Floating Refinery"/>
+    <card blueprintId="7_216o" horizontal="false" title="Floating Refinery"/>
+    <card blueprintId="7_216o" horizontal="false" title="Floating Refinery"/>
+    <card blueprintId="7_216o" horizontal="false" title="Floating Refinery"/>
     <card blueprintId="6_150" horizontal="false" title="Well Guarded"/>
-    <card blueprintId="7_216" horizontal="false" title="Floating Refinery"/>
-    <card blueprintId="7_216" horizontal="false" title="Floating Refinery"/>
-    <card blueprintId="7_216" horizontal="false" title="Floating Refinery"/>
-    <card blueprintId="7_216" horizontal="false" title="Floating Refinery"/>
-    <card blueprintId="7_216" horizontal="false" title="Floating Refinery"/>
-    <card blueprintId="7_216" horizontal="false" title="Floating Refinery"/>
-    <card blueprintId="7_216" horizontal="false" title="Floating Refinery"/>
-    <card blueprintId="7_216" horizontal="false" title="Floating Refinery"/>
-    <card blueprintId="7_216" horizontal="false" title="Floating Refinery"/>
     <card blueprintId="1_228" horizontal="false" title="Reactor Terminal"/>
     <card blueprintId="1_228" horizontal="false" title="Reactor Terminal"/>
     <card blueprintId="1_227" horizontal="false" title="Presence Of The Force"/>
@@ -20,6 +19,7 @@
     <card blueprintId="4_135" horizontal="false" title="Visage Of The Emperor"/>
     <card blueprintId="12_139" horizontal="false" title="The Phantom Menace"/>
     <card blueprintId="12_139" horizontal="false" title="The Phantom Menace"/>
+    <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
     <card blueprintId="4_139" horizontal="false" title="Control"/>
     <card blueprintId="4_139" horizontal="false" title="Control"/>
     <card blueprintId="4_139" horizontal="false" title="Control"/>
@@ -30,6 +30,7 @@
     <card blueprintId="4_139" horizontal="false" title="Control"/>
     <card blueprintId="4_139" horizontal="false" title="Control"/>
     <card blueprintId="4_139" horizontal="false" title="Control"/>
+    <card blueprintId="2_145" horizontal="true" title="Imperial Holotable"/>
     <card blueprintId="8_157" horizontal="false" title="Endor"/>
     <card blueprintId="9_149" horizontal="false" title="Mon Calamari"/>
     <card blueprintId="7_287" horizontal="false" title="Rendili"/>

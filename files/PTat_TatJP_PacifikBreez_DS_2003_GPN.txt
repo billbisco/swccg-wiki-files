@@ -1,12 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="6_171" horizontal="true" title="Tatooine: Jabba's Palace"/>
-    <card blueprintId="6_171" horizontal="true" title="Tatooine: Jabba's Palace"/>
-    <card blueprintId="6_162" horizontal="true" title="Jabba's Palace: Audience Chamber"/>
-    <card blueprintId="6_165" horizontal="true" title="Jabba's Palace: Entrance Cavern"/>
-    <card blueprintId="6_166" horizontal="true" title="Jabba's Palace: Rancor Pit"/>
-    <card blueprintId="6_164" horizontal="true" title="Jabba's Palace: Dungeon"/>
-    <card blueprintId="6_163" horizontal="true" title="Jabba's Palace: Droid Workshop"/>
+    <!-- Jabba The Hutt played: GEMP has no card with its text; 6_109 (Jabba The Hutt) stands in -->
+    <!-- Bossk With Mortar Gun played: GEMP has no card with its text; 110_5 (Bossk With Mortar Gun) stands in -->
     <card blueprintId="6_109" horizontal="false" title="Jabba The Hutt"/>
     <card blueprintId="5_91" horizontal="false" title="Boba Fett"/>
     <card blueprintId="109_11" horizontal="false" title="IG-88 With Riot Gun"/>
@@ -36,12 +31,12 @@
     <card blueprintId="7_233" horizontal="false" title="No Bargain"/>
     <card blueprintId="6_143" horizontal="false" title="Den Of Thieves"/>
     <card blueprintId="4_116" horizontal="false" title="Bad Feeling Have I"/>
-    <card blueprintId="6_144" horizontal="false" title="Hutt Bounty"/>
+    <card blueprintId="6_144o" horizontal="false" title="Hutt Bounty"/>
     <card blueprintId="6_149" horizontal="false" title="Scum And Villainy"/>
-    <card blueprintId="6_141" horizontal="false" title="All Wrapped Up"/>
-    <card blueprintId="2_127" horizontal="false" title="Tentacle"/>
-    <card blueprintId="5_113" horizontal="false" title="Bounty"/>
-    <card blueprintId="5_113" horizontal="false" title="Bounty"/>
+    <card blueprintId="6_141o" horizontal="false" title="All Wrapped Up"/>
+    <card blueprintId="2_127o" horizontal="false" title="Tentacle"/>
+    <card blueprintId="5_113o" horizontal="false" title="Bounty"/>
+    <card blueprintId="5_113o" horizontal="false" title="Bounty"/>
     <card blueprintId="6_154" horizontal="false" title="Hidden Weapons"/>
     <card blueprintId="6_155" horizontal="false" title="Hutt Smooch"/>
     <card blueprintId="6_151" horizontal="false" title="Abyssin Ornament"/>
@@ -60,4 +55,11 @@
     <card blueprintId="6_157" horizontal="false" title="None Shall Pass"/>
     <card blueprintId="6_157" horizontal="false" title="None Shall Pass"/>
     <card blueprintId="6_157" horizontal="false" title="None Shall Pass"/>
+    <card blueprintId="6_171" horizontal="true" title="Tatooine: Jabba's Palace"/>
+    <card blueprintId="6_171" horizontal="true" title="Tatooine: Jabba's Palace"/>
+    <card blueprintId="6_162" horizontal="true" title="Jabba's Palace: Audience Chamber"/>
+    <card blueprintId="6_165" horizontal="true" title="Jabba's Palace: Entrance Cavern"/>
+    <card blueprintId="6_166" horizontal="true" title="Jabba's Palace: Rancor Pit"/>
+    <card blueprintId="6_164" horizontal="true" title="Jabba's Palace: Dungeon"/>
+    <card blueprintId="6_163" horizontal="true" title="Jabba's Palace: Droid Workshop"/>
 </deck>

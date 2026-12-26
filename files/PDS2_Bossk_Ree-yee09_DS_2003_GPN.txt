@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Darth Vader (Decipher Errata 1998) played: GEMP has no card with its text; 1_168 (Darth Vader) stands in -->
+    <!-- Jabba The Hutt played: GEMP has no card with its text; 6_109 (Jabba The Hutt) stands in -->
     <card blueprintId="6_121" horizontal="false" title="Ree-Yees"/>
     <card blueprintId="1_168" horizontal="false" title="Darth Vader"/>
     <card blueprintId="5_91" horizontal="false" title="Boba Fett"/>

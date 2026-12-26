@@ -1,9 +1,11 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Mournful Roar (Decipher Errata 1998) played: GEMP has no card with its text; 3_108 (Mournful Roar) stands in -->
+    <!-- Presence Of The Force played: GEMP has no card with its text; 1_227 (Presence Of The Force) stands in -->
     <card blueprintId="13_73" horizontal="false" title="Let Them Make The First Move"/>
-    <card blueprintId="13_74" horizontal="false" title="Lord Maul"/>
-    <card blueprintId="13_74" horizontal="false" title="Lord Maul"/>
-    <card blueprintId="13_74" horizontal="false" title="Lord Maul"/>
+    <card blueprintId="13_74o" horizontal="false" title="Lord Maul"/>
+    <card blueprintId="13_74o" horizontal="false" title="Lord Maul"/>
+    <card blueprintId="13_74o" horizontal="false" title="Lord Maul"/>
     <card blueprintId="11_54" horizontal="false" title="Darth Maul"/>
     <card blueprintId="9_109" horizontal="false" title="Emperor Palpatine"/>
     <card blueprintId="9_109" horizontal="false" title="Emperor Palpatine"/>
@@ -18,21 +20,6 @@
     <card blueprintId="12_109" horizontal="false" title="Keder The Black"/>
     <card blueprintId="1_179" horizontal="false" title="Grand Moff Tarkin"/>
     <card blueprintId="109_11" horizontal="false" title="IG-88 With Riot Gun"/>
-    <card blueprintId="13_75" horizontal="false" title="Maul's Double-Bladed Lightsaber"/>
-    <card blueprintId="13_75" horizontal="false" title="Maul's Double-Bladed Lightsaber"/>
-    <card blueprintId="110_11" horizontal="false" title="Mara Jade's Lightsaber"/>
-    <card blueprintId="110_12" horizontal="false" title="Zuckuss In Mist Hunter"/>
-    <card blueprintId="109_10" horizontal="false" title="Dengar In Punishing One"/>
-    <card blueprintId="13_56" horizontal="false" title="Blizzard 4"/>
-    <card blueprintId="13_56" horizontal="false" title="Blizzard 4"/>
-    <card blueprintId="13_76" horizontal="true" title="Naboo: Theed Palace Generator"/>
-    <card blueprintId="13_77" horizontal="true" title="Naboo: Theed Palace Generator Core"/>
-    <card blueprintId="11_94" horizontal="true" title="Tatooine: Podrace Arena"/>
-    <card blueprintId="8_159" horizontal="true" title="Endor: Back Door"/>
-    <card blueprintId="12_164" horizontal="true" title="Blockade Flagship: Bridge"/>
-    <card blueprintId="2_145" horizontal="true" title="Imperial Holotable"/>
-    <card blueprintId="13_65" horizontal="false" title="Deep Hatred"/>
-    <card blueprintId="11_87" horizontal="false" title="Start Your Engines!"/>
     <card blueprintId="13_69" horizontal="false" title="Fear Is My Ally"/>
     <card blueprintId="13_62" horizontal="false" title="Conduct Your Search"/>
     <card blueprintId="4_116" horizontal="false" title="Bad Feeling Have I"/>
@@ -43,6 +30,8 @@
     <card blueprintId="3_108" horizontal="false" title="Mournful Roar"/>
     <card blueprintId="13_83" horizontal="false" title="Qui-Gon's End"/>
     <card blueprintId="1_227" horizontal="false" title="Presence Of The Force"/>
+    <card blueprintId="11_79" horizontal="false" title="Boonta Eve Podrace"/>
+    <card blueprintId="13_65" horizontal="false" title="Deep Hatred"/>
     <card blueprintId="1_249" horizontal="false" title="Imperial Barrier"/>
     <card blueprintId="13_58" horizontal="false" title="Blow Parried"/>
     <card blueprintId="1_248" horizontal="false" title="I Have You Now"/>
@@ -56,8 +45,21 @@
     <card blueprintId="4_139" horizontal="false" title="Control"/>
     <card blueprintId="5_142" horizontal="false" title="Force Field"/>
     <card blueprintId="10_30" horizontal="false" title="Alter &amp; Collateral Damage"/>
-    <card blueprintId="10_46" horizontal="false" title="Sense &amp; Uncertain Is The Future"/>
+    <card blueprintId="10_46o" horizontal="false" title="Sense &amp; Uncertain Is The Future"/>
     <card blueprintId="12_163" horizontal="false" title="We Must Accelerate Our Plans"/>
-    <card blueprintId="11_79" horizontal="false" title="Boonta Eve Podrace"/>
+    <card blueprintId="11_87" horizontal="false" title="Start Your Engines!"/>
+    <card blueprintId="13_76" horizontal="true" title="Naboo: Theed Palace Generator"/>
+    <card blueprintId="13_77o" horizontal="false" title="Naboo: Theed Palace Generator Core"/>
+    <card blueprintId="11_94" horizontal="true" title="Tatooine: Podrace Arena"/>
+    <card blueprintId="8_159" horizontal="true" title="Endor: Back Door"/>
+    <card blueprintId="12_164" horizontal="true" title="Blockade Flagship: Bridge"/>
+    <card blueprintId="2_145" horizontal="true" title="Imperial Holotable"/>
     <card blueprintId="11_97" horizontal="false" title="Sebulba's Podracer"/>
+    <card blueprintId="110_12o" horizontal="false" title="Zuckuss In Mist Hunter"/>
+    <card blueprintId="109_10" horizontal="false" title="Dengar In Punishing One"/>
+    <card blueprintId="13_56" horizontal="false" title="Blizzard 4"/>
+    <card blueprintId="13_56" horizontal="false" title="Blizzard 4"/>
+    <card blueprintId="13_75o" horizontal="false" title="Maul's Double-Bladed Lightsaber"/>
+    <card blueprintId="13_75o" horizontal="false" title="Maul's Double-Bladed Lightsaber"/>
+    <card blueprintId="110_11" horizontal="false" title="Mara Jade's Lightsaber"/>
 </deck>

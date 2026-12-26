@@ -1,30 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="11_46" horizontal="true" title="Tatooine: Slave Quarters"/>
-    <card blueprintId="1_134" horizontal="true" title="Tatooine: Obi-Wan's Hut"/>
-    <card blueprintId="7_134" horizontal="true" title="Yavin 4: Massassi Headquarters"/>
-    <card blueprintId="1_139" horizontal="true" title="Yavin 4: Massassi War Room"/>
-    <card blueprintId="7_123" horizontal="false" title="Rendezvous Point"/>
-    <card blueprintId="4_89" horizontal="true" title="Dagobah: Yoda's Hut"/>
-    <card blueprintId="8_71" horizontal="true" title="Endor: Chief Chirpa's Hut"/>
-    <card blueprintId="9_58" horizontal="true" title="Home One: War Room"/>
-    <card blueprintId="3_57" horizontal="true" title="Hoth: Echo Command Center (War Room)"/>
-    <card blueprintId="11_17" horizontal="false" title="Don't Do That Again"/>
-    <card blueprintId="7_74" horizontal="false" title="Scrambled Transmission"/>
-    <card blueprintId="9_47" horizontal="false" title="Your Insight Serves You Well"/>
-    <card blueprintId="13_5" horizontal="false" title="An Unusual Amount Of Fear"/>
-    <card blueprintId="9_33" horizontal="false" title="Honor Of The Jedi"/>
-    <card blueprintId="7_60" horizontal="false" title="Draw Their Fire"/>
-    <card blueprintId="3_32" horizontal="false" title="Bacta Tank"/>
-    <card blueprintId="1_62" horizontal="false" title="Revolution"/>
-    <card blueprintId="1_62" horizontal="false" title="Revolution"/>
-    <card blueprintId="1_44" horizontal="false" title="Beggar"/>
-    <card blueprintId="1_44" horizontal="false" title="Beggar"/>
-    <card blueprintId="7_62" horizontal="false" title="Goo Nee Tay"/>
-    <card blueprintId="1_143" horizontal="false" title="Millennium Falcon"/>
-    <card blueprintId="7_149" horizontal="false" title="Spiral"/>
-    <card blueprintId="13_40" horizontal="false" title="Qui-Gon's Lightsaber"/>
-    <card blueprintId="12_96" horizontal="false" title="Panaka's Blaster"/>
+    <!-- Sorry About The Mess (Decipher Errata 1998) played: GEMP has no card with its text; 2_57 (Sorry About The Mess) stands in -->
+    <!-- Run Luke, Run! played: GEMP has no card with its text; 101_3 (Run Luke, Run!) stands in -->
+    <!-- Millennium Falcon played: GEMP has no card with its text; 1_143 (Millennium Falcon) stands in -->
     <card blueprintId="108_3" horizontal="false" title="Luke With Lightsaber"/>
     <card blueprintId="108_3" horizontal="false" title="Luke With Lightsaber"/>
     <card blueprintId="108_3" horizontal="false" title="Luke With Lightsaber"/>
@@ -38,11 +16,23 @@
     <card blueprintId="11_8" horizontal="false" title="Padme Naberrie"/>
     <card blueprintId="13_27" horizontal="false" title="Lando Calrissian, Scoundrel"/>
     <card blueprintId="12_2" horizontal="false" title="Captain Panaka"/>
-    <card blueprintId="13_29" horizontal="false" title="Leia, Rebel Princess"/>
+    <card blueprintId="13_29o" horizontal="false" title="Leia, Rebel Princess"/>
     <card blueprintId="11_4" horizontal="false" title="Jar Jar Binks"/>
     <card blueprintId="10_5" horizontal="false" title="Corran Horn"/>
     <card blueprintId="10_3" horizontal="false" title="Chewbacca, Protector"/>
     <card blueprintId="6_8" horizontal="false" title="B'omarr Monk"/>
+    <card blueprintId="11_17" horizontal="false" title="Don't Do That Again"/>
+    <card blueprintId="7_74" horizontal="false" title="Scrambled Transmission"/>
+    <card blueprintId="9_47" horizontal="false" title="Your Insight Serves You Well"/>
+    <card blueprintId="13_5" horizontal="false" title="An Unusual Amount Of Fear"/>
+    <card blueprintId="9_33" horizontal="false" title="Honor Of The Jedi"/>
+    <card blueprintId="7_60" horizontal="false" title="Draw Their Fire"/>
+    <card blueprintId="3_32o" horizontal="false" title="Bacta Tank"/>
+    <card blueprintId="1_62" horizontal="false" title="Revolution"/>
+    <card blueprintId="1_62" horizontal="false" title="Revolution"/>
+    <card blueprintId="1_44" horizontal="false" title="Beggar"/>
+    <card blueprintId="1_44" horizontal="false" title="Beggar"/>
+    <card blueprintId="7_62" horizontal="false" title="Goo Nee Tay"/>
     <card blueprintId="10_22" horizontal="false" title="Shocking Information &amp; Grimtaash"/>
     <card blueprintId="1_109" horizontal="false" title="Sense"/>
     <card blueprintId="1_109" horizontal="false" title="Sense"/>
@@ -57,7 +47,20 @@
     <card blueprintId="1_105" horizontal="false" title="Rebel Barrier"/>
     <card blueprintId="1_90" horizontal="false" title="It Could Be Worse"/>
     <card blueprintId="101_3" horizontal="false" title="Run Luke, Run!"/>
-    <card blueprintId="10_16" horizontal="false" title="Out Of Commission &amp; Transmission Terminated"/>
-    <card blueprintId="10_16" horizontal="false" title="Out Of Commission &amp; Transmission Terminated"/>
+    <card blueprintId="10_16" horizontal="false" title="Out of Commission &amp; Transmission Terminated"/>
+    <card blueprintId="10_16" horizontal="false" title="Out of Commission &amp; Transmission Terminated"/>
     <card blueprintId="1_120" horizontal="false" title="We're Doomed"/>
+    <card blueprintId="11_46" horizontal="true" title="Tatooine: Slave Quarters"/>
+    <card blueprintId="1_134" horizontal="true" title="Tatooine: Obi-Wan's Hut"/>
+    <card blueprintId="7_134" horizontal="true" title="Yavin 4: Massassi Headquarters"/>
+    <card blueprintId="1_139" horizontal="true" title="Yavin 4: Massassi War Room"/>
+    <card blueprintId="7_123" horizontal="false" title="Rendezvous Point"/>
+    <card blueprintId="4_89" horizontal="true" title="Dagobah: Yoda's Hut"/>
+    <card blueprintId="8_71" horizontal="true" title="Endor: Chief Chirpa's Hut"/>
+    <card blueprintId="9_58" horizontal="true" title="Home One: War Room"/>
+    <card blueprintId="3_57" horizontal="true" title="Hoth: Echo Command Center (War Room)"/>
+    <card blueprintId="1_143" horizontal="false" title="Millennium Falcon"/>
+    <card blueprintId="7_149" horizontal="false" title="Spiral"/>
+    <card blueprintId="13_40" horizontal="false" title="Qui-Gon's Lightsaber"/>
+    <card blueprintId="12_96" horizontal="false" title="Panaka's Blaster"/>
 </deck>

@@ -14,7 +14,7 @@
     <card blueprintId="9_21" horizontal="false" title="Lieutenant Blount"/>
     <card blueprintId="9_11" horizontal="false" title="Corporal Midge"/>
     <card blueprintId="8_1" horizontal="false" title="Captain Yutani"/>
-    <card blueprintId="8_8" horizontal="false" title="Daughter Of Skywalker"/>
+    <card blueprintId="8_8o" horizontal="false" title="Daughter Of Skywalker"/>
     <card blueprintId="8_2" horizontal="false" title="Chewbacca Of Kashyyyk"/>
     <card blueprintId="10_5" horizontal="false" title="Corran Horn"/>
     <card blueprintId="9_8" horizontal="false" title="Colonel Cracken"/>
@@ -30,23 +30,12 @@
     <card blueprintId="8_33" horizontal="false" title="Wuta"/>
     <card blueprintId="10_18" horizontal="false" title="Owen Lars &amp; Beru Lars"/>
     <card blueprintId="9_25" horizontal="false" title="Major Haash'n"/>
-    <card blueprintId="8_6" horizontal="false" title="Corporal Janse"/>
-    <card blueprintId="7_159" horizontal="false" title="Intruder Missile"/>
-    <card blueprintId="7_159" horizontal="false" title="Intruder Missile"/>
-    <card blueprintId="9_68" horizontal="false" title="Gold Squadron 1"/>
-    <card blueprintId="9_81" horizontal="false" title="Red Squadron 1"/>
-    <card blueprintId="9_74" horizontal="false" title="Home One"/>
-    <card blueprintId="9_74" horizontal="false" title="Home One"/>
-    <card blueprintId="111_2" horizontal="false" title="Artoo-Detoo In Red 5"/>
-    <card blueprintId="8_77" horizontal="true" title="Endor: Rebel Landing Site (Forest)"/>
-    <card blueprintId="8_69" horizontal="true" title="Endor: Back Door"/>
-    <card blueprintId="8_75" horizontal="true" title="Endor: Hidden Forest Trail"/>
-    <card blueprintId="8_72" horizontal="true" title="Endor: Dense Forest"/>
+    <card blueprintId="8_6o" horizontal="false" title="Corporal Janse"/>
     <card blueprintId="9_39" horizontal="false" title="Squadron Assignments"/>
     <card blueprintId="9_41" horizontal="false" title="Strike Planning"/>
     <card blueprintId="11_22" horizontal="false" title="The Shield Is Down!"/>
     <card blueprintId="1_66" horizontal="false" title="Traffic Control"/>
-    <card blueprintId="1_54" horizontal="false" title="Lightsaber Proficiency"/>
+    <card blueprintId="1_54o" horizontal="false" title="Lightsaber Proficiency"/>
     <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
     <card blueprintId="2_54" horizontal="false" title="Out Of Commission"/>
     <card blueprintId="2_54" horizontal="false" title="Out Of Commission"/>
@@ -59,4 +48,15 @@
     <card blueprintId="1_70" horizontal="false" title="A Few Maneuvers"/>
     <card blueprintId="1_70" horizontal="false" title="A Few Maneuvers"/>
     <card blueprintId="10_25" horizontal="false" title="The Bith Shuffle &amp; Desperate Reach"/>
+    <card blueprintId="8_77" horizontal="true" title="Endor: Rebel Landing Site (Forest)"/>
+    <card blueprintId="8_69" horizontal="true" title="Endor: Back Door"/>
+    <card blueprintId="8_75" horizontal="true" title="Endor: Hidden Forest Trail"/>
+    <card blueprintId="8_72" horizontal="true" title="Endor: Dense Forest"/>
+    <card blueprintId="9_68" horizontal="false" title="Gold Squadron 1"/>
+    <card blueprintId="9_81" horizontal="false" title="Red Squadron 1"/>
+    <card blueprintId="9_74" horizontal="false" title="Home One"/>
+    <card blueprintId="9_74" horizontal="false" title="Home One"/>
+    <card blueprintId="111_2" horizontal="false" title="Artoo-Detoo In Red 5"/>
+    <card blueprintId="7_159o" horizontal="false" title="Intruder Missile"/>
+    <card blueprintId="7_159o" horizontal="false" title="Intruder Missile"/>
 </deck>

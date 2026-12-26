@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Sandcrawler played: GEMP has no card with its text; 1_150 (Sandcrawler) stands in -->
     <card blueprintId="7_45" horizontal="false" title="Thedit"/>
     <card blueprintId="7_49" horizontal="false" title="Uutkik"/>
     <card blueprintId="2_9" horizontal="false" title="Het Nkik"/>
@@ -24,19 +25,6 @@
     <card blueprintId="6_49" horizontal="false" title="Arc Welder"/>
     <card blueprintId="6_50" horizontal="false" title="Hidden Compartment"/>
     <card blueprintId="6_50" horizontal="false" title="Hidden Compartment"/>
-    <card blueprintId="1_150" horizontal="false" title="Sandcrawler"/>
-    <card blueprintId="1_150" horizontal="false" title="Sandcrawler"/>
-    <card blueprintId="7_155" horizontal="false" title="Ronto"/>
-    <card blueprintId="7_155" horizontal="false" title="Ronto"/>
-    <card blueprintId="7_155" horizontal="false" title="Ronto"/>
-    <card blueprintId="6_81" horizontal="true" title="Jabba's Palace: Audience Chamber"/>
-    <card blueprintId="6_81" horizontal="true" title="Jabba's Palace: Audience Chamber"/>
-    <card blueprintId="1_130" horizontal="true" title="Tatooine: Dune Sea"/>
-    <card blueprintId="6_82" horizontal="true" title="Jabba's Palace: Entrance Cavern"/>
-    <card blueprintId="7_131" horizontal="true" title="Tatooine: Jabba's Palace"/>
-    <card blueprintId="1_131" horizontal="true" title="Tatooine: Jawa Camp"/>
-    <card blueprintId="7_132" horizontal="true" title="Tatooine: Jawa Canyon"/>
-    <card blueprintId="7_129" horizontal="true" title="Tatooine: Anchorhead"/>
     <card blueprintId="6_54" horizontal="false" title="Bo Shuda"/>
     <card blueprintId="7_79" horizontal="false" title="Uh-oh!"/>
     <card blueprintId="6_52" horizontal="false" title="A Gift"/>
@@ -60,4 +48,17 @@
     <card blueprintId="6_77" horizontal="false" title="The Signal"/>
     <card blueprintId="6_77" horizontal="false" title="The Signal"/>
     <card blueprintId="6_77" horizontal="false" title="The Signal"/>
+    <card blueprintId="6_81" horizontal="true" title="Jabba's Palace: Audience Chamber"/>
+    <card blueprintId="6_81" horizontal="true" title="Jabba's Palace: Audience Chamber"/>
+    <card blueprintId="1_130" horizontal="true" title="Tatooine: Dune Sea"/>
+    <card blueprintId="6_82" horizontal="true" title="Jabba's Palace: Entrance Cavern"/>
+    <card blueprintId="7_131" horizontal="true" title="Tatooine: Jabba's Palace"/>
+    <card blueprintId="1_131" horizontal="true" title="Tatooine: Jawa Camp"/>
+    <card blueprintId="7_132" horizontal="true" title="Tatooine: Jawa Canyon"/>
+    <card blueprintId="7_129" horizontal="true" title="Tatooine: Anchorhead"/>
+    <card blueprintId="1_150" horizontal="false" title="Sandcrawler"/>
+    <card blueprintId="1_150" horizontal="false" title="Sandcrawler"/>
+    <card blueprintId="7_155" horizontal="false" title="Ronto"/>
+    <card blueprintId="7_155" horizontal="false" title="Ronto"/>
+    <card blueprintId="7_155" horizontal="false" title="Ronto"/>
 </deck>

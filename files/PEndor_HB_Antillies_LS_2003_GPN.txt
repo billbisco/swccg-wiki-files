@@ -1,6 +1,32 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="7_136" horizontal="false" title="Hidden Base"/>
+    <card blueprintId="7_136d" horizontal="false" title="Hidden Base"/>
+    <card blueprintId="4_30" horizontal="false" title="Order To Engage"/>
+    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
+    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
+    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
+    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
+    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
+    <card blueprintId="1_102" horizontal="false" title="Out Of Nowhere"/>
+    <card blueprintId="1_102" horizontal="false" title="Out Of Nowhere"/>
+    <card blueprintId="1_102" horizontal="false" title="Out Of Nowhere"/>
+    <card blueprintId="1_102" horizontal="false" title="Out Of Nowhere"/>
+    <card blueprintId="1_102" horizontal="false" title="Out Of Nowhere"/>
+    <card blueprintId="1_102" horizontal="false" title="Out Of Nowhere"/>
+    <card blueprintId="1_102" horizontal="false" title="Out Of Nowhere"/>
+    <card blueprintId="1_102" horizontal="false" title="Out Of Nowhere"/>
+    <card blueprintId="1_102" horizontal="false" title="Out Of Nowhere"/>
+    <card blueprintId="1_102" horizontal="false" title="Out Of Nowhere"/>
+    <card blueprintId="1_102" horizontal="false" title="Out Of Nowhere"/>
+    <card blueprintId="1_102" horizontal="false" title="Out Of Nowhere"/>
+    <card blueprintId="1_102" horizontal="false" title="Out Of Nowhere"/>
+    <card blueprintId="1_102" horizontal="false" title="Out Of Nowhere"/>
+    <card blueprintId="1_102" horizontal="false" title="Out Of Nowhere"/>
+    <card blueprintId="1_102" horizontal="false" title="Out Of Nowhere"/>
+    <card blueprintId="1_102" horizontal="false" title="Out Of Nowhere"/>
+    <card blueprintId="1_102" horizontal="false" title="Out Of Nowhere"/>
+    <card blueprintId="1_102" horizontal="false" title="Out Of Nowhere"/>
+    <card blueprintId="1_102" horizontal="false" title="Out Of Nowhere"/>
     <card blueprintId="7_123" horizontal="false" title="Rendezvous Point"/>
     <card blueprintId="1_122" horizontal="false" title="Dantooine"/>
     <card blueprintId="7_116" horizontal="false" title="Coruscant"/>
@@ -11,30 +37,4 @@
     <card blueprintId="1_126" horizontal="false" title="Kessel"/>
     <card blueprintId="1_126" horizontal="false" title="Kessel"/>
     <card blueprintId="8_68" horizontal="false" title="Endor"/>
-    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
-    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
-    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
-    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
-    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
-    <card blueprintId="1_102" horizontal="false" title="Out Of Nowhere"/>
-    <card blueprintId="1_102" horizontal="false" title="Out Of Nowhere"/>
-    <card blueprintId="1_102" horizontal="false" title="Out Of Nowhere"/>
-    <card blueprintId="1_102" horizontal="false" title="Out Of Nowhere"/>
-    <card blueprintId="1_102" horizontal="false" title="Out Of Nowhere"/>
-    <card blueprintId="1_102" horizontal="false" title="Out Of Nowhere"/>
-    <card blueprintId="1_102" horizontal="false" title="Out Of Nowhere"/>
-    <card blueprintId="1_102" horizontal="false" title="Out Of Nowhere"/>
-    <card blueprintId="1_102" horizontal="false" title="Out Of Nowhere"/>
-    <card blueprintId="1_102" horizontal="false" title="Out Of Nowhere"/>
-    <card blueprintId="1_102" horizontal="false" title="Out Of Nowhere"/>
-    <card blueprintId="1_102" horizontal="false" title="Out Of Nowhere"/>
-    <card blueprintId="1_102" horizontal="false" title="Out Of Nowhere"/>
-    <card blueprintId="1_102" horizontal="false" title="Out Of Nowhere"/>
-    <card blueprintId="1_102" horizontal="false" title="Out Of Nowhere"/>
-    <card blueprintId="1_102" horizontal="false" title="Out Of Nowhere"/>
-    <card blueprintId="1_102" horizontal="false" title="Out Of Nowhere"/>
-    <card blueprintId="1_102" horizontal="false" title="Out Of Nowhere"/>
-    <card blueprintId="1_102" horizontal="false" title="Out Of Nowhere"/>
-    <card blueprintId="1_102" horizontal="false" title="Out Of Nowhere"/>
-    <card blueprintId="4_30" horizontal="false" title="Order To Engage"/>
 </deck>

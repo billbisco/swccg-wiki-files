@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Sniper (Decipher Errata 1998) played: GEMP has no card with its text; 2_139 (Sniper) stands in -->
+    <!-- We Have A Prisoner played: GEMP has no card with its text; 2_142 (We Have A Prisoner) stands in -->
+    <!-- Death Star played: GEMP has no card with its text; 2_143 (Death Star) stands in -->
+    <!-- Antipersonnel Laser Cannon (Decipher Errata 1998) played: GEMP has no card with its text; 6_174 (Antipersonnel Laser Cannon) stands in -->
     <card blueprintId="4_101" horizontal="false" title="IG-88"/>
     <card blueprintId="10_41" horizontal="false" title="Guri"/>
     <card blueprintId="10_45" horizontal="false" title="Prince Xizor"/>
@@ -15,6 +19,35 @@
     <card blueprintId="8_95" horizontal="false" title="Corporal Avarik"/>
     <card blueprintId="2_111" horizontal="false" title="Death Star Tractor Beam"/>
     <card blueprintId="6_140" horizontal="false" title="Jet Pack"/>
+    <card blueprintId="4_123o" horizontal="false" title="He Is Not Ready"/>
+    <card blueprintId="4_130o" horizontal="false" title="Rogue Asteroid"/>
+    <card blueprintId="2_122" horizontal="false" title="Krayt Dragon Bones"/>
+    <card blueprintId="6_141o" horizontal="false" title="All Wrapped Up"/>
+    <card blueprintId="1_232" horizontal="false" title="Wrong Turn"/>
+    <card blueprintId="8_116" horizontal="false" title="An Entire Legion Of My Best Troops"/>
+    <card blueprintId="5_110o" horizontal="false" title="Ability, Ability, Ability"/>
+    <card blueprintId="8_125" horizontal="false" title="Imperial Academy Training"/>
+    <card blueprintId="2_130" horizontal="false" title="Commence Primary Ignition"/>
+    <card blueprintId="4_138" horizontal="false" title="Close Call"/>
+    <card blueprintId="1_259" horizontal="false" title="Look Sir, Droids"/>
+    <card blueprintId="2_139" horizontal="false" title="Sniper"/>
+    <card blueprintId="1_263" horizontal="false" title="Overload"/>
+    <card blueprintId="1_263" horizontal="false" title="Overload"/>
+    <card blueprintId="2_142" horizontal="false" title="We Have A Prisoner"/>
+    <card blueprintId="2_142" horizontal="false" title="We Have A Prisoner"/>
+    <card blueprintId="2_142" horizontal="false" title="We Have A Prisoner"/>
+    <card blueprintId="5_132" horizontal="false" title="Blasted Droid"/>
+    <card blueprintId="2_143" horizontal="false" title="Death Star"/>
+    <card blueprintId="1_285" horizontal="true" title="Death Star: Docking Bay 327"/>
+    <card blueprintId="101_4" horizontal="true" title="Death Star: Docking Control Room 327"/>
+    <card blueprintId="1_284" horizontal="true" title="Death Star: Detention Block Corridor"/>
+    <card blueprintId="1_286" horizontal="true" title="Death Star: Level 4 Military Corridor"/>
+    <card blueprintId="2_144" horizontal="true" title="Death Star: Conference Room"/>
+    <card blueprintId="9_167" horizontal="false" title="Scimitar 2"/>
+    <card blueprintId="5_177" horizontal="false" title="Slave I"/>
+    <card blueprintId="10_49" horizontal="false" title="Stinger"/>
+    <card blueprintId="8_169" horizontal="false" title="Speeder Bike"/>
+    <card blueprintId="8_170" horizontal="false" title="Tempest 1"/>
     <card blueprintId="1_314" horizontal="false" title="Dark Jedi Lightsaber"/>
     <card blueprintId="1_314" horizontal="false" title="Dark Jedi Lightsaber"/>
     <card blueprintId="1_314" horizontal="false" title="Dark Jedi Lightsaber"/>
@@ -33,33 +66,4 @@
     <card blueprintId="1_317" horizontal="false" title="Imperial Blaster"/>
     <card blueprintId="1_317" horizontal="false" title="Imperial Blaster"/>
     <card blueprintId="8_180" horizontal="false" title="Speeder Bike Cannon"/>
-    <card blueprintId="9_167" horizontal="false" title="Scimitar 2"/>
-    <card blueprintId="5_177" horizontal="false" title="Slave I"/>
-    <card blueprintId="10_49" horizontal="false" title="Stinger"/>
-    <card blueprintId="8_169" horizontal="false" title="Speeder Bike"/>
-    <card blueprintId="8_172" horizontal="false" title="Tempest Scout 1"/>
-    <card blueprintId="2_143" horizontal="false" title="Death Star"/>
-    <card blueprintId="1_285" horizontal="true" title="Death Star: Docking Bay 327"/>
-    <card blueprintId="101_4" horizontal="true" title="Death Star: Docking Control Room 327"/>
-    <card blueprintId="1_284" horizontal="true" title="Death Star: Detention Block Corridor"/>
-    <card blueprintId="1_286" horizontal="true" title="Death Star: Level 4 Military Corridor"/>
-    <card blueprintId="2_144" horizontal="true" title="Death Star: Conference Room"/>
-    <card blueprintId="4_123" horizontal="false" title="He Is Not Ready"/>
-    <card blueprintId="4_130" horizontal="false" title="Rogue Asteroid"/>
-    <card blueprintId="2_122" horizontal="false" title="Krayt Dragon Bones"/>
-    <card blueprintId="6_141" horizontal="false" title="All Wrapped Up"/>
-    <card blueprintId="1_232" horizontal="false" title="Wrong Turn"/>
-    <card blueprintId="8_116" horizontal="false" title="An Entire Legion Of My Best Troops"/>
-    <card blueprintId="5_110" horizontal="false" title="Ability, Ability, Ability"/>
-    <card blueprintId="8_125" horizontal="false" title="Imperial Academy Training"/>
-    <card blueprintId="4_138" horizontal="false" title="Close Call"/>
-    <card blueprintId="1_259" horizontal="false" title="Look Sir, Droids"/>
-    <card blueprintId="2_139" horizontal="false" title="Sniper"/>
-    <card blueprintId="1_263" horizontal="false" title="Overload"/>
-    <card blueprintId="1_263" horizontal="false" title="Overload"/>
-    <card blueprintId="2_142" horizontal="false" title="We Have A Prisoner"/>
-    <card blueprintId="2_142" horizontal="false" title="We Have A Prisoner"/>
-    <card blueprintId="2_142" horizontal="false" title="We Have A Prisoner"/>
-    <card blueprintId="5_132" horizontal="false" title="Blasted Droid"/>
-    <card blueprintId="2_130" horizontal="false" title="Commence Primary Ignition"/>
 </deck>
