@@ -5319,6 +5319,7 @@
 2021-mpc-2021 MPC Day 1 ChienLS-NoIdea.txt	2021 MPC Edward Chien LS They Have No Idea We're Coming
 2021-mpc-2021 MPC Day 1 CraftDS-HD.txt	2021 MPC Rich Craft DS HD
 2021-mpc-2021 MPC Day 1 CraftDS-HD.txt	2021 MPC Rich Craft DS Hunt Down And Destroy The Jedi
+2021-mpc-2021 MPC Day 1 CraftLS-Legend.txt	2021 MPC Lawrence Rich Craft LS The Galaxy May Need A Legend
 2021-mpc-2021 MPC Day 1 CraftLS-Legend.txt	2021 MPC Rich Craft LS Legend
 2021-mpc-2021 MPC Day 1 CraftLS-Legend.txt	2021 MPC Rich Craft LS The Galaxy May Need A Legend
 2021-mpc-2021 MPC Day 1 CullenDS-SYCFA.txt	2021 MPC Wayne Cullen DS SYCFA
@@ -12173,6 +12174,8 @@ ANH-R-D-tieassaultsquadronwb-card.png	Revised A New Hope
 ANH-R-D-tieassaultsquadronwb-card.png	TIE Assault Squadron (Revised)
 ANH-R-D-tieassaultsquadronwb.gif	Revised A New Hope
 ANH-R-D-tieassaultsquadronwb.gif	TIE Assault Squadron (Revised)
+ANH-R-D-tievanguardwb-card.png	Revised A New Hope
+ANH-R-D-tievanguardwb-card.png	TIE Vanguard (Revised)
 ANH-R-D-tievanguardwb.gif	Revised A New Hope
 ANH-R-D-tievanguardwb.gif	TIE Vanguard (Revised)
 ANH-R-D-tractorbeamwb.gif	Revised A New Hope
@@ -13186,6 +13189,9 @@ Achievement Credits Will Do Fine silver.png	File:Achievement Credits Will Do Fin
 Achievement Credits Will Do Fine silver.png	File:Achievement Credits Will Do Fine gold.png
 Achievement Cried Out In Terror black.png	Achievements
 Achievement Cried Out In Terror gold.png	Achievements
+Achievement Cried Out In Terror silver.png	Achievements
+Achievement Cried Out In Terror silver.png	File:Achievement Cried Out In Terror black.png
+Achievement Cried Out In Terror silver.png	File:Achievement Cried Out In Terror gold.png
 Achievement Crossfire gold.png	Achievements
 Achievement Crossfire silver.png	Achievements
 Achievement Crossfire silver.png	File:Achievement Crossfire black.png
@@ -13531,6 +13537,7 @@ Achievement Go For The Legs black.png	Achievements
 Achievement Go For The Legs silver.png	Achievements
 Achievement Go For The Legs silver.png	File:Achievement Go For The Legs black.png
 Achievement Go For The Legs silver.png	File:Achievement Go For The Legs gold.png
+Achievement Going Somewhere, Solo black.png	Achievements
 Achievement Going Somewhere, Solo gold.png	Achievements
 Achievement Going Somewhere, Solo silver.png	Achievements
 Achievement Going Somewhere, Solo silver.png	File:Achievement Going Somewhere, Solo black.png
@@ -13903,6 +13910,9 @@ Achievement Into The Pit black.png	Achievements
 Achievement Into The Pit gold.png	Achievements
 Achievement Into The Sandcrawler black.png	Achievements
 Achievement Into The Sandcrawler gold.png	Achievements
+Achievement Into The Sandcrawler silver.png	Achievements
+Achievement Into The Sandcrawler silver.png	File:Achievement Into The Sandcrawler black.png
+Achievement Into The Sandcrawler silver.png	File:Achievement Into The Sandcrawler gold.png
 Achievement Into The Superstructure black.png	Achievements
 Achievement Into The Superstructure silver.png	Achievements
 Achievement Into The Superstructure silver.png	File:Achievement Into The Superstructure black.png
@@ -14217,6 +14227,9 @@ Achievement Monoc silver.png	File:Achievement Monoc black.png
 Achievement Monoc silver.png	File:Achievement Monoc gold.png
 Achievement Mos Eisley Alien Community black.png	Achievements
 Achievement Mos Eisley Alien Community gold.png	Achievements
+Achievement Mos Eisley Alien Community silver.png	Achievements
+Achievement Mos Eisley Alien Community silver.png	File:Achievement Mos Eisley Alien Community black.png
+Achievement Mos Eisley Alien Community silver.png	File:Achievement Mos Eisley Alien Community gold.png
 Achievement Mosep's Assistant silver.png	Achievements
 Achievement Mosep's Assistant silver.png	File:Achievement Mosep's Assistant black.png
 Achievement Mosep's Assistant silver.png	File:Achievement Mosep's Assistant gold.png
@@ -15139,6 +15152,7 @@ Achievement Tibanna Gas gold.png	Achievements
 Achievement Tibanna Gas silver.png	Achievements
 Achievement Tibanna Gas silver.png	File:Achievement Tibanna Gas black.png
 Achievement Tibanna Gas silver.png	File:Achievement Tibanna Gas gold.png
+Achievement Tibrin Trade black.png	Achievements
 Achievement Tibrin Trade gold.png	Achievements
 Achievement Too Accurate For Sand People black.png	Achievements
 Achievement Too Accurate For Sand People gold.png	Achievements
@@ -15204,6 +15218,7 @@ Achievement Truly Loyal silver.png	Achievements
 Achievement Truly Loyal silver.png	File:Achievement Truly Loyal black.png
 Achievement Truly Loyal silver.png	File:Achievement Truly Loyal gold.png
 Achievement Turbolaser Batteries black.png	Achievements
+Achievement Turbolaser Batteries gold.png	Achievements
 Achievement Turbolaser Batteries silver.png	Achievements
 Achievement Turbolaser Batteries silver.png	File:Achievement Turbolaser Batteries black.png
 Achievement Turbolaser Batteries silver.png	File:Achievement Turbolaser Batteries gold.png
@@ -16892,6 +16907,8 @@ CC-L-somersault.gif	Cloud City Limited
 CC-L-somersault.gif	Somersault
 CC-L-surreptitiousglance-decipher-archive.gif	Cloud City Limited
 CC-L-surreptitiousglance-decipher-archive.gif	Surreptitious Glance
+CC-L-surreptitiousglance-decipher-card.png	Cloud City Limited
+CC-L-surreptitiousglance-decipher-card.png	Surreptitious Glance
 CC-L-surreptitiousglance.gif	Cloud City Limited
 CC-L-surreptitiousglance.gif	Surreptitious Glance
 CC-L-swingandamiss-decipher-archive.gif	Jokes
@@ -20116,6 +20133,8 @@ Dagobah-D-apologyaccepted.gif	Apology Accepted
 Dagobah-D-apologyaccepted.gif	Dagobah Limited
 Dagobah-D-asteroidfield-decipher-archive-flipped.gif	Asteroid Field (Dark)
 Dagobah-D-asteroidfield-decipher-archive-flipped.gif	Dagobah Limited
+Dagobah-D-asteroidfield-decipher-card-flipped.png	Asteroid Field (Dark)
+Dagobah-D-asteroidfield-decipher-card-flipped.png	Dagobah Limited
 Dagobah-D-asteroidfield.gif	Asteroid Field (Dark)
 Dagobah-D-asteroidfield.gif	Dagobah Limited
 Dagobah-D-avenger-decipher-archive.gif	Avenger
@@ -20351,6 +20370,9 @@ Dagobah-D-executorholotheatre-decipher-archive.gif	Executor: Holotheatre
 Dagobah-D-executorholotheatre-decipher-archive.gif	Executor: Holotheatre (Original)
 Dagobah-D-executorholotheatre-decipher-archive.gif	PC-only
 Dagobah-D-executorholotheatre-decipher-archive.gif	Promoted
+Dagobah-D-executorholotheatre-decipher-card.png	Dagobah Limited
+Dagobah-D-executorholotheatre-decipher-card.png	Errata
+Dagobah-D-executorholotheatre-decipher-card.png	Executor: Holotheatre
 Dagobah-D-executorholotheatre.gif	Dagobah Limited
 Dagobah-D-executorholotheatre.gif	Errata
 Dagobah-D-executorholotheatre.gif	Executor: Holotheatre (PC Errata)
@@ -20618,6 +20640,8 @@ Dagobah-D-mynock.gif	Dagobah Limited
 Dagobah-D-mynock.gif	Mynock (Dark)
 Dagobah-D-precisiontargeting-decipher-archive.gif	Dagobah Limited
 Dagobah-D-precisiontargeting-decipher-archive.gif	Precision Targeting
+Dagobah-D-precisiontargeting-decipher-card.png	Dagobah Limited
+Dagobah-D-precisiontargeting-decipher-card.png	Precision Targeting
 Dagobah-D-precisiontargeting.gif	Dagobah Limited
 Dagobah-D-precisiontargeting.gif	Precision Targeting
 Dagobah-D-protonbombs-decipher-archive.gif	Dagobah Limited
@@ -23262,6 +23286,8 @@ Endor-D-atstdualcannon.gif	AT-ST Dual Cannon
 Endor-D-atstdualcannon.gif	Endor
 Endor-D-atstpilot-decipher-archive.gif	AT-ST Pilot
 Endor-D-atstpilot-decipher-archive.gif	Endor (expansion)
+Endor-D-atstpilot-decipher-card.png	AT-ST Pilot
+Endor-D-atstpilot-decipher-card.png	Endor (expansion)
 Endor-D-atstpilot.gif	AT-ST Pilot
 Endor-D-atstpilot.gif	Endor
 Endor-D-battleorder-decipher-archive.gif	Battle Order
@@ -25695,6 +25721,8 @@ Hoth-L-hoth.gif	Hoth (location)
 Hoth-L-hoth.gif	Hoth Limited
 Hoth-L-hothdefensiveperimeter-decipher-archive.gif	Hoth Limited
 Hoth-L-hothdefensiveperimeter-decipher-archive.gif	Hoth: Defensive Perimeter (3rd Marker)
+Hoth-L-hothdefensiveperimeter-decipher-card.png	Hoth Limited
+Hoth-L-hothdefensiveperimeter-decipher-card.png	Hoth: Defensive Perimeter (3rd Marker)
 Hoth-L-hothdefensiveperimeter.gif	Hoth Limited
 Hoth-L-hothdefensiveperimeter.gif	Hoth: Defensive Perimeter (3rd Marker)
 Hoth-L-hothechocommandcenterwarroom-decipher-archive.gif	Hoth Limited
@@ -26574,6 +26602,8 @@ Hoth-R-L-duallasercannonwb-card.png	Dual Laser Cannon (Revised)
 Hoth-R-L-duallasercannonwb-card.png	Revised Hoth
 Hoth-R-L-duallasercannonwb.gif	Dual Laser Cannon (Revised)
 Hoth-R-L-duallasercannonwb.gif	Revised Hoth
+Hoth-R-L-echobaseoperationswb-card.png	Echo Base Operations (Revised)
+Hoth-R-L-echobaseoperationswb-card.png	Revised Hoth
 Hoth-R-L-echobaseoperationswb.gif	Echo Base Operations (Revised)
 Hoth-R-L-echobaseoperationswb.gif	Revised Hoth
 Hoth-R-L-echobasetrooperofficerwb-card.png	Echo Base Trooper Officer (Revised)
@@ -27833,6 +27863,9 @@ JP-L-jabbaspalaceentrancecavern-decipher-archive.gif	Jabba's Palace: Entrance Ca
 JP-L-jabbaspalaceentrancecavern.gif	Jabba's Palace Limited
 JP-L-jabbaspalaceentrancecavern.gif	Jabba's Palace: Entrance Cavern
 JP-L-jabbaspalacesabacc-decipher-archive.gif	Jokes
+JP-L-jabbaspalacesabacc-decipher-card.png	Jabba's Palace Limited
+JP-L-jabbaspalacesabacc-decipher-card.png	Jabba's Palace Sabacc
+JP-L-jabbaspalacesabacc-decipher-card.png	Jokes
 JP-L-jabbaspalacesabacc.gif	Jabba's Palace Limited
 JP-L-jabbaspalacesabacc.gif	Jabba's Palace Sabacc
 JP-L-jedimindtrick-decipher-archive.gif	Jabba's Palace Limited
@@ -27865,6 +27898,8 @@ JP-L-kirdoiii.gif	Jabba's Palace Limited
 JP-L-kirdoiii.gif	Kirdo III
 JP-L-kitonak-decipher-archive.gif	Jabba's Palace Limited
 JP-L-kitonak-decipher-archive.gif	Kitonak
+JP-L-kitonak-decipher-card.png	Jabba's Palace Limited
+JP-L-kitonak-decipher-card.png	Kitonak
 JP-L-kitonak.gif	Jabba's Palace Limited
 JP-L-kitonak.gif	Kitonak
 JP-L-klatooinianrevolutionary-decipher-archive.gif	Jabba's Palace Limited
@@ -28189,6 +28224,8 @@ JPSD-D-mercenarypilot.gif	Jabba's Palace Sealed Deck
 JPSD-D-mercenarypilot.gif	Mercenary Pilot (PC Errata)
 JPSD-D-mercenarypilot.gif	PC-only
 JPSD-D-mercenarypilot.gif	Promoted
+JPSD-D-mightyjabba-decipher-card.png	Jabba's Palace Sealed Deck
+JPSD-D-mightyjabba-decipher-card.png	Mighty Jabba
 JPSD-D-mightyjabba.gif	Jabba's Palace Sealed Deck
 JPSD-D-mightyjabba.gif	Mighty Jabba
 JPSD-D-mykindofscum-decipher-archive.gif	Errata
@@ -28306,6 +28343,10 @@ JabbasPalace-D-huttbounty-decipher-archive.gif	Hutt Bounty
 JabbasPalace-D-huttbounty-decipher-archive.gif	Hutt Bounty (Original)
 JabbasPalace-D-huttbounty-decipher-archive.gif	PC-only
 JabbasPalace-D-huttbounty-decipher-archive.gif	Promoted
+JabbasPalace-D-huttbounty-decipher-card.png	Errata
+JabbasPalace-D-huttbounty-decipher-card.png	Hutt Bounty
+JabbasPalace-D-huttbounty-decipher-card.png	Jabba's Palace Limited
+JabbasPalace-D-huttbounty-decipher-card.png	Jokes
 JabbasPalace-D-informationexchange-decipher-archive.gif	Jokes
 JabbasPalace-D-informationexchange-decipher-card.png	Information Exchange
 JabbasPalace-D-informationexchange-decipher-card.png	Jabba's Palace Limited
@@ -31906,6 +31947,7 @@ OVS17-10-We ll Handle This-remaster.webp	We'll Handle This (V) / Duel Of The Fat
 OVS17-10-We ll Handle This-remaster.webp	We'll Handle This (V) / Duel Of The Fates (V) (Virtual Set 17: The Force Unleashed) (Original)
 OVS17-10b-Duel Of The Fates-remaster.webp	Virtual Set 17: The Force Unleashed
 OVS17-10b-Duel Of The Fates-remaster.webp	We'll Handle This (V) / Duel Of The Fates (V) (Virtual Set 17: The Force Unleashed)
+OVS17-10b-Duel Of The Fates-remaster.webp	We'll Handle This (V) / Duel Of The Fates (V) (Virtual Set 17: The Force Unleashed) (Original)
 OVS17-11-A Sith s Plans-remaster.webp	A Sith's Plans (V) (Virtual Set 17: The Force Unleashed)
 OVS17-11-A Sith s Plans-remaster.webp	Virtual Set 17: The Force Unleashed
 OVS17-12-Black Leader-AI-remaster.webp	Black Leader (V) (AI) (Virtual Set 17: The Force Unleashed)
@@ -33024,6 +33066,7 @@ OVS8-25-Yerka Mig-remaster.webp	Virtual Set 8: Jabba's Court
 OVS8-25-Yerka Mig-remaster.webp	Yerka Mig (V) (Virtual Set 8: Jabba's Court)
 OVS8-25-Yerka Mig-remaster.webp	Yerka Mig (V) (Virtual Set 8: Jabba's Court) (Remastered 2006)
 OVS8-26-All Wrapped Up-remaster.webp	All Wrapped Up (V) (Virtual Set 8: Jabba's Court)
+OVS8-26-All Wrapped Up-remaster.webp	All Wrapped Up (V) (Virtual Set 8: Jabba's Court) (Remastered 2006)
 OVS8-26-All Wrapped Up-remaster.webp	Virtual Set 8: Jabba's Court
 OVS8-27-Bantha Herd-remaster.webp	Bantha Herd (V) (Virtual Set 8: Jabba's Court)
 OVS8-27-Bantha Herd-remaster.webp	Bantha Herd (V) (Virtual Set 8: Jabba's Court) (Remastered 2006)
@@ -33179,6 +33222,7 @@ OVS9-25-Wicket-remaster.webp	Virtual Set 9: Sanctuary Moon
 OVS9-25-Wicket-remaster.webp	Wicket (V) (Virtual Set 9: Sanctuary Moon)
 OVS9-25-Wicket-remaster.webp	Wicket (V) (Virtual Set 9: Sanctuary Moon) (Remastered 2006)
 OVS9-26-A Bright Center To The Universe-remaster.webp	A Bright Center To The Universe (V) (Virtual Set 9: Sanctuary Moon)
+OVS9-26-A Bright Center To The Universe-remaster.webp	A Bright Center To The Universe (V) (Virtual Set 9: Sanctuary Moon) (Remastered 2006)
 OVS9-26-A Bright Center To The Universe-remaster.webp	Virtual Set 9: Sanctuary Moon
 OVS9-27-Aratech Corporation-remaster.webp	Aratech Corporation (V) (Virtual Set 9: Sanctuary Moon)
 OVS9-27-Aratech Corporation-remaster.webp	Aratech Corporation (V) (Virtual Set 9: Sanctuary Moon) (Remastered 2006)
@@ -33901,6 +33945,7 @@ Open DS2TR Claßen DS 2017 European.txt	2017 European Championship Day 2 Christo
 Open DS2TRSSAv Rossi DS 2021 Worlds D1.txt	2021 Worlds Vincent Rossi DS Slip Sliding Away (V)
 Open Dagobah Cave Sersen DS 2020 Texas.txt	2020 TMW Pods Ryan Sersen DS Dagobah: Cave
 Open DathSSA Hawbaker DS 2020 Worlds D1.txt	2020 Worlds Erich Hawbaker DS Slip Sliding Away (V)
+Open DathSSA Jellison DS 2020 Worlds D1.txt	2020 Worlds Ryan Jellison DS Slip Sliding Away (V)
 Open DathSSA Kafer DS 2020 Worlds D2.txt	2020 Worlds Day 2 Bill Kafer DS Slip Sliding Away (V)
 Open DathSSA Lingrell DS 2020 Worlds D1.txt	2020 Worlds Scott Lingrell DS Slip Sliding Away (V)
 Open DathSSA Ortlund DS 2020 Worlds D2.txt	2020 Worlds Day 2 Gavin Ortlund DS Slip Sliding Away (V)
@@ -48349,6 +48394,8 @@ Ref2-D-sense&uncertainisthefuture.gif	Reflections II: Expanding the Galaxy
 Ref2-D-sense&uncertainisthefuture.gif	Sense & Uncertain Is The Future
 Ref2-D-sniper&darkstrike-decipher-archive.gif	Reflections II: Expanding the Galaxy
 Ref2-D-sniper&darkstrike-decipher-archive.gif	Sniper & •Dark Strike
+Ref2-D-sniper&darkstrike-decipher-card.png	Reflections II: Expanding the Galaxy
+Ref2-D-sniper&darkstrike-decipher-card.png	Sniper & •Dark Strike
 Ref2-D-sniper&darkstrike.gif	Reflections II: Expanding the Galaxy
 Ref2-D-sniper&darkstrike.gif	Sniper & •Dark Strike
 Ref2-D-snoova-decipher-archive.gif	Reflections II: Expanding the Galaxy
@@ -49428,6 +49475,8 @@ SE-D-barquindan.gif	Barquin D'an
 SE-D-barquindan.gif	Special Edition
 SE-D-blastpoints-decipher-archive.gif	Blast Points
 SE-D-blastpoints-decipher-archive.gif	Special Edition
+SE-D-blastpoints-decipher-card.png	Blast Points
+SE-D-blastpoints-decipher-card.png	Special Edition
 SE-D-blastpoints.gif	Blast Points
 SE-D-blastpoints.gif	Special Edition
 SE-D-blownclear-decipher-archive.gif	Blown Clear
@@ -49658,6 +49707,8 @@ SE-D-disruptorpistol.gif	Disruptor Pistol (Dark)
 SE-D-disruptorpistol.gif	Special Edition
 SE-D-dodobodonawieedo-decipher-archive.gif	Dodo Bodonawieedo
 SE-D-dodobodonawieedo-decipher-archive.gif	Special Edition
+SE-D-dodobodonawieedo-decipher-card.png	Dodo Bodonawieedo
+SE-D-dodobodonawieedo-decipher-card.png	Special Edition
 SE-D-dodobodonawieedo.gif	Dodo Bodonawieedo
 SE-D-dodobodonawieedo.gif	Special Edition
 SE-D-dreadedimperialstarfleet-decipher-archive.gif	Dreaded Imperial Starfleet
@@ -51370,6 +51421,8 @@ SE-L-wristcomlink.gif	Special Edition
 SE-L-wristcomlink.gif	Wrist Comlink
 SE-L-xwingassaultsquadron-decipher-archive.gif	Special Edition
 SE-L-xwingassaultsquadron-decipher-archive.gif	X-wing Assault Squadron
+SE-L-xwingassaultsquadron-decipher-card.png	Special Edition
+SE-L-xwingassaultsquadron-decipher-card.png	X-wing Assault Squadron
 SE-L-xwingassaultsquadron.gif	First Anthology
 SE-L-xwingassaultsquadron.gif	Special Edition
 SE-L-xwingassaultsquadron.gif	X-wing Assault Squadron
@@ -53392,6 +53445,8 @@ Theed-D-theretheyare.gif	Theed Palace
 Theed-D-theretheyare.gif	There They Are!
 Theed-D-thisisnotgood-decipher-archive.jpg	Theed Palace
 Theed-D-thisisnotgood-decipher-archive.jpg	This Is Not Good
+Theed-D-thisisnotgood-decipher-card.png	Theed Palace
+Theed-D-thisisnotgood-decipher-card.png	This Is Not Good
 Theed-D-thisisnotgood.gif	Theed Palace
 Theed-D-thisisnotgood.gif	This Is Not Good
 Theed-D-tradefederationlandingcraft-decipher-archive.jpg	Theed Palace
