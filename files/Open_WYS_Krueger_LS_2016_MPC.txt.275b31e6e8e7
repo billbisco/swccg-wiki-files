@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="1240_108" horizontal="false" title="Watch Your Step"/>
+    <!-- Millennium Falcon played: GEMP has no card with its text; 1_143 (Millennium Falcon) stands in -->
+    <!-- Jabba's Prize (V) (Set 0, Original) played: GEMP has no card with its text; 701_16 (Jabba's Prize) stands in; 2261_67 (Jabba's Prize, Legacy) has the same text -->
+    <card blueprintId="10_26" horizontal="false" title="Watch Your Step"/>
     <card blueprintId="9_4" horizontal="false" title="I'll Take The Leader"/>
     <card blueprintId="9_4" horizontal="false" title="I'll Take The Leader"/>
     <card blueprintId="5_1" horizontal="false" title="Captain Han Solo"/>
@@ -15,17 +17,16 @@
     <card blueprintId="7_32" horizontal="false" title="Melas"/>
     <card blueprintId="7_32" horizontal="false" title="Melas"/>
     <card blueprintId="10_12" horizontal="false" title="Mirax Terrik"/>
-    <card blueprintId="201_4" horizontal="false" title="Obi-Wan Kenobi"/>
+    <card blueprintId="201_4o" horizontal="false" title="Obi-Wan Kenobi"/>
     <card blueprintId="10_24" horizontal="false" title="Talon Karrde"/>
     <card blueprintId="2_23" horizontal="false" title="Wedge Antilles"/>
-    <card blueprintId="200_33" horizontal="false" title="Luke's Bionic Hand"/>
+    <card blueprintId="200_33o" horizontal="false" title="Luke's Bionic Hand"/>
     <card blueprintId="200_41" horizontal="false" title="I Must Be Allowed To Speak"/>
-    <card blueprintId="202_5" horizontal="false" title="Like My Father Before Me"/>
+    <card blueprintId="202_5o" horizontal="false" title="Like My Father Before Me"/>
     <card blueprintId="9_39" horizontal="false" title="Squadron Assignments"/>
-    <card blueprintId="200_47" horizontal="false" title="Wokling"/>
-    <card blueprintId="200_35" horizontal="false" title="Anger, Fear, Aggression"/>
-    <card blueprintId="3_35" horizontal="false" title="Evacuation Control"/>
-    <card blueprintId="12_59" horizontal="false" title="Inconsequential Barriers"/>
+    <card blueprintId="200_47o" horizontal="false" title="Wokling"/>
+    <card blueprintId="601_39" horizontal="false" title="Anger, Fear, Aggression"/>
+    <card blueprintId="701_39" horizontal="false" title="Evacuation Control"/>
     <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
     <card blueprintId="1_70" horizontal="false" title="A Few Maneuvers"/>
     <card blueprintId="12_53" horizontal="false" title="All Wings Report In &amp; Darklighter Spin"/>
@@ -41,14 +42,15 @@
     <card blueprintId="10_8" horizontal="false" title="Houjix &amp; Out Of Nowhere"/>
     <card blueprintId="1_90" horizontal="false" title="It Could Be Worse"/>
     <card blueprintId="106_5" horizontal="false" title="It's A Hit!"/>
-    <card blueprintId="4_57" horizontal="false" title="Moving To Attack Position"/>
-    <card blueprintId="4_57" horizontal="false" title="Moving To Attack Position"/>
+    <card blueprintId="4_57o" horizontal="false" title="Moving To Attack Position"/>
+    <card blueprintId="4_57o" horizontal="false" title="Moving To Attack Position"/>
     <card blueprintId="1_105" horizontal="false" title="Rebel Barrier"/>
     <card blueprintId="101_3" horizontal="false" title="Run Luke, Run!"/>
     <card blueprintId="10_23" horizontal="false" title="Sorry About The Mess &amp; Blaster Proficiency"/>
     <card blueprintId="14_46" horizontal="false" title="Wesa Gotta Grand Army"/>
     <card blueprintId="14_46" horizontal="false" title="Wesa Gotta Grand Army"/>
     <card blueprintId="14_46" horizontal="false" title="Wesa Gotta Grand Army"/>
+    <card blueprintId="12_59" horizontal="false" title="Inconsequential Barriers"/>
     <card blueprintId="1_128" horizontal="true" title="Tatooine: Cantina"/>
     <card blueprintId="1_129" horizontal="true" title="Tatooine: Docking Bay 94"/>
     <card blueprintId="12_84" horizontal="false" title="Tatooine"/>
@@ -58,20 +60,21 @@
     <card blueprintId="1_143" horizontal="false" title="Millennium Falcon"/>
     <card blueprintId="10_17" horizontal="false" title="Outrider"/>
     <card blueprintId="10_20" horizontal="false" title="Pulsar Skate"/>
-    <card blueprintId="203_21" horizontal="false" title="Wild Karrde"/>
+    <card blueprintId="203_21o" horizontal="false" title="Wild Karrde"/>
     <card blueprintId="9_90" horizontal="false" title="Luke's Lightsaber"/>
-    <cardOutsideDeck blueprintId="13_3" horizontal="false" title="A Tragedy Has Occurred"/>
-    <cardOutsideDeck blueprintId="1200_6" horizontal="false" title="Affect Mind"/>
+    <cardOutsideDeck blueprintId="13_3o" horizontal="false" title="A Tragedy Has Occurred"/>
+    <cardOutsideDeck blueprintId="702_200025" horizontal="false" title="Affect Mind"/>
     <cardOutsideDeck blueprintId="13_4" horizontal="false" title="Aim High"/>
     <cardOutsideDeck blueprintId="13_8" horizontal="false" title="Battle Plan"/>
-    <cardOutsideDeck blueprintId="1200_8" horizontal="false" title="Don't Do That Again"/>
-    <cardOutsideDeck blueprintId="1261_78" horizontal="false" title="He Can Go About His Business"/>
-    <cardOutsideDeck blueprintId="1261_67" horizontal="false" title="Jabba's Prize"/>
-    <cardOutsideDeck blueprintId="221_68" horizontal="false" title="Only Jedi Carry That Weapon"/>
-    <cardOutsideDeck blueprintId="1200_9" horizontal="false" title="Simple Tricks And Nonsense"/>
-    <cardOutsideDeck blueprintId="200_29" horizontal="false" title="The Republic No Longer Functions"/>
+    <cardOutsideDeck blueprintId="200_26o" horizontal="false" title="Don't Do That Again"/>
+    <cardOutsideDeck blueprintId="702_200027o" horizontal="false" title="Goldenrod"/>
+    <cardOutsideDeck blueprintId="13_22" horizontal="false" title="He Can Go About His Business"/>
+    <cardOutsideDeck blueprintId="13_35" horizontal="false" title="Only Jedi Carry That Weapon"/>
+    <cardOutsideDeck blueprintId="200_28" horizontal="false" title="Simple Tricks And Nonsense"/>
+    <cardOutsideDeck blueprintId="200_29o" horizontal="false" title="The Republic No Longer Functions"/>
     <cardOutsideDeck blueprintId="13_44" horizontal="false" title="Ultimatum"/>
-    <cardOutsideDeck blueprintId="1200_13" horizontal="false" title="Weapons Display"/>
-    <cardOutsideDeck blueprintId="1200_14" horizontal="false" title="Yavin Sentry"/>
-    <cardOutsideDeck blueprintId="1261_73" horizontal="false" title="Your Insight Serves You Well"/>
+    <cardOutsideDeck blueprintId="702_200030" horizontal="false" title="Weapons Display"/>
+    <cardOutsideDeck blueprintId="702_200031" horizontal="false" title="Yavin Sentry"/>
+    <cardOutsideDeck blueprintId="200_32o" horizontal="false" title="Your Insight Serves You Well"/>
+    <cardOutsideDeck blueprintId="701_16" horizontal="false" title="Jabba's Prize"/>
 </deck>
