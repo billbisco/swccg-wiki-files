@@ -1,13 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <!-- Old Allies / We Need Your Help played: GEMP has no card with its text; 204_32 (Old Allies) stands in -->
-    <!-- Jakku: Rey's Encampment played: GEMP has no card with its text; 204_29 (Jakku: Rey's Encampment) stands in -->
-    <!-- The Falcon, Junkyard Garbage played: GEMP has no card with its text; 204_35 (The Falcon, Junkyard Garbage) stands in -->
-    <!-- Dash In Rogue 10 (Virtual Set 1) played: GEMP has no card with its text; 2261_2109 (Dash In Rogue 10) stands in -->
-    <!-- Rogue 2 played: GEMP has no card with its text; 3_67 (Rogue 2) stands in -->
-    <!-- Goldenrod (Virtual Set D) played: GEMP has no card with its text; 702_200027 (Goldenrod) stands in -->
-    <!-- The Republic No Longer Functions played: GEMP has no card with its text; 200_29 (The Republic No Longer Functions) stands in -->
-    <card blueprintId="204_32" horizontal="false" title="Old Allies"/>
+    <!-- The Falcon, Junkyard Garbage played: GEMP has no card with its text; 204_35o (?) stands in -->
+    <!-- Jabba's Prize (V) (Set 0, Original) played: GEMP has no card with its text; 701_16 (Jabba's Prize) stands in; 2261_67 (Jabba's Prize, Legacy) has the same text -->
+    <card blueprintId="204_32o" horizontal="false" title="Old Allies"/>
     <card blueprintId="9_2" horizontal="false" title="Combined Fleet Action"/>
     <card blueprintId="9_2" horizontal="false" title="Combined Fleet Action"/>
     <card blueprintId="9_2" horizontal="false" title="Combined Fleet Action"/>
@@ -16,14 +11,14 @@
     <card blueprintId="204_3" horizontal="false" title="Captain Hera Syndulla"/>
     <card blueprintId="200_5" horizontal="false" title="Chewie"/>
     <card blueprintId="10_5" horizontal="false" title="Corran Horn"/>
-    <card blueprintId="3_5o" horizontal="false" title="Derek 'Hobbie' Klivian"/>
+    <card blueprintId="3_5" horizontal="false" title="Derek 'Hobbie' Klivian"/>
     <card blueprintId="204_6" horizontal="false" title="Finn"/>
     <card blueprintId="13_27" horizontal="false" title="Lando Calrissian, Scoundrel"/>
-    <card blueprintId="13_29o" horizontal="false" title="Leia, Rebel Princess"/>
+    <card blueprintId="13_29" horizontal="false" title="Leia, Rebel Princess"/>
     <card blueprintId="9_25" horizontal="false" title="Major Haash'n"/>
     <card blueprintId="204_8" horizontal="false" title="Poe Dameron"/>
     <card blueprintId="204_8" horizontal="false" title="Poe Dameron"/>
-    <card blueprintId="204_9" horizontal="false" title="Rey"/>
+    <card blueprintId="204_9o" horizontal="false" title="Rey"/>
     <card blueprintId="204_11" horizontal="false" title="Solo"/>
     <card blueprintId="204_11" horizontal="false" title="Solo"/>
     <card blueprintId="204_12" horizontal="false" title="Theron Nett"/>
@@ -32,11 +27,11 @@
     <card blueprintId="204_13" horizontal="false" title="Tuanul Villager"/>
     <card blueprintId="9_31" horizontal="false" title="Wedge Antilles, Red Squadron Leader"/>
     <card blueprintId="9_31" horizontal="false" title="Wedge Antilles, Red Squadron Leader"/>
-    <card blueprintId="3_27o" horizontal="false" title="Zev Senesca"/>
+    <card blueprintId="3_27" horizontal="false" title="Zev Senesca"/>
     <card blueprintId="601_39" horizontal="false" title="Anger, Fear, Aggression"/>
     <card blueprintId="8_40" horizontal="false" title="Insurrection"/>
     <card blueprintId="12_52" horizontal="false" title="You've Got A Lot Of Guts Coming Here"/>
-    <card blueprintId="601_61" horizontal="false" title="Wokling"/>
+    <card blueprintId="200_47o" horizontal="false" title="Wokling"/>
     <card blueprintId="111_3" horizontal="false" title="Echo Base Garrison"/>
     <card blueprintId="9_36" horizontal="false" title="Launching The Assault"/>
     <card blueprintId="6_56" horizontal="false" title="Projection Of A Skywalker"/>
@@ -45,7 +40,7 @@
     <card blueprintId="200_49" horizontal="false" title="Antilles Maneuver"/>
     <card blueprintId="200_49" horizontal="false" title="Antilles Maneuver"/>
     <card blueprintId="11_31" horizontal="false" title="Changing The Odds"/>
-    <card blueprintId="601_47" horizontal="false" title="Jedi Levitation"/>
+    <card blueprintId="200_54o" horizontal="false" title="Jedi Levitation"/>
     <card blueprintId="204_20" horizontal="false" title="Keep Your Eyes Open"/>
     <card blueprintId="201_14" horizontal="false" title="Perimeter Scan"/>
     <card blueprintId="203_17" horizontal="false" title="Rebel Leadership"/>
@@ -59,27 +54,27 @@
     <card blueprintId="9_57" horizontal="true" title="Home One: Docking Bay"/>
     <card blueprintId="3_59" horizontal="true" title="Hoth: Echo Docking Bay"/>
     <card blueprintId="204_28" horizontal="true" title="Jakku: Ravager Crash Site"/>
-    <card blueprintId="204_29" horizontal="true" title="Jakku: Rey's Encampment"/>
+    <card blueprintId="204_29o" horizontal="true" title="Jakku: Rey's Encampment"/>
     <card blueprintId="204_30" horizontal="true" title="Jakku: Starship Graveyard"/>
     <card blueprintId="9_74" horizontal="false" title="Home One"/>
-    <card blueprintId="204_35" horizontal="false" title="The Falcon, Junkyard Garbage"/>
-    <card blueprintId="2261_2109" horizontal="false" title="Dash In Rogue 10"/>
+    <card blueprintId="204_35o" horizontal="false" title="The Falcon, Junkyard Garbage"/>
+    <card blueprintId="201_20o" horizontal="false" title="Dash In Rogue 12"/>
     <card blueprintId="3_67" horizontal="false" title="Rogue 2"/>
     <card blueprintId="3_68" horizontal="false" title="Rogue 3"/>
     <card blueprintId="7_154" horizontal="false" title="Rogue 4"/>
-    <cardOutsideDeck blueprintId="13_3" horizontal="false" title="A Tragedy Has Occurred"/>
+    <cardOutsideDeck blueprintId="13_3o" horizontal="false" title="A Tragedy Has Occurred"/>
     <cardOutsideDeck blueprintId="13_4" horizontal="false" title="Aim High"/>
     <cardOutsideDeck blueprintId="13_8" horizontal="false" title="Battle Plan"/>
     <cardOutsideDeck blueprintId="13_15" horizontal="false" title="Do, Or Do Not"/>
-    <cardOutsideDeck blueprintId="1200_8" horizontal="false" title="Don't Do That Again"/>
-    <cardOutsideDeck blueprintId="702_200027" horizontal="false" title="Goldenrod"/>
-    <cardOutsideDeck blueprintId="1200_18" horizontal="false" title="Planetary Defenses"/>
-    <cardOutsideDeck blueprintId="1200_9" horizontal="false" title="Simple Tricks And Nonsense"/>
-    <cardOutsideDeck blueprintId="200_29" horizontal="false" title="The Republic No Longer Functions"/>
+    <cardOutsideDeck blueprintId="200_26o" horizontal="false" title="Don't Do That Again"/>
+    <cardOutsideDeck blueprintId="702_200027o" horizontal="false" title="Goldenrod"/>
+    <cardOutsideDeck blueprintId="203_13o" horizontal="false" title="Planetary Defenses"/>
+    <cardOutsideDeck blueprintId="200_28" horizontal="false" title="Simple Tricks And Nonsense"/>
+    <cardOutsideDeck blueprintId="200_29o" horizontal="false" title="The Republic No Longer Functions"/>
     <cardOutsideDeck blueprintId="13_44" horizontal="false" title="Ultimatum"/>
-    <cardOutsideDeck blueprintId="1200_13" horizontal="false" title="Weapons Display"/>
-    <cardOutsideDeck blueprintId="1200_14" horizontal="false" title="Yavin Sentry"/>
-    <cardOutsideDeck blueprintId="1261_73" horizontal="false" title="Your Insight Serves You Well"/>
+    <cardOutsideDeck blueprintId="702_200030" horizontal="false" title="Weapons Display"/>
+    <cardOutsideDeck blueprintId="702_200031" horizontal="false" title="Yavin Sentry"/>
+    <cardOutsideDeck blueprintId="200_32o" horizontal="false" title="Your Insight Serves You Well"/>
     <cardOutsideDeck blueprintId="13_50" horizontal="false" title="Your Ship?"/>
-    <cardOutsideDeck blueprintId="1261_67" horizontal="false" title="Jabba's Prize"/>
+    <cardOutsideDeck blueprintId="701_16" horizontal="false" title="Jabba's Prize"/>
 </deck>
