@@ -16,15 +16,15 @@
     <card blueprintId="2_98" horizontal="false" title="Officer Evax"/>
     <card blueprintId="9_121" horizontal="false" title="Combat Response"/>
     <card blueprintId="8_126" horizontal="false" title="Imperial Arrest Order"/>
-    <card blueprintId="3_106" horizontal="false" title="Imperial Domination"/>
-    <card blueprintId="3_106" horizontal="false" title="Imperial Domination"/>
-    <card blueprintId="2_121" horizontal="false" title="Imperial Justice"/>
+    <card blueprintId="701_201030" horizontal="false" title="Imperial Domination"/>
+    <card blueprintId="701_201030" horizontal="false" title="Imperial Domination"/>
+    <card blueprintId="701_109" horizontal="false" title="Imperial Justice"/>
+    <card blueprintId="601_1" horizontal="false" title="Knowledge And Defense"/>
     <card blueprintId="9_129" horizontal="false" title="Mobilization Points"/>
-    <card blueprintId="7_236" horizontal="false" title="Pride Of The Empire"/>
-    <card blueprintId="7_241" horizontal="false" title="Sienar Fleet Systems"/>
+    <card blueprintId="7_236o" horizontal="false" title="Pride Of The Empire"/>
+    <card blueprintId="7_241o" horizontal="false" title="Sienar Fleet Systems"/>
     <card blueprintId="7_244" horizontal="false" title="Tatooine Occupation"/>
     <card blueprintId="7_244" horizontal="false" title="Tatooine Occupation"/>
-    <card blueprintId="200_110" horizontal="false" title="Knowledge And Defense"/>
     <card blueprintId="200_117" horizontal="false" title="Combat Readiness"/>
     <card blueprintId="7_246" horizontal="false" title="All Power To Weapons"/>
     <card blueprintId="7_246" horizontal="false" title="All Power To Weapons"/>
@@ -37,6 +37,8 @@
     <card blueprintId="3_138" horizontal="false" title="Trample"/>
     <card blueprintId="12_163" horizontal="false" title="We Must Accelerate Our Plans"/>
     <card blueprintId="12_163" horizontal="false" title="We Must Accelerate Our Plans"/>
+    <card blueprintId="12_148" horizontal="false" title="Imperial Artillery"/>
+    <card blueprintId="12_148" horizontal="false" title="Imperial Artillery"/>
     <card blueprintId="1_289" horizontal="false" title="Tatooine"/>
     <card blueprintId="11_92" horizontal="true" title="Tatooine: Desert Landing Site"/>
     <card blueprintId="7_289" horizontal="true" title="Spaceport Docking Bay"/>
@@ -51,28 +53,26 @@
     <card blueprintId="9_170" horizontal="false" title="Scythe 3"/>
     <card blueprintId="200_140" horizontal="false" title="Blizzard Scout 1"/>
     <card blueprintId="8_171" horizontal="false" title="Tempest Scout"/>
-    <card blueprintId="8_172" horizontal="false" title="Tempest Scout 1"/>
+    <card blueprintId="8_172o" horizontal="false" title="Tempest Scout 1"/>
     <card blueprintId="8_173" horizontal="false" title="Tempest Scout 2"/>
     <card blueprintId="8_174" horizontal="false" title="Tempest Scout 3"/>
     <card blueprintId="8_176" horizontal="false" title="Tempest Scout 5"/>
     <card blueprintId="8_177" horizontal="false" title="Tempest Scout 6"/>
     <card blueprintId="9_181" horizontal="false" title="SFS L-s7.2 TIE Cannon"/>
     <card blueprintId="9_181" horizontal="false" title="SFS L-s7.2 TIE Cannon"/>
-    <card blueprintId="12_148" horizontal="false" title="Imperial Artillery"/>
-    <card blueprintId="12_148" horizontal="false" title="Imperial Artillery"/>
-    <cardOutsideDeck blueprintId="1261_20" horizontal="false" title="A Useless Gesture"/>
+    <cardOutsideDeck blueprintId="702_200093" horizontal="false" title="A Useless Gesture"/>
     <cardOutsideDeck blueprintId="13_52" horizontal="false" title="Allegations Of Corruption"/>
     <cardOutsideDeck blueprintId="13_54" horizontal="false" title="Battle Order"/>
-    <cardOutsideDeck blueprintId="225_3" horizontal="false" title="Come Here You Big Coward"/>
-    <cardOutsideDeck blueprintId="1261_26" horizontal="false" title="Do They Have A Code Clearance?"/>
-    <cardOutsideDeck blueprintId="1200_5" horizontal="false" title="Fanfare"/>
-    <cardOutsideDeck blueprintId="1200_1" horizontal="false" title="Firepower"/>
-    <cardOutsideDeck blueprintId="1200_3" horizontal="false" title="Imperial Detention"/>
+    <cardOutsideDeck blueprintId="13_61" horizontal="false" title="Come Here You Big Coward"/>
+    <cardOutsideDeck blueprintId="13_66" horizontal="false" title="Do They Have A Code Clearance?"/>
+    <cardOutsideDeck blueprintId="200_95o" horizontal="false" title="Fanfare"/>
+    <cardOutsideDeck blueprintId="702_200096o" horizontal="false" title="Firepower"/>
+    <cardOutsideDeck blueprintId="702_200098o" horizontal="false" title="Imperial Detention"/>
     <cardOutsideDeck blueprintId="13_81" horizontal="false" title="Oppressive Enforcement"/>
     <cardOutsideDeck blueprintId="13_84" horizontal="false" title="Resistance"/>
     <cardOutsideDeck blueprintId="13_86" horizontal="false" title="Secret Plans"/>
     <cardOutsideDeck blueprintId="13_90" horizontal="false" title="There Is No Try"/>
-    <cardOutsideDeck blueprintId="200_99" horizontal="false" title="Vote Of No Confidence"/>
-    <cardOutsideDeck blueprintId="1261_30" horizontal="false" title="We'll Let Fate-a Decide, Huh?"/>
-    <cardOutsideDeck blueprintId="1261_27" horizontal="false" title="You Cannot Hide Forever"/>
+    <cardOutsideDeck blueprintId="200_99o" horizontal="false" title="Vote Of No Confidence"/>
+    <cardOutsideDeck blueprintId="13_96" horizontal="false" title="We'll Let Fate-a Decide, Huh?"/>
+    <cardOutsideDeck blueprintId="200_100o" horizontal="false" title="You Cannot Hide Forever"/>
 </deck>
