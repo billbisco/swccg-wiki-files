@@ -8284,6 +8284,7 @@
 2026 EC Jorgensen T8 DS Walkers.txt	2026 European Championship Top 8 Casper Jørgensen DS Walkers
 2026 EC Kessling DS SC.txt	2026 European Championship Mike Kessling DS SC
 2026 EC Kriedl LS Diplo.txt	2026 European Championship Nico Kreidl LS Diplo
+2026 EC Meijssen LS WYS.txt	2026 European Championship Koen Meijssen LS WYS
 2026 EC Menzel LS Senate.txt	2026 European Championship Chris Menzel LS Senate
 2026 EC Olson LS Chewies Hut.txt	2026 European Championship Joe Olson LS Chewie's Hut
 2026 EC Smolarek DS TDIGWATT.txt	2026 European Championship Julian Smolarek DS TDIGWATT
@@ -9911,6 +9912,7 @@
 26Worlds Christensen LS LTWW(v).txt	2026 Worlds Abe Christensen LS LTWWv
 26Worlds Christensen LS LTWW(v).txt	Talk:2026 Worlds Abe Christensen LS LTWWv
 26Worlds Cooper DS ASM.txt	2026 Worlds Joel Cooper DS ASM
+26Worlds Cooper DS ASM.txt	Talk:2026 Worlds Joel Cooper DS ASM
 26Worlds Cooper LS NI.txt	2026 Worlds Joel Cooper LS NI
 26Worlds Desai DS Verge.txt	2026 Worlds Justin Desai DS Verge
 26Worlds Desai LS Luke Saga.txt	2026 Worlds Justin Desai LS Luke Saga
@@ -12647,6 +12649,9 @@ Achievement Grabber gold.png	Achievements
 Achievement Grabber silver.png	Achievements
 Achievement Green Squadron gold.png	Achievements
 Achievement Ground Assault black.png	Achievements
+Achievement Ground Assault silver.png	Achievements
+Achievement Ground Assault silver.png	File:Achievement Ground Assault black.png
+Achievement Ground Assault silver.png	File:Achievement Ground Assault gold.png
 Achievement Ground Buzzer black.png	Achievements
 Achievement Ground Buzzer gold.png	Achievements
 Achievement Ground Buzzer silver.png	Achievements
@@ -12723,6 +12728,9 @@ Achievement Human-Cyborg Relations silver.png	Achievements
 Achievement Human-Cyborg Relations silver.png	File:Achievement Human-Cyborg Relations black.png
 Achievement Human-Cyborg Relations silver.png	File:Achievement Human-Cyborg Relations gold.png
 Achievement Hunt In Packs gold.png	Achievements
+Achievement Hunt In Packs silver.png	Achievements
+Achievement Hunt In Packs silver.png	File:Achievement Hunt In Packs black.png
+Achievement Hunt In Packs silver.png	File:Achievement Hunt In Packs gold.png
 Achievement I Can See Them black.png	Achievements
 Achievement I Can See Them gold.png	Achievements
 Achievement I Feel Terrible silver.png	Achievements
@@ -12864,6 +12872,9 @@ Achievement Keep Tight Now gold.png	Achievements
 Achievement Kinyen silver.png	Achievements
 Achievement Kinyen silver.png	File:Achievement Kinyen black.png
 Achievement Kinyen silver.png	File:Achievement Kinyen gold.png
+Achievement Kitonak Chorus silver.png	Achievements
+Achievement Kitonak Chorus silver.png	File:Achievement Kitonak Chorus black.png
+Achievement Kitonak Chorus silver.png	File:Achievement Kitonak Chorus gold.png
 Achievement Klaatu's Gambit black.png	Achievements
 Achievement Klaatu's Gambit gold.png	Achievements
 Achievement Klaatu's Gambit silver.png	Achievements
@@ -12968,6 +12979,7 @@ Achievement Marksman black.png	Achievements
 Achievement Massing Near Sullust black.png	Achievements
 Achievement Massing Near Sullust gold.png	Achievements
 Achievement Matched Up black.png	Achievements
+Achievement Maul Strikes black.png	Achievements
 Achievement Maul Strikes gold.png	Achievements
 Achievement Maul Strikes silver.png	Achievements
 Achievement Maul Strikes silver.png	File:Achievement Maul Strikes black.png
@@ -13341,6 +13353,7 @@ Achievement Spare Parts silver.png	Achievements
 Achievement Spare Parts silver.png	File:Achievement Spare Parts black.png
 Achievement Spare Parts silver.png	File:Achievement Spare Parts gold.png
 Achievement Speeder Chase gold.png	Achievements
+Achievement Spun Out black.png	Achievements
 Achievement Squid Heads black.png	Achievements
 Achievement Squid Heads silver.png	Achievements
 Achievement Squid Heads silver.png	File:Achievement Squid Heads black.png
@@ -14896,6 +14909,9 @@ CC-L-lukesblasterpistol.gif	Luke's Blaster Pistol (Errata)
 CC-L-lukesblasterpistol.gif	PC-only
 CC-L-lukesblasterpistol.gif	Promoted
 CC-L-noooooooooooo-decipher-archive.gif	Jokes
+CC-L-noooooooooooo-decipher-card.png	Cloud City Limited
+CC-L-noooooooooooo-decipher-card.png	Jokes
+CC-L-noooooooooooo-decipher-card.png	NOOOOOOOOOOOO!
 CC-L-noooooooooooo.gif	Cloud City Limited
 CC-L-noooooooooooo.gif	NOOOOOOOOOOOO!
 CC-L-offtheedge-decipher-archive.gif	Cloud City Limited
@@ -15188,6 +15204,9 @@ CloudCity-D-ihadnochoice-decipher-archive.gif	Errata
 CloudCity-D-ihadnochoice-decipher-archive.gif	I Had No Choice (Original)
 CloudCity-D-ihadnochoice-decipher-archive.gif	PC-only
 CloudCity-D-ihadnochoice-decipher-archive.gif	Promoted
+CloudCity-D-ihadnochoice-decipher-card.png	Cloud City Limited
+CloudCity-D-ihadnochoice-decipher-card.png	Errata
+CloudCity-D-ihadnochoice-decipher-card.png	I Had No Choice
 CloudCity-D-imperialdecree-decipher-archive.gif	Errata
 CloudCity-D-imperialdecree-decipher-archive.gif	Imperial Decree
 CloudCity-D-imperialdecree-decipher-archive.gif	Imperial Decree (Original)
@@ -16843,6 +16862,8 @@ DS2-D-scimitarsquadrontie.gif	Death Star II
 DS2-D-scimitarsquadrontie.gif	Scimitar Squadron TIE
 DS2-D-scythe1-decipher-archive.gif	Death Star II (expansion)
 DS2-D-scythe1-decipher-archive.gif	Scythe 1
+DS2-D-scythe1-decipher-card.png	Death Star II (expansion)
+DS2-D-scythe1-decipher-card.png	Scythe 1
 DS2-D-scythe1.gif	Death Star II
 DS2-D-scythe1.gif	Scythe 1
 DS2-D-scythe3-decipher-archive.gif	Death Star II (expansion)
@@ -18437,6 +18458,9 @@ Dagobah-D-warrantofficermkae-decipher-archive.gif	Errata
 Dagobah-D-warrantofficermkae-decipher-archive.gif	PC-only
 Dagobah-D-warrantofficermkae-decipher-archive.gif	Promoted
 Dagobah-D-warrantofficermkae-decipher-archive.gif	Warrant Officer M'Kae (Original)
+Dagobah-D-warrantofficermkae-decipher-card.png	Anagrams
+Dagobah-D-warrantofficermkae-decipher-card.png	Dagobah Limited
+Dagobah-D-warrantofficermkae-decipher-card.png	Errata
 Dagobah-D-warrantofficermkae.gif	Dagobah Limited
 Dagobah-D-warrantofficermkae.gif	Errata
 Dagobah-D-warrantofficermkae.gif	File:Dagobah-D-warrantofficermkae-decipher-archive.gif
@@ -23384,6 +23408,8 @@ Hoth-R-D-blizzardscout1wb.gif	Blizzard Scout 1 (Revised)
 Hoth-R-D-blizzardscout1wb.gif	Revised Hoth
 Hoth-R-D-blizzardwalkerwb.gif	Blizzard Walker (Revised)
 Hoth-R-D-blizzardwalkerwb.gif	Revised Hoth
+Hoth-R-D-breacheddefenseswb-card.png	Breached Defenses (Revised)
+Hoth-R-D-breacheddefenseswb-card.png	Revised Hoth
 Hoth-R-D-breacheddefenseswb.gif	Breached Defenses (Revised)
 Hoth-R-D-breacheddefenseswb.gif	Revised Hoth
 Hoth-R-D-captainlennoxwb.gif	Captain Lennox (Revised)
@@ -23536,6 +23562,8 @@ Hoth-R-D-responsibilityofcommandwb-card.png	Responsibility Of Command (Revised)
 Hoth-R-D-responsibilityofcommandwb-card.png	Revised Hoth
 Hoth-R-D-responsibilityofcommandwb.gif	Responsibility Of Command (Revised)
 Hoth-R-D-responsibilityofcommandwb.gif	Revised Hoth
+Hoth-R-D-scruffylookingnerfherderwb-card.png	Revised Hoth
+Hoth-R-D-scruffylookingnerfherderwb-card.png	Scruffy-Looking Nerf Herder (Revised)
 Hoth-R-D-scruffylookingnerfherderwb.gif	Revised Hoth
 Hoth-R-D-scruffylookingnerfherderwb.gif	Scruffy-Looking Nerf Herder (Revised)
 Hoth-R-D-selfdestructmechanismwb-card.png	Revised Hoth
@@ -27698,6 +27726,9 @@ OTSD-L-rebeltrooperrecruit-decipher-archive.gif	PC-only
 OTSD-L-rebeltrooperrecruit-decipher-archive.gif	Promoted
 OTSD-L-rebeltrooperrecruit-decipher-archive.gif	Rebel Trooper Recruit
 OTSD-L-rebeltrooperrecruit-decipher-archive.gif	Rebel Trooper Recruit (Original)
+OTSD-L-rebeltrooperrecruit-decipher-card-wb.png	Errata
+OTSD-L-rebeltrooperrecruit-decipher-card-wb.png	Official Tournament Sealed Deck
+OTSD-L-rebeltrooperrecruit-decipher-card-wb.png	Rebel Trooper Recruit
 OTSD-L-rebeltrooperrecruit.gif	Errata
 OTSD-L-rebeltrooperrecruit.gif	File:OTSD-L-rebeltrooperrecruit-decipher-archive.gif
 OTSD-L-rebeltrooperrecruit.gif	Official Tournament Sealed Deck
@@ -28017,6 +28048,7 @@ OVS12-42-There Is No Try Oppressive Enforcement-remaster.webp	There Is No Try & 
 OVS12-42-There Is No Try Oppressive Enforcement-remaster.webp	Virtual Set 12: Martyrs & Magistrates
 OVS12-43-You Want This Don t You-remaster.webp	Virtual Set 12: Martyrs & Magistrates
 OVS12-43-You Want This Don t You-remaster.webp	You Want This, Don't You? (V) (Virtual Set 12: Martyrs & Magistrates)
+OVS12-43-You Want This Don t You-remaster.webp	You Want This, Don't You? (V) (Virtual Set 12: Martyrs & Magistrates) (Original)
 OVS12-43-You Want This Don t You-slip-2007-01-09.png	You Want This, Don't You? (V) (Virtual Set 12)
 OVS12-43-You Want This Don t You-slip-2007-01-09.png	You Want This, Don't You? (V) (Virtual Set 12) (Errata)
 OVS13-01-Alderaan Blown Away-remaster.webp	Alderaan (Blown Away) (V) (Virtual Set 13: Remote Outpost)
@@ -28084,6 +28116,7 @@ OVS13-21-Kessel Spice Mines Extraction Facility-remaster.webp	Tatooine: Desert L
 OVS13-21-Kessel Spice Mines Extraction Facility-remaster.webp	Virtual Set 13: Remote Outpost
 OVS13-22-Kessel Spice Mines Prison-remaster.webp	Big One: Asteroid Cave or Space Slug Belly (Dark) (V) (Virtual Set 13: Remote Outpost)
 OVS13-22-Kessel Spice Mines Prison-remaster.webp	Kessel: Spice Mines - Prison (V) (Virtual Set 13: Remote Outpost)
+OVS13-22-Kessel Spice Mines Prison-remaster.webp	Kessel: Spice Mines - Prison (V) (Virtual Set 13: Remote Outpost) (Original)
 OVS13-22-Kessel Spice Mines Prison-remaster.webp	Virtual Set 13: Remote Outpost
 OVS13-23-Quietly Observing-remaster.webp	Quietly Observing (V) (Virtual Set 13: Remote Outpost)
 OVS13-23-Quietly Observing-remaster.webp	Virtual Set 13: Remote Outpost
@@ -29251,6 +29284,7 @@ OVS5-43-Location Location Location-original-slip-2003-05-30.png	Location, Locati
 OVS5-43-Location Location Location-original-slip-2003-05-30.png	Virtual Set 5: A Dark Time
 OVS5-43-Location Location Location-original-slip-2003-06-11.png	Location, Location, Location (V) (Virtual Set 5)
 OVS5-43-Location Location Location-remaster.webp	Location, Location, Location (V) (Virtual Set 5: A Dark Time)
+OVS5-43-Location Location Location-remaster.webp	Location, Location, Location (V) (Virtual Set 5: A Dark Time) (Remastered 2006)
 OVS5-43-Location Location Location-remaster.webp	Virtual Set 5: A Dark Time
 OVS5-44-Mist Hunter-original-slip-2003-05-30.png	Mist Hunter (V) (Virtual Set 5)
 OVS5-44-Mist Hunter-original-slip-2003-05-30.png	Virtual Set 5: A Dark Time
@@ -30365,6 +30399,7 @@ Open DS2TRSSAv Rossi DS 2021 Worlds D1.txt	2021 Worlds Vincent Rossi DS Slip Sli
 Open Dagobah Cave Sersen DS 2020 Texas.txt	2020 TMW Pods Ryan Sersen DS Dagobah: Cave
 Open DathSSA Lingrell DS 2020 Worlds D1.txt	2020 Worlds Scott Lingrell DS Slip Sliding Away (V)
 Open DathSSA Trunzo DS 2020 Worlds D1.txt	2020 Worlds Adam Trunzo DS Slip Sliding Away (V)
+Open DathSSA Woods DS 2020 Worlds D1.txt	2020 Worlds David Woods DS Slip Sliding Away (V)
 Open Deal Anis DS 2015 Worlds.txt	2015 Worlds Day 2 Casey Anis DS This Deal Is Getting Worse All The Time
 Open Deal Chu DS 2017 Worlds.txt	2017 Worlds Day 2 Jonny Chu DS This Deal Is Getting Worse All The Time
 Open Deal Chu DS 2018 Worlds 2.txt	2018 Worlds Day 2 Jonny Chu DS This Deal Is Getting Worse All The Time
@@ -31989,6 +32024,7 @@ Open They Have No Idea Were C Halman LS 2020 TMW Pods.txt	2020 TMW Pods Kendall 
 Open They Have No Idea Were C Harrison-Trainor LS 2020 TMW R16.txt	2020 TMW Round of 16 Matthew Harrison-Trainor LS They Have No Idea We're Coming
 Open They Have No Idea Were C Howard LS 2020 TMW Pods.txt	2020 TMW Pods Anthony Howard LS They Have No Idea We're Coming
 Open They Have No Idea Were C Kafer LS 2020 TMW Pods.txt	2020 TMW Pods Bill Kafer LS They Have No Idea We're Coming
+Open They Have No Idea Were C Kafer LS 2020 TMW R16.txt	2020 TMW Round of 16 Bill Kafer LS They Have No Idea We're Coming
 Open They Have No Idea Were C Kafer LS 2020 TMW T8.txt	2020 TMW Top 8 Bill Kafer LS They Have No Idea We're Coming
 Open They Have No Idea Were C Kessling LS 2020 TMW Pods.txt	2020 TMW Pods Mike Kessling LS They Have No Idea We're Coming
 Open They Have No Idea Were C Kessling LS 2020 TMW R16.txt	2020 TMW Round of 16 Mike Kessling LS They Have No Idea We're Coming
@@ -32409,6 +32445,7 @@ Open Yavin 4 Massassi Throne Mischke LS 2019 Outrider R1.txt	2019 Outrider Cup R
 Open Yavin 4 Massassi Throne Mischke LS 2019 Worlds D3.txt	2019 Worlds Day 3 Bryan Mischke LS Yavin 4: Massassi Throne Room
 Open Yavin 4 Massassi Throne Morgan LS 2020 TMW Pods.txt	2020 TMW Pods Stephen Morgan LS Yavin 4: Massassi Throne Room
 Open Yavin 4 Massassi Throne Olson LS 2020 TMW R16.txt	2020 TMW Round of 16 Joe Olson LS Yavin 4: Massassi Throne Room
+Open Yavin 4 Massassi Throne Olson LS 2020 TMW T8.txt	2020 TMW Top 8 Joe Olson LS Yavin 4: Massassi Throne Room
 Open Yavin 4 Massassi Throne Roo Anis L.txt	2020 TMW Pods Casey Anis LS Yavin 4: Massassi Throne Room (2)
 Open Yavin 4 Massassi Throne Roo Gogole.txt	2020 TMW Pods Chris Gogolen LS Yavin 4: Massassi Throne Room
 Open Yavin 4 Massassi Throne Roo Harris.txt	2020 TMW Final Four Matthew Harrison-Trainor LS Yavin 4: Massassi Throne Room
@@ -38865,6 +38902,10 @@ Premiere-D-ifindyourlackoffaith-decipher-archive.gif	I Find Your Lack Of Faith D
 Premiere-D-ifindyourlackoffaith-decipher-archive.gif	I Find Your Lack Of Faith Disturbing (Original)
 Premiere-D-ifindyourlackoffaith-decipher-archive.gif	PC-only
 Premiere-D-ifindyourlackoffaith-decipher-archive.gif	Promoted
+Premiere-D-ifindyourlackoffaith-decipher-card.png	Errata
+Premiere-D-ifindyourlackoffaith-decipher-card.png	I Find Your Lack Of Faith Disturbing
+Premiere-D-ifindyourlackoffaith-decipher-card.png	Jokes
+Premiere-D-ifindyourlackoffaith-decipher-card.png	Premiere Limited
 Premiere-D-ifindyourlackoffaithdisturbing.gif	Errata
 Premiere-D-ifindyourlackoffaithdisturbing.gif	File:Premiere-D-ifindyourlackoffaith-decipher-archive.gif
 Premiere-D-ifindyourlackoffaithdisturbing.gif	I Find Your Lack Of Faith Disturbing (PC Errata)
@@ -44675,6 +44716,8 @@ Ref3-D-youveneverwonarace.gif	Reflections III: A Collector's Bounty
 Ref3-D-youveneverwonarace.gif	You've Never Won A Race?
 Ref3-L-acloserace-decipher-archive.jpg	A Close Race
 Ref3-L-acloserace-decipher-archive.jpg	Reflections III
+Ref3-L-acloserace-decipher-card.png	A Close Race
+Ref3-L-acloserace-decipher-card.png	Reflections III
 Ref3-L-acloserace.gif	A Close Race
 Ref3-L-acloserace.gif	Reflections III: A Collector's Bounty
 Ref3-L-aimhigh-decipher-archive.jpg	Aim High (Reflections III)
@@ -45961,6 +46004,8 @@ SE-D-urorrurrrsbantha.gif	Special Edition
 SE-D-urorrurrrsbantha.gif	URoRRuR'R'R's Bantha
 SE-D-urrur-decipher-archive.gif	Special Edition
 SE-D-urrur-decipher-archive.gif	Ur'Ru'r
+SE-D-urrur-decipher-card.png	Special Edition
+SE-D-urrur-decipher-card.png	Ur'Ru'r
 SE-D-urrur.gif	Special Edition
 SE-D-urrur.gif	Ur'Ru'r
 SE-D-vaderspersonalshuttle-decipher-archive.gif	Special Edition
@@ -46580,6 +46625,8 @@ SE-L-red7.gif	Red 7
 SE-L-red7.gif	Special Edition
 SE-L-red8-decipher-archive.gif	Red 8
 SE-L-red8-decipher-archive.gif	Special Edition
+SE-L-red8-decipher-card.png	Red 8
+SE-L-red8-decipher-card.png	Special Edition
 SE-L-red8.gif	Red 8
 SE-L-red8.gif	Special Edition
 SE-L-red9-decipher-archive.gif	Red 9
@@ -48347,6 +48394,8 @@ Tat-L-threepiowithhispartsshowing ai.gif	Tatooine
 Tat-L-threepiowithhispartsshowing ai.gif	Threepio With His Parts Showing (AI)
 Tat-L-threepiowithhispartsshowing-decipher-archive.jpg	Tatooine (expansion)
 Tat-L-threepiowithhispartsshowing-decipher-archive.jpg	Threepio With His Parts Showing
+Tat-L-threepiowithhispartsshowing-decipher-card.png	Tatooine (expansion)
+Tat-L-threepiowithhispartsshowing-decipher-card.png	Threepio With His Parts Showing
 Tat-L-threepiowithhispartsshowing.gif	Alternate Image
 Tat-L-threepiowithhispartsshowing.gif	Tatooine
 Tat-L-threepiowithhispartsshowing.gif	Threepio With His Parts Showing
