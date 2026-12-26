@@ -16,21 +16,22 @@
     <card blueprintId="200_20" horizontal="false" title="Luke Skywalker"/>
     <card blueprintId="13_48" horizontal="false" title="Yoda, Master Of The Force"/>
     <card blueprintId="13_48" horizontal="false" title="Yoda, Master Of The Force"/>
-    <card blueprintId="701_39" horizontal="false" title="Evacuation Control"/>
+    <card blueprintId="3_35" horizontal="false" title="Evacuation Control"/>
     <card blueprintId="9_39" horizontal="false" title="Squadron Assignments"/>
-    <card blueprintId="200_47o" horizontal="false" title="Wokling"/>
+    <card blueprintId="200_47" horizontal="false" title="Wokling"/>
     <card blueprintId="201_8" horizontal="false" title="A New Secret Base"/>
-    <card blueprintId="601_39" horizontal="false" title="Anger, Fear, Aggression"/>
+    <card blueprintId="200_35" horizontal="false" title="Anger, Fear, Aggression"/>
     <card blueprintId="13_24" horizontal="false" title="Inner Strength"/>
     <card blueprintId="1_105" horizontal="false" title="Rebel Barrier"/>
     <card blueprintId="1_109" horizontal="false" title="Sense"/>
     <card blueprintId="1_109" horizontal="false" title="Sense"/>
+    <card blueprintId="1_71" horizontal="false" title="Alter"/>
     <card blueprintId="10_4" horizontal="false" title="Control &amp; Tunnel Vision"/>
     <card blueprintId="201_12" horizontal="false" title="Escape Pod"/>
     <card blueprintId="10_25" horizontal="false" title="The Bith Shuffle &amp; Desperate Reach"/>
     <card blueprintId="5_55" horizontal="false" title="It's A Trap!"/>
     <card blueprintId="2_50" horizontal="false" title="Houjix"/>
-    <card blueprintId="200_54o" horizontal="false" title="Jedi Levitation"/>
+    <card blueprintId="200_54" horizontal="false" title="Jedi Levitation"/>
     <card blueprintId="12_58" horizontal="false" title="Free Ride &amp; Endor Celebration"/>
     <card blueprintId="12_58" horizontal="false" title="Free Ride &amp; Endor Celebration"/>
     <card blueprintId="8_64" horizontal="false" title="Were You Looking For Me?"/>
@@ -41,14 +42,13 @@
     <card blueprintId="200_49" horizontal="false" title="Antilles Maneuver"/>
     <card blueprintId="7_83" horizontal="false" title="Antilles Maneuver"/>
     <card blueprintId="5_45" horizontal="false" title="Dodge"/>
-    <card blueprintId="2_45d" horizontal="false" title="Blast The Door, Kid!"/>
-    <card blueprintId="2_45d" horizontal="false" title="Blast The Door, Kid!"/>
+    <card blueprintId="2_45" horizontal="false" title="Blast The Door, Kid!"/>
+    <card blueprintId="2_45" horizontal="false" title="Blast The Door, Kid!"/>
     <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
     <card blueprintId="12_53" horizontal="false" title="All Wings Report In &amp; Darklighter Spin"/>
     <card blueprintId="12_53" horizontal="false" title="All Wings Report In &amp; Darklighter Spin"/>
-    <card blueprintId="601_239" horizontal="false" title="Alter"/>
     <card blueprintId="200_58" horizontal="false" title="Nar Shaddaa"/>
-    <card blueprintId="13_32o" horizontal="false" title="Naboo: Theed Palace Generator Core"/>
+    <card blueprintId="13_32" horizontal="true" title="Naboo: Theed Palace Generator Core"/>
     <card blueprintId="13_31" horizontal="true" title="Naboo: Theed Palace Generator"/>
     <card blueprintId="202_7" horizontal="false" title="Azure Angel"/>
     <card blueprintId="13_21" horizontal="false" title="Han, Chewie, And The Falcon"/>
@@ -60,18 +60,17 @@
     <card blueprintId="7_162" horizontal="false" title="X-wing Laser Cannon"/>
     <card blueprintId="13_40" horizontal="false" title="Qui-Gon's Lightsaber"/>
     <card blueprintId="13_40" horizontal="false" title="Qui-Gon's Lightsaber"/>
-    <cardOutsideDeck blueprintId="13_22" horizontal="false" title="He Can Go About His Business"/>
+    <cardOutsideDeck blueprintId="1261_78" horizontal="false" title="He Can Go About His Business"/>
     <cardOutsideDeck blueprintId="13_47" horizontal="false" title="Wise Advice"/>
-    <cardOutsideDeck blueprintId="13_3o" horizontal="false" title="A Tragedy Has Occurred"/>
-    <cardOutsideDeck blueprintId="200_32o" horizontal="false" title="Your Insight Serves You Well"/>
-    <cardOutsideDeck blueprintId="702_200031" horizontal="false" title="Yavin Sentry"/>
-    <cardOutsideDeck blueprintId="702_200030" horizontal="false" title="Weapons Display"/>
+    <cardOutsideDeck blueprintId="13_3" horizontal="false" title="A Tragedy Has Occurred"/>
+    <cardOutsideDeck blueprintId="1261_73" horizontal="false" title="Your Insight Serves You Well"/>
+    <cardOutsideDeck blueprintId="1200_14" horizontal="false" title="Yavin Sentry"/>
+    <cardOutsideDeck blueprintId="1200_13" horizontal="false" title="Weapons Display"/>
     <cardOutsideDeck blueprintId="13_44" horizontal="false" title="Ultimatum"/>
-    <cardOutsideDeck blueprintId="200_29o" horizontal="false" title="The Republic No Longer Functions"/>
-    <cardOutsideDeck blueprintId="200_28" horizontal="false" title="Simple Tricks And Nonsense"/>
-    <cardOutsideDeck blueprintId="13_35" horizontal="false" title="Only Jedi Carry That Weapon"/>
-    <cardOutsideDeck blueprintId="702_200027o" horizontal="false" title="Goldenrod"/>
-    <cardOutsideDeck blueprintId="200_26o" horizontal="false" title="Don't Do That Again"/>
+    <cardOutsideDeck blueprintId="200_29" horizontal="false" title="The Republic No Longer Functions"/>
+    <cardOutsideDeck blueprintId="1200_9" horizontal="false" title="Simple Tricks And Nonsense"/>
+    <cardOutsideDeck blueprintId="221_68" horizontal="false" title="Only Jedi Carry That Weapon"/>
+    <cardOutsideDeck blueprintId="1200_8" horizontal="false" title="Don't Do That Again"/>
     <cardOutsideDeck blueprintId="13_15" horizontal="false" title="Do, Or Do Not"/>
     <cardOutsideDeck blueprintId="13_8" horizontal="false" title="Battle Plan"/>
     <cardOutsideDeck blueprintId="13_4" horizontal="false" title="Aim High"/>
