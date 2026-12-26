@@ -6356,6 +6356,7 @@
 2022-pc20-PC20 B Bailey DS Shadow Collective.txt	2022 PC20 Bailey DS Shadow Collective
 2022-pc20-PC20 B Bailey LS Communing Qui-Gon.txt	2022 PC20 Bailey LS Communing Qui-Gon
 2022-pc20-PC20 B Boyd DS Watto.txt	2022 PC20 Boyd DS Watto
+2022-pc20-PC20 B Boyd LS Communing Yoda Space.txt	2022 PC20 Bentley Boyd LS Communing Yoda Space
 2022-pc20-PC20 B Boyd LS Communing Yoda Space.txt	2022 PC20 Boyd LS Communing Yoda Space
 2022-pc20-PC20 B Brody-Boyd DS Verge.txt	2022 PC20 Brody-Boyd DS Verge
 2022-pc20-PC20 B Brody-Boyd LS WHAP.txt	2022 PC20 Brody-Boyd LS WHAP
@@ -8458,6 +8459,7 @@
 2026 EC Hatoum DS EOps.txt	2026 European Championship AJ Hatoum DS EOps
 2026 EC Hatoum LS WYS.txt	2026 European Championship AJ Hatoum LS WYS
 2026 EC Holtet DS Senate.txt	2026 European Championship Jon Benkert Holtet DS Senate
+2026 EC Holtet LS WYS.txt	2026 European Championship Jon Benkert Holtet LS WYS
 2026 EC Jaap LS OA.txt	2026 European Championship Kevin Jaap LS OA
 2026 EC Japp DS EOps.txt	2026 European Championship Kevin Jaap DS EOps
 2026 EC John Moorley LS Profit.txt	2026 European Championship John Moorley LS Profit
@@ -11751,6 +11753,8 @@ ANH-L-scannertechs.gif	A New Hope Limited
 ANH-L-scannertechs.gif	Scanner Techs
 ANH-L-sensorpanel-decipher-archive.gif	A New Hope Limited
 ANH-L-sensorpanel-decipher-archive.gif	Sensor Panel
+ANH-L-sensorpanel-decipher-card.png	A New Hope Limited
+ANH-L-sensorpanel-decipher-card.png	Sensor Panel
 ANH-L-sensorpanel.gif	A New Hope Limited
 ANH-L-sensorpanel.gif	Sensor Panel
 ANH-L-solomahal-decipher-archive.gif	Solomahal
@@ -13191,6 +13195,9 @@ Achievement Counter-Espionage silver.png	File:Achievement Counter-Espionage blac
 Achievement Counter-Espionage silver.png	File:Achievement Counter-Espionage gold.png
 Achievement Counterattack black.png	Achievements
 Achievement Counterattack gold.png	Achievements
+Achievement Counterattack silver.png	Achievements
+Achievement Counterattack silver.png	File:Achievement Counterattack black.png
+Achievement Counterattack silver.png	File:Achievement Counterattack gold.png
 Achievement Countermanded black.png	Achievements
 Achievement Countermanded gold.png	Achievements
 Achievement Cover Me black.png	Achievements
@@ -13761,6 +13768,9 @@ Achievement His High Exaltedness silver.png	File:Achievement His High Exaltednes
 Achievement His High Exaltedness silver.png	File:Achievement His High Exaltedness gold.png
 Achievement Hokey Religions And Ancient Weapons black.png	Achievements
 Achievement Hokey Religions And Ancient Weapons gold.png	Achievements
+Achievement Hokey Religions And Ancient Weapons silver.png	Achievements
+Achievement Hokey Religions And Ancient Weapons silver.png	File:Achievement Hokey Religions And Ancient Weapons black.png
+Achievement Hokey Religions And Ancient Weapons silver.png	File:Achievement Hokey Religions And Ancient Weapons gold.png
 Achievement Hold The Line gold.png	Achievements
 Achievement Hold The Line silver.png	Achievements
 Achievement Hold The Line silver.png	File:Achievement Hold The Line black.png
@@ -15413,6 +15423,7 @@ Achievement What A Piece Of Junk! silver.png	Achievements
 Achievement What A Piece Of Junk! silver.png	File:Achievement What A Piece Of Junk! black.png
 Achievement What A Piece Of Junk! silver.png	File:Achievement What A Piece Of Junk! gold.png
 Achievement What An Incredible Smell You've Discovered black.png	Achievements
+Achievement What An Incredible Smell You've Discovered gold.png	Achievements
 Achievement What An Incredible Smell You've Discovered silver.png	Achievements
 Achievement What An Incredible Smell You've Discovered silver.png	File:Achievement What An Incredible Smell You've Discovered black.png
 Achievement What An Incredible Smell You've Discovered silver.png	File:Achievement What An Incredible Smell You've Discovered gold.png
@@ -15462,6 +15473,9 @@ Achievement Wingmen silver.png	File:Achievement Wingmen black.png
 Achievement Wingmen silver.png	File:Achievement Wingmen gold.png
 Achievement Wings Of Jandoon black.png	Achievements
 Achievement Wings Of Jandoon gold.png	Achievements
+Achievement Wings Of Jandoon silver.png	Achievements
+Achievement Wings Of Jandoon silver.png	File:Achievement Wings Of Jandoon black.png
+Achievement Wings Of Jandoon silver.png	File:Achievement Wings Of Jandoon gold.png
 Achievement Wipe Them Out, All Of Them black.png	Achievements
 Achievement Wipe Them Out, All Of Them gold.png	Achievements
 Achievement Wipe Them Out, All Of Them silver.png	Achievements
@@ -16262,6 +16276,9 @@ CC-D-mandalorianarmor-decipher-card.png	Mandalorian Armor
 CC-D-mandalorianarmor.gif	Cloud City Limited
 CC-D-mandalorianarmor.gif	Mandalorian Armor
 CC-D-mostlyarmless-decipher-archive.gif	Jokes
+CC-D-mostlyarmless-decipher-card.png	Cloud City Limited
+CC-D-mostlyarmless-decipher-card.png	Jokes
+CC-D-mostlyarmless-decipher-card.png	Mostly Armless
 CC-D-mostlyarmless.gif	Cloud City Limited
 CC-D-mostlyarmless.gif	Mostly Armless
 CC-D-obsidian7-decipher-archive.gif	Cloud City Limited
@@ -16622,6 +16639,8 @@ CC-L-cloudcityblaster.gif	PC-only
 CC-L-cloudcityblaster.gif	Promoted
 CC-L-cloudcitycarbonitechamber-decipher-archive.gif	Cloud City Limited
 CC-L-cloudcitycarbonitechamber-decipher-archive.gif	Cloud City: Carbonite Chamber
+CC-L-cloudcitycarbonitechamber-decipher-card.png	Cloud City Limited
+CC-L-cloudcitycarbonitechamber-decipher-card.png	Cloud City: Carbonite Chamber
 CC-L-cloudcitycarbonitechamber.gif	Cloud City Limited
 CC-L-cloudcitycarbonitechamber.gif	Cloud City: Carbonite Chamber
 CC-L-cloudcitychasmwalkway.gif	Cloud City Limited
@@ -18494,6 +18513,8 @@ Cor-L-tatooinewattosjunkyard.gif	Coruscant
 Cor-L-tatooinewattosjunkyard.gif	Tatooine: Watto's Junkyard
 Cor-L-tendaubendon-decipher-archive.jpg	Coruscant (expansion)
 Cor-L-tendaubendon-decipher-archive.jpg	Tendau Bendon
+Cor-L-tendaubendon-decipher-card.png	Coruscant (expansion)
+Cor-L-tendaubendon-decipher-card.png	Tendau Bendon
 Cor-L-tendaubendon.gif	Coruscant
 Cor-L-tendaubendon.gif	Tendau Bendon
 Cor-L-thegravestofcircumstances-decipher-archive.jpg	Coruscant (expansion)
@@ -20225,6 +20246,9 @@ Dagobah-D-bigoneasteroidcaveorspaceslugbelly.gif	Big One: Asteroid Cave Or Space
 Dagobah-D-bigoneasteroidcaveorspaceslugbelly.gif	Dagobah Limited
 Dagobah-D-bogwing-decipher-archive.gif	Bog-wing (Dark)
 Dagobah-D-bogwing-decipher-archive.gif	Jokes
+Dagobah-D-bogwing-decipher-card.png	Bog-wing (Dark)
+Dagobah-D-bogwing-decipher-card.png	Dagobah Limited
+Dagobah-D-bogwing-decipher-card.png	Jokes
 Dagobah-D-bogwing.gif	Bog-wing (Dark)
 Dagobah-D-bogwing.gif	Dagobah Limited
 Dagobah-D-bombingrun-decipher-archive.gif	Bombing Run
@@ -25335,6 +25359,8 @@ Hoth-D-responsibilityofcommand.gif	PC-only
 Hoth-D-responsibilityofcommand.gif	Promoted
 Hoth-D-scruffylookingnerfherder-decipher-archive.gif	Hoth Limited
 Hoth-D-scruffylookingnerfherder-decipher-archive.gif	Scruffy-Looking Nerf Herder
+Hoth-D-scruffylookingnerfherder-decipher-card.png	Hoth Limited
+Hoth-D-scruffylookingnerfherder-decipher-card.png	Scruffy-Looking Nerf Herder
 Hoth-D-scruffylookingnerfherder.gif	Hoth Limited
 Hoth-D-scruffylookingnerfherder.gif	Scruffy-Looking Nerf Herder
 Hoth-D-selfdestructmechanism-decipher-archive.gif	Errata
@@ -26828,6 +26854,8 @@ Hoth-R-L-romaslocknavanderwb-card.png	Revised Hoth
 Hoth-R-L-romaslocknavanderwb-card.png	Romas 'Lock' Navander (Revised)
 Hoth-R-L-romaslocknavanderwb.gif	Revised Hoth
 Hoth-R-L-romaslocknavanderwb.gif	Romas 'Lock' Navander (Revised)
+Hoth-R-L-rughugwb-card.png	Revised Hoth
+Hoth-R-L-rughugwb-card.png	Rug Hug (Revised)
 Hoth-R-L-rughugwb.gif	Revised Hoth
 Hoth-R-L-rughugwb.gif	Rug Hug (Revised)
 Hoth-R-L-shawnvaldezwb.gif	Revised Hoth
@@ -26848,6 +26876,8 @@ Hoth-R-L-tauntaunboneswb-card.png	Revised Hoth
 Hoth-R-L-tauntaunboneswb-card.png	Tauntaun Bones (Revised)
 Hoth-R-L-tauntaunboneswb.gif	Revised Hoth
 Hoth-R-L-tauntaunboneswb.gif	Tauntaun Bones (Revised)
+Hoth-R-L-tauntaunhandlerwb-card.png	Revised Hoth
+Hoth-R-L-tauntaunhandlerwb-card.png	Tauntaun Handler (Revised)
 Hoth-R-L-tauntaunhandlerwb.gif	Revised Hoth
 Hoth-R-L-tauntaunhandlerwb.gif	Tauntaun Handler (Revised)
 Hoth-R-L-tauntaunwb-card.png	Revised Hoth
@@ -26862,6 +26892,8 @@ Hoth-R-L-tigranjanirowb-card.png	Revised Hoth
 Hoth-R-L-tigranjanirowb-card.png	Tigran Jamiro (Revised)
 Hoth-R-L-tigranjanirowb.gif	Revised Hoth
 Hoth-R-L-tigranjanirowb.gif	Tigran Jamiro (Revised)
+Hoth-R-L-torynfarrwb-card.png	Revised Hoth
+Hoth-R-L-torynfarrwb-card.png	Toryn Farr (Revised)
 Hoth-R-L-torynfarrwb.gif	Revised Hoth
 Hoth-R-L-torynfarrwb.gif	Toryn Farr (Revised)
 Hoth-R-L-underattackwb-card.png	Revised Hoth
@@ -27543,6 +27575,8 @@ JP-D-salaciouscrumb.gif	Jabba's Palace Limited
 JP-D-salaciouscrumb.gif	Salacious Crumb
 JP-D-sandwhirl-decipher-archive.gif	Jabba's Palace Limited
 JP-D-sandwhirl-decipher-archive.gif	Sandwhirl (Dark)
+JP-D-sandwhirl-decipher-card.png	Jabba's Palace Limited
+JP-D-sandwhirl-decipher-card.png	Sandwhirl (Dark)
 JP-D-sandwhirl.gif	Jabba's Palace Limited
 JP-D-sandwhirl.gif	Sandwhirl (Dark)
 JP-D-scumandvillainy-decipher-archive.gif	Jabba's Palace Limited
@@ -28404,6 +28438,9 @@ JabbasPalace-D-gamorreanax-decipher-archive.gif	Errata
 JabbasPalace-D-gamorreanax-decipher-archive.gif	Gamorrean Ax (Original)
 JabbasPalace-D-gamorreanax-decipher-archive.gif	PC-only
 JabbasPalace-D-gamorreanax-decipher-archive.gif	Promoted
+JabbasPalace-D-gamorreanax-decipher-card.png	Errata
+JabbasPalace-D-gamorreanax-decipher-card.png	Gamorrean Ax
+JabbasPalace-D-gamorreanax-decipher-card.png	Jabba's Palace Limited
 JabbasPalace-D-huttbounty-decipher-archive.gif	Errata
 JabbasPalace-D-huttbounty-decipher-archive.gif	Hutt Bounty
 JabbasPalace-D-huttbounty-decipher-archive.gif	Hutt Bounty (Original)
@@ -31326,6 +31363,8 @@ OVS12-30-Dark Jedi Lightsaber-remaster.webp	Dark Jedi Lightsaber (V) (Virtual Se
 OVS12-30-Dark Jedi Lightsaber-remaster.webp	Dark Jedi Lightsaber (V) (Virtual Set 12: Martyrs & Magistrates) (Original)
 OVS12-30-Dark Jedi Lightsaber-remaster.webp	Virtual Set 12: Martyrs & Magistrates
 OVS12-31-Daultay Dofine-remaster.webp	Daultay Dofine (V) (Virtual Set 12: Martyrs & Magistrates)
+OVS12-31-Daultay Dofine-remaster.webp	Daultay Dofine (V) (Virtual Set 12: Martyrs & Magistrates) (Original)
+OVS12-31-Daultay Dofine-remaster.webp	Daultay Dofine (persona)
 OVS12-31-Daultay Dofine-remaster.webp	Virtual Set 12: Martyrs & Magistrates
 OVS12-31-Daultay Dofine-slip-2007-01-09.png	Daultay Dofine (V) (Virtual Set 12)
 OVS12-31-Daultay Dofine-slip-2007-01-09.png	Daultay Dofine (V) (Virtual Set 12) (Errata)
@@ -33264,6 +33303,7 @@ OVS9-15-Mon Mothma-remaster.webp	Mon Mothma (V) (Virtual Set 9: Sanctuary Moon) 
 OVS9-15-Mon Mothma-remaster.webp	Mon Mothma (persona)
 OVS9-15-Mon Mothma-remaster.webp	Virtual Set 9: Sanctuary Moon
 OVS9-16-No Questions Asked-remaster.webp	No Questions Asked (V) (Virtual Set 9: Sanctuary Moon)
+OVS9-16-No Questions Asked-remaster.webp	No Questions Asked (V) (Virtual Set 9: Sanctuary Moon) (Remastered 2006)
 OVS9-16-No Questions Asked-remaster.webp	Virtual Set 9: Sanctuary Moon
 OVS9-17-Quick Draw-remaster.webp	Quick Draw (V) (Virtual Set 9: Sanctuary Moon)
 OVS9-17-Quick Draw-remaster.webp	Quick Draw (V) (Virtual Set 9: Sanctuary Moon) (Remastered 2006)
@@ -35643,6 +35683,7 @@ Open TRM Westergard LS 2019 Worlds.txt	2019 Worlds Day 2 Jan Westergard LS Yavin
 Open TRM Wirfs LS 2019 PC.txt	2019 NAC Day 2 Chris Wirfs LS Yavin 4: Massassi Throne Room
 Open TRM Yaeger LS 2020 MPC.txt	2020 MPC Steven Yaeger LS Yavin 4: Massassi Throne Room
 Open TRM Yanaga LS 2015 TMW.txt	2015 Texas Mini Worlds Camden Yanaga LS Yavin 4: Massassi Throne Room
+Open TRSSAv McFarland DS 2021 Worlds D1.txt	2021 Worlds Jon McFarland DS Slip Sliding Away (V)
 Open TTO Alperstein DS 2021 Worlds D1.txt	2021 Worlds Barry Alperstein DS Endor Operations
 Open TTO Alperstein DS 2021 Worlds D2.txt	2021 Worlds Day 2 Barry Alperstein DS Endor Operations
 Open TTO Gogolen DS 2020 Worlds D1.txt	2020 Worlds Chris Gogolen DS Endor Operations
@@ -36197,6 +36238,7 @@ Open YodaComm Harpster LS 2021 Worlds D1.txt	2021 Worlds Steve Harpster LS Commu
 Open YodaComm Hawbaker LS 2021 Worlds D1.txt	2021 Worlds Erich Hawbaker LS Communing
 Open YodaComm Johns LS 2021 Worlds D1.txt	2021 Worlds Jeffrey Johns LS Communing
 Open YodaComm Konsker LS 2021 Worlds D1.txt	2021 Worlds Jarad Konsker LS Communing
+Open YodaComm Lingrell LS 2021 Worlds D1.txt	2021 Worlds Scott Lingrell LS Communing
 Open YodaComm Shaw LS 2021 Worlds D1.txt	2021 Worlds Greg Shaw LS Communing
 Open YodaComm Shaw LS 2021 Worlds D2.txt	2021 Worlds Day 2 Greg Shaw LS Communing
 Open YodaComm Smith LS 2021 Worlds D1.txt	2021 Worlds Jacy Smith LS Communing
@@ -44129,6 +44171,10 @@ Premiere-L-ivegotabadfeelingaboutthis-decipher-archive.gif	Errata
 Premiere-L-ivegotabadfeelingaboutthis-decipher-archive.gif	I've Got A Bad Feeling About This (Original)
 Premiere-L-ivegotabadfeelingaboutthis-decipher-archive.gif	PC-only
 Premiere-L-ivegotabadfeelingaboutthis-decipher-archive.gif	Promoted
+Premiere-L-ivegotabadfeelingaboutthis-decipher-card.png	Errata
+Premiere-L-ivegotabadfeelingaboutthis-decipher-card.png	I've Got A Bad Feeling About This
+Premiere-L-ivegotabadfeelingaboutthis-decipher-card.png	Jokes
+Premiere-L-ivegotabadfeelingaboutthis-decipher-card.png	Premiere Limited
 Premiere-L-ivegotabadfeelingaboutthis.gif	Errata
 Premiere-L-ivegotabadfeelingaboutthis.gif	File:Premiere-L-ivegotabadfeelingaboutthis-decipher-archive.gif
 Premiere-L-ivegotabadfeelingaboutthis.gif	I've Got A Bad Feeling About This
@@ -52588,6 +52634,8 @@ Tat-D-aurrasing.gif	Michonne Bourriague
 Tat-D-aurrasing.gif	Tatooine
 Tat-D-benquadinarospodracer-decipher-archive.jpg	Ben Quadinaros' Podracer
 Tat-D-benquadinarospodracer-decipher-archive.jpg	Tatooine (expansion)
+Tat-D-benquadinarospodracer-decipher-card.png	Ben Quadinaros' Podracer
+Tat-D-benquadinarospodracer-decipher-card.png	Tatooine (expansion)
 Tat-D-benquadinarospodracer.gif	Ben Quadinaros' Podracer
 Tat-D-benquadinarospodracer.gif	Tatooine
 Tat-D-boontaevepodrace-decipher-archive.jpg	Boonta Eve Podrace (Dark)
