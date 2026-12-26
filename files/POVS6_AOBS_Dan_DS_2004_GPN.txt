@@ -1,39 +1,47 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Boba Fett (V) (Virtual Set 6: City In The Clouds) (Revised 2004) played: GEMP has no card with its text; 1106_29 (Boba Fett) stands in -->
+    <!-- Dengar (V) (Virtual Set 5: A Dark Time) (Original) played: GEMP has no card with its text; 1105_34 (Dengar) stands in -->
+    <!-- Bossk (V) (Virtual Set 5: A Dark Time) (Original) played: GEMP has no card with its text; 1105_29 (Bossk) stands in -->
+    <!-- Blaster Rack (V) (Virtual Set 1: Legacy) (Numbered black-on-white) played: GEMP has no card with its text; 1101_9 (Blaster Rack) stands in -->
+    <!-- Location, Location, Location (V) (Virtual Set 5: A Dark Time) (Original) played: GEMP has no card with its text; 1105_43 (Location, Location, Location) stands in -->
+    <!-- IG-88's Neural Inhibitor (V) (Virtual Set 5: A Dark Time) (Original) played: GEMP has no card with its text; 1105_41 (IG-88's Neural Inhibitor) stands in -->
+    <!-- I Find Your Lack Of Faith Disturbing (V) (Virtual Set 2: Our Most Desperate Hour) (Original) played: GEMP has no card with its text; 1102_35 (I Find Your Lack Of Faith Disturbing) stands in -->
+    <!-- Death Star Sentry (V) (Virtual Set 2: Our Most Desperate Hour) (Original) played: GEMP has no card with its text; 1102_29 (Death Star Sentry) stands in -->
     <card blueprintId="10_29" horizontal="false" title="Agents Of Black Sun"/>
-    <card blueprintId="7_275" horizontal="false" title="Coruscant"/>
-    <card blueprintId="7_277" horizontal="true" title="Coruscant: Imperial City"/>
     <card blueprintId="10_45" horizontal="false" title="Prince Xizor"/>
-    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
+    <card blueprintId="10_45" horizontal="false" title="Prince Xizor"/>
+    <card blueprintId="11_51" horizontal="false" title="Aurra Sing"/>
+    <card blueprintId="1106_29" horizontal="false" title="Boba Fett"/>
+    <card blueprintId="1105_34" horizontal="false" title="Dengar"/>
+    <card blueprintId="1105_29" horizontal="false" title="Bossk"/>
+    <card blueprintId="4_107" horizontal="false" title="Zuckuss"/>
+    <card blueprintId="10_41" horizontal="false" title="Guri"/>
+    <card blueprintId="12_114" horizontal="false" title="P-59"/>
+    <card blueprintId="12_115" horizontal="false" title="P-60"/>
+    <card blueprintId="1105_40o" horizontal="false" title="IG-88"/>
+    <card blueprintId="12_104" horizontal="false" title="Destroyer Droid"/>
+    <card blueprintId="12_104" horizontal="false" title="Destroyer Droid"/>
+    <card blueprintId="12_118" horizontal="false" title="Security Battle Droid"/>
+    <card blueprintId="12_118" horizontal="false" title="Security Battle Droid"/>
+    <card blueprintId="12_118" horizontal="false" title="Security Battle Droid"/>
+    <card blueprintId="12_118" horizontal="false" title="Security Battle Droid"/>
+    <card blueprintId="9_109" horizontal="false" title="Emperor Palpatine"/>
+    <card blueprintId="9_109" horizontal="false" title="Emperor Palpatine"/>
+    <card blueprintId="1101_9" horizontal="false" title="Blaster Rack"/>
     <card blueprintId="9_121" horizontal="false" title="Combat Response"/>
     <card blueprintId="12_135" horizontal="false" title="Imperial Arrest Order &amp; Secret Plans"/>
     <card blueprintId="13_69" horizontal="false" title="Fear Is My Ally"/>
-    <card blueprintId="7_276" horizontal="true" title="Coruscant: Docking Bay"/>
-    <card blueprintId="12_173" horizontal="true" title="Naboo: Theed Palace Docking Bay"/>
-    <card blueprintId="12_170" horizontal="true" title="Naboo: Battle Plains"/>
-    <card blueprintId="13_76" horizontal="true" title="Naboo: Theed Palace Generator"/>
-    <card blueprintId="6_162" horizontal="true" title="Jabba's Palace: Audience Chamber"/>
-    <card blueprintId="11_51" horizontal="false" title="Aurra Sing"/>
-    <card blueprintId="4_107" horizontal="false" title="Zuckuss"/>
-    <card blueprintId="10_41" horizontal="false" title="Guri"/>
-    <card blueprintId="10_45" horizontal="false" title="Prince Xizor"/>
-    <card blueprintId="12_114" horizontal="false" title="P-59"/>
-    <card blueprintId="12_115" horizontal="false" title="P-60"/>
-    <card blueprintId="12_104" horizontal="false" title="Destroyer Droid"/>
-    <card blueprintId="12_104" horizontal="false" title="Destroyer Droid"/>
-    <card blueprintId="12_118" horizontal="false" title="Security Battle Droid"/>
-    <card blueprintId="12_118" horizontal="false" title="Security Battle Droid"/>
-    <card blueprintId="12_118" horizontal="false" title="Security Battle Droid"/>
-    <card blueprintId="12_118" horizontal="false" title="Security Battle Droid"/>
-    <card blueprintId="9_109" horizontal="false" title="Emperor Palpatine"/>
-    <card blueprintId="9_109" horizontal="false" title="Emperor Palpatine"/>
-    <card blueprintId="10_49" horizontal="false" title="Stinger"/>
     <card blueprintId="14_96" horizontal="false" title="Droid Racks"/>
+    <card blueprintId="1105_35o" horizontal="false" title="Desilijic Tattoo"/>
     <card blueprintId="9_126" horizontal="false" title="Inconsequential Losses"/>
+    <card blueprintId="1106_40o" horizontal="false" title="Jabba's Influence"/>
+    <card blueprintId="1105_43" horizontal="false" title="Location, Location, Location"/>
     <card blueprintId="6_149" horizontal="false" title="Scum And Villainy"/>
     <card blueprintId="112_16" horizontal="false" title="No Escape"/>
+    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
     <card blueprintId="9_136" horizontal="false" title="Force Lightning"/>
-    <card blueprintId="10_39" horizontal="false" title="Ghhhk &amp; Those Rebels Won't Escape Us"/>
+    <card blueprintId="10_39o" horizontal="false" title="Ghhhk &amp; Those Rebels Won't Escape Us"/>
     <card blueprintId="10_44" horizontal="false" title="Ommni Box &amp; It's Worse"/>
     <card blueprintId="1_234" horizontal="false" title="Alter"/>
     <card blueprintId="1_234" horizontal="false" title="Alter"/>
@@ -43,8 +51,31 @@
     <card blueprintId="1_267" horizontal="false" title="Sense"/>
     <card blueprintId="1_267" horizontal="false" title="Sense"/>
     <card blueprintId="12_163" horizontal="false" title="We Must Accelerate Our Plans"/>
+    <card blueprintId="7_275" horizontal="false" title="Coruscant"/>
+    <card blueprintId="7_277" horizontal="true" title="Coruscant: Imperial City"/>
+    <card blueprintId="12_166" horizontal="true" title="Coruscant: Docking Bay"/>
+    <card blueprintId="12_173" horizontal="true" title="Naboo: Theed Palace Docking Bay"/>
+    <card blueprintId="12_170o" horizontal="true" title="Naboo: Battle Plains"/>
+    <card blueprintId="13_76" horizontal="true" title="Naboo: Theed Palace Generator"/>
+    <card blueprintId="6_162" horizontal="true" title="Jabba's Palace: Audience Chamber"/>
+    <card blueprintId="1105_39o" horizontal="false" title="Hound's Tooth"/>
+    <card blueprintId="1105_44o" horizontal="false" title="Mist Hunter"/>
+    <card blueprintId="1105_46o" horizontal="false" title="Punishing One"/>
+    <card blueprintId="10_49" horizontal="false" title="Stinger"/>
     <card blueprintId="13_53" horizontal="false" title="Aurra Sing's Blaster Rifle"/>
+    <card blueprintId="1106_30o" horizontal="false" title="Boba Fett's Blaster Rifle"/>
     <card blueprintId="12_186" horizontal="false" title="Battle Droid Blaster Rifle"/>
     <card blueprintId="12_186" horizontal="false" title="Battle Droid Blaster Rifle"/>
     <card blueprintId="12_186" horizontal="false" title="Battle Droid Blaster Rifle"/>
+    <card blueprintId="1105_41" horizontal="false" title="IG-88's Neural Inhibitor"/>
+    <cardOutsideDeck blueprintId="13_51" horizontal="false" title="A Useless Gesture"/>
+    <cardOutsideDeck blueprintId="1102_35" horizontal="false" title="I Find Your Lack Of Faith Disturbing"/>
+    <cardOutsideDeck blueprintId="13_81" horizontal="false" title="Oppressive Enforcement"/>
+    <cardOutsideDeck blueprintId="1103_42o" horizontal="false" title="Reactor Terminal"/>
+    <cardOutsideDeck blueprintId="13_84" horizontal="false" title="Resistance"/>
+    <cardOutsideDeck blueprintId="13_61" horizontal="false" title="Come Here You Big Coward"/>
+    <cardOutsideDeck blueprintId="13_54" horizontal="false" title="Battle Order"/>
+    <cardOutsideDeck blueprintId="1102_29" horizontal="false" title="Death Star Sentry"/>
+    <cardOutsideDeck blueprintId="13_96" horizontal="false" title="We'll Let Fate-a Decide, Huh?"/>
+    <cardOutsideDeck blueprintId="13_99" horizontal="false" title="You Cannot Hide Forever"/>
 </deck>

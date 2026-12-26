@@ -1,10 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Arica played: GEMP has no card with its text; 10_31 (Arica) stands in -->
     <card blueprintId="9_151" horizontal="false" title="Bring Him Before Me"/>
-    <card blueprintId="9_127" horizontal="false" title="Insignificant Rebellion"/>
-    <card blueprintId="9_134" horizontal="false" title="Your Destiny"/>
-    <card blueprintId="9_147" horizontal="true" title="Death Star II: Throne Room"/>
-    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
     <card blueprintId="108_6" horizontal="false" title="Darth Vader With Lightsaber"/>
     <card blueprintId="108_6" horizontal="false" title="Darth Vader With Lightsaber"/>
     <card blueprintId="108_6" horizontal="false" title="Darth Vader With Lightsaber"/>
@@ -19,9 +16,11 @@
     <card blueprintId="12_114" horizontal="false" title="P-59"/>
     <card blueprintId="109_11" horizontal="false" title="IG-88 With Riot Gun"/>
     <card blueprintId="10_37" horizontal="false" title="Dr. Evazan &amp; Ponda Baba"/>
-    <card blueprintId="12_173" horizontal="true" title="Naboo: Theed Palace Docking Bay"/>
-    <card blueprintId="9_145" horizontal="true" title="Death Star II: Docking Bay"/>
-    <card blueprintId="12_164" horizontal="true" title="Blockade Flagship: Bridge"/>
+    <card blueprintId="9_127" horizontal="false" title="Insignificant Rebellion"/>
+    <card blueprintId="9_134" horizontal="false" title="Your Destiny"/>
+    <card blueprintId="1_228" horizontal="false" title="Reactor Terminal"/>
+    <card blueprintId="9_123" horizontal="false" title="Emperor's Power"/>
+    <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
     <card blueprintId="11_86" horizontal="false" title="Sith Fury"/>
     <card blueprintId="11_86" horizontal="false" title="Sith Fury"/>
     <card blueprintId="11_86" horizontal="false" title="Sith Fury"/>
@@ -37,7 +36,12 @@
     <card blueprintId="12_163" horizontal="false" title="We Must Accelerate Our Plans"/>
     <card blueprintId="1_238" horizontal="false" title="Counter Assault"/>
     <card blueprintId="1_238" horizontal="false" title="Counter Assault"/>
-    <card blueprintId="1_228" horizontal="false" title="Reactor Terminal"/>
-    <card blueprintId="9_123" horizontal="false" title="Emperor's Power"/>
+    <card blueprintId="9_147" horizontal="true" title="Death Star II: Throne Room"/>
+    <card blueprintId="12_173" horizontal="true" title="Naboo: Theed Palace Docking Bay"/>
+    <card blueprintId="9_145" horizontal="true" title="Death Star II: Docking Bay"/>
+    <card blueprintId="12_164" horizontal="true" title="Blockade Flagship: Bridge"/>
     <card blueprintId="11_97" horizontal="false" title="Sebulba's Podracer"/>
+    <cardOutsideDeck blueprintId="13_78" horizontal="false" title="No Escape"/>
+    <cardOutsideDeck blueprintId="109_9" horizontal="false" title="Crush The Rebellion"/>
+    <cardOutsideDeck blueprintId="12_135" horizontal="false" title="Imperial Arrest Order &amp; Secret Plans"/>
 </deck>

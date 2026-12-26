@@ -1,27 +1,48 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Luke Skywalker (V) (Virtual Set 1: Legacy) (Numbered) played: GEMP has no card with its text; 1101_5 (Luke Skywalker) stands in -->
+    <!-- Lobot (V) (Virtual Set 6: City In The Clouds) (Revised 2004) played: GEMP has no card with its text; 1106_15 (Lobot) stands in -->
+    <!-- Wokling (V) (Virtual Set 3: Revolution) (Original) played: GEMP has no card with its text; 1103_25 (Wokling) stands in -->
+    <!-- Advance Preparation (V) (Virtual Set 3: Revolution) (Original) played: GEMP has no card with its text; 1103_2 (Advanced Preparation) stands in -->
+    <!-- Death Star: Trench played: GEMP has no card with its text; 2_62 (Death Star: Trench) stands in -->
     <card blueprintId="111_4" horizontal="false" title="Massassi Base Operations"/>
+    <card blueprintId="1101_5" horizontal="false" title="Luke Skywalker"/>
+    <card blueprintId="1106_15" horizontal="false" title="Lobot"/>
+    <card blueprintId="1106_15" horizontal="false" title="Lobot"/>
+    <card blueprintId="1106_15" horizontal="false" title="Lobot"/>
+    <card blueprintId="1106_15" horizontal="false" title="Lobot"/>
+    <card blueprintId="1106_15" horizontal="false" title="Lobot"/>
+    <card blueprintId="1106_15" horizontal="false" title="Lobot"/>
+    <card blueprintId="1106_15" horizontal="false" title="Lobot"/>
+    <card blueprintId="1106_15" horizontal="false" title="Lobot"/>
     <card blueprintId="7_15" horizontal="false" title="Droid Merchant"/>
     <card blueprintId="7_15" horizontal="false" title="Droid Merchant"/>
     <card blueprintId="7_15" horizontal="false" title="Droid Merchant"/>
     <card blueprintId="7_15" horizontal="false" title="Droid Merchant"/>
-    <card blueprintId="9_88" horizontal="false" title="Enhanced Proton Torpedoes"/>
-    <card blueprintId="111_2" horizontal="false" title="Artoo-Detoo In Red 5"/>
-    <card blueprintId="9_74" horizontal="false" title="Home One"/>
-    <card blueprintId="1_135" horizontal="false" title="Yavin 4"/>
-    <card blueprintId="1_136" horizontal="true" title="Yavin 4: Docking Bay"/>
-    <card blueprintId="2_62" horizontal="true" title="Death Star: Trench"/>
-    <card blueprintId="7_117" horizontal="false" title="Death Star"/>
-    <card blueprintId="7_134" horizontal="true" title="Yavin 4: Massassi Headquarters"/>
-    <card blueprintId="2_67" horizontal="true" title="Yavin 4: Briefing Room"/>
-    <card blueprintId="5_83" horizontal="true" title="Cloud City: Platform 327 (Docking Bay)"/>
     <card blueprintId="12_44" horizontal="false" title="Insurrection &amp; Aim High"/>
+    <card blueprintId="1103_25" horizontal="false" title="Wokling"/>
+    <card blueprintId="1103_3o" horizontal="false" title="Cell 2187"/>
+    <card blueprintId="1105_10o1" horizontal="false" title="Ineffective Maneuver"/>
     <card blueprintId="4_20" horizontal="false" title="Descent Into The Dark"/>
     <card blueprintId="4_20" horizontal="false" title="Descent Into The Dark"/>
     <card blueprintId="7_59" horizontal="false" title="Down With The Emperor!"/>
-    <card blueprintId="11_18" horizontal="false" title="Great Shot, Kid!"/>
+    <card blueprintId="11_18o" horizontal="false" title="Great Shot, Kid!"/>
     <card blueprintId="9_38" horizontal="false" title="Menace Fades"/>
+    <card blueprintId="2_42d" horizontal="false" title="Attack Run"/>
     <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
+    <card blueprintId="1106_7o" horizontal="false" title="Computer Interface"/>
+    <card blueprintId="1106_7o" horizontal="false" title="Computer Interface"/>
+    <card blueprintId="1106_7o" horizontal="false" title="Computer Interface"/>
+    <card blueprintId="1106_7o" horizontal="false" title="Computer Interface"/>
+    <card blueprintId="1106_7o" horizontal="false" title="Computer Interface"/>
+    <card blueprintId="1106_7o" horizontal="false" title="Computer Interface"/>
+    <card blueprintId="1106_7o" horizontal="false" title="Computer Interface"/>
+    <card blueprintId="1106_7o" horizontal="false" title="Computer Interface"/>
+    <card blueprintId="1106_7o" horizontal="false" title="Computer Interface"/>
+    <card blueprintId="1106_7o" horizontal="false" title="Computer Interface"/>
+    <card blueprintId="1106_7o" horizontal="false" title="Computer Interface"/>
+    <card blueprintId="1106_7o" horizontal="false" title="Computer Interface"/>
+    <card blueprintId="1103_2" horizontal="false" title="Advanced Preparation"/>
     <card blueprintId="8_51" horizontal="false" title="Fly Casual"/>
     <card blueprintId="6_72" horizontal="false" title="Nar Shaddaa Wind Chimes"/>
     <card blueprintId="1_112" horizontal="false" title="Spaceport Speeders"/>
@@ -33,5 +54,16 @@
     <card blueprintId="4_67" horizontal="false" title="Tunnel Vision"/>
     <card blueprintId="4_67" horizontal="false" title="Tunnel Vision"/>
     <card blueprintId="4_67" horizontal="false" title="Tunnel Vision"/>
-    <card blueprintId="2_42" horizontal="false" title="Attack Run"/>
+    <card blueprintId="1_135" horizontal="false" title="Yavin 4"/>
+    <card blueprintId="1_136" horizontal="true" title="Yavin 4: Docking Bay"/>
+    <card blueprintId="2_62" horizontal="true" title="Death Star: Trench"/>
+    <card blueprintId="7_117" horizontal="false" title="Death Star"/>
+    <card blueprintId="7_134" horizontal="true" title="Yavin 4: Massassi Headquarters"/>
+    <card blueprintId="2_67" horizontal="true" title="Yavin 4: Briefing Room"/>
+    <card blueprintId="5_83" horizontal="true" title="Cloud City: Platform 327 (Docking Bay)"/>
+    <card blueprintId="111_2" horizontal="false" title="Artoo-Detoo In Red 5"/>
+    <card blueprintId="9_74" horizontal="false" title="Home One"/>
+    <card blueprintId="9_88" horizontal="false" title="Enhanced Proton Torpedoes"/>
+    <cardOutsideDeck blueprintId="1106_24o" horizontal="false" title="Weapons Display"/>
+    <cardOutsideDeck blueprintId="13_8" horizontal="false" title="Battle Plan"/>
 </deck>

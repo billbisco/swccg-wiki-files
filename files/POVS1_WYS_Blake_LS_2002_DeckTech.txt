@@ -1,13 +1,11 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="13_5" horizontal="false" title="An Unusual Amount Of Fear"/>
-    <card blueprintId="10_26" horizontal="false" title="Watch Your Step"/>
-    <card blueprintId="12_84" horizontal="false" title="Tatooine"/>
-    <card blueprintId="1_128" horizontal="true" title="Tatooine: Cantina"/>
-    <card blueprintId="1_129" horizontal="true" title="Tatooine: Docking Bay 94"/>
-    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
-    <card blueprintId="9_39" horizontal="false" title="Squadron Assignments"/>
-    <card blueprintId="1_126" horizontal="false" title="Kessel"/>
+    <!-- Old Ben (Decipher Errata 1998) played: GEMP has no card with its text; 1_100 (Old Ben) stands in -->
+    <!-- Millennium Falcon played: GEMP has no card with its text; 1_143 (Millennium Falcon) stands in -->
+    <!-- Your Insight Serves You Well (Defensive Shield) played: GEMP has no card with its text; 13_49 (Your Insight Serves You Well) stands in -->
+    <card blueprintId="10_26o" horizontal="false" title="Watch Your Step"/>
+    <card blueprintId="9_4" horizontal="false" title="I'll Take The Leader"/>
+    <card blueprintId="9_4" horizontal="false" title="I'll Take The Leader"/>
     <card blueprintId="6_3" horizontal="false" title="Artoo"/>
     <card blueprintId="5_1" horizontal="false" title="Captain Han Solo"/>
     <card blueprintId="10_3" horizontal="false" title="Chewbacca, Protector"/>
@@ -28,28 +26,21 @@
     <card blueprintId="11_13" horizontal="false" title="Threepio With His Parts Showing"/>
     <card blueprintId="2_23" horizontal="false" title="Wedge Antilles"/>
     <card blueprintId="11_15" horizontal="false" title="Yotts Orren"/>
-    <card blueprintId="111_2" horizontal="false" title="Artoo-Detoo In Red 5"/>
-    <card blueprintId="1_143" horizontal="false" title="Millennium Falcon"/>
-    <card blueprintId="10_17" horizontal="false" title="Outrider"/>
-    <card blueprintId="10_17" horizontal="false" title="Outrider"/>
-    <card blueprintId="10_20" horizontal="false" title="Pulsar Skate"/>
-    <card blueprintId="7_145" horizontal="false" title="Red 10"/>
-    <card blueprintId="9_81" horizontal="false" title="Red Squadron 1"/>
-    <card blueprintId="7_162" horizontal="false" title="X-wing Laser Cannon"/>
-    <card blueprintId="9_4" horizontal="false" title="I'll Take The Leader"/>
-    <card blueprintId="9_4" horizontal="false" title="I'll Take The Leader"/>
+    <card blueprintId="13_5" horizontal="false" title="An Unusual Amount Of Fear"/>
+    <card blueprintId="9_39" horizontal="false" title="Squadron Assignments"/>
     <card blueprintId="8_38" horizontal="false" title="I Hope She's All Right"/>
     <card blueprintId="9_38" horizontal="false" title="Menace Fades"/>
     <card blueprintId="4_31" horizontal="false" title="Polarized Negative Power Coupling"/>
-    <card blueprintId="2_45" horizontal="false" title="Blast The Door, Kid!"/>
-    <card blueprintId="2_45" horizontal="false" title="Blast The Door, Kid!"/>
+    <card blueprintId="6_77" horizontal="false" title="The Signal"/>
+    <card blueprintId="2_45d" horizontal="false" title="Blast The Door, Kid!"/>
+    <card blueprintId="2_45d" horizontal="false" title="Blast The Door, Kid!"/>
     <card blueprintId="4_48" horizontal="false" title="Control"/>
     <card blueprintId="4_48" horizontal="false" title="Control"/>
     <card blueprintId="8_46" horizontal="false" title="Endor Celebration"/>
     <card blueprintId="1_90" horizontal="false" title="It Could Be Worse"/>
     <card blueprintId="1_99" horizontal="false" title="Noble Sacrifice"/>
     <card blueprintId="1_100" horizontal="false" title="Old Ben"/>
-    <card blueprintId="10_16" horizontal="false" title="Out Of Commission &amp; Transmission Terminated"/>
+    <card blueprintId="10_16" horizontal="false" title="Out of Commission &amp; Transmission Terminated"/>
     <card blueprintId="1_102" horizontal="false" title="Out Of Nowhere"/>
     <card blueprintId="1_102" horizontal="false" title="Out Of Nowhere"/>
     <card blueprintId="10_19" horizontal="false" title="Path Of Least Resistance &amp; Revealed"/>
@@ -60,4 +51,23 @@
     <card blueprintId="4_68" horizontal="false" title="Visored Vision"/>
     <card blueprintId="1_120" horizontal="false" title="We're Doomed"/>
     <card blueprintId="1_120" horizontal="false" title="We're Doomed"/>
+    <card blueprintId="12_84" horizontal="false" title="Tatooine"/>
+    <card blueprintId="1_128" horizontal="true" title="Tatooine: Cantina"/>
+    <card blueprintId="1_129" horizontal="true" title="Tatooine: Docking Bay 94"/>
+    <card blueprintId="1_126" horizontal="false" title="Kessel"/>
+    <card blueprintId="111_2" horizontal="false" title="Artoo-Detoo In Red 5"/>
+    <card blueprintId="1_143" horizontal="false" title="Millennium Falcon"/>
+    <card blueprintId="10_17" horizontal="false" title="Outrider"/>
+    <card blueprintId="10_17" horizontal="false" title="Outrider"/>
+    <card blueprintId="10_20" horizontal="false" title="Pulsar Skate"/>
+    <card blueprintId="7_145" horizontal="false" title="Red 10"/>
+    <card blueprintId="9_81" horizontal="false" title="Red Squadron 1"/>
+    <card blueprintId="7_162" horizontal="false" title="X-wing Laser Cannon"/>
+    <cardOutsideDeck blueprintId="13_4" horizontal="false" title="Aim High"/>
+    <cardOutsideDeck blueprintId="13_3o" horizontal="false" title="A Tragedy Has Occurred"/>
+    <cardOutsideDeck blueprintId="13_8" horizontal="false" title="Battle Plan"/>
+    <cardOutsideDeck blueprintId="13_49" horizontal="false" title="Your Insight Serves You Well"/>
+    <cardOutsideDeck blueprintId="13_16" horizontal="false" title="Don't Do That Again"/>
+    <cardOutsideDeck blueprintId="13_37" horizontal="false" title="Ounee Ta"/>
+    <cardOutsideDeck blueprintId="13_6" horizontal="false" title="Another Pathetic Lifeform"/>
 </deck>

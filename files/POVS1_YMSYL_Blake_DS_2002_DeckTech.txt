@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- Presence Of The Force played: GEMP has no card with its text; 1_227 (Presence Of The Force) stands in -->
+    <!-- Blizzard 2 (Decipher Errata 1998) played: GEMP has no card with its text; 3_155 (Blizzard 2) stands in -->
+    <card blueprintId="9_92" horizontal="false" title="Battle Deployment"/>
+    <card blueprintId="9_92" horizontal="false" title="Battle Deployment"/>
     <card blueprintId="9_98" horizontal="false" title="Admiral Piett"/>
     <card blueprintId="10_40" horizontal="false" title="Grand Admiral Thrawn"/>
     <card blueprintId="3_87" horizontal="false" title="General Veers"/>
@@ -14,26 +18,6 @@
     <card blueprintId="108_6" horizontal="false" title="Darth Vader With Lightsaber"/>
     <card blueprintId="14_77" horizontal="false" title="Darth Maul With Lightsaber"/>
     <card blueprintId="14_77" horizontal="false" title="Darth Maul With Lightsaber"/>
-    <card blueprintId="9_154" horizontal="false" title="Chimaera"/>
-    <card blueprintId="4_166" horizontal="false" title="Avenger"/>
-    <card blueprintId="1_301" horizontal="false" title="Devastator"/>
-    <card blueprintId="110_12" horizontal="false" title="Zuckuss In Mist Hunter"/>
-    <card blueprintId="104_5" horizontal="false" title="Imperial Walker"/>
-    <card blueprintId="104_5" horizontal="false" title="Imperial Walker"/>
-    <card blueprintId="104_5" horizontal="false" title="Imperial Walker"/>
-    <card blueprintId="8_170" horizontal="false" title="Tempest 1"/>
-    <card blueprintId="3_155" horizontal="false" title="Blizzard 2"/>
-    <card blueprintId="13_56" horizontal="false" title="Blizzard 4"/>
-    <card blueprintId="13_56" horizontal="false" title="Blizzard 4"/>
-    <card blueprintId="3_148" horizontal="true" title="Hoth: Ice Plains (5th Marker)"/>
-    <card blueprintId="3_143" horizontal="false" title="Hoth"/>
-    <card blueprintId="104_4" horizontal="true" title="Hoth: Mountains (6th Marker)"/>
-    <card blueprintId="3_149" horizontal="true" title="Hoth: North Ridge (4th Marker)"/>
-    <card blueprintId="3_144" horizontal="true" title="Hoth: Defensive Perimeter (3rd Marker)"/>
-    <card blueprintId="3_147" horizontal="true" title="Hoth: Echo Docking Bay"/>
-    <card blueprintId="9_145" horizontal="true" title="Death Star II: Docking Bay"/>
-    <card blueprintId="7_282" horizontal="true" title="Executor: Docking Bay"/>
-    <card blueprintId="12_169" horizontal="false" title="Naboo"/>
     <card blueprintId="13_82" horizontal="false" title="Prepare For A Surface Attack"/>
     <card blueprintId="12_135" horizontal="false" title="Imperial Arrest Order &amp; Secret Plans"/>
     <card blueprintId="13_69" horizontal="false" title="Fear Is My Ally"/>
@@ -43,6 +27,7 @@
     <card blueprintId="7_237" horizontal="false" title="Rebel Base Occupation"/>
     <card blueprintId="5_120" horizontal="false" title="Imperial Decree"/>
     <card blueprintId="112_16" horizontal="false" title="No Escape"/>
+    <card blueprintId="11_77" horizontal="false" title="You May Start Your Landing"/>
     <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
     <card blueprintId="3_138" horizontal="false" title="Trample"/>
     <card blueprintId="3_138" horizontal="false" title="Trample"/>
@@ -50,14 +35,39 @@
     <card blueprintId="104_7" horizontal="false" title="Walker Garrison"/>
     <card blueprintId="104_7" horizontal="false" title="Walker Garrison"/>
     <card blueprintId="104_7" horizontal="false" title="Walker Garrison"/>
-    <card blueprintId="2_132" horizontal="false" title="Ghhhk"/>
-    <card blueprintId="2_132" horizontal="false" title="Ghhhk"/>
+    <card blueprintId="2_132d" horizontal="false" title="Ghhhk"/>
+    <card blueprintId="2_132d" horizontal="false" title="Ghhhk"/>
     <card blueprintId="7_257" horizontal="false" title="Masterful Move"/>
     <card blueprintId="7_257" horizontal="false" title="Masterful Move"/>
     <card blueprintId="9_137" horizontal="false" title="Imperial Command"/>
     <card blueprintId="9_137" horizontal="false" title="Imperial Command"/>
     <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
-    <card blueprintId="9_92" horizontal="false" title="Battle Deployment"/>
-    <card blueprintId="9_92" horizontal="false" title="Battle Deployment"/>
-    <card blueprintId="11_77" horizontal="false" title="You May Start Your Landing"/>
+    <card blueprintId="3_148" horizontal="true" title="Hoth: Ice Plains (5th Marker)"/>
+    <card blueprintId="3_143" horizontal="false" title="Hoth"/>
+    <card blueprintId="104_4" horizontal="true" title="Hoth: Mountains (6th Marker)"/>
+    <card blueprintId="3_149" horizontal="true" title="Hoth: North Ridge (4th Marker)"/>
+    <card blueprintId="3_144" horizontal="true" title="Hoth: Defensive Perimeter (3rd Marker)"/>
+    <card blueprintId="3_147" horizontal="true" title="Hoth: Echo Docking Bay"/>
+    <card blueprintId="9_145" horizontal="true" title="Death Star II: Docking Bay"/>
+    <card blueprintId="7_282" horizontal="true" title="Executor: Docking Bay"/>
+    <card blueprintId="12_169" horizontal="false" title="Naboo"/>
+    <card blueprintId="9_154" horizontal="false" title="Chimaera"/>
+    <card blueprintId="4_166" horizontal="false" title="Avenger"/>
+    <card blueprintId="1_301" horizontal="false" title="Devastator"/>
+    <card blueprintId="110_12o" horizontal="false" title="Zuckuss In Mist Hunter"/>
+    <card blueprintId="104_5" horizontal="false" title="Imperial Walker"/>
+    <card blueprintId="104_5" horizontal="false" title="Imperial Walker"/>
+    <card blueprintId="104_5" horizontal="false" title="Imperial Walker"/>
+    <card blueprintId="8_170" horizontal="false" title="Tempest 1"/>
+    <card blueprintId="3_155" horizontal="false" title="Blizzard 2"/>
+    <card blueprintId="13_56" horizontal="false" title="Blizzard 4"/>
+    <card blueprintId="13_56" horizontal="false" title="Blizzard 4"/>
+    <cardOutsideDeck blueprintId="13_68" horizontal="false" title="Fanfare"/>
+    <cardOutsideDeck blueprintId="13_54" horizontal="false" title="Battle Order"/>
+    <cardOutsideDeck blueprintId="13_61" horizontal="false" title="Come Here You Big Coward"/>
+    <cardOutsideDeck blueprintId="13_52o" horizontal="false" title="Allegations Of Corruption"/>
+    <cardOutsideDeck blueprintId="13_100" horizontal="false" title="You've Never Won A Race?"/>
+    <cardOutsideDeck blueprintId="13_84" horizontal="false" title="Resistance"/>
+    <cardOutsideDeck blueprintId="13_99" horizontal="false" title="You Cannot Hide Forever"/>
+    <cardOutsideDeck blueprintId="13_51" horizontal="false" title="A Useless Gesture"/>
 </deck>

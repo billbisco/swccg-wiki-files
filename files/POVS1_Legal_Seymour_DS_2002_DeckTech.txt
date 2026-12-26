@@ -1,11 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
     <card blueprintId="12_179" horizontal="false" title="My Lord, Is That Legal?"/>
-    <card blueprintId="12_167" horizontal="true" title="Coruscant: Galactic Senate"/>
-    <card blueprintId="13_77" horizontal="true" title="Naboo: Theed Palace Generator Core"/>
-    <card blueprintId="12_154" horizontal="false" title="Neimoidian Advisor"/>
-    <card blueprintId="12_130" horizontal="false" title="Begin Landing Your Troops"/>
-    <card blueprintId="13_69" horizontal="false" title="Fear Is My Ally"/>
     <card blueprintId="12_110" horizontal="false" title="Lott Dod"/>
     <card blueprintId="12_110" horizontal="false" title="Lott Dod"/>
     <card blueprintId="12_116" horizontal="false" title="Passel Argente"/>
@@ -29,15 +24,15 @@
     <card blueprintId="14_80" horizontal="false" title="Infantry Battle Droid"/>
     <card blueprintId="14_80" horizontal="false" title="Infantry Battle Droid"/>
     <card blueprintId="12_109" horizontal="false" title="Keder The Black"/>
-    <card blueprintId="13_76" horizontal="true" title="Naboo: Theed Palace Generator"/>
-    <card blueprintId="12_173" horizontal="true" title="Naboo: Theed Palace Docking Bay"/>
-    <card blueprintId="12_169" horizontal="false" title="Naboo"/>
-    <card blueprintId="12_184" horizontal="false" title="Trade Federation Battleship"/>
-    <card blueprintId="12_184" horizontal="false" title="Trade Federation Battleship"/>
-    <card blueprintId="11_99" horizontal="false" title="Maul's Lightsaber"/>
-    <card blueprintId="12_186" horizontal="false" title="Battle Droid Blaster Rifle"/>
-    <card blueprintId="12_186" horizontal="false" title="Battle Droid Blaster Rifle"/>
-    <card blueprintId="12_186" horizontal="false" title="Battle Droid Blaster Rifle"/>
+    <card blueprintId="12_130" horizontal="false" title="Begin Landing Your Troops"/>
+    <card blueprintId="13_69" horizontal="false" title="Fear Is My Ally"/>
+    <card blueprintId="12_133" horizontal="false" title="Enter The Bureaucrat"/>
+    <card blueprintId="12_137" horizontal="false" title="Motion Supported"/>
+    <card blueprintId="12_142" horizontal="false" title="This Is Outrageous!"/>
+    <card blueprintId="12_127" horizontal="false" title="Accepting Trade Federation Control"/>
+    <card blueprintId="12_154" horizontal="false" title="Neimoidian Advisor"/>
+    <card blueprintId="12_154" horizontal="false" title="Neimoidian Advisor"/>
+    <card blueprintId="12_154" horizontal="false" title="Neimoidian Advisor"/>
     <card blueprintId="12_160" horizontal="false" title="The Point Is Conceded"/>
     <card blueprintId="12_160" horizontal="false" title="The Point Is Conceded"/>
     <card blueprintId="12_160" horizontal="false" title="The Point Is Conceded"/>
@@ -53,11 +48,21 @@
     <card blueprintId="1_234" horizontal="false" title="Alter"/>
     <card blueprintId="1_234" horizontal="false" title="Alter"/>
     <card blueprintId="1_234" horizontal="false" title="Alter"/>
-    <card blueprintId="12_154" horizontal="false" title="Neimoidian Advisor"/>
-    <card blueprintId="12_154" horizontal="false" title="Neimoidian Advisor"/>
-    <card blueprintId="12_133" horizontal="false" title="Enter The Bureaucrat"/>
-    <card blueprintId="12_137" horizontal="false" title="Motion Supported"/>
-    <card blueprintId="12_142" horizontal="false" title="This Is Outrageous!"/>
-    <card blueprintId="12_127" horizontal="false" title="Accepting Trade Federation Control"/>
+    <card blueprintId="12_167" horizontal="true" title="Coruscant: Galactic Senate"/>
+    <card blueprintId="13_77o" horizontal="false" title="Naboo: Theed Palace Generator Core"/>
+    <card blueprintId="13_76" horizontal="true" title="Naboo: Theed Palace Generator"/>
+    <card blueprintId="12_173" horizontal="true" title="Naboo: Theed Palace Docking Bay"/>
+    <card blueprintId="12_169" horizontal="false" title="Naboo"/>
     <card blueprintId="11_97" horizontal="false" title="Sebulba's Podracer"/>
+    <card blueprintId="12_184" horizontal="false" title="Trade Federation Battleship"/>
+    <card blueprintId="12_184" horizontal="false" title="Trade Federation Battleship"/>
+    <card blueprintId="11_99" horizontal="false" title="Maul's Lightsaber"/>
+    <card blueprintId="12_186" horizontal="false" title="Battle Droid Blaster Rifle"/>
+    <card blueprintId="12_186" horizontal="false" title="Battle Droid Blaster Rifle"/>
+    <card blueprintId="12_186" horizontal="false" title="Battle Droid Blaster Rifle"/>
+    <cardOutsideDeck blueprintId="13_100" horizontal="false" title="You've Never Won A Race?"/>
+    <cardOutsideDeck blueprintId="13_68" horizontal="false" title="Fanfare"/>
+    <cardOutsideDeck blueprintId="13_52o" horizontal="false" title="Allegations Of Corruption"/>
+    <cardOutsideDeck blueprintId="13_96" horizontal="false" title="We'll Let Fate-a Decide, Huh?"/>
+    <cardOutsideDeck blueprintId="13_95" horizontal="false" title="Weapon Of A Sith"/>
 </deck>

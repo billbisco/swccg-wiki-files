@@ -1,27 +1,62 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <card blueprintId="13_5" horizontal="false" title="An Unusual Amount Of Fear"/>
+    <!-- Luke Skywalker (V) (Virtual Set 1: Legacy) (Numbered) played: GEMP has no card with its text; 1101_5 (Luke Skywalker) stands in -->
+    <!-- Lobot (V) (Virtual Set 6: City In The Clouds) (PC Errata 2004 slip) played: GEMP has no card with its text; 1106_15 (Lobot) stands in -->
+    <!-- Mantellian Savrip (Decipher Errata 1996) played: GEMP has no card with its text; 1_55 (Mantellian Savrip) stands in -->
+    <!-- Surreptitious Glance (V) (Virtual Set 6: City In The Clouds) (Original) played: GEMP has no card with its text; 1106_21 (Surreptitious Glance) stands in -->
+    <!-- Computer Interface (V) (Virtual Set 6: City In The Clouds) (PC Errata 2004 slip) played: GEMP has no card with its text; 1106_7 (Computer Interface) stands in -->
+    <!-- Millennium Falcon played: GEMP has no card with its text; 1_143 (Millennium Falcon) stands in -->
+    <!-- Leia's Sporting Blaster (V) (Virtual Set 3: Revolution) (Original) played: GEMP has no card with its text; 1103_13 (Leia's Sporting Blaster) stands in -->
+    <!-- Your Insight Serves You Well (Defensive Shield) played: GEMP has no card with its text; 13_49 (Your Insight Serves You Well) stands in -->
+    <!-- Affect Mind (V) (Virtual Set 2: Our Most Desperate Hour) (Original) played: GEMP has no card with its text; 1102_1 (Affect Mind) stands in -->
     <card blueprintId="109_4" horizontal="false" title="Quiet Mining Colony"/>
-    <card blueprintId="5_76" horizontal="false" title="Bespin"/>
-    <card blueprintId="5_80" horizontal="true" title="Cloud City: Guest Quarters"/>
-    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
-    <card blueprintId="9_39" horizontal="false" title="Squadron Assignments"/>
-    <card blueprintId="11_20" horizontal="false" title="Keeping The Empire Out Forever"/>
-    <card blueprintId="5_77" horizontal="false" title="Bespin: Cloud City"/>
-    <card blueprintId="7_115" horizontal="true" title="Cloud City: West Gallery"/>
-    <card blueprintId="5_79" horizontal="true" title="Cloud City: Chasm Walkway"/>
+    <card blueprintId="1101_5" horizontal="false" title="Luke Skywalker"/>
+    <card blueprintId="1106_17o" horizontal="false" title="Princess Leia"/>
+    <card blueprintId="1106_17o" horizontal="false" title="Princess Leia"/>
+    <card blueprintId="1106_17o" horizontal="false" title="Princess Leia"/>
+    <card blueprintId="1106_17o" horizontal="false" title="Princess Leia"/>
     <card blueprintId="108_1" horizontal="false" title="Han With Heavy Blaster Pistol"/>
     <card blueprintId="13_9" horizontal="false" title="Chewie, Enraged"/>
     <card blueprintId="14_27" horizontal="false" title="Qui-Gon Jinn With Lightsaber"/>
     <card blueprintId="108_4" horizontal="false" title="Obi-Wan With Lightsaber"/>
     <card blueprintId="12_2" horizontal="false" title="Captain Panaka"/>
     <card blueprintId="109_3" horizontal="false" title="Lando With Blaster Pistol"/>
+    <card blueprintId="1106_15" horizontal="false" title="Lobot"/>
     <card blueprintId="9_31" horizontal="false" title="Wedge Antilles, Red Squadron Leader"/>
     <card blueprintId="3_5" horizontal="false" title="Derek 'Hobbie' Klivian"/>
     <card blueprintId="10_6" horizontal="false" title="Dash Rendar"/>
     <card blueprintId="10_5" horizontal="false" title="Corran Horn"/>
     <card blueprintId="6_47" horizontal="false" title="Yoxgit"/>
     <card blueprintId="6_33" horizontal="false" title="Pucumir Thryss"/>
+    <card blueprintId="13_5" horizontal="false" title="An Unusual Amount Of Fear"/>
+    <card blueprintId="1106_22o" horizontal="false" title="Weather Vane"/>
+    <card blueprintId="9_39" horizontal="false" title="Squadron Assignments"/>
+    <card blueprintId="11_20" horizontal="false" title="Keeping The Empire Out Forever"/>
+    <card blueprintId="7_55" horizontal="false" title="Cloud City Celebration"/>
+    <card blueprintId="1106_11o" horizontal="false" title="Imperial Atrocity"/>
+    <card blueprintId="9_33" horizontal="false" title="Honor Of The Jedi"/>
+    <card blueprintId="1_55" horizontal="false" title="Mantellian Savrip"/>
+    <card blueprintId="3_32o" horizontal="false" title="Bacta Tank"/>
+    <card blueprintId="9_51" horizontal="false" title="Heading For The Medical Frigate"/>
+    <card blueprintId="12_53" horizontal="false" title="All Wings Report In &amp; Darklighter Spin"/>
+    <card blueprintId="5_59" horizontal="false" title="Off The Edge"/>
+    <card blueprintId="5_59" horizontal="false" title="Off The Edge"/>
+    <card blueprintId="12_66" horizontal="false" title="Rebel Artillery"/>
+    <card blueprintId="12_66" horizontal="false" title="Rebel Artillery"/>
+    <card blueprintId="10_25" horizontal="false" title="The Bith Shuffle &amp; Desperate Reach"/>
+    <card blueprintId="10_25" horizontal="false" title="The Bith Shuffle &amp; Desperate Reach"/>
+    <card blueprintId="5_54o" horizontal="false" title="Into The Ventilation Shaft, Lefty"/>
+    <card blueprintId="5_54o" horizontal="false" title="Into The Ventilation Shaft, Lefty"/>
+    <card blueprintId="5_54o" horizontal="false" title="Into The Ventilation Shaft, Lefty"/>
+    <card blueprintId="1106_21" horizontal="false" title="Surreptitious Glance"/>
+    <card blueprintId="1106_21" horizontal="false" title="Surreptitious Glance"/>
+    <card blueprintId="1106_7" horizontal="false" title="Computer Interface"/>
+    <card blueprintId="5_62" horizontal="false" title="Path Of Least Resistance"/>
+    <card blueprintId="5_76" horizontal="false" title="Bespin"/>
+    <card blueprintId="5_80" horizontal="true" title="Cloud City: Guest Quarters"/>
+    <card blueprintId="5_77" horizontal="false" title="Bespin: Cloud City"/>
+    <card blueprintId="7_115" horizontal="true" title="Cloud City: West Gallery"/>
+    <card blueprintId="5_79o" horizontal="false" title="Cloud City: Chasm Walkway"/>
     <card blueprintId="111_2" horizontal="false" title="Artoo-Detoo In Red 5"/>
     <card blueprintId="111_2" horizontal="false" title="Artoo-Detoo In Red 5"/>
     <card blueprintId="111_2" horizontal="false" title="Artoo-Detoo In Red 5"/>
@@ -30,22 +65,18 @@
     <card blueprintId="9_82" horizontal="false" title="Red Squadron 4"/>
     <card blueprintId="1_143" horizontal="false" title="Millennium Falcon"/>
     <card blueprintId="10_17" horizontal="false" title="Outrider"/>
+    <card blueprintId="1103_13" horizontal="false" title="Leia's Sporting Blaster"/>
     <card blueprintId="12_96" horizontal="false" title="Panaka's Blaster"/>
     <card blueprintId="7_162" horizontal="false" title="X-wing Laser Cannon"/>
     <card blueprintId="7_162" horizontal="false" title="X-wing Laser Cannon"/>
-    <card blueprintId="12_53" horizontal="false" title="All Wings Report In &amp; Darklighter Spin"/>
-    <card blueprintId="5_59" horizontal="false" title="Off The Edge"/>
-    <card blueprintId="5_59" horizontal="false" title="Off The Edge"/>
-    <card blueprintId="12_66" horizontal="false" title="Rebel Artillery"/>
-    <card blueprintId="12_66" horizontal="false" title="Rebel Artillery"/>
-    <card blueprintId="10_25" horizontal="false" title="The Bith Shuffle &amp; Desperate Reach"/>
-    <card blueprintId="10_25" horizontal="false" title="The Bith Shuffle &amp; Desperate Reach"/>
-    <card blueprintId="5_54" horizontal="false" title="Into The Ventilation Shaft, Lefty"/>
-    <card blueprintId="5_54" horizontal="false" title="Into The Ventilation Shaft, Lefty"/>
-    <card blueprintId="5_54" horizontal="false" title="Into The Ventilation Shaft, Lefty"/>
-    <card blueprintId="5_62" horizontal="false" title="Path Of Least Resistance"/>
-    <card blueprintId="7_55" horizontal="false" title="Cloud City Celebration"/>
-    <card blueprintId="9_33" horizontal="false" title="Honor Of The Jedi"/>
-    <card blueprintId="1_55" horizontal="false" title="Mantellian Savrip"/>
-    <card blueprintId="3_32" horizontal="false" title="Bacta Tank"/>
+    <cardOutsideDeck blueprintId="13_47" horizontal="false" title="Wise Advice"/>
+    <cardOutsideDeck blueprintId="13_16" horizontal="false" title="Don't Do That Again"/>
+    <cardOutsideDeck blueprintId="13_49" horizontal="false" title="Your Insight Serves You Well"/>
+    <cardOutsideDeck blueprintId="13_3o" horizontal="false" title="A Tragedy Has Occurred"/>
+    <cardOutsideDeck blueprintId="13_44" horizontal="false" title="Ultimatum"/>
+    <cardOutsideDeck blueprintId="13_8" horizontal="false" title="Battle Plan"/>
+    <cardOutsideDeck blueprintId="1102_1" horizontal="false" title="Affect Mind"/>
+    <cardOutsideDeck blueprintId="13_4" horizontal="false" title="Aim High"/>
+    <cardOutsideDeck blueprintId="13_37" horizontal="false" title="Ounee Ta"/>
+    <cardOutsideDeck blueprintId="13_35" horizontal="false" title="Only Jedi Carry That Weapon"/>
 </deck>
