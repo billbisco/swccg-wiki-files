@@ -8300,6 +8300,7 @@
 2026 EC Jorgensen T8 DS Walkers.txt	2026 European Championship Top 8 Casper Jørgensen DS Walkers
 2026 EC Kessling DS SC.txt	2026 European Championship Mike Kessling DS SC
 2026 EC Kriedl LS Diplo.txt	2026 European Championship Nico Kreidl LS Diplo
+2026 EC Meijssen DS SC.txt	2026 European Championship Koen Meijssen DS SC
 2026 EC Meijssen LS WYS.txt	2026 European Championship Koen Meijssen LS WYS
 2026 EC Menzel LS Senate.txt	2026 European Championship Chris Menzel LS Senate
 2026 EC Olson LS Chewies Hut.txt	2026 European Championship Joe Olson LS Chewie's Hut
@@ -11914,6 +11915,8 @@ ANH-R-L-houjixwb.gif	Houjix (Revised)
 ANH-R-L-houjixwb.gif	Revised A New Hope
 ANH-R-L-hunchbackwb.gif	Hunchback (Revised)
 ANH-R-L-hunchbackwb.gif	Revised A New Hope
+ANH-R-L-ickabelgontwb-card.png	Ickabel G'ont (Revised)
+ANH-R-L-ickabelgontwb-card.png	Revised A New Hope
 ANH-R-L-ickabelgontwb.gif	Ickabel G'ont (Revised)
 ANH-R-L-ickabelgontwb.gif	Revised A New Hope
 ANH-R-L-ihaveaverybadfeelingabouttwb-card.png	I Have A Very Bad Feeling About This (Revised)
@@ -12380,6 +12383,9 @@ Achievement Behind The Laser Gates silver.png	Achievements
 Achievement Behind The Laser Gates silver.png	File:Achievement Behind The Laser Gates black.png
 Achievement Behind The Laser Gates silver.png	File:Achievement Behind The Laser Gates gold.png
 Achievement Ben's Journal black.png	Achievements
+Achievement Ben's Journal silver.png	Achievements
+Achievement Ben's Journal silver.png	File:Achievement Ben's Journal black.png
+Achievement Ben's Journal silver.png	File:Achievement Ben's Journal gold.png
 Achievement Better Together black.png	Achievements
 Achievement Beware Of The Dark Side black.png	Achievements
 Achievement Beware Of The Dark Side gold.png	Achievements
@@ -12418,6 +12424,7 @@ Achievement Blow The Bunker silver.png	File:Achievement Blow The Bunker black.pn
 Achievement Blow The Bunker silver.png	File:Achievement Blow The Bunker gold.png
 Achievement Blue Five black.png	Achievements
 Achievement Blue Five gold.png	Achievements
+Achievement Bodyguard gold.png	Achievements
 Achievement Bomber Destiny black.png	Achievements
 Achievement Bomber Destiny gold.png	Achievements
 Achievement Booby-Trapped black.png	Achievements
@@ -12686,6 +12693,7 @@ Achievement Fear Will Keep the Local Systems in Line silver.png	Achievements
 Achievement Fear Will Keep the Local Systems in Line silver.png	File:Achievement Fear Will Keep the Local Systems in Line black.png
 Achievement Fear Will Keep the Local Systems in Line silver.png	File:Achievement Fear Will Keep the Local Systems in Line gold.png
 Achievement Fearless And Inventive black.png	Achievements
+Achievement Fearless And Inventive gold.png	Achievements
 Achievement Fearless And Inventive silver.png	Achievements
 Achievement Fearless And Inventive silver.png	File:Achievement Fearless And Inventive black.png
 Achievement Fearless And Inventive silver.png	File:Achievement Fearless And Inventive gold.png
@@ -12726,6 +12734,7 @@ Achievement Fire In The Hole silver.png	Achievements
 Achievement Fire In The Hole silver.png	File:Achievement Fire In The Hole black.png
 Achievement Fire In The Hole silver.png	File:Achievement Fire In The Hole gold.png
 Achievement Firing From The Trenches black.png	Achievements
+Achievement Fixit gold.png	Achievements
 Achievement Fixit silver.png	Achievements
 Achievement Fixit silver.png	File:Achievement Fixit black.png
 Achievement Fixit silver.png	File:Achievement Fixit gold.png
@@ -12878,6 +12887,7 @@ Achievement Hiding In The Asteroids gold.png	Achievements
 Achievement Hired Driver silver.png	Achievements
 Achievement Hired Driver silver.png	File:Achievement Hired Driver black.png
 Achievement Hired Driver silver.png	File:Achievement Hired Driver gold.png
+Achievement Hired Guns black.png	Achievements
 Achievement Hired Guns gold.png	Achievements
 Achievement Hired Guns silver.png	Achievements
 Achievement Hired Guns silver.png	File:Achievement Hired Guns black.png
@@ -13517,6 +13527,7 @@ Achievement Search Your Feelings gold.png	Achievements
 Achievement Search Your Feelings silver.png	Achievements
 Achievement Search Your Feelings silver.png	File:Achievement Search Your Feelings black.png
 Achievement Search Your Feelings silver.png	File:Achievement Search Your Feelings gold.png
+Achievement Second Shot black.png	Achievements
 Achievement See If You Can't Lock It Down black.png	Achievements
 Achievement See If You Can't Lock It Down gold.png	Achievements
 Achievement See If You Can't Lock It Down silver.png	Achievements
@@ -13580,6 +13591,9 @@ Achievement Smuggler's Shortcut silver.png	File:Achievement Smuggler's Shortcut 
 Achievement Smuggler's Shortcut silver.png	File:Achievement Smuggler's Shortcut gold.png
 Achievement Snaggletooth black.png	Achievements
 Achievement Snaggletooth gold.png	Achievements
+Achievement Snaggletooth silver.png	Achievements
+Achievement Snaggletooth silver.png	File:Achievement Snaggletooth black.png
+Achievement Snaggletooth silver.png	File:Achievement Snaggletooth gold.png
 Achievement Somebody Has To Save Our Skins black.png	Achievements
 Achievement Somebody Has To Save Our Skins gold.png	Achievements
 Achievement Somehow Palpatine Returned black.png	Achievements
@@ -13731,6 +13745,7 @@ Achievement The Queen's Decoy silver.png	File:Achievement The Queen's Decoy blac
 Achievement The Queen's Decoy silver.png	File:Achievement The Queen's Decoy gold.png
 Achievement The Stolen Data Tapes black.png	Achievements
 Achievement The Success Of Bossk black.png	Achievements
+Achievement The Success Of Bossk gold.png	Achievements
 Achievement The Success Of Bossk silver.png	Achievements
 Achievement The Success Of Bossk silver.png	File:Achievement The Success Of Bossk black.png
 Achievement The Success Of Bossk silver.png	File:Achievement The Success Of Bossk gold.png
@@ -13915,6 +13930,7 @@ Achievement We Have Thousands Of Probe Droids black.png	Achievements
 Achievement We Have Thousands Of Probe Droids silver.png	Achievements
 Achievement We Have Thousands Of Probe Droids silver.png	File:Achievement We Have Thousands Of Probe Droids black.png
 Achievement We Have Thousands Of Probe Droids silver.png	File:Achievement We Have Thousands Of Probe Droids gold.png
+Achievement We Must Be Cautious black.png	Achievements
 Achievement We Must Be Cautious gold.png	Achievements
 Achievement We Must Be Cautious silver.png	Achievements
 Achievement We Must Be Cautious silver.png	File:Achievement We Must Be Cautious black.png
@@ -16106,6 +16122,8 @@ Cor-D-securitybattledroid.gif	Coruscant
 Cor-D-securitybattledroid.gif	Security Battle Droid
 Cor-D-sense-decipher-archive.jpg	Coruscant (expansion)
 Cor-D-sense-decipher-archive.jpg	Sense (Dark) (Coruscant)
+Cor-D-sense-decipher-card.png	Coruscant (expansion)
+Cor-D-sense-decipher-card.png	Sense (Dark) (Coruscant)
 Cor-D-sense.gif	Coruscant
 Cor-D-sense.gif	Sense (Dark) (Coruscant)
 Cor-D-shortrangefighters&watchyourback-decipher-archive.jpg	Coruscant (expansion)
@@ -16913,6 +16931,8 @@ DS2-D-concussionmissiles.gif	Death Star II
 DS2-D-concussionmissiles.gif	Death Star II Starter Decks
 DS2-D-darthvaderslightsaber-decipher-archive.gif	Darth Vader's Lightsaber
 DS2-D-darthvaderslightsaber-decipher-archive.gif	Death Star II (expansion)
+DS2-D-darthvaderslightsaber-decipher-card.png	Darth Vader's Lightsaber
+DS2-D-darthvaderslightsaber-decipher-card.png	Death Star II (expansion)
 DS2-D-darthvaderslightsaber.gif	Darth Vader's Lightsaber
 DS2-D-darthvaderslightsaber.gif	Death Star II
 DS2-D-deathstarii-decipher-archive.gif	Death Star II (Dark)
@@ -21542,6 +21562,8 @@ Endor-D-securityprecautions.gif	Endor
 Endor-D-securityprecautions.gif	Security Precautions
 Endor-D-sergeantbarich-decipher-archive.gif	Endor (expansion)
 Endor-D-sergeantbarich-decipher-archive.gif	Sergeant Barich
+Endor-D-sergeantbarich-decipher-card.png	Endor (expansion)
+Endor-D-sergeantbarich-decipher-card.png	Sergeant Barich
 Endor-D-sergeantbarich.gif	Endor
 Endor-D-sergeantbarich.gif	Sergeant Barich
 Endor-D-sergeantelsek-decipher-archive.gif	Endor (expansion)
@@ -28343,6 +28365,7 @@ OVS10-06-Mandalorian Mishap-remaster.webp	Mandalorian Mishap (V) (Virtual Set 10
 OVS10-06-Mandalorian Mishap-remaster.webp	Mandalorian Mishap (V) (Virtual Set 10: Fourth Anthology) (Remastered 2006)
 OVS10-06-Mandalorian Mishap-remaster.webp	Virtual Set 10: Fourth Anthology
 OVS10-07-Shocking Information-remaster.webp	Shocking Information (V) (Virtual Set 10: Fourth Anthology)
+OVS10-07-Shocking Information-remaster.webp	Shocking Information (V) (Virtual Set 10: Fourth Anthology) (Remastered 2006)
 OVS10-07-Shocking Information-remaster.webp	Virtual Set 10: Fourth Anthology
 OVS10-08-Darth Vader s Lightsaber-remaster.webp	Darth Vader's Lightsaber (V) (Virtual Set 10: Fourth Anthology)
 OVS10-08-Darth Vader s Lightsaber-remaster.webp	Darth Vader's Lightsaber (V) (Virtual Set 10: Fourth Anthology) (Original)
@@ -30228,6 +30251,7 @@ OVS9-08-Entrenchment-remaster.webp	Virtual Set 9: Sanctuary Moon
 OVS9-09-General Solo-remaster.webp	General Solo (V) (Virtual Set 9: Sanctuary Moon)
 OVS9-09-General Solo-remaster.webp	Virtual Set 9: Sanctuary Moon
 OVS9-10-I m With You Too-remaster.webp	I'm With You Too (V) (Virtual Set 9: Sanctuary Moon)
+OVS9-10-I m With You Too-remaster.webp	I'm With You Too (V) (Virtual Set 9: Sanctuary Moon) (Revised 2007)
 OVS9-10-I m With You Too-remaster.webp	Virtual Set 9: Sanctuary Moon
 OVS9-11-I Wonder Who They Found-remaster.webp	I Wonder Who They Found (V) (Virtual Set 9: Sanctuary Moon)
 OVS9-11-I Wonder Who They Found-remaster.webp	Virtual Set 9: Sanctuary Moon
@@ -31463,6 +31487,7 @@ Open HDv Lutz DS 2020 Worlds D1.txt	2020 Worlds Matt Lutz DS Hunt Down And Destr
 Open HDv Lutz DS 2020 Worlds D2.txt	2020 Worlds Day 2 Matt Lutz DS Hunt Down And Destroy The Jedi (V)
 Open HDv McFarland DS 2020 Worlds D1.txt	2020 Worlds Jon McFarland DS Hunt Down And Destroy The Jedi (V)
 Open HDv Miyashiro DS 2020 Worlds D1.txt	2020 Worlds Justin Miyashiro DS Hunt Down And Destroy The Jedi (V)
+Open HDv Olson DS 2020 Worlds D3.txt	2020 Worlds Day 3 Joe Olson DS Hunt Down And Destroy The Jedi (V)
 Open HDv Pietig DS 2020 Worlds D1.txt	2020 Worlds Logan Pietig DS Hunt Down And Destroy The Jedi (V)
 Open HDv Pipitone DS 2020 Worlds D1.txt	2020 Worlds Phil Pipitone DS Hunt Down And Destroy The Jedi (V)
 Open HDv Reinhold DS 2020 Worlds D1.txt	2020 Worlds Brad Reinhold DS Hunt Down And Destroy The Jedi (V)
@@ -31499,6 +31524,7 @@ Open HITCO Olson LS 2020 Worlds D1.txt	2020 Worlds Joe Olson LS He Is The Chosen
 Open HITCO Olson LS 2020 Worlds D3.txt	2020 Worlds Day 3 Joe Olson LS He Is The Chosen One
 Open HITCO Ortlund LS 2020 Worlds D1.txt	2020 Worlds Gavin Ortlund LS He Is The Chosen One
 Open HITCO Ortlund LS 2020 Worlds D2.txt	2020 Worlds Day 2 Gavin Ortlund LS He Is The Chosen One
+Open HITCO Peterson LS 2020 Worlds D1.txt	2020 Worlds Chris Peterson LS He Is The Chosen One
 Open HITCO Pietig LS 2020 Worlds D1.txt	2020 Worlds Logan Pietig LS He Is The Chosen One
 Open HITCO Sarachan LS 2020 Worlds D1.txt	2020 Worlds Tom Sarachan LS He Is The Chosen One
 Open HITCO Sokol LS 2020 Worlds D1.txt	2020 Worlds Matt Sokol LS He Is The Chosen One
@@ -32724,6 +32750,7 @@ Open This Is Getting Out Of Hand Wir 2.txt	2018 MPC Chris Wirfs LS There Is Good
 Open This Is Getting Out Of Hand Wir 2.txt	2018 MPC Chris Wirfs LS This Is Getting Out Of Hand
 Open This Is Getting Out Of Hand Wir 3.txt	2018 US Nationals Chris Wirfs LS There Is Good In Him
 Open This Is Getting Out Of Hand Wir 3.txt	2018 US Nationals Chris Wirfs LS This Is Getting Out Of Hand
+Open This Is Getting Out Of Hand Wir 4.txt	2018 Worlds Day 2 Chris Wirfs LS There Is Good In Him
 Open This Is Getting Out Of Hand Wir 4.txt	2018 Worlds Day 2 Chris Wirfs LS This Is Getting Out Of Hand
 Open This Is Getting Out Of Hand Wirfs L.txt	2018 EGP Chris Wirfs LS There Is Good In Him
 Open This Is Getting Out Of Hand Wirfs L.txt	2018 EGP Chris Wirfs LS This Is Getting Out Of Hand
@@ -33745,6 +33772,7 @@ PCor WYS Jeffris LS 2001 DeckTech.txt	Dennis Jeffris Goggled Glory - NO R3
 PCor WYS Kafer LS 2001 19405.txt	Bill Kafer LS
 PCor WYS Kafer LS 2001 DeckTech.txt	Bill Kafer WYS Racing SOLID (No R3)
 PCor WYS Kline LS 2001 DeckTech.txt	Rypcord Kline NO R3 LS WYS Deck
+PCor WYS Marschall LS 2001 DeckTech.txt	Philip Marschall LS
 PCor WYS Marschall LS 2001 DeckTech.txt	Philip Marschall Shake Ya A$$ But Watch Your Self
 PCor WYS Napier LS 2001 DeckTech.txt	Patrick Napier WYS Done Decent - Everyone Else Plays It
 PCor WYS Shaw LS 2001 DeckTech.txt	Greg Shaw Amish Paradise
@@ -39512,6 +39540,8 @@ Premiere-D-gravelstorm.gif	PC-only
 Premiere-D-gravelstorm.gif	Premiere Limited
 Premiere-D-gravelstorm.gif	Promoted
 Premiere-D-hanseeker-decipher-archive.gif	Han Seeker
+Premiere-D-hanseeker-decipher-card.png	Han Seeker
+Premiere-D-hanseeker-decipher-card.png	Premiere Limited
 Premiere-D-hanseeker.gif	Han Seeker
 Premiere-D-hanseeker.gif	Premiere Limited
 Premiere-D-ifindyourlackoffaith-decipher-archive.gif	Errata
@@ -39656,6 +39686,9 @@ Premiere-D-jawapack-decipher-archive.gif	Premiere Limited
 Premiere-D-jawapack.gif	Jawa Pack
 Premiere-D-jawapack.gif	Premiere Limited
 Premiere-D-jurijuice-decipher-archive.gif	Jokes
+Premiere-D-jurijuice-decipher-card.png	Jokes
+Premiere-D-jurijuice-decipher-card.png	Juri Juice
+Premiere-D-jurijuice-decipher-card.png	Premiere Limited
 Premiere-D-jurijuice.gif	Juri Juice
 Premiere-D-jurijuice.gif	Premiere Limited
 Premiere-D-kessel-decipher-archive.gif	File:Premiere-U-D-kessel.png
@@ -40678,6 +40711,9 @@ Premiere-L-hydroponicsstation-decipher-archive.gif	Errata
 Premiere-L-hydroponicsstation-decipher-archive.gif	Hydroponics Station (Original)
 Premiere-L-hydroponicsstation-decipher-archive.gif	PC-only
 Premiere-L-hydroponicsstation-decipher-archive.gif	Promoted
+Premiere-L-hydroponicsstation-decipher-card.png	Errata
+Premiere-L-hydroponicsstation-decipher-card.png	Hydroponics Station
+Premiere-L-hydroponicsstation-decipher-card.png	Premiere Limited
 Premiere-L-hydroponicsstation.gif	Errata
 Premiere-L-hydroponicsstation.gif	File:Premiere-L-hydroponicsstation-decipher-archive.gif
 Premiere-L-hydroponicsstation.gif	Hydroponics Station
@@ -41383,6 +41419,8 @@ Premiere-L-tatooinecantina.gif	Premiere Limited
 Premiere-L-tatooinecantina.gif	Tatooine: Cantina
 Premiere-L-tatooinedockingbay94-decipher-archive.gif	Premiere Limited
 Premiere-L-tatooinedockingbay94-decipher-archive.gif	Tatooine: Docking Bay 94
+Premiere-L-tatooinedockingbay94-decipher-card.png	Premiere Limited
+Premiere-L-tatooinedockingbay94-decipher-card.png	Tatooine: Docking Bay 94
 Premiere-L-tatooinedockingbay94.gif	Premiere Limited
 Premiere-L-tatooinedockingbay94.gif	Tatooine: Docking Bay 94
 Premiere-L-tatooinedunesea-decipher-archive.gif	Premiere Limited
@@ -41407,6 +41445,8 @@ Premiere-L-tatooinemoseisley.gif	Premiere Limited
 Premiere-L-tatooinemoseisley.gif	Tatooine: Mos Eisley
 Premiere-L-tatooineobiwanshut-decipher-archive.gif	Premiere Limited
 Premiere-L-tatooineobiwanshut-decipher-archive.gif	Tatooine: Obi-Wan's Hut
+Premiere-L-tatooineobiwanshut-decipher-card.png	Premiere Limited
+Premiere-L-tatooineobiwanshut-decipher-card.png	Tatooine: Obi-Wan's Hut
 Premiere-L-tatooineobiwanshut.gif	Premiere Limited
 Premiere-L-tatooineobiwanshut.gif	Tatooine: Obi-Wan's Hut
 Premiere-L-tatooineutilitybelt-decipher-archive.gif	Premiere Limited
@@ -44887,6 +44927,9 @@ Ref2-D-evader&monnok.gif	Evader & Monnok
 Ref2-D-evader&monnok.gif	Reflections II: Expanding the Galaxy
 Ref2-D-ghhhk&thoserebelswontescapeus-decipher-archive.gif	Ghhhk & Those Rebels Won't Escape Us
 Ref2-D-ghhhk&thoserebelswontescapeus-decipher-archive.gif	Reflections II: Expanding the Galaxy
+Ref2-D-ghhhk&thoserebelswontescapeus-decipher-card.png	Errata
+Ref2-D-ghhhk&thoserebelswontescapeus-decipher-card.png	Ghhhk & Those Rebels Won't Escape Us
+Ref2-D-ghhhk&thoserebelswontescapeus-decipher-card.png	Reflections II: Expanding the Galaxy
 Ref2-D-ghhhk&thoserebelswontescapeus.gif	Ghhhk & Those Rebels Won't Escape Us
 Ref2-D-ghhhk&thoserebelswontescapeus.gif	Reflections II: Expanding the Galaxy
 Ref2-D-grandadmiralthrawn-decipher-archive.gif	Grand Admiral Thrawn
@@ -45966,6 +46009,8 @@ SE-D-cloudcityupperwalkway.gif	Cloud City: Upper Walkway
 SE-D-cloudcityupperwalkway.gif	Special Edition
 SE-D-cloudcitywestgallery-decipher-archive.gif	Cloud City: West Gallery (Dark)
 SE-D-cloudcitywestgallery-decipher-archive.gif	Special Edition
+SE-D-cloudcitywestgallery-decipher-card.png	Cloud City: West Gallery (Dark)
+SE-D-cloudcitywestgallery-decipher-card.png	Special Edition
 SE-D-cloudcitywestgallery.gif	Cloud City: West Gallery (Dark)
 SE-D-cloudcitywestgallery.gif	Special Edition
 SE-D-combatcloudcar-decipher-archive.gif	Combat Cloud Car
@@ -46353,6 +46398,8 @@ SE-D-nebit.gif	Nebit
 SE-D-nebit.gif	Special Edition
 SE-D-niadoduegad-decipher-archive.gif	Niado Duegad
 SE-D-niadoduegad-decipher-archive.gif	Special Edition
+SE-D-niadoduegad-decipher-card.png	Niado Duegad
+SE-D-niadoduegad-decipher-card.png	Special Edition
 SE-D-niadoduegad.gif	Niado Duegad
 SE-D-niadoduegad.gif	Special Edition
 SE-D-nobargain-decipher-archive.gif	No Bargain
@@ -49785,6 +49832,8 @@ Theed-L-officerperosei.gif	Officer Perosei
 Theed-L-officerperosei.gif	Theed Palace
 Theed-L-panakaprotectorofthequeen ai-decipher-archive.jpg	Panaka, Protector Of The Queen (AI)
 Theed-L-panakaprotectorofthequeen ai-decipher-archive.jpg	Theed Palace
+Theed-L-panakaprotectorofthequeen ai-decipher-card.png	Panaka, Protector Of The Queen (AI)
+Theed-L-panakaprotectorofthequeen ai-decipher-card.png	Theed Palace
 Theed-L-panakaprotectorofthequeen ai.gif	Alternate Image
 Theed-L-panakaprotectorofthequeen ai.gif	Panaka, Protector Of The Queen (AI)
 Theed-L-panakaprotectorofthequeen ai.gif	Theed Palace
