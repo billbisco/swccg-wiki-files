@@ -6182,6 +6182,7 @@
 2022-egp-2022 Endor Grand Prix Nate Davis DS BHBM.txt	2022 EGP Nate Davis DS BHBM
 2022-egp-2022 Endor Grand Prix Nate Davis LS Y4Ops.txt	2022 EGP Nate Davis LS Y4Ops
 2022-egp-2022 Endor Grand Prix Olson 2022 DS Day 2 ROPSv.txt	2022 EGP Top 8 Olson 2022 DS ROPSv
+2022-egp-2022 Endor Grand Prix Olson 2022 Day 2 LS Pyre.txt	2022 EGP Top 8 Joe Olson LS Pyre
 2022-egp-2022 Endor Grand Prix Olson 2022 Day 2 LS Pyre.txt	2022 EGP Top 8 Olson 2022 LS Pyre
 2022-egp-2022 Endor Grand Prix Phil Aasen DS - SC.txt	2022 EGP Phil Aasen DS SC
 2022-egp-2022 Endor Grand Prix Phil Aasen LS - Pyre.txt	2022 EGP Phil Aasen LS Pyre
@@ -11712,6 +11713,8 @@ ANH-R-L-ihaveaverybadfeelingabouttwb-card.png	I Have A Very Bad Feeling About Th
 ANH-R-L-ihaveaverybadfeelingabouttwb-card.png	Revised A New Hope
 ANH-R-L-ihaveaverybadfeelingabouttwb.gif	I Have A Very Bad Feeling About This (Revised)
 ANH-R-L-ihaveaverybadfeelingabouttwb.gif	Revised A New Hope
+ANH-R-L-imheretorescueyouwb-card.png	I'm Here To Rescue You (Revised)
+ANH-R-L-imheretorescueyouwb-card.png	Revised A New Hope
 ANH-R-L-imheretorescueyouwb.gif	I'm Here To Rescue You (Revised)
 ANH-R-L-imheretorescueyouwb.gif	Revised A New Hope
 ANH-R-L-incomt16skyhopperwb.gif	Incom T-16 Skyhopper (Revised)
@@ -12131,6 +12134,7 @@ Achievement Bring Me Solo And The Wookiee silver.png	Achievements
 Achievement Bring Me Solo And The Wookiee silver.png	File:Achievement Bring Me Solo And The Wookiee black.png
 Achievement Bring Me Solo And The Wookiee silver.png	File:Achievement Bring Me Solo And The Wookiee gold.png
 Achievement Can You Spare A Credit black.png	Achievements
+Achievement Can You Spare A Credit gold.png	Achievements
 Achievement Cantina Band gold.png	Achievements
 Achievement Cantina Band silver.png	Achievements
 Achievement Cantina Band silver.png	File:Achievement Cantina Band black.png
@@ -12312,6 +12316,9 @@ Achievement Feeding Time silver.png	File:Achievement Feeding Time black.png
 Achievement Feeding Time silver.png	File:Achievement Feeding Time gold.png
 Achievement Feel The Force black.png	Achievements
 Achievement Feel The Force gold.png	Achievements
+Achievement Feint silver.png	Achievements
+Achievement Feint silver.png	File:Achievement Feint black.png
+Achievement Feint silver.png	File:Achievement Feint gold.png
 Achievement Fire At Will black.png	Achievements
 Achievement Fire At Will silver.png	Achievements
 Achievement Fire At Will silver.png	File:Achievement Fire At Will black.png
@@ -12442,11 +12449,13 @@ Achievement House Rules silver.png	File:Achievement House Rules black.png
 Achievement House Rules silver.png	File:Achievement House Rules gold.png
 Achievement Human-Cyborg Relations black.png	Achievements
 Achievement Human-Cyborg Relations gold.png	Achievements
+Achievement Hunt In Packs gold.png	Achievements
 Achievement I Can See Them black.png	Achievements
 Achievement I Can See Them gold.png	Achievements
 Achievement I Have Felt Him silver.png	Achievements
 Achievement I Have Felt Him silver.png	File:Achievement I Have Felt Him black.png
 Achievement I Have Felt Him silver.png	File:Achievement I Have Felt Him gold.png
+Achievement I Have The Death Sentence On Twelve Systems black.png	Achievements
 Achievement I Take Full Responsibility gold.png	Achievements
 Achievement I Used To Bullseye Womp Rats black.png	Achievements
 Achievement I Want Them Alive gold.png	Achievements
@@ -12487,6 +12496,9 @@ Achievement ISB Operations silver.png	Achievements
 Achievement ISB Operations silver.png	File:Achievement ISB Operations black.png
 Achievement ISB Operations silver.png	File:Achievement ISB Operations gold.png
 Achievement Imbalance gold.png	Achievements
+Achievement Imperial Admiralty silver.png	Achievements
+Achievement Imperial Admiralty silver.png	File:Achievement Imperial Admiralty black.png
+Achievement Imperial Admiralty silver.png	File:Achievement Imperial Admiralty gold.png
 Achievement Imperial Fleet In Orbit black.png	Achievements
 Achievement Imperial Purity silver.png	Achievements
 Achievement Imperial Purity silver.png	File:Achievement Imperial Purity black.png
@@ -12555,6 +12567,7 @@ Achievement Jedi Rocks silver.png	File:Achievement Jedi Rocks gold.png
 Achievement Juri Juice silver.png	Achievements
 Achievement Juri Juice silver.png	File:Achievement Juri Juice black.png
 Achievement Juri Juice silver.png	File:Achievement Juri Juice gold.png
+Achievement Kajain'sa'Nikto gold.png	Achievements
 Achievement Keep Tight Now black.png	Achievements
 Achievement Kinyen silver.png	Achievements
 Achievement Kinyen silver.png	File:Achievement Kinyen black.png
@@ -12589,6 +12602,7 @@ Achievement Left Out In The Cold gold.png	Achievements
 Achievement Left Out In The Cold silver.png	Achievements
 Achievement Left Out In The Cold silver.png	File:Achievement Left Out In The Cold black.png
 Achievement Left Out In The Cold silver.png	File:Achievement Left Out In The Cold gold.png
+Achievement Leia, Hear Me black.png	Achievements
 Achievement Let Go Your Conscious Self gold.png	Achievements
 Achievement Let Go Your Conscious Self silver.png	Achievements
 Achievement Let Go Your Conscious Self silver.png	File:Achievement Let Go Your Conscious Self black.png
@@ -12691,6 +12705,7 @@ Achievement Not A Scratch silver.png	Achievements
 Achievement Not A Scratch silver.png	File:Achievement Not A Scratch black.png
 Achievement Not A Scratch silver.png	File:Achievement Not A Scratch gold.png
 Achievement Not Bad For A Little Furball black.png	Achievements
+Achievement Not On The Guest List gold.png	Achievements
 Achievement Nothing Gets Off The System black.png	Achievements
 Achievement Notorious Sycophant gold.png	Achievements
 Achievement Now Witness The Firepower silver.png	Achievements
@@ -12707,6 +12722,7 @@ Achievement On The Double silver.png	Achievements
 Achievement On The Double silver.png	File:Achievement On The Double black.png
 Achievement On The Double silver.png	File:Achievement On The Double gold.png
 Achievement One In A Million black.png	Achievements
+Achievement One Of Our Own black.png	Achievements
 Achievement One Of Our Own gold.png	Achievements
 Achievement Only One More Season black.png	Achievements
 Achievement Only One More Season gold.png	Achievements
@@ -12718,6 +12734,7 @@ Achievement Onyx Squadron black.png	Achievements
 Achievement Oops! silver.png	Achievements
 Achievement Oops! silver.png	File:Achievement Oops! black.png
 Achievement Oops! silver.png	File:Achievement Oops! gold.png
+Achievement Oota Goota, Solo black.png	Achievements
 Achievement Or Be Destroyed gold.png	Achievements
 Achievement Or Be Destroyed silver.png	Achievements
 Achievement Or Be Destroyed silver.png	File:Achievement Or Be Destroyed black.png
@@ -12950,6 +12967,9 @@ Achievement Sticky Fingers black.png	Achievements
 Achievement Sticky Fingers gold.png	Achievements
 Achievement Street-Corner Market black.png	Achievements
 Achievement Street-Corner Market gold.png	Achievements
+Achievement Strike And Fade silver.png	Achievements
+Achievement Strike And Fade silver.png	File:Achievement Strike And Fade black.png
+Achievement Strike And Fade silver.png	File:Achievement Strike And Fade gold.png
 Achievement Strike Logistics black.png	Achievements
 Achievement Stun Setting black.png	Achievements
 Achievement Stun Setting gold.png	Achievements
@@ -13102,6 +13122,9 @@ Achievement Trade Federation silver.png	Achievements
 Achievement Trade Federation silver.png	File:Achievement Trade Federation black.png
 Achievement Trade Federation silver.png	File:Achievement Trade Federation gold.png
 Achievement Trample black.png	Achievements
+Achievement Trample silver.png	Achievements
+Achievement Trample silver.png	File:Achievement Trample black.png
+Achievement Trample silver.png	File:Achievement Trample gold.png
 Achievement True Motivations gold.png	Achievements
 Achievement Truly Loyal black.png	Achievements
 Achievement Turbolaser Batteries silver.png	Achievements
@@ -13857,6 +13880,8 @@ CC-D-obsidian8.gif	Cloud City Limited
 CC-D-obsidian8.gif	Obsidian 8
 CC-D-pointman-decipher-archive.gif	Cloud City Limited
 CC-D-pointman-decipher-archive.gif	Point Man
+CC-D-pointman-decipher-card.png	Cloud City Limited
+CC-D-pointman-decipher-card.png	Point Man
 CC-D-pointman.gif	Cloud City Limited
 CC-D-pointman.gif	Point Man
 CC-D-preparethechamber-decipher-archive.gif	Jokes
@@ -14449,6 +14474,9 @@ CC-L-trevahorme.gif	Promoted
 CC-L-trevahorme.gif	Treva Horme
 CC-L-trevahorme.gif	Treva Horme (Errata)
 CC-L-trooperutrismtoc-decipher-archive.gif	Jokes
+CC-L-trooperutrismtoc-decipher-card.png	Cloud City Limited
+CC-L-trooperutrismtoc-decipher-card.png	Jokes
+CC-L-trooperutrismtoc-decipher-card.png	Trooper Utris M'toc
 CC-L-trooperutrismtoc-hires.webp	Trooper Utris M'toc
 CC-L-trooperutrismtoc.gif	Cloud City Limited
 CC-L-trooperutrismtoc.gif	Trooper Utris M'toc
@@ -15084,6 +15112,8 @@ Cor-D-mylordisthatlegal.gif	Coruscant
 Cor-D-mylordisthatlegal.gif	My Lord, Is That Legal? / I Will Make It Legal
 Cor-D-naboo-decipher-archive.jpg	Coruscant (expansion)
 Cor-D-naboo-decipher-archive.jpg	Naboo (Dark)
+Cor-D-naboo-decipher-card.png	Coruscant (expansion)
+Cor-D-naboo-decipher-card.png	Naboo (Dark)
 Cor-D-naboo.gif	Coruscant
 Cor-D-naboo.gif	Naboo (Dark)
 Cor-D-naboobattleplains-decipher-archive.jpg	Coruscant (expansion)
@@ -17832,6 +17862,8 @@ Dagobah-L-asteroidsanctuary.gif	PC-only
 Dagobah-L-asteroidsanctuary.gif	Promoted
 Dagobah-L-asteroidsdonotconcernme-decipher-archive.gif	Asteroids Do Not Concern Me
 Dagobah-L-asteroidsdonotconcernme-decipher-archive.gif	Dagobah Limited
+Dagobah-L-asteroidsdonotconcernme-decipher-card.png	Asteroids Do Not Concern Me
+Dagobah-L-asteroidsdonotconcernme-decipher-card.png	Dagobah Limited
 Dagobah-L-asteroidsdonotconcernme.gif	Asteroids Do Not Concern Me
 Dagobah-L-asteroidsdonotconcernme.gif	Dagobah Limited
 Dagobah-L-astromechtranslator-decipher-archive.gif	Astromech Translator
@@ -20740,6 +20772,8 @@ Endor-L-firefight.gif	PC-only
 Endor-L-firefight.gif	Promoted
 Endor-L-flycasual-decipher-archive.gif	Endor (expansion)
 Endor-L-flycasual-decipher-archive.gif	Fly Casual
+Endor-L-flycasual-decipher-card.png	Endor (expansion)
+Endor-L-flycasual-decipher-card.png	Fly Casual
 Endor-L-flycasual.gif	Endor
 Endor-L-flycasual.gif	Fly Casual
 Endor-L-freeride-decipher-archive.gif	Endor (expansion)
@@ -22618,6 +22652,8 @@ Hoth-R-D-exhaustionwb.gif	Exhaustion (Revised)
 Hoth-R-D-exhaustionwb.gif	Revised Hoth
 Hoth-R-D-exposurewb.gif	Exposure (Revised)
 Hoth-R-D-exposurewb.gif	Revised Hoth
+Hoth-R-D-frostbitewb-card.png	Frostbite (Dark) (Revised)
+Hoth-R-D-frostbitewb-card.png	Revised Hoth
 Hoth-R-D-frostbitewb.gif	Frostbite (Dark) (Revised)
 Hoth-R-D-frostbitewb.gif	Revised Hoth
 Hoth-R-D-frozendinnerwb-card.png	Frozen Dinner (Revised)
@@ -23414,6 +23450,8 @@ JP-D-herat.gif	Herat
 JP-D-herat.gif	Jabba's Palace Limited
 JP-D-hermiodle-decipher-archive.gif	Hermi Odle
 JP-D-hermiodle-decipher-archive.gif	Jabba's Palace Limited
+JP-D-hermiodle-decipher-card.png	Hermi Odle
+JP-D-hermiodle-decipher-card.png	Jabba's Palace Limited
 JP-D-hermiodle.gif	Hermi Odle
 JP-D-hermiodle.gif	Jabba's Palace Limited
 JP-D-hiddenweapons-decipher-archive.gif	Hidden Weapons
@@ -23705,6 +23743,9 @@ JP-L-8d8-decipher-archive.gif	8D8
 JP-L-8d8-decipher-archive.gif	Errata
 JP-L-8d8-decipher-archive.gif	PC-only
 JP-L-8d8-decipher-archive.gif	Promoted
+JP-L-8d8-decipher-card.png	8D8
+JP-L-8d8-decipher-card.png	Errata
+JP-L-8d8-decipher-card.png	Jabba's Palace Limited
 JP-L-8d8.gif	Errata
 JP-L-8d8.gif	File:JP-L-8d8-decipher-archive.gif
 JP-L-8d8.gif	Jabba's Palace Limited
@@ -23757,6 +23798,8 @@ JP-L-baragwin.gif	Baragwin
 JP-L-baragwin.gif	Jabba's Palace Limited
 JP-L-bargainingtable-decipher-archive.gif	Bargaining Table
 JP-L-bargainingtable-decipher-archive.gif	Jabba's Palace Limited
+JP-L-bargainingtable-decipher-card.png	Bargaining Table
+JP-L-bargainingtable-decipher-card.png	Jabba's Palace Limited
 JP-L-bargainingtable.gif	Bargaining Table
 JP-L-bargainingtable.gif	Jabba's Palace Limited
 JP-L-bgj38-decipher-archive.gif	BG-J38
@@ -24035,6 +24078,8 @@ JP-L-rkikdnecheroofthedunesea.gif	Jabba's Palace Limited
 JP-L-rkikdnecheroofthedunesea.gif	R'kik D'nec, Hero Of The Dune Sea
 JP-L-saeltmarae-decipher-archive.gif	Jabba's Palace Limited
 JP-L-saeltmarae-decipher-archive.gif	Saelt-Marae
+JP-L-saeltmarae-decipher-card.png	Jabba's Palace Limited
+JP-L-saeltmarae-decipher-card.png	Saelt-Marae
 JP-L-saeltmarae.gif	Jabba's Palace Limited
 JP-L-saeltmarae.gif	Saelt-Marae
 JP-L-sandwhirl-decipher-archive.gif	Jabba's Palace Limited
@@ -24063,6 +24108,8 @@ JP-L-skiff.gif	Jabba's Palace Limited
 JP-L-skiff.gif	Skiff
 JP-L-skull-decipher-archive.gif	Jabba's Palace Limited
 JP-L-skull-decipher-archive.gif	Skull
+JP-L-skull-decipher-card.png	Jabba's Palace Limited
+JP-L-skull-decipher-card.png	Skull
 JP-L-skull.gif	Jabba's Palace Limited
 JP-L-skull.gif	Skull
 JP-L-snivvian-decipher-archive.gif	Jabba's Palace Limited
@@ -28852,6 +28899,7 @@ Open Agents Of Black Sun Krueger DS 2020 TMW Pods.txt	2020 TMW Pods Kyle Krueger
 Open Agents Of Black Sun Napolitano DS 2020 TMW Pods.txt	2020 TMW Pods Jared Napolitano DS Agents Of Black Sun
 Open Agents Of Black Sun Tartaglione DS 2020 TMW Pods.txt	2020 TMW Pods Dan Tartaglione DS Agents Of Black Sun
 Open Agents Of Black Sun Wirfs DS 2020 TMW Pods.txt	2020 TMW Pods Chris Wirfs DS Agents Of Black Sun
+Open BHBM Aldred DS 2021 Worlds D1.txt	2021 Worlds Cal Aldred DS Bring Him Before Me
 Open BHBM Aldred DS 2022 MPC.txt	2022 MPC Cal Aldred DS BHBM
 Open BHBM Alperstein DS 2016 EGP.txt	2016 EGP Barry Alperstein DS Bring Him Before Me
 Open BHBM Anis DS 2016 MPC.txt	2016 MPC Casey Anis DS Bring Him Before Me
@@ -29158,6 +29206,7 @@ Open Combat Preparedness Terwilliger LS.txt	2016 MPC Chris Terwilliger LS We'll 
 Open Combat Preparedness Walseth LS 2.txt	2015 Worlds Day 3 Mark Walseth LS Combat Preparedness
 Open Combat Preparedness Walseth LS 2.txt	2015 Worlds Day 3 Mark Walseth LS We'll Handle This
 Open Combat Preparedness Walseth LS 2015.txt	2015 Worlds Day 2 Mark Walseth LS Combat Preparedness
+Open Combat Preparedness Walseth LS 2015.txt	2015 Worlds Day 2 Mark Walseth LS We'll Handle This
 Open Combat Preparedness Westergard 2.txt	2015 Worlds Day 2 Jan Westergard LS Combat Preparedness
 Open Combat Preparedness Westergard 2.txt	2015 Worlds Day 2 Jan Westergard LS We'll Handle This
 Open Combat Preparedness Westergard LS.txt	2015 San Diego Grand Prix Results Jan Westergard LS Combat Preparedness
@@ -29821,6 +29870,7 @@ Open HDv Lutz DS 2020 Worlds D2.txt	2020 Worlds Day 2 Matt Lutz DS Hunt Down And
 Open HDv McFarland DS 2020 Worlds D1.txt	2020 Worlds Jon McFarland DS Hunt Down And Destroy The Jedi (V)
 Open HDv Miyashiro DS 2020 Worlds D1.txt	2020 Worlds Justin Miyashiro DS Hunt Down And Destroy The Jedi (V)
 Open HDv Pipitone DS 2020 Worlds D1.txt	2020 Worlds Phil Pipitone DS Hunt Down And Destroy The Jedi (V)
+Open HDv Reinhold DS 2020 Worlds D1.txt	2020 Worlds Brad Reinhold DS Hunt Down And Destroy The Jedi (V)
 Open HDv Scott DS 2020 Worlds D1.txt	2020 Worlds Matt Scott DS Hunt Down And Destroy The Jedi (V)
 Open HDv Trunzo DS 2020 Worlds D2.txt	2020 Worlds Day 2 Adam Trunzo DS Hunt Down And Destroy The Jedi (V)
 Open HITC CTerwilliger LS 2020 Worlds D1.txt	2020 Worlds Chris Terwilliger LS He Is The Chosen One
@@ -31305,6 +31355,7 @@ Open Yavin 4 Base Operations Huo LS 2020.txt	2020 TMW Pods Ming Huo LS Yavin 4 B
 Open Yavin 4 Base Operations Kelly LS.txt	2020 TMW Pods Chris Kelly LS Yavin 4 Base Operations
 Open Yavin 4 Base Operations Sarachan LS.txt	2020 TMW Pods Tom Sarachan LS Yavin 4 Base Operations
 Open Yavin 4 Base Operations Sersen LS.txt	2020 TMW Pods Ryan Sersen LS Yavin 4 Base Operations
+Open Yavin 4 Massassi Throne Cellucci LS 2020 TMW Pods 2.txt	2020 TMW Pods Stephen Cellucci LS Yavin 4: Massassi Throne Room (2)
 Open Yavin 4 Massassi Throne Chien LS 2020 TMW Pods.txt	2020 TMW Pods Edward Chien LS Yavin 4: Massassi Throne Room
 Open Yavin 4 Massassi Throne Chien LS 2020 TMW R16.txt	2020 TMW Round of 16 Edward Chien LS Yavin 4: Massassi Throne Room
 Open Yavin 4 Massassi Throne Kippel LS 2020 TMW R16.txt	2020 TMW Round of 16 Brad Kippel LS Yavin 4: Massassi Throne Room
@@ -43906,6 +43957,8 @@ SA-P-D-flagshipoperations.gif	Flagship Operations (Preview)
 SA-P-D-flagshipoperations.gif	Second Anthology
 SA-P-D-sarlacc.gif	Sarlacc (Preview)
 SA-P-D-sarlacc.gif	Second Anthology
+SA-P-D-thunderflare-card.png	Second Anthology
+SA-P-D-thunderflare-card.png	Thunderflare (Second Anthology)
 SA-P-D-thunderflare.gif	Second Anthology
 SA-P-D-thunderflare.gif	Thunderflare (Preview)
 SA-P-L-moncalamaristarcruiser-card.png	Mon Calamari Star Cruiser (Second Anthology)
@@ -44886,6 +44939,8 @@ SE-L-commanderwedgeantilles.gif	First Anthology
 SE-L-commanderwedgeantilles.gif	Special Edition
 SE-L-corellianengineeringcorporation-decipher-archive.gif	Corellian Engineering Corporation
 SE-L-corellianengineeringcorporation-decipher-archive.gif	Special Edition
+SE-L-corellianengineeringcorporation-decipher-card.png	Corellian Engineering Corporation
+SE-L-corellianengineeringcorporation-decipher-card.png	Special Edition
 SE-L-corellianengineeringcorporation.gif	Corellian Engineering Corporation
 SE-L-corellianengineeringcorporation.gif	Special Edition
 SE-L-corelliaoperative-decipher-archive.gif	Corellia Operative
@@ -46971,6 +47026,8 @@ Tat-L-padmenaberrie ai.gif	Padme Naberrie (AI)
 Tat-L-padmenaberrie ai.gif	Tatooine
 Tat-L-padmenaberrie-decipher-archive.jpg	Padme Naberrie
 Tat-L-padmenaberrie-decipher-archive.jpg	Tatooine (expansion)
+Tat-L-padmenaberrie-decipher-card.png	Padmé Naberrie
+Tat-L-padmenaberrie-decipher-card.png	Tatooine (expansion)
 Tat-L-padmenaberrie.gif	Alternate Image
 Tat-L-padmenaberrie.gif	Padme Naberrie
 Tat-L-padmenaberrie.gif	Tatooine
@@ -52373,6 +52430,7 @@ VB1-103-Leia-PC-E3-master-list.png	Virtual Block 1
 VB1-103-Leia.png	Virtual Block 1
 VB1-104-Luke.png	Virtual Block 1
 VB1-105-Luke Skywalker-PC-E1-cardmaker.png	Luke Skywalker (V) (Virtual Block 1) (Errata)
+VB1-105-Luke Skywalker-PC-E1-cardmaker.png	Luke Skywalker (V) (Virtual Block 1) (PC Errata 2012 card list)
 VB1-105-Luke Skywalker.png	Virtual Block 1
 VB1-106-Melas.png	Virtual Block 1
 VB1-107-Obi Wan Kenobi-PC-E1-cardmaker.png	Obi-Wan Kenobi (V) (Virtual Block 1) (Errata)
@@ -55666,6 +55724,7 @@ VB6-63-BoShek Brash Smuggler-PC-E2-cardmaker.png	PC Legacy Virtual Transcription
 VB6-63-BoShek Brash Smuggler.png	Virtual Block 6
 VB6-64-Han Solo Courageous Smuggler.png	Virtual Block 6
 VB6-65-Daughter Of Skywalker-PC-E1-cardmaker.png	Daughter Of Skywalker (V) (Virtual Block 6) (Errata)
+VB6-65-Daughter Of Skywalker-PC-E1-cardmaker.png	Daughter Of Skywalker (V) (Virtual Block 6) (PC Errata 2012 card list)
 VB6-65-Daughter Of Skywalker-PC-E1-cardmaker.png	Virtual Block 6
 VB6-65-Daughter Of Skywalker.png	Virtual Block 6
 VB6-65-Jabbas Prize-PC-E1-cardmaker.png	Jabba's Prize (Errata)
