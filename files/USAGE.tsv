@@ -8312,6 +8312,7 @@
 2026 EC T8 Olson LS No Idea.txt	2026 European Championship Top 8 Joe Olson LS No Idea
 2026 EC T8 Vanderhaegen LS WYS.txt	2026 European Championship Top 8 Cedrik Vanderhaegen LS WYS
 2026 EC T8 Wadden DS COTVG.txt	2026 European Championship Top 8 Matt Wadden DS Court
+2026 EC T8 Wadden LS HITCO.txt	2026 European Championship Top 8 Matt Wadden LS HITCO
 2026 EC Tegeler DS ROTS Vader.txt	2026 European Championship Marvin Tegeler DS ROTS Vader
 2026 EC Tegeler LS HITCO.txt	2026 European Championship Marvin Tegeler LS HITCO
 2026 EC Vanderhaegen LS WYS.txt	2026 European Championship Cedrik Vanderhaegen LS WYS
@@ -10388,6 +10389,8 @@ ANH-D-imontheleader.gif	PC-only
 ANH-D-imontheleader.gif	Promoted
 ANH-D-imperialcommander-decipher-archive.gif	A New Hope Limited
 ANH-D-imperialcommander-decipher-archive.gif	Imperial Commander
+ANH-D-imperialcommander-decipher-card.png	A New Hope Limited
+ANH-D-imperialcommander-decipher-card.png	Imperial Commander
 ANH-D-imperialcommander-hires.webp	Imperial Commander
 ANH-D-imperialcommander.gif	A New Hope Limited
 ANH-D-imperialcommander.gif	Imperial Commander
@@ -11433,6 +11436,9 @@ ANH-L-sw4ioncannon.gif	SW-4 Ion Cannon (Errata)
 ANH-L-tantiveiv-decipher-archive.gif	A New Hope Limited
 ANH-L-tantiveiv-decipher-archive.gif	Errata
 ANH-L-tantiveiv-decipher-archive.gif	Tantive IV
+ANH-L-tantiveiv-decipher-card.png	A New Hope Limited
+ANH-L-tantiveiv-decipher-card.png	Errata
+ANH-L-tantiveiv-decipher-card.png	Tantive IV
 ANH-L-tantiveiv.gif	A New Hope Limited
 ANH-L-tantiveiv.gif	Tantive IV
 ANH-L-theyreondantooine-decipher-archive.gif	Errata
@@ -11941,6 +11947,8 @@ ANH-R-L-mercsunletwb.gif	Merc Sunlet (Revised)
 ANH-R-L-mercsunletwb.gif	Revised A New Hope
 ANH-R-L-mhydbinarydroidwb.gif	M-HYD 'Binary' Droid (Revised)
 ANH-R-L-mhydbinarydroidwb.gif	Revised A New Hope
+ANH-R-L-mottiseekerwb-card.png	Motti Seeker (Revised)
+ANH-R-L-mottiseekerwb-card.png	Revised A New Hope
 ANH-R-L-mottiseekerwb.gif	Motti Seeker (Revised)
 ANH-R-L-mottiseekerwb.gif	Revised A New Hope
 ANH-R-L-nalancheelwb.gif	Nalan Cheel (Revised)
@@ -12206,6 +12214,7 @@ Achievement A Prize For The Emperor black.png	Achievements
 Achievement A Prize For The Emperor silver.png	Achievements
 Achievement A Prize For The Emperor silver.png	File:Achievement A Prize For The Emperor black.png
 Achievement A Prize For The Emperor silver.png	File:Achievement A Prize For The Emperor gold.png
+Achievement A Sharp Legal Mind black.png	Achievements
 Achievement A Vote Of No Confidence black.png	Achievements
 Achievement A Vote Of No Confidence gold.png	Achievements
 Achievement A Vote Of No Confidence silver.png	Achievements
@@ -12425,6 +12434,9 @@ Achievement Boushh's Disguise silver.png	Achievements
 Achievement Boushh's Disguise silver.png	File:Achievement Boushh's Disguise black.png
 Achievement Boushh's Disguise silver.png	File:Achievement Boushh's Disguise gold.png
 Achievement Bowcaster gold.png	Achievements
+Achievement Bowcaster silver.png	Achievements
+Achievement Bowcaster silver.png	File:Achievement Bowcaster black.png
+Achievement Bowcaster silver.png	File:Achievement Bowcaster gold.png
 Achievement Bravo Squadron gold.png	Achievements
 Achievement Bring Me Solo And The Wookiee black.png	Achievements
 Achievement Bring Me Solo And The Wookiee gold.png	Achievements
@@ -12963,6 +12975,7 @@ Achievement Intelligence Network silver.png	Achievements
 Achievement Intelligence Network silver.png	File:Achievement Intelligence Network black.png
 Achievement Intelligence Network silver.png	File:Achievement Intelligence Network gold.png
 Achievement Interceptor Strike black.png	Achievements
+Achievement Interceptor Strike gold.png	Achievements
 Achievement Interrogated gold.png	Achievements
 Achievement Interrogated silver.png	Achievements
 Achievement Interrogated silver.png	File:Achievement Interrogated black.png
@@ -13460,6 +13473,9 @@ Achievement Salt-Free gold.png	Achievements
 Achievement Sand People black.png	Achievements
 Achievement Sand People gold.png	Achievements
 Achievement Saving Up gold.png	Achievements
+Achievement Saving Up silver.png	Achievements
+Achievement Saving Up silver.png	File:Achievement Saving Up black.png
+Achievement Saving Up silver.png	File:Achievement Saving Up gold.png
 Achievement Scavenged silver.png	Achievements
 Achievement Scavenged silver.png	File:Achievement Scavenged black.png
 Achievement Scavenged silver.png	File:Achievement Scavenged gold.png
@@ -13764,6 +13780,9 @@ Achievement Those Units On The South Ridge silver.png	Achievements
 Achievement Those Units On The South Ridge silver.png	File:Achievement Those Units On The South Ridge black.png
 Achievement Those Units On The South Ridge silver.png	File:Achievement Those Units On The South Ridge gold.png
 Achievement Three From Above black.png	Achievements
+Achievement Three From Above silver.png	Achievements
+Achievement Three From Above silver.png	File:Achievement Three From Above black.png
+Achievement Three From Above silver.png	File:Achievement Three From Above gold.png
 Achievement Three Utinnis black.png	Achievements
 Achievement Three Utinnis gold.png	Achievements
 Achievement Three Utinnis silver.png	Achievements
@@ -13833,6 +13852,7 @@ Achievement Two Is Enough silver.png	File:Achievement Two Is Enough gold.png
 Achievement Two Sites Away black.png	Achievements
 Achievement Two Sites Away gold.png	Achievements
 Achievement Underworld Channels black.png	Achievements
+Achievement Underworld Channels gold.png	Achievements
 Achievement Unlimited Power! black.png	Achievements
 Achievement Unlimited Power! gold.png	Achievements
 Achievement Unlimited Power! silver.png	Achievements
@@ -13860,6 +13880,9 @@ Achievement Wall Of Fire silver.png	File:Achievement Wall Of Fire black.png
 Achievement Wall Of Fire silver.png	File:Achievement Wall Of Fire gold.png
 Achievement Wars Not Make One Great black.png	Achievements
 Achievement Wars Not Make One Great gold.png	Achievements
+Achievement Wars Not Make One Great silver.png	Achievements
+Achievement Wars Not Make One Great silver.png	File:Achievement Wars Not Make One Great black.png
+Achievement Wars Not Make One Great silver.png	File:Achievement Wars Not Make One Great gold.png
 Achievement Watch Yourself gold.png	Achievements
 Achievement We Are Brave, Your Highness black.png	Achievements
 Achievement We Are Brave, Your Highness silver.png	Achievements
@@ -13905,6 +13928,7 @@ Achievement Wesa Gotta Grand Army gold.png	Achievements
 Achievement Wesa Gotta Grand Army silver.png	Achievements
 Achievement Wesa Gotta Grand Army silver.png	File:Achievement Wesa Gotta Grand Army black.png
 Achievement Wesa Gotta Grand Army silver.png	File:Achievement Wesa Gotta Grand Army gold.png
+Achievement What A Piece Of Junk! black.png	Achievements
 Achievement What A Piece Of Junk! silver.png	Achievements
 Achievement What A Piece Of Junk! silver.png	File:Achievement What A Piece Of Junk! black.png
 Achievement What A Piece Of Junk! silver.png	File:Achievement What A Piece Of Junk! gold.png
@@ -13913,6 +13937,7 @@ Achievement What's In There? black.png	Achievements
 Achievement What's In There? gold.png	Achievements
 Achievement Where Is The Rebel Base black.png	Achievements
 Achievement Who Needs A Podracer? black.png	Achievements
+Achievement Who Needs A Podracer? gold.png	Achievements
 Achievement Who Needs A Podracer? silver.png	Achievements
 Achievement Who Needs A Podracer? silver.png	File:Achievement Who Needs A Podracer? black.png
 Achievement Who Needs A Podracer? silver.png	File:Achievement Who Needs A Podracer? gold.png
@@ -13986,6 +14011,9 @@ Achievement You Won't Walk Away From This One, Slave Scum silver.png	Achievement
 Achievement You Won't Walk Away From This One, Slave Scum silver.png	File:Achievement You Won't Walk Away From This One, Slave Scum black.png
 Achievement You Won't Walk Away From This One, Slave Scum silver.png	File:Achievement You Won't Walk Away From This One, Slave Scum gold.png
 Achievement You're In Command Now, Admiral Piett black.png	Achievements
+Achievement You're In Command Now, Admiral Piett silver.png	Achievements
+Achievement You're In Command Now, Admiral Piett silver.png	File:Achievement You're In Command Now, Admiral Piett black.png
+Achievement You're In Command Now, Admiral Piett silver.png	File:Achievement You're In Command Now, Admiral Piett gold.png
 Achievement You're My Only Hope gold.png	Achievements
 Achievement You're My Only Hope silver.png	Achievements
 Achievement You're My Only Hope silver.png	File:Achievement You're My Only Hope black.png
@@ -14000,6 +14028,7 @@ Achievement Your Friend Is Quite A Mercenary silver.png	Achievements
 Achievement Your Friend Is Quite A Mercenary silver.png	File:Achievement Your Friend Is Quite A Mercenary black.png
 Achievement Your Friend Is Quite A Mercenary silver.png	File:Achievement Your Friend Is Quite A Mercenary gold.png
 Achievement Your Lack Of Vision black.png	Achievements
+Achievement Your Mind Powers Will Not Work On Me black.png	Achievements
 Achievement Your Mind Powers Will Not Work On Me silver.png	Achievements
 Achievement Your Mind Powers Will Not Work On Me silver.png	File:Achievement Your Mind Powers Will Not Work On Me black.png
 Achievement Your Mind Powers Will Not Work On Me silver.png	File:Achievement Your Mind Powers Will Not Work On Me gold.png
@@ -15052,6 +15081,9 @@ CC-L-dismantleonsight.gif	Cloud City Limited
 CC-L-dismantleonsight.gif	Dismantle On Sight
 CC-L-dodge-decipher-archive.gif	Dodge
 CC-L-dodge-decipher-archive.gif	Jokes
+CC-L-dodge-decipher-card.png	Cloud City Limited
+CC-L-dodge-decipher-card.png	Dodge
+CC-L-dodge-decipher-card.png	Jokes
 CC-L-dodge.gif	Cloud City Limited
 CC-L-dodge.gif	Dodge
 CC-L-falloftheempire-decipher-archive.gif	Jokes
@@ -15789,6 +15821,8 @@ Cor-D-coruscantguard.gif	Coruscant
 Cor-D-coruscantguard.gif	Coruscant Guard (Dark)
 Cor-D-darthmaulyoungapprentice ai-decipher-archive.jpg	Coruscant (expansion)
 Cor-D-darthmaulyoungapprentice ai-decipher-archive.jpg	Darth Maul, Young Apprentice (AI)
+Cor-D-darthmaulyoungapprentice ai-decipher-card.png	Coruscant (expansion)
+Cor-D-darthmaulyoungapprentice ai-decipher-card.png	Darth Maul, Young Apprentice (AI)
 Cor-D-darthmaulyoungapprentice ai.gif	Alternate Image
 Cor-D-darthmaulyoungapprentice ai.gif	Coruscant
 Cor-D-darthmaulyoungapprentice ai.gif	Darth Maul, Young Apprentice (AI)
@@ -16044,6 +16078,8 @@ Cor-D-passelargente.gif	Coruscant
 Cor-D-passelargente.gif	Passel Argente
 Cor-D-runehaako-decipher-archive.jpg	Coruscant (expansion)
 Cor-D-runehaako-decipher-archive.jpg	Rune Haako
+Cor-D-runehaako-decipher-card.png	Coruscant (expansion)
+Cor-D-runehaako-decipher-card.png	Rune Haako
 Cor-D-runehaako.gif	Coruscant
 Cor-D-runehaako.gif	Rune Haako
 Cor-D-securitybattledroid-decipher-archive.jpg	Coruscant (expansion)
@@ -17038,6 +17074,8 @@ DS2-D-majormianda.gif	Death Star II
 DS2-D-majormianda.gif	Major Mianda
 DS2-D-majorrhymer-decipher-archive.gif	Death Star II (expansion)
 DS2-D-majorrhymer-decipher-archive.gif	Major Rhymer
+DS2-D-majorrhymer-decipher-card.png	Death Star II (expansion)
+DS2-D-majorrhymer-decipher-card.png	Major Rhymer
 DS2-D-majorrhymer.gif	Death Star II
 DS2-D-majorrhymer.gif	Major Rhymer
 DS2-D-majorturrphennir-decipher-archive.gif	Death Star II (expansion)
@@ -22152,6 +22190,11 @@ Evan Lorentz DecipherCon 2002.jpg	Evan Lorentz
 Evan Lorentz Star Trek CCG Ambassador.jpg	Evan Lorentz
 Evan Lorentz head judge DecipherCon 2002.jpg	Evan Lorentz
 Experience the Force pamphlet 1995.jpg	SWCCG Memorabilia
+FA-P-D-bobafett-card.png	Boba Fett
+FA-P-D-bobafett-card.png	Boba Fett (First Anthology)
+FA-P-D-bobafett-card.png	Boba Fett (persona)
+FA-P-D-bobafett-card.png	Errata
+FA-P-D-bobafett-card.png	First Anthology
 FA-P-D-bobafett.gif	Boba Fett (Preview)
 FA-P-D-bobafett.gif	First Anthology
 FA-P-D-deathstarassaultsquadron.gif	Death Star Assault Squadron (Preview)
@@ -22582,6 +22625,8 @@ Hoth-D-debriszone.gif	Debris Zone
 Hoth-D-debriszone.gif	Hoth Limited
 Hoth-D-deflectorshieldgenerators-decipher-archive.gif	Deflector Shield Generators
 Hoth-D-deflectorshieldgenerators-decipher-archive.gif	Hoth Limited
+Hoth-D-deflectorshieldgenerators-decipher-card.png	Deflector Shield Generators
+Hoth-D-deflectorshieldgenerators-decipher-card.png	Hoth Limited
 Hoth-D-deflectorshieldgenerators.gif	Deflector Shield Generators
 Hoth-D-deflectorshieldgenerators.gif	Hoth Limited
 Hoth-D-directhit-decipher-archive.gif	Direct Hit
@@ -24586,6 +24631,9 @@ JP-D-beedo-decipher-archive.gif	Beedo (Original)
 JP-D-beedo-decipher-archive.gif	Errata
 JP-D-beedo-decipher-archive.gif	PC-only
 JP-D-beedo-decipher-archive.gif	Promoted
+JP-D-beedo-decipher-card.png	Beedo
+JP-D-beedo-decipher-card.png	Errata
+JP-D-beedo-decipher-card.png	Jabba's Palace Limited
 JP-D-beedo.gif	Beedo (PC Errata)
 JP-D-beedo.gif	Errata
 JP-D-beedo.gif	File:JP-D-beedo-decipher-archive.gif
@@ -28799,6 +28847,7 @@ OVS15-51-Imperial Pilot-remaster.webp	Imperial Pilot (V) (Virtual Set 15: Galact
 OVS15-51-Imperial Pilot-remaster.webp	Imperial Pilot (V) (Virtual Set 15: Galactic Frontier) (Original)
 OVS15-51-Imperial Pilot-remaster.webp	Virtual Set 15: Galactic Frontier
 OVS15-52-Knowledge And Defense-remaster.webp	Knowledge And Defense (V) (Virtual Set 15: Galactic Frontier)
+OVS15-52-Knowledge And Defense-remaster.webp	Knowledge And Defense (V) (Virtual Set 15: Galactic Frontier) (Original)
 OVS15-52-Knowledge And Defense-remaster.webp	Virtual Set 15: Galactic Frontier
 OVS15-53-Let s Pass On That-remaster.webp	Let's Pass On That (V) (Virtual Set 15: Galactic Frontier)
 OVS15-53-Let s Pass On That-remaster.webp	Let's Pass On That (V) (Virtual Set 15: Galactic Frontier) (Original)
@@ -29693,6 +29742,7 @@ OVS5-32-Corporal Vandolay-original-slip-2003-05-30.png	Corporal Vandolay (V) (Vi
 OVS5-32-Corporal Vandolay-original-slip-2003-05-30.png	Virtual Set 5: A Dark Time
 OVS5-32-Corporal Vandolay-original-slip-2003-06-11.png	Corporal Vandolay (V) (Virtual Set 5)
 OVS5-32-Corporal Vandolay-remaster.webp	Corporal Vandolay (V) (Virtual Set 5: A Dark Time)
+OVS5-32-Corporal Vandolay-remaster.webp	Corporal Vandolay (V) (Virtual Set 5: A Dark Time) (Remastered 2006)
 OVS5-32-Corporal Vandolay-remaster.webp	Virtual Set 5: A Dark Time
 OVS5-33-Defensive Fire-original-slip-2003-05-30.png	Defensive Fire (V) (Virtual Set 5)
 OVS5-33-Defensive Fire-original-slip-2003-05-30.png	Virtual Set 5: A Dark Time
@@ -30551,6 +30601,7 @@ Open Carbon Chamber Testing Birrer DS 2020 TMW Pods.txt	2020 TMW Pods Bobby Birr
 Open Carbon Chamber Testing Fred DS 2020 TMW Pods.txt	2020 TMW Pods Brian Fred DS Carbon Chamber Testing
 Open Carbon Chamber Testing Harrison-Trainor DS 2020 TMW Pods.txt	2020 TMW Pods Matthew Harrison-Trainor DS Carbon Chamber Testing
 Open Carbon Chamber Testing Harrison-Trainor DS 2020 TMW T8.txt	2020 TMW Top 8 Matthew Harrison-Trainor DS Carbon Chamber Testing
+Open Carbon Chamber Testing Huo DS 2020 TMW Pods.txt	2020 TMW Pods Ming Huo DS Carbon Chamber Testing
 Open Carbon Chamber Testing Kafer DS 2020 TMW Pods.txt	2020 TMW Pods Bill Kafer DS Carbon Chamber Testing
 Open Carbon Chamber Testing Kallin DS 2020 TMW Pods.txt	2020 TMW Pods Kyle Kallin DS Carbon Chamber Testing
 Open Carbon Chamber Testing Lingrell DS 2020 TMW Pods.txt	2020 TMW Pods Scott Lingrell DS Carbon Chamber Testing
@@ -30595,6 +30646,7 @@ Open Combat Preparedness (V) Hutchins LS.txt	2018 Worlds Day 2 Grady Hutchins LS
 Open Combat Preparedness (V) Hutchins LS.txt	2018 Worlds Day 2 Grady Hutchins LS Combat Preparedness (V)
 Open Combat Preparedness (V) Jelliso 2.txt	2016 EGP Ryan Jellison LS Careful Planning (V)
 Open Combat Preparedness (V) Jelliso 2.txt	2016 EGP Ryan Jellison LS Combat Preparedness (V)
+Open Combat Preparedness (V) Jellison LS.txt	2019 EGP Ryan Jellison LS Careful Planning (V)
 Open Combat Preparedness (V) Jellison LS.txt	2019 EGP Ryan Jellison LS Combat Preparedness (V)
 Open Combat Preparedness (V) Johns LS.txt	2016 MPC Jeffrey Johns LS Careful Planning (V)
 Open Combat Preparedness (V) Johns LS.txt	2016 MPC Jeffrey Johns LS Combat Preparedness (V)
@@ -31417,6 +31469,7 @@ Open HITCO Pietig LS 2020 Worlds D1.txt	2020 Worlds Logan Pietig LS He Is The Ch
 Open HITCO Sarachan LS 2020 Worlds D1.txt	2020 Worlds Tom Sarachan LS He Is The Chosen One
 Open HITCO Sokol LS 2020 Worlds D1.txt	2020 Worlds Matt Sokol LS He Is The Chosen One
 Open HITCO Sokol LS 2020 Worlds D2.txt	2020 Worlds Day 2 Matt Sokol LS He Is The Chosen One
+Open HITCO Stearns LS 2020 Worlds D1.txt	2020 Worlds Samuel Stearns LS He Is The Chosen One
 Open HITCO Trunzo LS 2020 Worlds D1.txt	2020 Worlds Adam Trunzo LS He Is The Chosen One
 Open HITCO Trunzo LS 2020 Worlds D2.txt	2020 Worlds Day 2 Adam Trunzo LS He Is The Chosen One
 Open He Is The Chosen One Aasen LS 2020.txt	2020 EGP Phil Aasen LS He Is The Chosen One
@@ -38508,6 +38561,7 @@ PTat SYCFA Reinhold DS 2001 DeckTech.txt	2001 Atlanta DPC Brad Reinhold The Dark
 PTat SYCFA Schiemer DS 2001 DeckTech.txt	Michael Schiemer ROLLIN
 PTat SYCFA Schmitz DS 2001 DeckTech.txt	Beau Schmitz Name That System
 PTat SYCFA Snider DS 2001 DeckTech.txt	Geoff Snider DS
+PTat SYCFA Snider DS 2001 DeckTech.txt	Geoff Snider DS (17648)
 PTat SYCFA Torres DS 2001 DeckTech.txt	Jonathan Torres Ernie's SYCFA
 PTat SYCFA Winkelhaus DS 2001 DeckTech.txt	Bastian Winkelhaus The SUPERSTAR is back with a vengeance
 PTat SYCFA Wodicka DS 2001 DeckTech.txt	Chris Wodicka Grubbunism
@@ -45742,6 +45796,8 @@ SE-D-2x7kprtooex.gif	2X-7KPR (Tooex)
 SE-D-2x7kprtooex.gif	Special Edition
 SE-D-abrightcentertotheuniverse-decipher-archive.gif	A Bright Center To The Universe
 SE-D-abrightcentertotheuniverse-decipher-archive.gif	Special Edition
+SE-D-abrightcentertotheuniverse-decipher-card.png	A Bright Center To The Universe
+SE-D-abrightcentertotheuniverse-decipher-card.png	Special Edition
 SE-D-abrightcentertotheuniverse.gif	A Bright Center To The Universe
 SE-D-abrightcentertotheuniverse.gif	Special Edition
 SE-D-adaylongremembered-decipher-archive.gif	A Day Long Remembered
@@ -46558,6 +46614,8 @@ SE-D-tatooineoccupation.gif	Special Edition
 SE-D-tatooineoccupation.gif	Tatooine Occupation
 SE-D-tauntaunskull-decipher-archive.gif	Special Edition
 SE-D-tauntaunskull-decipher-archive.gif	Tauntaun Skull
+SE-D-tauntaunskull-decipher-card.png	Special Edition
+SE-D-tauntaunskull-decipher-card.png	Tauntaun Skull
 SE-D-tauntaunskull.gif	Special Edition
 SE-D-tauntaunskull.gif	Tauntaun Skull
 SE-D-theirfirehasgoneoutoftheuniverse-decipher-archive.gif	Hunt Down And Destroy The Jedi / Their Fire Has Gone Out Of The Universe
@@ -48566,6 +48624,8 @@ Tat-D-dudboltspodracer.gif	Dud Bolt's Podracer
 Tat-D-dudboltspodracer.gif	Tatooine
 Tat-D-fanfare-decipher-archive.jpg	Fanfare
 Tat-D-fanfare-decipher-archive.jpg	Tatooine (expansion)
+Tat-D-fanfare-decipher-card.png	Fanfare
+Tat-D-fanfare-decipher-card.png	Tatooine (expansion)
 Tat-D-fanfare.gif	Fanfare
 Tat-D-fanfare.gif	Tatooine
 Tat-D-gamallwironicc-decipher-archive.jpg	Gamall Wironicc
@@ -49461,6 +49521,8 @@ Theed-L-bigboomers.gif	Big Boomers!
 Theed-L-bigboomers.gif	Theed Palace
 Theed-L-blockadeflagshipdockingbay-decipher-archive.jpg	Blockade Flagship: Docking Bay
 Theed-L-blockadeflagshipdockingbay-decipher-archive.jpg	Theed Palace
+Theed-L-blockadeflagshipdockingbay-decipher-card.png	Blockade Flagship: Docking Bay
+Theed-L-blockadeflagshipdockingbay-decipher-card.png	Theed Palace
 Theed-L-blockadeflagshipdockingbay.gif	Blockade Flagship: Docking Bay
 Theed-L-blockadeflagshipdockingbay.gif	Theed Palace
 Theed-L-booma-decipher-archive.jpg	Booma
@@ -54435,6 +54497,7 @@ VB1-120-Cell 2187.png	Virtual Block 1
 VB1-121-Crash Site Memorial.png	Virtual Block 1
 VB1-122-Demotion.png	Virtual Block 1
 VB1-123-Faithful Service-PC-E1-cardmaker.png	Faithful Service (V) (Errata)
+VB1-123-Faithful Service-PC-E1-cardmaker.png	Faithful Service (V) (PC Errata 2012 card list)
 VB1-123-Faithful Service-PC-E1-cardmaker.png	Virtual Block 1
 VB1-123-Faithful Service.png	Virtual Block 1
 VB1-124-For Luck.png	Virtual Block 1
@@ -59439,6 +59502,7 @@ VB8-p2-08-Jet Pack.png	Virtual Block 8
 VB8-p2-54-Chevin.png	Virtual Block 8
 VB8-p2-56-You May Start Your Landing-PC-E1-cardmaker.png	Virtual Block 8
 VB8-p2-56-You May Start Your Landing-PC-E1-cardmaker.png	You May Start Your Landing (V) (Errata)
+VB8-p2-56-You May Start Your Landing-PC-E1-cardmaker.png	You May Start Your Landing (V) (PC Errata 2012 card list)
 VB8-p2-56-You May Start Your Landing.png	Virtual Block 8
 VB8-p2-58-Salacious Crumb.png	Virtual Block 8
 VB8-p2-60-You Swindled Me.png	Virtual Block 8
