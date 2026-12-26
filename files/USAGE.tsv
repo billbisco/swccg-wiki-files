@@ -12187,6 +12187,8 @@ ANH-R-L-red5wb-card.png	Red 5 (Revised)
 ANH-R-L-red5wb-card.png	Revised A New Hope
 ANH-R-L-red5wb.gif	Red 5 (Revised)
 ANH-R-L-red5wb.gif	Revised A New Hope
+ANH-R-L-red6wb-card.png	Red 6 (Revised)
+ANH-R-L-red6wb-card.png	Revised A New Hope
 ANH-R-L-red6wb.gif	Red 6 (Revised)
 ANH-R-L-red6wb.gif	Revised A New Hope
 ANH-R-L-remotewb-card.png	Remote (Revised)
@@ -12853,6 +12855,7 @@ Achievement Desperate To Escape gold.png	Achievements
 Achievement Desperate To Escape silver.png	Achievements
 Achievement Desperate To Escape silver.png	File:Achievement Desperate To Escape black.png
 Achievement Desperate To Escape silver.png	File:Achievement Desperate To Escape gold.png
+Achievement Destroyers! black.png	Achievements
 Achievement Destroyers! gold.png	Achievements
 Achievement Die Wanna Wanga black.png	Achievements
 Achievement Die Wanna Wanga gold.png	Achievements
@@ -13494,6 +13497,7 @@ Achievement Landspeed 3 silver.png	File:Achievement Landspeed 3 black.png
 Achievement Landspeed 3 silver.png	File:Achievement Landspeed 3 gold.png
 Achievement Landspeed 6 black.png	Achievements
 Achievement Landspeed 6 gold.png	Achievements
+Achievement Lapti Nek black.png	Achievements
 Achievement Last Call black.png	Achievements
 Achievement Last-Minute Adjustments black.png	Achievements
 Achievement Last-Minute Adjustments gold.png	Achievements
@@ -13958,6 +13962,9 @@ Achievement Salt Consumption silver.png	File:Achievement Salt Consumption black.
 Achievement Salt Consumption silver.png	File:Achievement Salt Consumption gold.png
 Achievement Salt-Free black.png	Achievements
 Achievement Salt-Free gold.png	Achievements
+Achievement Salt-Free silver.png	Achievements
+Achievement Salt-Free silver.png	File:Achievement Salt-Free black.png
+Achievement Salt-Free silver.png	File:Achievement Salt-Free gold.png
 Achievement Sand People black.png	Achievements
 Achievement Sand People gold.png	Achievements
 Achievement Saving Up gold.png	Achievements
@@ -14384,6 +14391,7 @@ Achievement Too Many Of Them silver.png	Achievements
 Achievement Too Many Of Them silver.png	File:Achievement Too Many Of Them black.png
 Achievement Too Many Of Them silver.png	File:Achievement Too Many Of Them gold.png
 Achievement Top Of The Class black.png	Achievements
+Achievement Torpedoes Away black.png	Achievements
 Achievement Torpedoes Away gold.png	Achievements
 Achievement Tortured Artist black.png	Achievements
 Achievement Tortured Artist gold.png	Achievements
@@ -14653,6 +14661,9 @@ Achievement Your Overconfidence Is Your Weakness silver.png	Achievements
 Achievement Your Overconfidence Is Your Weakness silver.png	File:Achievement Your Overconfidence Is Your Weakness black.png
 Achievement Your Overconfidence Is Your Weakness silver.png	File:Achievement Your Overconfidence Is Your Weakness gold.png
 Achievement Your Sad Devotion black.png	Achievements
+Achievement Your Sad Devotion silver.png	Achievements
+Achievement Your Sad Devotion silver.png	File:Achievement Your Sad Devotion black.png
+Achievement Your Sad Devotion silver.png	File:Achievement Your Sad Devotion gold.png
 Achievement Yub Nub black.png	Achievements
 Achievement Yub Nub gold.png	Achievements
 Achievement Yub Nub silver.png	Achievements
@@ -15643,6 +15654,8 @@ CC-L-cloudcitychasmwalkway.gif	PC-only
 CC-L-cloudcitychasmwalkway.gif	Promoted
 CC-L-cloudcityguestquarters-decipher-archive.gif	Cloud City Limited
 CC-L-cloudcityguestquarters-decipher-archive.gif	Cloud City: Guest Quarters
+CC-L-cloudcityguestquarters-decipher-card.png	Cloud City Limited
+CC-L-cloudcityguestquarters-decipher-card.png	Cloud City: Guest Quarters
 CC-L-cloudcityguestquarters.gif	Cloud City Limited
 CC-L-cloudcityguestquarters.gif	Cloud City: Guest Quarters
 CC-L-cloudcityincinerator-decipher-archive.gif	Cloud City Limited
@@ -23502,6 +23515,8 @@ Hoth-D-crashlanding.gif	PC-only
 Hoth-D-crashlanding.gif	Promoted
 Hoth-D-deathmark-decipher-archive.gif	Death Mark
 Hoth-D-deathmark-decipher-archive.gif	Hoth Limited
+Hoth-D-deathmark-decipher-card.png	Death Mark
+Hoth-D-deathmark-decipher-card.png	Hoth Limited
 Hoth-D-deathmark.gif	Death Mark
 Hoth-D-deathmark.gif	Hoth Limited
 Hoth-D-deathsquadron-decipher-archive.gif	Death Squadron (Original)
@@ -24344,6 +24359,9 @@ Hoth-L-infantrymine-decipher-archive.gif	Infantry Mine
 Hoth-L-infantrymine-decipher-archive.gif	Infantry Mine (Original)
 Hoth-L-infantrymine-decipher-archive.gif	PC-only
 Hoth-L-infantrymine-decipher-archive.gif	Promoted
+Hoth-L-infantrymine-decipher-card.png	Errata
+Hoth-L-infantrymine-decipher-card.png	Hoth Limited
+Hoth-L-infantrymine-decipher-card.png	Infantry Mine
 Hoth-L-infantrymine.gif	Errata
 Hoth-L-infantrymine.gif	File:Hoth-L-infantrymine-decipher-archive.gif
 Hoth-L-infantrymine.gif	Hoth Limited
@@ -26430,6 +26448,8 @@ JP-L-rennek.gif	Jabba's Palace Limited
 JP-L-rennek.gif	Rennek
 JP-L-revealed-decipher-archive.gif	Jabba's Palace Limited
 JP-L-revealed-decipher-archive.gif	Revealed
+JP-L-revealed-decipher-card.png	Jabba's Palace Limited
+JP-L-revealed-decipher-card.png	Revealed
 JP-L-revealed.gif	Jabba's Palace Limited
 JP-L-revealed.gif	Revealed
 JP-L-rkikdnecheroofthedunesea-decipher-archive.gif	Jabba's Palace Limited
@@ -26498,6 +26518,8 @@ JP-L-tamtelskreej.gif	Jabba's Palace Limited
 JP-L-tamtelskreej.gif	Tamtel Skreej
 JP-L-tanusspijek-decipher-archive.gif	Jabba's Palace Limited
 JP-L-tanusspijek-decipher-archive.gif	Tanus Spijek
+JP-L-tanusspijek-decipher-card.png	Jabba's Palace Limited
+JP-L-tanusspijek-decipher-card.png	Tanus Spijek
 JP-L-tanusspijek.gif	Jabba's Palace Limited
 JP-L-tanusspijek.gif	Tanus Spijek
 JP-L-tatooinedesert-decipher-archive.gif	Jabba's Palace Limited
@@ -26529,6 +26551,8 @@ JP-L-tibrin.gif	Jabba's Palace Limited
 JP-L-tibrin.gif	Tibrin
 JP-L-ultimatum-decipher-archive.gif	Jabba's Palace Limited
 JP-L-ultimatum-decipher-archive.gif	Ultimatum
+JP-L-ultimatum-decipher-card.png	Jabba's Palace Limited
+JP-L-ultimatum-decipher-card.png	Ultimatum
 JP-L-ultimatum.gif	Jabba's Palace Limited
 JP-L-ultimatum.gif	Ultimatum
 JP-L-unfriendlyfire-decipher-archive.gif	Jokes
@@ -29492,6 +29516,7 @@ OVS11-27-Luke Luuuuke-remaster.webp	Virtual Set 11: Gathering Storm
 OVS11-28-Restricted Access-remaster.webp	Restricted Access (V) (Virtual Set 11: Gathering Storm)
 OVS11-28-Restricted Access-remaster.webp	Virtual Set 11: Gathering Storm
 OVS11-29-Sim Aloo-remaster.webp	Sim Aloo (V) (Virtual Set 11: Gathering Storm)
+OVS11-29-Sim Aloo-remaster.webp	Sim Aloo (V) (Virtual Set 11: Gathering Storm) (Remastered 2006)
 OVS11-29-Sim Aloo-remaster.webp	Virtual Set 11: Gathering Storm
 OVS11-30-Something Special Planned For Them-remaster.webp	Something Special Planned For Them (V) (Virtual Set 11: Gathering Storm)
 OVS11-30-Something Special Planned For Them-remaster.webp	Virtual Set 11: Gathering Storm
@@ -29996,6 +30021,7 @@ OVS16-01-Bail Organa-remaster.webp	User:Comlink Cursor/Mockups/Bail Organa E
 OVS16-01-Bail Organa-remaster.webp	User:Comlink Cursor/Mockups/Bail Organa G
 OVS16-01-Bail Organa-remaster.webp	Virtual Set 16: Revenge Of The Sith
 OVS16-02-Senator Jar Jar Binks-remaster.webp	Senator Jar Jar Binks (V) (Virtual Set 16: Revenge Of The Sith)
+OVS16-02-Senator Jar Jar Binks-remaster.webp	Senator Jar Jar Binks (V) (Virtual Set 16: Revenge Of The Sith) (Original)
 OVS16-02-Senator Jar Jar Binks-remaster.webp	Virtual Set 16: Revenge Of The Sith
 OVS16-03-Senator Leia Organa-remaster.webp	Leia Organa (persona)
 OVS16-03-Senator Leia Organa-remaster.webp	Senator Leia Organa (V) (Virtual Set 16: Revenge Of The Sith)
@@ -31063,6 +31089,7 @@ OVS6-26-A Day Long Remembered-remaster.webp	Virtual Set 6: City In The Clouds
 OVS6-27-Ability Ability Ability-remaster.webp	Ability, Ability, Ability (V) (Virtual Set 6: City In The Clouds)
 OVS6-27-Ability Ability Ability-remaster.webp	Virtual Set 6: City In The Clouds
 OVS6-28-Atmospheric Assault-remaster.webp	Atmospheric Assault (V) (Virtual Set 6: City In The Clouds)
+OVS6-28-Atmospheric Assault-remaster.webp	Atmospheric Assault (V) (Virtual Set 6: City In The Clouds) (Remastered 2006)
 OVS6-28-Atmospheric Assault-remaster.webp	Virtual Set 6: City In The Clouds
 OVS6-29-Boba Fett-remaster.webp	Boba Fett (V) (Virtual Set 6: City In The Clouds)
 OVS6-29-Boba Fett-remaster.webp	Boba Fett (V) (Virtual Set 6: City In The Clouds) (Remastered 2006)
@@ -33840,6 +33867,7 @@ Open This Is Getting Out Of Hand Alperst.txt	2015 San Diego Grand Prix Results B
 Open This Is Getting Out Of Hand Alperst.txt	2015 San Diego Grand Prix Results Barry Alperstein LS This Is Getting Out Of Hand
 Open This Is Getting Out Of Hand Arlands.txt	2016 Worlds Day 3 Charlie Arlandson LS There Is Good In Him
 Open This Is Getting Out Of Hand Arlands.txt	2016 Worlds Day 3 Charlie Arlandson LS This Is Getting Out Of Hand
+Open This Is Getting Out Of Hand Benthin.txt	2015 San Diego Grand Prix Results Jeb Benthin LS There Is Good In Him
 Open This Is Getting Out Of Hand Benthin.txt	2015 San Diego Grand Prix Results Jeb Benthin LS This Is Getting Out Of Hand
 Open This Is Getting Out Of Hand Bre 2.txt	2015 San Diego Grand Prix Results Steve Brentson LS There Is Good In Him
 Open This Is Getting Out Of Hand Bre 2.txt	2015 San Diego Grand Prix Results Steve Brentson LS This Is Getting Out Of Hand
@@ -42768,6 +42796,8 @@ Premiere-L-thebithshuffle.gif	Premiere Limited
 Premiere-L-thebithshuffle.gif	The Bith Shuffle
 Premiere-L-theforceisstrongwiththisone-decipher-archive.gif	Premiere Limited
 Premiere-L-theforceisstrongwiththisone-decipher-archive.gif	The Force Is Strong With This One
+Premiere-L-theforceisstrongwiththisone-decipher-card.png	Premiere Limited
+Premiere-L-theforceisstrongwiththisone-decipher-card.png	The Force Is Strong With This One
 Premiere-L-theforceisstrongwiththisone.gif	Premiere Limited
 Premiere-L-theforceisstrongwiththisone.gif	The Force Is Strong With This One
 Premiere-L-thisisallyourfault-decipher-archive.gif	Premiere Limited
@@ -46617,6 +46647,9 @@ Ref3-D-lordmaul.gif	Lord Maul
 Ref3-D-lordmaul.gif	Reflections III: A Collector's Bounty
 Ref3-D-maulsdoublebladedlightsaber-decipher-archive.jpg	Maul's Double-Bladed Lightsaber
 Ref3-D-maulsdoublebladedlightsaber-decipher-archive.jpg	Reflections III
+Ref3-D-maulsdoublebladedlightsaber-decipher-card.png	Errata
+Ref3-D-maulsdoublebladedlightsaber-decipher-card.png	Maul's Double-Bladed Lightsaber
+Ref3-D-maulsdoublebladedlightsaber-decipher-card.png	Reflections III
 Ref3-D-maulsdoublebladedlightsaber.gif	Maul's Double-Bladed Lightsaber
 Ref3-D-maulsdoublebladedlightsaber.gif	Reflections III: A Collector's Bounty
 Ref3-D-nabootheedpalacegenerator-decipher-archive.jpg	Naboo: Theed Palace Generator (Dark)
@@ -47503,6 +47536,8 @@ SE-D-dreadedimperialstarfleet.gif	Dreaded Imperial Starfleet
 SE-D-dreadedimperialstarfleet.gif	Special Edition
 SE-D-drevazanssawedoffblaster-decipher-archive.gif	Dr. Evazan's Sawed-off Blaster
 SE-D-drevazanssawedoffblaster-decipher-archive.gif	Special Edition
+SE-D-drevazanssawedoffblaster-decipher-card.png	Dr. Evazan's Sawed-off Blaster
+SE-D-drevazanssawedoffblaster-decipher-card.png	Special Edition
 SE-D-drevazanssawedoffblaster.gif	Dr. Evazan's Sawed-off Blaster
 SE-D-drevazanssawedoffblaster.gif	Special Edition
 SE-D-dunewalker-decipher-archive.gif	Dune Walker
@@ -49039,6 +49074,8 @@ SE-L-theronnett.gif	Special Edition
 SE-L-theronnett.gif	Theron Nett
 SE-L-theyretrackingus-decipher-archive.gif	Special Edition
 SE-L-theyretrackingus-decipher-archive.gif	They're Tracking Us
+SE-L-theyretrackingus-decipher-card.png	Special Edition
+SE-L-theyretrackingus-decipher-card.png	They're Tracking Us
 SE-L-theyretrackingus.gif	Special Edition
 SE-L-theyretrackingus.gif	They're Tracking Us
 SE-L-tibrinoperative-decipher-archive.gif	Special Edition
