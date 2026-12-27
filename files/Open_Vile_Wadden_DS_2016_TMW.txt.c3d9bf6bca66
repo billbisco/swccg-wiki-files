@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
+    <!-- General Hux played: GEMP has no card with its text; 204_41 (General Hux) stands in -->
+    <!-- First Order Stormtrooper (Virtual Set 4, Original) played: GEMP has no card with its text; 204_40 (First Order Stormtrooper) stands in -->
+    <!-- Jabba's Haven played: GEMP has no card with its text; 201_31 (Jabba's Haven) stands in -->
+    <!-- F-11D Blaster Rifle (Virtual Set 4, Original) played: GEMP has no card with its text; 204_57 (F-11D Blaster Rifle) stands in -->
+    <!-- Vote Of No Confidence played: GEMP has no card with its text; 200_99 (Vote Of No Confidence) stands in -->
     <card blueprintId="110_6" horizontal="false" title="Court Of The Vile Gangster"/>
     <card blueprintId="110_10" horizontal="false" title="Mara Jade, The Emperor's Hand"/>
     <card blueprintId="10_37" horizontal="false" title="Dr. Evazan &amp; Ponda Baba"/>
@@ -9,37 +14,37 @@
     <card blueprintId="204_44" horizontal="false" title="Stormtrooper Patrol"/>
     <card blueprintId="204_38" horizontal="false" title="Captain Phasma"/>
     <card blueprintId="204_38" horizontal="false" title="Captain Phasma"/>
-    <card blueprintId="204_41o" horizontal="false" title="General Hux"/>
-    <card blueprintId="204_41o" horizontal="false" title="General Hux"/>
+    <card blueprintId="204_41" horizontal="false" title="General Hux"/>
+    <card blueprintId="204_41" horizontal="false" title="General Hux"/>
     <card blueprintId="204_39" horizontal="false" title="FN-2003"/>
     <card blueprintId="204_39" horizontal="false" title="FN-2003"/>
     <card blueprintId="204_43" horizontal="false" title="Kylo Ren"/>
     <card blueprintId="204_43" horizontal="false" title="Kylo Ren"/>
-    <card blueprintId="204_40o" horizontal="false" title="First Order Stormtrooper"/>
-    <card blueprintId="204_40o" horizontal="false" title="First Order Stormtrooper"/>
-    <card blueprintId="204_40o" horizontal="false" title="First Order Stormtrooper"/>
-    <card blueprintId="204_40o" horizontal="false" title="First Order Stormtrooper"/>
-    <card blueprintId="204_40o" horizontal="false" title="First Order Stormtrooper"/>
-    <card blueprintId="204_40o" horizontal="false" title="First Order Stormtrooper"/>
-    <card blueprintId="204_40o" horizontal="false" title="First Order Stormtrooper"/>
+    <card blueprintId="204_40" horizontal="false" title="First Order Stormtrooper"/>
+    <card blueprintId="204_40" horizontal="false" title="First Order Stormtrooper"/>
+    <card blueprintId="204_40" horizontal="false" title="First Order Stormtrooper"/>
+    <card blueprintId="204_40" horizontal="false" title="First Order Stormtrooper"/>
+    <card blueprintId="204_40" horizontal="false" title="First Order Stormtrooper"/>
+    <card blueprintId="204_40" horizontal="false" title="First Order Stormtrooper"/>
+    <card blueprintId="204_40" horizontal="false" title="First Order Stormtrooper"/>
     <card blueprintId="200_114" horizontal="false" title="You'll Be Dead!"/>
-    <card blueprintId="201_31o" horizontal="false" title="Jabba's Haven"/>
+    <card blueprintId="201_31" horizontal="false" title="Jabba's Haven"/>
     <card blueprintId="12_144" horizontal="false" title="You Cannot Hide Forever &amp; Mobilization Points"/>
     <card blueprintId="200_112" horizontal="false" title="Something Special Planned For Them"/>
     <card blueprintId="8_131" horizontal="false" title="Search And Destroy"/>
-    <card blueprintId="702_204048o" horizontal="false" title="Strategic Reserves"/>
+    <card blueprintId="7_242" horizontal="false" title="Strategic Reserves"/>
     <card blueprintId="112_16" horizontal="false" title="No Escape"/>
-    <card blueprintId="601_1" horizontal="false" title="Knowledge And Defense"/>
+    <card blueprintId="4_125o" horizontal="false" title="Knowledge And Defense"/>
     <card blueprintId="9_139" horizontal="false" title="Prepared Defenses"/>
-    <card blueprintId="10_39" horizontal="false" title="Ghhhk &amp; Those Rebels Won't Escape Us"/>
-    <card blueprintId="10_39" horizontal="false" title="Ghhhk &amp; Those Rebels Won't Escape Us"/>
+    <card blueprintId="10_39o" horizontal="false" title="Ghhhk &amp; Those Rebels Won't Escape Us"/>
+    <card blueprintId="10_39o" horizontal="false" title="Ghhhk &amp; Those Rebels Won't Escape Us"/>
     <card blueprintId="201_35" horizontal="false" title="Cold Feet"/>
     <card blueprintId="9_137" horizontal="false" title="Imperial Command"/>
     <card blueprintId="12_161" horizontal="false" title="They're Still Coming Through!"/>
     <card blueprintId="7_247" horizontal="false" title="Blast Points"/>
     <card blueprintId="7_247" horizontal="false" title="Blast Points"/>
-    <card blueprintId="5_132" horizontal="false" title="Blasted Droid"/>
-    <card blueprintId="5_132" horizontal="false" title="Blasted Droid"/>
+    <card blueprintId="5_132o" horizontal="false" title="Blasted Droid"/>
+    <card blueprintId="5_132o" horizontal="false" title="Blasted Droid"/>
     <card blueprintId="5_159" horizontal="false" title="Trooper Assault"/>
     <card blueprintId="5_159" horizontal="false" title="Trooper Assault"/>
     <card blueprintId="5_159" horizontal="false" title="Trooper Assault"/>
@@ -54,25 +59,25 @@
     <card blueprintId="8_156" horizontal="false" title="Carida"/>
     <card blueprintId="7_276" horizontal="true" title="Coruscant: Docking Bay"/>
     <card blueprintId="109_8" horizontal="false" title="Boba Fett In Slave I"/>
-    <card blueprintId="110_12" horizontal="false" title="Zuckuss In Mist Hunter"/>
+    <card blueprintId="110_12o" horizontal="false" title="Zuckuss In Mist Hunter"/>
     <card blueprintId="200_141" horizontal="false" title="Blaster Rifle"/>
-    <card blueprintId="204_57o" horizontal="false" title="F-11D Blaster Rifle"/>
-    <card blueprintId="204_57o" horizontal="false" title="F-11D Blaster Rifle"/>
-    <card blueprintId="204_57o" horizontal="false" title="F-11D Blaster Rifle"/>
-    <card blueprintId="204_57o" horizontal="false" title="F-11D Blaster Rifle"/>
+    <card blueprintId="204_57" horizontal="false" title="F-11D Blaster Rifle"/>
+    <card blueprintId="204_57" horizontal="false" title="F-11D Blaster Rifle"/>
+    <card blueprintId="204_57" horizontal="false" title="F-11D Blaster Rifle"/>
+    <card blueprintId="204_57" horizontal="false" title="F-11D Blaster Rifle"/>
     <cardOutsideDeck blueprintId="13_54" horizontal="false" title="Battle Order"/>
     <cardOutsideDeck blueprintId="13_84" horizontal="false" title="Resistance"/>
-    <cardOutsideDeck blueprintId="702_200093" horizontal="false" title="A Useless Gesture"/>
+    <cardOutsideDeck blueprintId="2261_20" horizontal="false" title="A Useless Gesture"/>
     <cardOutsideDeck blueprintId="13_52" horizontal="false" title="Allegations Of Corruption"/>
-    <cardOutsideDeck blueprintId="702_200096o" horizontal="false" title="Firepower"/>
+    <cardOutsideDeck blueprintId="2200_1" horizontal="false" title="Firepower"/>
     <cardOutsideDeck blueprintId="13_86" horizontal="false" title="Secret Plans"/>
     <cardOutsideDeck blueprintId="13_61" horizontal="false" title="Come Here You Big Coward"/>
     <cardOutsideDeck blueprintId="13_95" horizontal="false" title="Weapon Of A Sith"/>
     <cardOutsideDeck blueprintId="13_90" horizontal="false" title="There Is No Try"/>
     <cardOutsideDeck blueprintId="13_96" horizontal="false" title="We'll Let Fate-a Decide, Huh?"/>
-    <cardOutsideDeck blueprintId="702_200094" horizontal="false" title="Death Star Sentry"/>
+    <cardOutsideDeck blueprintId="1200_17" horizontal="false" title="Death Star Sentry"/>
     <cardOutsideDeck blueprintId="13_66" horizontal="false" title="Do They Have A Code Clearance?"/>
-    <cardOutsideDeck blueprintId="200_99o" horizontal="false" title="Vote Of No Confidence"/>
-    <cardOutsideDeck blueprintId="200_100o" horizontal="false" title="You Cannot Hide Forever"/>
-    <cardOutsideDeck blueprintId="702_200097" horizontal="false" title="I Find Your Lack Of Faith Disturbing"/>
+    <cardOutsideDeck blueprintId="200_99" horizontal="false" title="Vote Of No Confidence"/>
+    <cardOutsideDeck blueprintId="1261_27" horizontal="false" title="You Cannot Hide Forever"/>
+    <cardOutsideDeck blueprintId="1200_2" horizontal="false" title="I Find Your Lack Of Faith Disturbing"/>
 </deck>
