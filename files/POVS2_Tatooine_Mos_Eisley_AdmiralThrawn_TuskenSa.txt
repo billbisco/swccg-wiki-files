@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <deck>
-    <!-- Snoova played: GEMP has no card with its text; 10_48 (Snoova) stands in -->
-    <!-- Molator (V) (Virtual Set 2: Our Most Desperate Hour) (Original) played: GEMP has no card with its text; 1102_42 (Molator) stands in -->
+    <!-- URoRRuR'R'R played: GEMP has no card with its text; 2_108 (URoRRuR'R'R) stands in -->
+    <!-- Elis Helrot played: GEMP has no card with its text; 1_243 (Elis Helrot) stands in -->
+    <!-- Hidden Weapons played: GEMP has no card with its text; 6_154 (Hidden Weapons) stands in -->
     <card blueprintId="109_6" horizontal="false" title="4-LOM With Concussion Rifle"/>
     <card blueprintId="108_5" horizontal="false" title="Boba Fett With Blaster Rifle"/>
     <card blueprintId="10_37" horizontal="false" title="Dr. Evazan &amp; Ponda Baba"/>
@@ -12,19 +13,19 @@
     <card blueprintId="6_121" horizontal="false" title="Ree-Yees"/>
     <card blueprintId="7_199" horizontal="false" title="RR'uruurrr"/>
     <card blueprintId="10_48" horizontal="false" title="Snoova"/>
-    <card blueprintId="12_124" horizontal="false" title="Tusken Raider"/>
-    <card blueprintId="1_196d" horizontal="false" title="Tusken Raider"/>
-    <card blueprintId="1_196d" horizontal="false" title="Tusken Raider"/>
-    <card blueprintId="1_196d" horizontal="false" title="Tusken Raider"/>
-    <card blueprintId="1_196d" horizontal="false" title="Tusken Raider"/>
-    <card blueprintId="1_196d" horizontal="false" title="Tusken Raider"/>
-    <card blueprintId="1_196d" horizontal="false" title="Tusken Raider"/>
-    <card blueprintId="1_196d" horizontal="false" title="Tusken Raider"/>
-    <card blueprintId="1_196d" horizontal="false" title="Tusken Raider"/>
+    <card blueprintId="1_196o" horizontal="false" title="Tusken Raider"/>
+    <card blueprintId="1_196o" horizontal="false" title="Tusken Raider"/>
+    <card blueprintId="1_196o" horizontal="false" title="Tusken Raider"/>
+    <card blueprintId="1_196o" horizontal="false" title="Tusken Raider"/>
+    <card blueprintId="1_196o" horizontal="false" title="Tusken Raider"/>
+    <card blueprintId="1_196o" horizontal="false" title="Tusken Raider"/>
+    <card blueprintId="1_196o" horizontal="false" title="Tusken Raider"/>
+    <card blueprintId="1_196o" horizontal="false" title="Tusken Raider"/>
+    <card blueprintId="1_196o" horizontal="false" title="Tusken Raider"/>
     <card blueprintId="2_108" horizontal="false" title="URoRRuR'R'R"/>
     <card blueprintId="5_109" horizontal="false" title="Mandalorian Armor"/>
     <card blueprintId="9_126" horizontal="false" title="Inconsequential Losses"/>
-    <card blueprintId="1102_42o" horizontal="false" title="Molator"/>
+    <card blueprintId="1102_42" horizontal="false" title="Molator"/>
     <card blueprintId="4_116" horizontal="false" title="Bad Feeling Have I"/>
     <card blueprintId="6_143" horizontal="false" title="Den Of Thieves"/>
     <card blueprintId="1_215" horizontal="false" title="Expand The Empire"/>
@@ -50,7 +51,7 @@
     <card blueprintId="5_150" horizontal="false" title="Release Your Anger"/>
     <card blueprintId="6_160" horizontal="false" title="Twi'lek Advisor"/>
     <card blueprintId="1_295" horizontal="true" title="Tatooine: Mos Eisley"/>
-    <card blueprintId="7_281" horizontal="true" title="Desert"/>
+    <card blueprintId="6_169" horizontal="true" title="Tatooine: Desert"/>
     <card blueprintId="7_293" horizontal="true" title="Tatooine: Jawa Canyon"/>
     <card blueprintId="1_293" horizontal="true" title="Tatooine: Jundland Wastes"/>
     <card blueprintId="7_294" horizontal="true" title="Tatooine: Krayt Dragon Pass"/>
