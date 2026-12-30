@@ -52,30 +52,6 @@
       "backup_path": "preservation/issue-382-offline/20261114-182744/objects/d78041d2647c303abb790bdf9cd461e04e7d21e523db960def604c36660625d1"
     },
     {
-      "id": "dd2353cf0795268029695f2ef4137e4294e4bd3a4c51c07a78b81f0dcc5b1cc3",
-      "title": "File:Daniel_Czerwinski_Facebook_portrait.jpg",
-      "timestamp": "2026-11-01T18:08:00Z",
-      "url": "https://wiki.swccg.com/images/archive/5/5e/20261104022203%21Daniel_Czerwinski_Facebook_portrait.jpg",
-      "sha1": "ea15741f4a332e548bb1321b584ef68e07489e2c",
-      "bytes": 30374,
-      "mime": "image/jpeg",
-      "sha256": "f915de188280486d4ab8a518b3ac1ee90429281a786f505c1ce80da1370d86fa",
-      "path": "objects/f9/f915de188280486d4ab8a518b3ac1ee90429281a786f505c1ce80da1370d86fa",
-      "backup_path": "preservation/issue-382-offline/20261114-182744/objects/f915de188280486d4ab8a518b3ac1ee90429281a786f505c1ce80da1370d86fa"
-    },
-    {
-      "id": "625a31a136eeb432ce57494bb47b01a2984516ba58479bfce5009b641feb4ddc",
-      "title": "File:Daniel_Czerwinski_portrait.jpg",
-      "timestamp": "2026-11-01T18:08:00Z",
-      "url": "https://wiki.swccg.com/images/archive/4/41/20261104022207%21Daniel_Czerwinski_portrait.jpg",
-      "sha1": "0a865000ae8217cae1d3d723fcb6c0eace2616cc",
-      "bytes": 19172,
-      "mime": "image/jpeg",
-      "sha256": "394f16a89df54cdbc242c72ea5d556340a78cc68213c4af90b3c036676bae048",
-      "path": "objects/39/394f16a89df54cdbc242c72ea5d556340a78cc68213c4af90b3c036676bae048",
-      "backup_path": "preservation/issue-382-offline/20261114-182744/objects/394f16a89df54cdbc242c72ea5d556340a78cc68213c4af90b3c036676bae048"
-    },
-    {
       "id": "2e0a3291fd7675ba5dae8df7994d98f94ecbd03695cf311d3109109514bdd7a8",
       "title": "File:Dell_Webb_PDS2.jpg",
       "timestamp": "2026-10-17T04:04:34Z",
@@ -86,18 +62,6 @@
       "sha256": "881757b58b17e3f447f931ad977d60aeaa016bb2562722bdc57841ffa5ea3047",
       "path": "objects/88/881757b58b17e3f447f931ad977d60aeaa016bb2562722bdc57841ffa5ea3047",
       "backup_path": "preservation/issue-382-offline/20261114-182744/objects/881757b58b17e3f447f931ad977d60aeaa016bb2562722bdc57841ffa5ea3047"
-    },
-    {
-      "id": "b7c444c3ac5996cc9a23665c7cc50792fdb25f95dbc56acdfa9f075ede91dd5f",
-      "title": "File:Derek_Brooks_portrait.jpg",
-      "timestamp": "2026-10-31T17:09:28Z",
-      "url": "https://wiki.swccg.com/images/archive/3/3d/20261104024811%21Derek_Brooks_portrait.jpg",
-      "sha1": "577cfa2dee07eeca144fa3c17aac2a193ec397f9",
-      "bytes": 6845,
-      "mime": "image/jpeg",
-      "sha256": "df2ddc8db0aa702456e26b0cbd09e89d5ab6ff1372633da8fbc6679099930544",
-      "path": "objects/df/df2ddc8db0aa702456e26b0cbd09e89d5ab6ff1372633da8fbc6679099930544",
-      "backup_path": "preservation/issue-382-offline/20261114-182744/objects/df2ddc8db0aa702456e26b0cbd09e89d5ab6ff1372633da8fbc6679099930544"
     },
     {
       "id": "ab1ded618105f9572742750f6886e4749ea9636d5285fa2757ae650e8302236c",
@@ -304,42 +268,6 @@
       "backup_path": "preservation/issue-382-offline/20261114-182744/objects/cad26dffeba7fffd58db147db21ce8bc5c325c3dc02e1fe9f05a398951b02e4f"
     },
     {
-      "id": "76998fb8656b5b69474119b10a8ef8d7f365386286848f5087515fd3b1690e88",
-      "title": "File:Ed_Tostanoski_Facebook_portrait.jpg",
-      "timestamp": "2026-10-31T03:08:18Z",
-      "url": "https://wiki.swccg.com/images/archive/8/8b/20261101115353%21Ed_Tostanoski_Facebook_portrait.jpg",
-      "sha1": "19e2c7c737459bc35947283835f6fd8508df2831",
-      "bytes": 6846,
-      "mime": "image/jpeg",
-      "sha256": "3d2efa98ef391f6cb9517bbcd543b21e0214b8350e4f7f92dcc474de68dff6fc",
-      "path": "objects/3d/3d2efa98ef391f6cb9517bbcd543b21e0214b8350e4f7f92dcc474de68dff6fc",
-      "backup_path": "preservation/issue-382-offline/20261114-182744/objects/3d2efa98ef391f6cb9517bbcd543b21e0214b8350e4f7f92dcc474de68dff6fc"
-    },
-    {
-      "id": "26e02ccc1b7c4b337430d13137e88dc0f6b6e2b5a2f916957a9f5d9064c4c1b7",
-      "title": "File:Ed_Tostanoski_portrait.jpg",
-      "timestamp": "2026-10-31T03:08:23Z",
-      "url": "https://wiki.swccg.com/images/archive/5/5e/20261101115354%21Ed_Tostanoski_portrait.jpg",
-      "sha1": "368b65333c563cd4fe0b7b3dbb6b5fb6e49d15a4",
-      "bytes": 3187,
-      "mime": "image/jpeg",
-      "sha256": "eadcd34403d1d8cf1870ac1908ddf0c1717cc3cc7adeaab4bb66266b156804cc",
-      "path": "objects/ea/eadcd34403d1d8cf1870ac1908ddf0c1717cc3cc7adeaab4bb66266b156804cc",
-      "backup_path": "preservation/issue-382-offline/20261114-182744/objects/eadcd34403d1d8cf1870ac1908ddf0c1717cc3cc7adeaab4bb66266b156804cc"
-    },
-    {
-      "id": "7b48e7d96b157471b2858ca6b8cc8140ee63d6f8e6d6b1afae989805b77dd913",
-      "title": "File:Ed_Tostanoski_portrait.jpg",
-      "timestamp": "2026-11-01T11:53:54Z",
-      "url": "https://wiki.swccg.com/images/archive/5/5e/20261101120630%21Ed_Tostanoski_portrait.jpg",
-      "sha1": "96831cec5ce88f4eff07f9be26ae3aa733c556e2",
-      "bytes": 8623,
-      "mime": "image/jpeg",
-      "sha256": "c89d00289ac49b031db5af7e739646fdd260ef7879752e731bb52d11598cd02a",
-      "path": "objects/c8/c89d00289ac49b031db5af7e739646fdd260ef7879752e731bb52d11598cd02a",
-      "backup_path": "preservation/issue-382-offline/20261114-182744/objects/c89d00289ac49b031db5af7e739646fdd260ef7879752e731bb52d11598cd02a"
-    },
-    {
       "id": "7cc61a2c9f1f29d0c120ebe284e690ba5f64e107977bf69b23d2bfd83d3ed868",
       "title": "File:Endor-Limited-box.png",
       "timestamp": "2026-09-26T00:48:41Z",
@@ -446,18 +374,6 @@
       "sha256": "08c62d0e3a6575ae07b7093b6f77b74c4df35a3b42553904c4b57ca2483e4bb4",
       "path": "objects/08/08c62d0e3a6575ae07b7093b6f77b74c4df35a3b42553904c4b57ca2483e4bb4",
       "backup_path": "preservation/issue-382-offline/20261114-182744/objects/08c62d0e3a6575ae07b7093b6f77b74c4df35a3b42553904c4b57ca2483e4bb4"
-    },
-    {
-      "id": "35a94940ec64324bc05780bc87c6a6e4ccd021b93c454d7adf4f3ebb599a7e8b",
-      "title": "File:George_Bonilla_portrait.jpg",
-      "timestamp": "2026-10-31T03:53:00Z",
-      "url": "https://wiki.swccg.com/images/archive/d/d2/20261101122305%21George_Bonilla_portrait.jpg",
-      "sha1": "759214fcdc84936303da3b2c2f5755190c8d9a38",
-      "bytes": 26839,
-      "mime": "image/jpeg",
-      "sha256": "e0a9a58d93c240e73bfee6fd8a6225343d62dd826ab6220a3cf5f1153757ed6b",
-      "path": "objects/e0/e0a9a58d93c240e73bfee6fd8a6225343d62dd826ab6220a3cf5f1153757ed6b",
-      "backup_path": "preservation/issue-382-offline/20261114-182744/objects/e0a9a58d93c240e73bfee6fd8a6225343d62dd826ab6220a3cf5f1153757ed6b"
     },
     {
       "id": "240a5fd2bb83d7d0ae474836d22fec40713b29d794c7fcae2a6cdd5e02f657a0",
@@ -2872,30 +2788,6 @@
       "backup_path": "preservation/issue-382-offline/20261114-182744/objects/12242c87215ff088ffe97bb93b490c8c093ef9dec87b8e12ac48adde3d7797e5"
     },
     {
-      "id": "a46d1112a8d419fb032eece6da9dbb3c622e426240ce7b8501db0b3e4d365378",
-      "title": "File:Jon_VanDerMeer_Facebook_portrait.jpg",
-      "timestamp": "2026-10-31T03:08:58Z",
-      "url": "https://wiki.swccg.com/images/archive/d/d4/20261101131802%21Jon_VanDerMeer_Facebook_portrait.jpg",
-      "sha1": "99b2ddedfba5da4fd8218251bc0ff92b418bc78e",
-      "bytes": 159420,
-      "mime": "image/jpeg",
-      "sha256": "15bef412d01e42bff64b882aa475053f2fe45e87e7ec12eec25f549d8b98bfdc",
-      "path": "objects/15/15bef412d01e42bff64b882aa475053f2fe45e87e7ec12eec25f549d8b98bfdc",
-      "backup_path": "preservation/issue-382-offline/20261114-182744/objects/15bef412d01e42bff64b882aa475053f2fe45e87e7ec12eec25f549d8b98bfdc"
-    },
-    {
-      "id": "5cacb804bb72ead8ba3f4347c077bf4ba264f3193fccadf8d6054b4605a1af05",
-      "title": "File:Jon_VanDerMeer_portrait.jpg",
-      "timestamp": "2026-10-31T03:09:03Z",
-      "url": "https://wiki.swccg.com/images/archive/0/09/20261101131802%21Jon_VanDerMeer_portrait.jpg",
-      "sha1": "8a7ae1f5346f5e307211ae1a2013830776f73733",
-      "bytes": 7554,
-      "mime": "image/jpeg",
-      "sha256": "8c53c4146b084ba655dba835891ab4a0ac62fba844aea0e9e5fa72d9a02c4abb",
-      "path": "objects/8c/8c53c4146b084ba655dba835891ab4a0ac62fba844aea0e9e5fa72d9a02c4abb",
-      "backup_path": "preservation/issue-382-offline/20261114-182744/objects/8c53c4146b084ba655dba835891ab4a0ac62fba844aea0e9e5fa72d9a02c4abb"
-    },
-    {
       "id": "c61257499ed78cb132b1960afab0dda4078be6211dbe428ec4f3b240e194022d",
       "title": "File:Justin_Desai_2022_World_Championship.jpg",
       "timestamp": "2026-10-12T16:23:23Z",
@@ -2906,78 +2798,6 @@
       "sha256": "968e7b1431fad344cc4536a5c3370bc3300d7356d31a18f39ebf973d90a7f893",
       "path": "objects/96/968e7b1431fad344cc4536a5c3370bc3300d7356d31a18f39ebf973d90a7f893",
       "backup_path": "preservation/issue-382-offline/20261114-182744/objects/968e7b1431fad344cc4536a5c3370bc3300d7356d31a18f39ebf973d90a7f893"
-    },
-    {
-      "id": "ab7f08b97bd1e0dd7e23d24e337563bc59794a67298bdb63e33c2fba3308c052",
-      "title": "File:Justin_Stauffer_Facebook_portrait.jpg",
-      "timestamp": "2026-10-31T03:08:27Z",
-      "url": "https://wiki.swccg.com/images/archive/7/7d/20261101115352%21Justin_Stauffer_Facebook_portrait.jpg",
-      "sha1": "256c65520cfbda04dbf4c4da104119d9254d2c69",
-      "bytes": 7583,
-      "mime": "image/jpeg",
-      "sha256": "81ccf26a688d0cf0e148337f52221b6bbdc200cf0c134b33de8e18ba7901884f",
-      "path": "objects/81/81ccf26a688d0cf0e148337f52221b6bbdc200cf0c134b33de8e18ba7901884f",
-      "backup_path": "preservation/issue-382-offline/20261114-182744/objects/81ccf26a688d0cf0e148337f52221b6bbdc200cf0c134b33de8e18ba7901884f"
-    },
-    {
-      "id": "40f1685ab92dd09a8f89f0c67c9db043b79750d737aa0773d5a8b2c698bae202",
-      "title": "File:Justin_Stauffer_portrait.jpg",
-      "timestamp": "2026-10-31T03:08:32Z",
-      "url": "https://wiki.swccg.com/images/archive/2/2a/20261101115352%21Justin_Stauffer_portrait.jpg",
-      "sha1": "77f1bb354c17649bb597309c2958260803d0bbbe",
-      "bytes": 2908,
-      "mime": "image/jpeg",
-      "sha256": "50655d836e4ca1910215ddd357fd254f156d6c4a801be04638a6464671f952c2",
-      "path": "objects/50/50655d836e4ca1910215ddd357fd254f156d6c4a801be04638a6464671f952c2",
-      "backup_path": "preservation/issue-382-offline/20261114-182744/objects/50655d836e4ca1910215ddd357fd254f156d6c4a801be04638a6464671f952c2"
-    },
-    {
-      "id": "13bd39b548858ab4e2d297489bbc9c37a08932462b04897bd9cd027c6e92e749",
-      "title": "File:Justin_Stauffer_portrait.jpg",
-      "timestamp": "2026-11-01T11:53:52Z",
-      "url": "https://wiki.swccg.com/images/archive/2/2a/20261101120426%21Justin_Stauffer_portrait.jpg",
-      "sha1": "00b3e4355d90031c5f15c1f71e465dafefaa205d",
-      "bytes": 7137,
-      "mime": "image/jpeg",
-      "sha256": "ffcaa42c899d7aab5234df7370622d693f97adb9db462d0e7fd2173a9d125634",
-      "path": "objects/ff/ffcaa42c899d7aab5234df7370622d693f97adb9db462d0e7fd2173a9d125634",
-      "backup_path": "preservation/issue-382-offline/20261114-182744/objects/ffcaa42c899d7aab5234df7370622d693f97adb9db462d0e7fd2173a9d125634"
-    },
-    {
-      "id": "1ab1e69081bfb0629e0ed7b9f60d35138b79416b5fb315d1aa3cdd52b7c32110",
-      "title": "File:Justin_Stauffer_portrait.jpg",
-      "timestamp": "2026-11-01T12:04:26Z",
-      "url": "https://wiki.swccg.com/images/archive/2/2a/20261101120629%21Justin_Stauffer_portrait.jpg",
-      "sha1": "11490947395117f5f6c5c8ffe69873c8b8982665",
-      "bytes": 9799,
-      "mime": "image/jpeg",
-      "sha256": "64b17207ff344134dfae6d38c40d7aad1b3ba9fd36b91c1e23d9bb8a802571d4",
-      "path": "objects/64/64b17207ff344134dfae6d38c40d7aad1b3ba9fd36b91c1e23d9bb8a802571d4",
-      "backup_path": "preservation/issue-382-offline/20261114-182744/objects/64b17207ff344134dfae6d38c40d7aad1b3ba9fd36b91c1e23d9bb8a802571d4"
-    },
-    {
-      "id": "b7efb87ab04353b32a59875f7adbed9068638ad4ca4479dbca5bf2cbbe746594",
-      "title": "File:Justin_Stauffer_portrait.jpg",
-      "timestamp": "2026-11-01T12:06:29Z",
-      "url": "https://wiki.swccg.com/images/archive/2/2a/20261101120808%21Justin_Stauffer_portrait.jpg",
-      "sha1": "a540e80bdcf528d04b3c80f4b60b289a9a84e55b",
-      "bytes": 12601,
-      "mime": "image/jpeg",
-      "sha256": "1fd892c62c68049d5d6cf63ad05b4e699270d99f19c1f3a2afae4ca877507afe",
-      "path": "objects/1f/1fd892c62c68049d5d6cf63ad05b4e699270d99f19c1f3a2afae4ca877507afe",
-      "backup_path": "preservation/issue-382-offline/20261114-182744/objects/1fd892c62c68049d5d6cf63ad05b4e699270d99f19c1f3a2afae4ca877507afe"
-    },
-    {
-      "id": "a313a0938270b4934ffd1e6704df03ad8fdd9750a51608e573b62f1699282231",
-      "title": "File:Justin_Stauffer_portrait.jpg",
-      "timestamp": "2026-11-01T12:08:08Z",
-      "url": "https://wiki.swccg.com/images/archive/2/2a/20261104024814%21Justin_Stauffer_portrait.jpg",
-      "sha1": "c1fb5515d9014e1c73ac77f778bb642180d5b2d3",
-      "bytes": 12572,
-      "mime": "image/jpeg",
-      "sha256": "b7ce448808f380be3d29ff84b7a00bb40348485179bcac8d3ec2ccf9603bcf05",
-      "path": "objects/b7/b7ce448808f380be3d29ff84b7a00bb40348485179bcac8d3ec2ccf9603bcf05",
-      "backup_path": "preservation/issue-382-offline/20261114-182744/objects/b7ce448808f380be3d29ff84b7a00bb40348485179bcac8d3ec2ccf9603bcf05"
     },
     {
       "id": "7ed48fff988298485a9de9ad0b11c86de76e8dd790095ad7839cf6780ef6fcc6",
@@ -3170,30 +2990,6 @@
       "sha256": "1fc5e577f50538b4c88ab734808695d49d9a0fa3daebbbe5b76be759bff1f98e",
       "path": "objects/1f/1fc5e577f50538b4c88ab734808695d49d9a0fa3daebbbe5b76be759bff1f98e",
       "backup_path": "preservation/issue-382-offline/20261114-182744/objects/1fc5e577f50538b4c88ab734808695d49d9a0fa3daebbbe5b76be759bff1f98e"
-    },
-    {
-      "id": "67709df419db5910c0e8510aed16558569c10f4a48be7e0f3255dcba1f598589",
-      "title": "File:Nicolas_Beland_Facebook_portrait.jpg",
-      "timestamp": "2026-10-31T03:09:20Z",
-      "url": "https://wiki.swccg.com/images/archive/a/ad/20261101131801%21Nicolas_Beland_Facebook_portrait.jpg",
-      "sha1": "08aa59690fec132a3c88749d7dd4e54f1a6ac560",
-      "bytes": 977277,
-      "mime": "image/jpeg",
-      "sha256": "78e3ec1ad399f2779be48169c74a565365f3e53ae1fd7ab3fedaf7515d320be6",
-      "path": "objects/78/78e3ec1ad399f2779be48169c74a565365f3e53ae1fd7ab3fedaf7515d320be6",
-      "backup_path": "preservation/issue-382-offline/20261114-182744/objects/78e3ec1ad399f2779be48169c74a565365f3e53ae1fd7ab3fedaf7515d320be6"
-    },
-    {
-      "id": "8d760e078277ae8b9fd0f4fa25fba06c1596591de0ee4a90fe49b161665b6c55",
-      "title": "File:Nicolas_Beland_portrait.jpg",
-      "timestamp": "2026-10-31T03:09:25Z",
-      "url": "https://wiki.swccg.com/images/archive/2/21/20261101131802%21Nicolas_Beland_portrait.jpg",
-      "sha1": "077047344a7818fc0280276c9f2aeda597b52e42",
-      "bytes": 104902,
-      "mime": "image/jpeg",
-      "sha256": "77c301b8bad4382912acb298d353435bfdf63852afd2d8729c0f74f1a6a8ebca",
-      "path": "objects/77/77c301b8bad4382912acb298d353435bfdf63852afd2d8729c0f74f1a6a8ebca",
-      "backup_path": "preservation/issue-382-offline/20261114-182744/objects/77c301b8bad4382912acb298d353435bfdf63852afd2d8729c0f74f1a6a8ebca"
     },
     {
       "id": "72e210530eb20eaf315488163758c566c4ebf6950bf562ef8f2593bc0e9fe321",

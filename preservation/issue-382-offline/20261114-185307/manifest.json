@@ -628,18 +628,6 @@
       "backup_path": "preservation/issue-382-offline/20261114-185307/objects/c43d4f623150b64e40bb7ddfa1f908865ea75d63ccc851309ebaa15b35216d3a"
     },
     {
-      "id": "3aa80fddcb907b34b160eb418b506d33582b7f69ecab6d7587c4c37310e69f9e",
-      "title": "File:Ronald_Fonck_portrait.jpg",
-      "timestamp": "2026-10-30T13:17:07Z",
-      "url": "https://wiki.swccg.com/images/archive/9/97/20261030151919%21Ronald_Fonck_portrait.jpg",
-      "sha1": "51b25d32bcaea60916639d496abd249653aaa1e2",
-      "bytes": 52030,
-      "mime": "image/jpeg",
-      "sha256": "c203f55e8630e8515cd2c8bf06437bc133aa7e5589b6f1255b6a3acb8aa9694d",
-      "path": "objects/c2/c203f55e8630e8515cd2c8bf06437bc133aa7e5589b6f1255b6a3acb8aa9694d",
-      "backup_path": "preservation/issue-382-offline/20261114-185307/objects/c203f55e8630e8515cd2c8bf06437bc133aa7e5589b6f1255b6a3acb8aa9694d"
-    },
-    {
       "id": "77f326f61fee184f3b87d8c7f5790c107d3ca2194759dcd105eff02d842b4a4d",
       "title": "File:SE-Limited-display.png",
       "timestamp": "2026-09-25T23:44:46Z",
@@ -904,18 +892,6 @@
       "backup_path": "preservation/issue-382-offline/20261114-185307/objects/c1f609d8ac67786c4e8690c6d0141f83db535670a40a7f48d2036db550491775"
     },
     {
-      "id": "115cfc10ac67ef0f8d6c150b9797a4fbec47631a446d6a7c012f724daf947026",
-      "title": "File:Shelby_Abercrombie_portrait.jpg",
-      "timestamp": "2026-10-31T03:53:49Z",
-      "url": "https://wiki.swccg.com/images/archive/1/18/20261031144017%21Shelby_Abercrombie_portrait.jpg",
-      "sha1": "b563378144855a54465f1c70b0149eba4e1276e4",
-      "bytes": 3029,
-      "mime": "image/jpeg",
-      "sha256": "472ff78caba506a51147c689b2c028ad2d50ff7e6da2c709401998065d18f17e",
-      "path": "objects/47/472ff78caba506a51147c689b2c028ad2d50ff7e6da2c709401998065d18f17e",
-      "backup_path": "preservation/issue-382-offline/20261114-185307/objects/472ff78caba506a51147c689b2c028ad2d50ff7e6da2c709401998065d18f17e"
-    },
-    {
       "id": "d94fadeaaba6bd60c2cb9419b323a26bda953473cc8b2b24d38657a19b40527d",
       "title": "File:TEST_Reflections_Gold_remaster_fix_-_Looking_To_The_Future.png",
       "timestamp": "2026-10-31T02:55:56Z",
@@ -986,30 +962,6 @@
       "sha256": "c010953cfb2cbb7c0a30f511be28011cdfd9ef849add93470a9670704c392e32",
       "path": "objects/c0/c010953cfb2cbb7c0a30f511be28011cdfd9ef849add93470a9670704c392e32",
       "backup_path": "preservation/issue-382-offline/20261114-185307/objects/c010953cfb2cbb7c0a30f511be28011cdfd9ef849add93470a9670704c392e32"
-    },
-    {
-      "id": "7cccdae05a90ff309d48fb123a2a6d7013f79029e63327bc4c46e1b3e23709e4",
-      "title": "File:Tero_Suominen_Facebook_portrait.jpg",
-      "timestamp": "2026-10-31T03:09:30Z",
-      "url": "https://wiki.swccg.com/images/archive/8/8e/20261101191611%21Tero_Suominen_Facebook_portrait.jpg",
-      "sha1": "909da5fe782ec1a1745d572f58771147540a497a",
-      "bytes": 156789,
-      "mime": "image/jpeg",
-      "sha256": "041443eb948c5e95a0e047204edb42b591b0197467f774da6aa6f2225cce4e7d",
-      "path": "objects/04/041443eb948c5e95a0e047204edb42b591b0197467f774da6aa6f2225cce4e7d",
-      "backup_path": "preservation/issue-382-offline/20261114-185307/objects/041443eb948c5e95a0e047204edb42b591b0197467f774da6aa6f2225cce4e7d"
-    },
-    {
-      "id": "c96352f501e04a355405cd90a49613ed901ea3bcd353a0d01ecb6d3522111bc4",
-      "title": "File:Tero_Suominen_portrait.jpg",
-      "timestamp": "2026-10-31T03:09:35Z",
-      "url": "https://wiki.swccg.com/images/archive/f/f0/20261101191611%21Tero_Suominen_portrait.jpg",
-      "sha1": "31c5c77c31759c628f0fe95849e59dfa5daa9234",
-      "bytes": 98141,
-      "mime": "image/jpeg",
-      "sha256": "ce89a13dda3513e1447e0f0c9b815674806540e802afccb1bb3c8bac0cf4be76",
-      "path": "objects/ce/ce89a13dda3513e1447e0f0c9b815674806540e802afccb1bb3c8bac0cf4be76",
-      "backup_path": "preservation/issue-382-offline/20261114-185307/objects/ce89a13dda3513e1447e0f0c9b815674806540e802afccb1bb3c8bac0cf4be76"
     },
     {
       "id": "d277e6aa5d77a468fb82784db6af20cd184104d3546f4209715fc26081381f07",

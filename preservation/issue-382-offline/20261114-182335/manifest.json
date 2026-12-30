@@ -472,30 +472,6 @@
       "backup_path": "preservation/issue-382-offline/20261114-182335/objects/af4774c48cbe1aeec83aa78206361e86994dbb251204c752652126941a26ac69"
     },
     {
-      "id": "b2734e2bfceebbf028575573697c0104d889e0965cd7de21e42cbc9a24c3b37c",
-      "title": "File:Clint_Prong_Facebook_portrait.jpg",
-      "timestamp": "2026-10-31T03:53:05Z",
-      "url": "https://wiki.swccg.com/images/archive/d/d1/20261101152957%21Clint_Prong_Facebook_portrait.jpg",
-      "sha1": "d3dc5f476ade5862d090635d288f7123f3fda6dc",
-      "bytes": 207995,
-      "mime": "image/jpeg",
-      "sha256": "0a154289cba29d9d921bdf971c6fe580e45da7361847984f4ebd20377077fc37",
-      "path": "objects/0a/0a154289cba29d9d921bdf971c6fe580e45da7361847984f4ebd20377077fc37",
-      "backup_path": "preservation/issue-382-offline/20261114-182335/objects/0a154289cba29d9d921bdf971c6fe580e45da7361847984f4ebd20377077fc37"
-    },
-    {
-      "id": "3cc28d55c98a60c417ea13c89d909e55596a52302d6a0ebdeac74bc158ba1d03",
-      "title": "File:Clint_Prong_portrait.jpg",
-      "timestamp": "2026-10-31T03:53:10Z",
-      "url": "https://wiki.swccg.com/images/archive/f/fd/20261101152956%21Clint_Prong_portrait.jpg",
-      "sha1": "745d503b5dc217cf1f2d41c0aff726c68a863bbd",
-      "bytes": 3572,
-      "mime": "image/jpeg",
-      "sha256": "ae518e4d227cb8bdf9cd2373055dfb2ece934e08e710a2c279680b94ed8d836d",
-      "path": "objects/ae/ae518e4d227cb8bdf9cd2373055dfb2ece934e08e710a2c279680b94ed8d836d",
-      "backup_path": "preservation/issue-382-offline/20261114-182335/objects/ae518e4d227cb8bdf9cd2373055dfb2ece934e08e710a2c279680b94ed8d836d"
-    },
-    {
       "id": "bef3b72f69551abd35589627752568a8ae63544fce037cfc0ba767e3f07d7e11",
       "title": "File:Cloud-City-Limited-display.png",
       "timestamp": "2026-09-25T21:20:05Z",

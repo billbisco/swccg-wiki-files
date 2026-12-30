@@ -2657,19 +2657,6 @@
       "local_readback_at": "2026-11-14T18:10:58.568039+00:00"
     },
     {
-      "id": "02156bd6f36ba19ad330728418bf00f34a3ec93bc359c722ab17ee8d420bd87d",
-      "title": "File:I-Ming_Chen_portrait.jpg",
-      "timestamp": "2026-10-31T03:08:53Z",
-      "url": "https://wiki.swccg.com/images/4/4b/I-Ming_Chen_portrait.jpg",
-      "sha1": "9ad4a6ba5af7c5e6898f64d6a4e82bb047725ed8",
-      "bytes": 7218,
-      "mime": "image/jpeg",
-      "current": 1,
-      "sha256": "fa14df1c306996f5b2582d0750e0b5f89adc8ad87f3fae0f862c095019284e8c",
-      "kind": "wiki_public_image_upload_version",
-      "local_readback_at": "2026-11-14T19:04:32.907630+00:00"
-    },
-    {
       "id": "021917c36437fe445d30d4c9e66a3ea77cebd3e2eede42b9cc4ee0840f338638",
       "title": "File:VS3O-19-Sabotage.png",
       "timestamp": "2026-09-24T16:55:40Z",
@@ -3201,19 +3188,6 @@
       "sha256": "69b000c7d25e2a0ec018cdb5408e96f0e118a4c74e44bbd4fc68e4cb220c4851",
       "kind": "wiki_public_image_upload_version",
       "local_readback_at": "2026-11-14T18:56:56.801839+00:00"
-    },
-    {
-      "id": "02918e6dfc01ddea27f5b9458c7d9db21633ad5af7ca940974fac1330106a67c",
-      "title": "File:Clint_Prong_Facebook_portrait.jpg",
-      "timestamp": "2026-11-01T15:29:57Z",
-      "url": "https://wiki.swccg.com/images/d/d1/Clint_Prong_Facebook_portrait.jpg",
-      "sha1": "4226c061ec92c89f3c61df76cdd705115e0af3a5",
-      "bytes": 555603,
-      "mime": "image/jpeg",
-      "current": 1,
-      "sha256": "ec21ff17682989d47f285e6d103f703ca5bd0dd5a503f8e8b8ddd29d874bf8f5",
-      "kind": "wiki_public_image_upload_version",
-      "local_readback_at": "2026-11-14T18:51:51.255855+00:00"
     },
     {
       "id": "0293382908b4b1f82a7a62b06b50964be93380d850cbd902773162eba722ae00",
@@ -5127,19 +5101,6 @@
       "local_readback_at": "2026-11-14T18:19:03.597355+00:00"
     },
     {
-      "id": "041e880aeda940c7d76b5c085f50bf22f7aae10bd79066ab7516e4bf42b51902",
-      "title": "File:Fabien_Jacques_Facebook_portrait.jpg",
-      "timestamp": "2026-10-30T18:25:16Z",
-      "url": "https://wiki.swccg.com/images/2/2a/Fabien_Jacques_Facebook_portrait.jpg",
-      "sha1": "07d907feb08818ed2ee83ffe8ef12172034b27e5",
-      "bytes": 30393,
-      "mime": "image/jpeg",
-      "current": 1,
-      "sha256": "b17a84bb5ca3d58eebdeb80005b03fa69efee2e93f1ddce90eb02e40c5af0383",
-      "kind": "wiki_public_image_upload_version",
-      "local_readback_at": "2026-11-14T19:01:15.123390+00:00"
-    },
-    {
       "id": "041f0db1a4c99e655ea3ae9ed9218c6bdee25fac1bcf50a3928880b4656bc640",
       "title": "File:Hoth-D-captainpiett-decipher-archive.gif",
       "timestamp": "2026-09-25T04:52:27Z",
@@ -5762,19 +5723,6 @@
       "sha256": "0f073fafaee4de4fff91e4b8e9b9b977ca231b1eb6438123d35527c15fefe14e",
       "kind": "wiki_public_image_upload_version",
       "local_readback_at": "2026-11-14T18:47:31.242683+00:00"
-    },
-    {
-      "id": "049b23a55986f8929b6de84dbb8b50e730106c41bf2aa7b55a84267749edca54",
-      "title": "File:Bill_Zalman_portrait.jpg",
-      "timestamp": "2026-10-30T16:52:29Z",
-      "url": "https://wiki.swccg.com/images/1/12/Bill_Zalman_portrait.jpg",
-      "sha1": "76e72f7f9de0d2813f028daabe7f328dcbc6e9c7",
-      "bytes": 27691,
-      "mime": "image/jpeg",
-      "current": 1,
-      "sha256": "956921b11f8666d039693c0e7226a14fb12c1ac45498fe63cd886582f0367e03",
-      "kind": "wiki_public_image_upload_version",
-      "local_readback_at": "2026-11-14T18:50:27.045780+00:00"
     },
     {
       "id": "049bb27e429f06e09688e1aaacea76ace83ccffac76e4c551aabf1e98a770d8e",
@@ -18517,19 +18465,6 @@
       "local_readback_at": "2026-11-14T19:06:00.128766+00:00"
     },
     {
-      "id": "0f09c7f3213e868938d02f4405ce722a39a6aab59ead8a2061ca9c492a18fc91",
-      "title": "File:Daniel_Holmes_portrait.jpg",
-      "timestamp": "2026-11-04T03:27:39Z",
-      "url": "https://wiki.swccg.com/images/0/08/Daniel_Holmes_portrait.jpg",
-      "sha1": "a8ef79e57806f55fddf37571f191ed7d28da04ca",
-      "bytes": 39016,
-      "mime": "image/jpeg",
-      "current": 1,
-      "sha256": "ecb1e6fc15caf3c703cba20130cefbb6ef5683d79e75815a36235ff8a35c95f3",
-      "kind": "wiki_public_image_upload_version",
-      "local_readback_at": "2026-11-14T18:58:49.651864+00:00"
-    },
-    {
       "id": "0f0a62cb313919dd9762b64532c4bf386147e88f2d86ea9aa05dcee44a700edf",
       "title": "File:OVS6-41-Kuat_Drive_Yards-remaster.webp",
       "timestamp": "2026-10-13T16:30:22Z",
@@ -21728,19 +21663,6 @@
       "local_readback_at": "2026-11-14T18:04:33.215029+00:00"
     },
     {
-      "id": "115cfc10ac67ef0f8d6c150b9797a4fbec47631a446d6a7c012f724daf947026",
-      "title": "File:Shelby_Abercrombie_portrait.jpg",
-      "timestamp": "2026-10-31T03:53:49Z",
-      "url": "https://wiki.swccg.com/images/archive/1/18/20261031144017%21Shelby_Abercrombie_portrait.jpg",
-      "sha1": "b563378144855a54465f1c70b0149eba4e1276e4",
-      "bytes": 3029,
-      "mime": "image/jpeg",
-      "current": 0,
-      "sha256": "472ff78caba506a51147c689b2c028ad2d50ff7e6da2c709401998065d18f17e",
-      "kind": "wiki_public_image_upload_version",
-      "local_readback_at": "2026-11-14T18:33:51.972627+00:00"
-    },
-    {
       "id": "116072d4a2210ee804d4a2a67866ab1e7d6c9ec63d9b5555fc65d7550a2fa0c6",
       "title": "File:VS11O-29-Sim_Aloo.png",
       "timestamp": "2026-10-13T21:26:14Z",
@@ -24885,19 +24807,6 @@
       "sha256": "425752faf671f31f1d56ccf1ef9132120cf348cfde0af93a388eb65f03da4cc5",
       "kind": "wiki_public_image_upload_version",
       "local_readback_at": "2026-11-14T18:47:49.249464+00:00"
-    },
-    {
-      "id": "13bd39b548858ab4e2d297489bbc9c37a08932462b04897bd9cd027c6e92e749",
-      "title": "File:Justin_Stauffer_portrait.jpg",
-      "timestamp": "2026-11-01T11:53:52Z",
-      "url": "https://wiki.swccg.com/images/archive/2/2a/20261101120426%21Justin_Stauffer_portrait.jpg",
-      "sha1": "00b3e4355d90031c5f15c1f71e465dafefaa205d",
-      "bytes": 7137,
-      "mime": "image/jpeg",
-      "current": 0,
-      "sha256": "ffcaa42c899d7aab5234df7370622d693f97adb9db462d0e7fd2173a9d125634",
-      "kind": "wiki_public_image_upload_version",
-      "local_readback_at": "2026-11-14T17:36:18.025500+00:00"
     },
     {
       "id": "13bd5b102d0bd9606ae8d66fbc48c7aa775039d9b2c771cc97729c65f07f8209",
@@ -33506,19 +33415,6 @@
       "local_readback_at": "2026-11-14T18:50:27.930095+00:00"
     },
     {
-      "id": "1ab1e69081bfb0629e0ed7b9f60d35138b79416b5fb315d1aa3cdd52b7c32110",
-      "title": "File:Justin_Stauffer_portrait.jpg",
-      "timestamp": "2026-11-01T12:04:26Z",
-      "url": "https://wiki.swccg.com/images/archive/2/2a/20261101120629%21Justin_Stauffer_portrait.jpg",
-      "sha1": "11490947395117f5f6c5c8ffe69873c8b8982665",
-      "bytes": 9799,
-      "mime": "image/jpeg",
-      "current": 0,
-      "sha256": "64b17207ff344134dfae6d38c40d7aad1b3ba9fd36b91c1e23d9bb8a802571d4",
-      "kind": "wiki_public_image_upload_version",
-      "local_readback_at": "2026-11-14T17:36:19.168538+00:00"
-    },
-    {
       "id": "1ab31e8c28821a671eb2fa645e6dc8fd71c5b6c7ba389ba3eb5f1be7f7c315da",
       "title": "File:ECC-D-thisdealisgettingworseallthetime-decipher-archive.gif",
       "timestamp": "2026-11-12T07:42:05Z",
@@ -37196,19 +37092,6 @@
       "sha256": "00bc1e0c7f72dc6386380c457a707fbc5509df4050587161653912d9a5fa06ec",
       "kind": "wiki_public_image_upload_version",
       "local_readback_at": "2026-11-14T18:20:26.053247+00:00"
-    },
-    {
-      "id": "1da72e8a835170d3a63f6b428d20b3f751889da75602e0a26132a937c7aec974",
-      "title": "File:Alessio_Filigenzi_Facebook_portrait.jpg",
-      "timestamp": "2026-10-30T18:25:26Z",
-      "url": "https://wiki.swccg.com/images/c/cc/Alessio_Filigenzi_Facebook_portrait.jpg",
-      "sha1": "fd6a070a188d73d8331268c7697b94cf64fe44e3",
-      "bytes": 141254,
-      "mime": "image/jpeg",
-      "current": 1,
-      "sha256": "a21df7db391dffce556acaf184ed04b133199747c55504315a0b1497d5ec2c40",
-      "kind": "wiki_public_image_upload_version",
-      "local_readback_at": "2026-11-14T18:50:23.657339+00:00"
     },
     {
       "id": "1da85f73380ef2b2d06c0c766de33bb23e0cacef6e6a312368077310dc41b318",
@@ -48027,19 +47910,6 @@
       "local_readback_at": "2026-11-14T18:24:07.160915+00:00"
     },
     {
-      "id": "26e02ccc1b7c4b337430d13137e88dc0f6b6e2b5a2f916957a9f5d9064c4c1b7",
-      "title": "File:Ed_Tostanoski_portrait.jpg",
-      "timestamp": "2026-10-31T03:08:23Z",
-      "url": "https://wiki.swccg.com/images/archive/5/5e/20261101115354%21Ed_Tostanoski_portrait.jpg",
-      "sha1": "368b65333c563cd4fe0b7b3dbb6b5fb6e49d15a4",
-      "bytes": 3187,
-      "mime": "image/jpeg",
-      "current": 0,
-      "sha256": "eadcd34403d1d8cf1870ac1908ddf0c1717cc3cc7adeaab4bb66266b156804cc",
-      "kind": "wiki_public_image_upload_version",
-      "local_readback_at": "2026-11-14T17:29:10.047130+00:00"
-    },
-    {
       "id": "26e32144466e46b4347f8c05a1b0aac3a28931865653273992a9e28d603e66a9",
       "title": "File:ESB2P-L-chewie-hires.webp",
       "timestamp": "2026-11-13T02:40:23Z",
@@ -48051,19 +47921,6 @@
       "sha256": "f401b4c45e9caa9ee79795a49aafd00813644fdcf11f98c990a4316a9fb75dc9",
       "kind": "wiki_public_image_upload_version",
       "local_readback_at": "2026-11-14T18:59:29.706877+00:00"
-    },
-    {
-      "id": "26e4d007daba87182ef2c1865e5166029e15f93f5c1788f404d806bb9e01738d",
-      "title": "File:Doug_Faust_portrait.jpg",
-      "timestamp": "2026-10-31T03:52:38Z",
-      "url": "https://wiki.swccg.com/images/a/a3/Doug_Faust_portrait.jpg",
-      "sha1": "f237342f35a80cd017982c5ca69623dc433dfa29",
-      "bytes": 30186,
-      "mime": "image/jpeg",
-      "current": 1,
-      "sha256": "44dd4c98d34d0d9031c64b5c1cd4ad04908acf75befefc4c056d9c7877a39d6a",
-      "kind": "wiki_public_image_upload_version",
-      "local_readback_at": "2026-11-14T18:58:52.642277+00:00"
     },
     {
       "id": "26e56705c0064426474db7a6d5ef57a4058c1aa96477c22b6c8fba7eb6e6b7c3",
@@ -57125,19 +56982,6 @@
       "sha256": "8d16ad5889d542c5c2a195065810a7cfa01ce3fbd152040761a6784ac3a691f8",
       "kind": "wiki_public_image_upload_version",
       "local_readback_at": "2026-11-14T18:37:51.142399+00:00"
-    },
-    {
-      "id": "2e20d048661605a4c8795c4ad62466a7fb8383b15afd6c011e26aa2d7b1b10c6",
-      "title": "File:Butch_Branscome_Facebook_portrait.jpg",
-      "timestamp": "2026-10-30T16:05:12Z",
-      "url": "https://wiki.swccg.com/images/b/bb/Butch_Branscome_Facebook_portrait.jpg",
-      "sha1": "ea8ed6a84cb1623943548f1960a07f8975936444",
-      "bytes": 117624,
-      "mime": "image/jpeg",
-      "current": 1,
-      "sha256": "4a86f94fc31c034dddb080bcb879a413a5a4f6b591255b2ffdb805a919921897",
-      "kind": "wiki_public_image_upload_version",
-      "local_readback_at": "2026-11-14T18:50:31.048779+00:00"
     },
     {
       "id": "2e22bd874f22a1483f82d0888f1316c822066201fc233c0b5ff2f09c1f530c20",
@@ -66981,19 +66825,6 @@
       "local_readback_at": "2026-11-14T18:48:20.958860+00:00"
     },
     {
-      "id": "35a94940ec64324bc05780bc87c6a6e4ccd021b93c454d7adf4f3ebb599a7e8b",
-      "title": "File:George_Bonilla_portrait.jpg",
-      "timestamp": "2026-10-31T03:53:00Z",
-      "url": "https://wiki.swccg.com/images/archive/d/d2/20261101122305%21George_Bonilla_portrait.jpg",
-      "sha1": "759214fcdc84936303da3b2c2f5755190c8d9a38",
-      "bytes": 26839,
-      "mime": "image/jpeg",
-      "current": 0,
-      "sha256": "e0a9a58d93c240e73bfee6fd8a6225343d62dd826ab6220a3cf5f1153757ed6b",
-      "kind": "wiki_public_image_upload_version",
-      "local_readback_at": "2026-11-14T17:29:30.883144+00:00"
-    },
-    {
       "id": "35ac93c7b0c801dae00ca7f0130f3beb027bb208c7c6cce1cb4e5656b2cee794",
       "title": "File:CC-D-cloudcitydiningroom-hires.webp",
       "timestamp": "2026-11-12T20:14:38Z",
@@ -69787,19 +69618,6 @@
       "sha256": "06bc6278238b942fa5f40df7cb5858f6e5d2e842d582fb99af248943fc03fc97",
       "kind": "wiki_public_image_upload_version",
       "local_readback_at": "2026-11-14T18:53:08.400200+00:00"
-    },
-    {
-      "id": "37f03ef29e5032176daea6a7950cfde9d128db84ebb2ba9d7b9e9c100bcf148d",
-      "title": "File:Heath_Scheiman_Facebook_portrait.jpg",
-      "timestamp": "2026-10-30T16:52:34Z",
-      "url": "https://wiki.swccg.com/images/8/89/Heath_Scheiman_Facebook_portrait.jpg",
-      "sha1": "7931f0a59b8798b3a8cf881773236e7a1044918f",
-      "bytes": 107192,
-      "mime": "image/jpeg",
-      "current": 1,
-      "sha256": "94a2f063f249a9f6e0b715eafedb6922446a04e4726020cbe41fda7ed1386dde",
-      "kind": "wiki_public_image_upload_version",
-      "local_readback_at": "2026-11-14T19:01:23.846370+00:00"
     },
     {
       "id": "37f141368b7b2cc2a908287bf6df94cac73871a5c41dd8803e5a1fc28d6e2030",
@@ -73299,19 +73117,6 @@
       "local_readback_at": "2026-11-14T19:07:08.363550+00:00"
     },
     {
-      "id": "3aa80fddcb907b34b160eb418b506d33582b7f69ecab6d7587c4c37310e69f9e",
-      "title": "File:Ronald_Fonck_portrait.jpg",
-      "timestamp": "2026-10-30T13:17:07Z",
-      "url": "https://wiki.swccg.com/images/archive/9/97/20261030151919%21Ronald_Fonck_portrait.jpg",
-      "sha1": "51b25d32bcaea60916639d496abd249653aaa1e2",
-      "bytes": 52030,
-      "mime": "image/jpeg",
-      "current": 0,
-      "sha256": "c203f55e8630e8515cd2c8bf06437bc133aa7e5589b6f1255b6a3acb8aa9694d",
-      "kind": "wiki_public_image_upload_version",
-      "local_readback_at": "2026-11-14T18:33:49.836161+00:00"
-    },
-    {
       "id": "3aad1919b19769756c8fa6f23f225ebd8723b27b38f4cc8fd2578f2573bb16b4",
       "title": "File:V11-L-ahchtojeditemple.gif",
       "timestamp": "2026-09-23T13:03:13Z",
@@ -75730,19 +75535,6 @@
       "local_readback_at": "2026-11-14T18:07:21.150553+00:00"
     },
     {
-      "id": "3c592c89927e580733378237a842b7d1bd1a4f32a545afa8a0d555ff34901d33",
-      "title": "File:Brian_Garrison_portrait.jpg",
-      "timestamp": "2026-10-30T16:27:49Z",
-      "url": "https://wiki.swccg.com/images/6/6f/Brian_Garrison_portrait.jpg",
-      "sha1": "49ed8da4f8bfd3ff4cc8e3267fac49579702fe59",
-      "bytes": 81526,
-      "mime": "image/jpeg",
-      "current": 1,
-      "sha256": "9e919147b2f3bcf4140485634b501b491c0f090cde3293b94e504df71767abb9",
-      "kind": "wiki_public_image_upload_version",
-      "local_readback_at": "2026-11-14T18:50:30.552934+00:00"
-    },
-    {
       "id": "3c5961dc6ec4fc0f0d607788f1793f5b446fbcce494dd287f2b9c71eaf901c69",
       "title": "File:Jim_Colson_Gold_5_Squadron_shirt.jpg",
       "timestamp": "2026-10-16T11:57:08Z",
@@ -76300,19 +76092,6 @@
       "sha256": "7479a036e29da7206317d583c433a217d0b5f634f26838422d86e368c7bcf2f1",
       "kind": "wiki_public_image_upload_version",
       "local_readback_at": "2026-11-14T18:53:04.379299+00:00"
-    },
-    {
-      "id": "3cc28d55c98a60c417ea13c89d909e55596a52302d6a0ebdeac74bc158ba1d03",
-      "title": "File:Clint_Prong_portrait.jpg",
-      "timestamp": "2026-10-31T03:53:10Z",
-      "url": "https://wiki.swccg.com/images/archive/f/fd/20261101152956%21Clint_Prong_portrait.jpg",
-      "sha1": "745d503b5dc217cf1f2d41c0aff726c68a863bbd",
-      "bytes": 3572,
-      "mime": "image/jpeg",
-      "current": 0,
-      "sha256": "ae518e4d227cb8bdf9cd2373055dfb2ece934e08e710a2c279680b94ed8d836d",
-      "kind": "wiki_public_image_upload_version",
-      "local_readback_at": "2026-11-14T17:26:37.994143+00:00"
     },
     {
       "id": "3cc2dfa95cc3246d84c2533533c50c850d0ef9389431db006c9b5f90691d7d85",
@@ -78133,19 +77912,6 @@
       "sha256": "045d3c5232dbe3fccb870e273c58344451eb5c234dadd80ac4bff78dee8e79fc",
       "kind": "wiki_public_image_upload_version",
       "local_readback_at": "2026-11-14T18:32:32.096828+00:00"
-    },
-    {
-      "id": "3e1d5f6b34d5503cb4dba791e4d6dc3127ab296ef0236e99939c95bf4496531f",
-      "title": "File:I-Ming_Chen_Facebook_portrait.jpg",
-      "timestamp": "2026-10-31T03:08:48Z",
-      "url": "https://wiki.swccg.com/images/d/d8/I-Ming_Chen_Facebook_portrait.jpg",
-      "sha1": "ca3da0930071295742502a469bced36917499982",
-      "bytes": 6441,
-      "mime": "image/jpeg",
-      "current": 1,
-      "sha256": "3b9c8e4ba5189329b812d61abea8442bf6f0085c02adc767f6880d149505d06a",
-      "kind": "wiki_public_image_upload_version",
-      "local_readback_at": "2026-11-14T19:04:32.884389+00:00"
     },
     {
       "id": "3e2207ac9a901a32261f74169f053305481bde0f37119b69ac28409ecbd3dfa4",
@@ -80033,19 +79799,6 @@
       "local_readback_at": "2026-11-14T18:07:21.491525+00:00"
     },
     {
-      "id": "3fa5c998fcfd846c54f3af217f6fd9672ff468ff7391c870f12a1ebd873f6efb",
-      "title": "File:Jean-Luc_Simard_Facebook_portrait.jpg",
-      "timestamp": "2026-10-31T03:08:31Z",
-      "url": "https://wiki.swccg.com/images/b/b1/Jean-Luc_Simard_Facebook_portrait.jpg",
-      "sha1": "f53fedcc44cb8844b556771a411307b81aab522e",
-      "bytes": 187437,
-      "mime": "image/jpeg",
-      "current": 1,
-      "sha256": "f78663a814a463dfcbd3dbe11f6c61d43c8ef3fd47f48d58a82d994c6b0f14aa",
-      "kind": "wiki_public_image_upload_version",
-      "local_readback_at": "2026-11-14T18:11:58.562200+00:00"
-    },
-    {
       "id": "3fa9776cc8196cf32f17b7b4efd85de5b1df7fb68d43ca44ac82f46f72c976ac",
       "title": "File:Premiere-L-helpmeobiwankenobi.gif",
       "timestamp": "2026-09-21T00:04:42Z",
@@ -81903,19 +81656,6 @@
       "sha256": "d20de32f62e8373e0dc81d63f4a1769501aefd99c0bf99da28804c56bb349237",
       "kind": "wiki_public_image_upload_version",
       "local_readback_at": "2026-11-14T18:32:11.296668+00:00"
-    },
-    {
-      "id": "40f1685ab92dd09a8f89f0c67c9db043b79750d737aa0773d5a8b2c698bae202",
-      "title": "File:Justin_Stauffer_portrait.jpg",
-      "timestamp": "2026-10-31T03:08:32Z",
-      "url": "https://wiki.swccg.com/images/archive/2/2a/20261101115352%21Justin_Stauffer_portrait.jpg",
-      "sha1": "77f1bb354c17649bb597309c2958260803d0bbbe",
-      "bytes": 2908,
-      "mime": "image/jpeg",
-      "current": 0,
-      "sha256": "50655d836e4ca1910215ddd357fd254f156d6c4a801be04638a6464671f952c2",
-      "kind": "wiki_public_image_upload_version",
-      "local_readback_at": "2026-11-14T17:36:16.892003+00:00"
     },
     {
       "id": "40f3e2dbb502a54257859d405851161cb85957b08a1de725d91e92bd8d21d9b2",
@@ -86221,19 +85961,6 @@
       "local_readback_at": "2026-11-14T18:05:01.995102+00:00"
     },
     {
-      "id": "445390e8b641fb6db59d64c570f1381f9bdd01e2b283151c3fb7764f0d55fc4a",
-      "title": "File:Doug_Taylor_Facebook_portrait.jpg",
-      "timestamp": "2026-10-30T13:16:56Z",
-      "url": "https://wiki.swccg.com/images/d/d6/Doug_Taylor_Facebook_portrait.jpg",
-      "sha1": "77c9b05c35857c860f681267cee7fcc0e14fca96",
-      "bytes": 196850,
-      "mime": "image/jpeg",
-      "current": 1,
-      "sha256": "4d1c158c35447044e56eacbc890132d77db3cc68445e4d1210b15e9628985141",
-      "kind": "wiki_public_image_upload_version",
-      "local_readback_at": "2026-11-14T18:58:52.657437+00:00"
-    },
-    {
       "id": "4453d7539a99136f139003af98f32ba0a75f2ead10b1b782416675bfe1664c1e",
       "title": "File:ANH-D-hypo-PC-E1-printed-mark.png",
       "timestamp": "2026-11-13T16:55:05Z",
@@ -86843,19 +86570,6 @@
       "sha256": "4b8b4edab938004e0815052f705acf03ee2ac4e714baf2ac562e763fc114f11b",
       "kind": "wiki_public_image_upload_version",
       "local_readback_at": "2026-11-14T18:43:12.108911+00:00"
-    },
-    {
-      "id": "44e798fabd5e44963642081681412535fb87d83300ae57922447ec9dbb238d11",
-      "title": "File:Dion_Erbes_portrait.jpg",
-      "timestamp": "2026-10-31T16:24:13Z",
-      "url": "https://wiki.swccg.com/images/d/d1/Dion_Erbes_portrait.jpg",
-      "sha1": "a2fa9fee533088ffa29c67fb2d7cfc7eacc2e5e2",
-      "bytes": 30193,
-      "mime": "image/jpeg",
-      "current": 1,
-      "sha256": "6f925df88ccc2a3a7a480a0c7aa8399fda249aa654eecfc524110be53303f7ee",
-      "kind": "wiki_public_image_upload_version",
-      "local_readback_at": "2026-11-14T18:58:52.556224+00:00"
     },
     {
       "id": "44e7dfdf9b39572196af555b140e33c0d1b16f752046151589b5c9b8b15efe69",
@@ -93072,19 +92786,6 @@
       "local_readback_at": "2026-11-14T18:48:06.034892+00:00"
     },
     {
-      "id": "49e0e11428730f98c0b2ac01cdbf9f0e8cdaa091fd2520dbc240af0bfcfd0119",
-      "title": "File:Bill_Zalman_Facebook_portrait.jpg",
-      "timestamp": "2026-10-30T16:52:24Z",
-      "url": "https://wiki.swccg.com/images/1/11/Bill_Zalman_Facebook_portrait.jpg",
-      "sha1": "d453d15b08fe513e7ab2fe55eb838c6ea63ed081",
-      "bytes": 56869,
-      "mime": "image/jpeg",
-      "current": 1,
-      "sha256": "6300ade6fc69036e9df8a61a68a4e7d0e723f05c0281fc0e7aab35d528219c00",
-      "kind": "wiki_public_image_upload_version",
-      "local_readback_at": "2026-11-14T18:50:26.949276+00:00"
-    },
-    {
       "id": "49e34f0891606f5d843c9fdb9420fd689475d797b0e2da8f3094e4246a2280d3",
       "title": "File:VB8-D-onthehunt-pre.gif",
       "timestamp": "2026-09-23T16:06:19Z",
@@ -94123,19 +93824,6 @@
       "sha256": "c1314f44b00ac4e6322b7a5a296f6e54a8ad67644556725dbab002c8487c7732",
       "kind": "wiki_public_image_upload_version",
       "local_readback_at": "2026-11-14T18:06:59.099466+00:00"
-    },
-    {
-      "id": "4aab7112542a6203fa571c8abc0ba8f38f14491ed4c6aca14b2bca575ae376ad",
-      "title": "File:Daniel_Czerwinski_Facebook_portrait.jpg",
-      "timestamp": "2026-11-04T02:22:03Z",
-      "url": "https://wiki.swccg.com/images/5/5e/Daniel_Czerwinski_Facebook_portrait.jpg",
-      "sha1": "488b493d5a8a8f38743e4359ef129714da22372a",
-      "bytes": 384569,
-      "mime": "image/jpeg",
-      "current": 1,
-      "sha256": "368bf3345303c7e8230f6783d109259eca1cfa0c3db3c894df6da2da801966e1",
-      "kind": "wiki_public_image_upload_version",
-      "local_readback_at": "2026-11-14T18:58:49.578780+00:00"
     },
     {
       "id": "4ab64a9c2a41c576ba081564f21cd08cd8becaaa67190ad0e810b9a76fa5674d",
@@ -101195,19 +100883,6 @@
       "sha256": "03b9cb30deb858f17e89d325fc962a9c15084bced2ed04bbcfd60db6d0b1d1dd",
       "kind": "wiki_public_image_upload_version",
       "local_readback_at": "2026-11-14T18:10:58.995584+00:00"
-    },
-    {
-      "id": "508637da9811276ebad0cd996e40d56504b84bcad0986d602206eec82b8085c0",
-      "title": "File:Charles_Lund_Facebook_portrait.jpg",
-      "timestamp": "2026-10-30T13:17:00Z",
-      "url": "https://wiki.swccg.com/images/8/8f/Charles_Lund_Facebook_portrait.jpg",
-      "sha1": "1ae89dc7f721eac28ab7201f0be96ea94a3e7403",
-      "bytes": 174131,
-      "mime": "image/jpeg",
-      "current": 1,
-      "sha256": "17e23c94b2c2b595ac4ca2de88867bd5ba8759c5a293d28e0f9f7ed978d63d26",
-      "kind": "wiki_public_image_upload_version",
-      "local_readback_at": "2026-11-14T18:51:49.209083+00:00"
     },
     {
       "id": "508893bab9e420deb97953a0d5b022dfe88fc2d42adafd1bdeb5890be43fad06",
@@ -114821,19 +114496,6 @@
       "local_readback_at": "2026-11-14T18:24:27.125041+00:00"
     },
     {
-      "id": "5af9256330071069bdf35c5fd174bdc173c36ea490705fa9e67e9f7072ae9b9f",
-      "title": "File:Glenn_Sutton_portrait.jpg",
-      "timestamp": "2026-11-04T14:50:00Z",
-      "url": "https://wiki.swccg.com/images/8/89/Glenn_Sutton_portrait.jpg",
-      "sha1": "27dc4539e157d39e3a4643c3405ae31094d3d57c",
-      "bytes": 20780,
-      "mime": "image/jpeg",
-      "current": 1,
-      "sha256": "55e82d022a93581dc399f6b50c3001c13106f84521b8e0a1320712dccafc8ff6",
-      "kind": "wiki_public_image_upload_version",
-      "local_readback_at": "2026-11-14T19:01:20.253560+00:00"
-    },
-    {
       "id": "5afb7621cc841eebffca60d8c11f731a4922da4b94207bea89abb0ecb0ec22a5",
       "title": "File:ANH-L-jawaiongun-hires.webp",
       "timestamp": "2026-11-12T18:20:48Z",
@@ -117213,19 +116875,6 @@
       "local_readback_at": "2026-11-14T18:50:26.834428+00:00"
     },
     {
-      "id": "5cacb804bb72ead8ba3f4347c077bf4ba264f3193fccadf8d6054b4605a1af05",
-      "title": "File:Jon_VanDerMeer_portrait.jpg",
-      "timestamp": "2026-10-31T03:09:03Z",
-      "url": "https://wiki.swccg.com/images/archive/0/09/20261101131802%21Jon_VanDerMeer_portrait.jpg",
-      "sha1": "8a7ae1f5346f5e307211ae1a2013830776f73733",
-      "bytes": 7554,
-      "mime": "image/jpeg",
-      "current": 0,
-      "sha256": "8c53c4146b084ba655dba835891ab4a0ac62fba844aea0e9e5fa72d9a02c4abb",
-      "kind": "wiki_public_image_upload_version",
-      "local_readback_at": "2026-11-14T17:36:12.811854+00:00"
-    },
-    {
       "id": "5cacb90fdfd38b676633501943133e9dea06f11274b7f403dcdad563c97d0f09",
       "title": "File:Premiere-D-youreyescandeceiveyou.gif",
       "timestamp": "2026-09-21T00:04:37Z",
@@ -117783,19 +117432,6 @@
       "sha256": "4dcaeca1cfc74457c015ea44e9c9ce6dc05f27701d7e08c61a4b1c6ea146de96",
       "kind": "wiki_public_image_upload_version",
       "local_readback_at": "2026-11-14T18:54:25.328423+00:00"
-    },
-    {
-      "id": "5d266142947e914b1dc8e152c197cdd6261fbbe65f5703ee76f0e319de731b5d",
-      "title": "File:Cat_Ceder_Facebook_portrait.jpg",
-      "timestamp": "2026-10-30T19:04:46Z",
-      "url": "https://wiki.swccg.com/images/2/22/Cat_Ceder_Facebook_portrait.jpg",
-      "sha1": "8b284e3c56e29ff319f986b86e40c383c33d7b41",
-      "bytes": 242703,
-      "mime": "image/jpeg",
-      "current": 1,
-      "sha256": "f12a11788e5f12f62979bfa7b094ab72c28993543705fa4e6787b44aebc1af84",
-      "kind": "wiki_public_image_upload_version",
-      "local_readback_at": "2026-11-14T18:51:48.627618+00:00"
     },
     {
       "id": "5d284f205f5e94eb7e94cc1169d6cbb230ac6a513445aba7f125926b02aa1878",
@@ -123999,19 +123635,6 @@
       "local_readback_at": "2026-11-14T18:05:02.722499+00:00"
     },
     {
-      "id": "625a31a136eeb432ce57494bb47b01a2984516ba58479bfce5009b641feb4ddc",
-      "title": "File:Daniel_Czerwinski_portrait.jpg",
-      "timestamp": "2026-11-01T18:08:00Z",
-      "url": "https://wiki.swccg.com/images/archive/4/41/20261104022207%21Daniel_Czerwinski_portrait.jpg",
-      "sha1": "0a865000ae8217cae1d3d723fcb6c0eace2616cc",
-      "bytes": 19172,
-      "mime": "image/jpeg",
-      "current": 0,
-      "sha256": "394f16a89df54cdbc242c72ea5d556340a78cc68213c4af90b3c036676bae048",
-      "kind": "wiki_public_image_upload_version",
-      "local_readback_at": "2026-11-14T17:28:31.607306+00:00"
-    },
-    {
       "id": "625b037f5af459d8806c453e2d68febe9840393b837904874e1a599db50c2929",
       "title": "File:2011_German_National_Championship_Joerg_Rautenberg_LS.png",
       "timestamp": "2026-10-29T17:57:34Z",
@@ -125089,19 +124712,6 @@
       "sha256": "bcabd61005670fd4593ddf8f2f4ec008d5a9acf542399399157c31cf903eaa78",
       "kind": "wiki_public_image_upload_version",
       "local_readback_at": "2026-11-14T19:08:21.726527+00:00"
-    },
-    {
-      "id": "6324736483d7f4fe12e556dd47b6f081d1e4aa3a4c182ba3368e5769d4f82319",
-      "title": "File:Ed_Tostanoski_portrait.jpg",
-      "timestamp": "2026-11-01T12:06:30Z",
-      "url": "https://wiki.swccg.com/images/5/5e/Ed_Tostanoski_portrait.jpg",
-      "sha1": "7e0658005424b46de86ed140b1c6c26d1956cb56",
-      "bytes": 22337,
-      "mime": "image/jpeg",
-      "current": 1,
-      "sha256": "9e523592e87f186db53004b634c2f1c6e0cafd568e1a9302c831b4e8878bd4b2",
-      "kind": "wiki_public_image_upload_version",
-      "local_readback_at": "2026-11-14T18:59:36.318284+00:00"
     },
     {
       "id": "63256329d925b920d3ab756b806ff8c61bdcf901135fa56843d21096c1391b93",
@@ -130798,19 +130408,6 @@
       "local_readback_at": "2026-11-14T18:23:14.480874+00:00"
     },
     {
-      "id": "67709df419db5910c0e8510aed16558569c10f4a48be7e0f3255dcba1f598589",
-      "title": "File:Nicolas_Beland_Facebook_portrait.jpg",
-      "timestamp": "2026-10-31T03:09:20Z",
-      "url": "https://wiki.swccg.com/images/archive/a/ad/20261101131801%21Nicolas_Beland_Facebook_portrait.jpg",
-      "sha1": "08aa59690fec132a3c88749d7dd4e54f1a6ac560",
-      "bytes": 977277,
-      "mime": "image/jpeg",
-      "current": 0,
-      "sha256": "78e3ec1ad399f2779be48169c74a565365f3e53ae1fd7ab3fedaf7515d320be6",
-      "kind": "wiki_public_image_upload_version",
-      "local_readback_at": "2026-11-14T17:36:45.974077+00:00"
-    },
-    {
       "id": "67710524263958ad645f66472df0f52ce5aefd5e163a1bd4ecb7e3a8810d3c18",
       "title": "File:OVS2-22-Sandcrawler-remaster.webp",
       "timestamp": "2026-10-13T22:41:33Z",
@@ -133851,19 +133448,6 @@
       "sha256": "546958d999f9220c7691718b1ad433b96c07d4d615f2f486c38a7e0da78ebafe",
       "kind": "wiki_public_image_upload_version",
       "local_readback_at": "2026-11-14T18:03:42.223624+00:00"
-    },
-    {
-      "id": "69b009b7364392cd1bf62ee3cdec12ffb7856505ded928ef0244571f1d4c22f4",
-      "title": "File:Derek_Brooks_portrait.jpg",
-      "timestamp": "2026-11-04T02:48:11Z",
-      "url": "https://wiki.swccg.com/images/3/3d/Derek_Brooks_portrait.jpg",
-      "sha1": "cd62d1524570f90f82a0829770b03a93b9504efd",
-      "bytes": 17519,
-      "mime": "image/jpeg",
-      "current": 1,
-      "sha256": "04191fe4d9c58cf8682a8f6ba79f9d1f67af343c6c65dea0d8d932033e7ae4ba",
-      "kind": "wiki_public_image_upload_version",
-      "local_readback_at": "2026-11-14T18:58:52.415000+00:00"
     },
     {
       "id": "69babf14e7f8f971ba8fd2cbb3e26de54a0573fd934d50a9c615da06b91c996d",
@@ -148426,19 +148010,6 @@
       "local_readback_at": "2026-11-14T18:43:29.868319+00:00"
     },
     {
-      "id": "750ad905ed23e382edfef3c138f998c67bff4b12feb485b598cbe4480dc333a1",
-      "title": "File:David_Shettlesworth_Facebook_portrait.jpg",
-      "timestamp": "2026-10-31T02:19:06Z",
-      "url": "https://wiki.swccg.com/images/f/fb/David_Shettlesworth_Facebook_portrait.jpg",
-      "sha1": "312d880636bdd022ae8b2952715e6eccb1c40bf7",
-      "bytes": 350608,
-      "mime": "image/jpeg",
-      "current": 1,
-      "sha256": "31debd767cd80b9dd178cd02dd5813750f9cfd131d08283de6979b617ac73eb9",
-      "kind": "wiki_public_image_upload_version",
-      "local_readback_at": "2026-11-14T18:58:50.084514+00:00"
-    },
-    {
       "id": "750e45f6b2c1e74fdaa8f54643dc5e930d7fea599d9e19f09340bddcfdfde61c",
       "title": "File:VB2-D-vadersbounty-pre.gif",
       "timestamp": "2026-09-23T16:06:35Z",
@@ -150504,19 +150075,6 @@
       "sha256": "ebc8349de7a70df0bd5548f7f5c1cc0e65d892344d7c8bbfe50c5a457b9975ab",
       "kind": "wiki_public_image_upload_version",
       "local_readback_at": "2026-11-14T18:45:26.069092+00:00"
-    },
-    {
-      "id": "76998fb8656b5b69474119b10a8ef8d7f365386286848f5087515fd3b1690e88",
-      "title": "File:Ed_Tostanoski_Facebook_portrait.jpg",
-      "timestamp": "2026-10-31T03:08:18Z",
-      "url": "https://wiki.swccg.com/images/archive/8/8b/20261101115353%21Ed_Tostanoski_Facebook_portrait.jpg",
-      "sha1": "19e2c7c737459bc35947283835f6fd8508df2831",
-      "bytes": 6846,
-      "mime": "image/jpeg",
-      "current": 0,
-      "sha256": "3d2efa98ef391f6cb9517bbcd543b21e0214b8350e4f7f92dcc474de68dff6fc",
-      "kind": "wiki_public_image_upload_version",
-      "local_readback_at": "2026-11-14T17:29:08.980990+00:00"
     },
     {
       "id": "769fc6020564d2951114ae84af954e19fdb86ab13512fa3bc93c02abaf11d360",
@@ -155953,19 +155511,6 @@
       "local_readback_at": "2026-11-14T18:31:41.700766+00:00"
     },
     {
-      "id": "7b48e7d96b157471b2858ca6b8cc8140ee63d6f8e6d6b1afae989805b77dd913",
-      "title": "File:Ed_Tostanoski_portrait.jpg",
-      "timestamp": "2026-11-01T11:53:54Z",
-      "url": "https://wiki.swccg.com/images/archive/5/5e/20261101120630%21Ed_Tostanoski_portrait.jpg",
-      "sha1": "96831cec5ce88f4eff07f9be26ae3aa733c556e2",
-      "bytes": 8623,
-      "mime": "image/jpeg",
-      "current": 0,
-      "sha256": "c89d00289ac49b031db5af7e739646fdd260ef7879752e731bb52d11598cd02a",
-      "kind": "wiki_public_image_upload_version",
-      "local_readback_at": "2026-11-14T17:29:11.124447+00:00"
-    },
-    {
       "id": "7b496d2794db64bd9ebcc13533faed2e47374619bde96aa58be09b641b68c7e9",
       "title": "File:ANH-D-greedo-hires.webp",
       "timestamp": "2026-11-12T16:39:50Z",
@@ -156770,19 +156315,6 @@
       "sha256": "78ebd5bc8764ca5b325415847b35013359d72e7bc848271fba3e66f71a4b688f",
       "kind": "wiki_public_image_upload_version",
       "local_readback_at": "2026-11-14T18:31:30.000089+00:00"
-    },
-    {
-      "id": "7bee264463aa5d7e3fc3fc81ccff76c013fe991626ae8a7902955ee67093fa83",
-      "title": "File:David_Shettlesworth_portrait.jpg",
-      "timestamp": "2026-10-31T02:19:11Z",
-      "url": "https://wiki.swccg.com/images/f/f9/David_Shettlesworth_portrait.jpg",
-      "sha1": "1964cf5e24f25c531e4bdd75889169d2ab88ed84",
-      "bytes": 47759,
-      "mime": "image/jpeg",
-      "current": 1,
-      "sha256": "0b4db8645a07da973a27049aea09137c13257f5077b3dfd20e3eac34e6cff228",
-      "kind": "wiki_public_image_upload_version",
-      "local_readback_at": "2026-11-14T18:58:50.097918+00:00"
     },
     {
       "id": "7bee46e4036e5db6dffe38211b60f9f1df91eb5f3db0d259c8b0558b71812550",
@@ -157628,19 +157160,6 @@
       "sha256": "4bebdd644b13f6604c060451d133edb49c55d48db28970fd695062ab836b211e",
       "kind": "wiki_public_image_upload_version",
       "local_readback_at": "2026-11-14T18:11:45.559545+00:00"
-    },
-    {
-      "id": "7cccdae05a90ff309d48fb123a2a6d7013f79029e63327bc4c46e1b3e23709e4",
-      "title": "File:Tero_Suominen_Facebook_portrait.jpg",
-      "timestamp": "2026-10-31T03:09:30Z",
-      "url": "https://wiki.swccg.com/images/archive/8/8e/20261101191611%21Tero_Suominen_Facebook_portrait.jpg",
-      "sha1": "909da5fe782ec1a1745d572f58771147540a497a",
-      "bytes": 156789,
-      "mime": "image/jpeg",
-      "current": 0,
-      "sha256": "041443eb948c5e95a0e047204edb42b591b0197467f774da6aa6f2225cce4e7d",
-      "kind": "wiki_public_image_upload_version",
-      "local_readback_at": "2026-11-14T18:33:52.739026+00:00"
     },
     {
       "id": "7cce49ae6236b71ea44166ba4e0b4c0c01a6a0227f665c718ac6bd21c1f994f0",
@@ -168004,19 +167523,6 @@
       "local_readback_at": "2026-11-14T18:01:15.387553+00:00"
     },
     {
-      "id": "8539f47611680a3c1d41d136b74ed55d7ece6effb41671f320b1c37291bce114",
-      "title": "File:Heath_Scheiman_portrait.jpg",
-      "timestamp": "2026-10-30T16:52:39Z",
-      "url": "https://wiki.swccg.com/images/5/52/Heath_Scheiman_portrait.jpg",
-      "sha1": "f0598b3ae91ec07967765817cafa36c3b6b04fa6",
-      "bytes": 86117,
-      "mime": "image/jpeg",
-      "current": 1,
-      "sha256": "21aacdcd84e84b1456b24d72d7a7b1d662e7d420b2fff0c141b8ab374bcf9c4c",
-      "kind": "wiki_public_image_upload_version",
-      "local_readback_at": "2026-11-14T19:01:23.907981+00:00"
-    },
-    {
       "id": "853aa832676901d8c48d2529e040486bbb51e437ae1083fe0d85848eb5320b63",
       "title": "File:2022_European_Championship_Team_Wales_3.jpg",
       "timestamp": "2026-11-05T23:53:58Z",
@@ -170537,19 +170043,6 @@
       "sha256": "460f5fdeef8fc5a8e9cfd957ce4a1ea0580ca74d5742341a9e45b09078e2f7f6",
       "kind": "wiki_public_image_upload_version",
       "local_readback_at": "2026-11-14T18:42:50.480012+00:00"
-    },
-    {
-      "id": "87636b275a9fb98d5022177149dc4f9fe35616c8abfa3db2f5fb0f54a4d31f08",
-      "title": "File:Clint_Prong_portrait.jpg",
-      "timestamp": "2026-11-01T15:29:56Z",
-      "url": "https://wiki.swccg.com/images/f/fd/Clint_Prong_portrait.jpg",
-      "sha1": "d28a4ebf725e3ab1173c6449e5753393cddb6a97",
-      "bytes": 189193,
-      "mime": "image/jpeg",
-      "current": 1,
-      "sha256": "c0bd1e1f05590e364bd20f1c7918036e184bce78865b9eb113df71334f1f8d77",
-      "kind": "wiki_public_image_upload_version",
-      "local_readback_at": "2026-11-14T18:51:51.586925+00:00"
     },
     {
       "id": "87644bf9e68be692204c782240a9fe948418a5bfb915f79cc118b6bc4a5d0006",
@@ -178066,19 +177559,6 @@
       "local_readback_at": "2026-11-14T18:54:27.227917+00:00"
     },
     {
-      "id": "8d760e078277ae8b9fd0f4fa25fba06c1596591de0ee4a90fe49b161665b6c55",
-      "title": "File:Nicolas_Beland_portrait.jpg",
-      "timestamp": "2026-10-31T03:09:25Z",
-      "url": "https://wiki.swccg.com/images/archive/2/21/20261101131802%21Nicolas_Beland_portrait.jpg",
-      "sha1": "077047344a7818fc0280276c9f2aeda597b52e42",
-      "bytes": 104902,
-      "mime": "image/jpeg",
-      "current": 0,
-      "sha256": "77c301b8bad4382912acb298d353435bfdf63852afd2d8729c0f74f1a6a8ebca",
-      "kind": "wiki_public_image_upload_version",
-      "local_readback_at": "2026-11-14T17:36:47.594018+00:00"
-    },
-    {
       "id": "8d77a4b7e1091b36dd5a92e3deb705c2272e5795dcbd942a8d60e0cddca3d467",
       "title": "File:Dag-R-D-protonbombs.jpg",
       "timestamp": "2026-11-09T15:08:55Z",
@@ -181938,19 +181418,6 @@
       "sha256": "d0c626885b3a8b45094b3c7408052cacd86990221fb6762f66be3740a79d2bf5",
       "kind": "wiki_public_image_upload_version",
       "local_readback_at": "2026-11-14T18:51:59.625511+00:00"
-    },
-    {
-      "id": "909186335902d2244d4240376dbaee46a57a5de1dc0224544e2155c648a2860a",
-      "title": "File:Eric_Garchow_Facebook_portrait.jpg",
-      "timestamp": "2026-10-30T16:05:05Z",
-      "url": "https://wiki.swccg.com/images/8/8b/Eric_Garchow_Facebook_portrait.jpg",
-      "sha1": "ed0d3ff07720964e6b676ac299af4eaf2f229978",
-      "bytes": 611806,
-      "mime": "image/jpeg",
-      "current": 1,
-      "sha256": "01ae75113711fcb7883c4810bab1a3e306eee2b43c55d1fe3ec4d5d77db8d477",
-      "kind": "wiki_public_image_upload_version",
-      "local_readback_at": "2026-11-14T19:01:13.500994+00:00"
     },
     {
       "id": "9092916f004a5b4a5d5855ffed1a1900dd61ed5eaa5b45c3808e47fbc3a3cd82",
@@ -188245,19 +187712,6 @@
       "local_readback_at": "2026-11-14T18:50:27.090806+00:00"
     },
     {
-      "id": "96147b4c632e3fec12b0139b81efda6e9b69ec74e2f01d424bd682b5a953635f",
-      "title": "File:Alex_Alcalde_portrait.jpg",
-      "timestamp": "2026-11-04T03:01:13Z",
-      "url": "https://wiki.swccg.com/images/8/8e/Alex_Alcalde_portrait.jpg",
-      "sha1": "304c88b69a38c98db0a0ff017c03aee78d080bb1",
-      "bytes": 68643,
-      "mime": "image/jpeg",
-      "current": 1,
-      "sha256": "083a4ddddae63240d4fc16c50e8b35f9d51aea0c9b9578bbcfbe669778927c9c",
-      "kind": "wiki_public_image_upload_version",
-      "local_readback_at": "2026-11-14T18:50:23.686545+00:00"
-    },
-    {
       "id": "9617d575cc5d012f50cb16928d13cdc83a375a088f47b34c5fb93d49d4f22059",
       "title": "File:VS14O-28-Much_Anger_In_Him.png",
       "timestamp": "2026-09-24T17:25:09Z",
@@ -192299,19 +191753,6 @@
       "sha256": "935b6ba5871de968a2246ce978d4b9555e2d7a4d53c16f9adaca08df79845fc2",
       "kind": "wiki_public_image_upload_version",
       "local_readback_at": "2026-11-14T19:06:35.242725+00:00"
-    },
-    {
-      "id": "992650810e725d5242302d5eeb7b932afa711cade64afbeba6e802cf4edee422",
-      "title": "File:Cat_Ceder_portrait.jpg",
-      "timestamp": "2026-10-30T19:04:51Z",
-      "url": "https://wiki.swccg.com/images/2/27/Cat_Ceder_portrait.jpg",
-      "sha1": "09143ed68328fc0780544ab17d0a3a8d27db52e4",
-      "bytes": 44737,
-      "mime": "image/jpeg",
-      "current": 1,
-      "sha256": "26f68d2b921437ed97f1cfce033de414f7aff6a60c60b1f2895d61f5f35dbcb6",
-      "kind": "wiki_public_image_upload_version",
-      "local_readback_at": "2026-11-14T18:51:48.707375+00:00"
     },
     {
       "id": "99269d8137ddd321474999012065e1b90055a701d0e51673436343863285e38f",
@@ -197577,19 +197018,6 @@
       "sha256": "2887860958ad142d9e543ba21906c20604f4611ab9fd2775684d2f2354dea40f",
       "kind": "wiki_public_image_upload_version",
       "local_readback_at": "2026-11-14T18:04:24.425312+00:00"
-    },
-    {
-      "id": "9d572a8b71d3f4bc9dd06f991f41bb27a6b3bae6113e010037777557fda25213",
-      "title": "File:Geert_Van_Slambrouck_portrait.jpg",
-      "timestamp": "2026-10-30T17:29:56Z",
-      "url": "https://wiki.swccg.com/images/5/5e/Geert_Van_Slambrouck_portrait.jpg",
-      "sha1": "eeaa2ff3414cfde5da73513685a8ca5b2442f4a1",
-      "bytes": 641082,
-      "mime": "image/jpeg",
-      "current": 1,
-      "sha256": "ef722d18195e555580e1e2a322a97f30a14ee0e7d2987944daf5f54c219d3f2c",
-      "kind": "wiki_public_image_upload_version",
-      "local_readback_at": "2026-11-14T19:01:20.128788+00:00"
     },
     {
       "id": "9d57738c99fd2c522b8e971413e76a9911f990e6849d6639fe8182428fc8a450",
@@ -204560,19 +203988,6 @@
       "local_readback_at": "2026-11-14T18:49:01.399847+00:00"
     },
     {
-      "id": "a313a0938270b4934ffd1e6704df03ad8fdd9750a51608e573b62f1699282231",
-      "title": "File:Justin_Stauffer_portrait.jpg",
-      "timestamp": "2026-11-01T12:08:08Z",
-      "url": "https://wiki.swccg.com/images/archive/2/2a/20261104024814%21Justin_Stauffer_portrait.jpg",
-      "sha1": "c1fb5515d9014e1c73ac77f778bb642180d5b2d3",
-      "bytes": 12572,
-      "mime": "image/jpeg",
-      "current": 0,
-      "sha256": "b7ce448808f380be3d29ff84b7a00bb40348485179bcac8d3ec2ccf9603bcf05",
-      "kind": "wiki_public_image_upload_version",
-      "local_readback_at": "2026-11-14T17:36:21.764673+00:00"
-    },
-    {
       "id": "a31577645ac0e0d8d41af81eda91fe6b96fd4a69f08b2e03829b22c26943f024",
       "title": "File:Cor-L-nabootheedpalacethroneroom-hires.webp",
       "timestamp": "2026-11-13T01:05:00Z",
@@ -206378,19 +205793,6 @@
       "sha256": "97c668ca86db0a6b89dc4c9fa84a9b77a50bb98960ab5d46425fc71b4ae05e3f",
       "kind": "wiki_public_image_upload_version",
       "local_readback_at": "2026-11-14T18:11:12.130304+00:00"
-    },
-    {
-      "id": "a46d1112a8d419fb032eece6da9dbb3c622e426240ce7b8501db0b3e4d365378",
-      "title": "File:Jon_VanDerMeer_Facebook_portrait.jpg",
-      "timestamp": "2026-10-31T03:08:58Z",
-      "url": "https://wiki.swccg.com/images/archive/d/d4/20261101131802%21Jon_VanDerMeer_Facebook_portrait.jpg",
-      "sha1": "99b2ddedfba5da4fd8218251bc0ff92b418bc78e",
-      "bytes": 159420,
-      "mime": "image/jpeg",
-      "current": 0,
-      "sha256": "15bef412d01e42bff64b882aa475053f2fe45e87e7ec12eec25f549d8b98bfdc",
-      "kind": "wiki_public_image_upload_version",
-      "local_readback_at": "2026-11-14T17:36:11.691305+00:00"
     },
     {
       "id": "a46dc7630b124631381e31f0775cd46839afbb8f0a07605e32dc28aac6b53c65",
@@ -215298,19 +214700,6 @@
       "local_readback_at": "2026-11-14T18:58:09.762619+00:00"
     },
     {
-      "id": "ab7f08b97bd1e0dd7e23d24e337563bc59794a67298bdb63e33c2fba3308c052",
-      "title": "File:Justin_Stauffer_Facebook_portrait.jpg",
-      "timestamp": "2026-10-31T03:08:27Z",
-      "url": "https://wiki.swccg.com/images/archive/7/7d/20261101115352%21Justin_Stauffer_Facebook_portrait.jpg",
-      "sha1": "256c65520cfbda04dbf4c4da104119d9254d2c69",
-      "bytes": 7583,
-      "mime": "image/jpeg",
-      "current": 0,
-      "sha256": "81ccf26a688d0cf0e148337f52221b6bbdc200cf0c134b33de8e18ba7901884f",
-      "kind": "wiki_public_image_upload_version",
-      "local_readback_at": "2026-11-14T17:36:15.762964+00:00"
-    },
-    {
       "id": "ab816e9b469f7e590bfe3bbb4e61de19f1e46e37219c2c840391544d972a0e30",
       "title": "File:Premiere-D-lonepilot-decipher-archive.gif",
       "timestamp": "2026-09-25T20:33:13Z",
@@ -219495,19 +218884,6 @@
       "sha256": "ab84f096028e3293d1510c343db18c65da81ea47b0ab30158eeb86c7528efcfa",
       "kind": "wiki_public_image_upload_version",
       "local_readback_at": "2026-11-14T18:15:38.830992+00:00"
-    },
-    {
-      "id": "aec42beeff7a55cb01a016ff2925e1cf56fbce0e7d4238ed0a7cf9aa2c65496d",
-      "title": "File:Chris_Libey_portrait.jpg",
-      "timestamp": "2026-10-30T17:47:29Z",
-      "url": "https://wiki.swccg.com/images/2/21/Chris_Libey_portrait.jpg",
-      "sha1": "da19b450a3adab332ccf456affa4f4261aeb43a8",
-      "bytes": 35345,
-      "mime": "image/jpeg",
-      "current": 1,
-      "sha256": "a77751d8459feb01c027139b92618470d63728236ee911522b3921bcffe4fa96",
-      "kind": "wiki_public_image_upload_version",
-      "local_readback_at": "2026-11-14T18:51:49.900636+00:00"
     },
     {
       "id": "aec53561683dfd93ee90ab1e3f1aaea027c5fe871207ddbd2c3f84ca58fdee96",
@@ -223865,19 +223241,6 @@
       "local_readback_at": "2026-11-14T18:53:30.925496+00:00"
     },
     {
-      "id": "b241b74a446c9ae03f335c41328bd4e53a9f1fe2b8370e7bf419a859950dc423",
-      "title": "File:Brian_Garrison_Facebook_portrait.jpg",
-      "timestamp": "2026-10-30T16:27:45Z",
-      "url": "https://wiki.swccg.com/images/f/fe/Brian_Garrison_Facebook_portrait.jpg",
-      "sha1": "b445f951a275eccc26aed42257b2cbd006bfecd7",
-      "bytes": 106698,
-      "mime": "image/jpeg",
-      "current": 1,
-      "sha256": "c3a8e3494efccf44e1f1a4dac9c979efbb92ea86fb3b3cd98f0efb7583bd92c6",
-      "kind": "wiki_public_image_upload_version",
-      "local_readback_at": "2026-11-14T18:50:30.499911+00:00"
-    },
-    {
       "id": "b248f4699c49417ff828f1e4ac35844f31491a1d2c7e95ae13daf4002169821d",
       "title": "File:DS2-L-ifeeltheconflict-hires.webp",
       "timestamp": "2026-11-13T00:16:51Z",
@@ -224045,19 +223408,6 @@
       "sha256": "cd8e573685cc75fd9d13a84e9456a8931e48e53e774cbfccba93cd8c8395e490",
       "kind": "wiki_public_image_upload_version",
       "local_readback_at": "2026-11-14T18:53:02.288197+00:00"
-    },
-    {
-      "id": "b2734e2bfceebbf028575573697c0104d889e0965cd7de21e42cbc9a24c3b37c",
-      "title": "File:Clint_Prong_Facebook_portrait.jpg",
-      "timestamp": "2026-10-31T03:53:05Z",
-      "url": "https://wiki.swccg.com/images/archive/d/d1/20261101152957%21Clint_Prong_Facebook_portrait.jpg",
-      "sha1": "d3dc5f476ade5862d090635d288f7123f3fda6dc",
-      "bytes": 207995,
-      "mime": "image/jpeg",
-      "current": 0,
-      "sha256": "0a154289cba29d9d921bdf971c6fe580e45da7361847984f4ebd20377077fc37",
-      "kind": "wiki_public_image_upload_version",
-      "local_readback_at": "2026-11-14T17:26:36.758914+00:00"
     },
     {
       "id": "b2756632fad77f9136b27e48738a3c34a96100423328196d0563ded280a59ceb",
@@ -230742,19 +230092,6 @@
       "local_readback_at": "2026-11-14T18:39:21.192797+00:00"
     },
     {
-      "id": "b7c444c3ac5996cc9a23665c7cc50792fdb25f95dbc56acdfa9f075ede91dd5f",
-      "title": "File:Derek_Brooks_portrait.jpg",
-      "timestamp": "2026-10-31T17:09:28Z",
-      "url": "https://wiki.swccg.com/images/archive/3/3d/20261104024811%21Derek_Brooks_portrait.jpg",
-      "sha1": "577cfa2dee07eeca144fa3c17aac2a193ec397f9",
-      "bytes": 6845,
-      "mime": "image/jpeg",
-      "current": 0,
-      "sha256": "df2ddc8db0aa702456e26b0cbd09e89d5ab6ff1372633da8fbc6679099930544",
-      "kind": "wiki_public_image_upload_version",
-      "local_readback_at": "2026-11-14T17:28:34.045742+00:00"
-    },
-    {
       "id": "b7c59611afd049593dacce0d7265e5e6788fe556ac49ad6647052ffc6b4a3074",
       "title": "File:2008_New_York_State_Championship_Bill_Kafer_DS.png",
       "timestamp": "2026-10-30T01:13:28Z",
@@ -231000,19 +230337,6 @@
       "sha256": "9836b8df7e7614f9a6299523def41939d0e07c5ae64b2986c5274f6bc9097b13",
       "kind": "wiki_public_image_upload_version",
       "local_readback_at": "2026-11-14T18:14:51.486894+00:00"
-    },
-    {
-      "id": "b7efb87ab04353b32a59875f7adbed9068638ad4ca4479dbca5bf2cbbe746594",
-      "title": "File:Justin_Stauffer_portrait.jpg",
-      "timestamp": "2026-11-01T12:06:29Z",
-      "url": "https://wiki.swccg.com/images/archive/2/2a/20261101120808%21Justin_Stauffer_portrait.jpg",
-      "sha1": "a540e80bdcf528d04b3c80f4b60b289a9a84e55b",
-      "bytes": 12601,
-      "mime": "image/jpeg",
-      "current": 0,
-      "sha256": "1fd892c62c68049d5d6cf63ad05b4e699270d99f19c1f3a2afae4ca877507afe",
-      "kind": "wiki_public_image_upload_version",
-      "local_readback_at": "2026-11-14T17:36:20.446208+00:00"
     },
     {
       "id": "b7f0b72a9b5ce8e48caf0b767e1269320458eb7c6378ee1a27214ca74e2ed518",
@@ -233446,19 +232770,6 @@
       "local_readback_at": "2026-11-14T18:48:23.041347+00:00"
     },
     {
-      "id": "b9f3f4a94d22cee1eca81b3ad3357ee123d0a8806078af9e4b9eb3d0ac9fb135",
-      "title": "File:Derek_Hawkesworth_portrait.jpg",
-      "timestamp": "2026-10-30T17:17:31Z",
-      "url": "https://wiki.swccg.com/images/b/b3/Derek_Hawkesworth_portrait.jpg",
-      "sha1": "c69e12e20c741524369954ec72f64aadc23e58cd",
-      "bytes": 38509,
-      "mime": "image/jpeg",
-      "current": 1,
-      "sha256": "6d84d8a650500492f156b6d5fc284e4b7b15080e20793d710f3686f2722f0dd3",
-      "kind": "wiki_public_image_upload_version",
-      "local_readback_at": "2026-11-14T18:58:52.445339+00:00"
-    },
-    {
       "id": "b9f6faaac4cdd16814104769b2a89f9f26f889290e056bea2fad02c50ca47fe6",
       "title": "File:Japanese-Premiere-1301-127o-Video.jpg",
       "timestamp": "2026-11-09T16:24:01Z",
@@ -235890,19 +235201,6 @@
       "local_readback_at": "2026-11-14T18:08:19.333527+00:00"
     },
     {
-      "id": "bbca10296cebb789414a971c9b294a7e33a6177de05cf2358b1a78a921e11b43",
-      "title": "File:Alessio_Filigenzi_portrait.jpg",
-      "timestamp": "2026-10-30T18:25:31Z",
-      "url": "https://wiki.swccg.com/images/0/0c/Alessio_Filigenzi_portrait.jpg",
-      "sha1": "7b2b2661caa4d23aae71cf6cf6ba1a73c92015bd",
-      "bytes": 40502,
-      "mime": "image/jpeg",
-      "current": 1,
-      "sha256": "a0d8089fff338dd643a59cb484e31fdbc1a5b88507c19c0bf82f0b401709230d",
-      "kind": "wiki_public_image_upload_version",
-      "local_readback_at": "2026-11-14T18:50:23.672285+00:00"
-    },
-    {
       "id": "bbd2123daf8b758d2526da570eb9b88e6c1ffae49a67b1b71d1da61cf1779f42",
       "title": "File:EE-Imbalance_zoomA.png",
       "timestamp": "2026-10-10T20:42:02Z",
@@ -236174,19 +235472,6 @@
       "sha256": "10090270f55601178f3710230628a7fb84c8915d8bf5e422676e6dfd6e711693",
       "kind": "wiki_public_image_upload_version",
       "local_readback_at": "2026-11-14T18:05:39.797907+00:00"
-    },
-    {
-      "id": "bc012b3fd0f0a418a70ac9f64e76019e7fbdce27d160c06fd7ec08ed439666d9",
-      "title": "File:Ed_Tostanoski_Facebook_portrait.jpg",
-      "timestamp": "2026-11-01T11:53:53Z",
-      "url": "https://wiki.swccg.com/images/8/8b/Ed_Tostanoski_Facebook_portrait.jpg",
-      "sha1": "7758d619cc3f1be1ba730bae43bbae3da87d0fc3",
-      "bytes": 19150,
-      "mime": "image/jpeg",
-      "current": 1,
-      "sha256": "dddfb6cc936af0a71a4f93caa2c6bcbf5256de94ec5a3a8bc0368cffee41235b",
-      "kind": "wiki_public_image_upload_version",
-      "local_readback_at": "2026-11-14T18:59:36.302693+00:00"
     },
     {
       "id": "bc01ebaaac69b4a61479e395ed66583ec0ff46118fe2bad1f290a78ece4afe22",
@@ -243196,19 +242481,6 @@
       "local_readback_at": "2026-11-14T18:31:33.179003+00:00"
     },
     {
-      "id": "c1886d1e8070a9c566153d743b415d59e69454e7e37b8a25c2b6a1f3ef26d04d",
-      "title": "File:Adam_Drake_portrait.jpg",
-      "timestamp": "2026-10-31T16:56:17Z",
-      "url": "https://wiki.swccg.com/images/9/94/Adam_Drake_portrait.jpg",
-      "sha1": "495838255d2dc2e15f21477486df1893d9fabd07",
-      "bytes": 19051,
-      "mime": "image/jpeg",
-      "current": 1,
-      "sha256": "831d64006c8a6b74e4e00821abd018bbf1fd36accc92009ad130bf4c19278af9",
-      "kind": "wiki_public_image_upload_version",
-      "local_readback_at": "2026-11-14T18:50:23.317624+00:00"
-    },
-    {
       "id": "c189e47203bc44d4d5e03aa125b923d9d175be381ecc4787504ff4bd037dfdd5",
       "title": "File:2010_Worlds_Day_2_p19_Jonny_Chu_DS.png",
       "timestamp": "2026-10-13T12:47:36Z",
@@ -247876,19 +247148,6 @@
       "local_readback_at": "2026-11-14T19:07:15.711604+00:00"
     },
     {
-      "id": "c55cdda4d5a69d64ead367eba1a2bf32199f3a3c6c0aeb3ff5d8e28e2f4c7cb2",
-      "title": "File:Adam_Drake_Facebook_portrait.jpg",
-      "timestamp": "2026-10-31T16:56:13Z",
-      "url": "https://wiki.swccg.com/images/6/68/Adam_Drake_Facebook_portrait.jpg",
-      "sha1": "1bf6643fe7cf1a2b357b73ed5ea2a0c6b14a5758",
-      "bytes": 144557,
-      "mime": "image/jpeg",
-      "current": 1,
-      "sha256": "17650bea311d28b92e9523f2fee517f6aedf354f9df111dfb456d5c78eef27b1",
-      "kind": "wiki_public_image_upload_version",
-      "local_readback_at": "2026-11-14T18:50:23.302478+00:00"
-    },
-    {
       "id": "c55d9f98c22a8cfe6fa8725ae6d842a135630ac9a67be9eecc7f733ba6434579",
       "title": "File:DS2-D-admiralpiett-decipher-archive.gif",
       "timestamp": "2026-11-12T05:48:16Z",
@@ -248485,19 +247744,6 @@
       "sha256": "3993d1366e9b501cc05ed128b5252cad2d1b7ad6cafba5c01ecae40af3025945",
       "kind": "wiki_public_image_upload_version",
       "local_readback_at": "2026-11-14T18:06:06.822872+00:00"
-    },
-    {
-      "id": "c5d7467159f4ea9756f61f2ce1304b9ddf827ea5dad1420d093c3651c37fa8ac",
-      "title": "File:Dion_Erbes_Facebook_portrait.jpg",
-      "timestamp": "2026-10-31T16:24:07Z",
-      "url": "https://wiki.swccg.com/images/f/fa/Dion_Erbes_Facebook_portrait.jpg",
-      "sha1": "e5c010e99d2c13c58e45c388ffe29b7be7a40fc3",
-      "bytes": 235998,
-      "mime": "image/jpeg",
-      "current": 1,
-      "sha256": "a55e20f543ee34be8458a9bfe0fb288760dcf71bfa7fc70218c88af1058ad80b",
-      "kind": "wiki_public_image_upload_version",
-      "local_readback_at": "2026-11-14T18:58:52.541657+00:00"
     },
     {
       "id": "c5da472296148e92360fcf33aafe79d472fd025a2c5e64e58f2d41251c679e27",
@@ -252296,19 +251542,6 @@
       "local_readback_at": "2026-11-14T18:24:27.699163+00:00"
     },
     {
-      "id": "c8c0e3d1fec260688636f481942f735f7913fee966defe130ac5f44f6710af66",
-      "title": "File:Derek_Brooks_Facebook_portrait.jpg",
-      "timestamp": "2026-10-31T17:09:23Z",
-      "url": "https://wiki.swccg.com/images/e/e0/Derek_Brooks_Facebook_portrait.jpg",
-      "sha1": "4115260537592d9448c008c7926967d4afd0c6e9",
-      "bytes": 89858,
-      "mime": "image/jpeg",
-      "current": 1,
-      "sha256": "4c6273e874fd87902a22bd948aa8aff3a6d1992a81e915cf00d3516dbd800743",
-      "kind": "wiki_public_image_upload_version",
-      "local_readback_at": "2026-11-14T18:58:52.401925+00:00"
-    },
-    {
       "id": "c8c162b1d32a116b781b60ea44e55e7a814d1cd17b3a74b6fce1aa84ff79bf13",
       "title": "File:2013_Worlds_Day_3_p07_Justin_Desai_DS.png",
       "timestamp": "2026-10-02T16:48:45Z",
@@ -252892,19 +252125,6 @@
       "sha256": "9db0eb1b388aa96c1c5cd636aed94abdfe70f43148e621021047905c53398363",
       "kind": "wiki_public_image_upload_version",
       "local_readback_at": "2026-11-14T18:04:01.102573+00:00"
-    },
-    {
-      "id": "c96352f501e04a355405cd90a49613ed901ea3bcd353a0d01ecb6d3522111bc4",
-      "title": "File:Tero_Suominen_portrait.jpg",
-      "timestamp": "2026-10-31T03:09:35Z",
-      "url": "https://wiki.swccg.com/images/archive/f/f0/20261101191611%21Tero_Suominen_portrait.jpg",
-      "sha1": "31c5c77c31759c628f0fe95849e59dfa5daa9234",
-      "bytes": 98141,
-      "mime": "image/jpeg",
-      "current": 0,
-      "sha256": "ce89a13dda3513e1447e0f0c9b815674806540e802afccb1bb3c8bac0cf4be76",
-      "kind": "wiki_public_image_upload_version",
-      "local_readback_at": "2026-11-14T18:33:52.755282+00:00"
     },
     {
       "id": "c96986c8d5c3c7ddc2e7ea87098f03a0bb34779cb35d79ba3578f4c567e74a26",
@@ -254751,19 +253971,6 @@
       "sha256": "02278741ee45b66dc502a55fee8fcb04ba232998feae3c4188fd350cdc1e962e",
       "kind": "wiki_public_image_upload_version",
       "local_readback_at": "2026-11-14T18:12:31.433608+00:00"
-    },
-    {
-      "id": "cae45792ea2247a120853eae23cb113f82420ff861e97fa7831accdb6c2d50d8",
-      "title": "File:George_Bonilla_portrait.jpg",
-      "timestamp": "2026-11-01T12:23:05Z",
-      "url": "https://wiki.swccg.com/images/d/d2/George_Bonilla_portrait.jpg",
-      "sha1": "9cd4afb301729c378e281ac05bfd3ffdae72d502",
-      "bytes": 10542,
-      "mime": "image/jpeg",
-      "current": 1,
-      "sha256": "3eee045815eca59b6b0b9cd618e835a4eaa57fedf4c7acb216a30adff0eb57c5",
-      "kind": "wiki_public_image_upload_version",
-      "local_readback_at": "2026-11-14T19:01:20.148636+00:00"
     },
     {
       "id": "cae8760f58178c2a24a8bfde0b4ee6823eb14f161b6b4e2bcc4c95474e94d384",
@@ -272212,19 +271419,6 @@
       "local_readback_at": "2026-11-14T17:39:48.082378+00:00"
     },
     {
-      "id": "d8e42e2fae11918d881d7efc33ce89643367836475424f498109f05a3eabde9d",
-      "title": "File:Fabien_Jacques_portrait.jpg",
-      "timestamp": "2026-10-30T18:25:21Z",
-      "url": "https://wiki.swccg.com/images/0/0b/Fabien_Jacques_portrait.jpg",
-      "sha1": "ac9b441af3cb98d52003c607ed8fca3d541caa2c",
-      "bytes": 10624,
-      "mime": "image/jpeg",
-      "current": 1,
-      "sha256": "4bc7b87750d30dba7cc5e1e5ed4f9170881f75bf419d674f7ccedfa997eef284",
-      "kind": "wiki_public_image_upload_version",
-      "local_readback_at": "2026-11-14T19:01:15.184244+00:00"
-    },
-    {
       "id": "d8e4d445e277e3eb317301f3f3c09542f9041436aeb4d307f0dcb0c8e73e43a0",
       "title": "File:VS14O-32-Warrant_Officer_MKae.png",
       "timestamp": "2026-10-14T10:21:20Z",
@@ -277464,19 +276658,6 @@
       "local_readback_at": "2026-11-14T17:55:41.319712+00:00"
     },
     {
-      "id": "dd2353cf0795268029695f2ef4137e4294e4bd3a4c51c07a78b81f0dcc5b1cc3",
-      "title": "File:Daniel_Czerwinski_Facebook_portrait.jpg",
-      "timestamp": "2026-11-01T18:08:00Z",
-      "url": "https://wiki.swccg.com/images/archive/5/5e/20261104022203%21Daniel_Czerwinski_Facebook_portrait.jpg",
-      "sha1": "ea15741f4a332e548bb1321b584ef68e07489e2c",
-      "bytes": 30374,
-      "mime": "image/jpeg",
-      "current": 0,
-      "sha256": "f915de188280486d4ab8a518b3ac1ee90429281a786f505c1ce80da1370d86fa",
-      "kind": "wiki_public_image_upload_version",
-      "local_readback_at": "2026-11-14T17:28:30.326186+00:00"
-    },
-    {
       "id": "dd2816f0224875e072a669690eb66adbc29940794a4a4a62c76050667f79d664",
       "title": "File:Japanese-ANH-Imperial-Justice-SWCA-67784.jpg",
       "timestamp": "2026-11-08T22:33:33Z",
@@ -281674,19 +280855,6 @@
       "sha256": "206b7c855ffa38e514fd59c5082815e1cdb794113f60bfcaa1d89fd606847155",
       "kind": "wiki_public_image_upload_version",
       "local_readback_at": "2026-11-14T18:51:07.433453+00:00"
-    },
-    {
-      "id": "e0603dac14914fd8382fb9b4af648e346e519da69ca527ef81268104a3478510",
-      "title": "File:Daniel_Czerwinski_portrait.jpg",
-      "timestamp": "2026-11-04T02:22:07Z",
-      "url": "https://wiki.swccg.com/images/4/41/Daniel_Czerwinski_portrait.jpg",
-      "sha1": "9155881efd3d438e283cb35f2fa2cf242b3be26e",
-      "bytes": 168551,
-      "mime": "image/jpeg",
-      "current": 1,
-      "sha256": "48c4d5d3c34802406a3b76cea749102ff0d7a7d15d0ff7610898e2dbb2b4799c",
-      "kind": "wiki_public_image_upload_version",
-      "local_readback_at": "2026-11-14T18:58:49.642405+00:00"
     },
     {
       "id": "e0658254c603ba2ea23a13336c1e322b0e9ee5d5993b9ef560d3acb3d8aebb50",
@@ -286627,19 +285795,6 @@
       "sha256": "a2d0bd7613389ea1e17bb5caf6ba4fd6776f75f1c63cb1c70091edaf55b7783f",
       "kind": "wiki_public_image_upload_version",
       "local_readback_at": "2026-11-14T18:21:16.578287+00:00"
-    },
-    {
-      "id": "e3f0ee256546b8e711e623a81bcee22a1d47d403aa88c41fad5bd7cea18fed79",
-      "title": "File:Eric_Garchow_portrait.jpg",
-      "timestamp": "2026-10-30T16:05:08Z",
-      "url": "https://wiki.swccg.com/images/8/8b/Eric_Garchow_portrait.jpg",
-      "sha1": "0a510890988257faa091f4e7933757570db9aefc",
-      "bytes": 83682,
-      "mime": "image/jpeg",
-      "current": 1,
-      "sha256": "73ab4c872abfe344c4814b994f424169017266f54c6855a02f90c3a7c3634bad",
-      "kind": "wiki_public_image_upload_version",
-      "local_readback_at": "2026-11-14T19:01:13.666814+00:00"
     },
     {
       "id": "e3f41836a6f8bbf280a2d1453829ea4bea6a5eae9d3ead322b8cd5e3f88269a8",
@@ -292596,19 +291751,6 @@
       "local_readback_at": "2026-11-14T18:54:24.716483+00:00"
     },
     {
-      "id": "e8f151b3f5528375d078ad2254b1889889cf541316f3430d2ebb8c46cb58f7cb",
-      "title": "File:Chris_Libey_Facebook_portrait.jpg",
-      "timestamp": "2026-10-30T17:47:24Z",
-      "url": "https://wiki.swccg.com/images/9/90/Chris_Libey_Facebook_portrait.jpg",
-      "sha1": "8a1ab538d343137ac2783da76888d63a652e2eb3",
-      "bytes": 214160,
-      "mime": "image/jpeg",
-      "current": 1,
-      "sha256": "0038aa580d7a2201e3626236e7f0775be4f882896c6528617b000c6faae2b99a",
-      "kind": "wiki_public_image_upload_version",
-      "local_readback_at": "2026-11-14T18:51:49.879405+00:00"
-    },
-    {
       "id": "e8f1c5894baa391f32e123bc8b93570f0446ceba03b3415450e5cf5c17700883",
       "title": "File:2011_Match_Play_Championship_Day_1_Patrick_Johnson_DS.png",
       "timestamp": "2026-10-29T18:03:14Z",
@@ -294141,19 +293283,6 @@
       "sha256": "a278423f6afb9f3e52794555ab0bfb6442187e9725f81b62ec82c07112b0c878",
       "kind": "wiki_public_image_upload_version",
       "local_readback_at": "2026-11-14T18:11:21.688877+00:00"
-    },
-    {
-      "id": "ea206d251822d16ea6db83c470e1cdb9afa4fca195a6f145ee45c19e7ffc5da8",
-      "title": "File:Eric_Olson_portrait.jpg",
-      "timestamp": "2026-11-04T05:28:14Z",
-      "url": "https://wiki.swccg.com/images/8/81/Eric_Olson_portrait.jpg",
-      "sha1": "cdbc882e6d1cb0b2771043476b28eb421e2b9373",
-      "bytes": 17713,
-      "mime": "image/jpeg",
-      "current": 1,
-      "sha256": "6fd8f5b09b0a200177e60bf1b41859ec68ab1bbceff9787a2aaad8d104719da7",
-      "kind": "wiki_public_image_upload_version",
-      "local_readback_at": "2026-11-14T19:01:13.944246+00:00"
     },
     {
       "id": "ea2123ff85480e75e549d30862ffa0c77cf30e98b993059697def27c5f450530",
@@ -299629,19 +298758,6 @@
       "local_readback_at": "2026-11-14T18:18:54.156053+00:00"
     },
     {
-      "id": "ee92b60f4eaedcb7657156059005f48c23a9f1a13f4079420c22587d0fdd9235",
-      "title": "File:Craig_Spaid_Bravo_Squadron_shirt.jpg",
-      "timestamp": "2026-10-29T23:38:47Z",
-      "url": "https://wiki.swccg.com/images/7/75/Craig_Spaid_Bravo_Squadron_shirt.jpg",
-      "sha1": "9fa13451159b2ae9b337b081008af2d3f982319d",
-      "bytes": 314347,
-      "mime": "image/jpeg",
-      "current": 1,
-      "sha256": "915c75a84da97fc2019ef3fb362358179970ce7491e91c69b4d60d1b3880de20",
-      "kind": "wiki_public_image_upload_version",
-      "local_readback_at": "2026-11-14T18:54:09.493764+00:00"
-    },
-    {
       "id": "ee95f9055a4e5781a48ef812de6f6c6f192c7b4fcd1986d6b3942d21600e3cca",
       "title": "File:2011_Match_Play_Championship_Day_1_Paul_Schumann_DS.png",
       "timestamp": "2026-10-29T18:03:28Z",
@@ -302877,19 +301993,6 @@
       "sha256": "b52a74eb77b8363b4613a2c41c0cb6999be91667c3854f42228242002fecab1b",
       "kind": "wiki_public_image_upload_version",
       "local_readback_at": "2026-11-14T18:53:44.957281+00:00"
-    },
-    {
-      "id": "f1466130c3893cc9e34a1b7eed2b869c6311966451d29e83dfbd23c597003376",
-      "title": "File:Jean-Luc_Simard_2026.jpg",
-      "timestamp": "2026-10-31T03:08:47Z",
-      "url": "https://wiki.swccg.com/images/a/a0/Jean-Luc_Simard_2026.jpg",
-      "sha1": "15bf785d518d0bae4fe3a0af300f6c24e418698e",
-      "bytes": 131787,
-      "mime": "image/jpeg",
-      "current": 1,
-      "sha256": "b18ff1eb6d0d44624f837cc0bd25dc000b491c76a08fe3fd164c5619be224954",
-      "kind": "wiki_public_image_upload_version",
-      "local_readback_at": "2026-11-14T18:11:58.447883+00:00"
     },
     {
       "id": "f146f5d00b1bd628efb50cdda1ba0978bb9304addbfbc598656942d830cc8747",
@@ -310484,19 +309587,6 @@
       "local_readback_at": "2026-11-14T18:43:16.689656+00:00"
     },
     {
-      "id": "f7a9c2cc3094cd8bc8b186d576d3eb7110041484b67b0e8d54c3e356f6223233",
-      "title": "File:Doug_Faust_Facebook_portrait.jpg",
-      "timestamp": "2026-10-31T03:52:33Z",
-      "url": "https://wiki.swccg.com/images/7/78/Doug_Faust_Facebook_portrait.jpg",
-      "sha1": "df91386014b385898b668e276c1ea69a2579e272",
-      "bytes": 42019,
-      "mime": "image/jpeg",
-      "current": 1,
-      "sha256": "ba5254684f8a72e57f7a8e9c83eddab3b8fcec715c4b430937c0ffbe3bddc45c",
-      "kind": "wiki_public_image_upload_version",
-      "local_readback_at": "2026-11-14T18:58:52.624176+00:00"
-    },
-    {
       "id": "f7ae599a6a15abe5a91c922c99f470ffb85c3d5a5c62026e07aecd11ddcca2d0",
       "title": "File:Endor-D-itsanoldercode-hires.webp",
       "timestamp": "2026-11-12T22:48:09Z",
@@ -311953,19 +311043,6 @@
       "local_readback_at": "2026-11-14T18:19:07.845235+00:00"
     },
     {
-      "id": "f8fae09d31bf48e6f48977b1e43fcb330d9137010e1341206571cbce5541882f",
-      "title": "File:Butch_Branscome_portrait.jpg",
-      "timestamp": "2026-10-30T16:05:15Z",
-      "url": "https://wiki.swccg.com/images/e/ef/Butch_Branscome_portrait.jpg",
-      "sha1": "f3afa42423360d56789130881228a386d3214b37",
-      "bytes": 28458,
-      "mime": "image/jpeg",
-      "current": 1,
-      "sha256": "3b94beae9aa55c761d34273536c7a0f5eba6ce6d951c0cb55c1b5a8a47f2f859",
-      "kind": "wiki_public_image_upload_version",
-      "local_readback_at": "2026-11-14T18:50:31.063294+00:00"
-    },
-    {
       "id": "f8fd4938d302e85d63046e9d10f894db2059ccdf984851a39ad1f1748be1b39d",
       "title": "File:Hoth-D-lightsaberdeficiency-hires.webp",
       "timestamp": "2026-11-12T19:35:15Z",
@@ -312486,19 +311563,6 @@
       "local_readback_at": "2026-11-14T18:12:29.562132+00:00"
     },
     {
-      "id": "f96a0b6e0903cfd6e0dc6c863ed44f0ef09e96dd8f655db6c20cdbaa6165e3af",
-      "title": "File:Geert_Van_Slambrouck_Facebook_portrait.jpg",
-      "timestamp": "2026-10-30T17:29:49Z",
-      "url": "https://wiki.swccg.com/images/c/c3/Geert_Van_Slambrouck_Facebook_portrait.jpg",
-      "sha1": "7bf8d36ca52bc6fcee5280a42b64bc1ea05f8c96",
-      "bytes": 728303,
-      "mime": "image/jpeg",
-      "current": 1,
-      "sha256": "a3083a13f306a92f27103c5f66c135516fe529cfb323662bf2a37141429d5ed6",
-      "kind": "wiki_public_image_upload_version",
-      "local_readback_at": "2026-11-14T19:01:19.265810+00:00"
-    },
-    {
       "id": "f971140a1d62ac30c82f63b69b807ebe395ee17b2fa1cf33667bbb25715df119",
       "title": "File:JP-D-wittin.gif",
       "timestamp": "2026-09-22T14:50:39Z",
@@ -312731,19 +311795,6 @@
       "sha256": "cdd66a78d24c8c7c8efa19d4927b0375620de4bf1b826549c7c1377256e7a270",
       "kind": "wiki_public_image_upload_version",
       "local_readback_at": "2026-11-14T19:02:25.403555+00:00"
-    },
-    {
-      "id": "f9a0fda37820841607135f46aed973e9102abc6f430195aa491272d702d2fe7c",
-      "title": "File:Brian_Cano_portrait.jpg",
-      "timestamp": "2026-11-04T14:33:44Z",
-      "url": "https://wiki.swccg.com/images/1/19/Brian_Cano_portrait.jpg",
-      "sha1": "370f306e14a7c1bbb16b5806c44b4f59aa1a7700",
-      "bytes": 375446,
-      "mime": "image/jpeg",
-      "current": 1,
-      "sha256": "6f7b89bfba31ac12a39fdbc33c3cdc5a3ea73740416c2f9b8008350de935ed25",
-      "kind": "wiki_public_image_upload_version",
-      "local_readback_at": "2026-11-14T18:50:28.088702+00:00"
     },
     {
       "id": "f9a36bdf05bf21863ee2174325a70533d429367d51ec9142010974a3f1d8cf52",
@@ -318414,19 +317465,6 @@
       "local_readback_at": "2026-11-14T18:16:55.869829+00:00"
     },
     {
-      "id": "fe8284f77157021ae5880c688338701d1274026aa118a33336433e90755ae8fd",
-      "title": "File:Derek_Hawkesworth_Facebook_portrait.jpg",
-      "timestamp": "2026-10-30T17:17:26Z",
-      "url": "https://wiki.swccg.com/images/d/d4/Derek_Hawkesworth_Facebook_portrait.jpg",
-      "sha1": "a975da02ccdc8662f280e1f0346e454feed0c37f",
-      "bytes": 144777,
-      "mime": "image/jpeg",
-      "current": 1,
-      "sha256": "1ddab9d9878b49af4be4aaec8491ca84320dd767c88bba3df99cce81662d7736",
-      "kind": "wiki_public_image_upload_version",
-      "local_readback_at": "2026-11-14T18:58:52.429495+00:00"
-    },
-    {
       "id": "fe836ff1cce69f7db808fc6db68d24d0658bbf2f38e7695fb716c5fa701ac5e7",
       "title": "File:2011_Match_Play_Championship_Day_1_Brian_Hollingworth_LS.png",
       "timestamp": "2026-10-29T17:59:55Z",
@@ -321216,11 +320254,6 @@
       "bytes": 114340,
       "sha1": "9797ff121bbb42148c1dd6f22e97751dc02fdbfe"
     },
-    "fa14df1c306996f5b2582d0750e0b5f89adc8ad87f3fae0f862c095019284e8c": {
-      "path": "preservation/complete-image-part1-20261114T191008Z/objects/fa14df1c306996f5b2582d0750e0b5f89adc8ad87f3fae0f862c095019284e8c",
-      "bytes": 7218,
-      "sha1": "9ad4a6ba5af7c5e6898f64d6a4e82bb047725ed8"
-    },
     "65304d4d2cf0f9e77a9ac3625f4ff1e95f1d8a38cc8e2fa543e8e3c23421a162": {
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/65304d4d2cf0f9e77a9ac3625f4ff1e95f1d8a38cc8e2fa543e8e3c23421a162",
       "bytes": 176353,
@@ -321425,11 +320458,6 @@
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/69b000c7d25e2a0ec018cdb5408e96f0e118a4c74e44bbd4fc68e4cb220c4851",
       "bytes": 92771,
       "sha1": "29b77cc314ceddd16cdee5f2aac42f5338689d46"
-    },
-    "ec21ff17682989d47f285e6d103f703ca5bd0dd5a503f8e8b8ddd29d874bf8f5": {
-      "path": "preservation/complete-image-part1-20261114T191008Z/objects/ec21ff17682989d47f285e6d103f703ca5bd0dd5a503f8e8b8ddd29d874bf8f5",
-      "bytes": 555603,
-      "sha1": "4226c061ec92c89f3c61df76cdd705115e0af3a5"
     },
     "b279db5766505459d69a3182478c1776958317e9c7ce38cff55d6edec451c8ca": {
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/b279db5766505459d69a3182478c1776958317e9c7ce38cff55d6edec451c8ca",
@@ -322166,11 +321194,6 @@
       "bytes": 364975,
       "sha1": "02ae03589eda9472587963f688f2f15c6c083d75"
     },
-    "b17a84bb5ca3d58eebdeb80005b03fa69efee2e93f1ddce90eb02e40c5af0383": {
-      "path": "preservation/complete-image-part1-20261114T191008Z/objects/b17a84bb5ca3d58eebdeb80005b03fa69efee2e93f1ddce90eb02e40c5af0383",
-      "bytes": 30393,
-      "sha1": "07d907feb08818ed2ee83ffe8ef12172034b27e5"
-    },
     "71420505b68dc7ca66171958439ba1ef2ad40b2276a03881e75da00db5f0f037": {
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/71420505b68dc7ca66171958439ba1ef2ad40b2276a03881e75da00db5f0f037",
       "bytes": 113588,
@@ -322410,11 +321433,6 @@
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/0f073fafaee4de4fff91e4b8e9b9b977ca231b1eb6438123d35527c15fefe14e",
       "bytes": 667559,
       "sha1": "0fba0176600db2a878fb4b551dca6400a7e8bf14"
-    },
-    "956921b11f8666d039693c0e7226a14fb12c1ac45498fe63cd886582f0367e03": {
-      "path": "preservation/complete-image-part1-20261114T191008Z/objects/956921b11f8666d039693c0e7226a14fb12c1ac45498fe63cd886582f0367e03",
-      "bytes": 27691,
-      "sha1": "76e72f7f9de0d2813f028daabe7f328dcbc6e9c7"
     },
     "16f68dc0ecec42add359505a46b7d475b0fcce0830743a1f6f75e9b49c0f2b02": {
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/16f68dc0ecec42add359505a46b7d475b0fcce0830743a1f6f75e9b49c0f2b02",
@@ -327316,11 +326334,6 @@
       "bytes": 955510,
       "sha1": "88a89d4ea81d895d065af0e1724beec0cf9b7725"
     },
-    "ecb1e6fc15caf3c703cba20130cefbb6ef5683d79e75815a36235ff8a35c95f3": {
-      "path": "preservation/complete-image-part1-20261114T191008Z/objects/ecb1e6fc15caf3c703cba20130cefbb6ef5683d79e75815a36235ff8a35c95f3",
-      "bytes": 39016,
-      "sha1": "a8ef79e57806f55fddf37571f191ed7d28da04ca"
-    },
     "5b77fc00adb33a2a527dd9bacfe880cde4139edd40eeaab05b59a5dc79c04496": {
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/5b77fc00adb33a2a527dd9bacfe880cde4139edd40eeaab05b59a5dc79c04496",
       "bytes": 128118,
@@ -328546,11 +327559,6 @@
       "bytes": 196008,
       "sha1": "b3e9edd68892c1713d41a8c6f4fc62bc6056060c"
     },
-    "472ff78caba506a51147c689b2c028ad2d50ff7e6da2c709401998065d18f17e": {
-      "path": "preservation/complete-image-part1-20261114T191008Z/objects/472ff78caba506a51147c689b2c028ad2d50ff7e6da2c709401998065d18f17e",
-      "bytes": 3029,
-      "sha1": "b563378144855a54465f1c70b0149eba4e1276e4"
-    },
     "c2d0355f77f27171dd7f1742d3400906ce06fcb535844a4cf12bfe7ec34a07a6": {
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/c2d0355f77f27171dd7f1742d3400906ce06fcb535844a4cf12bfe7ec34a07a6",
       "bytes": 162601,
@@ -329760,11 +328768,6 @@
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/425752faf671f31f1d56ccf1ef9132120cf348cfde0af93a388eb65f03da4cc5",
       "bytes": 30776,
       "sha1": "f49c538a771bd6e68e575388fdf1f519d1f66ec4"
-    },
-    "ffcaa42c899d7aab5234df7370622d693f97adb9db462d0e7fd2173a9d125634": {
-      "path": "preservation/complete-image-part1-20261114T191008Z/objects/ffcaa42c899d7aab5234df7370622d693f97adb9db462d0e7fd2173a9d125634",
-      "bytes": 7137,
-      "sha1": "00b3e4355d90031c5f15c1f71e465dafefaa205d"
     },
     "d9ee0f1cdcf8a5ca9789e5bc1cffc534b188ad98be2f333856f36b7fa99115c7": {
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/d9ee0f1cdcf8a5ca9789e5bc1cffc534b188ad98be2f333856f36b7fa99115c7",
@@ -333076,11 +332079,6 @@
       "bytes": 632530,
       "sha1": "1cfa8f4edcfa62f7555855e5f59004915a29ff1b"
     },
-    "64b17207ff344134dfae6d38c40d7aad1b3ba9fd36b91c1e23d9bb8a802571d4": {
-      "path": "preservation/complete-image-part1-20261114T191008Z/objects/64b17207ff344134dfae6d38c40d7aad1b3ba9fd36b91c1e23d9bb8a802571d4",
-      "bytes": 9799,
-      "sha1": "11490947395117f5f6c5c8ffe69873c8b8982665"
-    },
     "82409d7b860360ae7a81ae64944e4a13d41a1d5704d34321793047c17ec0af45": {
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/82409d7b860360ae7a81ae64944e4a13d41a1d5704d34321793047c17ec0af45",
       "bytes": 46115,
@@ -334495,11 +333493,6 @@
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/00bc1e0c7f72dc6386380c457a707fbc5509df4050587161653912d9a5fa06ec",
       "bytes": 100110,
       "sha1": "279df0acee2bbac626b96719db00683863256613"
-    },
-    "a21df7db391dffce556acaf184ed04b133199747c55504315a0b1497d5ec2c40": {
-      "path": "preservation/complete-image-part1-20261114T191008Z/objects/a21df7db391dffce556acaf184ed04b133199747c55504315a0b1497d5ec2c40",
-      "bytes": 141254,
-      "sha1": "fd6a070a188d73d8331268c7697b94cf64fe44e3"
     },
     "50d9c395ce6679cefc4d71da03e281072c31169fbe7adb779af5895aa8b4b7fd": {
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/50d9c395ce6679cefc4d71da03e281072c31169fbe7adb779af5895aa8b4b7fd",
@@ -338656,20 +337649,10 @@
       "bytes": 1046453,
       "sha1": "e36b2a8341435865067f148386fd099da0a6a4a5"
     },
-    "eadcd34403d1d8cf1870ac1908ddf0c1717cc3cc7adeaab4bb66266b156804cc": {
-      "path": "preservation/complete-image-part1-20261114T191008Z/objects/eadcd34403d1d8cf1870ac1908ddf0c1717cc3cc7adeaab4bb66266b156804cc",
-      "bytes": 3187,
-      "sha1": "368b65333c563cd4fe0b7b3dbb6b5fb6e49d15a4"
-    },
     "f401b4c45e9caa9ee79795a49aafd00813644fdcf11f98c990a4316a9fb75dc9": {
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/f401b4c45e9caa9ee79795a49aafd00813644fdcf11f98c990a4316a9fb75dc9",
       "bytes": 1134188,
       "sha1": "09f3c590ce20abc97317ef1bced2469981efea80"
-    },
-    "44dd4c98d34d0d9031c64b5c1cd4ad04908acf75befefc4c056d9c7877a39d6a": {
-      "path": "preservation/complete-image-part1-20261114T191008Z/objects/44dd4c98d34d0d9031c64b5c1cd4ad04908acf75befefc4c056d9c7877a39d6a",
-      "bytes": 30186,
-      "sha1": "f237342f35a80cd017982c5ca69623dc433dfa29"
     },
     "a5aefffdb04f533898ea360aafbec1f85c274886355f712243964de4aeaa3a21": {
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/a5aefffdb04f533898ea360aafbec1f85c274886355f712243964de4aeaa3a21",
@@ -342135,11 +341118,6 @@
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/8d16ad5889d542c5c2a195065810a7cfa01ce3fbd152040761a6784ac3a691f8",
       "bytes": 172173,
       "sha1": "98d27314db8c7c70156c3d9f2ac296f5b49593ba"
-    },
-    "4a86f94fc31c034dddb080bcb879a413a5a4f6b591255b2ffdb805a919921897": {
-      "path": "preservation/complete-image-part1-20261114T191008Z/objects/4a86f94fc31c034dddb080bcb879a413a5a4f6b591255b2ffdb805a919921897",
-      "bytes": 117624,
-      "sha1": "ea8ed6a84cb1623943548f1960a07f8975936444"
     },
     "c862681fca2b70cf7b05713994e5d600a54815dc9aededda0144893a496f90b4": {
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/c862681fca2b70cf7b05713994e5d600a54815dc9aededda0144893a496f90b4",
@@ -345906,11 +344884,6 @@
       "bytes": 111298,
       "sha1": "a5fefd43fff9872a46aefafded2b59dd657449fa"
     },
-    "e0a9a58d93c240e73bfee6fd8a6225343d62dd826ab6220a3cf5f1153757ed6b": {
-      "path": "preservation/complete-image-part1-20261114T191008Z/objects/e0a9a58d93c240e73bfee6fd8a6225343d62dd826ab6220a3cf5f1153757ed6b",
-      "bytes": 26839,
-      "sha1": "759214fcdc84936303da3b2c2f5755190c8d9a38"
-    },
     "68e16481c76124a1023bb31cfcae5caafe292d4bba4d1854e2a9b5d9bf73dd59": {
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/68e16481c76124a1023bb31cfcae5caafe292d4bba4d1854e2a9b5d9bf73dd59",
       "bytes": 1314040,
@@ -346965,11 +345938,6 @@
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/06bc6278238b942fa5f40df7cb5858f6e5d2e842d582fb99af248943fc03fc97",
       "bytes": 48818,
       "sha1": "83f29bad67f83dd85231f835420a103535fc6959"
-    },
-    "94a2f063f249a9f6e0b715eafedb6922446a04e4726020cbe41fda7ed1386dde": {
-      "path": "preservation/complete-image-part1-20261114T191008Z/objects/94a2f063f249a9f6e0b715eafedb6922446a04e4726020cbe41fda7ed1386dde",
-      "bytes": 107192,
-      "sha1": "7931f0a59b8798b3a8cf881773236e7a1044918f"
     },
     "3483b422ec6f6cc04f1a4c7f43cec8e9aadb257fabbf02026113bf37f18a451b": {
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/3483b422ec6f6cc04f1a4c7f43cec8e9aadb257fabbf02026113bf37f18a451b",
@@ -348311,11 +347279,6 @@
       "bytes": 396543,
       "sha1": "9372eb53def1f12d7ae62d345724deef4b6c4e43"
     },
-    "c203f55e8630e8515cd2c8bf06437bc133aa7e5589b6f1255b6a3acb8aa9694d": {
-      "path": "preservation/complete-image-part1-20261114T191008Z/objects/c203f55e8630e8515cd2c8bf06437bc133aa7e5589b6f1255b6a3acb8aa9694d",
-      "bytes": 52030,
-      "sha1": "51b25d32bcaea60916639d496abd249653aaa1e2"
-    },
     "9de2d441d016ad68a441055862b89d70d8d609c060a7faf34b55478770863380": {
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/9de2d441d016ad68a441055862b89d70d8d609c060a7faf34b55478770863380",
       "bytes": 387359,
@@ -349246,11 +348209,6 @@
       "bytes": 60415,
       "sha1": "14e2738f3b369822b38c70b77c5918997eccbf3b"
     },
-    "9e919147b2f3bcf4140485634b501b491c0f090cde3293b94e504df71767abb9": {
-      "path": "preservation/complete-image-part1-20261114T191008Z/objects/9e919147b2f3bcf4140485634b501b491c0f090cde3293b94e504df71767abb9",
-      "bytes": 81526,
-      "sha1": "49ed8da4f8bfd3ff4cc8e3267fac49579702fe59"
-    },
     "dad23eb6602964a25627aafe0a503bcb7bc1d120291d65948f95cf37e3bd568d": {
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/dad23eb6602964a25627aafe0a503bcb7bc1d120291d65948f95cf37e3bd568d",
       "bytes": 54541,
@@ -349465,11 +348423,6 @@
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/7479a036e29da7206317d583c433a217d0b5f634f26838422d86e368c7bcf2f1",
       "bytes": 842176,
       "sha1": "6b26f7d5ed77778a8ec4f7602adafe51440c565f"
-    },
-    "ae518e4d227cb8bdf9cd2373055dfb2ece934e08e710a2c279680b94ed8d836d": {
-      "path": "preservation/complete-image-part1-20261114T191008Z/objects/ae518e4d227cb8bdf9cd2373055dfb2ece934e08e710a2c279680b94ed8d836d",
-      "bytes": 3572,
-      "sha1": "745d503b5dc217cf1f2d41c0aff726c68a863bbd"
     },
     "937abd0babc8ae7cffe9368015a8035a36cf31ac46fb1257f9183e0f315c06a2": {
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/937abd0babc8ae7cffe9368015a8035a36cf31ac46fb1257f9183e0f315c06a2",
@@ -350170,11 +349123,6 @@
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/045d3c5232dbe3fccb870e273c58344451eb5c234dadd80ac4bff78dee8e79fc",
       "bytes": 150248,
       "sha1": "b7c494844cbf88219b8820f77767a1f81b430f61"
-    },
-    "3b9c8e4ba5189329b812d61abea8442bf6f0085c02adc767f6880d149505d06a": {
-      "path": "preservation/complete-image-part1-20261114T191008Z/objects/3b9c8e4ba5189329b812d61abea8442bf6f0085c02adc767f6880d149505d06a",
-      "bytes": 6441,
-      "sha1": "ca3da0930071295742502a469bced36917499982"
     },
     "16afdd3b1603acfc7bf43af1cc88fcb1e9c174a4120a1542640e249acbeb21ab": {
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/16afdd3b1603acfc7bf43af1cc88fcb1e9c174a4120a1542640e249acbeb21ab",
@@ -350896,11 +349844,6 @@
       "bytes": 282179,
       "sha1": "8a7aa21b8435fec377583919087ac6c9b181900c"
     },
-    "f78663a814a463dfcbd3dbe11f6c61d43c8ef3fd47f48d58a82d994c6b0f14aa": {
-      "path": "preservation/complete-image-part1-20261114T191008Z/objects/f78663a814a463dfcbd3dbe11f6c61d43c8ef3fd47f48d58a82d994c6b0f14aa",
-      "bytes": 187437,
-      "sha1": "f53fedcc44cb8844b556771a411307b81aab522e"
-    },
     "e329152fb2032bde3f7b09abc41b8fb4093dd67b02990687e6c443cac9b61c04": {
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/e329152fb2032bde3f7b09abc41b8fb4093dd67b02990687e6c443cac9b61c04",
       "bytes": 100949,
@@ -351615,11 +350558,6 @@
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/d20de32f62e8373e0dc81d63f4a1769501aefd99c0bf99da28804c56bb349237",
       "bytes": 87902,
       "sha1": "ba572996437a61a67ba4298a57c3c17e91792487"
-    },
-    "50655d836e4ca1910215ddd357fd254f156d6c4a801be04638a6464671f952c2": {
-      "path": "preservation/complete-image-part1-20261114T191008Z/objects/50655d836e4ca1910215ddd357fd254f156d6c4a801be04638a6464671f952c2",
-      "bytes": 2908,
-      "sha1": "77f1bb354c17649bb597309c2958260803d0bbbe"
     },
     "c99a206ae1db633ae2b91f23505c90ae722984c86a2bbd84ba084c20de5b4249": {
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/c99a206ae1db633ae2b91f23505c90ae722984c86a2bbd84ba084c20de5b4249",
@@ -353271,11 +352209,6 @@
       "bytes": 1439625,
       "sha1": "ba9815112df183539e68dc22a53c03cb1b9f864c"
     },
-    "4d1c158c35447044e56eacbc890132d77db3cc68445e4d1210b15e9628985141": {
-      "path": "preservation/complete-image-part1-20261114T191008Z/objects/4d1c158c35447044e56eacbc890132d77db3cc68445e4d1210b15e9628985141",
-      "bytes": 196850,
-      "sha1": "77c9b05c35857c860f681267cee7fcc0e14fca96"
-    },
     "dedf3453a5750add9abdd9b4c235104ecfebdbb8e9a31ea8869a50354b2618cd": {
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/dedf3453a5750add9abdd9b4c235104ecfebdbb8e9a31ea8869a50354b2618cd",
       "bytes": 1983,
@@ -353510,11 +352443,6 @@
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/4b8b4edab938004e0815052f705acf03ee2ac4e714baf2ac562e763fc114f11b",
       "bytes": 512017,
       "sha1": "1733b2d5006449ee89abec4f0ec2d38fa0ebf506"
-    },
-    "6f925df88ccc2a3a7a480a0c7aa8399fda249aa654eecfc524110be53303f7ee": {
-      "path": "preservation/complete-image-part1-20261114T191008Z/objects/6f925df88ccc2a3a7a480a0c7aa8399fda249aa654eecfc524110be53303f7ee",
-      "bytes": 30193,
-      "sha1": "a2fa9fee533088ffa29c67fb2d7cfc7eacc2e5e2"
     },
     "57c4517be696544ddaea126db89d2b507ee148c0e057c214bfb2f11482ffa110": {
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/57c4517be696544ddaea126db89d2b507ee148c0e057c214bfb2f11482ffa110",
@@ -355906,11 +354834,6 @@
       "bytes": 77007,
       "sha1": "445cc072f370c19c352b9a717a4590b1400856f9"
     },
-    "6300ade6fc69036e9df8a61a68a4e7d0e723f05c0281fc0e7aab35d528219c00": {
-      "path": "preservation/complete-image-part1-20261114T191008Z/objects/6300ade6fc69036e9df8a61a68a4e7d0e723f05c0281fc0e7aab35d528219c00",
-      "bytes": 56869,
-      "sha1": "d453d15b08fe513e7ab2fe55eb838c6ea63ed081"
-    },
     "a70cfeee69d3957d9fb57e794c0dad006d6b5e58ee553cfb8836a70ed92fe213": {
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/a70cfeee69d3957d9fb57e794c0dad006d6b5e58ee553cfb8836a70ed92fe213",
       "bytes": 80626,
@@ -356310,11 +355233,6 @@
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/c1314f44b00ac4e6322b7a5a296f6e54a8ad67644556725dbab002c8487c7732",
       "bytes": 418997,
       "sha1": "3a3ee5afcd96a081a9ae73b683a4001c93ad862c"
-    },
-    "368bf3345303c7e8230f6783d109259eca1cfa0c3db3c894df6da2da801966e1": {
-      "path": "preservation/complete-image-part1-20261114T191008Z/objects/368bf3345303c7e8230f6783d109259eca1cfa0c3db3c894df6da2da801966e1",
-      "bytes": 384569,
-      "sha1": "488b493d5a8a8f38743e4359ef129714da22372a"
     },
     "f83c5f2cb2e4a8fd3bcaca9321b767dbfbc5c0af2af3eb9b6990b637d2d76afa": {
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/f83c5f2cb2e4a8fd3bcaca9321b767dbfbc5c0af2af3eb9b6990b637d2d76afa",
@@ -359030,11 +357948,6 @@
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/03b9cb30deb858f17e89d325fc962a9c15084bced2ed04bbcfd60db6d0b1d1dd",
       "bytes": 93508,
       "sha1": "49addebb0abbd92bdf02f80e2bdb5bce02e15719"
-    },
-    "17e23c94b2c2b595ac4ca2de88867bd5ba8759c5a293d28e0f9f7ed978d63d26": {
-      "path": "preservation/complete-image-part1-20261114T191008Z/objects/17e23c94b2c2b595ac4ca2de88867bd5ba8759c5a293d28e0f9f7ed978d63d26",
-      "bytes": 174131,
-      "sha1": "1ae89dc7f721eac28ab7201f0be96ea94a3e7403"
     },
     "8d21ccc09c241181c5a05b91236318796f9fd89bb57302f6892814aaa5a95b8d": {
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/8d21ccc09c241181c5a05b91236318796f9fd89bb57302f6892814aaa5a95b8d",
@@ -364246,11 +363159,6 @@
       "bytes": 321854,
       "sha1": "55946d082b255202b488e39ef03edc66203ae042"
     },
-    "55e82d022a93581dc399f6b50c3001c13106f84521b8e0a1320712dccafc8ff6": {
-      "path": "preservation/complete-image-part1-20261114T191008Z/objects/55e82d022a93581dc399f6b50c3001c13106f84521b8e0a1320712dccafc8ff6",
-      "bytes": 20780,
-      "sha1": "27dc4539e157d39e3a4643c3405ae31094d3d57c"
-    },
     "0ae926679ef4c15e357dfbee0cd9791e300f7dcace2e364039ec8e54962039d8": {
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/0ae926679ef4c15e357dfbee0cd9791e300f7dcace2e364039ec8e54962039d8",
       "bytes": 1171820,
@@ -365166,11 +364074,6 @@
       "bytes": 3832,
       "sha1": "79c754fe699e03d5b0fade77b74531b408323dea"
     },
-    "8c53c4146b084ba655dba835891ab4a0ac62fba844aea0e9e5fa72d9a02c4abb": {
-      "path": "preservation/complete-image-part1-20261114T191008Z/objects/8c53c4146b084ba655dba835891ab4a0ac62fba844aea0e9e5fa72d9a02c4abb",
-      "bytes": 7554,
-      "sha1": "8a7ae1f5346f5e307211ae1a2013830776f73733"
-    },
     "06d6cf1cdb2b382a8825223650ac27dd1aabe4e78c89028d0d82bb29b3bacab0": {
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/06d6cf1cdb2b382a8825223650ac27dd1aabe4e78c89028d0d82bb29b3bacab0",
       "bytes": 60360,
@@ -365385,11 +364288,6 @@
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/4dcaeca1cfc74457c015ea44e9c9ce6dc05f27701d7e08c61a4b1c6ea146de96",
       "bytes": 1035910,
       "sha1": "4109e6f9a50389ca78556f36fb67f9c298bce3e8"
-    },
-    "f12a11788e5f12f62979bfa7b094ab72c28993543705fa4e6787b44aebc1af84": {
-      "path": "preservation/complete-image-part1-20261114T191008Z/objects/f12a11788e5f12f62979bfa7b094ab72c28993543705fa4e6787b44aebc1af84",
-      "bytes": 242703,
-      "sha1": "8b284e3c56e29ff319f986b86e40c383c33d7b41"
     },
     "8cadffe3d589152e9bd941a608543f8f1c40232bbe1c847d1709caf08d8b4882": {
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/8cadffe3d589152e9bd941a608543f8f1c40232bbe1c847d1709caf08d8b4882",
@@ -367771,11 +366669,6 @@
       "bytes": 310190,
       "sha1": "52f4677a3d9f5d8c269154ee669fbbd3783217b1"
     },
-    "394f16a89df54cdbc242c72ea5d556340a78cc68213c4af90b3c036676bae048": {
-      "path": "preservation/complete-image-part1-20261114T191008Z/objects/394f16a89df54cdbc242c72ea5d556340a78cc68213c4af90b3c036676bae048",
-      "bytes": 19172,
-      "sha1": "0a865000ae8217cae1d3d723fcb6c0eace2616cc"
-    },
     "9fc40b8dfd924e152b8a2d8154a2abb2b27fec631fa95980232d54b1726ca6f4": {
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/9fc40b8dfd924e152b8a2d8154a2abb2b27fec631fa95980232d54b1726ca6f4",
       "bytes": 155585,
@@ -368190,11 +367083,6 @@
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/bcabd61005670fd4593ddf8f2f4ec008d5a9acf542399399157c31cf903eaa78",
       "bytes": 1269986,
       "sha1": "1a36008041f6368f96ecd334ddfdfcfa985bed07"
-    },
-    "9e523592e87f186db53004b634c2f1c6e0cafd568e1a9302c831b4e8878bd4b2": {
-      "path": "preservation/complete-image-part1-20261114T191008Z/objects/9e523592e87f186db53004b634c2f1c6e0cafd568e1a9302c831b4e8878bd4b2",
-      "bytes": 22337,
-      "sha1": "7e0658005424b46de86ed140b1c6c26d1956cb56"
     },
     "1ad4384d5f128cfb5c0ee032b4da778185fb383fb55380d2f6f613bedece1038": {
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/1ad4384d5f128cfb5c0ee032b4da778185fb383fb55380d2f6f613bedece1038",
@@ -370381,11 +369269,6 @@
       "bytes": 925282,
       "sha1": "1fbd186306495ca706875fb2a0356468e1e726cf"
     },
-    "78e3ec1ad399f2779be48169c74a565365f3e53ae1fd7ab3fedaf7515d320be6": {
-      "path": "preservation/complete-image-part1-20261114T191008Z/objects/78e3ec1ad399f2779be48169c74a565365f3e53ae1fd7ab3fedaf7515d320be6",
-      "bytes": 977277,
-      "sha1": "08aa59690fec132a3c88749d7dd4e54f1a6ac560"
-    },
     "aa4a6cad744a64f300b9e8ad5adf8fbfe2ff76556bc8b4c285365e9c04ff52c2": {
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/aa4a6cad744a64f300b9e8ad5adf8fbfe2ff76556bc8b4c285365e9c04ff52c2",
       "bytes": 202474,
@@ -371550,11 +370433,6 @@
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/546958d999f9220c7691718b1ad433b96c07d4d615f2f486c38a7e0da78ebafe",
       "bytes": 164384,
       "sha1": "309db69bca870bd317c2637cf5b6011251e6e0ca"
-    },
-    "04191fe4d9c58cf8682a8f6ba79f9d1f67af343c6c65dea0d8d932033e7ae4ba": {
-      "path": "preservation/complete-image-part1-20261114T191008Z/objects/04191fe4d9c58cf8682a8f6ba79f9d1f67af343c6c65dea0d8d932033e7ae4ba",
-      "bytes": 17519,
-      "sha1": "cd62d1524570f90f82a0829770b03a93b9504efd"
     },
     "d3bd902d1d21504bf704c1555a6a8de70967954e716f84f97d6046ae196e1c7e": {
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/d3bd902d1d21504bf704c1555a6a8de70967954e716f84f97d6046ae196e1c7e",
@@ -377136,11 +376014,6 @@
       "bytes": 201616,
       "sha1": "f1bf33daeea4f18897b5f2a71cfd16579149ed02"
     },
-    "31debd767cd80b9dd178cd02dd5813750f9cfd131d08283de6979b617ac73eb9": {
-      "path": "preservation/complete-image-part1-20261114T191008Z/objects/31debd767cd80b9dd178cd02dd5813750f9cfd131d08283de6979b617ac73eb9",
-      "bytes": 350608,
-      "sha1": "312d880636bdd022ae8b2952715e6eccb1c40bf7"
-    },
     "487660af78d5d1f010a89f6bbb8c455ed788d7288fca613ef49439adaadc27e3": {
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/487660af78d5d1f010a89f6bbb8c455ed788d7288fca613ef49439adaadc27e3",
       "bytes": 80014,
@@ -377935,11 +376808,6 @@
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/ebc8349de7a70df0bd5548f7f5c1cc0e65d892344d7c8bbfe50c5a457b9975ab",
       "bytes": 720279,
       "sha1": "8e137effa7dbc11776f731f927705b8a4e207592"
-    },
-    "3d2efa98ef391f6cb9517bbcd543b21e0214b8350e4f7f92dcc474de68dff6fc": {
-      "path": "preservation/complete-image-part1-20261114T191008Z/objects/3d2efa98ef391f6cb9517bbcd543b21e0214b8350e4f7f92dcc474de68dff6fc",
-      "bytes": 6846,
-      "sha1": "19e2c7c737459bc35947283835f6fd8508df2831"
     },
     "558e6a99b0142c0dc3714f572f72c153d0f5591b10e8daeb34e7c3d457887a3e": {
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/558e6a99b0142c0dc3714f572f72c153d0f5591b10e8daeb34e7c3d457887a3e",
@@ -380026,11 +378894,6 @@
       "bytes": 184116,
       "sha1": "b8e10cff82cf84f20e3569eb135f2c3b0b3d0035"
     },
-    "c89d00289ac49b031db5af7e739646fdd260ef7879752e731bb52d11598cd02a": {
-      "path": "preservation/complete-image-part1-20261114T191008Z/objects/c89d00289ac49b031db5af7e739646fdd260ef7879752e731bb52d11598cd02a",
-      "bytes": 8623,
-      "sha1": "96831cec5ce88f4eff07f9be26ae3aa733c556e2"
-    },
     "8e4986a93f3c0ac78cb90cb07385e2c27b21d629d88bc51b0ae54b968214a484": {
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/8e4986a93f3c0ac78cb90cb07385e2c27b21d629d88bc51b0ae54b968214a484",
       "bytes": 837814,
@@ -380340,11 +379203,6 @@
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/78ebd5bc8764ca5b325415847b35013359d72e7bc848271fba3e66f71a4b688f",
       "bytes": 199770,
       "sha1": "48c193331deaafb8cf41fd8154d2c3a129204332"
-    },
-    "0b4db8645a07da973a27049aea09137c13257f5077b3dfd20e3eac34e6cff228": {
-      "path": "preservation/complete-image-part1-20261114T191008Z/objects/0b4db8645a07da973a27049aea09137c13257f5077b3dfd20e3eac34e6cff228",
-      "bytes": 47759,
-      "sha1": "1964cf5e24f25c531e4bdd75889169d2ab88ed84"
     },
     "120e6bc25a509db5014ee36471108a9d8e824e857eaab95bb2a1170e899093f6": {
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/120e6bc25a509db5014ee36471108a9d8e824e857eaab95bb2a1170e899093f6",
@@ -380670,11 +379528,6 @@
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/4bebdd644b13f6604c060451d133edb49c55d48db28970fd695062ab836b211e",
       "bytes": 91797,
       "sha1": "4e0f59d507a0d4eb07acaec0eecfb7f1ed9e4004"
-    },
-    "041443eb948c5e95a0e047204edb42b591b0197467f774da6aa6f2225cce4e7d": {
-      "path": "preservation/complete-image-part1-20261114T191008Z/objects/041443eb948c5e95a0e047204edb42b591b0197467f774da6aa6f2225cce4e7d",
-      "bytes": 156789,
-      "sha1": "909da5fe782ec1a1745d572f58771147540a497a"
     },
     "49b356a2cf5e89cbd77bae7b2af9989da25d110fe9e6e94e71ef8f20135aeeee": {
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/49b356a2cf5e89cbd77bae7b2af9989da25d110fe9e6e94e71ef8f20135aeeee",
@@ -384646,11 +383499,6 @@
       "bytes": 93210,
       "sha1": "44ff3a48b1efeb423129247922b3da6815d1165e"
     },
-    "21aacdcd84e84b1456b24d72d7a7b1d662e7d420b2fff0c141b8ab374bcf9c4c": {
-      "path": "preservation/complete-image-part1-20261114T191008Z/objects/21aacdcd84e84b1456b24d72d7a7b1d662e7d420b2fff0c141b8ab374bcf9c4c",
-      "bytes": 86117,
-      "sha1": "f0598b3ae91ec07967765817cafa36c3b6b04fa6"
-    },
     "67568a561de33b0e95766fef8d70b01e166853e632f0bb3255dd3e4f375dcb04": {
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/67568a561de33b0e95766fef8d70b01e166853e632f0bb3255dd3e4f375dcb04",
       "bytes": 980270,
@@ -385620,11 +384468,6 @@
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/460f5fdeef8fc5a8e9cfd957ce4a1ea0580ca74d5742341a9e45b09078e2f7f6",
       "bytes": 613977,
       "sha1": "a1310a0bb0a2e4cae600423a1dddc98ec72b8115"
-    },
-    "c0bd1e1f05590e364bd20f1c7918036e184bce78865b9eb113df71334f1f8d77": {
-      "path": "preservation/complete-image-part1-20261114T191008Z/objects/c0bd1e1f05590e364bd20f1c7918036e184bce78865b9eb113df71334f1f8d77",
-      "bytes": 189193,
-      "sha1": "d28a4ebf725e3ab1173c6449e5753393cddb6a97"
     },
     "991e501ef31b3b874d6f7855b8064e94da4b11bf56a166d0ea8e1ed9c4cbac48": {
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/991e501ef31b3b874d6f7855b8064e94da4b11bf56a166d0ea8e1ed9c4cbac48",
@@ -388506,11 +387349,6 @@
       "bytes": 64783,
       "sha1": "b8bf5106314647e751c288e8d01f4c11b13a1f13"
     },
-    "77c301b8bad4382912acb298d353435bfdf63852afd2d8729c0f74f1a6a8ebca": {
-      "path": "preservation/complete-image-part1-20261114T191008Z/objects/77c301b8bad4382912acb298d353435bfdf63852afd2d8729c0f74f1a6a8ebca",
-      "bytes": 104902,
-      "sha1": "077047344a7818fc0280276c9f2aeda597b52e42"
-    },
     "151b4be7ad4218f3ae5b7a7eb7b423d29d70f4e7b8b7fc460484590c60d10c90": {
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/151b4be7ad4218f3ae5b7a7eb7b423d29d70f4e7b8b7fc460484590c60d10c90",
       "bytes": 45513,
@@ -389985,11 +388823,6 @@
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/d0c626885b3a8b45094b3c7408052cacd86990221fb6762f66be3740a79d2bf5",
       "bytes": 837773,
       "sha1": "8acb0b07069f9d3a10b85712d9364628c0988a88"
-    },
-    "01ae75113711fcb7883c4810bab1a3e306eee2b43c55d1fe3ec4d5d77db8d477": {
-      "path": "preservation/complete-image-part1-20261114T191008Z/objects/01ae75113711fcb7883c4810bab1a3e306eee2b43c55d1fe3ec4d5d77db8d477",
-      "bytes": 611806,
-      "sha1": "ed0d3ff07720964e6b676ac299af4eaf2f229978"
     },
     "8c774b5fc25357d994244794eae5a6e256c71c26f3c40dd25be966d2ca96fc68": {
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/8c774b5fc25357d994244794eae5a6e256c71c26f3c40dd25be966d2ca96fc68",
@@ -392396,11 +391229,6 @@
       "bytes": 2656,
       "sha1": "ef8e1ea6860ebec26745e3123b0c4d65c0633e88"
     },
-    "083a4ddddae63240d4fc16c50e8b35f9d51aea0c9b9578bbcfbe669778927c9c": {
-      "path": "preservation/complete-image-part1-20261114T191008Z/objects/083a4ddddae63240d4fc16c50e8b35f9d51aea0c9b9578bbcfbe669778927c9c",
-      "bytes": 68643,
-      "sha1": "304c88b69a38c98db0a0ff017c03aee78d080bb1"
-    },
     "93e9dc9800fa2be1684f0858b4b9ebc2504efdd33379b9bc7b78b2387a302ed6": {
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/93e9dc9800fa2be1684f0858b4b9ebc2504efdd33379b9bc7b78b2387a302ed6",
       "bytes": 87986,
@@ -393940,11 +392768,6 @@
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/935b6ba5871de968a2246ce978d4b9555e2d7a4d53c16f9adaca08df79845fc2",
       "bytes": 125649,
       "sha1": "2b1fc346eac1be377aff8a0c0c6593d2829938de"
-    },
-    "26f68d2b921437ed97f1cfce033de414f7aff6a60c60b1f2895d61f5f35dbcb6": {
-      "path": "preservation/complete-image-part1-20261114T191008Z/objects/26f68d2b921437ed97f1cfce033de414f7aff6a60c60b1f2895d61f5f35dbcb6",
-      "bytes": 44737,
-      "sha1": "09143ed68328fc0780544ab17d0a3a8d27db52e4"
     },
     "158de999f98939d710c14b981b4772b7f15b933f33b20789add4841d68b8ef08": {
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/158de999f98939d710c14b981b4772b7f15b933f33b20789add4841d68b8ef08",
@@ -395960,11 +394783,6 @@
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/2887860958ad142d9e543ba21906c20604f4611ab9fd2775684d2f2354dea40f",
       "bytes": 90841,
       "sha1": "34e385a11b12abdcf5cdd97f7dc9348045227a13"
-    },
-    "ef722d18195e555580e1e2a322a97f30a14ee0e7d2987944daf5f54c219d3f2c": {
-      "path": "preservation/complete-image-part1-20261114T191008Z/objects/ef722d18195e555580e1e2a322a97f30a14ee0e7d2987944daf5f54c219d3f2c",
-      "bytes": 641082,
-      "sha1": "eeaa2ff3414cfde5da73513685a8ca5b2442f4a1"
     },
     "100bb9320e6f8f9764bea1099e2302a5f2e5f74365a0d6c8d503665d6cc5fb48": {
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/100bb9320e6f8f9764bea1099e2302a5f2e5f74365a0d6c8d503665d6cc5fb48",
@@ -398636,11 +397454,6 @@
       "bytes": 83740,
       "sha1": "647d045499f6a6391a577fef3e83e62c86332020"
     },
-    "b7ce448808f380be3d29ff84b7a00bb40348485179bcac8d3ec2ccf9603bcf05": {
-      "path": "preservation/complete-image-part1-20261114T191008Z/objects/b7ce448808f380be3d29ff84b7a00bb40348485179bcac8d3ec2ccf9603bcf05",
-      "bytes": 12572,
-      "sha1": "c1fb5515d9014e1c73ac77f778bb642180d5b2d3"
-    },
     "cba39f350b2cdffdd3eb2526a08049adc0abeb4cd221e00c8687c7927032b182": {
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/cba39f350b2cdffdd3eb2526a08049adc0abeb4cd221e00c8687c7927032b182",
       "bytes": 1044742,
@@ -399330,11 +398143,6 @@
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/97c668ca86db0a6b89dc4c9fa84a9b77a50bb98960ab5d46425fc71b4ae05e3f",
       "bytes": 83457,
       "sha1": "f1b33a82bea939f387b440842412cfe98fe89124"
-    },
-    "15bef412d01e42bff64b882aa475053f2fe45e87e7ec12eec25f549d8b98bfdc": {
-      "path": "preservation/complete-image-part1-20261114T191008Z/objects/15bef412d01e42bff64b882aa475053f2fe45e87e7ec12eec25f549d8b98bfdc",
-      "bytes": 159420,
-      "sha1": "99b2ddedfba5da4fd8218251bc0ff92b418bc78e"
     },
     "3dbbbbaa6928e22653e7b45ab8c6563d10cb31431eb2a15b2b3660efce815030": {
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/3dbbbbaa6928e22653e7b45ab8c6563d10cb31431eb2a15b2b3660efce815030",
@@ -402736,11 +401544,6 @@
       "bytes": 75553,
       "sha1": "513ea7b4d25f604af0c4915c3773357267efd1bd"
     },
-    "81ccf26a688d0cf0e148337f52221b6bbdc200cf0c134b33de8e18ba7901884f": {
-      "path": "preservation/complete-image-part1-20261114T191008Z/objects/81ccf26a688d0cf0e148337f52221b6bbdc200cf0c134b33de8e18ba7901884f",
-      "bytes": 7583,
-      "sha1": "256c65520cfbda04dbf4c4da104119d9254d2c69"
-    },
     "75012ebee1d5526b7c901b1e50f232c1e63908d778b4c38c6796b233f5e14240": {
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/75012ebee1d5526b7c901b1e50f232c1e63908d778b4c38c6796b233f5e14240",
       "bytes": 66228,
@@ -404310,11 +403113,6 @@
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/ab84f096028e3293d1510c343db18c65da81ea47b0ab30158eeb86c7528efcfa",
       "bytes": 423501,
       "sha1": "9d8904420dc657c55de30d2ae95206027ece3d3c"
-    },
-    "a77751d8459feb01c027139b92618470d63728236ee911522b3921bcffe4fa96": {
-      "path": "preservation/complete-image-part1-20261114T191008Z/objects/a77751d8459feb01c027139b92618470d63728236ee911522b3921bcffe4fa96",
-      "bytes": 35345,
-      "sha1": "da19b450a3adab332ccf456affa4f4261aeb43a8"
     },
     "47ca143c954d8eebbf2786da9fdd4541f5864bb9aa297445c25f5461384614db": {
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/47ca143c954d8eebbf2786da9fdd4541f5864bb9aa297445c25f5461384614db",
@@ -405976,11 +404774,6 @@
       "bytes": 1310168,
       "sha1": "8f276e7998a0d54b0bc044a6a8688f3c94c1a091"
     },
-    "c3a8e3494efccf44e1f1a4dac9c979efbb92ea86fb3b3cd98f0efb7583bd92c6": {
-      "path": "preservation/complete-image-part1-20261114T191008Z/objects/c3a8e3494efccf44e1f1a4dac9c979efbb92ea86fb3b3cd98f0efb7583bd92c6",
-      "bytes": 106698,
-      "sha1": "b445f951a275eccc26aed42257b2cbd006bfecd7"
-    },
     "3217e2ad604016317622ff0601ad93d49446999fe7014015d293a7da29359a98": {
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/3217e2ad604016317622ff0601ad93d49446999fe7014015d293a7da29359a98",
       "bytes": 1047330,
@@ -406045,11 +404838,6 @@
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/cd8e573685cc75fd9d13a84e9456a8931e48e53e774cbfccba93cd8c8395e490",
       "bytes": 42052,
       "sha1": "c49a9d6cd6a14c96a9c5ff2b36fe569aff250e79"
-    },
-    "0a154289cba29d9d921bdf971c6fe580e45da7361847984f4ebd20377077fc37": {
-      "path": "preservation/complete-image-part1-20261114T191008Z/objects/0a154289cba29d9d921bdf971c6fe580e45da7361847984f4ebd20377077fc37",
-      "bytes": 207995,
-      "sha1": "d3dc5f476ade5862d090635d288f7123f3fda6dc"
     },
     "81ce2fd59ca0cb2e920c0b91460a9826d0a9918fc75978425188c17b0ed74afd": {
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/81ce2fd59ca0cb2e920c0b91460a9826d0a9918fc75978425188c17b0ed74afd",
@@ -408591,11 +407379,6 @@
       "bytes": 402776,
       "sha1": "9fd7f0e8e0fb4ddb158e9a50bef796779632e16e"
     },
-    "df2ddc8db0aa702456e26b0cbd09e89d5ab6ff1372633da8fbc6679099930544": {
-      "path": "preservation/complete-image-part1-20261114T191008Z/objects/df2ddc8db0aa702456e26b0cbd09e89d5ab6ff1372633da8fbc6679099930544",
-      "bytes": 6845,
-      "sha1": "577cfa2dee07eeca144fa3c17aac2a193ec397f9"
-    },
     "0b0d3073d0abd4e60ee660f10cf963fa3d5555abfaa03c53e948933a4315c66a": {
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/0b0d3073d0abd4e60ee660f10cf963fa3d5555abfaa03c53e948933a4315c66a",
       "bytes": 77495,
@@ -408690,11 +407473,6 @@
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/9836b8df7e7614f9a6299523def41939d0e07c5ae64b2986c5274f6bc9097b13",
       "bytes": 192200,
       "sha1": "fdcc7cec7f1e857ee41a84807bf2e8b691fddb3a"
-    },
-    "1fd892c62c68049d5d6cf63ad05b4e699270d99f19c1f3a2afae4ca877507afe": {
-      "path": "preservation/complete-image-part1-20261114T191008Z/objects/1fd892c62c68049d5d6cf63ad05b4e699270d99f19c1f3a2afae4ca877507afe",
-      "bytes": 12601,
-      "sha1": "a540e80bdcf528d04b3c80f4b60b289a9a84e55b"
     },
     "ca7e2c60d495ef6ec92d3589469f6b7bc4ab1ea0ffe45510eb46d6a614822f1d": {
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/ca7e2c60d495ef6ec92d3589469f6b7bc4ab1ea0ffe45510eb46d6a614822f1d",
@@ -409626,11 +408404,6 @@
       "bytes": 1226226,
       "sha1": "b0f53b2b8846f460de8eb0ad9a6bcf443855622f"
     },
-    "6d84d8a650500492f156b6d5fc284e4b7b15080e20793d710f3686f2722f0dd3": {
-      "path": "preservation/complete-image-part1-20261114T191008Z/objects/6d84d8a650500492f156b6d5fc284e4b7b15080e20793d710f3686f2722f0dd3",
-      "bytes": 38509,
-      "sha1": "c69e12e20c741524369954ec72f64aadc23e58cd"
-    },
     "898ce6669b06bf6d034d6d6d9ebdbfa65a87808d0d721ddadf75b35a859548f4": {
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/898ce6669b06bf6d034d6d6d9ebdbfa65a87808d0d721ddadf75b35a859548f4",
       "bytes": 303952,
@@ -410561,11 +409334,6 @@
       "bytes": 58313,
       "sha1": "c813d4afa2fc18e6f415dc279be6a2cb58882923"
     },
-    "a0d8089fff338dd643a59cb484e31fdbc1a5b88507c19c0bf82f0b401709230d": {
-      "path": "preservation/complete-image-part1-20261114T191008Z/objects/a0d8089fff338dd643a59cb484e31fdbc1a5b88507c19c0bf82f0b401709230d",
-      "bytes": 40502,
-      "sha1": "7b2b2661caa4d23aae71cf6cf6ba1a73c92015bd"
-    },
     "106e9de4a5286eba97b94c3fe87f7653f9b266edf3e893d8a13ee2b81d482a7d": {
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/106e9de4a5286eba97b94c3fe87f7653f9b266edf3e893d8a13ee2b81d482a7d",
       "bytes": 975552,
@@ -410670,11 +409438,6 @@
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/10090270f55601178f3710230628a7fb84c8915d8bf5e422676e6dfd6e711693",
       "bytes": 95824,
       "sha1": "625a0d5b6908306fbfe1cce925b4e8a9e9c21b45"
-    },
-    "dddfb6cc936af0a71a4f93caa2c6bcbf5256de94ec5a3a8bc0368cffee41235b": {
-      "path": "preservation/complete-image-part1-20261114T191008Z/objects/dddfb6cc936af0a71a4f93caa2c6bcbf5256de94ec5a3a8bc0368cffee41235b",
-      "bytes": 19150,
-      "sha1": "7758d619cc3f1be1ba730bae43bbae3da87d0fc3"
     },
     "48c941261d07af58a51b50e41bcd18848ff4fdf63e80c1209fb2dfa7aa0a8ddb": {
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/48c941261d07af58a51b50e41bcd18848ff4fdf63e80c1209fb2dfa7aa0a8ddb",
@@ -413361,11 +412124,6 @@
       "bytes": 109462,
       "sha1": "3608bf9a5f73340d178eabcdfa2976766219b3ee"
     },
-    "831d64006c8a6b74e4e00821abd018bbf1fd36accc92009ad130bf4c19278af9": {
-      "path": "preservation/complete-image-part1-20261114T191008Z/objects/831d64006c8a6b74e4e00821abd018bbf1fd36accc92009ad130bf4c19278af9",
-      "bytes": 19051,
-      "sha1": "495838255d2dc2e15f21477486df1893d9fabd07"
-    },
     "137fee66a78baa6abf4526f00072afda977c52b43f9fbb7a4b2cde26cf85462b": {
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/137fee66a78baa6abf4526f00072afda977c52b43f9fbb7a4b2cde26cf85462b",
       "bytes": 97075,
@@ -415156,11 +413914,6 @@
       "bytes": 438365,
       "sha1": "f0be530a118d6598f51beafea0725d59384e29fa"
     },
-    "17650bea311d28b92e9523f2fee517f6aedf354f9df111dfb456d5c78eef27b1": {
-      "path": "preservation/complete-image-part1-20261114T191008Z/objects/17650bea311d28b92e9523f2fee517f6aedf354f9df111dfb456d5c78eef27b1",
-      "bytes": 144557,
-      "sha1": "1bf6643fe7cf1a2b357b73ed5ea2a0c6b14a5758"
-    },
     "3d3d005683be3f2cfb76828e4d4fb6cbb8376efa1ba7df1af7bbace69177d484": {
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/3d3d005683be3f2cfb76828e4d4fb6cbb8376efa1ba7df1af7bbace69177d484",
       "bytes": 65015,
@@ -415390,11 +414143,6 @@
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/3993d1366e9b501cc05ed128b5252cad2d1b7ad6cafba5c01ecae40af3025945",
       "bytes": 57002,
       "sha1": "b6eea455fcbfdfb2735dfb7749a511b378dcc4e9"
-    },
-    "a55e20f543ee34be8458a9bfe0fb288760dcf71bfa7fc70218c88af1058ad80b": {
-      "path": "preservation/complete-image-part1-20261114T191008Z/objects/a55e20f543ee34be8458a9bfe0fb288760dcf71bfa7fc70218c88af1058ad80b",
-      "bytes": 235998,
-      "sha1": "e5c010e99d2c13c58e45c388ffe29b7be7a40fc3"
     },
     "2006af5d5e2a9b75a3422bb620961356ed78116955c43f0af306a54ea620d42e": {
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/2006af5d5e2a9b75a3422bb620961356ed78116955c43f0af306a54ea620d42e",
@@ -416831,11 +415579,6 @@
       "bytes": 349086,
       "sha1": "151c6e1ea59ef9cce63df4bd5742b682cb6e35b0"
     },
-    "4c6273e874fd87902a22bd948aa8aff3a6d1992a81e915cf00d3516dbd800743": {
-      "path": "preservation/complete-image-part1-20261114T191008Z/objects/4c6273e874fd87902a22bd948aa8aff3a6d1992a81e915cf00d3516dbd800743",
-      "bytes": 89858,
-      "sha1": "4115260537592d9448c008c7926967d4afd0c6e9"
-    },
     "7a862a7e13a82d7ab13231570d86673d7d9afd817850e81b142f73496e1f3455": {
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/7a862a7e13a82d7ab13231570d86673d7d9afd817850e81b142f73496e1f3455",
       "bytes": 120517,
@@ -417060,11 +415803,6 @@
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/9db0eb1b388aa96c1c5cd636aed94abdfe70f43148e621021047905c53398363",
       "bytes": 222016,
       "sha1": "cef0cfacff792769ffbb69741ab6cbedaea10e4f"
-    },
-    "ce89a13dda3513e1447e0f0c9b815674806540e802afccb1bb3c8bac0cf4be76": {
-      "path": "preservation/complete-image-part1-20261114T191008Z/objects/ce89a13dda3513e1447e0f0c9b815674806540e802afccb1bb3c8bac0cf4be76",
-      "bytes": 98141,
-      "sha1": "31c5c77c31759c628f0fe95849e59dfa5daa9234"
     },
     "cb1057b4aa5ee685fed867019c123330795ae85d577e0cb5139015c41fc81e41": {
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/cb1057b4aa5ee685fed867019c123330795ae85d577e0cb5139015c41fc81e41",
@@ -417775,11 +416513,6 @@
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/02278741ee45b66dc502a55fee8fcb04ba232998feae3c4188fd350cdc1e962e",
       "bytes": 69192,
       "sha1": "c3f9f0e08fc7c369b8590ccdb6877e0fa2205254"
-    },
-    "3eee045815eca59b6b0b9cd618e835a4eaa57fedf4c7acb216a30adff0eb57c5": {
-      "path": "preservation/complete-image-part1-20261114T191008Z/objects/3eee045815eca59b6b0b9cd618e835a4eaa57fedf4c7acb216a30adff0eb57c5",
-      "bytes": 10542,
-      "sha1": "9cd4afb301729c378e281ac05bfd3ffdae72d502"
     },
     "d277f3be43507c3cc46ec69f390ee23d958661a2710a58b322413bf8081740ca": {
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/d277f3be43507c3cc46ec69f390ee23d958661a2710a58b322413bf8081740ca",
@@ -424436,11 +423169,6 @@
       "bytes": 122288,
       "sha1": "91338aaad9967de40bf1e67357395b3de6bba6f9"
     },
-    "4bc7b87750d30dba7cc5e1e5ed4f9170881f75bf419d674f7ccedfa997eef284": {
-      "path": "preservation/complete-image-part1-20261114T191008Z/objects/4bc7b87750d30dba7cc5e1e5ed4f9170881f75bf419d674f7ccedfa997eef284",
-      "bytes": 10624,
-      "sha1": "ac9b441af3cb98d52003c607ed8fca3d541caa2c"
-    },
     "245a51fe442db272438830f06f37db3e7f332819aea812ed3c253284315d9d0c": {
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/245a51fe442db272438830f06f37db3e7f332819aea812ed3c253284315d9d0c",
       "bytes": 159590,
@@ -426426,11 +425154,6 @@
       "bytes": 157428,
       "sha1": "61dc4084dda37a705f9a1f4e93b78d49222f0832"
     },
-    "f915de188280486d4ab8a518b3ac1ee90429281a786f505c1ce80da1370d86fa": {
-      "path": "preservation/complete-image-part1-20261114T191008Z/objects/f915de188280486d4ab8a518b3ac1ee90429281a786f505c1ce80da1370d86fa",
-      "bytes": 30374,
-      "sha1": "ea15741f4a332e548bb1321b584ef68e07489e2c"
-    },
     "7d1ea9066731c20c3f688b88332ac31e80668a37a96736a56c0a2c50ff8d4536": {
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/7d1ea9066731c20c3f688b88332ac31e80668a37a96736a56c0a2c50ff8d4536",
       "bytes": 97715,
@@ -428040,11 +426763,6 @@
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/206b7c855ffa38e514fd59c5082815e1cdb794113f60bfcaa1d89fd606847155",
       "bytes": 1170706,
       "sha1": "82273e62eb0ecabb43d60d58230dc3de4845584a"
-    },
-    "48c4d5d3c34802406a3b76cea749102ff0d7a7d15d0ff7610898e2dbb2b4799c": {
-      "path": "preservation/complete-image-part1-20261114T191008Z/objects/48c4d5d3c34802406a3b76cea749102ff0d7a7d15d0ff7610898e2dbb2b4799c",
-      "bytes": 168551,
-      "sha1": "9155881efd3d438e283cb35f2fa2cf242b3be26e"
     },
     "f7f30379d49dc390d865b9e2e543d6a057735052e88acb5d2039f4e824b832da": {
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/f7f30379d49dc390d865b9e2e543d6a057735052e88acb5d2039f4e824b832da",
@@ -429945,11 +428663,6 @@
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/a2d0bd7613389ea1e17bb5caf6ba4fd6776f75f1c63cb1c70091edaf55b7783f",
       "bytes": 176487,
       "sha1": "22b3752edba1a588a76a769fa444ce14526ff304"
-    },
-    "73ab4c872abfe344c4814b994f424169017266f54c6855a02f90c3a7c3634bad": {
-      "path": "preservation/complete-image-part1-20261114T191008Z/objects/73ab4c872abfe344c4814b994f424169017266f54c6855a02f90c3a7c3634bad",
-      "bytes": 83682,
-      "sha1": "0a510890988257faa091f4e7933757570db9aefc"
     },
     "d6a5404c9b3a32bdee32b98219e86e81195c10cc4a4bf10661d63ca8de2fa0f3": {
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/d6a5404c9b3a32bdee32b98219e86e81195c10cc4a4bf10661d63ca8de2fa0f3",
@@ -432221,11 +430934,6 @@
       "bytes": 62753,
       "sha1": "c11093880dc1e000d346fce8c7af8c24d092aff8"
     },
-    "0038aa580d7a2201e3626236e7f0775be4f882896c6528617b000c6faae2b99a": {
-      "path": "preservation/complete-image-part1-20261114T191008Z/objects/0038aa580d7a2201e3626236e7f0775be4f882896c6528617b000c6faae2b99a",
-      "bytes": 214160,
-      "sha1": "8a1ab538d343137ac2783da76888d63a652e2eb3"
-    },
     "34e7d842b7f4ed8538a68b7dd55f2020214874c272de06b46105ca6c9b11a9c6": {
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/34e7d842b7f4ed8538a68b7dd55f2020214874c272de06b46105ca6c9b11a9c6",
       "bytes": 591502,
@@ -432815,11 +431523,6 @@
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/a278423f6afb9f3e52794555ab0bfb6442187e9725f81b62ec82c07112b0c878",
       "bytes": 93671,
       "sha1": "36cfc16b5fb39d1e620f227d503f32febd01532b"
-    },
-    "6fd8f5b09b0a200177e60bf1b41859ec68ab1bbceff9787a2aaad8d104719da7": {
-      "path": "preservation/complete-image-part1-20261114T191008Z/objects/6fd8f5b09b0a200177e60bf1b41859ec68ab1bbceff9787a2aaad8d104719da7",
-      "bytes": 17713,
-      "sha1": "cdbc882e6d1cb0b2771043476b28eb421e2b9373"
     },
     "9d32852a71ed43b976f80262aaa76dddf9837bbdca033810b1b54b254174dab4": {
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/9d32852a71ed43b976f80262aaa76dddf9837bbdca033810b1b54b254174dab4",
@@ -434901,11 +433604,6 @@
       "bytes": 103940,
       "sha1": "5c712aa96ec3a6e07c1c71df4556cd19c28db640"
     },
-    "915c75a84da97fc2019ef3fb362358179970ce7491e91c69b4d60d1b3880de20": {
-      "path": "preservation/complete-image-part1-20261114T191008Z/objects/915c75a84da97fc2019ef3fb362358179970ce7491e91c69b4d60d1b3880de20",
-      "bytes": 314347,
-      "sha1": "9fa13451159b2ae9b337b081008af2d3f982319d"
-    },
     "b01a5b65c31ff4ffa1c93683e1650b7707edf1a58992235522941bc9d3eac13c": {
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/b01a5b65c31ff4ffa1c93683e1650b7707edf1a58992235522941bc9d3eac13c",
       "bytes": 618003,
@@ -436150,11 +434848,6 @@
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/b52a74eb77b8363b4613a2c41c0cb6999be91667c3854f42228242002fecab1b",
       "bytes": 79455,
       "sha1": "a02644b16ada8188d55e4a99e779d3d5a7c1c08d"
-    },
-    "b18ff1eb6d0d44624f837cc0bd25dc000b491c76a08fe3fd164c5619be224954": {
-      "path": "preservation/complete-image-part1-20261114T191008Z/objects/b18ff1eb6d0d44624f837cc0bd25dc000b491c76a08fe3fd164c5619be224954",
-      "bytes": 131787,
-      "sha1": "15bf785d518d0bae4fe3a0af300f6c24e418698e"
     },
     "d90b8751d2ce3548e68be3af17595c1f5d88917152806eeabead67afd0a777fe": {
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/d90b8751d2ce3548e68be3af17595c1f5d88917152806eeabead67afd0a777fe",
@@ -439041,11 +437734,6 @@
       "bytes": 754256,
       "sha1": "d37466c001ab2b6a83e29a716d404c40587be568"
     },
-    "ba5254684f8a72e57f7a8e9c83eddab3b8fcec715c4b430937c0ffbe3bddc45c": {
-      "path": "preservation/complete-image-part1-20261114T191008Z/objects/ba5254684f8a72e57f7a8e9c83eddab3b8fcec715c4b430937c0ffbe3bddc45c",
-      "bytes": 42019,
-      "sha1": "df91386014b385898b668e276c1ea69a2579e272"
-    },
     "52dca74e724f896a2d8e53b00b28cd59139be06d0bad3a7b16a1c4e6d6662784": {
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/52dca74e724f896a2d8e53b00b28cd59139be06d0bad3a7b16a1c4e6d6662784",
       "bytes": 861632,
@@ -439606,11 +438294,6 @@
       "bytes": 515358,
       "sha1": "23d9b4badf5f28c7b52d53442981c33d64f709f6"
     },
-    "3b94beae9aa55c761d34273536c7a0f5eba6ce6d951c0cb55c1b5a8a47f2f859": {
-      "path": "preservation/complete-image-part1-20261114T191008Z/objects/3b94beae9aa55c761d34273536c7a0f5eba6ce6d951c0cb55c1b5a8a47f2f859",
-      "bytes": 28458,
-      "sha1": "f3afa42423360d56789130881228a386d3214b37"
-    },
     "0f5194499d203be02ef82fb3371f78a459f4c337d872cb6884f966eccbb2cf15": {
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/0f5194499d203be02ef82fb3371f78a459f4c337d872cb6884f966eccbb2cf15",
       "bytes": 1103788,
@@ -439806,11 +438489,6 @@
       "bytes": 62381,
       "sha1": "14acf69e78e305d32969e3f8625f93ec75dcda58"
     },
-    "a3083a13f306a92f27103c5f66c135516fe529cfb323662bf2a37141429d5ed6": {
-      "path": "preservation/complete-image-part1-20261114T191008Z/objects/a3083a13f306a92f27103c5f66c135516fe529cfb323662bf2a37141429d5ed6",
-      "bytes": 728303,
-      "sha1": "7bf8d36ca52bc6fcee5280a42b64bc1ea05f8c96"
-    },
     "8f47f40b7f9684dcde50e4ecff41b196b2596db61216b0d4888cb7e52ad84fbf": {
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/8f47f40b7f9684dcde50e4ecff41b196b2596db61216b0d4888cb7e52ad84fbf",
       "bytes": 58847,
@@ -439900,11 +438578,6 @@
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/cdd66a78d24c8c7c8efa19d4927b0375620de4bf1b826549c7c1377256e7a270",
       "bytes": 1309248,
       "sha1": "94e999b02ad0e53f67cc707a716acb4f3c611e03"
-    },
-    "6f7b89bfba31ac12a39fdbc33c3cdc5a3ea73740416c2f9b8008350de935ed25": {
-      "path": "preservation/complete-image-part1-20261114T191008Z/objects/6f7b89bfba31ac12a39fdbc33c3cdc5a3ea73740416c2f9b8008350de935ed25",
-      "bytes": 375446,
-      "sha1": "370f306e14a7c1bbb16b5806c44b4f59aa1a7700"
     },
     "16ea133a3703218aafd93a0fba5797dc221caa2db5ec942f5a4316513fec3418": {
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/16ea133a3703218aafd93a0fba5797dc221caa2db5ec942f5a4316513fec3418",
@@ -442050,11 +440723,6 @@
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/730c64ff01961a1e063579a801804b376b72958af6c534b701e04ad2df14f328",
       "bytes": 412226,
       "sha1": "13e022fc71f1576f7b04e0616b4adb3915dfc837"
-    },
-    "1ddab9d9878b49af4be4aaec8491ca84320dd767c88bba3df99cce81662d7736": {
-      "path": "preservation/complete-image-part1-20261114T191008Z/objects/1ddab9d9878b49af4be4aaec8491ca84320dd767c88bba3df99cce81662d7736",
-      "bytes": 144777,
-      "sha1": "a975da02ccdc8662f280e1f0346e454feed0c37f"
     },
     "7fb9131e7776f713d560ea293739a0b8261e099005de8926303e48a798fd851c": {
       "path": "preservation/complete-image-part1-20261114T191008Z/objects/7fb9131e7776f713d560ea293739a0b8261e099005de8926303e48a798fd851c",
