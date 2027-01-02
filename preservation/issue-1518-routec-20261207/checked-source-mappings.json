@@ -75,8 +75,8 @@
   {
    "chrome_removed": 3,
    "container": {
-    "artifact_bytes": 3273820,
-    "artifact_sha256": "c2f17426c451f8c36202d361aec363b3d87e3cff6d8daa4907571a906c7421e5",
+    "artifact_bytes": 3273836,
+    "artifact_sha256": "b74cadd16d7fa1b581e23f9cbd31b0fd794d1e1dcb0791b6389cb3d051b98d45",
     "file": "melee__AdamCFC.html.tar.xz",
     "member": "melee/AdamCFC.html",
     "uncompressed_bytes": 9652333
@@ -88,7 +88,7 @@
     "primary_html_sha256": "d2427b74b48d87a4b83ed69990d8aa363e590c9b59b3c02f58451c2d5d000272",
     "primary_url": "https://melee.gg/Profile/Index/AdamCFC",
     "snapshot_article_text_sha256": "2bdefaadfa1bd08d6e9c2713f4b1525a58f9f911d04b74440191546c3e9ac0c7",
-    "snapshot_html_sha256": "49030d1ae7fbad60265dc2da691ab4cdf2642a263b6675b0d2fe10ccfe61c73b",
+    "snapshot_html_sha256": "29f38eb8b2268ae95678ee09f23a8f58b004cc0d34e7b47a9c0104a8467bd888",
     "snapshot_url": "https://swccg.com/snapshots/melee/AdamCFC.html"
    },
    "fetched_at": "2026-12-07T22:11:25Z",
@@ -139,7 +139,7 @@
    "rel": "melee/AdamCFC.html",
    "snapshot": {
     "bytes": 9652333,
-    "sha256": "49030d1ae7fbad60265dc2da691ab4cdf2642a263b6675b0d2fe10ccfe61c73b"
+    "sha256": "29f38eb8b2268ae95678ee09f23a8f58b004cc0d34e7b47a9c0104a8467bd888"
    },
    "snapshot_url": "https://swccg.com/snapshots/melee/AdamCFC.html",
    "title": "Profile AdamCFC | Melee"
@@ -147,8 +147,8 @@
   {
    "chrome_removed": 3,
    "container": {
-    "artifact_bytes": 3275520,
-    "artifact_sha256": "b896e410c12f4e10b6c469e6975661ec2c5341a20ec455f1c43bd439632143d0",
+    "artifact_bytes": 3275544,
+    "artifact_sha256": "04629f8c608241bd9734dc064ca67cccebe057e332734d21933213ea4d687a82",
     "file": "melee__Eweuge.html.tar.xz",
     "member": "melee/Eweuge.html",
     "uncompressed_bytes": 9633717
@@ -160,7 +160,7 @@
     "primary_html_sha256": "f4cb91b109451683b09b263c1041fefbd7730ecde870f3b5115c73891ec612d0",
     "primary_url": "https://melee.gg/Profile/Index/Eweuge",
     "snapshot_article_text_sha256": "d104f398c8cd8c4b1ef0e4d3dbab48c909d075b79edb4a3ae7c61668582500a4",
-    "snapshot_html_sha256": "d5eaf946d384f7475739add236214174172736726148b898972e70ff45e82b42",
+    "snapshot_html_sha256": "54b6e4c59ced1c761a279d3400290771df022afcd1f3d0e3193e4d47ea5ea572",
     "snapshot_url": "https://swccg.com/snapshots/melee/Eweuge.html"
    },
    "fetched_at": "2026-12-07T22:18:52Z",
@@ -211,7 +211,7 @@
    "rel": "melee/Eweuge.html",
    "snapshot": {
     "bytes": 9633717,
-    "sha256": "d5eaf946d384f7475739add236214174172736726148b898972e70ff45e82b42"
+    "sha256": "54b6e4c59ced1c761a279d3400290771df022afcd1f3d0e3193e4d47ea5ea572"
    },
    "snapshot_url": "https://swccg.com/snapshots/melee/Eweuge.html",
    "title": "Profile Eweuge | Melee"
@@ -219,8 +219,8 @@
   {
    "chrome_removed": 3,
    "container": {
-    "artifact_bytes": 3274112,
-    "artifact_sha256": "ecea242927678c0ab7dddf4e6857442227d5bbdca3040334b71b95d3849933f0",
+    "artifact_bytes": 3274304,
+    "artifact_sha256": "4a78bf8589905aedea2230279665e85a2fa52217d078b748e542be60342aed7c",
     "file": "melee__Mantron.html.tar.xz",
     "member": "melee/Mantron.html",
     "uncompressed_bytes": 9627338
@@ -232,7 +232,7 @@
     "primary_html_sha256": "ca1ebea15565367592d86a233809b6f6b273f828b814a63d1f58af863348799e",
     "primary_url": "https://melee.gg/Profile/Index/Mantron",
     "snapshot_article_text_sha256": "78d75664eed83bd6d93e5a0d8d8b5de4bdfe2f13dbf119e00e95e18087c5931c",
-    "snapshot_html_sha256": "bbac7bc31bdbb4aa3e318225180121c00870f2e2a874208d476e77a9815c840a",
+    "snapshot_html_sha256": "735be34638e7e032b65eb9189e9e0f3980b7ba537baeb74724bc13ec2699aa4a",
     "snapshot_url": "https://swccg.com/snapshots/melee/Mantron.html"
    },
    "fetched_at": "2026-12-07T22:27:29Z",
@@ -283,7 +283,7 @@
    "rel": "melee/Mantron.html",
    "snapshot": {
     "bytes": 9627338,
-    "sha256": "bbac7bc31bdbb4aa3e318225180121c00870f2e2a874208d476e77a9815c840a"
+    "sha256": "735be34638e7e032b65eb9189e9e0f3980b7ba537baeb74724bc13ec2699aa4a"
    },
    "snapshot_url": "https://swccg.com/snapshots/melee/Mantron.html",
    "title": "Profile Mantron | Melee"
@@ -291,8 +291,8 @@
   {
    "chrome_removed": 3,
    "container": {
-    "artifact_bytes": 3275036,
-    "artifact_sha256": "fb49b1d30e8b32d21cd830b39890cb7074893263fb176c2e060e014a1e2e1088",
+    "artifact_bytes": 3275084,
+    "artifact_sha256": "47408021bdc090bc6ef5e2a8c3ce7b65bca3b0b836f1a7c54888c0151cf98b0f",
     "file": "melee__allstarz97.html.tar.xz",
     "member": "melee/allstarz97.html",
     "uncompressed_bytes": 9653784
@@ -304,7 +304,7 @@
     "primary_html_sha256": "3c349229a75c36e20506201682cfd29ea3f73a74d45f2c22bc57f98a29028318",
     "primary_url": "https://melee.gg/Profile/Index/allstarz97",
     "snapshot_article_text_sha256": "2758d5a25f47397e56684df9066b154d0613a79ec37e2ce8949b70aa08aed757",
-    "snapshot_html_sha256": "55345fa0eedd6009440e4609c06e625458d904a5dbcb96f8f12598b26a8ae377",
+    "snapshot_html_sha256": "89617d6afc123fdbfb7fe2cd437c530042b71df5532c9af86ca56d21919df464",
     "snapshot_url": "https://swccg.com/snapshots/melee/allstarz97.html"
    },
    "fetched_at": "2026-12-07T22:34:51Z",
@@ -355,7 +355,7 @@
    "rel": "melee/allstarz97.html",
    "snapshot": {
     "bytes": 9653784,
-    "sha256": "55345fa0eedd6009440e4609c06e625458d904a5dbcb96f8f12598b26a8ae377"
+    "sha256": "89617d6afc123fdbfb7fe2cd437c530042b71df5532c9af86ca56d21919df464"
    },
    "snapshot_url": "https://swccg.com/snapshots/melee/allstarz97.html",
    "title": "Profile allstarz97 | Melee"
@@ -363,8 +363,8 @@
   {
    "chrome_removed": 3,
    "container": {
-    "artifact_bytes": 3272124,
-    "artifact_sha256": "627175838bb9f55de3867c608dc82d1d446be8394ee1ece71adca6366a1d1277",
+    "artifact_bytes": 3272308,
+    "artifact_sha256": "3d8bf1b273b0593c68c95983bd28db6cf66f79cefb6e0a6aae6488c14b384489",
     "file": "melee__jademasters.html.tar.xz",
     "member": "melee/jademasters.html",
     "uncompressed_bytes": 9633838
@@ -376,7 +376,7 @@
     "primary_html_sha256": "7cbb40741057e1721c5d97e5e1bd9822d53702aa8b1360f37ddbb048aa0d5068",
     "primary_url": "https://melee.gg/Profile/Index/jademasters",
     "snapshot_article_text_sha256": "76568e9b2e5b92c00b21945797a91ab4ce89072421925baea7759373a6c70273",
-    "snapshot_html_sha256": "cb20ae0688c9d5ac07edb5b9b4604d5928443982a203edcaad351a3dbaf699f4",
+    "snapshot_html_sha256": "cb9112bcaa3c641833592f03ab0a1c9407497596bffe79a6a58c48c592cb3ee0",
     "snapshot_url": "https://swccg.com/snapshots/melee/jademasters.html"
    },
    "fetched_at": "2026-12-07T22:42:20Z",
@@ -427,7 +427,7 @@
    "rel": "melee/jademasters.html",
    "snapshot": {
     "bytes": 9633838,
-    "sha256": "cb20ae0688c9d5ac07edb5b9b4604d5928443982a203edcaad351a3dbaf699f4"
+    "sha256": "cb9112bcaa3c641833592f03ab0a1c9407497596bffe79a6a58c48c592cb3ee0"
    },
    "snapshot_url": "https://swccg.com/snapshots/melee/jademasters.html",
    "title": "Profile Jademasters | Melee"
@@ -435,8 +435,8 @@
   {
    "chrome_removed": 3,
    "container": {
-    "artifact_bytes": 3272308,
-    "artifact_sha256": "2dcc5fff443eecaa6194741c441ab6333661552726350b6ca01b52b72b7dacb7",
+    "artifact_bytes": 3272496,
+    "artifact_sha256": "7c1f848f712c2256d559400ca3f237ff1558593f7806db5bc5a3484a77d404cb",
     "file": "melee__redv.html.tar.xz",
     "member": "melee/redv.html",
     "uncompressed_bytes": 9627312
@@ -448,7 +448,7 @@
     "primary_html_sha256": "24164cb9559009429b487ca626ebf58e02bf9679c2618c8ef137317a3ede26d8",
     "primary_url": "https://melee.gg/Profile/Index/redv",
     "snapshot_article_text_sha256": "e79163d7e885b1b9a7c8cdfe1ab350efc0b1acfca0da26d6e884966e89c1a14d",
-    "snapshot_html_sha256": "98edb0f2db0724b5cf9e491f1b46034d1137b04bd82ee7dd7790eb89755115bf",
+    "snapshot_html_sha256": "5815945873bf6f15865fc46953096315a5eef4356a239bf86e938170f629ce6b",
     "snapshot_url": "https://swccg.com/snapshots/melee/redv.html"
    },
    "fetched_at": "2026-12-07T22:48:50Z",
@@ -499,7 +499,7 @@
    "rel": "melee/redv.html",
    "snapshot": {
     "bytes": 9627312,
-    "sha256": "98edb0f2db0724b5cf9e491f1b46034d1137b04bd82ee7dd7790eb89755115bf"
+    "sha256": "5815945873bf6f15865fc46953096315a5eef4356a239bf86e938170f629ce6b"
    },
    "snapshot_url": "https://swccg.com/snapshots/melee/redv.html",
    "title": "Profile RedV | Melee"
@@ -544,8 +544,8 @@
   {
    "chrome_removed": 0,
    "container": {
-    "artifact_bytes": 4160,
-    "artifact_sha256": "1424219ed1aed2a454557710b0628668b1650d39655b67038599646c339881bb",
+    "artifact_bytes": 4108,
+    "artifact_sha256": "32b32f63edbd5849c2514864674453c7ee9c8e36eed4cd8e3fb4a1c0f6e3a66d",
     "file": "starshipexcelsior__klausers-archive-worlds2001.html.tar.xz",
     "member": "starshipexcelsior/klausers-archive-worlds2001.html",
     "uncompressed_bytes": 13892
@@ -554,10 +554,10 @@
     "article_chars": 5410,
     "method": "BeautifulSoup body text; scripts/styles/consent overlays and the snapshot banner left out on both sides (#1518 routec/fixup.py)",
     "primary_article_text_sha256": "6e6980a152d3a815a4f89f98240ed484d66faf80fce350dddc5d0d3d6da93a04",
-    "primary_html_sha256": "22cc4c25d33d73ba25968167398e3a12d05535cd88816fb93efd971dfbd26c5e",
+    "primary_html_sha256": "afd6540ddbcc6456f1452f7a767afa9fe08d8ab83d622e382147adf066199856",
     "primary_url": "https://starshipexcelsior.com/othersites/stccg1e/rules_archive/decipher/Z_KLAUSERS_ARCHIVE/Worlds2001.htm",
     "snapshot_article_text_sha256": "6e6980a152d3a815a4f89f98240ed484d66faf80fce350dddc5d0d3d6da93a04",
-    "snapshot_html_sha256": "ece8ef1ba2d2b6908fb441fee02f1694aeeb905806a3ad762637038235569080",
+    "snapshot_html_sha256": "dc8d0097b50eb5f15947586b426fac0c305f8141d92f7fb3d2bd98b90c059bc4",
     "snapshot_url": "https://swccg.com/snapshots/starshipexcelsior/klausers-archive-worlds2001.html"
    },
    "fetched_at": "2026-12-07T22:57:02Z",
@@ -572,14 +572,14 @@
     "MISSING  https://starshipexcelsior.com/libraryimages/main/homepage/bottomouterrightcurve.gif"
    ],
    "primary_container": {
-    "artifact_sha256": "871024205c539c2c4d0bb3f5054f4d80536e15438ccc9c1666fc3882d337160d",
+    "artifact_sha256": "4f511539c2b7b5f75dfd99f3789383536662084cc6276b72ce93e5fe9b63bc15",
     "file": "starshipexcelsior__klausers-archive-worlds2001.html.primary.tar.xz",
     "member": "primary/starshipexcelsior/klausers-archive-worlds2001.html"
    },
    "rel": "starshipexcelsior/klausers-archive-worlds2001.html",
    "snapshot": {
     "bytes": 13892,
-    "sha256": "ece8ef1ba2d2b6908fb441fee02f1694aeeb905806a3ad762637038235569080"
+    "sha256": "dc8d0097b50eb5f15947586b426fac0c305f8141d92f7fb3d2bd98b90c059bc4"
    },
    "snapshot_url": "https://swccg.com/snapshots/starshipexcelsior/klausers-archive-worlds2001.html",
    "title": "The DECIPHER.com NewsFlash"
@@ -587,8 +587,8 @@
   {
    "chrome_removed": 0,
    "container": {
-    "artifact_bytes": 252376,
-    "artifact_sha256": "eade80ac2915a8aabf4cbcd4442a96d75801796c6cffdfa9ea4a3e3556618054",
+    "artifact_bytes": 252300,
+    "artifact_sha256": "2619d4709b79c630ceebeef5fd7e34fc725daa44dbb67983b3f18b6c29250632",
     "file": "forum__t83968.html.tar.xz",
     "member": "forum/t83968.html",
     "uncompressed_bytes": 1003485
@@ -597,10 +597,10 @@
     "article_chars": 17408,
     "method": "BeautifulSoup body text; scripts/styles/consent overlays and the snapshot banner left out on both sides (#1518 routec/fixup.py)",
     "primary_article_text_sha256": "aff1fc7bcc0d3125202901acfa3848960f1df3d32a55a1687ec800aa079b179d",
-    "primary_html_sha256": "f0ac2b0eb527cd1c728fb97d0c5b169ed534e9ac37edc1691309a4f55036d18f",
+    "primary_html_sha256": "66eb552da217935e846dba020382b698d26d8da8b5a86a7392c12e4046dc0e49",
     "primary_url": "https://forum.starwarsccg.org/viewtopic.php?t=83968",
     "snapshot_article_text_sha256": "aff1fc7bcc0d3125202901acfa3848960f1df3d32a55a1687ec800aa079b179d",
-    "snapshot_html_sha256": "e3f0356c977f70cd3251e27bf575b2dac50d136450d5240a026bf9a076a156ad",
+    "snapshot_html_sha256": "fa358941ee99435a06727d1173e35e6e2399ae6d4d71499af632e70705e3d2da",
     "snapshot_url": "https://swccg.com/snapshots/forum/t83968.html"
    },
    "fetched_at": "2026-12-07T22:58:33Z",
@@ -625,14 +625,14 @@
     "MISSING  https://forum.starwarsccg.org/app.php/cron/cron.task.core.tidy_search?sid=e34b88a96190818395fadb6bea72fe78"
    ],
    "primary_container": {
-    "artifact_sha256": "5517ebc2431b1fa171b8b7db7c073aac41f7b1dccda0adfbdf221848cab6cba1",
+    "artifact_sha256": "5ddf1b869a2e34faddd36327e949c63881c2aefa7f9446d4484d6257aa9da667",
     "file": "forum__t83968.html.primary.tar.xz",
     "member": "primary/forum/t83968.html"
    },
    "rel": "forum/t83968.html",
    "snapshot": {
     "bytes": 1003485,
-    "sha256": "e3f0356c977f70cd3251e27bf575b2dac50d136450d5240a026bf9a076a156ad"
+    "sha256": "fa358941ee99435a06727d1173e35e6e2399ae6d4d71499af632e70705e3d2da"
    },
    "snapshot_url": "https://swccg.com/snapshots/forum/t83968.html",
    "title": "Beezer Bowl: Gemp Parallel Event (RETRO) 29Dec23 - Star Wars CCG Players Committee Forums"
