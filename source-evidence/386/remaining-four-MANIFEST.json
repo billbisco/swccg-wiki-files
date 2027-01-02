@@ -5,9 +5,9 @@
     {
       "source_url": "https://api.github.com/repos/swccgpc/holotable/commits/168657ac16eea2f516349595d99cda7cd8f849f3",
       "capture_target": "https://api.github.com/repos/swccgpc/holotable/commits/168657ac16eea2f516349595d99cda7cd8f849f3",
-      "sha256": "fb017a684c00fcf1824c0873c1a94664853f9f22f927a77a597228fb4ca6d622",
+      "sha256": "77acc796f73000873ff1d9a02b6e0c9ff250402a049b5ebc0e026d562016f880",
       "bytes": 45379,
-      "backup_path": "source-evidence/386/objects/fb017a684c00fcf1824c0873c1a94664853f9f22f927a77a597228fb4ca6d622.json",
+      "backup_path": "source-evidence/386/objects/77acc796f73000873ff1d9a02b6e0c9ff250402a049b5ebc0e026d562016f880.json",
       "privacy_marker_scan_passed": true,
       "bounded_email_scan_passed": true,
       "source_original_forum_html_transferred": false,

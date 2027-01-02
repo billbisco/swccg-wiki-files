@@ -91,7 +91,7 @@
    ],
    "primary_html_sha256": "1f238257032be9b2ac8343aa83289f4f83583db7e3c283099c3e99c5738a5331",
    "primary_html_bytes": 148541,
-   "snapshot_html_sha256": "edc2cef0afa63e212d9ccf7d006f928adaa39c52b3c541207941aaae4343d060",
+   "snapshot_html_sha256": "d8ada82454efa2a4feb86e66879e50977b978b0eebacff40c0cc4c1cbd973778",
    "snapshot_html_bytes": 2106538,
    "article_text_method": "topic title (h2.topic-title) + each post's p.author and div.content + dl.file attachment boxes; tags stripped, HTML entities unescaped, whitespace collapsed; SHA-256 of UTF-8",
    "primary_article_text_sha256": "6de25f70fca9d8bf5c74ac11448e2844248068d1cffc91d39920ccdde99dae0f",

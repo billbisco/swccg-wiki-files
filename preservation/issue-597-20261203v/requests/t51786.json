@@ -5,13 +5,13 @@
   "kind": "source_snapshot",
   "title": "https://swccg.com/snapshots/forum/t51786.html",
   "original_version_url": "https://swccg.com/snapshots/forum/t51786.html",
-  "content_sha256": "edc2cef0afa63e212d9ccf7d006f928adaa39c52b3c541207941aaae4343d060",
+  "content_sha256": "d8ada82454efa2a4feb86e66879e50977b978b0eebacff40c0cc4c1cbd973778",
   "bytes": 2106538
  },
  "source": {
   "url": "https://swccg.com/snapshots/forum/t51786.html",
   "primary_url": "https://forum.starwarsccg.org/viewtopic.php?t=51786",
-  "sha256": "edc2cef0afa63e212d9ccf7d006f928adaa39c52b3c541207941aaae4343d060",
+  "sha256": "d8ada82454efa2a4feb86e66879e50977b978b0eebacff40c0cc4c1cbd973778",
   "bytes": 2106538,
   "checked_evidence": {
    "path": "https://github.com/billbisco/swccg-wiki-files/blob/d2312f249948ea37968c9ba4ae0e639073d04406/preservation/issue-597-20261203v/checked-source-mappings.json",
@@ -22,7 +22,7 @@
    "primary_url": "https://forum.starwarsccg.org/viewtopic.php?t=51786",
    "snapshot_url": "https://swccg.com/snapshots/forum/t51786.html",
    "primary_html_sha256": "1f238257032be9b2ac8343aa83289f4f83583db7e3c283099c3e99c5738a5331",
-   "snapshot_html_sha256": "edc2cef0afa63e212d9ccf7d006f928adaa39c52b3c541207941aaae4343d060",
+   "snapshot_html_sha256": "d8ada82454efa2a4feb86e66879e50977b978b0eebacff40c0cc4c1cbd973778",
    "primary_article_text_sha256": "6de25f70fca9d8bf5c74ac11448e2844248068d1cffc91d39920ccdde99dae0f",
    "snapshot_article_text_sha256": "6de25f70fca9d8bf5c74ac11448e2844248068d1cffc91d39920ccdde99dae0f",
    "evidence_path": "checked-source-mappings.json",
@@ -46,7 +46,7 @@
    "kind": "source_snapshot",
    "title": "https://swccg.com/snapshots/forum/t51786.html",
    "original_version_url": "https://swccg.com/snapshots/forum/t51786.html",
-   "content_sha256": "edc2cef0afa63e212d9ccf7d006f928adaa39c52b3c541207941aaae4343d060",
+   "content_sha256": "d8ada82454efa2a4feb86e66879e50977b978b0eebacff40c0cc4c1cbd973778",
    "bytes": 2106538
   },
   "storage": {
@@ -58,7 +58,7 @@
   "verification": {
    "status": "verified",
    "independent": true,
-   "restored_sha256": "edc2cef0afa63e212d9ccf7d006f928adaa39c52b3c541207941aaae4343d060",
+   "restored_sha256": "d8ada82454efa2a4feb86e66879e50977b978b0eebacff40c0cc4c1cbd973778",
    "restored_bytes": 2106538,
    "verified_at": "2026-12-03T17:30:49+00:00",
    "method": "raw.githubusercontent.com readback at commit d2312f249948ea37968c9ba4ae0e639073d04406 (Claude cloud session, separate host from the PC VM that pushed) and exact file hash"
@@ -70,7 +70,7 @@
    "kind": "source_snapshot",
    "title": "https://swccg.com/snapshots/forum/t51786.html",
    "original_version_url": "https://swccg.com/snapshots/forum/t51786.html",
-   "content_sha256": "edc2cef0afa63e212d9ccf7d006f928adaa39c52b3c541207941aaae4343d060",
+   "content_sha256": "d8ada82454efa2a4feb86e66879e50977b978b0eebacff40c0cc4c1cbd973778",
    "bytes": 2106538
   },
   "storage": {
@@ -82,7 +82,7 @@
   "verification": {
    "status": "verified",
    "independent": true,
-   "restored_sha256": "edc2cef0afa63e212d9ccf7d006f928adaa39c52b3c541207941aaae4343d060",
+   "restored_sha256": "d8ada82454efa2a4feb86e66879e50977b978b0eebacff40c0cc4c1cbd973778",
    "restored_bytes": 2106538,
    "verified_at": "2026-12-03T17:30:49+00:00",
    "method": "raw.githubusercontent.com readback at commit d2312f249948ea37968c9ba4ae0e639073d04406 (Claude cloud session, separate host from the PC VM that pushed) and exact file hash"

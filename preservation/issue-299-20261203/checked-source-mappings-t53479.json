@@ -80,7 +80,7 @@
    "primary_html_sha256": "3b6730402a3994afb4c0b2186b4ce1b278cf6f210e697fd4fc05cc2b16e7cb76",
    "primary_html_bytes": 199922,
    "primary_html_note": "rendered DOM from FlareSolverr (not a raw HTTP wire dump), before sid removal",
-   "snapshot_html_sha256": "d4d9bf78eb82250e83cd67d8fd245891d216fd54f709ded35a5cd5c76e7871e4",
+   "snapshot_html_sha256": "05b6c1c17f266be8c6409957210e5a8ec9480d4a7aef8a1e469630418cd0e476",
    "snapshot_html_bytes": 1101430,
    "article_text_method": "topic title (h2.topic-title) + each div.post p.author, div.content and dl.file outside content; bs4 get_text, HTML entities unescaped, whitespace collapsed; SHA-256 of UTF-8",
    "primary_article_text_sha256": "56f48bc864b90115951092baee7cd85c15a8d8c0ac8e77a9f7437d2c9bb334b6",
